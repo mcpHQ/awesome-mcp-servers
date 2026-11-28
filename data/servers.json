@@ -14808,6 +14808,34 @@
     "official": true
   },
   {
+    "name": "Parlacall",
+    "url": "https://parlacall.com/mcp",
+    "description": "Remote MCP server for phone calls from Claude and other MCP clients: checks per-minute rates, prices a number and opens a prefilled browser call page; the user presses Call.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "Parlacall",
+    "tags": [
+      "phone-calls",
+      "international-calls",
+      "call-rates",
+      "telephony",
+      "remote"
+    ],
+    "official": true,
+    "endpoints": {
+      "streamableHttp": "https://parlacall.com/api/mcp"
+    },
+    "repository": "https://github.com/Parlacall/parlacall-mcp-server",
+    "license": "proprietary",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "Sourcey",
     "url": "https://sourcey.com/mcp",
     "description": "Search startup credits and offers, and inspect evidence-backed Agent Readiness report cards in Sourcey's public record.",
