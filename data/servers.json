@@ -9257,6 +9257,31 @@
     ]
   },
   {
+    "name": "MCP Support & Quote Starter",
+    "url": "https://github.com/quietstack-labs/mcp-support-quote-starter",
+    "description": "Zero-dependency local stdio MCP server (Node.js 22+) for support ticket triage, exact minor-unit multi-currency quote calculation, English or Korean reply drafts, and UTC daily CSV/Markdown reports.",
+    "category": "communication-and-productivity",
+    "language": "JavaScript",
+    "provider": "Community",
+    "tags": [
+      "customer-support",
+      "ticket-triage",
+      "quotes",
+      "korean",
+      "stdio"
+    ],
+    "official": false,
+    "repository": "https://github.com/quietstack-labs/mcp-support-quote-starter",
+    "license": "source-available",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "OmniForge Launch Audit MCP",
     "url": "https://github.com/zColdWater/mcp-launch-audit",
     "description": "Read-only pre-deploy web security, Supabase RLS, SPF/DKIM/DMARC email DNS, RDAP domain, and llms.txt readiness MCP server.",
