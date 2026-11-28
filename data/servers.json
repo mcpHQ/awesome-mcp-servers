@@ -24324,5 +24324,27 @@
     "auth": [
       "none"
     ]
+  },
+  {
+    "name": "ViralForge",
+    "url": "https://github.com/fendouai/ViralForge",
+    "description": "Stdio MCP tools for local video structure analysis, demo inspection, and editable VFML project exports.",
+    "category": "ai-agents-and-memory",
+    "language": "JavaScript",
+    "provider": "ViralForge",
+    "tags": [
+      "video",
+      "analysis",
+      "stdio"
+    ],
+    "official": true,
+    "repository": "https://github.com/fendouai/ViralForge",
+    "license": "Apache-2.0",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "none"
+    ]
   }
 ]
