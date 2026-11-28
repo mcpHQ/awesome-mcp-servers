@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1062 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1063 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -702,6 +702,7 @@ Links under each category point at the upstream project, docs, or registry page.
 - [Metabase MCP Server](https://www.metabase.com/docs/latest/ai/mcp): Query dashboards and explore data in Metabase BI. (TypeScript, official)
 - [Mixpanel MCP Server](https://docs.mixpanel.com/docs/mcp): Query Mixpanel funnels, retention, and event analytics. (TypeScript, official)
 - [Mysocial](https://github.com/mysocialio/mysocial-intelligence): Official hosted OAuth MCP for social media intelligence: connected content history, performance signals, and creator memory over Streamable HTTP. (JavaScript, official)
+- [NameIO](https://getnameio.com/docs/mcp): Hosted OAuth 2.1 MCP server for AI visibility tracking across ChatGPT, Gemini, Google AI Overviews, and Perplexity, plus GSC/GA4 diagnostics, SERP research, and reviewable page-fix drafts. (TypeScript, official)
 - [NebenkostenPro](https://github.com/julianfaalk/nebenkostenpro-mcp): Free remote MCP server for German utility costs (Nebenkosten): property tax rates for 10,304 municipalities, costs of 400 cities, housing benefit levels, deadlines and links to check or create a utility bill. (Go, official)
 - [Netdata MCP Server](https://github.com/netdata/netdata): Real-time infrastructure monitoring and health metrics via MCP. (C, official)
 - [New Job Postings MCP (Ashby, Greenhouse, Lever, SmartRecruiters)](https://github.com/GeminiGeorge22/ats-jobs-mcp): New job postings since any date or window (24h, 7d, 30d) from Ashby, Greenhouse, Lever and SmartRecruiters job boards. (JavaScript)

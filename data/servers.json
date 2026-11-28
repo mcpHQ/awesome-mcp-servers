@@ -24324,5 +24324,33 @@
     "auth": [
       "none"
     ]
+  },
+  {
+    "name": "NameIO",
+    "url": "https://getnameio.com/docs/mcp",
+    "description": "Hosted OAuth 2.1 MCP server for AI visibility tracking across ChatGPT, Gemini, Google AI Overviews, and Perplexity, plus GSC/GA4 diagnostics, SERP research, and reviewable page-fix drafts.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "NameIO",
+    "tags": [
+      "seo",
+      "ai-visibility",
+      "analytics",
+      "shopify",
+      "oauth"
+    ],
+    "official": true,
+    "repository": "https://github.com/ludditenoti-maker/nameio-plugin",
+    "license": "MIT",
+    "pricing": "freemium",
+    "endpoints": {
+      "streamableHttp": "https://app.getnameio.com/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ]
   }
 ]
