@@ -12194,38 +12194,6 @@
       "streamableHttp": "https://nimbus-mcp.fly.dev/mcp"
     }
   },
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
   {
     "name": "n8n Preflight",
     "url": "https://github.com/haechiwood/mcp-n8n-preflight",
