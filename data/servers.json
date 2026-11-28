@@ -7960,6 +7960,33 @@
     ]
   },
   {
+    "name": "Wellness Project",
+    "url": "https://github.com/turnnoblindeye/wellness-project-mcp",
+    "description": "Read and log personal workouts, nutrition, sleep, recovery, goals, and wearable data through a hosted MCP server.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "Wellness Project LLC",
+    "tags": [
+      "health",
+      "fitness",
+      "nutrition",
+      "sleep",
+      "wearables"
+    ],
+    "official": true,
+    "repository": "https://github.com/turnnoblindeye/wellness-project-mcp",
+    "license": "proprietary",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://wellnessproject.ai/api/mcp"
+    }
+  },
+  {
     "name": "NFC Tap Builder by Tap.Giving",
     "url": "https://github.com/Tap-Giving/tap-giving-mcp",
     "description": "A tool first: create print-ready NFC artwork proofs with correct vector art for organizations, free to take to any vendor, with no lock-in. Keyless pricing and quotes; ordering custom discs through Tap.Giving is an optional next step.",
