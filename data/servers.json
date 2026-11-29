@@ -1928,6 +1928,40 @@
     "official": true
   },
   {
+    "name": "SONAR KYB",
+    "url": "https://github.com/Ivanolegvak/getsonar-mcp",
+    "description": "KYB due diligence on vendors and partners: company register lookups in 30 countries, officers, sanctions and PEP screening, ICIJ Offshore Leaks and adverse media, with a source for each finding.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Python",
+    "provider": "SONAR",
+    "tags": [
+      "kyb",
+      "due-diligence",
+      "sanctions",
+      "company-data",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/Ivanolegvak/getsonar-mcp",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": {
+      "command": "uvx",
+      "package": "getsonar-mcp"
+    },
+    "auth": [
+      "api-key",
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://sonar-mcp.sonar-mcp-remote.workers.dev/mcp"
+    }
+  },
+  {
     "name": "BulkPublish MCP Server",
     "url": "https://github.com/azeemkafridi/bulkpublish-api",
     "description": "MCP server for AI agents to plan, review, schedule, publish, and analyze social media content through BulkPublish.",
