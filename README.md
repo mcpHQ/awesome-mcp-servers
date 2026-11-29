@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1076-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1077-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -48,7 +48,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Filesystems and Documents](#filesystems-and-documents) (44)
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (43)
 - [Communication and Productivity](#communication-and-productivity) (143)
-- [AI, Agents, and Memory](#ai-agents-and-memory) (116)
+- [AI, Agents, and Memory](#ai-agents-and-memory) (117)
 - [Data, Analytics, and BI](#data-analytics-and-bi) (138)
 - [Legal and Court Data](#legal-and-court-data) (13)
 - [Security and Identity](#security-and-identity) (53)
@@ -1269,6 +1269,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `video-generation` `image-generation` `text-to-speech` `music-generation` `remote`
 - **[VideoGen MCP](https://videogen.io/videogen-mcp)** `Official` `TypeScript` — Official VideoGen server for creating and editing videos, images, voiceovers, music, and avatars, then remixing and exporting projects.  
   `video` `images` `audio` `marketing`
+- **[ViralForge](https://github.com/fendouai/ViralForge)** `Official` `JavaScript` — Stdio MCP tools for local video structure analysis, demo inspection, and editable VFML project exports.  
+  `video` `analysis` `stdio`
 - **[Waspes](https://waspes.com/api)** `Official` `Other` — AI website builder, 3D model generator, and Roblox Studio asset pipeline MCP server.  
   `website-builder` `3d-generation` `roblox` `image-to-3d` `remote`
 - **[Wiro AI](https://github.com/wiroai/Wiro-MCP)** `Official` `TypeScript` — Official MCP server for Wiro AI: search 3,500+ AI models for images, video, audio, speech, music and text, check each model's parameters and price, run it and get the results back in your assistant.  
