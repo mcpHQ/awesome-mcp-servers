@@ -9792,6 +9792,26 @@
     "verified": "2026-11-11"
   },
   {
+    "name": "GitHub-AI-MCP",
+    "url": "https://github.com/fireaideveloper/GitHub-AI-MCP",
+    "description": "Local GitHub workflows with snapshot-bound human approvals, repository policies and protected credentials.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Python",
+    "provider": "Community",
+    "tags": [
+      "git",
+      "github",
+      "code-review",
+      "local"
+    ],
+    "official": false,
+    "repository": "https://github.com/fireaideveloper/GitHub-AI-MCP",
+    "license": "MIT",
+    "transport": [
+      "stdio"
+    ]
+  },
+  {
     "name": "MCP Server Templates",
     "url": "https://github.com/Data-Everything/mcp-server-templates",
     "description": "Unified MCP platform connecting many apps behind one interface.",
