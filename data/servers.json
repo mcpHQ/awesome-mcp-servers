@@ -103,6 +103,34 @@
     "repository": "https://github.com/Nadeus/toolradar-mcp"
   },
   {
+    "name": "HookSlides",
+    "url": "https://hookslides.app/docs",
+    "repository": "https://github.com/tomoyaf/hookslides-mcp",
+    "description": "Official hosted server for making TikTok and Instagram slideshows: pick a hook shape, render slides inside the safe zones, post or schedule them, and read each post's views and saves.",
+    "category": "communication-and-productivity",
+    "language": "Other",
+    "provider": "Fluxenic Inc.",
+    "tags": [
+      "social-media",
+      "tiktok",
+      "instagram",
+      "remote",
+      "oauth"
+    ],
+    "official": true,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth",
+      "api-key"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://hookslides.app/mcp"
+    }
+  },
+  {
     "name": "1Password MCP Server",
     "url": "https://github.com/CakeRepository/1Password-MCP",
     "description": "Community-maintained integration for accessing 1Password vault items in agent workflows.",
