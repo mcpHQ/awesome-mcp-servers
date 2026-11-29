@@ -468,6 +468,35 @@
     "repository": "https://github.com/web3wes/agentcomms"
   },
   {
+    "name": "AuditDeck",
+    "url": "https://github.com/danielneuron/auditdeck",
+    "description": "Local-first 5-pillar Git repository auditor and Client Handover PDF report generator scanning masked secrets, lockfiles, CI/tests, and Git bus-factor.",
+    "category": "security-and-identity",
+    "language": "TypeScript",
+    "provider": "DanielNeuron",
+    "tags": [
+      "codebase-audit",
+      "secret-scanning",
+      "security",
+      "local-first",
+      "pdf"
+    ],
+    "official": true,
+    "repository": "https://github.com/danielneuron/auditdeck",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "docker",
+      "package": "ghcr.io/danielneuron/auditdeck:1.1.0"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "AgentRender",
     "url": "https://github.com/corbinvachal48/agentrender-mcp",
     "description": "Turns a URL into a screenshot, PDF, or structured extract (title, text, links) via a hosted render API. Local `uvx agentrender-mcp` or remote endpoint; free API key, no card.",
@@ -743,6 +772,35 @@
     ],
     "official": false,
     "repository": "https://github.com/domdomegg/airtable-mcp-server"
+  },
+  {
+    "name": "PromptBill",
+    "url": "https://github.com/danielneuron/promptbill",
+    "description": "Local-first AI coding cost attribution and client PDF/Xero/QuickBooks invoice generator for Claude Code, Codex CLI, Gemini CLI, Cline, and Roo Code logs.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "TypeScript",
+    "provider": "DanielNeuron",
+    "tags": [
+      "claude-code",
+      "cost-tracking",
+      "invoicing",
+      "local-first",
+      "pdf"
+    ],
+    "official": true,
+    "repository": "https://github.com/danielneuron/promptbill",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "docker",
+      "package": "ghcr.io/danielneuron/promptbill:1.5.0"
+    },
+    "auth": [
+      "none"
+    ]
   },
   {
     "name": "AltoRank",
