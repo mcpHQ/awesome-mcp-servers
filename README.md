@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1062-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1069-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -46,13 +46,13 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Developer Tools and Code Intelligence](#developer-tools-and-code-intelligence) (108)
 - [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (99)
 - [Filesystems and Documents](#filesystems-and-documents) (44)
-- [Cloud and Infrastructure](#cloud-and-infrastructure) (42)
-- [Communication and Productivity](#communication-and-productivity) (138)
+- [Cloud and Infrastructure](#cloud-and-infrastructure) (43)
+- [Communication and Productivity](#communication-and-productivity) (140)
 - [AI, Agents, and Memory](#ai-agents-and-memory) (115)
-- [Data, Analytics, and BI](#data-analytics-and-bi) (137)
+- [Data, Analytics, and BI](#data-analytics-and-bi) (138)
 - [Legal and Court Data](#legal-and-court-data) (12)
-- [Security and Identity](#security-and-identity) (50)
-- [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (230)
+- [Security and Identity](#security-and-identity) (52)
+- [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (231)
 - [Utilities and Examples](#utilities-and-examples) (55)
 - [Logistics and Shipping](#logistics-and-shipping) (2)
 
@@ -659,6 +659,8 @@ Read and write files, convert documents, and connect to knowledge bases.
 
 Manage cloud resources, deploy services, and operate infrastructure.
 
+- **[12happy](https://www.12hpy.com/mcp?utm_source=mcphq&utm_medium=list&utm_campaign=listings-2026-11)** `Official` `TypeScript` — Manage 12happy uptime monitoring from an AI assistant: create monitors, read incidents, uptime and response times, and open maintenance windows. ([source](https://github.com/12happyhq/12happy-mcp))  
+  `uptime` `monitoring` `status` `incidents`
 - **[402cron](https://402cron.com)** `Official` `TypeScript` — Remote MCP server (streamable HTTP) for a paid cron service for agents: pricing and docs need no key, and thirteen more tools manage scheduled webhook tasks with the API token bought over x402.  
   `cron` `scheduling` `webhooks` `remote`
 - **[agvps](https://agvps.shveik.dev)** `Official` `Go` — Servers for agents, rented by the month: a Linux server with root access and a public IPv4, paid per call with x402 stablecoins, renewed by paying again; no API key.  
@@ -984,6 +986,10 @@ Integrate chat, email, calendars, and team collaboration tools.
   `telegram` `chat` `archives` `self-hosted`
 - **[Telofy](https://telofy.de)** `Official` `TypeScript` — Remote MCP server for Telofy, the AI phone receptionist for small businesses in Germany: lets agents read calls, captured leads and tickets, and booked appointments. ([source](https://github.com/RuJerome/telofy-mcp))  
   `phone` `voice-ai` `appointments` `calls` `remote`
+- **[Temp Mail Agency MCP](https://temp-mail.agency/mcp-server.html)** `Official` `PHP` — Free MCP server and REST API for temporary email: create disposable inboxes, read messages, and extract verification codes.  
+  `email` `temporary-email` `otp` `verification`
+- **[Tempboxy MCP](https://tempboxy.com/mcp-server)** `Official` `Other` — Free MCP server and API for temporary email with automatic OTP and magic-link extraction for agents and developers.  
+  `email` `temporary-email` `otp` `mcp`
 - **[TextKit](https://jointextkit.com/docs/mcp)** `Official` `TypeScript` — Hosted MCP server to send and receive SMS, verify phone numbers, buy US and Canada numbers, and manage contacts, segments, broadcasts and automations.  
   `sms` `phone-verification` `messaging` `remote`
 - **[There There](https://there-there.app/docs/integrations/mcp-server)** `Official` `PHP` — Read, search and triage There There helpdesk tickets, save private reply drafts, send replies and manage knowledge base articles, limited to the abilities granted over OAuth.  
@@ -1151,7 +1157,7 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `memory` `long-term-memory` `sqlite` `local`
 - **[Local AI Picks](https://localaipicks.com/docs/mcp)** `Official` `TypeScript` — Find open-weight AI models that fit your hardware, with weight file sizes, memory needs and sources, through a read-only remote MCP server. ([source](https://github.com/localaipicks/localaipicks-mcp))  
   `open-weight-models` `local-llm` `hardware` `read-only` `remote`
-- **[Magic Hour MCP Server](https://docs.magichour.ai/integration/mcp-agent)** `Official` `Python` — Create and edit images and videos, generate music and speech, and retrieve completed media through MCP. ([source](https://github.com/magichourhq/magic-hour-mcp))  
+- **[Magic Hour MCP Server](https://magichour.ai/mcp)** `Official` `Python` — Create and edit images and videos, generate music and speech, and retrieve completed media through MCP. ([source](https://github.com/magichourhq/magic-hour-mcp))  
   `ai-video` `image-generation` `audio-generation` `media-editing` `remote`
 - **[Makernice](https://makernice.com/mcp/)** `Official` `Other` — Hosted remote MCP server (Streamable HTTP, OAuth 2.1) for generating AI videos and images with 17 models; every job is priced in USD before it runs. ([source](https://github.com/makernice/makernice-plugin))  
   `image-generation` `video-generation` `remote` `oauth`
@@ -1338,6 +1344,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `analytics` `seo` `search-console` `bing` `remote`
 - **[CrakSEO SEO MCP](https://docs.crakseo.com/seo-mcp/connect)** `Official` `Other` — Hosted SEO MCP server for keyword research, SERP data, backlinks, rank tracking, site audits and local SEO, with pay-as-you-go API credits and a free balance check. ([source](https://github.com/CrakSEO/crakseo-mcp-plugins))  
   `seo` `keyword-research` `backlinks` `rank-tracking` `remote`
+- **[Cygnix SEO MCP](https://mcp.cygnixlabs.com)** `Official` `TypeScript` — Hosted SEO and AI-search (AEO) audits with guided top-5 fixes and a before/after re-audit, plus llms.txt, keyword and Search Console tools; free tier and paid plans. ([source](https://github.com/cygnixlabs-cmd/cygnix-seo-mcp))  
+  `seo` `aeo` `llms-txt` `audit` `remote`
 - **[Datadog MCP Server](https://github.com/datadog-labs/mcp-server)** `Official` `Python` — Query metrics, logs, and monitors from Datadog via the official Datadog Labs MCP server.  
   `datadog` `metrics` `logs`
 - **[dbt MCP Server](https://github.com/dbt-labs/dbt-mcp)** `Official` `Python` — Run dbt models, tests, and documentation workflows via MCP.  
@@ -1652,8 +1660,12 @@ Secrets, vulnerability scanning, authentication, and security operations.
   `penetration-testing` `security-headers` `security-audit` `remote`
 - **[PentestCompare MCP](https://pentestcompare.com/developers/)** `Official` `JavaScript` — Search and read PentestCompare, filter penetration testing providers, and read provider profiles. ([source](https://github.com/Excession-Labs/mcp-servers))  
   `penetration-testing` `security-providers` `directory` `remote`
+- **[priorart](https://github.com/KhomDev/priorart)** `Rust` — Local stdio MCP and CLI that searches audit reports and public write-ups for prior art and duplicate findings. Offline; no network required.  
+  `security` `audit` `smart-contracts` `stdio`
 - **[qURL](https://github.com/layervai/qurl-mcp)** `Official` `TypeScript` — Mint, resolve, audit, and rotate scope-limited expiring access links (qURLs) for AI agents.  
   `access-links` `expiring-links` `localhost-sharing` `security`
+- **[realism-gate](https://github.com/KhomDev/realism-gate)** `Rust` — Local stdio MCP and CLI that statically checks Foundry, Solana, and Move (Sui/Aptos) exploit PoC tests and binds claims to evidence. Offline; never runs the PoC.  
+  `security` `static-analysis` `smart-contracts` `foundry` `solana`
 - **[Scalekit MCP Server](https://github.com/scalekit-inc/scalekit-mcp-server)** `Official` `TypeScript` — Manage Scalekit organizations, users, SSO connections, and MCP OAuth from an official hosted server.  
   `auth` `identity` `oauth` `mcp`
 - **[ScanMalware](https://mcp.scanmalware.com/)** `Official` `Python` — Submits URLs for analysis in isolated environments and searches the public scan archive by domain, IP, ASN, JARM or favicon hash, with AI classification of suspicious pages by scam type. ([source](https://github.com/scanmalware/mcp-server))  
@@ -1843,6 +1855,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `sec` `edgar` `xbrl` `finance`
 - **[Feminiq Rides](https://www.feminiqrides.nl/llms.txt)** `Official` `JavaScript` — Remote server for an Amsterdam chauffeur service with a female driver option: list routes, tours and cars, get a price quote and send a ride request.  
   `travel` `taxi` `booking` `remote`
+- **[FeraTerra Arena Exchange MCP](https://github.com/FeraTerra/feraterra-sdk)** `Official` `Python` — Headless 24-tool MCP server for Arena Exchange (feraterra.app) with non-custodial spot and perpetual futures trading, stateless order margin previews, flash arbitrage, and L2 custody verification.  
+  `crypto` `trading` `perpetuals` `defi` `ai-agents`
 - **[Fin Codes API](https://fincodesapi.com/mcp-server)** `Official` `PHP` — Validate IBANs and bank codes, verify payee names, and screen names against sanctions lists through an authenticated hosted MCP server.  
   `banking` `iban` `payee-verification` `sanctions` `remote`
 - **[Fincept MCP](https://github.com/Fincept-Corporation/fincept-mcp-docs)** `Official` `Other` — Hosted MCP server for Fincept Terminal: quotes, candles, option chains, fundamentals, economic data, SEC filings, news, backtests, paper trading and 15 quant engines, with OAuth sign-in.  

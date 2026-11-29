@@ -537,6 +537,35 @@
     "official": true
   },
   {
+    "name": "Cygnix SEO MCP",
+    "url": "https://mcp.cygnixlabs.com",
+    "description": "Hosted SEO and AI-search (AEO) audits with guided top-5 fixes and a before/after re-audit, plus llms.txt, keyword and Search Console tools; free tier and paid plans.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "Cygnix Labs",
+    "tags": [
+      "seo",
+      "aeo",
+      "llms-txt",
+      "audit",
+      "remote"
+    ],
+    "official": true,
+    "endpoints": {
+      "streamableHttp": "https://mcp.cygnixlabs.com/mcp"
+    },
+    "repository": "https://github.com/cygnixlabs-cmd/cygnix-seo-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "ipvolt Proxy Toolkit",
     "url": "https://github.com/ipvolt/proxy-toolkit-mcp",
     "description": "Search reviewed proxy guides, generate tested proxy configuration templates for curl, Requests, HTTPX and Playwright, and diagnose proxy errors such as a 407 on CONNECT or a TLS failure.",
@@ -4673,6 +4702,34 @@
     ]
   },
   {
+    "name": "priorart",
+    "url": "https://github.com/KhomDev/priorart",
+    "description": "Local stdio MCP and CLI that searches audit reports and public write-ups for prior art and duplicate findings. Offline; no network required.",
+    "category": "security-and-identity",
+    "language": "Rust",
+    "provider": "KhomDev",
+    "tags": [
+      "security",
+      "audit",
+      "smart-contracts",
+      "stdio"
+    ],
+    "official": false,
+    "repository": "https://github.com/KhomDev/priorart",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "cargo",
+      "package": "priorart"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "SlickTrip",
     "url": "https://github.com/sliktrip/slicktrip-mcp",
     "description": "Live flight, hotel and seat prices, cheapest-day calendars, and price-drop and seat alerts by email or text; hosted, with OAuth sign-in.",
@@ -4948,7 +5005,7 @@
   },
   {
     "name": "Magic Hour MCP Server",
-    "url": "https://docs.magichour.ai/integration/mcp-agent",
+    "url": "https://magichour.ai/mcp",
     "description": "Create and edit images and videos, generate music and speech, and retrieve completed media through MCP.",
     "category": "ai-agents-and-memory",
     "language": "Python",
@@ -7302,6 +7359,28 @@
       "streamableHttp": "https://agenticwebscore.com/mcp"
     },
     "repository": "https://github.com/marifeting/agenticwebscore-mcp",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
+    "name": "Tempboxy MCP",
+    "url": "https://tempboxy.com/mcp-server",
+    "description": "Free MCP server and API for temporary email with automatic OTP and magic-link extraction for agents and developers.",
+    "category": "communication-and-productivity",
+    "language": "Other",
+    "provider": "Tempboxy",
+    "tags": [
+      "email",
+      "temporary-email",
+      "otp",
+      "mcp"
+    ],
+    "official": true,
+    "pricing": "free",
     "transport": [
       "streamable-http"
     ],
@@ -14447,6 +14526,28 @@
     ]
   },
   {
+    "name": "Temp Mail Agency MCP",
+    "url": "https://temp-mail.agency/mcp-server.html",
+    "description": "Free MCP server and REST API for temporary email: create disposable inboxes, read messages, and extract verification codes.",
+    "category": "communication-and-productivity",
+    "language": "PHP",
+    "provider": "Temp Mail Agency",
+    "tags": [
+      "email",
+      "temporary-email",
+      "otp",
+      "verification"
+    ],
+    "official": true,
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
     "name": "Shipvela",
     "url": "https://shipvela.com/integrations/codex",
     "description": "Create website projects, deploy supported GitHub repositories, and inspect deployment status, build logs, and usage via a remote OAuth MCP server.",
@@ -14826,6 +14927,39 @@
     },
     "transport": [
       "streamable-http"
+    ]
+  },
+  {
+    "name": "FeraTerra Arena Exchange MCP",
+    "url": "https://github.com/FeraTerra/feraterra-sdk",
+    "description": "Headless 24-tool MCP server for Arena Exchange (feraterra.app) with non-custodial spot and perpetual futures trading, stateless order margin previews, flash arbitrage, and L2 custody verification.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Python",
+    "provider": "FeraTerra",
+    "tags": [
+      "crypto",
+      "trading",
+      "perpetuals",
+      "defi",
+      "ai-agents"
+    ],
+    "official": true,
+    "endpoints": {
+      "streamableHttp": "https://mcp.feraterra.app/mcp"
+    },
+    "repository": "https://github.com/FeraTerra/feraterra-sdk",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "feraterra-mcp"
+    },
+    "auth": [
+      "none"
     ]
   },
   {
@@ -18195,6 +18329,35 @@
     "auth": [
       "oauth",
       "api-key"
+    ]
+  },
+  {
+    "name": "realism-gate",
+    "url": "https://github.com/KhomDev/realism-gate",
+    "description": "Local stdio MCP and CLI that statically checks Foundry, Solana, and Move (Sui/Aptos) exploit PoC tests and binds claims to evidence. Offline; never runs the PoC.",
+    "category": "security-and-identity",
+    "language": "Rust",
+    "provider": "KhomDev",
+    "tags": [
+      "security",
+      "static-analysis",
+      "smart-contracts",
+      "foundry",
+      "solana"
+    ],
+    "official": false,
+    "repository": "https://github.com/KhomDev/realism-gate",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "cargo",
+      "package": "realism-gate"
+    },
+    "auth": [
+      "none"
     ]
   },
   {
@@ -21623,6 +21786,34 @@
     "endpoints": {
       "streamableHttp": "https://cheaterbusting.com/mcp"
     }
+  },
+  {
+    "name": "12happy",
+    "url": "https://www.12hpy.com/mcp?utm_source=mcphq&utm_medium=list&utm_campaign=listings-2026-11",
+    "description": "Manage 12happy uptime monitoring from an AI assistant: create monitors, read incidents, uptime and response times, and open maintenance windows.",
+    "category": "cloud-and-infrastructure",
+    "language": "TypeScript",
+    "provider": "12happy",
+    "tags": [
+      "uptime",
+      "monitoring",
+      "status",
+      "incidents"
+    ],
+    "official": true,
+    "repository": "https://github.com/12happyhq/12happy-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "12happy-mcp"
+    },
+    "auth": [
+      "api-key"
+    ]
   },
   {
     "name": "BeYourCover",
