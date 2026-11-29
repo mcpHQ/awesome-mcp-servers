@@ -10764,6 +10764,31 @@
     ]
   },
   {
+    "name": "Computer Use Linux",
+    "url": "https://github.com/m3lonxd/computer-use-linux",
+    "description": "Cross-platform desktop and live terminal control for AI agents with AT-SPI/UIA/AX identity-proof refs, 0.1s PipeWire screenshots, --after diffs, and parallel per-agent cursors.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Python",
+    "provider": "Community",
+    "tags": [
+      "desktop-automation",
+      "computer-use",
+      "wayland",
+      "terminal",
+      "linux"
+    ],
+    "official": false,
+    "repository": "https://github.com/m3lonxd/computer-use-linux",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "CorpusIQ",
     "url": "https://docs.corpusiq.io?utm_source=mcphq&utm_medium=listing",
     "description": "Remote MCP server for live business data: read-only retrieval across 40+ connected systems including Stripe, Shopify, QuickBooks, HubSpot and GA4, with source-cited answers and OAuth 2.1 dynamic client registration.",
