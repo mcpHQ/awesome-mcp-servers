@@ -11848,6 +11848,36 @@
     ]
   },
   {
+    "name": "Konverter Pro",
+    "url": "https://konverter-pro.de/llms.txt",
+    "description": "Converts German bank statements (PDF, CSV, MT940, camt.053) and PayPal, Stripe, SumUp or Shopify reports into verified DATEV, Lexware or MT940 booking files. Free preview; pay per job or use a plan via API key.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Python",
+    "provider": "Konverter Pro",
+    "tags": [
+      "datev",
+      "accounting",
+      "bank-statements",
+      "germany",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/lamcearber-spec/konverter-pro-mcp",
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://konverter-pro.de/api/v1/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ],
+    "verified": "2026-11-29"
+  },
+  {
     "name": "Inkspira",
     "url": "https://inkspira.de/tattoo-generator/",
     "description": "Plan a tattoo with style and placement options, prefilled generator links, actual-size 3 cm and 5 cm print samples, and a photo placement preview.",
