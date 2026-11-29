@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1063 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1069 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -311,6 +311,7 @@ Links under each category point at the upstream project, docs, or registry page.
 
 ## Cloud and Infrastructure
 
+- [12happy](https://www.12hpy.com/mcp?utm_source=mcphq&utm_medium=list&utm_campaign=listings-2026-11): Manage 12happy uptime monitoring from an AI assistant: create monitors, read incidents, uptime and response times, and open maintenance windows. (TypeScript, official)
 - [402cron](https://402cron.com): Remote MCP server (streamable HTTP) for a paid cron service for agents: pricing and docs need no key, and thirteen more tools manage scheduled webhook tasks with the API token bought over x402. (TypeScript, official)
 - [agvps](https://agvps.shveik.dev): Servers for agents, rented by the month: a Linux server with root access and a public IPv4, paid per call with x402 stablecoins, renewed by paying again; no API key. (Go, official)
 - [API Status Check MCP](https://apistatuscheck.com/mcp): Query current and historical uptime for 285 third-party developer APIs (OpenAI, Stripe, GitHub, AWS and more) to tell an upstream outage from a local bug. (TypeScript, official)
@@ -473,6 +474,8 @@ Links under each category point at the upstream project, docs, or registry page.
 - [Taskhold](https://taskhold.com): Hosted MCP server for a task list shared by a person and their coding agents: next task, steps, live progress, blocked questions and full change history. (TypeScript, official)
 - [Telegram Archive MCP Server](https://github.com/GeiserX/telegram-archive-mcp): Search messages, browse chats and read archived Telegram history from a self-hosted Telegram-Archive instance. (Go, official)
 - [Telofy](https://telofy.de): Remote MCP server for Telofy, the AI phone receptionist for small businesses in Germany: lets agents read calls, captured leads and tickets, and booked appointments. (TypeScript, official)
+- [Temp Mail Agency MCP](https://temp-mail.agency/mcp-server.html): Free MCP server and REST API for temporary email: create disposable inboxes, read messages, and extract verification codes. (PHP, official)
+- [Tempboxy MCP](https://tempboxy.com/mcp-server): Free MCP server and API for temporary email with automatic OTP and magic-link extraction for agents and developers. (Other, official)
 - [TextKit](https://jointextkit.com/docs/mcp): Hosted MCP server to send and receive SMS, verify phone numbers, buy US and Canada numbers, and manage contacts, segments, broadcasts and automations. (TypeScript, official)
 - [There There](https://there-there.app/docs/integrations/mcp-server): Read, search and triage There There helpdesk tickets, save private reply drafts, send replies and manage knowledge base articles, limited to the abilities granted over OAuth. (PHP, official)
 - [ThriveDesk MCP](https://www.thrivedesk.com/mcp/): Search, reply, tag, assign and report on ThriveDesk help desk conversations from your AI assistant. (TypeScript, official)
@@ -556,7 +559,7 @@ Links under each category point at the upstream project, docs, or registry page.
 - [LLM Gateway](https://docs.llmgateway.io/developers/mcp): Hosted MCP server for LLM Gateway that sends chat requests to any supported model, generates images, lists models with pricing, and reports usage and costs. (TypeScript, official)
 - [LLMSlim](https://github.com/Thanatos9404/llmslim): Local stdio MCP server that stores agent messages word for word in SQLite or Postgres and recalls the ones that answer a question within a token budget, with no LLM call. (Python)
 - [Local AI Picks](https://localaipicks.com/docs/mcp): Find open-weight AI models that fit your hardware, with weight file sizes, memory needs and sources, through a read-only remote MCP server. (TypeScript, official)
-- [Magic Hour MCP Server](https://docs.magichour.ai/integration/mcp-agent): Create and edit images and videos, generate music and speech, and retrieve completed media through MCP. (Python, official)
+- [Magic Hour MCP Server](https://magichour.ai/mcp): Create and edit images and videos, generate music and speech, and retrieve completed media through MCP. (Python, official)
 - [Makernice](https://makernice.com/mcp/): Hosted remote MCP server (Streamable HTTP, OAuth 2.1) for generating AI videos and images with 17 models; every job is priced in USD before it runs. (Other, official)
 - [MELRA](https://github.com/XAGI-Lab/melra): Local MCP runtime for agent tool calls that rechecks policy and scoped approvals, verifies declared outcomes, records redacted receipts, and parks interrupted writes for reconciliation. (TypeScript, official)
 - [mem0 MCP Server](https://docs.mem0.ai/platform/mem0-mcp): Hosted persistent memory layer for personalized agent interactions. (Other, official)
@@ -806,7 +809,9 @@ Links under each category point at the upstream project, docs, or registry page.
 - [OpenBait Lookalike Domains](https://openbait.com/tools/typosquat-check): Hosted MCP server that lists lookalike domains of a brand's website and shows which resolve in DNS and what their front page shows. (Go, official)
 - [Penetration Test Services MCP](https://penetrationtestservices.com/developers/): Check HTTP security headers, search penetration testing guides, and request a penetration test. (JavaScript, official)
 - [PentestCompare MCP](https://pentestcompare.com/developers/): Search and read PentestCompare, filter penetration testing providers, and read provider profiles. (JavaScript, official)
+- [priorart](https://github.com/KhomDev/priorart): Local stdio MCP and CLI that searches audit reports and public write-ups for prior art and duplicate findings. Offline; no network required. (Rust)
 - [qURL](https://github.com/layervai/qurl-mcp): Mint, resolve, audit, and rotate scope-limited expiring access links (qURLs) for AI agents. (TypeScript, official)
+- [realism-gate](https://github.com/KhomDev/realism-gate): Local stdio MCP and CLI that statically checks Foundry, Solana, and Move (Sui/Aptos) exploit PoC tests and binds claims to evidence. Offline; never runs the PoC. (Rust)
 - [Scalekit MCP Server](https://github.com/scalekit-inc/scalekit-mcp-server): Manage Scalekit organizations, users, SSO connections, and MCP OAuth from an official hosted server. (TypeScript, official)
 - [ScanMalware](https://mcp.scanmalware.com/): Submits URLs for analysis in isolated environments and searches the public scan archive by domain, IP, ASN, JARM or favicon hash, with AI classification of suspicious pages by scam type. (Python, official)
 - [Snyk MCP Server](https://github.com/snyk/studio-mcp): Scan dependencies and code for vulnerabilities with Snyk. (TypeScript, official)
@@ -901,6 +906,7 @@ Links under each category point at the upstream project, docs, or registry page.
 - [Fair Value Calculator](https://www.fairvalue-calculator.com/integrations): Remote MCP that gives Claude or ChatGPT fair value estimates from 26 valuation models, quality scores and screeners for 40,000+ listed stocks, plus the user's own watchlist and alerts. (PHP, official)
 - [Fairquery EDGAR](https://github.com/fairquery/edgar-company-facts-filings): SEC EDGAR filings and XBRL financial facts by ticker, CIK or company name, with five free tools that query sec.gov directly and an optional paid bulk export. (TypeScript, official)
 - [Feminiq Rides](https://www.feminiqrides.nl/llms.txt): Remote server for an Amsterdam chauffeur service with a female driver option: list routes, tours and cars, get a price quote and send a ride request. (JavaScript, official)
+- [FeraTerra Arena Exchange MCP](https://github.com/FeraTerra/feraterra-sdk): Headless 24-tool MCP server for Arena Exchange (feraterra.app) with non-custodial spot and perpetual futures trading, stateless order margin previews, flash arbitrage, and L2 custody verification. (Python, official)
 - [Fin Codes API](https://fincodesapi.com/mcp-server): Validate IBANs and bank codes, verify payee names, and screen names against sanctions lists through an authenticated hosted MCP server. (PHP, official)
 - [Fincept MCP](https://github.com/Fincept-Corporation/fincept-mcp-docs): Hosted MCP server for Fincept Terminal: quotes, candles, option chains, fundamentals, economic data, SEC filings, news, backtests, paper trading and 15 quant engines, with OAuth sign-in. (Other, official)
 - [Finder Jobs](https://mcp.finder.work): Job vacancies and salary stats for Russia, Kazakhstan, Belarus, Kyrgyzstan, Germany, France, Belgium, Switzerland, Sweden and Indonesia. Free, read-only, no auth. (Python, official)
