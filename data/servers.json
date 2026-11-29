@@ -468,6 +468,35 @@
     "repository": "https://github.com/web3wes/agentcomms"
   },
   {
+    "name": "AuditDeck",
+    "url": "https://github.com/danielneuron/auditdeck",
+    "description": "Local-first 5-pillar Git repository auditor and Client Handover PDF report generator scanning masked secrets, lockfiles, CI/tests, and Git bus-factor.",
+    "category": "security-and-identity",
+    "language": "TypeScript",
+    "provider": "DanielNeuron",
+    "tags": [
+      "codebase-audit",
+      "secret-scanning",
+      "security",
+      "local-first",
+      "pdf"
+    ],
+    "official": true,
+    "repository": "https://github.com/danielneuron/auditdeck",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "docker",
+      "package": "ghcr.io/danielneuron/auditdeck:1.1.0"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "AgentRender",
     "url": "https://github.com/corbinvachal48/agentrender-mcp",
     "description": "Turns a URL into a screenshot, PDF, or structured extract (title, text, links) via a hosted render API. Local `uvx agentrender-mcp` or remote endpoint; free API key, no card.",
@@ -535,6 +564,35 @@
       "nextjs"
     ],
     "official": true
+  },
+  {
+    "name": "Cygnix SEO MCP",
+    "url": "https://mcp.cygnixlabs.com",
+    "description": "Hosted SEO and AI-search (AEO) audits with guided top-5 fixes and a before/after re-audit, plus llms.txt, keyword and Search Console tools; free tier and paid plans.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "Cygnix Labs",
+    "tags": [
+      "seo",
+      "aeo",
+      "llms-txt",
+      "audit",
+      "remote"
+    ],
+    "official": true,
+    "endpoints": {
+      "streamableHttp": "https://mcp.cygnixlabs.com/mcp"
+    },
+    "repository": "https://github.com/cygnixlabs-cmd/cygnix-seo-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
   },
   {
     "name": "ipvolt Proxy Toolkit",
@@ -714,6 +772,35 @@
     ],
     "official": false,
     "repository": "https://github.com/domdomegg/airtable-mcp-server"
+  },
+  {
+    "name": "PromptBill",
+    "url": "https://github.com/danielneuron/promptbill",
+    "description": "Local-first AI coding cost attribution and client PDF/Xero/QuickBooks invoice generator for Claude Code, Codex CLI, Gemini CLI, Cline, and Roo Code logs.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "TypeScript",
+    "provider": "DanielNeuron",
+    "tags": [
+      "claude-code",
+      "cost-tracking",
+      "invoicing",
+      "local-first",
+      "pdf"
+    ],
+    "official": true,
+    "repository": "https://github.com/danielneuron/promptbill",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "docker",
+      "package": "ghcr.io/danielneuron/promptbill:1.5.0"
+    },
+    "auth": [
+      "none"
+    ]
   },
   {
     "name": "AltoRank",
@@ -4673,6 +4760,34 @@
     ]
   },
   {
+    "name": "priorart",
+    "url": "https://github.com/KhomDev/priorart",
+    "description": "Local stdio MCP and CLI that searches audit reports and public write-ups for prior art and duplicate findings. Offline; no network required.",
+    "category": "security-and-identity",
+    "language": "Rust",
+    "provider": "KhomDev",
+    "tags": [
+      "security",
+      "audit",
+      "smart-contracts",
+      "stdio"
+    ],
+    "official": false,
+    "repository": "https://github.com/KhomDev/priorart",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "cargo",
+      "package": "priorart"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "SlickTrip",
     "url": "https://github.com/sliktrip/slicktrip-mcp",
     "description": "Live flight, hotel and seat prices, cheapest-day calendars, and price-drop and seat alerts by email or text; hosted, with OAuth sign-in.",
@@ -4948,7 +5063,7 @@
   },
   {
     "name": "Magic Hour MCP Server",
-    "url": "https://docs.magichour.ai/integration/mcp-agent",
+    "url": "https://magichour.ai/mcp",
     "description": "Create and edit images and videos, generate music and speech, and retrieve completed media through MCP.",
     "category": "ai-agents-and-memory",
     "language": "Python",
@@ -7310,6 +7425,28 @@
     ]
   },
   {
+    "name": "Tempboxy MCP",
+    "url": "https://tempboxy.com/mcp-server",
+    "description": "Free MCP server and API for temporary email with automatic OTP and magic-link extraction for agents and developers.",
+    "category": "communication-and-productivity",
+    "language": "Other",
+    "provider": "Tempboxy",
+    "tags": [
+      "email",
+      "temporary-email",
+      "otp",
+      "mcp"
+    ],
+    "official": true,
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
     "name": "Melso",
     "url": "https://docs.melso.ai/mcp/overview",
     "description": "OAuth-protected remote MCP for Spanish fiscal records, invoices, expenses and tax calendars in Melso.",
@@ -8859,64 +8996,6 @@
     "endpoints": {
       "streamableHttp": "https://mcp.openany.si"
     }
-  },
-  {
-    "name": "AuditDeck",
-    "url": "https://github.com/danielneuron/auditdeck",
-    "description": "Local-first 5-pillar Git repository auditor and Client Handover PDF report generator scanning masked secrets, lockfiles, CI/tests, and Git bus-factor.",
-    "category": "security-and-identity",
-    "language": "TypeScript",
-    "provider": "DanielNeuron",
-    "tags": [
-      "codebase-audit",
-      "secret-scanning",
-      "security",
-      "local-first",
-      "pdf"
-    ],
-    "official": true,
-    "repository": "https://github.com/danielneuron/auditdeck",
-    "license": "MIT",
-    "pricing": "freemium",
-    "transport": [
-      "stdio"
-    ],
-    "install": {
-      "command": "docker",
-      "package": "ghcr.io/danielneuron/auditdeck:1.1.0"
-    },
-    "auth": [
-      "none"
-    ]
-  },
-  {
-    "name": "PromptBill",
-    "url": "https://github.com/danielneuron/promptbill",
-    "description": "Local-first AI coding cost attribution and client PDF/Xero/QuickBooks invoice generator for Claude Code, Codex CLI, Gemini CLI, Cline, and Roo Code logs.",
-    "category": "developer-tools-and-code-intelligence",
-    "language": "TypeScript",
-    "provider": "DanielNeuron",
-    "tags": [
-      "claude-code",
-      "cost-tracking",
-      "invoicing",
-      "local-first",
-      "pdf"
-    ],
-    "official": true,
-    "repository": "https://github.com/danielneuron/promptbill",
-    "license": "MIT",
-    "pricing": "freemium",
-    "transport": [
-      "stdio"
-    ],
-    "install": {
-      "command": "docker",
-      "package": "ghcr.io/danielneuron/promptbill:1.5.0"
-    },
-    "auth": [
-      "none"
-    ]
   },
   {
     "name": "FlightQueue",
@@ -14505,6 +14584,28 @@
     ]
   },
   {
+    "name": "Temp Mail Agency MCP",
+    "url": "https://temp-mail.agency/mcp-server.html",
+    "description": "Free MCP server and REST API for temporary email: create disposable inboxes, read messages, and extract verification codes.",
+    "category": "communication-and-productivity",
+    "language": "PHP",
+    "provider": "Temp Mail Agency",
+    "tags": [
+      "email",
+      "temporary-email",
+      "otp",
+      "verification"
+    ],
+    "official": true,
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
     "name": "Shipvela",
     "url": "https://shipvela.com/integrations/codex",
     "description": "Create website projects, deploy supported GitHub repositories, and inspect deployment status, build logs, and usage via a remote OAuth MCP server.",
@@ -14884,6 +14985,39 @@
     },
     "transport": [
       "streamable-http"
+    ]
+  },
+  {
+    "name": "FeraTerra Arena Exchange MCP",
+    "url": "https://github.com/FeraTerra/feraterra-sdk",
+    "description": "Headless 24-tool MCP server for Arena Exchange (feraterra.app) with non-custodial spot and perpetual futures trading, stateless order margin previews, flash arbitrage, and L2 custody verification.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Python",
+    "provider": "FeraTerra",
+    "tags": [
+      "crypto",
+      "trading",
+      "perpetuals",
+      "defi",
+      "ai-agents"
+    ],
+    "official": true,
+    "endpoints": {
+      "streamableHttp": "https://mcp.feraterra.app/mcp"
+    },
+    "repository": "https://github.com/FeraTerra/feraterra-sdk",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "feraterra-mcp"
+    },
+    "auth": [
+      "none"
     ]
   },
   {
@@ -18256,6 +18390,35 @@
     ]
   },
   {
+    "name": "realism-gate",
+    "url": "https://github.com/KhomDev/realism-gate",
+    "description": "Local stdio MCP and CLI that statically checks Foundry, Solana, and Move (Sui/Aptos) exploit PoC tests and binds claims to evidence. Offline; never runs the PoC.",
+    "category": "security-and-identity",
+    "language": "Rust",
+    "provider": "KhomDev",
+    "tags": [
+      "security",
+      "static-analysis",
+      "smart-contracts",
+      "foundry",
+      "solana"
+    ],
+    "official": false,
+    "repository": "https://github.com/KhomDev/realism-gate",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "cargo",
+      "package": "realism-gate"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Skael API",
     "url": "https://api.skael.de/docs/mcp",
     "description": "Hosted MCP for B2B lead lists with a German focus: commercial register (Handelsregister) companies, officers and new registrations, Google Maps businesses, job boards and imprints, with verified work emails.",
@@ -19406,15 +19569,14 @@
   {
     "name": "Lantern Works",
     "url": "https://thelanternworks.com/for-agents/?ref=fg-mcphq",
-    "description": "Read-only GPU rental price comparison across providers, refreshed regularly with each price's age shown, cited rates, job-cost estimates, and a keyless MCP (local uvx or hosted Streamable HTTP).",
+    "description": "GPU rental price comparison across providers with cited rates, each price's age and job-cost estimates. Keyless MCP: the local uvx package is read-only; the hosted endpoint adds optional price watches and alerts.",
     "category": "cloud-and-infrastructure",
     "language": "Python",
     "provider": "Lantern Works",
     "tags": [
       "gpu",
       "cloud",
-      "pricing",
-      "read-only"
+      "pricing"
     ],
     "official": true,
     "repository": "https://github.com/connormatthewdouglas/agent-work-stack-deals",
@@ -21682,6 +21844,34 @@
     "endpoints": {
       "streamableHttp": "https://cheaterbusting.com/mcp"
     }
+  },
+  {
+    "name": "12happy",
+    "url": "https://www.12hpy.com/mcp?utm_source=mcphq&utm_medium=list&utm_campaign=listings-2026-11",
+    "description": "Manage 12happy uptime monitoring from an AI assistant: create monitors, read incidents, uptime and response times, and open maintenance windows.",
+    "category": "cloud-and-infrastructure",
+    "language": "TypeScript",
+    "provider": "12happy",
+    "tags": [
+      "uptime",
+      "monitoring",
+      "status",
+      "incidents"
+    ],
+    "official": true,
+    "repository": "https://github.com/12happyhq/12happy-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "12happy-mcp"
+    },
+    "auth": [
+      "api-key"
+    ]
   },
   {
     "name": "BeYourCover",
