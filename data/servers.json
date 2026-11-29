@@ -8603,6 +8603,33 @@
     ]
   },
   {
+    "name": "Evidence",
+    "url": "https://evidence.so",
+    "description": "Official public and licensed data on companies, health, jobs and the economy, with cost-guarded SQL.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "Evidence",
+    "tags": [
+      "data",
+      "open-data",
+      "public-data",
+      "sql",
+      "statistics"
+    ],
+    "official": true,
+    "repository": "https://github.com/evidencehq/evidence-mcp",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth",
+      "api-key"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.evidence.so/mcp"
+    }
+  },
+  {
     "name": "Hail",
     "url": "https://hail.so/mcp",
     "description": "Give your AI assistant a phone number and an email inbox to handle calls, texts, and email.",
