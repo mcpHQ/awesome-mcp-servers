@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1080-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1081-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -49,7 +49,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (43)
 - [Communication and Productivity](#communication-and-productivity) (144)
 - [AI, Agents, and Memory](#ai-agents-and-memory) (118)
-- [Data, Analytics, and BI](#data-analytics-and-bi) (139)
+- [Data, Analytics, and BI](#data-analytics-and-bi) (140)
 - [Legal and Court Data](#legal-and-court-data) (13)
 - [Security and Identity](#security-and-identity) (53)
 - [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (231)
@@ -1470,6 +1470,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `analytics` `funnels` `product`
 - **[Mysocial](https://github.com/mysocialio/mysocial-intelligence)** `Official` `JavaScript` — Official hosted OAuth MCP for social media intelligence: connected content history, performance signals, and creator memory over Streamable HTTP.  
   `social-media` `content-memory` `analytics` `oauth`
+- **[NameIO](https://getnameio.com/docs/mcp)** `Official` `TypeScript` — Hosted OAuth 2.1 MCP server for AI visibility tracking across ChatGPT, Gemini, Google AI Overviews, and Perplexity, plus GSC/GA4 diagnostics, SERP research, and reviewable page-fix drafts. ([source](https://github.com/ludditenoti-maker/nameio-plugin))  
+  `seo` `ai-visibility` `analytics` `shopify` `oauth`
 - **[NebenkostenPro](https://github.com/julianfaalk/nebenkostenpro-mcp)** `Official` `Go` — Free remote MCP server for German utility costs (Nebenkosten): property tax rates for 10,304 municipalities, costs of 400 cities, housing benefit levels, deadlines and links to check or create a utility bill.  
   `germany` `real-estate` `utility-costs` `property-tax` `remote`
 - **[Netdata MCP Server](https://github.com/netdata/netdata)** `Official` `C` — Real-time infrastructure monitoring and health metrics via MCP.  

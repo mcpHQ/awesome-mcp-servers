@@ -2078,6 +2078,34 @@
     "repository": "https://github.com/Chain-Love/chain.love-mcp"
   },
   {
+    "name": "NameIO",
+    "url": "https://getnameio.com/docs/mcp",
+    "description": "Hosted OAuth 2.1 MCP server for AI visibility tracking across ChatGPT, Gemini, Google AI Overviews, and Perplexity, plus GSC/GA4 diagnostics, SERP research, and reviewable page-fix drafts.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "NameIO",
+    "tags": [
+      "seo",
+      "ai-visibility",
+      "analytics",
+      "shopify",
+      "oauth"
+    ],
+    "official": true,
+    "repository": "https://github.com/ludditenoti-maker/nameio-plugin",
+    "license": "MIT",
+    "pricing": "freemium",
+    "endpoints": {
+      "streamableHttp": "https://app.getnameio.com/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "Chord",
     "url": "https://github.com/getchordlabs/chord",
     "description": "Hosted MCP server with no API key for data: best-route DEX swap quotes and unsigned transactions on 7 EVM chains (Base, Monad, BNB Chain, Arbitrum and more), plus token boards, candles, wallet PnL and smart money. Non-custodial.",
