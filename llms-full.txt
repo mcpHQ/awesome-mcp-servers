@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1080 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1081 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -9324,6 +9324,23 @@ Official hosted OAuth MCP for social media intelligence: connected content histo
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://app.mysocial.io/mcp
+
+### NameIO
+
+Hosted OAuth 2.1 MCP server for AI visibility tracking across ChatGPT, Gemini, Google AI Overviews, and Perplexity, plus GSC/GA4 diagnostics, SERP research, and reviewable page-fix drafts.
+
+- URL: https://getnameio.com/docs/mcp
+- Language: TypeScript
+- Provider: NameIO
+- Official: yes
+- Tags: seo, ai-visibility, analytics, shopify, oauth
+- Category: Data, Analytics, and BI
+- Repository: https://github.com/ludditenoti-maker/nameio-plugin
+- License: MIT
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://app.getnameio.com/mcp
 
 ### NebenkostenPro
 
