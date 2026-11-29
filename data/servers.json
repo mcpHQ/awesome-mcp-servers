@@ -20942,6 +20942,31 @@
     }
   },
   {
+    "name": "Computer Use Linux",
+    "url": "https://github.com/m3lonxd/computer-use-linux",
+    "description": "Cross-platform desktop and live terminal control for AI agents with AT-SPI/UIA/AX identity-proof refs, 0.1s PipeWire screenshots, --after diffs, and parallel per-agent cursors.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Python",
+    "provider": "Community",
+    "tags": [
+      "desktop-automation",
+      "computer-use",
+      "wayland",
+      "terminal",
+      "linux"
+    ],
+    "official": false,
+    "repository": "https://github.com/m3lonxd/computer-use-linux",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Video Background Remover (.ai)",
     "url": "https://videobackgroundremover.ai/video-background-remover-api",
     "description": "Official remote MCP for videobackgroundremover.ai. Remove video backgrounds via Streamable HTTP and OAuth. Paid credits only; the website has a free preview and the first 5 seconds in HD free.",
