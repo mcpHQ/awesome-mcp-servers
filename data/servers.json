@@ -537,6 +537,35 @@
     "official": true
   },
   {
+    "name": "Cygnix SEO MCP",
+    "url": "https://mcp.cygnixlabs.com",
+    "description": "Hosted SEO and AI-search (AEO) audits with guided top-5 fixes and a before/after re-audit, plus llms.txt, keyword and Search Console tools; free tier and paid plans.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "Cygnix Labs",
+    "tags": [
+      "seo",
+      "aeo",
+      "llms-txt",
+      "audit",
+      "remote"
+    ],
+    "official": true,
+    "endpoints": {
+      "streamableHttp": "https://mcp.cygnixlabs.com/mcp"
+    },
+    "repository": "https://github.com/cygnixlabs-cmd/cygnix-seo-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "ipvolt Proxy Toolkit",
     "url": "https://github.com/ipvolt/proxy-toolkit-mcp",
     "description": "Search reviewed proxy guides, generate tested proxy configuration templates for curl, Requests, HTTPX and Playwright, and diagnose proxy errors such as a 407 on CONNECT or a TLS failure.",
