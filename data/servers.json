@@ -11080,6 +11080,38 @@
     ]
   },
   {
+    "name": "Nimbus BCI",
+    "url": "https://www.nimbusbci.com/mcp",
+    "description": "Lets AI agents build, validate, train and analyze BCI/EEG pipelines on public MOABB/BNCI datasets, with plots, BIDS export and a leaderboard.",
+    "category": "data-analytics-and-bi",
+    "language": "Python",
+    "provider": "Nimbus BCI",
+    "tags": [
+      "bci",
+      "eeg",
+      "datasets"
+    ],
+    "official": true,
+    "repository": "https://github.com/nimbusbci/nimbus-mcp",
+    "license": "Apache-2.0",
+    "pricing": "freemium",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": {
+      "command": "uvx",
+      "package": "nimbus-mcp"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://nimbus-mcp.fly.dev/mcp"
+    }
+  },
+  {
     "name": "NeverApply",
     "url": "https://github.com/kasovy/neverapply-mcp",
     "description": "AI job-search agent: search and match jobs, tailor resumes, answer screening questions, and apply with your approval.",
