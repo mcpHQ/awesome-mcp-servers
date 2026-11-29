@@ -16921,6 +16921,33 @@
     ]
   },
   {
+    "name": "Wellness Project",
+    "url": "https://github.com/turnnoblindeye/wellness-project-mcp",
+    "description": "Read and log personal workouts, nutrition, sleep, recovery, goals, and wearable data through a hosted MCP server.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "Wellness Project LLC",
+    "tags": [
+      "health",
+      "fitness",
+      "nutrition",
+      "sleep",
+      "wearables"
+    ],
+    "official": true,
+    "repository": "https://github.com/turnnoblindeye/wellness-project-mcp",
+    "license": "proprietary",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://wellnessproject.ai/api/mcp"
+    }
+  },
+  {
     "name": "YouTube Transcripts MCP",
     "url": "https://github.com/gunnargray-dev/youtube-transcripts-mcp",
     "description": "Fetches YouTube transcripts with video metadata as text, timestamped segments, or SRT, plus filtered YouTube search, chapters, and timestamped extractive summaries, with no YouTube API key.",
