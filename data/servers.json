@@ -18388,6 +18388,31 @@
     ]
   },
   {
+    "name": "eroq",
+    "url": "https://eroq.ai/mcp",
+    "description": "Generate video, images, voice and music and use your characters and library on your eroq account through the hosted eroq MCP server.",
+    "category": "ai-agents-and-memory",
+    "language": "Other",
+    "provider": "eroq.ai",
+    "tags": [
+      "generative-media",
+      "video",
+      "images",
+      "remote",
+      "oauth"
+    ],
+    "official": true,
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://eroq.ai/mcp"
+    }
+  },
+  {
     "name": "doc2md-lite",
     "url": "https://github.com/tidybytetools/doc2md-lite",
     "description": "Turns local text PDFs and saved HTML pages into Markdown and keeps tables as Markdown tables.",
