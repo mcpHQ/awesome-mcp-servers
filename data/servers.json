@@ -14138,6 +14138,34 @@
     ]
   },
   {
+    "name": "Agent Desk",
+    "url": "https://yellowstake.com/tools/agent-desk",
+    "description": "Checks whether a US insurance lead can be called, autodialed or texted now, citing TCPA, Do Not Call and state calling-hours rules.",
+    "category": "legal-and-court-data",
+    "language": "JavaScript",
+    "provider": "Yellow Stake",
+    "tags": [
+      "tcpa",
+      "compliance",
+      "insurance",
+      "telemarketing",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/yellowstake/agent-desk",
+    "endpoints": {
+      "streamableHttp": "https://yellowstake.com/mcp"
+    },
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Scalekit MCP Server",
     "url": "https://github.com/scalekit-inc/scalekit-mcp-server",
     "description": "Manage Scalekit organizations, users, SSO connections, and MCP OAuth from an official hosted server.",
