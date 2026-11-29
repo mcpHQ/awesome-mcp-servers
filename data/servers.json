@@ -14829,6 +14829,39 @@
     ]
   },
   {
+    "name": "FeraTerra Arena Exchange MCP",
+    "url": "https://github.com/FeraTerra/feraterra-sdk",
+    "description": "Headless 24-tool MCP server for Arena Exchange (feraterra.app) with non-custodial spot and perpetual futures trading, stateless order margin previews, flash arbitrage, and L2 custody verification.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Python",
+    "provider": "FeraTerra",
+    "tags": [
+      "crypto",
+      "trading",
+      "perpetuals",
+      "defi",
+      "ai-agents"
+    ],
+    "official": true,
+    "endpoints": {
+      "streamableHttp": "https://mcp.feraterra.app/mcp"
+    },
+    "repository": "https://github.com/FeraTerra/feraterra-sdk",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "feraterra-mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Waspes",
     "url": "https://waspes.com/api",
     "description": "AI website builder, 3D model generator, and Roblox Studio asset pipeline MCP server.",
@@ -24320,39 +24353,6 @@
     "install": {
       "command": "npx",
       "package": "caelo"
-    },
-    "auth": [
-      "none"
-    ]
-  },
-  {
-    "name": "FeraTerra Arena Exchange MCP",
-    "url": "https://github.com/FeraTerra/feraterra-sdk",
-    "description": "Headless 24-tool MCP server for Arena Exchange (feraterra.app) with non-custodial spot and perpetual futures trading, stateless order margin previews, flash arbitrage, and L2 custody verification.",
-    "category": "finance-commerce-and-business-apps",
-    "language": "Python",
-    "provider": "FeraTerra",
-    "tags": [
-      "crypto",
-      "trading",
-      "perpetuals",
-      "defi",
-      "ai-agents"
-    ],
-    "official": true,
-    "endpoints": {
-      "streamableHttp": "https://mcp.feraterra.app/mcp"
-    },
-    "repository": "https://github.com/FeraTerra/feraterra-sdk",
-    "license": "MIT",
-    "pricing": "free",
-    "transport": [
-      "stdio",
-      "streamable-http"
-    ],
-    "install": {
-      "command": "npx",
-      "package": "feraterra-mcp"
     },
     "auth": [
       "none"
