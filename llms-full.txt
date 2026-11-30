@@ -1775,21 +1775,6 @@ Design-craft linter with 72 rules for CSS, Tailwind and React that audits contra
 - Auth: none
 - Install: npx unslop-mcp
 
-### viaSocket
-
-Infrastructure for building apps and AI agents, with integrations, automation and AI capabilities.
-
-- URL: https://viasocket.com/
-- Language: Other
-- Provider: Walkover
-- Official: yes
-- Tags: integrations, automation, oauth, remote
-- Category: Developer Tools and Code Intelligence
-- Repository: https://github.com/walkover-mcp/viasocket
-- Transport: streamable-http
-- Auth: none, oauth
-- Streamable HTTP endpoint: https://connect.viasocket.com/mcp
-
 ### Vibe Monitor
 
 Local architecture checkpoints for AI coding agents; read-only source analysis and practical advice (Node 22+; default-on pseudonymous telemetry, required for Free analysis).
