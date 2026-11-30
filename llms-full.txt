@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1088 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1089 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -3060,6 +3060,23 @@ AI-native search and content extraction for research agents.
 - Official: yes
 - Tags: search, research, agents
 - Category: Browsers, Search, and Web Automation
+
+### The SEO Agent MCP
+
+Technical SEO site audits, keyword planning, article generation, and CMS publishing workflows for AI assistants.
+
+- URL: https://www.theseoagent.ai/connect/mcp
+- Language: TypeScript
+- Provider: The SEO Agent
+- Official: yes
+- Tags: seo, search, audit, content
+- Category: Browsers, Search, and Web Automation
+- Repository: https://github.com/jeremy665/theseoagent-mcp
+- License: MIT
+- Pricing: paid
+- Transport: stdio
+- Auth: api-key
+- Install: npx theseoagent-mcp
 
 ### TinyRex MCP
 
