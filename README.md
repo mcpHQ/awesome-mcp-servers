@@ -202,8 +202,6 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `dns` `mx` `spf` `dmarc` `remote`
 - **[Docker MCP Server](https://github.com/docker/mcp-gateway)** `Official` `Go` — Manage containers, images, and Docker environments through MCP.  
   `containers` `devops` `docker`
-- **[DocStar](https://docstar.io)** `Official` `TypeScript` — Turns your product's API into published docs that your users' AI assistants can read and call. ([source](https://github.com/swayammaheshwari/docstar-mcp))  
-  `api-docs` `documentation` `remote` `oauth`
 - **[Docsy](https://github.com/getremcp/docsy-plugin)** `Official` `TypeScript` — Retrieve version-specific developer documentation and original source links through five read-only remote MCP tools.  
   `documentation` `developer-tools` `versions` `oauth` `remote`
 - **[E2B MCP Server](https://docs.e2b.dev/mcp)** `Official` `Other` — Secure cloud sandboxes with a built-in MCP gateway for running code and MCP tools in agent workflows.  
