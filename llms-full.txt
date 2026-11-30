@@ -4074,21 +4074,6 @@ Reads Duplicacy backup metrics from a duplicacy-exporter Prometheus endpoint: ba
 - Tags: duplicacy, backup, prometheus
 - Category: Cloud and Infrastructure
 
-### Embarko
-
-A shared workspace to publish, use and improve anything built with AI.
-
-- URL: https://embarko.ai
-- Language: Other
-- Provider: Walkover
-- Official: yes
-- Tags: deployment, hosting, remote, oauth
-- Category: Cloud and Infrastructure
-- Repository: https://github.com/walkover-mcp/embarko
-- Transport: streamable-http
-- Auth: oauth
-- Streamable HTTP endpoint: https://mcp.embarko.ai/mcp
-
 ### Fly.io MCP Server
 
 Manage Fly.io apps, machines, and deployments via MCP.
