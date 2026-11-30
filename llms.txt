@@ -84,7 +84,6 @@ Links under each category point at the upstream project, docs, or registry page.
 - [ContextManager](https://github.com/nushey/ContextManager): Extracts structural C# context with Roslyn and builds an incremental knowledge graph of .NET solutions for AI coding agents. (C#)
 - [DNS Lookup MCP](https://apify.com/publicrecords/dns-lookup): Bulk DNS lookup for a list of domains: A, MX, NS, TXT, SPF, DMARC and email provider, one row per domain. (JavaScript)
 - [Docker MCP Server](https://github.com/docker/mcp-gateway): Manage containers, images, and Docker environments through MCP. (Go, official)
-- [DocStar](https://docstar.io): Turns your product's API into published docs that your users' AI assistants can read and call. (TypeScript, official)
 - [Docsy](https://github.com/getremcp/docsy-plugin): Retrieve version-specific developer documentation and original source links through five read-only remote MCP tools. (TypeScript, official)
 - [E2B MCP Server](https://docs.e2b.dev/mcp): Secure cloud sandboxes with a built-in MCP gateway for running code and MCP tools in agent workflows. (Other, official)
 - [eda-agent](https://github.com/salitronic/eda-agent): Drives a live Altium Designer session, with KiCad and EasyEDA Pro backends, through about 600 schematic, PCB, library and project tools. (Python, official)
