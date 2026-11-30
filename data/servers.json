@@ -11965,6 +11965,32 @@
     ]
   },
   {
+    "name": "Widejoin",
+    "url": "https://widejoin.com/docs/connect/",
+    "description": "WordPress MCP server with typed tools for page builders, WooCommerce and SEO plugins; every change is recorded and most can be undone.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "PHP",
+    "provider": "DistroCode LLC",
+    "tags": [
+      "wordpress",
+      "woocommerce",
+      "cms",
+      "remote"
+    ],
+    "official": true,
+    "pricing": "freemium",
+    "endpoints": {
+      "streamableHttp": "https://widejoin.com/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "Cueston",
     "url": "https://cueston.com/docs/mcp",
     "description": "Hosted MCP server to build, preview and publish in-app product tours, tooltips, banners, onboarding checklists, surveys and announcements on a SaaS app, and read their analytics.",
