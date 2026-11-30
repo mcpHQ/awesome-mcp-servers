@@ -14307,7 +14307,7 @@ Remote MCP server for Warden Token Terminal: AI agents find tokens, quote swaps 
 
 ### Whimbrel: Medtech Research
 
-Find US medical device clients and Contacts at each company, in ChatGPT, Claude or the web app.
+For firms that sell to medical device companies. Whimbrel finds the device companies that could hire your firm, with why now and a source for each. Add Whimbrel in ChatGPT, Claude or another AI app, or use the web app. First month free.
 
 - URL: https://whimbrelresearch.com/
 - Language: JavaScript
