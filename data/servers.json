@@ -12730,6 +12730,33 @@
     "repository": "https://github.com/Orkas-AI/Orkas-VideoStudio"
   },
   {
+    "name": "Construct Computer Free Tools",
+    "url": "https://construct.computer/tools/",
+    "description": "Check up to 5 sites' Ahrefs Domain Rating and Tranco rank, frame screenshots in browser mockups, score link previews in 8 apps, and make Gmail filters and MCP configs.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "TypeScript",
+    "provider": "Construct Computer",
+    "tags": [
+      "seo",
+      "domain-authority",
+      "browser-mockup",
+      "link-preview",
+      "remote"
+    ],
+    "official": true,
+    "endpoints": {
+      "streamableHttp": "https://construct.computer/tools/mcp"
+    },
+    "license": "proprietary",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "House AI",
     "url": "https://www.houseaiapp.com/connector",
     "description": "AI interior and exterior design: redesign a room, house exterior or yard from a photo in 100+ styles, preview wall paint and flooring, and find real furniture and decor to match. OAuth sign-in with a House AI account.",
