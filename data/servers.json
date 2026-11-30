@@ -7709,6 +7709,35 @@
     ]
   },
   {
+    "name": "Soloknuckle",
+    "url": "https://github.com/z99wE/soloknuckle",
+    "description": "Local production-hygiene gate for AI coding agents: secret scanning, command firewall, mutation scoring and MCP verdicts.",
+    "category": "security-and-identity",
+    "language": "TypeScript",
+    "provider": "z99wE",
+    "tags": [
+      "security",
+      "guardrails",
+      "hooks",
+      "testing",
+      "stdio"
+    ],
+    "official": false,
+    "repository": "https://github.com/z99wE/soloknuckle",
+    "license": "ISC",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "soloknuckle"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Mach GTM MCP",
     "url": "https://github.com/verma6uc/mach-gtm-mcp",
     "description": "Open-source MCP server for B2B outbound sales: build ICPs, research prospects, score leads (0-100 fit), draft cold email and LinkedIn messages, and build multi-touch sequences.",
