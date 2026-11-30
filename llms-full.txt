@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1088 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1089 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -13371,6 +13371,22 @@ Process PayPal payments and manage merchant operations.
 - Official: yes
 - Tags: payments, commerce, fintech
 - Category: Finance, Commerce, and Business Apps
+
+### Perklo
+
+Hosted MCP server for live UK deals in GBP, US deals in USD, global voucher codes, price checks, luxury brand list prices and UK ticket onsale announcements, with no API key needed to read.
+
+- URL: https://www.perklo.lol/developers
+- Language: PHP
+- Provider: Perklo
+- Official: yes
+- Tags: deals, vouchers, ecommerce, uk, remote
+- Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/tianrich/perklo-mcp
+- Pricing: free
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://www.perklo.lol/mcp
 
 ### Perq
 

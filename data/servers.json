@@ -10757,6 +10757,33 @@
     }
   },
   {
+    "name": "Perklo",
+    "url": "https://www.perklo.lol/developers",
+    "description": "Hosted MCP server for live UK deals in GBP, US deals in USD, global voucher codes, price checks, luxury brand list prices and UK ticket onsale announcements, with no API key needed to read.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "PHP",
+    "provider": "Perklo",
+    "tags": [
+      "deals",
+      "vouchers",
+      "ecommerce",
+      "uk",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/tianrich/perklo-mcp",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://www.perklo.lol/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Groundsocial",
     "url": "https://groundsocial.dev/docs/mcp",
     "description": "Read public data from 77 platforms (Reddit, X, TikTok, Instagram, YouTube, LinkedIn, Google, Amazon) as each platform's own JSON. Remote Streamable HTTP at https://api.groundsocial.dev/mcp.",
