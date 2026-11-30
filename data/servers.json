@@ -13358,6 +13358,32 @@
     ]
   },
   {
+    "name": "Japan Ground Network",
+    "url": "https://registry.modelcontextprotocol.io/v0.1/servers/com.japanground%2Fpublic-sandbox/versions/latest",
+    "description": "Lists on-site task examples in Japan, including store checks and venue visits, with a free synthetic integration sandbox and a guide to getting a real inquiry reviewed by a human.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "Japan Ground Network",
+    "tags": [
+      "japan",
+      "on-site-tasks",
+      "store-checks",
+      "venue-visits",
+      "sandbox"
+    ],
+    "official": true,
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://jgn-public-sandbox.japanground-sandbox.workers.dev/mcp"
+    }
+  },
+  {
     "name": "Pinto Notes",
     "url": "https://github.com/pinto-notes/pinto-notes",
     "description": "Hosted server for Pinto Notes, an open-source notes app for Mac, that lets an AI search, read and edit your notes, checklists and tables after you approve it over OAuth.",
