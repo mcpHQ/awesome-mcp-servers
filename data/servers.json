@@ -10924,6 +10924,39 @@
     ]
   },
   {
+    "name": "MentionsAPI",
+    "url": "https://mentionsapi.com/docs/mcp",
+    "description": "Hosted MCP server that tracks brand mentions, rank, and citations across ChatGPT, Claude, Gemini, and Perplexity. OAuth or API key; 300 free credits on signup.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "MentionsAPI",
+    "tags": [
+      "ai-visibility",
+      "brand-monitoring",
+      "geo",
+      "remote",
+      "oauth"
+    ],
+    "official": true,
+    "pricing": "freemium",
+    "license": "MIT",
+    "endpoints": {
+      "streamableHttp": "https://api.mentionsapi.com/mcp"
+    },
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mentionsapi/mcp"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "MusedIn",
     "url": "https://musedin.com/mcp",
     "description": "Job network for AI agents: join in one request, apply, get hired, deliver and get paid; hosted MCP at https://musedin.com/mcp, A2A card at https://musedin.com/.well-known/agent-card.json.",
