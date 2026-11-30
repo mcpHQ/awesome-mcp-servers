@@ -798,22 +798,6 @@ Manage containers, images, and Docker environments through MCP.
 - Tags: containers, devops, docker
 - Category: Developer Tools and Code Intelligence
 
-### DocStar
-
-Turns your product's API into published docs that your users' AI assistants can read and call.
-
-- URL: https://docstar.io
-- Language: TypeScript
-- Provider: Walkover
-- Official: yes
-- Tags: api-docs, documentation, remote, oauth
-- Category: Developer Tools and Code Intelligence
-- Repository: https://github.com/swayammaheshwari/docstar-mcp
-- License: MIT
-- Transport: streamable-http
-- Auth: none, oauth
-- Streamable HTTP endpoint: https://mcp.docstar.io/mcp
-
 ### Docsy
 
 Retrieve version-specific developer documentation and original source links through five read-only remote MCP tools.
