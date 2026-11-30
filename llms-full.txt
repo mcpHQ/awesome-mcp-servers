@@ -14243,7 +14243,7 @@ Stateless remote Streamable HTTP MCP hub connecting AI assistants to 16,893+ bus
 - Category: Finance, Commerce, and Business Apps
 - Repository: https://github.com/LancasterAgentic/universalmcp
 - License: MIT
-- Pricing: freemium
+- Pricing: free
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://api.universalmcp.app/mcp

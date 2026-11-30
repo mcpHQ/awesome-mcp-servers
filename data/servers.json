@@ -12329,7 +12329,7 @@
     "official": true,
     "repository": "https://github.com/LancasterAgentic/universalmcp",
     "license": "MIT",
-    "pricing": "freemium",
+    "pricing": "free",
     "transport": [
       "streamable-http"
     ],
