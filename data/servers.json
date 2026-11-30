@@ -12730,6 +12730,34 @@
     "repository": "https://github.com/Orkas-AI/Orkas-VideoStudio"
   },
   {
+    "name": "AssetFeed",
+    "url": "https://assetfeed.com/mcp",
+    "repository": "https://github.com/assetfeed/assetfeed-mcp",
+    "description": "Hosted server with market data for crypto, stocks, ETFs, forex and commodities, plus AI text detection.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "AssetFeed",
+    "tags": [
+      "finance",
+      "crypto",
+      "market-data",
+      "ai-detection",
+      "remote"
+    ],
+    "official": true,
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth",
+      "api-key"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.assetfeed.com/mcp"
+    }
+  },
+  {
     "name": "House AI",
     "url": "https://www.houseaiapp.com/connector",
     "description": "AI interior and exterior design: redesign a room, house exterior or yard from a photo in 100+ styles, preview wall paint and flooring, and find real furniture and decor to match. OAuth sign-in with a House AI account.",
