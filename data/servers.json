@@ -7578,6 +7578,35 @@
     ]
   },
   {
+    "name": "RoamSEO MCP",
+    "url": "https://roamseo.com/docs/mcp",
+    "description": "Remote server that lets an agent pull search demand for a keyword, list who links to a rival domain, read daily Google positions, crawl a site for issues and test whether chatbots mention a brand.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "RoamSEO",
+    "tags": [
+      "seo",
+      "keywords",
+      "backlinks",
+      "rank-tracking",
+      "remote"
+    ],
+    "official": true,
+    "endpoints": {
+      "streamableHttp": "https://app.roamseo.com/mcp"
+    },
+    "repository": "https://github.com/roamseo/roamseo-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "Best Electrician Jobs",
     "url": "https://github.com/854Labs/best-electrician-jobs",
     "description": "Hosted OAuth MCP server for employers to manage electrician job posts and applicants on BestElectricianJobs.com: draft and publish jobs, read résumés and move candidates through hiring.",
