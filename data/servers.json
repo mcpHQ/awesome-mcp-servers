@@ -12730,6 +12730,34 @@
     "repository": "https://github.com/Orkas-AI/Orkas-VideoStudio"
   },
   {
+    "name": "Animate4Me",
+    "url": "https://animate4me.com/api.html#mcp",
+    "description": "Official hosted MCP server for Animate4Me: turn your picture into a ready Spine 2D animation, edit it in plain words, split a one-piece picture into moving parts, and save the Spine files into your project.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Python",
+    "provider": "Animate4Me",
+    "tags": [
+      "spine",
+      "animation",
+      "2d",
+      "game-dev",
+      "remote"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "paid",
+    "endpoints": {
+      "streamableHttp": "https://animate4me.com/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "House AI",
     "url": "https://www.houseaiapp.com/connector",
     "description": "AI interior and exterior design: redesign a room, house exterior or yard from a photo in 100+ styles, preview wall paint and flooring, and find real furniture and decor to match. OAuth sign-in with a House AI account.",
