@@ -5106,22 +5106,6 @@ Hosted LinkedIn MCP server for your own LinkedIn account: read the inbox, send m
 - Auth: api-key, oauth
 - Streamable HTTP endpoint: https://api.heyreagent.com/mcp
 
-### HookSlides
-
-Official hosted server for making TikTok and Instagram slideshows: pick a hook shape, render slides inside the safe zones, post or schedule them, and read each post's views and saves.
-
-- URL: https://hookslides.app/docs
-- Language: Other
-- Provider: Fluxenic Inc.
-- Official: yes
-- Tags: social-media, tiktok, instagram, remote, oauth
-- Category: Communication and Productivity
-- Repository: https://github.com/tomoyaf/hookslides-mcp
-- Pricing: paid
-- Transport: streamable-http
-- Auth: oauth, api-key
-- Streamable HTTP endpoint: https://hookslides.app/mcp
-
 ### HumanCalls
 
 A real person phones a US or Canadian business for your agent, asks your questions and returns typed answers, a summary, the recording and a transcript.
@@ -5958,6 +5942,22 @@ Send messages and interact with Slack channels and workspaces.
 - Tags: slack, chat, team
 - Category: Communication and Productivity
 - Repository: https://github.com/modelcontextprotocol/servers-archived
+
+### Slidenaut
+
+Official hosted server for making TikTok and Instagram slideshows: pick a hook shape, render slides inside the safe zones, post or schedule them, and read each post's views and saves.
+
+- URL: https://slidenaut.com/docs
+- Language: Other
+- Provider: Fluxenic Inc.
+- Official: yes
+- Tags: social-media, tiktok, instagram, remote, oauth
+- Category: Communication and Productivity
+- Repository: https://github.com/tomoyaf/slidenaut-mcp
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://slidenaut.com/mcp
 
 ### Social Post Flow
 
