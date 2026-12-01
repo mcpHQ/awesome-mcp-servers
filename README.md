@@ -1957,8 +1957,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `ipo` `gmp` `india` `finance` `remote`
 - **[iQuota Hotels](https://github.com/iquota/iquota-mcp)** `Official` `Python` — Search live availability and prices of independent hotels, apartments and villas, check a rate and book it directly, with payment at the property.  
   `travel` `hotels` `booking` `vacation-rentals` `remote`
-- **[Japan Ground Network](https://registry.modelcontextprotocol.io/v0.1/servers/com.japanground%2Fpublic-sandbox/versions/latest)** `Official` `TypeScript` — Lists on-site task examples in Japan, including store checks and venue visits, with a free synthetic integration sandbox and a guide to getting a real inquiry reviewed by a human.  
-  `japan` `on-site-tasks` `store-checks` `venue-visits` `sandbox`
+- **[Japan Ground Network](https://registry.modelcontextprotocol.io/v0.1/servers/com.japanground%2Fpublic-sandbox/versions/latest)** `Official` `TypeScript` — Lists fixed USD prices for on-site work by a local person in Osaka, Japan, including archive research, pedestrian counts, store checks and trade show visits, with an email address for quote requests and a free synthetic demo.  
+  `japan` `osaka` `fieldwork` `footfall-counts` `archive-research`
 - **[Jet Cab AMS](https://www.jetcabams.nl/llms.txt)** `Official` `JavaScript` — Remote server for an Amsterdam chauffeur service: list Schiphol transfer routes, tours and cars, get an exact price quote and send a booking request.  
   `travel` `taxi` `booking` `remote`
 - **[JobsPipe](https://github.com/jobspipe/mcp)** `Official` `Other` — Search live job postings from 30+ ATS feeds and job boards in one normalized schema, filter by location, salary, seniority, skills and visa stance, and save searches as alerts.  
