@@ -12730,6 +12730,32 @@
     "repository": "https://github.com/Orkas-AI/Orkas-VideoStudio"
   },
   {
+    "name": "Global Database",
+    "url": "https://github.com/global-database/mcp-server",
+    "description": "Official hosted MCP server for company data from 400+ official registries: profiles, financials, ownership, directors, people search, prospecting and KYB checks.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Python",
+    "provider": "Global Database",
+    "tags": [
+      "company-data",
+      "kyb",
+      "prospecting",
+      "enrichment",
+      "b2b"
+    ],
+    "official": true,
+    "repository": "https://github.com/global-database/mcp-server",
+    "endpoints": {
+      "streamableHttp": "https://mcp.globaldatabase.com/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "House AI",
     "url": "https://www.houseaiapp.com/connector",
     "description": "AI interior and exterior design: redesign a room, house exterior or yard from a photo in 100+ styles, preview wall paint and flooring, and find real furniture and decor to match. OAuth sign-in with a House AI account.",
