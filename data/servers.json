@@ -12730,6 +12730,34 @@
     "repository": "https://github.com/Orkas-AI/Orkas-VideoStudio"
   },
   {
+    "name": "Arteon Tools",
+    "url": "https://arteontools.com/ai-assistants",
+    "description": "Hosted read-only server that converts units, counts words, scores readability, checks WCAG contrast and converts colors and Roman numerals.",
+    "category": "utilities-and-examples",
+    "language": "TypeScript",
+    "provider": "Arteon",
+    "tags": [
+      "unit-conversion",
+      "text-analysis",
+      "readability",
+      "accessibility",
+      "color"
+    ],
+    "official": true,
+    "repository": "https://github.com/OskarWiktor/arteontools",
+    "license": "proprietary",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://arteontools.com/mcp"
+    }
+  },
+  {
     "name": "House AI",
     "url": "https://www.houseaiapp.com/connector",
     "description": "AI interior and exterior design: redesign a room, house exterior or yard from a photo in 100+ styles, preview wall paint and flooring, and find real furniture and decor to match. OAuth sign-in with a House AI account.",
