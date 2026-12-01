@@ -25030,5 +25030,33 @@
     "auth": [
       "none"
     ]
+  },
+  {
+    "name": "editin-record",
+    "url": "https://editin.app/tools/ai-screen-recorder",
+    "repository": "https://github.com/editin-labs/editin-record",
+    "description": "Open-source AI screen recorder MCP. Agents record 60 fps web demos with auto-zoom and 16:9, 9:16 or 1:1 exports. Runs locally over stdio (`npx -y editin-record mcp`) with no account or watermark.",
+    "category": "browsers-search-and-web-automation",
+    "language": "TypeScript",
+    "provider": "Editin",
+    "tags": [
+      "screen-recording",
+      "video",
+      "playwright",
+      "local"
+    ],
+    "official": true,
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "editin-record"
+    },
+    "auth": [
+      "none"
+    ]
   }
 ]
