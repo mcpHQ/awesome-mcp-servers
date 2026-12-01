@@ -11798,6 +11798,31 @@
     }
   },
   {
+    "name": "PixKit",
+    "url": "https://github.com/victorvlr/pixkit",
+    "description": "Generate, parse and validate Brazilian Pix Copia e Cola (BR Code) payloads and QR codes locally. CLI, library, and MCP tools. Not a PSP and does not move money. Install from GitHub; not on npm yet.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "victorvlr",
+    "tags": [
+      "pix",
+      "brazil",
+      "qrcode",
+      "payments",
+      "brcode"
+    ],
+    "official": false,
+    "repository": "https://github.com/victorvlr/pixkit",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Branching Story MCP",
     "url": "https://github.com/ouba-studio/branching-story-mcp",
     "description": "Zero-dependency stdio MCP server that validates branching story graphs, runs deterministic state transitions with a verifiable trace hash, detects memory drift in transcripts, and exposes the 2026 AI Story Continuity Benchmark dataset.",
