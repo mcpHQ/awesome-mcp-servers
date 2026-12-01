@@ -10996,6 +10996,33 @@
     "official": true
   },
   {
+    "name": "ilolink",
+    "url": "https://ilolink.com/mcp",
+    "description": "Hosted MCP server that publishes documents to shareable links with read analytics and keeps a shared team registry of agent skills, specs, plans and runbooks.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "ilolink",
+    "tags": [
+      "publishing",
+      "document-sharing",
+      "knowledge-management",
+      "agent-skills",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/wilsonbright/ilolink-mcp",
+    "license": "proprietary",
+    "endpoints": {
+      "streamableHttp": "https://mcp.ilolink.com/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "AppStruct Docs MCP",
     "url": "https://blog.appstruct.ai/blog/docs-mcp-meeting-notes-to-project-brief?utm_source=mcphq&utm_medium=referral&utm_campaign=docs_claude_code_20261120&utm_content=docs_listing_01",
     "description": "Read, search and edit documents you own in AppStruct Docs using hosted MCP and a scoped Bearer key; requires an AppStruct account with Docs access.",
