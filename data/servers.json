@@ -8067,6 +8067,33 @@
     ]
   },
   {
+    "name": "Weeple Logistics Tools",
+    "url": "https://www.weeple.in/tools/mcp-server",
+    "description": "Free hosted MCP server with 217 logistics calculators (CFT, CBM, freight, customs duty), India pincode search, and transport quote links.",
+    "category": "logistics-and-shipping",
+    "language": "JavaScript",
+    "provider": "Weeple Logistics",
+    "tags": [
+      "logistics",
+      "freight",
+      "calculators",
+      "india",
+      "pincode"
+    ],
+    "official": true,
+    "repository": "https://github.com/peeyushx/weeple-mcp",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://www.weeple.in/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "AppScreen",
     "url": "https://appscreen.pro",
     "description": "Build App Store and Google Play screenshots in the AppScreen browser editor: slides, phone frames, captions, app screenshots, backgrounds and PNG export at store sizes, over remote Streamable HTTP with OAuth 2.1.",
