@@ -14864,6 +14864,40 @@
     ]
   },
   {
+    "name": "Signal8",
+    "url": "https://signal8.ai/mcp",
+    "description": "Read-only SEC filing data and market data for US-listed companies: dilution snapshots, insider and institutional ownership, congressional trades, FEC campaign finance, float, short interest and trading halts.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "Signal8",
+    "tags": [
+      "finance",
+      "stocks",
+      "sec-filings",
+      "dilution",
+      "insider-trading"
+    ],
+    "official": true,
+    "repository": "https://github.com/signal8ai/signal8-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "endpoints": {
+      "streamableHttp": "https://mcp.signal8.ai/mcp"
+    },
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@signal8ai/mcp"
+    },
+    "auth": [
+      "api-key",
+      "oauth"
+    ]
+  },
+  {
     "name": "SheetsData",
     "url": "https://sheetsdata.com",
     "description": "Electronic component datasheets for AI agents: pinouts, specs, package info and design checks from manufacturer PDFs, with part search across JLCPCB, Mouser and DigiKey; hosted, OAuth or API key, paid per call.",
