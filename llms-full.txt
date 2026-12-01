@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1088 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1089 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -934,6 +934,22 @@ A secure, 100% native GDScript Server-Sent Events (SSE) server bridging Claude, 
 - Tags: godot, developer-tools, code-intelligence, claude, cursor
 - Category: Developer Tools and Code Intelligence
 - Transport: sse
+
+### gptenv x402 Service Catalog
+
+Find deterministic data and release QA checks, inspect free worked examples, and get x402 purchase links for custom API results.
+
+- URL: https://gptenv-x402-catalog.defcronyke.workers.dev/
+- Language: JavaScript
+- Provider: gptenv
+- Official: yes
+- Tags: qa, data-validation, x402, remote
+- Category: Developer Tools and Code Intelligence
+- Repository: https://github.com/gptenv/x402-services
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://gptenv-x402-catalog.defcronyke.workers.dev/mcp
 
 ### Grainulator
 

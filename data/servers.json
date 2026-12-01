@@ -13133,6 +13133,32 @@
     "verified": "2026-11-07"
   },
   {
+    "name": "gptenv x402 Service Catalog",
+    "url": "https://gptenv-x402-catalog.defcronyke.workers.dev/",
+    "description": "Find deterministic data and release QA checks, inspect free worked examples, and get x402 purchase links for custom API results.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "JavaScript",
+    "provider": "gptenv",
+    "tags": [
+      "qa",
+      "data-validation",
+      "x402",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/gptenv/x402-services",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://gptenv-x402-catalog.defcronyke.workers.dev/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "DROP File Transfer",
     "url": "https://drop.space/en/agent-file-transfer/#desktop-or-remote-mcp",
     "description": "Send selected files, collect client uploads through file requests, and share approved results from an agent with expiring download links.",
