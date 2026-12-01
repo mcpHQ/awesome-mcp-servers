@@ -19508,6 +19508,31 @@
     "verified": "2026-11-09"
   },
   {
+    "name": "gizmoanalytics-mcp",
+    "url": "https://github.com/sudomichael/gizmoanalytics-mcp",
+    "description": "Cookieless web analytics for AI coding agents.",
+    "category": "data-analytics-and-bi",
+    "language": "JavaScript",
+    "provider": "sudomichael",
+    "tags": [
+      "data-analytics",
+      "analytics",
+      "dashboard",
+      "ide",
+      "remote"
+    ],
+    "official": true,
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://gizmoanalytics.io/mcp"
+    }
+  },
+  {
     "name": "Mobile Joe",
     "url": "https://docs.mobilejoe.dev/mcp/",
     "description": "Hosted server to manage a mobile app's FAQs, translations, feature plans and in-app alerts; OAuth with per-app permissions, Mobile Joe account required (14-day free trial).",
