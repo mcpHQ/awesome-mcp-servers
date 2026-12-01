@@ -535,7 +535,7 @@ Browse the web, scrape content, search, and automate browser interactions.
   `social-media` `tiktok` `instagram` `search` `remote`
 - **[Solvecha](https://solvecha.com/mcp-captcha-solver)** `Official` `Go` — Solves reCAPTCHA v2 image grids, text captchas, GeeTest sliders and FunCAPTCHA for AI agents over a hosted MCP endpoint; free tier included.  
   `captcha` `recaptcha` `browser-automation` `remote`
-- **[SovSales Radar](https://sovereignsalesswarm.de/verbinden/)** `Official` `Other` — Read-only remote MCP server for German public procurement tenders with KO-criteria checks and verbatim source citations.  
+- **[SovSales Radar](https://sovereignsalesswarm.de/verbinden/)** `Official` `Other` — Read German public tenders and available evidence for your SovSales Radar profile.  
   `procurement` `tenders` `germany` `dach` `remote`
 - **[SpecStream](https://specstream.ai/docs/mcp)** `Official` `Python` — Hosted MCP server that returns structured records from the live web for requests in plain words, with the price shown before each run and billing per delivered row. ([source](https://github.com/specstream/specstream-tools))  
   `web-data` `structured-data` `enrichment` `remote`

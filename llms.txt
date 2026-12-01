@@ -250,7 +250,7 @@ Links under each category point at the upstream project, docs, or registry page.
 - [Skool Community Scraper](https://github.com/GeminiGeorge22/publicrecords-mcp): Search Skool communities by keyword. Members, price, rating and estimated monthly revenue for each, plus daily growth tracking. (JavaScript)
 - [Social Fetch](https://www.socialfetch.dev/docs/integrations/mcp): Hosted MCP server for public social posts, profiles, comments, transcripts and search. (Other, official)
 - [Solvecha](https://solvecha.com/mcp-captcha-solver): Solves reCAPTCHA v2 image grids, text captchas, GeeTest sliders and FunCAPTCHA for AI agents over a hosted MCP endpoint; free tier included. (Go, official)
-- [SovSales Radar](https://sovereignsalesswarm.de/verbinden/): Read-only remote MCP server for German public procurement tenders with KO-criteria checks and verbatim source citations. (Other, official)
+- [SovSales Radar](https://sovereignsalesswarm.de/verbinden/): Read German public tenders and available evidence for your SovSales Radar profile. (Other, official)
 - [SpecStream](https://specstream.ai/docs/mcp): Hosted MCP server that returns structured records from the live web for requests in plain words, with the price shown before each run and billing per delivered row. (Python, official)
 - [Tapline](https://tapline.sh/docs/mcp): Structured JSON from YouTube, Airbnb, TikTok, Instagram, Facebook, LinkedIn, Zillow and Google Maps. (Other, official)
 - [Tavily MCP Server](https://github.com/tavily-ai/tavily-mcp): AI-native search and content extraction for research agents. (Python, official)

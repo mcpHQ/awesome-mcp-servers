@@ -3019,7 +3019,7 @@ Solves reCAPTCHA v2 image grids, text captchas, GeeTest sliders and FunCAPTCHA f
 
 ### SovSales Radar
 
-Read-only remote MCP server for German public procurement tenders with KO-criteria checks and verbatim source citations.
+Read German public tenders and available evidence for your SovSales Radar profile.
 
 - URL: https://sovereignsalesswarm.de/verbinden/
 - Language: Other
