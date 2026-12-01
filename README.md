@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1088-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1089-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -47,7 +47,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (99)
 - [Filesystems and Documents](#filesystems-and-documents) (44)
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (43)
-- [Communication and Productivity](#communication-and-productivity) (147)
+- [Communication and Productivity](#communication-and-productivity) (148)
 - [AI, Agents, and Memory](#ai-agents-and-memory) (118)
 - [Data, Analytics, and BI](#data-analytics-and-bi) (141)
 - [Legal and Court Data](#legal-and-court-data) (13)
@@ -910,6 +910,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `wordpress` `cms` `websites` `oauth` `remote`
 - **[NumRadar](https://numradar.app/mcp-server)** `Official` `TypeScript` — Check WhatsApp registration for individual phone numbers, submit bulk validation jobs, and read validation allowances through a hosted Streamable HTTP server or the local npm package.  
   `whatsapp` `phone-validation` `bulk-validation`
+- **[NXTL eSIM](https://nxtlsim.com/mcp/)** `Official` `PHP` — Official hosted server of NXTL travel eSIM: data rates and partner networks for 180+ countries, trip data estimates, eSIM device checks, and (after sign-in) your NXTL balance, eSIMs and usage. ([source](https://github.com/nxtlsim/nxtl-esim-mcp))  
+  `esim` `travel` `mobile-data` `remote` `oauth`
 - **[Octopost](https://octopost.ink)** `Official` `TypeScript` — Remote MCP server for posting to X, Bluesky, Mastodon and LinkedIn: threads, scheduling, a queue and a human approval queue where agents cannot approve their own posts. ([source](https://github.com/octopost-ink/octopost-plugin))  
   `social-media` `scheduling` `approvals` `remote`
 - **[OpenShorts.io MCP](https://openshorts.io/api)** `Official` `Other` — Clip long videos into captioned shorts and retrieve job status and usage through a hosted MCP server. ([source](https://github.com/xspring1982/openshorts-oss))  
