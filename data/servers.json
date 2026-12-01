@@ -13458,6 +13458,34 @@
     ]
   },
   {
+    "name": "kosa8 Cloud MCP",
+    "url": "https://docs.kosa8.com/guides/cloud-mcp/",
+    "description": "Remote MCP server that runs agent code in sealed microVM sandboxes with host-enforced egress rules, secrets the sandbox never holds, snapshots, forks and a hash-chained audit log.",
+    "category": "security-and-identity",
+    "language": "Other",
+    "provider": "kosa8",
+    "tags": [
+      "sandbox",
+      "microvm",
+      "code-execution",
+      "zero-trust",
+      "agents"
+    ],
+    "official": true,
+    "repository": "https://github.com/kosa8ai/kosa8-claude-plugin",
+    "pricing": "freemium",
+    "endpoints": {
+      "streamableHttp": "https://api.kosa8.com/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "Playwright MCP",
     "url": "https://github.com/microsoft/playwright-mcp",
     "description": "Official Microsoft Playwright server for browser automation via accessibility snapshots.",
