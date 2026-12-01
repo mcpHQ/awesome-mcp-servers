@@ -8568,6 +8568,32 @@
     ]
   },
   {
+    "name": "Revenue Scout MCP",
+    "url": "https://revenuescout.ai/product/agents",
+    "description": "Find and review public buying conversations and work with selected leads in a Revenue Scout workspace.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "Revenue Scout",
+    "tags": [
+      "sales",
+      "lead-discovery",
+      "public-conversations"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth",
+      "api-key"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://revenuescout.ai/api/mcp"
+    }
+  },
+  {
     "name": "GetYouTubeTranscript",
     "url": "https://github.com/tubeagentkit/youtube-mcp",
     "description": "YouTube transcripts and data over MCP: fetch a video's captions (language choice, optional timestamps), search YouTube, and browse channels, playlists and related videos.",
