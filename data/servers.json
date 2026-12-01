@@ -8994,6 +8994,33 @@
     ]
   },
   {
+    "name": "Lordevo Shop",
+    "url": "https://shop.lordevo.com",
+    "description": "Hosted pay-per-call MCP server with 64 tools for website, DNS, SEO and data checks, paid in USDC on Base via x402; no account or API key.",
+    "category": "browsers-search-and-web-automation",
+    "language": "Other",
+    "provider": "Lordevo",
+    "tags": [
+      "x402",
+      "seo",
+      "security",
+      "web-scraping",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/forbot26/lordevo-shop-mcp",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://shop.lordevo.com/mcp"
+    }
+  },
+  {
     "name": "AlertForge",
     "url": "https://alertforge.ai/docs/agents",
     "description": "Plan, create, and export stream overlays, AI alerts, and transparent videos through a hosted service requiring an active paid subscription and generation credits.",
