@@ -25030,5 +25030,33 @@
     "auth": [
       "none"
     ]
+  },
+  {
+    "name": "HumanPen MCP",
+    "url": "https://github.com/humanpen/humanpen-mcp",
+    "description": "Academic document rewriting, translation, citation formatting, and condensation via a credit-based cloud service.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "HumanPen",
+    "tags": [
+      "academic",
+      "writing",
+      "translation",
+      "documents"
+    ],
+    "official": true,
+    "repository": "https://github.com/humanpen/humanpen-mcp",
+    "license": "Apache-2.0",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "humanpen-mcp"
+    },
+    "auth": [
+      "api-key"
+    ]
   }
 ]
