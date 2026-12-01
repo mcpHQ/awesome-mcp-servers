@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1088 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1089 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -14219,6 +14219,21 @@ Czech Instagram/TikTok follower, like and view service catalog, exact quotes, or
 - Tags: commerce, social-media, oauth, remote
 - Category: Finance, Commerce, and Business Apps
 - Auth: oauth
+
+### UnHideA Wall Street Research MCP
+
+Remote MCP server providing 14 Wall Street equity research tools: sell-side broker briefs, cross-bank company packs, target-price history, and point-in-time replay.
+
+- URL: https://unhidea.com/en/mcp
+- Language: Other
+- Provider: UnHideA
+- Official: yes
+- Tags: finance, equity-research, wall-street, remote, mcp
+- Category: Finance, Commerce, and Business Apps
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://mcp.unhidea.com/mcp
 
 ### Universal Crypto MCP
 

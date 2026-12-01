@@ -9469,6 +9469,33 @@
     ]
   },
   {
+    "name": "UnHideA Wall Street Research MCP",
+    "url": "https://unhidea.com/en/mcp",
+    "description": "Remote MCP server providing 14 Wall Street equity research tools: sell-side broker briefs, cross-bank company packs, target-price history, and point-in-time replay.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "UnHideA",
+    "tags": [
+      "finance",
+      "equity-research",
+      "wall-street",
+      "remote",
+      "mcp"
+    ],
+    "official": true,
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth",
+      "api-key"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.unhidea.com/mcp"
+    }
+  },
+  {
     "name": "Panda Greetings",
     "url": "https://www.pandagreetings.com/ai-assistants",
     "description": "Finds ready-made greeting card designs for an occasion with your message placed inside, each linking to its page to order it printed and mailed in the US; free hosted server, no sign-in.",
