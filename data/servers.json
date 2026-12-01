@@ -11965,6 +11965,31 @@
     ]
   },
   {
+    "name": "ChessMoveCalc",
+    "url": "https://chessmovecalc.com/mcp/",
+    "description": "Remote MCP server with chess calculators: Elo rating change, win probability, performance rating, FEN validation and SAN move explanations.",
+    "category": "utilities-and-examples",
+    "language": "PHP",
+    "provider": "Community",
+    "tags": [
+      "chess",
+      "elo",
+      "fen",
+      "calculator",
+      "remote"
+    ],
+    "official": false,
+    "repository": "https://github.com/chessmovecalc-spec/chessmovecalc-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Cueston",
     "url": "https://cueston.com/docs/mcp",
     "description": "Hosted MCP server to build, preview and publish in-app product tours, tooltips, banners, onboarding checklists, surveys and announcements on a SaaS app, and read their analytics.",
