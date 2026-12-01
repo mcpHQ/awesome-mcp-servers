@@ -12743,7 +12743,7 @@
       "check-in"
     ],
     "official": true,
-    "repository": "https://github.com/eventtia-tech/eventtia-mcp-server",
+    "repository": "https://github.com/Eventtia/connect-mcp-server",
     "transport": [
       "streamable-http"
     ],

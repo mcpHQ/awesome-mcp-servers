@@ -12153,7 +12153,7 @@ Official Eventtia MCP server to manage events, attendees, registrations, agendas
 - Official: yes
 - Tags: events, event-management, registrations, check-in
 - Category: Finance, Commerce, and Business Apps
-- Repository: https://github.com/eventtia-tech/eventtia-mcp-server
+- Repository: https://github.com/Eventtia/connect-mcp-server
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://connect-mcp.eventtia.com/mcp
