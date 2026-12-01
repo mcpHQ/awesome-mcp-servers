@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1088 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1089 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -3003,6 +3003,22 @@ Hosted MCP server for public social posts, profiles, comments, transcripts and s
 - Transport: streamable-http
 - Auth: oauth, api-key
 - Streamable HTTP endpoint: https://api.socialfetch.dev/mcp
+
+### SocialMediaScraper MCP
+
+Offline public social-data operation discovery, schema inspection and request previews, with optional prepaid retrieval disabled by default.
+
+- URL: https://socialmediascraper.org/docs/
+- Language: Python
+- Provider: PixelForge LLC
+- Official: yes
+- Tags: social-data, request-planning, python, stdio
+- Category: Browsers, Search, and Web Automation
+- Repository: https://github.com/aistudio12/socialmediascraper-mcp
+- License: MIT
+- Pricing: freemium
+- Transport: stdio
+- Auth: none, api-key
 
 ### Solvecha
 
