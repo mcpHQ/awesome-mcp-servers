@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1088-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1089-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -47,7 +47,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (99)
 - [Filesystems and Documents](#filesystems-and-documents) (44)
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (43)
-- [Communication and Productivity](#communication-and-productivity) (147)
+- [Communication and Productivity](#communication-and-productivity) (148)
 - [AI, Agents, and Memory](#ai-agents-and-memory) (118)
 - [Data, Analytics, and BI](#data-analytics-and-bi) (141)
 - [Legal and Court Data](#legal-and-court-data) (13)
@@ -982,6 +982,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `slack` `chat` `team`
 - **[Social Post Flow](https://www.socialpostflow.com/documentation/mcp/)** `Official` `PHP` — Schedule and publish social media posts to Facebook, X, LinkedIn, Instagram, Threads, Pinterest, TikTok, Bluesky, Mastodon and more.  
   `social-media` `scheduling` `marketing` `remote`
+- **[SPclips](https://spclips.com/connector)** `Official` `TypeScript` — Turn Twitch and Kick clips into captioned 9:16 videos for TikTok, YouTube Shorts and Instagram Reels, find VOD moments from chat, edit clips in plain language, make covers and write captions.  
+  `video` `twitch` `tiktok` `clips` `remote`
 - **[Spica Post](https://spicapost.com/reference/)** `Official` `Other` — Social media scheduler for small businesses and creators: your AI assistant drafts a post per network, checks it against each network's rules, and schedules or publishes it once you approve. ([source](https://github.com/unbowedgod/spica-post-mcp))  
   `social-media` `scheduling` `marketing` `remote`
 - **[Spillmark](https://github.com/burmanharry/spillmark-mcp)** `Official` `TypeScript` — Remote MCP for free Amazon and Meta ads calculators; optional read-only brand lift and test plans.  

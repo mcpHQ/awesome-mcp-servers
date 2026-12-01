@@ -11406,6 +11406,33 @@
     ]
   },
   {
+    "name": "SPclips",
+    "url": "https://spclips.com/connector",
+    "description": "Turn Twitch and Kick clips into captioned 9:16 videos for TikTok, YouTube Shorts and Instagram Reels, find VOD moments from chat, edit clips in plain language, make covers and write captions.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "SPclips",
+    "tags": [
+      "video",
+      "twitch",
+      "tiktok",
+      "clips",
+      "remote"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://spclips.com/api/mcp"
+    }
+  },
+  {
     "name": "CodeDesign",
     "url": "https://github.com/codedesignapp/mcp",
     "description": "AI website builder: design a site from a short description, edit pages and text, check SEO issues, read form leads and analytics, and publish to your own domain.",
