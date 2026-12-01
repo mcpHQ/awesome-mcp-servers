@@ -11876,6 +11876,34 @@
     "verified": "2026-11-26"
   },
   {
+    "name": "Script.it",
+    "url": "https://script.it/MCP/",
+    "repository": "https://github.com/script-it/cli",
+    "description": "Remote MCP server that turns agent tasks into cloud automations: every step is code with its input and output saved, run on a schedule, webhook or app event.",
+    "category": "communication-and-productivity",
+    "language": "Python",
+    "provider": "Script.it",
+    "tags": [
+      "automation",
+      "workflow",
+      "agents",
+      "remote",
+      "oauth"
+    ],
+    "official": true,
+    "license": "Apache-2.0",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.script.it/mcp"
+    }
+  },
+  {
     "name": "The Network Tools",
     "url": "https://thenetworktools.com/docs/mcp",
     "description": "Hosted read-only MCP server for DNS records, MX routing, SPF/DMARC email security, HTTP security headers, and ICANN RDAP lookups.",
