@@ -12730,6 +12730,31 @@
     "repository": "https://github.com/Orkas-AI/Orkas-VideoStudio"
   },
   {
+    "name": "Eventtia",
+    "url": "https://www.eventtia.com/mcp-server/",
+    "description": "Official Eventtia MCP server to manage events, attendees, registrations, agendas, check-ins and payments on Eventtia from any AI assistant.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "Eventtia",
+    "tags": [
+      "events",
+      "event-management",
+      "registrations",
+      "check-in"
+    ],
+    "official": true,
+    "repository": "https://github.com/eventtia-tech/eventtia-mcp-server",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://connect-mcp.eventtia.com/mcp"
+    }
+  },
+  {
     "name": "House AI",
     "url": "https://www.houseaiapp.com/connector",
     "description": "AI interior and exterior design: redesign a room, house exterior or yard from a photo in 100+ styles, preview wall paint and flooring, and find real furniture and decor to match. OAuth sign-in with a House AI account.",
