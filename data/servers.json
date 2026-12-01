@@ -11876,6 +11876,32 @@
     "verified": "2026-11-26"
   },
   {
+    "name": "Tekyous",
+    "url": "https://tekyous.dev/mcp",
+    "description": "Read-only search and comparison over a scored developer tools catalogue and curated tech stacks, with stack recommendations and tech stack diagrams that open editable in the Tekyous builder.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Python",
+    "provider": "Tekyous",
+    "tags": [
+      "tech-stack",
+      "diagrams",
+      "developer-tools",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/tekyous/agent-skills",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.tekyous.dev/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "The Network Tools",
     "url": "https://thenetworktools.com/docs/mcp",
     "description": "Hosted read-only MCP server for DNS records, MX routing, SPF/DMARC email security, HTTP security headers, and ICANN RDAP lookups.",
