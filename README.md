@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1088-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1089-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -48,7 +48,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Filesystems and Documents](#filesystems-and-documents) (44)
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (43)
 - [Communication and Productivity](#communication-and-productivity) (147)
-- [AI, Agents, and Memory](#ai-agents-and-memory) (118)
+- [AI, Agents, and Memory](#ai-agents-and-memory) (119)
 - [Data, Analytics, and BI](#data-analytics-and-bi) (141)
 - [Legal and Court Data](#legal-and-court-data) (13)
 - [Security and Identity](#security-and-identity) (53)
@@ -1245,6 +1245,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `ai-models` `api-gateway` `local`
 - **[SandBase Harness](https://github.com/sandbaseai/sandbase-harness)** `Official` `TypeScript` — Self-hosted MCP bridge for agent sessions, sandboxed turns, artifacts, audit, and replay.  
   `agent-runtime` `sandbox` `audit` `replay` `self-hosted`
+- **[SaveSlot](https://github.com/fluxvita/saveslot#what-it-connects-to)** `Official` `TypeScript` — An MCP server that lets AI agents query and update shared structured records with source attribution and change history.  
+  `memory` `structured-records` `provenance` `oauth`
 - **[Screenpipe](https://github.com/screenpipe/screenpipe/tree/main/packages/screenpipe-mcp)** `Official` `TypeScript` — Search locally captured screen text and audio history via MCP under the Screenpipe Commercial License, with optional cloud features and connected AI clients able to transmit context off-device. ([source](https://github.com/screenpipe/screenpipe))  
   `memory` `screen` `audio` `local-first`
 - **[Selvedge](https://github.com/masondelan/selvedge)** `Python` — Local SQLite decision memory for coding agents to save and retrieve rationale, rejected approaches, and entity history.  
