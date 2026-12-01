@@ -467,6 +467,7 @@ Browse the web, scrape content, search, and automate browser interactions.
   `youtube` `transcripts` `video` `search` `remote`
 - **[ghost-qa](https://github.com/avivgerz-hue/ghost-qa)** `TypeScript` — Headless Playwright QA for web apps that checks console errors, network failures, layout, accessibility and Core Web Vitals across desktop, tablet and mobile in light and dark themes, with a QA health score and regression diffing.  
   `qa` `testing` `playwright` `accessibility` `browser-automation`
+- **[GMapsScraper](https://github.com/gmapsscraper/gmapsscraper-mcp)** `Official` `TypeScript` — Find Google Maps listings and export emails, phones and websites to Excel, CSV or JSON. ([source](https://gmapsscraper.io))
 - **[GoVisit Tools](https://govisit.ai/en/docs/developers/mcp/overview)** `Official` `Other` — Search destinations and places and read published travel information through a hosted, read-only MCP server.  
   `travel` `destinations` `places` `remote` `read-only`
 - **[Groundsocial](https://groundsocial.dev/docs/mcp)** `Official` `TypeScript` — Read public data from 77 platforms (Reddit, X, TikTok, Instagram, YouTube, LinkedIn, Google, Amazon) as each platform's own JSON. Remote Streamable HTTP at https://api.groundsocial.dev/mcp. ([source](https://github.com/shivanshmehendiratta/groundsocial-mcp))  
