@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1088-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1089-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -44,7 +44,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Official and Reference Servers](#official-and-reference) (11)
 - [Databases and Storage](#databases-and-storage) (19)
 - [Developer Tools and Code Intelligence](#developer-tools-and-code-intelligence) (111)
-- [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (99)
+- [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (100)
 - [Filesystems and Documents](#filesystems-and-documents) (44)
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (43)
 - [Communication and Productivity](#communication-and-productivity) (147)
@@ -535,6 +535,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `social-media` `tiktok` `instagram` `search` `remote`
 - **[Solvecha](https://solvecha.com/mcp-captcha-solver)** `Official` `Go` — Solves reCAPTCHA v2 image grids, text captchas, GeeTest sliders and FunCAPTCHA for AI agents over a hosted MCP endpoint; free tier included.  
   `captcha` `recaptcha` `browser-automation` `remote`
+- **[SovSales Radar](https://sovereignsalesswarm.de/verbinden/)** `Official` `Other` — Read-only remote MCP server for German public procurement tenders with KO-criteria checks and verbatim source citations.  
+  `procurement` `tenders` `germany` `dach` `remote`
 - **[SpecStream](https://specstream.ai/docs/mcp)** `Official` `Python` — Hosted MCP server that returns structured records from the live web for requests in plain words, with the price shown before each run and billing per delivered row. ([source](https://github.com/specstream/specstream-tools))  
   `web-data` `structured-data` `enrichment` `remote`
 - **[Tapline](https://tapline.sh/docs/mcp)** `Official` `Other` — Structured JSON from YouTube, Airbnb, TikTok, Instagram, Facebook, LinkedIn, Zillow and Google Maps. ([source](https://github.com/TaplineData/tapline-mcp))  
