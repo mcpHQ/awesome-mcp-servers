@@ -10222,6 +10222,40 @@
     ]
   },
   {
+    "name": "Sirenic",
+    "url": "https://api.sirenic.eu/en/connectors",
+    "description": "Company data from the official French and European registers for AI agents: search, profiles, filed accounts, KYB files, sanctions screening, VAT and IBAN checks; free API key, then pay per call.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "Sirenic",
+    "tags": [
+      "company-data",
+      "kyb",
+      "sanctions",
+      "vat",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/sirenic-eu/sirenic-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "sirenic-mcp"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.sirenic.eu/mcp/connecteur"
+    }
+  },
+  {
     "name": "AgentSEO",
     "url": "https://github.com/AgentSEO-dev/agentseo-clients/tree/main/packages/mcp-server",
     "description": "AgentSEO's official MCP client and hosted endpoint provide SERPs, keyword research, backlinks, rank tracking and site audits; tool calls require an AgentSEO account, API key and usage credits.",
