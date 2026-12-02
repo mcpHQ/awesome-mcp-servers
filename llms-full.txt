@@ -8185,7 +8185,7 @@ AgentSEO's official MCP client and hosted endpoint provide SERPs, keyword resear
 
 ### AI Science Tracker
 
-Search AI-enabled scientific discoveries, vulnerabilities and open research problems, each linked to original sources.
+Search AI-enabled scientific discoveries, open research problems, AI math attack results and public vulnerabilities (CVE, OSV), each linked to original sources.
 
 - URL: https://aisciencetracker.org/
 - Language: JavaScript
