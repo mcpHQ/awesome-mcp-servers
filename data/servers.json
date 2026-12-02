@@ -9839,6 +9839,35 @@
     }
   },
   {
+    "name": "All AI Data API",
+    "url": "https://github.com/aifusionone/allai-mcp",
+    "description": "Hosted MCP server with 97 tools for draft PDF/Word documents, invoices and e-invoices, SEPA, NACHA, Bacs, CPA-005 and ABA payment files, bank statement parsing (camt.053, MT940, BAI2) and IBAN/VAT checks.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "All AI LLC",
+    "tags": [
+      "finance",
+      "payments",
+      "pdf",
+      "e-invoicing",
+      "banking"
+    ],
+    "official": false,
+    "repository": "https://github.com/aifusionone/allai-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none",
+      "api-key"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://allai-api.allaihq.workers.dev/mcp"
+    }
+  },
+  {
     "name": "Open Agent API",
     "url": "https://github.com/jiangxingfan1-coder/Open-Agent-API/blob/main/docs/cli.md#mcp-and-integrations",
     "description": "Stdio bridge for a self-hosted gateway that lets MCP clients start agent runs, check their status, and read results and artifacts.",
