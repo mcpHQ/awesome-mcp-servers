@@ -8116,6 +8116,28 @@
     ]
   },
   {
+    "name": "Chrome MCP Bridge",
+    "url": "https://github.com/xiaokillua/chrome-mcp-bridge",
+    "description": "Use MCP to read, scroll, fill forms and inspect diagnostics in assigned tabs in an existing Chrome profile.",
+    "category": "browsers-search-and-web-automation",
+    "language": "TypeScript",
+    "provider": "Community",
+    "tags": [
+      "chrome",
+      "browser-automation",
+      "chrome-extension",
+      "developer-tools"
+    ],
+    "official": false,
+    "repository": "https://github.com/xiaokillua/chrome-mcp-bridge",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ]
+  },
+  {
     "name": "PlugMCP directory MCP",
     "url": "https://plugmcp.ai/directory-mcp",
     "description": "Search MCP servers and agent skills, compare them, and get install configs for Cursor, Claude, VS Code, Codex, Grok Bot and more.",
