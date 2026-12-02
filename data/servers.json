@@ -16512,6 +16512,35 @@
     "repository": "https://github.com/nirholas/universal-crypto-mcp"
   },
   {
+    "name": "FinHot",
+    "url": "https://finhot.wangdada8208.xyz/api/v1/agent",
+    "description": "Read-only bilingual finance news server covering China and global markets with hot topics, curated items, daily/weekly/monthly briefs, event timelines, search, and story details.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "FinHot",
+    "tags": [
+      "finance",
+      "market-news",
+      "china",
+      "bilingual",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/wangdada8208/finhot-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "endpoints": {
+      "streamableHttp": "https://finhot.wangdada8208.xyz/api/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
+    "verified": "2026-12-02"
+  },
+  {
     "name": "Unsora",
     "url": "https://github.com/Shipped-Studio/unsora",
     "description": "AI content generation and social media scheduling: generate images, video, talking avatars, music and voiceovers, clip long videos into shorts, and schedule posts to YouTube, TikTok, Instagram, LinkedIn and more.",
