@@ -1314,7 +1314,7 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `seo` `agent-readiness` `llms-txt` `remote`
 - **[AgentSEO](https://github.com/AgentSEO-dev/agentseo-clients/tree/main/packages/mcp-server)** `Official` `TypeScript` — AgentSEO's official MCP client and hosted endpoint provide SERPs, keyword research, backlinks, rank tracking and site audits; tool calls require an AgentSEO account, API key and usage credits. ([source](https://github.com/AgentSEO-dev/agentseo-clients))  
   `seo` `keywords` `serp` `backlinks` `remote`
-- **[AI Science Tracker](https://aisciencetracker.org/)** `JavaScript` — Search AI-enabled scientific discoveries, vulnerabilities and open research problems, each linked to original sources. ([source](https://github.com/marcello-pichini/ai-science-tracker))  
+- **[AI Science Tracker](https://aisciencetracker.org/)** `JavaScript` — Search AI-enabled scientific discoveries, open research problems, AI math attack results and public vulnerabilities (CVE, OSV), each linked to original sources. ([source](https://github.com/marcello-pichini/ai-science-tracker))  
   `science` `research` `vulnerabilities` `open-data` `remote`
 - **[AI SEO Tracker](https://aiseotracker.com/docs/mcp)** `Official` `TypeScript` — Track brand visibility, citations, prompts, competitors, and missing citation sources across ChatGPT, Perplexity, Gemini, Copilot, and Google AI Overviews. ([source](https://github.com/Illyism/aiseotracker-mcp))  
   `seo` `ai-seo` `geo` `citations` `remote`
