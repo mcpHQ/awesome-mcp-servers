@@ -12071,6 +12071,35 @@
     ]
   },
   {
+    "name": "LeanTab",
+    "url": "https://github.com/AlexanderEstrella/leantab",
+    "description": "Lets an agent use your real, logged-in Chrome through a compact text view of the page, including cross-origin iframes; each action returns only what changed. Chrome extension plus local MCP server.",
+    "category": "browsers-search-and-web-automation",
+    "language": "JavaScript",
+    "provider": "Community",
+    "tags": [
+      "browser",
+      "chrome",
+      "chrome-extension",
+      "iframes",
+      "automation"
+    ],
+    "official": false,
+    "repository": "https://github.com/AlexanderEstrella/leantab",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "leantab-mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "ExpiryRegister",
     "url": "https://expiryregister.com/docs",
     "description": "Hosted register of business expiry and renewal dates that emails each item's named owner before it is due and escalates to the next contact until someone acknowledges.",
