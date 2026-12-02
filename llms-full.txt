@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1088 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1089 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -7154,6 +7154,22 @@ AI Engineer interview questions with scoring rubrics: browse topics, get questio
 - Official: no
 - Tags: interview, education, ai-engineering, practice
 - Category: AI, Agents, and Memory
+
+### Jev Agent
+
+Independent hosted MCP service for probability-based text judgments, classification, rubric scoring, version comparison, and essay/resume evaluation; not affiliated with TypeSafe.
+
+- URL: https://jev-agent.com/jev-mcp
+- Language: TypeScript
+- Provider: Jev Agent
+- Official: no
+- Tags: judgment, classification, grading, remote
+- Category: AI, Agents, and Memory
+- License: proprietary
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: api-key
+- Streamable HTTP endpoint: https://jev-agent.com/api/mcp
 
 ### Joxo
 

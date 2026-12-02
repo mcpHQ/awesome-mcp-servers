@@ -12313,6 +12313,32 @@
     "repository": "https://github.com/cisco-open/network-sketcher"
   },
   {
+    "name": "Jev Agent",
+    "url": "https://jev-agent.com/jev-mcp",
+    "description": "Independent hosted MCP service for probability-based text judgments, classification, rubric scoring, version comparison, and essay/resume evaluation; not affiliated with TypeSafe.",
+    "category": "ai-agents-and-memory",
+    "language": "TypeScript",
+    "provider": "Jev Agent",
+    "tags": [
+      "judgment",
+      "classification",
+      "grading",
+      "remote"
+    ],
+    "official": false,
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "api-key"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://jev-agent.com/api/mcp"
+    }
+  },
+  {
     "name": "Nitrosend",
     "url": "https://docs.nitrosend.com/mcp",
     "description": "Manage email campaigns, flows, contacts, audiences, and transactional email or SMS in Nitrosend through its hosted MCP server.",
