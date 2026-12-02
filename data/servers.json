@@ -10364,6 +10364,30 @@
     ]
   },
   {
+    "name": "Launchry MCP",
+    "url": "https://launchry.dev/install/agent.md",
+    "description": "Official local MCP server for connecting Launchry accounts and browsing, checking access to, and installing versioned video production Skills.",
+    "category": "ai-agents-and-memory",
+    "language": "TypeScript",
+    "provider": "SnapSnap",
+    "tags": [
+      "agent-skills",
+      "video-production",
+      "skill-registry",
+      "stdio"
+    ],
+    "official": true,
+    "repository": "https://github.com/SnapSnap-LLC/launchry-mcp",
+    "pricing": "freemium",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "launchry-mcp@0.1.1"
+    }
+  },
+  {
     "name": "mcp-pool",
     "url": "https://github.com/yuzu-octopus/mcp-pool",
     "description": "MCP Key Pool Proxy — pool multiple API keys across upstream MCP servers to distribute rate limits. One subprocess per pool, lazy failover, per-key cooldown.",
