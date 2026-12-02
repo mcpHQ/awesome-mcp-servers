@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1088 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1089 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -2549,6 +2549,22 @@ Read public data from 77 platforms (Reddit, X, TikTok, Instagram, YouTube, Linke
 - Transport: streamable-http
 - Auth: oauth, api-key
 - Streamable HTTP endpoint: https://api.groundsocial.dev/mcp
+
+### H1DR4
+
+Hosted MCP server for finding public investigation reports, reading source-linked evidence and comparing sampled street-incident data by area. Public case reads require no account, and advanced research uses prepaid credits.
+
+- URL: https://h1dr4.dev/docs.md
+- Language: JavaScript
+- Provider: H1DR4
+- Official: yes
+- Tags: osint, research, public-records, geospatial, remote
+- Category: Browsers, Search, and Web Automation
+- Repository: https://github.com/nativ3ai/H1DR4
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://h1dr4.dev/mcp
 
 ### HolicAudit website checks
 
