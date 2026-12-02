@@ -12071,6 +12071,35 @@
     ]
   },
   {
+    "name": "China Snapshot",
+    "url": "https://china-snapshot.com/docs/mcp/overview",
+    "description": "Hosted read-only MCP server for China government publications, official indicator prints and platform attention, bilingual, each record with a first-party source URL.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "China Snapshot Limited",
+    "tags": [
+      "china",
+      "government",
+      "policy",
+      "indicators",
+      "bilingual"
+    ],
+    "official": true,
+    "repository": "https://github.com/tristan-mcinnis/china-snapshot-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://china-snapshot.com/api/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ]
+  },
+  {
     "name": "ExpiryRegister",
     "url": "https://expiryregister.com/docs",
     "description": "Hosted register of business expiry and renewal dates that emails each item's named owner before it is due and escalates to the next contact until someone acknowledges.",
