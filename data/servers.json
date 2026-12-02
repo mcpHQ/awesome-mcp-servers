@@ -11798,6 +11798,32 @@
     }
   },
   {
+    "name": "Autotouch AI",
+    "url": "https://www.autotouch.ai/docs/api/connect-chatgpt-claude",
+    "description": "Outbound harness for sales teams: find your best accounts and prospects showing intent, research and enrich them, and run sequences and tasks from any MCP client.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Python",
+    "provider": "Autotouch",
+    "tags": [
+      "sales",
+      "outbound",
+      "prospecting",
+      "crm",
+      "remote"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "endpoints": {
+      "streamableHttp": "https://app.autotouch.ai/api/connected-apps/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "Branching Story MCP",
     "url": "https://github.com/ouba-studio/branching-story-mcp",
     "description": "Zero-dependency stdio MCP server that validates branching story graphs, runs deterministic state transitions with a verifiable trace hash, detects memory drift in transcripts, and exposes the 2026 AI Story Continuity Benchmark dataset.",
