@@ -11876,6 +11876,31 @@
     "verified": "2026-11-26"
   },
   {
+    "name": "Rivalead",
+    "url": "https://rivalead.com/integrations/mcp-server",
+    "description": "Track competitor pricing and product changes, compare positioning, and prepare sales battlecards with a Rivalead workspace token.",
+    "category": "data-analytics-and-bi",
+    "language": "Python",
+    "provider": "Rivalead",
+    "tags": [
+      "competitive-intelligence",
+      "pricing",
+      "sales"
+    ],
+    "official": true,
+    "repository": "https://github.com/imiraoui/rivalead-mcp",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "api-key"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://rivalead.com/mcp"
+    }
+  },
+  {
     "name": "The Network Tools",
     "url": "https://thenetworktools.com/docs/mcp",
     "description": "Hosted read-only MCP server for DNS records, MX routing, SPF/DMARC email security, HTTP security headers, and ICANN RDAP lookups.",
