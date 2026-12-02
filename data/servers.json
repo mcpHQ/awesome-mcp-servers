@@ -11572,6 +11572,40 @@
     }
   },
   {
+    "name": "doc.cheap",
+    "url": "https://doc.cheap/mcp",
+    "description": "Reads passports, ID cards and driver's licences from an image and returns the printed fields and the MRZ as structured JSON, hosted or over stdio.",
+    "category": "security-and-identity",
+    "language": "TypeScript",
+    "provider": "doc.cheap",
+    "tags": [
+      "passport",
+      "ocr",
+      "mrz",
+      "id-card",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/cheap-doc/ocr-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@doc-cheap/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.doc.cheap/mcp"
+    }
+  },
+  {
     "name": "Measles Cases by State Outbreak MCP",
     "url": "https://github.com/theluckystrike/measles-cases-by-state-outbreak-mcp",
     "description": "CDC confirmed US measles cases by state, outbreak counts, hospitalizations, weekly trends and kindergarten MMR vaccination rates.",
