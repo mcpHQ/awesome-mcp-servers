@@ -864,8 +864,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `phone-calls` `human-in-the-loop` `remote` `business`
 - **[Impulse](https://www.impulse-interactive.com/product/mcp-server)** `Official` `Other` — Hosted MCP for Impulse event pages, emails, guests, and check-in. ([source](https://github.com/impul-co/impulse-mcp))  
   `events` `registration` `email` `guests` `check-in`
-- **[Inbox Switchboard](https://github.com/kowalcg/inbox-switchboard)** `JavaScript` — Connect any number of Gmail and Google Workspace mailboxes through one local MCP server: search, read, label, draft, reply and send, with an optional drafts-only mode.  
-  `gmail` `email` `google-workspace` `multiple-accounts`
+- **[Inbox Switchboard](https://github.com/kowalcg/inbox-switchboard)** `JavaScript` — Connect Gmail, Outlook, Microsoft 365, iCloud, Yahoo and any IMAP mailbox through one local MCP server: search one inbox or all of them, read, file, attach and save files, draft, unsubscribe and send, with an optional drafts-only mode.  
+  `gmail` `outlook` `imap` `icloud` `yahoo-mail` `email` `google-workspace` `multiple-accounts`
 - **[InsertChat](https://insertchat.com)** `Official` `TypeScript` — AI receptionist and AI chatbot: triage calls and chats that need you, draft replies, look up leads, review reports, and train your assistant on web pages.  
   `customer-support` `receptionist` `crm` `remote` `oauth`
 - **[KanbanMCP](https://kanbanmcp.com/docs/connect)** `Official` `Other` — Hosted kanban board with a remote MCP server where AI agents claim cards, check in while they work, and hand off with notes.  

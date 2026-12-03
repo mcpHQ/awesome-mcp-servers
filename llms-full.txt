@@ -5156,13 +5156,13 @@ Hosted MCP for Impulse event pages, emails, guests, and check-in.
 
 ### Inbox Switchboard
 
-Connect any number of Gmail and Google Workspace mailboxes through one local MCP server: search, read, label, draft, reply and send, with an optional drafts-only mode.
+Connect Gmail, Outlook, Microsoft 365, iCloud, Yahoo and any IMAP mailbox through one local MCP server: search one inbox or all of them, read, file, attach and save files, draft, unsubscribe and send, with an optional drafts-only mode.
 
 - URL: https://github.com/kowalcg/inbox-switchboard
 - Language: JavaScript
 - Provider: Greg Kowalczyk
 - Official: no
-- Tags: gmail, email, google-workspace, multiple-accounts
+- Tags: gmail, outlook, imap, icloud, yahoo-mail, email, google-workspace, multiple-accounts
 - Category: Communication and Productivity
 - License: MIT
 - Pricing: free
