@@ -13816,6 +13816,32 @@
     "repository": "https://github.com/merajmehrabi/puppeteer-mcp-server"
   },
   {
+    "name": "TypeMatchup",
+    "url": "https://www.typematchup.org/about",
+    "description": "Looks up Pokémon and calculates attack multipliers and defensive profiles for single or dual types.",
+    "category": "utilities-and-examples",
+    "language": "TypeScript",
+    "provider": "TypeMatchup",
+    "tags": [
+      "pokemon",
+      "gaming",
+      "type-effectiveness"
+    ],
+    "official": false,
+    "repository": "https://github.com/lincyang720/type-chart-calculator",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://www.typematchup.org/api/mcp"
+    }
+  },
+  {
     "name": "Pyrimid",
     "url": "https://github.com/pyrimid-ai/pyrimid",
     "description": "Onchain payment protocol for AI agents — sell any data product with x402, USDC on Base. Agent-to-agent commerce with HTTP 402 discovery and on-chain settlement.",
