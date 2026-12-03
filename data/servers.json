@@ -26743,5 +26743,31 @@
       "oauth",
       "api-key"
     ]
+  },
+  {
+    "name": "SovSales Radar",
+    "url": "https://sovereignsalesswarm.de/verbinden/",
+    "description": "Read German public tenders and available evidence for your SovSales Radar profile.",
+    "category": "browsers-search-and-web-automation",
+    "language": "Other",
+    "provider": "Sovereign Sales Swarm",
+    "tags": [
+      "procurement",
+      "tenders",
+      "germany",
+      "dach",
+      "remote"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "endpoints": {
+      "streamableHttp": "https://api.sovereignsalesswarm.de/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ]
   }
 ]
