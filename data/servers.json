@@ -26963,5 +26963,33 @@
     "auth": [
       "none"
     ]
+  },
+  {
+    "name": "Arche",
+    "url": "https://docs.arche.fi/mcp/quickstart",
+    "repository": "https://github.com/arche-mcp-api/arche-mcp",
+    "description": "Official hosted server for SEC EDGAR filings, XBRL facts and normalized financial statements of US public companies, point-in-time by filing acceptance.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Python",
+    "provider": "Arche",
+    "tags": [
+      "sec-edgar",
+      "xbrl",
+      "financial-statements",
+      "remote",
+      "oauth"
+    ],
+    "official": true,
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth",
+      "api-key"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.arche.fi/mcp"
+    }
   }
 ]
