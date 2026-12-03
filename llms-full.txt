@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1133 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1134 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -12797,6 +12797,24 @@ Observed US prescription prices by pharmacy chain with the date seen, the free F
 - Transport: streamable-http, stdio
 - Auth: none, api-key
 - Install: uvx finerx-mcp
+
+### FinHot
+
+Read-only bilingual finance news server covering China and global markets with hot topics, curated items, daily/weekly/monthly briefs, event timelines, search, and story details.
+
+- URL: https://finhot.wangdada8208.xyz/api/v1/agent
+- Language: Other
+- Provider: FinHot
+- Official: yes
+- Tags: finance, market-news, china, bilingual, remote
+- Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/wangdada8208/finhot-mcp
+- License: MIT
+- Pricing: free
+- Transport: streamable-http
+- Auth: none
+- Verified: 2026-12-02
+- Streamable HTTP endpoint: https://finhot.wangdada8208.xyz/api/mcp
 
 ### FirstSales MCP
 
