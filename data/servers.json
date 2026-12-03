@@ -9515,6 +9515,33 @@
     ]
   },
   {
+    "name": "DilutionScan",
+    "url": "https://dilutionscan.com/ai-agents",
+    "description": "Read-only small-cap US dilution research from SEC filings: warrants, convertibles, shelf and ATM capacity, cash runway, float and reverse splits, each figure cited to its filing.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "Signal8",
+    "tags": [
+      "finance",
+      "stocks",
+      "sec-filings",
+      "dilution",
+      "remote"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "paid",
+    "endpoints": {
+      "streamableHttp": "https://mcp.dilutionscan.com/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "Domain Search King",
     "url": "https://github.com/johnsmalls22-rgb/domain-search-king-mcp",
     "description": "Suggests .com domain names and returns only those currently available to register, checked against the Verisign RDAP registry; hosted, no API key.",
