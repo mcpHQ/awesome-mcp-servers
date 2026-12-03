@@ -9019,6 +9019,39 @@
     ]
   },
   {
+    "name": "ZeroBounce MCP",
+    "url": "https://github.com/zerobounce/zerobounce-mcp",
+    "description": "Official ZeroBounce server to validate, score and find email addresses, clean lists in bulk, and run inbox placement tests and email warmup.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "ZeroBounce",
+    "tags": [
+      "email",
+      "email-validation",
+      "deliverability",
+      "marketing"
+    ],
+    "official": true,
+    "repository": "https://github.com/zerobounce/zerobounce-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.zerobounce.net/mcp"
+    },
+    "install": {
+      "command": "npx",
+      "package": "@zerobounce/mcp"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "BrewPage",
     "url": "https://github.com/kochetkov-ma/brewpage-openapi",
     "description": "Publish HTML pages, Markdown, static sites, files, JSON and key-value data to free temporary HTTPS links with no signup or API key; content expires after a set TTL.",
