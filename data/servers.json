@@ -27404,5 +27404,34 @@
     "auth": [
       "none"
     ]
+  },
+  {
+    "name": "Minimo",
+    "url": "https://www.minimo.it/mcp",
+    "description": "Hosted MCP server to run email, WhatsApp and SMS campaigns, automations, contacts and the shared inbox of a Minimo workspace from Claude, ChatGPT or Cursor.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "Minimo",
+    "tags": [
+      "email",
+      "whatsapp",
+      "marketing-automation",
+      "sms",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/thebareminimo/minimo-mcp",
+    "license": "proprietary",
+    "pricing": "freemium",
+    "endpoints": {
+      "streamableHttp": "https://api.minimo.it/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
   }
 ]
