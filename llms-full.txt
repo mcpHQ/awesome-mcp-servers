@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1131 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1132 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -10911,6 +10911,24 @@ Start autonomous AI pentest runs, poll status, list campaigns and read findings 
 - Tags: pentest, vulnerabilities, security, stdio
 - Category: Security and Identity
 - Transport: stdio
+
+### doc.cheap
+
+Reads passports, ID cards and driver's licences from an image and returns the printed fields and the MRZ as structured JSON, hosted or over stdio.
+
+- URL: https://doc.cheap/mcp
+- Language: TypeScript
+- Provider: doc.cheap
+- Official: yes
+- Tags: passport, ocr, mrz, id-card, remote
+- Category: Security and Identity
+- Repository: https://github.com/cheap-doc/ocr-mcp
+- License: MIT
+- Pricing: freemium
+- Transport: stdio, streamable-http
+- Auth: none, api-key
+- Install: npx @doc-cheap/mcp
+- Streamable HTTP endpoint: https://mcp.doc.cheap/mcp
 
 ### Domain Mail Check
 
