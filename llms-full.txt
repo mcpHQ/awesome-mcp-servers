@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1175 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1176 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -6748,6 +6748,24 @@ Manage Todoist tasks, projects, and due dates from AI assistants.
 - Official: no
 - Tags: tasks, productivity, todoist
 - Category: Communication and Productivity
+
+### TokPortal
+
+Schedule posts and track results on TikTok and Instagram accounts operated by human managers.
+
+- URL: https://developers.tokportal.com/mcp
+- Language: TypeScript
+- Provider: TokPortal
+- Official: yes
+- Tags: social-media, tiktok, instagram
+- Category: Communication and Productivity
+- Repository: https://github.com/tokportal/tokportal-mcp
+- License: MIT
+- Transport: streamable-http, stdio
+- Auth: oauth, api-key
+- Install: npx tokportal-mcp
+- Verified: 2026-12-03
+- Streamable HTTP endpoint: https://app.tokportal.com/api/ext/mcp
 
 ### Umless
 

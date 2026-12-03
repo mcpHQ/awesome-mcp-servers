@@ -27345,5 +27345,37 @@
     "transport": [
       "stdio"
     ]
+  },
+  {
+    "name": "TokPortal",
+    "url": "https://developers.tokportal.com/mcp",
+    "description": "Schedule posts and track results on TikTok and Instagram accounts operated by human managers.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "TokPortal",
+    "official": true,
+    "tags": [
+      "social-media",
+      "tiktok",
+      "instagram"
+    ],
+    "repository": "https://github.com/tokportal/tokportal-mcp",
+    "license": "MIT",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://app.tokportal.com/api/ext/mcp"
+    },
+    "install": {
+      "command": "npx",
+      "package": "tokportal-mcp"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ],
+    "verified": "2026-12-03"
   }
 ]
