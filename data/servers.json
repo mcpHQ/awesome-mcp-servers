@@ -7457,6 +7457,32 @@
     }
   },
   {
+    "name": "SaveSlot",
+    "url": "https://github.com/fluxvita/saveslot#what-it-connects-to",
+    "description": "An MCP server that lets AI agents query and update shared structured records with source attribution and change history.",
+    "category": "ai-agents-and-memory",
+    "language": "TypeScript",
+    "provider": "FluxVita",
+    "tags": [
+      "memory",
+      "structured-records",
+      "provenance",
+      "oauth"
+    ],
+    "official": true,
+    "repository": "https://github.com/fluxvita/saveslot",
+    "license": "Apache-2.0",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.saveslot.ai/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "Coding Tools MCP",
     "url": "https://github.com/mybolide/coding-tools-mcp",
     "description": "Rust + Tauri 2 desktop app that turns a local project into an MCP workspace for AI agents: file read/edit, command and test execution, Git status, and project-local history sessions that restore context in a new conversation.",
