@@ -43,6 +43,36 @@
     ]
   },
   {
+    "name": "ZUGFeRD-Bereit",
+    "url": "https://zugferd-bereit.de/llms.txt",
+    "description": "Validates and creates German ZUGFeRD 2.4 PDF/A-3 and XRechnung 3.0.2 e-invoices (EN 16931, KoSIT 1.6.3, veraPDF). Free validation & preview; EUR 1.00 net Single Orders or paid API key.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "ZUGFeRD-Bereit",
+    "tags": [
+      "zugferd",
+      "xrechnung",
+      "e-invoice",
+      "germany",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/lamcearber-spec/zugferd-bereit-mcp",
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://zugferd-bereit.de/api/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
     "name": "Smarty Pants Network (smartypants.network)",
     "url": "https://smartypants.network/docs/agents",
     "description": "Hosted MCP server for Smarty Pants Network: run open AI models on Apple Silicon Macs (prompts, embeddings, reranking, batch), find a model for a task, and compare per-token prices.",
