@@ -9930,6 +9930,34 @@
     }
   },
   {
+    "name": "xsi Google Ads Transparency",
+    "url": "https://github.com/xsi-hq/google-ads-transparency-mcp",
+    "description": "Remote MCP server on Apify that returns a website's or advertiser's Google ads from the Google Ads Transparency Center as flat rows: ad copy, winning, new and stopped ads, promo codes and EU impression data.",
+    "category": "data-analytics-and-bi",
+    "language": "JavaScript",
+    "provider": "xsi",
+    "tags": [
+      "google-ads",
+      "ad-library",
+      "competitor-research",
+      "apify",
+      "remote"
+    ],
+    "official": false,
+    "repository": "https://github.com/xsi-hq/google-ads-transparency-mcp",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://xsi--google-ads-transparency.apify.actor/mcp"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
     "name": "Open Agent API",
     "url": "https://github.com/jiangxingfan1-coder/Open-Agent-API/blob/main/docs/cli.md#mcp-and-integrations",
     "description": "Stdio bridge for a self-hosted gateway that lets MCP clients start agent runs, check their status, and read results and artifacts.",
