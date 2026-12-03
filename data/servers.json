@@ -9442,6 +9442,7 @@
       "oauth"
     ]
   },
+  {"name": "Tenmomo Consumer Fees", "url": "https://github.com/ts7fx/tenmomo-consumer-fee-datasets-2026", "description": "Query 26 CC BY 4.0 datasets on US consumer fees and retail return policies with an offline Node.js MCP server and CLI.", "category": "finance-commerce-and-business-apps", "language": "TypeScript", "provider": "Tenmomo LLC", "tags": ["consumer-fees", "return-policies", "retail", "offline"], "official": true, "repository": "https://github.com/ts7fx/tenmomo-consumer-fee-datasets-2026", "pricing": "free", "transport": ["stdio"], "auth": ["none"]},
   {
     "name": "LurkAPI",
     "url": "https://lurkapi.com/docs",
