@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1114 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1115 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -12256,6 +12256,22 @@ Read-only Solana risk verdicts for launches, tokens, wallets, pools and swaps; a
 - Transport: streamable-http
 - Auth: none, api-key
 - Streamable HTTP endpoint: https://api.dexra.dev/mcp
+
+### DilutionScan
+
+Read-only small-cap US dilution research from SEC filings: warrants, convertibles, shelf and ATM capacity, cash runway, float and reverse splits, each figure cited to its filing.
+
+- URL: https://dilutionscan.com/ai-agents
+- Language: TypeScript
+- Provider: Signal8
+- Official: yes
+- Tags: finance, stocks, sec-filings, dilution, remote
+- Category: Finance, Commerce, and Business Apps
+- License: proprietary
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://mcp.dilutionscan.com/mcp
 
 ### Dropify
 
