@@ -26575,5 +26575,34 @@
     "auth": [
       "none"
     ]
+  },
+  {
+    "name": "Publora",
+    "url": "https://github.com/publora/mcp-server",
+    "description": "Hosted MCP server to draft, schedule and publish posts to LinkedIn, X, Instagram, Threads, TikTok, YouTube, Facebook, Bluesky, Mastodon and Telegram, with media uploads, post and profile stats, and agency workspaces with approvals.",
+    "category": "communication-and-productivity",
+    "language": "JavaScript",
+    "provider": "Publora",
+    "tags": [
+      "social-media",
+      "scheduling",
+      "publishing",
+      "remote",
+      "oauth"
+    ],
+    "official": true,
+    "repository": "https://github.com/publora/mcp-server",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.publora.com/mcp"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
   }
 ]
