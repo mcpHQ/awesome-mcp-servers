@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1098 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1099 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -9446,6 +9446,23 @@ CDC confirmed US measles cases by state, outbreak counts, hospitalizations, week
 - Transport: streamable-http, stdio
 - Auth: none
 - Streamable HTTP endpoint: https://measles-cases-by-state-outbreak-mcp.lipmichal.workers.dev/mcp
+
+### MentionsAPI
+
+Hosted MCP server that tracks brand mentions, rank, and citations across ChatGPT, Claude, Gemini, and Perplexity. OAuth or API key; 300 free credits on signup.
+
+- URL: https://mentionsapi.com/docs/mcp
+- Language: TypeScript
+- Provider: MentionsAPI
+- Official: yes
+- Tags: ai-visibility, brand-monitoring, geo, remote, oauth
+- Category: Data, Analytics, and BI
+- License: MIT
+- Pricing: freemium
+- Transport: streamable-http, stdio
+- Auth: oauth, api-key
+- Install: npx @mentionsapi/mcp
+- Streamable HTTP endpoint: https://api.mentionsapi.com/mcp
 
 ### Metabase MCP Server
 
