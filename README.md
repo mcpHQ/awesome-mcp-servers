@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1154-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1155-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -53,7 +53,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Legal and Court Data](#legal-and-court-data) (13)
 - [Security and Identity](#security-and-identity) (58)
 - [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (253)
-- [Utilities and Examples](#utilities-and-examples) (57)
+- [Utilities and Examples](#utilities-and-examples) (58)
 - [Logistics and Shipping](#logistics-and-shipping) (4)
 
 <a id="official-and-reference"></a>
@@ -2346,6 +2346,8 @@ Helpful utilities, templates, and starter servers for learning MCP.
   `sql` `integration` `local`
 - **[Appy Smart Links](https://appy.to/docs/mcp)** `Official` `Go` — Create and edit device-aware smart links and inspect click analytics from MCP clients; install attribution requires an Enterprise plan.  
   `smart-links` `deep-linking` `click-analytics` `app-attribution` `remote`
+- **[Arteon Tools](https://arteontools.com/ai-assistants)** `Official` `TypeScript` — Hosted read-only server that converts units, counts words, scores readability, checks WCAG contrast and converts colors and Roman numerals. ([source](https://github.com/OskarWiktor/arteontools))  
+  `unit-conversion` `text-analysis` `readability` `accessibility` `color`
 - **[CareClinic Health Tracker](https://github.com/tandemloop/careclinic_mcp)** `Other` — Track symptoms, mood, medications, and wellness patterns through a remote OAuth MCP server.  
   `health` `tracking` `oauth` `wellness`
 - **[Christian Pure](https://github.com/christianpure/connector)** `Official` `PHP` — Written prayers for a need, Bible verses by subject, and Christian articles on faith and church history from christianpure.com. Free hosted read-only server, no key.  

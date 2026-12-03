@@ -26769,5 +26769,33 @@
     "auth": [
       "oauth"
     ]
+  },
+  {
+    "name": "Arteon Tools",
+    "url": "https://arteontools.com/ai-assistants",
+    "description": "Hosted read-only server that converts units, counts words, scores readability, checks WCAG contrast and converts colors and Roman numerals.",
+    "category": "utilities-and-examples",
+    "language": "TypeScript",
+    "provider": "Arteon",
+    "tags": [
+      "unit-conversion",
+      "text-analysis",
+      "readability",
+      "accessibility",
+      "color"
+    ],
+    "official": true,
+    "repository": "https://github.com/OskarWiktor/arteontools",
+    "license": "proprietary",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://arteontools.com/mcp"
+    }
   }
 ]
