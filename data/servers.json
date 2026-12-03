@@ -15958,6 +15958,33 @@
     ]
   },
   {
+    "name": "SplitScanner",
+    "url": "https://splitscanner.com/ai-agents",
+    "description": "Read-only US reverse stock split research: upcoming calendar with stage, ratio and approval route, ended splits, split history and post-split moves, each row cited to its SEC filing or exchange notice.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "Signal8",
+    "tags": [
+      "finance",
+      "stocks",
+      "sec-filings",
+      "reverse-splits",
+      "remote"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "paid",
+    "endpoints": {
+      "streamableHttp": "https://mcp.splitscanner.com/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "Waspes",
     "url": "https://waspes.com/api",
     "description": "AI website builder, 3D model generator, and Roblox Studio asset pipeline MCP server.",

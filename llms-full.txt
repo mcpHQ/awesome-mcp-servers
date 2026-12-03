@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1115 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1116 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -14297,6 +14297,22 @@ Source, list, and run a trading-card store through MCP with market research, inv
 - Official: yes
 - Tags: trading-cards, market-data, inventory, ecommerce, remote
 - Category: Finance, Commerce, and Business Apps
+
+### SplitScanner
+
+Read-only US reverse stock split research: upcoming calendar with stage, ratio and approval route, ended splits, split history and post-split moves, each row cited to its SEC filing or exchange notice.
+
+- URL: https://splitscanner.com/ai-agents
+- Language: TypeScript
+- Provider: Signal8
+- Official: yes
+- Tags: finance, stocks, sec-filings, reverse-splits, remote
+- Category: Finance, Commerce, and Business Apps
+- License: proprietary
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://mcp.splitscanner.com/mcp
 
 ### Sprout
 
