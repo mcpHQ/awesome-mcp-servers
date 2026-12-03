@@ -5277,6 +5277,30 @@
     ]
   },
   {
+    "name": "Buildary",
+    "url": "https://registry.modelcontextprotocol.io/v0.1/servers/dev.buildary%2Fmcp/versions/latest",
+    "description": "Make images, videos, voice and music from your AI app with your Buildary account.",
+    "category": "ai-agents-and-memory",
+    "language": "TypeScript",
+    "provider": "Buildary",
+    "tags": [
+      "image-generation",
+      "video-generation",
+      "voiceover",
+      "music"
+    ],
+    "official": true,
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.buildary.dev/mcp"
+    }
+  },
+  {
     "name": "Mailcoach",
     "url": "https://www.mailcoach.app/resources/learn-mailcoach/integrations/mcp-server/",
     "description": "Read Mailcoach email lists, subscribers, campaigns, statistics and transactional mail logs, and create draft campaigns, templates and test sends; it cannot send a campaign to a full list.",
