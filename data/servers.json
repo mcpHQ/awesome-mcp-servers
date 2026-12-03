@@ -13177,6 +13177,35 @@
     ]
   },
   {
+    "name": "GWIX",
+    "url": "https://gwix.ai/mcp",
+    "description": "Hosted MCP server for curated market intelligence with citations: pay, hiring, workforce and government economic data for over 240 countries and major territories.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "GWIX",
+    "tags": [
+      "labor-market",
+      "salary",
+      "hiring",
+      "workforce",
+      "economic-data"
+    ],
+    "official": true,
+    "repository": "https://github.com/GWIX-ai/gwix-mcp",
+    "license": "proprietary",
+    "pricing": "freemium",
+    "endpoints": {
+      "streamableHttp": "https://api.gwix.ai/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "EverythingConnect Deconstructor",
     "url": "https://github.com/jiangxingfan1-coder/EverythingConnect",
     "description": "Local MCP server for inspecting application metadata and drafting ConnectIR definitions; requires local setup and approved read roots.",
