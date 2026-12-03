@@ -6445,6 +6445,29 @@
     "repository": "https://github.com/nickgeorgeseo/mcp-gatehouse"
   },
   {
+    "name": "gatehouse-issuer",
+    "url": "https://github.com/nickgeorgeseo/gatehouse-issuer",
+    "description": "Self-hosted OAuth token issuer for MCP servers and AI agents: agents trade the user's token (RFC 8693) for a 5-minute ES256 token bound to one MCP server, which the server checks offline against the issuer's JWKS.",
+    "category": "security-and-identity",
+    "language": "Python",
+    "provider": "Community",
+    "tags": [
+      "oauth",
+      "jwt",
+      "token-exchange",
+      "security",
+      "python"
+    ],
+    "official": false,
+    "repository": "https://github.com/nickgeorgeseo/gatehouse-issuer",
+    "license": "MIT",
+    "pricing": "free",
+    "install": {
+      "command": "pip",
+      "package": "gatehouse-issuer"
+    }
+  },
+  {
     "name": "Proxies.sx",
     "url": "https://agents.proxies.sx/mcp/",
     "description": "Mobile and residential proxies for agents, metered per GB: check live stock by country, build rotating or sticky HTTP and SOCKS5 proxy URLs, rotate IPs, read usage and gateway errors, and rent a dedicated 4G/5G modem by day, week or month.",

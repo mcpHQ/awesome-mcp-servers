@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1104 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1105 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -10735,6 +10735,20 @@ Verifies ML-DSA-65 (FIPS 204) signed agent receipts offline and exposes pay-per-
 - Category: Security and Identity
 - Pricing: paid
 - Install: npx @fractalai/agent-passport-mcp
+
+### gatehouse-issuer
+
+Self-hosted OAuth token issuer for MCP servers and AI agents: agents trade the user's token (RFC 8693) for a 5-minute ES256 token bound to one MCP server, which the server checks offline against the issuer's JWKS.
+
+- URL: https://github.com/nickgeorgeseo/gatehouse-issuer
+- Language: Python
+- Provider: Community
+- Official: no
+- Tags: oauth, jwt, token-exchange, security, python
+- Category: Security and Identity
+- License: MIT
+- Pricing: free
+- Install: pip gatehouse-issuer
 
 ### GridZen Verification
 
