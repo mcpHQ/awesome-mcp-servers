@@ -3831,6 +3831,32 @@
     "pricing": "paid"
   },
   {
+    "name": "Google Hotels Search (AlphaOSINT)",
+    "url": "https://alphaosint.com/sources/google-hotels-api/",
+    "description": "Searches Google Hotels for a place and dates and returns hotels and vacation rentals with nightly prices, ratings, amenities and property details, plus optional reviews and photos, served as a remote MCP tool on Apify.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Python",
+    "provider": "AlphaOSINT",
+    "tags": [
+      "hotels",
+      "travel",
+      "vacation-rentals",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com/?tools=johnvc/google-hotels-search-scraper"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "Google Maps MCP Server",
     "url": "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/google-maps",
     "description": "Geocoding, directions, and place search via Google Maps.",
