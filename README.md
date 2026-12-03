@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1112-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1113-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -53,7 +53,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Legal and Court Data](#legal-and-court-data) (13)
 - [Security and Identity](#security-and-identity) (55)
 - [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (241)
-- [Utilities and Examples](#utilities-and-examples) (55)
+- [Utilities and Examples](#utilities-and-examples) (56)
 - [Logistics and Shipping](#logistics-and-shipping) (3)
 
 <a id="official-and-reference"></a>
@@ -2304,6 +2304,8 @@ Helpful utilities, templates, and starter servers for learning MCP.
   `tattoo` `design` `printables` `remote`
 - **[LFG Atlas](https://lfgatlas.pages.dev/developers/)** `Official` `Other` — Find LFG groups for 110 games, official game news, live player counts and what's hot.  
   `gaming` `lfg` `news` `remote`
+- **[Lissin](https://github.com/lissin-audio-mcp/lissin-mcp)** `Official` `Other` — Hosted MCP server that creates podcasts and spoken audio shows from any topic, question or source: it researches, writes and voices the episode.  
+  `podcast` `audio` `text-to-speech` `remote`
 - **[LogoAPI.sh](https://logoapi.sh/docs/mcp)** `Official` `JavaScript` — Company logos for agents: get a logo by domain, search brands by name, or fetch a favicon, as SVG or PNG URLs. Free, no API key.  
   `logos` `branding` `images` `remote`
 - **[MakeItSay](https://makeitsay.com/docs/mcp)** `Official` `TypeScript` — Change the words in a screenshot or photo and keep the original font and layout, through a remote MCP server. ([source](https://github.com/makeitsay/makeitsay-mcp))  
