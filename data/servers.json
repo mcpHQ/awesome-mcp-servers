@@ -27130,5 +27130,32 @@
     "endpoints": {
       "streamableHttp": "https://allai-api.allaihq.workers.dev/mcp"
     }
+  },
+  {
+    "name": "Graviola",
+    "url": "https://graviola.dev/product",
+    "description": "Hosted MCP for recruiting and B2B prospecting: search professional profiles, build candidate or prospect shortlists, retrieve available contact details, and run authorized email sequences through connected mailboxes.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "Heuv Technologies",
+    "tags": [
+      "recruiting",
+      "people-search",
+      "sales",
+      "remote",
+      "oauth"
+    ],
+    "official": true,
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth",
+      "api-key"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.graviola.dev/api/mcp"
+    }
   }
 ]
