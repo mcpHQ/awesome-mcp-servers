@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1128 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1129 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -6237,6 +6237,22 @@ Remote MCP for free Amazon and Meta ads calculators; optional read-only brand li
 - Official: yes
 - Tags: amazon, meta-ads, roas, holdout, remote
 - Category: Communication and Productivity
+
+### Spreadcast
+
+Official hosted server for designing, writing and scheduling social media posts to Instagram, Facebook, LinkedIn, TikTok, YouTube, Threads, Pinterest, Bluesky, Mastodon, Telegram and Discord, and reading how past posts did.
+
+- URL: https://spreadcast.app/docs/connect-ai-assistant
+- Language: Other
+- Provider: Spreadcast
+- Official: yes
+- Tags: social-media, scheduling, marketing, remote, oauth
+- Category: Communication and Productivity
+- License: proprietary
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://spreadcast.app/api/mcp
 
 ### SwarmMemo
 
