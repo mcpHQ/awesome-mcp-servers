@@ -44,6 +44,36 @@
     ]
   },
   {
+    "name": "ZUGFeRD-Bereit",
+    "url": "https://zugferd-bereit.de/llms.txt",
+    "description": "Validates and creates German ZUGFeRD 2.4 PDF/A-3 and XRechnung 3.0.2 e-invoices (EN 16931, KoSIT 1.6.3, veraPDF). Free validation & preview; EUR 1.00 net Single Orders or paid API key.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "ZUGFeRD-Bereit",
+    "tags": [
+      "zugferd",
+      "xrechnung",
+      "e-invoice",
+      "germany",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/lamcearber-spec/zugferd-bereit-mcp",
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://zugferd-bereit.de/api/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
     "name": "Smarty Pants Network (smartypants.network)",
     "url": "https://smartypants.network/docs/agents",
     "description": "Hosted MCP server for Smarty Pants Network: run open AI models on Apple Silicon Macs (prompts, embeddings, reranking, batch), find a model for a task, and compare per-token prices.",
@@ -5275,6 +5305,30 @@
     "transport": [
       "stdio"
     ]
+  },
+  {
+    "name": "Buildary",
+    "url": "https://registry.modelcontextprotocol.io/v0.1/servers/dev.buildary%2Fmcp/versions/latest",
+    "description": "Make images, videos, voice and music from your AI app with your Buildary account.",
+    "category": "ai-agents-and-memory",
+    "language": "TypeScript",
+    "provider": "Buildary",
+    "tags": [
+      "image-generation",
+      "video-generation",
+      "voiceover",
+      "music"
+    ],
+    "official": true,
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.buildary.dev/mcp"
+    }
   },
   {
     "name": "Mailcoach",
@@ -10629,6 +10683,32 @@
     "repository": "https://github.com/mailveri/mailveri-mcp"
   },
   {
+    "name": "AI Training Pay",
+    "url": "https://www.aitrainingpay.com/developers",
+    "description": "Search open AI training jobs and the hourly pay each listing states, read from the public job boards of 16 platforms, with pay medians by field and platform; no key needed.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "AI Training Pay",
+    "tags": [
+      "jobs",
+      "pay",
+      "ai-training",
+      "open-data",
+      "remote"
+    ],
+    "official": true,
+    "endpoints": {
+      "streamableHttp": "https://www.aitrainingpay.com/api/mcp"
+    },
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "ReadShore",
     "url": "https://readshore.app/connect-ai-assistants/",
     "description": "Search, read and save to your own ReadShore read-later library: summaries, analysis and original text with numbered passages for citation. Adds links only; cannot delete.",
@@ -13886,6 +13966,34 @@
     ]
   },
   {
+    "name": "CryptoKeyhole",
+    "url": "https://cryptokeyhole.com/mcp/",
+    "description": "Read-only crypto market and on-chain data for Bitcoin, Ethereum and more, with on-chain metrics calculated from its own full nodes; free data needs no account or API key.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Python",
+    "provider": "CryptoKeyhole",
+    "tags": [
+      "crypto",
+      "bitcoin",
+      "ethereum",
+      "on-chain",
+      "market-data"
+    ],
+    "official": true,
+    "repository": "https://github.com/cryptokeyhole/cryptokeyhole-mcp",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none",
+      "api-key"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://cryptokeyhole.com/api/v1/mcp"
+    }
+  },
+  {
     "name": "PandaStock",
     "url": "https://github.com/D-Asce/pandastocksdk",
     "description": "A-share real-time market data MCP server with NATS-pushed quotes, Level2, DDX big orders, money flow and AI stock screening; 176 server-side endpoints, 22 open endpoints, free public test account.",
@@ -14489,6 +14597,35 @@
       "sql"
     ],
     "official": true
+  },
+  {
+    "name": "ChordSI",
+    "url": "https://chordsi.xyz",
+    "description": "Hosted MCP server for Chord's store of web3 Agent Skills: search and install skills for token safety checks, wallet PnL, smart money, market maps and swaps the user's own wallet signs.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "Chord",
+    "tags": [
+      "web3",
+      "crypto",
+      "defi",
+      "agent-skills",
+      "trading"
+    ],
+    "official": true,
+    "endpoints": {
+      "streamableHttp": "https://chordsi.xyz/mcp"
+    },
+    "repository": "https://github.com/tuantqse90/chordsi",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none",
+      "api-key"
+    ]
   },
   {
     "name": "Landed MCP",

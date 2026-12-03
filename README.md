@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1141-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1146-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -48,11 +48,11 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Filesystems and Documents](#filesystems-and-documents) (44)
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (43)
 - [Communication and Productivity](#communication-and-productivity) (153)
-- [AI, Agents, and Memory](#ai-agents-and-memory) (121)
+- [AI, Agents, and Memory](#ai-agents-and-memory) (122)
 - [Data, Analytics, and BI](#data-analytics-and-bi) (146)
 - [Legal and Court Data](#legal-and-court-data) (13)
 - [Security and Identity](#security-and-identity) (58)
-- [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (248)
+- [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (252)
 - [Utilities and Examples](#utilities-and-examples) (57)
 - [Logistics and Shipping](#logistics-and-shipping) (4)
 
@@ -1137,6 +1137,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `playbooks` `agents` `remote`
 - **[Branching Story MCP](https://github.com/ouba-studio/branching-story-mcp)** `Official` `Python` — Zero-dependency stdio MCP server that validates branching story graphs, runs deterministic state transitions with a verifiable trace hash, detects memory drift in transcripts, and exposes the 2026 AI Story Continuity Benchmark dataset.  
   `interactive-fiction` `story-engine` `benchmark` `stdio` `state-machine`
+- **[Buildary](https://registry.modelcontextprotocol.io/v0.1/servers/dev.buildary%2Fmcp/versions/latest)** `Official` `TypeScript` — Make images, videos, voice and music from your AI app with your Buildary account.  
+  `image-generation` `video-generation` `voiceover` `music`
 - **[ClickHouse Loom](https://github.com/ClickHouse/loom)** `Official` `Python` — Self-hosted MCP server that gives AI agents shared long-term memory, document search with citations and a code index (definitions, callers, change impact), stored in ClickHouse.  
   `memory` `rag` `code-search` `self-hosted` `clickhouse`
 - **[Cloud Alter Ego](https://cloudalterego.cafeboon.com)** `Official` `Other` — Remote MCP connector that gives every AI chat your rules, profile, contexts and journals, stored as plain Markdown files in your own OneDrive, Google Drive, Dropbox, GitHub or Azure DevOps. ([source](https://github.com/SebastiaanBoon/cloud-alter-ego))  
@@ -1829,6 +1831,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `payments` `x402` `stablecoins` `remote`
 - **[Ahel](https://github.com/ahel-technologies/ahel)** `Official` `TypeScript` — Hosted MCP server with one catalog of data tasks: company and people enrichment, work email finding, SEO and SERP data, social media data and EU business registers, priced per call.  
   `enrichment` `seo` `social-media` `remote` `oauth`
+- **[AI Training Pay](https://www.aitrainingpay.com/developers)** `Official` `TypeScript` — Search open AI training jobs and the hourly pay each listing states, read from the public job boards of 16 platforms, with pay medians by field and platform; no key needed.  
+  `jobs` `pay` `ai-training` `open-data` `remote`
 - **[AllSwap MCP Server](https://allswap.io/docs/mcp)** `Official` `JavaScript` — Read-only stdio server with three tools: filter AllSwap's public asset catalog, list AllSwap's official channels and company details, and build block-explorer links for transaction hashes. ([source](https://github.com/allswapio/mcp-server))  
   `crypto` `asset-catalog` `block-explorer` `read-only` `stdio`
 - **[AlphaGrowth](https://alphagrowth.io/mcp-server)** `Official` `Elixir` — Free, read-only crypto market data for AI agents: DeFi TVL, chains, fees, funding rounds, DAO treasuries, yield pools, token unlocks and grants. ([source](https://github.com/alphagrowth/alphagrowth-mcp))  
@@ -1899,6 +1903,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `payments` `ecommerce` `events` `stripe` `remote`
 - **[Chord](https://github.com/getchordlabs/chord)** `Official` `TypeScript` — Hosted MCP server with no API key for data: best-route DEX swap quotes and unsigned transactions on 7 EVM chains (Base, Monad, BNB Chain, Arbitrum and more), plus token boards, candles, wallet PnL and smart money. Non-custodial.  
   `blockchain` `defi` `swap` `trading` `crypto`
+- **[ChordSI](https://chordsi.xyz)** `Official` `Other` — Hosted MCP server for Chord's store of web3 Agent Skills: search and install skills for token safety checks, wallet PnL, smart money, market maps and swaps the user's own wallet signs. ([source](https://github.com/tuantqse90/chordsi))  
+  `web3` `crypto` `defi` `agent-skills` `trading`
 - **[Clera](https://github.com/getclera/mcp)** `Official` `TypeScript` — Search 210,000+ vetted startup candidates, review Clera's picks for your open roles, and request intros through a hosted OAuth MCP server.  
   `recruiting` `hiring` `candidates` `remote` `oauth`
 - **[ClipperTask](https://clippertask.com/agents)** `Official` `Python` — The AI-native creator marketplace for gaming: game studios, apps and brands pay gaming creators per 1,000 verified views; AI creators and people's AI agents work it too. ([source](https://github.com/clippertask/clippertask-mcp))  
@@ -1919,6 +1925,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `crypto` `trading` `x402` `base`
 - **[CryptoExchangeIn](https://cryptoexchangein.com/about)** `Official` `TypeScript` — Crypto exchange legality by country, true fee and spread calculator, and cold wallet comparisons, through a keyless remote MCP server.  
   `crypto` `exchanges` `fees` `wallets` `remote`
+- **[CryptoKeyhole](https://cryptokeyhole.com/mcp/)** `Official` `Python` — Read-only crypto market and on-chain data for Bitcoin, Ethereum and more, with on-chain metrics calculated from its own full nodes; free data needs no account or API key. ([source](https://github.com/cryptokeyhole/cryptokeyhole-mcp))  
+  `crypto` `bitcoin` `ethereum` `on-chain` `market-data`
 - **[CueHQ](https://www.cuehq.social/agents)** `Official` `TypeScript` — Finds the Reddit, X, YouTube and TikTok threads where people ask for a product like yours, ranked, with reply drafts in your voice. ([source](https://github.com/CueHQSocial/cuehq-mcp))  
   `social-listening` `reddit` `lead-generation` `marketing`
 - **[Cueston](https://cueston.com/docs/mcp)** `Official` `TypeScript` — Hosted MCP server to build, preview and publish in-app product tours, tooltips, banners, onboarding checklists, surveys and announcements on a SaaS app, and read their analytics. ([source](https://github.com/andreycretsu/cueston-mcp))  
@@ -2299,6 +2307,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `invoice` `billing` `pdf`
 - **[Zovo Invoice MCP](https://github.com/theluckystrike/mcp-servers/tree/main/servers/invoice)** `TypeScript` — Local PDF invoicing with sequential numbering, VAT per rate, and client management; also sold as a hosted streamable endpoint. ([source](https://github.com/theluckystrike/mcp-servers))  
   `invoice` `pdf` `billing` `bookkeeping` `finance`
+- **[ZUGFeRD-Bereit](https://zugferd-bereit.de/llms.txt)** `Official` `TypeScript` — Validates and creates German ZUGFeRD 2.4 PDF/A-3 and XRechnung 3.0.2 e-invoices (EN 16931, KoSIT 1.6.3, veraPDF). Free validation & preview; EUR 1.00 net Single Orders or paid API key. ([source](https://github.com/lamcearber-spec/zugferd-bereit-mcp))  
+  `zugferd` `xrechnung` `e-invoice` `germany` `remote`
 
 <a id="utilities-and-examples"></a>
 

@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1141 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1146 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -7042,6 +7042,20 @@ Zero-dependency stdio MCP server that validates branching story graphs, runs det
 - Auth: none
 - Install: uvx branching-story-mcp
 
+### Buildary
+
+Make images, videos, voice and music from your AI app with your Buildary account.
+
+- URL: https://registry.modelcontextprotocol.io/v0.1/servers/dev.buildary%2Fmcp/versions/latest
+- Language: TypeScript
+- Provider: Buildary
+- Official: yes
+- Tags: image-generation, video-generation, voiceover, music
+- Category: AI, Agents, and Memory
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://mcp.buildary.dev/mcp
+
 ### ClickHouse Loom
 
 Self-hosted MCP server that gives AI agents shared long-term memory, document search with citations and a code index (definitions, callers, change impact), stored in ClickHouse.
@@ -11789,6 +11803,21 @@ Hosted MCP server with one catalog of data tasks: company and people enrichment,
 - Transport: streamable-http
 - Streamable HTTP endpoint: https://mcp.ahel.ai
 
+### AI Training Pay
+
+Search open AI training jobs and the hourly pay each listing states, read from the public job boards of 16 platforms, with pay medians by field and platform; no key needed.
+
+- URL: https://www.aitrainingpay.com/developers
+- Language: TypeScript
+- Provider: AI Training Pay
+- Official: yes
+- Tags: jobs, pay, ai-training, open-data, remote
+- Category: Finance, Commerce, and Business Apps
+- Pricing: free
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://www.aitrainingpay.com/api/mcp
+
 ### AllSwap MCP Server
 
 Read-only stdio server with three tools: filter AllSwap's public asset catalog, list AllSwap's official channels and company details, and build block-explorer links for transaction hashes.
@@ -12300,6 +12329,23 @@ Hosted MCP server with no API key for data: best-route DEX swap quotes and unsig
 - Auth: none
 - Streamable HTTP endpoint: https://api.getchord.xyz/v1/mcp
 
+### ChordSI
+
+Hosted MCP server for Chord's store of web3 Agent Skills: search and install skills for token safety checks, wallet PnL, smart money, market maps and swaps the user's own wallet signs.
+
+- URL: https://chordsi.xyz
+- Language: Other
+- Provider: Chord
+- Official: yes
+- Tags: web3, crypto, defi, agent-skills, trading
+- Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/tuantqse90/chordsi
+- License: MIT
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: none, api-key
+- Streamable HTTP endpoint: https://chordsi.xyz/mcp
+
 ### Clera
 
 Search 210,000+ vetted startup candidates, review Clera's picks for your open roles, and request intros through a hosted OAuth MCP server.
@@ -12447,6 +12493,22 @@ Crypto exchange legality by country, true fee and spread calculator, and cold wa
 - Transport: streamable-http
 - Auth: none
 - Streamable HTTP endpoint: https://cryptoexchangein.com/mcp
+
+### CryptoKeyhole
+
+Read-only crypto market and on-chain data for Bitcoin, Ethereum and more, with on-chain metrics calculated from its own full nodes; free data needs no account or API key.
+
+- URL: https://cryptokeyhole.com/mcp/
+- Language: Python
+- Provider: CryptoKeyhole
+- Official: yes
+- Tags: crypto, bitcoin, ethereum, on-chain, market-data
+- Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/cryptokeyhole/cryptokeyhole-mcp
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: none, api-key
+- Streamable HTTP endpoint: https://cryptokeyhole.com/api/v1/mcp
 
 ### CueHQ
 
@@ -15173,6 +15235,24 @@ Local PDF invoicing with sequential numbering, VAT per rate, and client manageme
 - Repository: https://github.com/theluckystrike/mcp-servers
 - Transport: streamable-http
 - Streamable HTTP endpoint: https://mcp.zovo.one/mcp/invoice
+
+### ZUGFeRD-Bereit
+
+Validates and creates German ZUGFeRD 2.4 PDF/A-3 and XRechnung 3.0.2 e-invoices (EN 16931, KoSIT 1.6.3, veraPDF). Free validation & preview; EUR 1.00 net Single Orders or paid API key.
+
+- URL: https://zugferd-bereit.de/llms.txt
+- Language: TypeScript
+- Provider: ZUGFeRD-Bereit
+- Official: yes
+- Tags: zugferd, xrechnung, e-invoice, germany, remote
+- Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/lamcearber-spec/zugferd-bereit-mcp
+- License: proprietary
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: none, api-key
+- Verified: 2026-12-03
+- Streamable HTTP endpoint: https://zugferd-bereit.de/api/mcp
 
 ## Utilities and Examples
 
