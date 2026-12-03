@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1089 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1102 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -548,6 +548,22 @@ Read-only server that lints CLAUDE.md, AGENTS.md and SKILL.md against vendor rul
 - Tags: claude-md, agents-md, linting, prompt-injection, markdown
 - Category: Developer Tools and Code Intelligence
 
+### awesome-virtualbox-mcp
+
+Read-only MCP discovery server that compares community VirtualBox MCP servers by activity, features, client support, and blind spots.
+
+- URL: https://github.com/sandikodev/awesome-virtualbox-mcp
+- Language: TypeScript
+- Provider: Community
+- Official: no
+- Tags: virtualbox, mcp, discovery, read-only, landscape
+- Category: Developer Tools and Code Intelligence
+- License: MIT
+- Pricing: free
+- Transport: stdio
+- Auth: none
+- Verified: 2026-11-30
+
 ### ax
 
 Local-first MCP server for querying coding-agent sessions, tool calls, skills, and costs.
@@ -1026,6 +1042,23 @@ Hosted MCP server for Kite, a collaborative design tool: agents draw editable fr
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://kite.new/api/mcp
+
+### Klar
+
+Search a catalogue of 125 React charts drawn in plain SVG and 12 example dashboards, return a chart's props and usage, and copy its source into the local project.
+
+- URL: https://klar.run/mcp
+- Language: JavaScript
+- Provider: Klar
+- Official: yes
+- Tags: react, charts, data-visualization, svg, shadcn
+- Category: Developer Tools and Code Intelligence
+- Repository: https://github.com/klar-run/klar
+- License: MIT
+- Pricing: free
+- Transport: stdio
+- Auth: none
+- Install: npx klar-mcp
 
 ### Kleap
 
@@ -1679,6 +1712,23 @@ Behavioural verification engine for backends: compiles declared routes, mutation
 - License: source-available
 - Transport: stdio
 - Install: npx sparda-mcp
+
+### SpecGate
+
+Zero-login remote MCP server for deterministic OpenAPI 3.x breaking-change SemVer diffs, RFC 7208 SPF 10-lookup flattening, and WCAG 2.2 / EN 301 549 CI gates with SARIF output.
+
+- URL: https://specgate.profalexandrezamboni.workers.dev/integrations/mcp-server-cursor-claude-code
+- Language: Python
+- Provider: SpecGate
+- Official: yes
+- Tags: openapi, ci-cd, devops, accessibility, remote
+- Category: Developer Tools and Code Intelligence
+- Repository: https://github.com/profalexandrezamboni-ui/specgate-action
+- License: MIT
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://specgate.profalexandrezamboni.workers.dev/mcp
 
 ### Spinnaker MCP Server
 
@@ -3075,6 +3125,23 @@ AI-native search and content extraction for research agents.
 - Official: yes
 - Tags: search, research, agents
 - Category: Browsers, Search, and Web Automation
+
+### The SEO Agent MCP
+
+Technical SEO site audits, keyword planning, article generation, and CMS publishing workflows for AI assistants.
+
+- URL: https://www.theseoagent.ai/connect/mcp
+- Language: TypeScript
+- Provider: The SEO Agent
+- Official: yes
+- Tags: seo, search, audit, content
+- Category: Browsers, Search, and Web Automation
+- Repository: https://github.com/jeremy665/theseoagent-mcp
+- License: MIT
+- Pricing: paid
+- Transport: stdio
+- Auth: api-key
+- Install: npx theseoagent-mcp
 
 ### TinyRex MCP
 
@@ -6432,6 +6499,23 @@ Official hosted server for drafting and scheduling Substack Notes, managing arti
 - Transport: streamable-http
 - Streamable HTTP endpoint: https://www.writestack.io/api/mcp/mcp
 
+### ZeroBounce MCP
+
+Official ZeroBounce server to validate, score and find email addresses, clean lists in bulk, and run inbox placement tests and email warmup.
+
+- URL: https://github.com/zerobounce/zerobounce-mcp
+- Language: TypeScript
+- Provider: ZeroBounce
+- Official: yes
+- Tags: email, email-validation, deliverability, marketing
+- Category: Communication and Productivity
+- License: MIT
+- Pricing: freemium
+- Transport: stdio, streamable-http
+- Auth: oauth, api-key
+- Install: npx @zerobounce/mcp
+- Streamable HTTP endpoint: https://mcp.zerobounce.net/mcp
+
 ### Zoom MCP Server
 
 Official hosted Zoom MCP servers for meetings, chat, docs, and whiteboards.
@@ -9378,6 +9462,23 @@ CDC confirmed US measles cases by state, outbreak counts, hospitalizations, week
 - Auth: none
 - Streamable HTTP endpoint: https://measles-cases-by-state-outbreak-mcp.lipmichal.workers.dev/mcp
 
+### MentionsAPI
+
+Hosted MCP server that tracks brand mentions, rank, and citations across ChatGPT, Claude, Gemini, and Perplexity. OAuth or API key; 300 free credits on signup.
+
+- URL: https://mentionsapi.com/docs/mcp
+- Language: TypeScript
+- Provider: MentionsAPI
+- Official: yes
+- Tags: ai-visibility, brand-monitoring, geo, remote, oauth
+- Category: Data, Analytics, and BI
+- License: MIT
+- Pricing: freemium
+- Transport: streamable-http, stdio
+- Auth: oauth, api-key
+- Install: npx @mentionsapi/mcp
+- Streamable HTTP endpoint: https://api.mentionsapi.com/mcp
+
 ### Metabase MCP Server
 
 Query dashboards and explore data in Metabase BI.
@@ -9707,6 +9808,23 @@ Latest restaurant health inspection grades, scores, violations and closures in N
 - Transport: streamable-http, stdio
 - Auth: none
 - Streamable HTTP endpoint: https://restaurant-health-inspection-scores-mcp.lipmichal.workers.dev/mcp
+
+### RoamSEO MCP
+
+Remote server that lets an agent pull search demand for a keyword, list who links to a rival domain, read daily Google positions, crawl a site for issues and test whether chatbots mention a brand.
+
+- URL: https://roamseo.com/docs/mcp
+- Language: TypeScript
+- Provider: RoamSEO
+- Official: yes
+- Tags: seo, keywords, backlinks, rank-tracking, remote
+- Category: Data, Analytics, and BI
+- Repository: https://github.com/roamseo/roamseo-mcp
+- License: MIT
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://app.roamseo.com/mcp
 
 ### Robot Speed
 
@@ -10126,6 +10244,22 @@ Real-time global intelligence on conflict, markets, energy, trade, shipping and 
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://worldmonitor.app/mcp
+
+### xsi Google Ads Transparency
+
+Remote MCP server on Apify that returns a website's or advertiser's Google ads from the Google Ads Transparency Center as flat rows: ad copy, winning, new and stopped ads, promo codes and EU impression data.
+
+- URL: https://github.com/xsi-hq/google-ads-transparency-mcp
+- Language: JavaScript
+- Provider: xsi
+- Official: no
+- Tags: google-ads, ad-library, competitor-research, apify, remote
+- Category: Data, Analytics, and BI
+- License: MIT
+- Pricing: paid
+- Transport: streamable-http
+- Auth: api-key
+- Streamable HTTP endpoint: https://xsi--google-ads-transparency.apify.actor/mcp
 
 ### YorkerAPI
 
@@ -10860,7 +10994,7 @@ Search and read PentestCompare, filter penetration testing providers, and read p
 
 ### priorart
 
-Local stdio MCP and CLI that searches audit reports and public write-ups for prior art and duplicate findings. Offline; no network required.
+Local stdio MCP and CLI that searches audit reports and public write-ups for prior art and duplicate findings. Search and the MCP server read saved files only; priorart fetch is the one command that uses the network.
 
 - URL: https://github.com/KhomDev/priorart
 - Language: Rust
@@ -10959,6 +11093,22 @@ Read-only pre-sign checks for Solana agents: dry-runs a transaction on mainnet, 
 - Category: Security and Identity
 - Transport: streamable-http
 - Streamable HTTP endpoint: https://solana-pulse-gateway-1021990235790.us-central1.run.app/mcp
+
+### Soloknuckle
+
+Local production-hygiene gate for AI coding agents: secret scanning, command firewall, mutation scoring and MCP verdicts.
+
+- URL: https://github.com/z99wE/soloknuckle
+- Language: TypeScript
+- Provider: z99wE
+- Official: no
+- Tags: security, guardrails, hooks, testing, stdio
+- Category: Security and Identity
+- License: ISC
+- Pricing: free
+- Transport: stdio
+- Auth: none
+- Install: npx soloknuckle
 
 ### Sortance
 
@@ -11389,6 +11539,22 @@ Japanese company, invoice, postcode and EDINET data, plus people in Japan who ma
 - Transport: streamable-http
 - Auth: none
 - Streamable HTTP endpoint: https://askjapan.senpinai.com/mcp
+
+### AssetFeed
+
+Hosted server with market data for crypto, stocks, ETFs, forex and commodities, plus AI text detection.
+
+- URL: https://assetfeed.com/mcp
+- Language: Other
+- Provider: AssetFeed
+- Official: yes
+- Tags: finance, crypto, market-data, ai-detection, remote
+- Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/assetfeed/assetfeed-mcp
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://api.assetfeed.com/mcp
 
 ### Astral Twin
 
@@ -12490,6 +12656,21 @@ Live Google Hotels and Vacation Rentals search with per-OTA nightly rates (Booki
 - Category: Finance, Commerce, and Business Apps
 - Pricing: paid
 
+### Google Hotels Search (AlphaOSINT)
+
+Searches Google Hotels for a place and dates and returns hotels and vacation rentals with nightly prices, ratings, amenities and property details, plus optional reviews and photos, served as a remote MCP tool on Apify.
+
+- URL: https://alphaosint.com/sources/google-hotels-api/
+- Language: Python
+- Provider: AlphaOSINT
+- Official: no
+- Tags: hotels, travel, vacation-rentals, remote
+- Category: Finance, Commerce, and Business Apps
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://mcp.apify.com/?tools=johnvc/google-hotels-search-scraper
+
 ### Grey Ridge x402 Market & DeFi Data
 
 Keyless Base market data for agents: live DeFi yields, perp funding rates, crypto spot prices, Polymarket odds and a pre-trade token-safety gate. Free preview tools; paid calls settle per request in USDC via x402, no key or account.
@@ -12686,6 +12867,21 @@ Search live availability and prices of independent hotels, apartments and villas
 - Auth: none
 - Streamable HTTP endpoint: https://iquota.io/mcp
 
+### Japan Ground Network
+
+Lists fixed USD prices for on-site work by a local person in Osaka, Japan, including archive research, pedestrian counts, store checks and trade show visits, with an email address for quote requests and a free synthetic demo.
+
+- URL: https://registry.modelcontextprotocol.io/v0.1/servers/com.japanground%2Fpublic-sandbox/versions/latest
+- Language: TypeScript
+- Provider: Japan Ground Network
+- Official: yes
+- Tags: japan, osaka, fieldwork, footfall-counts, archive-research
+- Category: Finance, Commerce, and Business Apps
+- Pricing: free
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://jgn-public-sandbox.japanground-sandbox.workers.dev/mcp
+
 ### Jet Cab AMS
 
 Remote server for an Amsterdam chauffeur service: list Schiphol transfer routes, tours and cars, get an exact price quote and send a booking request.
@@ -12723,6 +12919,24 @@ Lets an agent drive candlestick charts for crypto, stocks and forex in an open b
 - Official: yes
 - Tags: finance, trading, charts, crypto, backtesting
 - Category: Finance, Commerce, and Business Apps
+
+### Konverter Pro
+
+Converts German bank statements (PDF, CSV, MT940, camt.053) and PayPal, Stripe, SumUp or Shopify reports into verified DATEV, Lexware or MT940 booking files. Free preview; pay per job or use a plan via API key.
+
+- URL: https://konverter-pro.de/llms.txt
+- Language: Python
+- Provider: Konverter Pro
+- Official: yes
+- Tags: datev, accounting, bank-statements, germany, remote
+- Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/lamcearber-spec/konverter-pro-mcp
+- License: proprietary
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: none, api-key
+- Verified: 2026-11-29
+- Streamable HTTP endpoint: https://konverter-pro.de/api/v1/mcp
 
 ### Kooperativa.io
 
@@ -14366,7 +14580,7 @@ Look up HS headings, read marketplace listing requirements, and screen environme
 
 ### Worklittle Jobs
 
-Remote job search MCP for exploring 4 million roles with visa, salary, and distance filters, swiping to apply, and saving roles to a Worklittle account via OAuth.
+Search 7.5M+ open jobs from over 52,000 company career pages by title, location, salary and visa sponsorship, and apply to jobs for the user from their connected Worklittle account.
 
 - URL: https://github.com/worklittle/jobs-mcp
 - Language: Other
@@ -14374,8 +14588,10 @@ Remote job search MCP for exploring 4 million roles with visa, salary, and dista
 - Official: yes
 - Tags: jobs, recruiting, remote, oauth
 - Category: Finance, Commerce, and Business Apps
+- License: MIT
+- Pricing: free
 - Transport: streamable-http
-- Auth: oauth
+- Auth: none, oauth, api-key
 - Streamable HTTP endpoint: https://mcp.worklittle.com/
 
 ### Zovo Invoice Generator
