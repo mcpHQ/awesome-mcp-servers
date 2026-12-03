@@ -17165,7 +17165,7 @@
   {
     "name": "Worklittle Jobs",
     "url": "https://github.com/worklittle/jobs-mcp",
-    "description": "Remote job search MCP for exploring 4 million roles with visa, salary, and distance filters, swiping to apply, and saving roles to a Worklittle account via OAuth.",
+    "description": "Search 7.5M+ open jobs from over 52,000 company career pages by title, location, salary and visa sponsorship, and apply to jobs for the user from their connected Worklittle account.",
     "category": "finance-commerce-and-business-apps",
     "language": "Other",
     "provider": "Worklittle",
@@ -17180,11 +17180,15 @@
       "streamableHttp": "https://mcp.worklittle.com/"
     },
     "repository": "https://github.com/worklittle/jobs-mcp",
+    "license": "MIT",
+    "pricing": "free",
     "transport": [
       "streamable-http"
     ],
     "auth": [
-      "oauth"
+      "none",
+      "oauth",
+      "api-key"
     ]
   },
   {
