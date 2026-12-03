@@ -12667,6 +12667,31 @@
     ]
   },
   {
+    "name": "Xainvault",
+    "url": "https://xainvault.com/docs/connect-agents",
+    "description": "Serves AI agent skills that were scanned, checked against company policy and approved by a person, so Claude, ChatGPT, Cursor and VS Code only load approved versions.",
+    "category": "security-and-identity",
+    "language": "TypeScript",
+    "provider": "Xainvault",
+    "tags": [
+      "skills",
+      "governance",
+      "approval",
+      "agents"
+    ],
+    "official": true,
+    "repository": "https://github.com/xainvault/xainvault-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "ExpiryRegister",
     "url": "https://expiryregister.com/docs",
     "description": "Hosted register of business expiry and renewal dates that emails each item's named owner before it is due and escalates to the next contact until someone acknowledges.",
