@@ -5765,6 +5765,35 @@
     "pricing": "paid"
   },
   {
+    "name": "TruckerFetch",
+    "url": "https://truckerfetch.com/mcp",
+    "description": "Research U.S. motor carriers, published operating authority, and observed insurance filings with source dates.",
+    "category": "logistics-and-shipping",
+    "language": "JavaScript",
+    "provider": "TruckerFetch",
+    "tags": [
+      "logistics",
+      "fmcsa",
+      "carrier-research",
+      "insurance"
+    ],
+    "official": true,
+    "repository": "https://github.com/truckerfetch/truckerfetch-mcp",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "auth": [
+      "api-key",
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://truckerfetch.com/api/mcp"
+    }
+  },
+  {
     "name": "DMD Costs Legal Costs Tools",
     "url": "https://www.dmdcosts.co.uk/legal-costs-help",
     "description": "Free, read-only legal costs tools for England and Wales: CPR deadlines, detailed assessment, Part 36, court fees, interest and fixed costs, each answer citing its rule.",
