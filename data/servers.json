@@ -9805,6 +9805,32 @@
     "repository": "https://github.com/modelcontextprotocol/servers"
   },
   {
+    "name": "LinkBunny Placement Checker",
+    "url": "https://getlinkbunny.com/tools/backlink-placement-checker",
+    "description": "Free hosted MCP that fetches one public page and checks it for one expected backlink: anchor text, rel values including nofollow, and the declared canonical. No account or API key.",
+    "category": "browsers-search-and-web-automation",
+    "language": "TypeScript",
+    "provider": "LinkBunny",
+    "tags": [
+      "seo",
+      "backlinks",
+      "link-checker",
+      "nofollow",
+      "remote"
+    ],
+    "official": true,
+    "endpoints": {
+      "streamableHttp": "https://mcp.getlinkbunny.com/mcp"
+    },
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "minecraftkit",
     "url": "https://github.com/SalyyS1/minecraftkit",
     "description": "Offline Minecraft Paper, Folia, Gradle build, pack overlay, and RPG plugin API catalog MCP server with Folia migration and server log diagnostics.",
