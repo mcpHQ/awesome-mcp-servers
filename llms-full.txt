@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1139 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1140 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -14895,6 +14895,24 @@ Pay-per-call market data for AI agents: ES futures event-risk gate, SEC insider 
 - Auth: api-key
 - Install: npx x402-trading-signals-mcp
 - Verified: 2026-11-11
+
+### TradingAIHub directory
+
+Read-only, no-auth remote MCP server for searching TradingAIHub's directory of finance and trading MCP servers, agent skills and APIs.
+
+- URL: https://tradingaihub.com/developers/
+- Language: JavaScript
+- Provider: TradingAIHub
+- Official: yes
+- Tags: finance, trading, directory, market-data
+- Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/tradingaihub/tradingaihub
+- License: MIT
+- Pricing: free
+- Transport: streamable-http
+- Auth: none
+- Verified: 2026-12-03
+- Streamable HTTP endpoint: https://tradingaihub.com/mcp
 
 ### Truo
 
