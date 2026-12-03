@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1140 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1141 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -14808,6 +14808,20 @@ Search US stores for cashback rates and coupon codes, and get a tracked activati
 - Category: Finance, Commerce, and Business Apps
 - Transport: streamable-http
 - Streamable HTTP endpoint: https://tenmomo.com/mcp
+
+### Tenmomo Consumer Fees
+
+Query 26 CC BY 4.0 datasets on US consumer fees and retail return policies with an offline Node.js MCP server and CLI.
+
+- URL: https://github.com/ts7fx/tenmomo-consumer-fee-datasets-2026
+- Language: TypeScript
+- Provider: Tenmomo LLC
+- Official: yes
+- Tags: consumer-fees, return-policies, retail, offline
+- Category: Finance, Commerce, and Business Apps
+- Pricing: free
+- Transport: stdio
+- Auth: none
 
 ### Tera Ads
 
