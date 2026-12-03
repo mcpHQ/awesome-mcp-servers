@@ -13262,6 +13262,33 @@
     ]
   },
   {
+    "name": "Spreadcast",
+    "url": "https://spreadcast.app/docs/connect-ai-assistant",
+    "description": "Official hosted server for designing, writing and scheduling social media posts to Instagram, Facebook, LinkedIn, TikTok, YouTube, Threads, Pinterest, Bluesky, Mastodon, Telegram and Discord, and reading how past posts did.",
+    "category": "communication-and-productivity",
+    "language": "Other",
+    "provider": "Spreadcast",
+    "tags": [
+      "social-media",
+      "scheduling",
+      "marketing",
+      "remote",
+      "oauth"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://spreadcast.app/api/mcp"
+    }
+  },
+  {
     "name": "Ollama MCP Bridge",
     "url": "https://github.com/jaspertvdm/mcp-server-ollama-bridge",
     "description": "Run local Llama, Mistral, and Qwen models via Ollama through MCP.",
