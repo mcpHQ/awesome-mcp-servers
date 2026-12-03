@@ -14514,6 +14514,35 @@
     "official": true
   },
   {
+    "name": "ChordSI",
+    "url": "https://chordsi.xyz",
+    "description": "Hosted MCP server for Chord's store of web3 Agent Skills: search and install skills for token safety checks, wallet PnL, smart money, market maps and swaps the user's own wallet signs.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "Chord",
+    "tags": [
+      "web3",
+      "crypto",
+      "defi",
+      "agent-skills",
+      "trading"
+    ],
+    "official": true,
+    "endpoints": {
+      "streamableHttp": "https://chordsi.xyz/mcp"
+    },
+    "repository": "https://github.com/tuantqse90/chordsi",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none",
+      "api-key"
+    ]
+  },
+  {
     "name": "Landed MCP",
     "url": "https://github.com/landedjobs/landed-mcp",
     "description": "Search AI and tech jobs ranked against a role brief, read a job's application form fields, and fetch free interview prep through a hosted MCP endpoint.",

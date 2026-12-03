@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1141 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1142 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -12313,6 +12313,23 @@ Hosted MCP server with no API key for data: best-route DEX swap quotes and unsig
 - Transport: streamable-http
 - Auth: none
 - Streamable HTTP endpoint: https://api.getchord.xyz/v1/mcp
+
+### ChordSI
+
+Hosted MCP server for Chord's store of web3 Agent Skills: search and install skills for token safety checks, wallet PnL, smart money, market maps and swaps the user's own wallet signs.
+
+- URL: https://chordsi.xyz
+- Language: Other
+- Provider: Chord
+- Official: yes
+- Tags: web3, crypto, defi, agent-skills, trading
+- Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/tuantqse90/chordsi
+- License: MIT
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: none, api-key
+- Streamable HTTP endpoint: https://chordsi.xyz/mcp
 
 ### Clera
 
