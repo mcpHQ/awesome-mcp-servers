@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1089 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1092 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -1680,6 +1680,23 @@ Behavioural verification engine for backends: compiles declared routes, mutation
 - Transport: stdio
 - Install: npx sparda-mcp
 
+### SpecGate
+
+Zero-login remote MCP server for deterministic OpenAPI 3.x breaking-change SemVer diffs, RFC 7208 SPF 10-lookup flattening, and WCAG 2.2 / EN 301 549 CI gates with SARIF output.
+
+- URL: https://specgate.profalexandrezamboni.workers.dev/integrations/mcp-server-cursor-claude-code
+- Language: Python
+- Provider: SpecGate
+- Official: yes
+- Tags: openapi, ci-cd, devops, accessibility, remote
+- Category: Developer Tools and Code Intelligence
+- Repository: https://github.com/profalexandrezamboni-ui/specgate-action
+- License: MIT
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://specgate.profalexandrezamboni.workers.dev/mcp
+
 ### Spinnaker MCP Server
 
 Read and operate a Spinnaker instance through its Gate API: 37 tools for applications, pipelines, executions, deployment strategies, and infrastructure, plus a read-only toolset.
@@ -3060,6 +3077,23 @@ AI-native search and content extraction for research agents.
 - Official: yes
 - Tags: search, research, agents
 - Category: Browsers, Search, and Web Automation
+
+### The SEO Agent MCP
+
+Technical SEO site audits, keyword planning, article generation, and CMS publishing workflows for AI assistants.
+
+- URL: https://www.theseoagent.ai/connect/mcp
+- Language: TypeScript
+- Provider: The SEO Agent
+- Official: yes
+- Tags: seo, search, audit, content
+- Category: Browsers, Search, and Web Automation
+- Repository: https://github.com/jeremy665/theseoagent-mcp
+- License: MIT
+- Pricing: paid
+- Transport: stdio
+- Auth: api-key
+- Install: npx theseoagent-mcp
 
 ### TinyRex MCP
 
@@ -12725,6 +12759,24 @@ Lets an agent drive candlestick charts for crypto, stocks and forex in an open b
 - Official: yes
 - Tags: finance, trading, charts, crypto, backtesting
 - Category: Finance, Commerce, and Business Apps
+
+### Konverter Pro
+
+Converts German bank statements (PDF, CSV, MT940, camt.053) and PayPal, Stripe, SumUp or Shopify reports into verified DATEV, Lexware or MT940 booking files. Free preview; pay per job or use a plan via API key.
+
+- URL: https://konverter-pro.de/llms.txt
+- Language: Python
+- Provider: Konverter Pro
+- Official: yes
+- Tags: datev, accounting, bank-statements, germany, remote
+- Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/lamcearber-spec/konverter-pro-mcp
+- License: proprietary
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: none, api-key
+- Verified: 2026-11-29
+- Streamable HTTP endpoint: https://konverter-pro.de/api/v1/mcp
 
 ### Kooperativa.io
 

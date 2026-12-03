@@ -11881,6 +11881,36 @@
     ]
   },
   {
+    "name": "Konverter Pro",
+    "url": "https://konverter-pro.de/llms.txt",
+    "description": "Converts German bank statements (PDF, CSV, MT940, camt.053) and PayPal, Stripe, SumUp or Shopify reports into verified DATEV, Lexware or MT940 booking files. Free preview; pay per job or use a plan via API key.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Python",
+    "provider": "Konverter Pro",
+    "tags": [
+      "datev",
+      "accounting",
+      "bank-statements",
+      "germany",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/lamcearber-spec/konverter-pro-mcp",
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://konverter-pro.de/api/v1/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ],
+    "verified": "2026-11-29"
+  },
+  {
     "name": "Inkspira",
     "url": "https://inkspira.de/tattoo-generator/",
     "description": "Plan a tattoo with style and placement options, prefilled generator links, actual-size 3 cm and 5 cm print samples, and a photo placement preview.",
@@ -11907,6 +11937,34 @@
       "none"
     ],
     "verified": "2026-11-26"
+  },
+  {
+    "name": "The SEO Agent MCP",
+    "url": "https://www.theseoagent.ai/connect/mcp",
+    "description": "Technical SEO site audits, keyword planning, article generation, and CMS publishing workflows for AI assistants.",
+    "category": "browsers-search-and-web-automation",
+    "language": "TypeScript",
+    "provider": "The SEO Agent",
+    "tags": [
+      "seo",
+      "search",
+      "audit",
+      "content"
+    ],
+    "official": true,
+    "repository": "https://github.com/jeremy665/theseoagent-mcp",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "theseoagent-mcp"
+    },
+    "auth": [
+      "api-key"
+    ]
   },
   {
     "name": "The Network Tools",
@@ -25063,5 +25121,33 @@
     "auth": [
       "none"
     ]
+  },
+  {
+    "name": "SpecGate",
+    "url": "https://specgate.profalexandrezamboni.workers.dev/integrations/mcp-server-cursor-claude-code",
+    "description": "Zero-login remote MCP server for deterministic OpenAPI 3.x breaking-change SemVer diffs, RFC 7208 SPF 10-lookup flattening, and WCAG 2.2 / EN 301 549 CI gates with SARIF output.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Python",
+    "provider": "SpecGate",
+    "tags": [
+      "openapi",
+      "ci-cd",
+      "devops",
+      "accessibility",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/profalexandrezamboni-ui/specgate-action",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://specgate.profalexandrezamboni.workers.dev/mcp"
+    }
   }
 ]

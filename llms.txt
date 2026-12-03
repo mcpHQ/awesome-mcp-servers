@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1089 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1092 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -151,6 +151,7 @@ Links under each category point at the upstream project, docs, or registry page.
 - [Skillporter](https://github.com/Shanmukh-l33t/skillporter): Inspects the agent skills in a workspace: lockfile drift, broken symlinks, duplicates, installed harnesses and static security scans; read-only unless writes are enabled. (Python)
 - [Sourcegraph Cody MCP](https://sourcegraph.com/docs/api/mcp): Code intelligence and search across large codebases with Cody. (TypeScript, official)
 - [SPARDA](https://github.com/zakariagharzouli/sparda): Behavioural verification engine for backends: compiles declared routes, mutations, guards, effects and constraints into a deterministic graph, then evaluates verification obligations on it, and runs offline with a CLI and an MCP runtime. (JavaScript)
+- [SpecGate](https://specgate.profalexandrezamboni.workers.dev/integrations/mcp-server-cursor-claude-code): Zero-login remote MCP server for deterministic OpenAPI 3.x breaking-change SemVer diffs, RFC 7208 SPF 10-lookup flattening, and WCAG 2.2 / EN 301 549 CI gates with SARIF output. (Python, official)
 - [Spinnaker MCP Server](https://github.com/GeiserX/spinnaker-mcp): Read and operate a Spinnaker instance through its Gate API: 37 tools for applications, pipelines, executions, deployment strategies, and infrastructure, plus a read-only toolset. (Go)
 - [SrcLog](https://github.com/srclogcom/srclog-mcp): Search open-source GitHub repositories, find alternatives to any project, browse curated topics, and rank top developers and organizations by language and country. (PHP, official)
 - [Tavero](https://github.com/baccaraaa/tavero): Scans a running React 19 app (Vite or Next.js) for UI drift in buttons, cards, colors, and spacing, and returns fixes with file and line references to the coding agent. (TypeScript)
@@ -253,6 +254,7 @@ Links under each category point at the upstream project, docs, or registry page.
 - [SpecStream](https://specstream.ai/docs/mcp): Hosted MCP server that returns structured records from the live web for requests in plain words, with the price shown before each run and billing per delivered row. (Python, official)
 - [Tapline](https://tapline.sh/docs/mcp): Structured JSON from YouTube, Airbnb, TikTok, Instagram, Facebook, LinkedIn, Zillow and Google Maps. (Other, official)
 - [Tavily MCP Server](https://github.com/tavily-ai/tavily-mcp): AI-native search and content extraction for research agents. (Python, official)
+- [The SEO Agent MCP](https://www.theseoagent.ai/connect/mcp): Technical SEO site audits, keyword planning, article generation, and CMS publishing workflows for AI assistants. (TypeScript, official)
 - [TinyRex MCP](https://github.com/emirmrkaljevic/tinyrex-mcp): Stdio MCP server that lists and runs public TinyRex Apify Store actors (remote jobs, store catalogs, company registers, tenders) with your own APIFY_TOKEN. (Python)
 - [toolkb-mcp](https://github.com/jack-reson8/toolkb-mcp): Local server that returns YouTube transcripts and playlists, web pages as Markdown and App Store reviews, with no API key or account. (JavaScript)
 - [Toolradar](https://github.com/Nadeus/toolradar-mcp): Search, compare and price 10,000+ software tools with verified, dated pricing and real alternatives. (TypeScript, official)
@@ -961,6 +963,7 @@ Links under each category point at the upstream project, docs, or registry page.
 - [Jet Cab AMS](https://www.jetcabams.nl/llms.txt): Remote server for an Amsterdam chauffeur service: list Schiphol transfer routes, tours and cars, get an exact price quote and send a booking request. (JavaScript, official)
 - [JobsPipe](https://github.com/jobspipe/mcp): Search live job postings from 30+ ATS feeds and job boards in one normalized schema, filter by location, salary, seniority, skills and visa stance, and save searches as alerts. (Other, official)
 - [Kandle](https://github.com/Kernel-Hunter/kandle): Lets an agent drive candlestick charts for crypto, stocks and forex in an open browser tab: read candles and indicator values, draw levels, set alerts, run scripts and strategy backtests, and take screenshots. (TypeScript, official)
+- [Konverter Pro](https://konverter-pro.de/llms.txt): Converts German bank statements (PDF, CSV, MT940, camt.053) and PayPal, Stripe, SumUp or Shopify reports into verified DATEV, Lexware or MT940 booking files. Free preview; pay per job or use a plan via API key. (Python, official)
 - [Kooperativa.io](https://github.com/kooperativa-team/kooperativa-mcp): People and company data from Kooperativa.io: enrich and search profiles, hiring signals, job changes, headcount by seniority and webhook monitors. (TypeScript, official)
 - [Landed MCP](https://github.com/landedjobs/landed-mcp): Search AI and tech jobs ranked against a role brief, read a job's application form fields, and fetch free interview prep through a hosted MCP endpoint. (TypeScript, official)
 - [Lasso](https://getlasso.co/mcp): Find unpaid Amazon links, dry-run higher-rate hops, and report clicks for one site. (Python, official)
