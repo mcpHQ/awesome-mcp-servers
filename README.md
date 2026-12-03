@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1172-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1173-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -47,7 +47,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (109)
 - [Filesystems and Documents](#filesystems-and-documents) (45)
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (43)
-- [Communication and Productivity](#communication-and-productivity) (157)
+- [Communication and Productivity](#communication-and-productivity) (158)
 - [AI, Agents, and Memory](#ai-agents-and-memory) (123)
 - [Data, Analytics, and BI](#data-analytics-and-bi) (150)
 - [Legal and Court Data](#legal-and-court-data) (13)
@@ -914,6 +914,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `events` `registration` `email` `guests` `check-in`
 - **[InsertChat](https://insertchat.com)** `Official` `TypeScript` — AI receptionist and AI chatbot: triage calls and chats that need you, draft replies, look up leads, review reports, and train your assistant on web pages.  
   `customer-support` `receptionist` `crm` `remote` `oauth`
+- **[Juncts](https://juncts.com/docs/mcp-cloud-connectors?utm_source=mcphq&utm_medium=directory&utm_campaign=authority)** `Official` `TypeScript` — Hosted MCP server for a LinkedIn, X, Instagram, WhatsApp and Telegram inbox: read, search and label conversations and save reply drafts. Needs the Juncts inbox open in a desktop browser.  
+  `inbox` `messaging` `linkedin` `whatsapp` `oauth`
 - **[KanbanMCP](https://kanbanmcp.com/docs/connect)** `Official` `Other` — Hosted kanban board with a remote MCP server where AI agents claim cards, check in while they work, and hand off with notes.  
   `kanban` `project-management` `multi-agent` `remote`
 - **[Kanvas](https://github.com/open-kanvas/kanvas)** `TypeScript` — Gives an AI agent a screen in any browser to show tables, dashboards and diagrams.  
