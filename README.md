@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1088-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1089-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -44,7 +44,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Official and Reference Servers](#official-and-reference) (11)
 - [Databases and Storage](#databases-and-storage) (19)
 - [Developer Tools and Code Intelligence](#developer-tools-and-code-intelligence) (111)
-- [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (99)
+- [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (100)
 - [Filesystems and Documents](#filesystems-and-documents) (44)
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (43)
 - [Communication and Productivity](#communication-and-productivity) (147)
@@ -525,6 +525,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `scraping` `price-monitoring` `product-data` `e-commerce`
 - **[ScrapingBee MCP Server](https://mcp.scrapingbee.com/)** `Official` `Python` — Fetch any page as text, markdown, HTML or a screenshot with JavaScript rendering and anti-bot handling, extract structured data, and get Google, Amazon, Walmart and YouTube results as JSON. ([source](https://github.com/ScrapingBee/mcp-server))  
   `scraping` `web` `search` `extraction` `remote`
+- **[ScrapingRabbit MCP](https://github.com/pushkarsingh32/scrapingrabbit-mcp)** `Official` `TypeScript` — Read-only web data for AI agents: YouTube transcripts and comments, TikTok, Instagram, X, Amazon, Walmart, Google and SEO data through one API key.  
+  `web-scraping` `youtube-transcript` `tiktok` `seo` `api`
 - **[Selan MCP Extension](https://selan.ai/browser?utm_source=mcphq&utm_medium=directory&utm_campaign=extension-mcp)** `Official` `Other` — Chrome extension plus hosted MCP server that lets MCP clients open and use tabs in your own signed-in Chrome, only in its own tab group and only on sites you allow; free, no account.  
   `chrome` `browser` `automation` `hosted`
 - **[SitePatent](https://sitepatent.com/mcp)** `Official` `TypeScript` — Read-only MCP server for the SitePatent product discovery directory: search the websites, SaaS and AI tools listed there, read full listing profiles, find alternatives to a product and see what is trending; no API key, no account.  
