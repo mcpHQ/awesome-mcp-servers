@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1125 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1126 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -5635,6 +5635,21 @@ Check WhatsApp registration for individual phone numbers, submit bulk validation
 - Auth: api-key
 - Install: npx @numradar/mcp
 - Streamable HTTP endpoint: https://numradar.app/mcp
+
+### NXTL eSIM
+
+Official hosted server of NXTL travel eSIM: data rates and partner networks for 180+ countries, trip data estimates, eSIM device checks, and (after sign-in) your NXTL balance, eSIMs and usage.
+
+- URL: https://nxtlsim.com/mcp/
+- Language: PHP
+- Provider: NXTL, MB
+- Official: yes
+- Tags: esim, travel, mobile-data, remote, oauth
+- Category: Communication and Productivity
+- Repository: https://github.com/nxtlsim/nxtl-esim-mcp
+- Transport: streamable-http
+- Auth: none, oauth
+- Streamable HTTP endpoint: https://nxtlsim.com/wp-json/nxtl-ai/v1/mcp
 
 ### Octopost
 
