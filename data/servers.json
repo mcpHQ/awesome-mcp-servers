@@ -44,6 +44,36 @@
     ]
   },
   {
+    "name": "ZUGFeRD-Bereit",
+    "url": "https://zugferd-bereit.de/llms.txt",
+    "description": "Validates and creates German ZUGFeRD 2.4 PDF/A-3 and XRechnung 3.0.2 e-invoices (EN 16931, KoSIT 1.6.3, veraPDF). Free validation & preview; EUR 1.00 net Single Orders or paid API key.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "ZUGFeRD-Bereit",
+    "tags": [
+      "zugferd",
+      "xrechnung",
+      "e-invoice",
+      "germany",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/lamcearber-spec/zugferd-bereit-mcp",
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://zugferd-bereit.de/api/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
     "name": "Smarty Pants Network (smartypants.network)",
     "url": "https://smartypants.network/docs/agents",
     "description": "Hosted MCP server for Smarty Pants Network: run open AI models on Apple Silicon Macs (prompts, embeddings, reranking, batch), find a model for a task, and compare per-token prices.",
@@ -5277,6 +5307,30 @@
     ]
   },
   {
+    "name": "Buildary",
+    "url": "https://registry.modelcontextprotocol.io/v0.1/servers/dev.buildary%2Fmcp/versions/latest",
+    "description": "Make images, videos, voice and music from your AI app with your Buildary account.",
+    "category": "ai-agents-and-memory",
+    "language": "TypeScript",
+    "provider": "Buildary",
+    "tags": [
+      "image-generation",
+      "video-generation",
+      "voiceover",
+      "music"
+    ],
+    "official": true,
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.buildary.dev/mcp"
+    }
+  },
+  {
     "name": "Mailcoach",
     "url": "https://www.mailcoach.app/resources/learn-mailcoach/integrations/mcp-server/",
     "description": "Read Mailcoach email lists, subscribers, campaigns, statistics and transactional mail logs, and create draft campaigns, templates and test sends; it cannot send a campaign to a full list.",
@@ -9412,6 +9466,7 @@
       "oauth"
     ]
   },
+  {"name": "Tenmomo Consumer Fees", "url": "https://github.com/ts7fx/tenmomo-consumer-fee-datasets-2026", "description": "Query 26 CC BY 4.0 datasets on US consumer fees and retail return policies with an offline Node.js MCP server and CLI.", "category": "finance-commerce-and-business-apps", "language": "TypeScript", "provider": "Tenmomo LLC", "tags": ["consumer-fees", "return-policies", "retail", "offline"], "official": true, "repository": "https://github.com/ts7fx/tenmomo-consumer-fee-datasets-2026", "pricing": "free", "transport": ["stdio"], "auth": ["none"]},
   {
     "name": "LurkAPI",
     "url": "https://lurkapi.com/docs",
@@ -10650,6 +10705,32 @@
     ],
     "official": false,
     "repository": "https://github.com/mailveri/mailveri-mcp"
+  },
+  {
+    "name": "AI Training Pay",
+    "url": "https://www.aitrainingpay.com/developers",
+    "description": "Search open AI training jobs and the hourly pay each listing states, read from the public job boards of 16 platforms, with pay medians by field and platform; no key needed.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "AI Training Pay",
+    "tags": [
+      "jobs",
+      "pay",
+      "ai-training",
+      "open-data",
+      "remote"
+    ],
+    "official": true,
+    "endpoints": {
+      "streamableHttp": "https://www.aitrainingpay.com/api/mcp"
+    },
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ]
   },
   {
     "name": "ReadShore",
@@ -13909,6 +13990,34 @@
     ]
   },
   {
+    "name": "CryptoKeyhole",
+    "url": "https://cryptokeyhole.com/mcp/",
+    "description": "Read-only crypto market and on-chain data for Bitcoin, Ethereum and more, with on-chain metrics calculated from its own full nodes; free data needs no account or API key.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Python",
+    "provider": "CryptoKeyhole",
+    "tags": [
+      "crypto",
+      "bitcoin",
+      "ethereum",
+      "on-chain",
+      "market-data"
+    ],
+    "official": true,
+    "repository": "https://github.com/cryptokeyhole/cryptokeyhole-mcp",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none",
+      "api-key"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://cryptokeyhole.com/api/v1/mcp"
+    }
+  },
+  {
     "name": "PandaStock",
     "url": "https://github.com/D-Asce/pandastocksdk",
     "description": "A-share real-time market data MCP server with NATS-pushed quotes, Level2, DDX big orders, money flow and AI stock screening; 176 server-side endpoints, 22 open endpoints, free public test account.",
@@ -14512,6 +14621,35 @@
       "sql"
     ],
     "official": true
+  },
+  {
+    "name": "ChordSI",
+    "url": "https://chordsi.xyz",
+    "description": "Hosted MCP server for Chord's store of web3 Agent Skills: search and install skills for token safety checks, wallet PnL, smart money, market maps and swaps the user's own wallet signs.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "Chord",
+    "tags": [
+      "web3",
+      "crypto",
+      "defi",
+      "agent-skills",
+      "trading"
+    ],
+    "official": true,
+    "endpoints": {
+      "streamableHttp": "https://chordsi.xyz/mcp"
+    },
+    "repository": "https://github.com/tuantqse90/chordsi",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none",
+      "api-key"
+    ]
   },
   {
     "name": "Landed MCP",
@@ -26436,5 +26574,888 @@
     "endpoints": {
       "streamableHttp": "https://specgate.profalexandrezamboni.workers.dev/mcp"
     }
+  },
+  {
+    "name": "Agent Readiness Docs MCP",
+    "url": "https://github.com/velaagentworks-bot/agent-readiness/tree/main/mcp-template",
+    "description": "Stdio MCP server exposing one site's saved public docs and FAQ through search_docs, get_page and list_pages, with source URLs and no API key.",
+    "category": "filesystems-and-documents",
+    "language": "Python",
+    "provider": "Community",
+    "tags": [
+      "docs",
+      "search",
+      "stdio",
+      "offline",
+      "source-cited"
+    ],
+    "official": false,
+    "repository": "https://github.com/velaagentworks-bot/agent-readiness",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "none"
+    ]
+  },
+  {
+    "name": "Publora",
+    "url": "https://github.com/publora/mcp-server",
+    "description": "Hosted MCP server to draft, schedule and publish posts to LinkedIn, X, Instagram, Threads, TikTok, YouTube, Facebook, Bluesky, Mastodon and Telegram, with media uploads, post and profile stats, and agency workspaces with approvals.",
+    "category": "communication-and-productivity",
+    "language": "JavaScript",
+    "provider": "Publora",
+    "tags": [
+      "social-media",
+      "scheduling",
+      "publishing",
+      "remote",
+      "oauth"
+    ],
+    "official": true,
+    "repository": "https://github.com/publora/mcp-server",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.publora.com/mcp"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
+    "name": "AI Science Tracker",
+    "url": "https://aisciencetracker.org/",
+    "description": "Search AI-enabled scientific discoveries, open research problems, AI math attack results and public vulnerabilities (CVE, OSV), each linked to original sources.",
+    "category": "data-analytics-and-bi",
+    "language": "JavaScript",
+    "provider": "AI Science Tracker",
+    "tags": [
+      "science",
+      "research",
+      "vulnerabilities",
+      "open-data",
+      "remote"
+    ],
+    "official": false,
+    "repository": "https://github.com/marcello-pichini/ai-science-tracker",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.aisciencetracker.org/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
+    "name": "Construct Computer Free Tools",
+    "url": "https://construct.computer/tools/",
+    "description": "Check up to 5 sites' Ahrefs Domain Rating and Tranco rank, frame screenshots in browser mockups, score link previews in 8 apps, and make Gmail filters and MCP configs.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "TypeScript",
+    "provider": "Construct Computer",
+    "tags": [
+      "seo",
+      "domain-authority",
+      "browser-mockup",
+      "link-preview",
+      "remote"
+    ],
+    "official": true,
+    "endpoints": {
+      "streamableHttp": "https://construct.computer/tools/mcp"
+    },
+    "license": "proprietary",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ]
+  },
+  {
+    "name": "UniversalMCP",
+    "url": "https://universalmcp.app",
+    "description": "Stateless remote Streamable HTTP MCP hub connecting AI assistants to 16,893+ business software APIs with OAuth 2.1 discovery and zero stored business records.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "Lancaster Agentic LLC",
+    "tags": [
+      "business-apps",
+      "crm",
+      "accounting",
+      "remote-mcp",
+      "oauth"
+    ],
+    "official": true,
+    "repository": "https://github.com/LancasterAgentic/universalmcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.universalmcp.app/mcp"
+    }
+  },
+  {
+    "name": "editin-record",
+    "url": "https://editin.app/tools/ai-screen-recorder",
+    "repository": "https://github.com/editin-labs/editin-record",
+    "description": "Open-source AI screen recorder MCP. Agents record 60 fps web demos with auto-zoom and 16:9, 9:16 or 1:1 exports. Runs locally over stdio (`npx -y editin-record mcp`) with no account or watermark.",
+    "category": "browsers-search-and-web-automation",
+    "language": "TypeScript",
+    "provider": "Editin",
+    "tags": [
+      "screen-recording",
+      "video",
+      "playwright",
+      "local"
+    ],
+    "official": true,
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "editin-record"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
+    "name": "Animate4Me",
+    "url": "https://animate4me.com/api.html#mcp",
+    "description": "Official hosted MCP server for Animate4Me: turn your picture into a ready Spine 2D animation, edit it in plain words, split a one-piece picture into moving parts, and save the Spine files into your project.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Python",
+    "provider": "Animate4Me",
+    "tags": [
+      "spine",
+      "animation",
+      "2d",
+      "game-dev",
+      "remote"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "paid",
+    "endpoints": {
+      "streamableHttp": "https://animate4me.com/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
+    "name": "SovSales Radar",
+    "url": "https://sovereignsalesswarm.de/verbinden/",
+    "description": "Read German public tenders and available evidence for your SovSales Radar profile.",
+    "category": "browsers-search-and-web-automation",
+    "language": "Other",
+    "provider": "Sovereign Sales Swarm",
+    "tags": [
+      "procurement",
+      "tenders",
+      "germany",
+      "dach",
+      "remote"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "endpoints": {
+      "streamableHttp": "https://api.sovereignsalesswarm.de/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
+    "name": "Arteon Tools",
+    "url": "https://arteontools.com/ai-assistants",
+    "description": "Hosted read-only server that converts units, counts words, scores readability, checks WCAG contrast and converts colors and Roman numerals.",
+    "category": "utilities-and-examples",
+    "language": "TypeScript",
+    "provider": "Arteon",
+    "tags": [
+      "unit-conversion",
+      "text-analysis",
+      "readability",
+      "accessibility",
+      "color"
+    ],
+    "official": true,
+    "repository": "https://github.com/OskarWiktor/arteontools",
+    "license": "proprietary",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://arteontools.com/mcp"
+    }
+  },
+  {
+    "name": "Signal8",
+    "url": "https://signal8.ai/mcp",
+    "description": "Read-only SEC filing data and market data for US-listed companies: dilution snapshots, insider and institutional ownership, congressional trades, FEC campaign finance, float, short interest and trading halts.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "Signal8",
+    "tags": [
+      "finance",
+      "stocks",
+      "sec-filings",
+      "dilution",
+      "insider-trading"
+    ],
+    "official": true,
+    "repository": "https://github.com/signal8ai/signal8-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "endpoints": {
+      "streamableHttp": "https://mcp.signal8.ai/mcp"
+    },
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@signal8ai/mcp"
+    },
+    "auth": [
+      "api-key",
+      "oauth"
+    ]
+  },
+  {
+    "name": "Script.it",
+    "url": "https://script.it/MCP/",
+    "repository": "https://github.com/script-it/cli",
+    "description": "Remote MCP server that turns agent tasks into cloud automations: every step is code with its input and output saved, run on a schedule, webhook or app event.",
+    "category": "communication-and-productivity",
+    "language": "Python",
+    "provider": "Script.it",
+    "tags": [
+      "automation",
+      "workflow",
+      "agents",
+      "remote",
+      "oauth"
+    ],
+    "official": true,
+    "license": "Apache-2.0",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.script.it/mcp"
+    }
+  },
+  {
+    "name": "Tekyous",
+    "url": "https://tekyous.dev/mcp",
+    "description": "Read-only search and comparison over a scored developer tools catalogue and curated tech stacks, with stack recommendations and tech stack diagrams that open editable in the Tekyous builder.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Python",
+    "provider": "Tekyous",
+    "tags": [
+      "tech-stack",
+      "diagrams",
+      "developer-tools",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/tekyous/agent-skills",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.tekyous.dev/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
+    "name": "Eventtia",
+    "url": "https://www.eventtia.com/mcp-server/",
+    "description": "Official Eventtia MCP server to manage events, attendees, registrations, agendas, check-ins and payments on Eventtia from any AI assistant.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "Eventtia",
+    "tags": [
+      "events",
+      "event-management",
+      "registrations",
+      "check-in"
+    ],
+    "official": true,
+    "repository": "https://github.com/Eventtia/connect-mcp-server",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://connect-mcp.eventtia.com/mcp"
+    }
+  },
+  {
+    "name": "HumanPen MCP",
+    "url": "https://github.com/humanpen/humanpen-mcp",
+    "description": "Academic document rewriting, translation, citation formatting, and condensation via a credit-based cloud service.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "HumanPen",
+    "tags": [
+      "academic",
+      "writing",
+      "translation",
+      "documents"
+    ],
+    "official": true,
+    "repository": "https://github.com/humanpen/humanpen-mcp",
+    "license": "Apache-2.0",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "humanpen-mcp"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
+    "name": "ChessMoveCalc",
+    "url": "https://chessmovecalc.com/mcp/",
+    "description": "Remote MCP server with chess calculators: Elo rating change, win probability, performance rating, FEN validation and SAN move explanations.",
+    "category": "utilities-and-examples",
+    "language": "PHP",
+    "provider": "Community",
+    "tags": [
+      "chess",
+      "elo",
+      "fen",
+      "calculator",
+      "remote"
+    ],
+    "official": false,
+    "repository": "https://github.com/chessmovecalc-spec/chessmovecalc-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ]
+  },
+  {
+    "name": "Arche",
+    "url": "https://docs.arche.fi/mcp/quickstart",
+    "repository": "https://github.com/arche-mcp-api/arche-mcp",
+    "description": "Official hosted server for SEC EDGAR filings, XBRL facts and normalized financial statements of US public companies, point-in-time by filing acceptance.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Python",
+    "provider": "Arche",
+    "tags": [
+      "sec-edgar",
+      "xbrl",
+      "financial-statements",
+      "remote",
+      "oauth"
+    ],
+    "official": true,
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth",
+      "api-key"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.arche.fi/mcp"
+    }
+  },
+  {
+    "name": "OursMeme MCP",
+    "url": "https://ours.meme",
+    "description": "Non-custodial BNB Chain perpetual DEX and launchpad MCP with 48 tools for 0-fee or low-fee BTC, ETH, and gold markets, calldata quotes, and on-chain vaults.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "OursMeme",
+    "tags": [
+      "bnb-chain",
+      "defi",
+      "perpetuals",
+      "trading",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/muranwirebaugh-cmyk/ours-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://devapi.ours.meme/api/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ]
+  },
+  {
+    "name": "Jev Agent",
+    "url": "https://jev-agent.com/jev-mcp",
+    "description": "Independent hosted MCP service for probability-based text judgments, classification, rubric scoring, version comparison, and essay/resume evaluation; not affiliated with TypeSafe.",
+    "category": "ai-agents-and-memory",
+    "language": "TypeScript",
+    "provider": "Jev Agent",
+    "tags": [
+      "judgment",
+      "classification",
+      "grading",
+      "remote"
+    ],
+    "official": false,
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "api-key"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://jev-agent.com/api/mcp"
+    }
+  },
+  {
+    "name": "China Snapshot",
+    "url": "https://china-snapshot.com/docs/mcp/overview",
+    "description": "Hosted read-only MCP server for China government publications, official indicator prints and platform attention, bilingual, each record with a first-party source URL.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "China Snapshot Limited",
+    "tags": [
+      "china",
+      "government",
+      "policy",
+      "indicators",
+      "bilingual"
+    ],
+    "official": true,
+    "repository": "https://github.com/tristan-mcinnis/china-snapshot-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://china-snapshot.com/api/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ]
+  },
+  {
+    "name": "Gmail MCP Server (neutral-Stage)",
+    "url": "https://neutral-Stage.github.io/gmail-mcp-server/",
+    "repository": "https://github.com/neutral-Stage/gmail-mcp-server",
+    "description": "100% local Gmail MCP server with 22 tools across search, threads, attachments, drafts, dry-run bulk filtering, 1,000-message batch modifications, contact extraction, and nested labels using gmail.modify scope only.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "neutral-Stage",
+    "tags": [
+      "gmail",
+      "email",
+      "local",
+      "oauth",
+      "productivity"
+    ],
+    "official": false,
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
+    "name": "All AI Data API",
+    "url": "https://github.com/aifusionone/allai-mcp",
+    "description": "Hosted MCP server with 97 tools for draft PDF/Word documents, invoices and e-invoices, SEPA, NACHA, Bacs, CPA-005 and ABA payment files, bank statement parsing (camt.053, MT940, BAI2) and IBAN/VAT checks.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "All AI LLC",
+    "tags": [
+      "finance",
+      "payments",
+      "pdf",
+      "e-invoicing",
+      "banking"
+    ],
+    "official": false,
+    "repository": "https://github.com/aifusionone/allai-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none",
+      "api-key"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://allai-api.allaihq.workers.dev/mcp"
+    }
+  },
+  {
+    "name": "Graviola",
+    "url": "https://graviola.dev/product",
+    "description": "Hosted MCP for recruiting and B2B prospecting: search professional profiles, build candidate or prospect shortlists, retrieve available contact details, and run authorized email sequences through connected mailboxes.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "Heuv Technologies",
+    "tags": [
+      "recruiting",
+      "people-search",
+      "sales",
+      "remote",
+      "oauth"
+    ],
+    "official": true,
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth",
+      "api-key"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.graviola.dev/api/mcp"
+    }
+  },
+  {
+    "name": "Fetchproof",
+    "url": "https://docs.fetchproof.com/mcp",
+    "repository": "https://github.com/slurpsyrup/fetchproof-mcp",
+    "description": "Read-only public data from TikTok, Instagram, Facebook (including the Meta Ad Library) and YouTube with video transcripts, one tool per published API operation.",
+    "category": "data-analytics-and-bi",
+    "language": "JavaScript",
+    "provider": "Fetchproof",
+    "tags": [
+      "social-media",
+      "youtube",
+      "tiktok",
+      "ad-library",
+      "transcripts"
+    ],
+    "official": false,
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@fetchproof/mcp"
+    },
+    "auth": [
+      "api-key"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.fetchproof.com/mcp"
+    }
+  },
+  {
+    "name": "Autotouch AI",
+    "url": "https://www.autotouch.ai/docs/api/connect-chatgpt-claude",
+    "description": "Outbound harness for sales teams: find your best accounts and prospects showing intent, research and enrich them, and run sequences and tasks from any MCP client.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Python",
+    "provider": "Autotouch",
+    "tags": [
+      "sales",
+      "outbound",
+      "prospecting",
+      "crm",
+      "remote"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "endpoints": {
+      "streamableHttp": "https://app.autotouch.ai/api/connected-apps/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
+    "name": "LeanTab",
+    "url": "https://github.com/AlexanderEstrella/leantab",
+    "description": "Lets an agent use your real, logged-in Chrome through a compact text view of the page, including cross-origin iframes; each action returns only what changed. Chrome extension plus local MCP server.",
+    "category": "browsers-search-and-web-automation",
+    "language": "JavaScript",
+    "provider": "Community",
+    "tags": [
+      "browser",
+      "chrome",
+      "chrome-extension",
+      "iframes",
+      "automation"
+    ],
+    "official": false,
+    "repository": "https://github.com/AlexanderEstrella/leantab",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "leantab-mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
+    "name": "Rivalead",
+    "url": "https://rivalead.com/integrations/mcp-server",
+    "description": "Track competitor pricing and product changes, compare positioning, and prepare sales battlecards with a Rivalead workspace token.",
+    "category": "data-analytics-and-bi",
+    "language": "Python",
+    "provider": "Rivalead",
+    "tags": [
+      "competitive-intelligence",
+      "pricing",
+      "sales"
+    ],
+    "official": true,
+    "repository": "https://github.com/imiraoui/rivalead-mcp",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "api-key"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://rivalead.com/mcp"
+    }
+  },
+  {
+    "name": "Juncts",
+    "url": "https://juncts.com/docs/mcp-cloud-connectors?utm_source=mcphq&utm_medium=directory&utm_campaign=authority",
+    "description": "Hosted MCP server for a LinkedIn, X, Instagram, WhatsApp and Telegram inbox: read, search and label conversations and save reply drafts. Needs the Juncts inbox open in a desktop browser.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "Juncts",
+    "tags": [
+      "inbox",
+      "messaging",
+      "linkedin",
+      "whatsapp",
+      "oauth"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "paid",
+    "endpoints": {
+      "streamableHttp": "https://juncts.com/api/connectors/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
+    "name": "ScrapingRabbit MCP",
+    "url": "https://github.com/pushkarsingh32/scrapingrabbit-mcp",
+    "description": "Read-only web data for AI agents: YouTube transcripts and comments, TikTok, Instagram, X, Amazon, Walmart, Google and SEO data through one API key.",
+    "category": "browsers-search-and-web-automation",
+    "language": "TypeScript",
+    "provider": "ScrapingRabbit",
+    "tags": [
+      "web-scraping",
+      "youtube-transcript",
+      "tiktok",
+      "seo",
+      "api"
+    ],
+    "official": true,
+    "repository": "https://github.com/pushkarsingh32/scrapingrabbit-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "scrapingrabbit-mcp"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
+    "name": "Visdenda Free",
+    "url": "https://github.com/Visdenda/mcp-free-bridge",
+    "description": "anonymous SEO MCP (remote Streamable HTTP, no auth) + stdio bridge via npx @visdenda/mcp-free-bridge",
+    "category": "browsers-search-and-web-automation",
+    "language": "TypeScript",
+    "provider": "Visdenda",
+    "tags": [
+      "seo",
+      "ai-crawlers",
+      "remote",
+      "stdio"
+    ],
+    "official": true,
+    "repository": "https://github.com/Visdenda/mcp-free-bridge",
+    "transport": [
+      "stdio"
+    ]
+  },
+  {
+    "name": "TokPortal",
+    "url": "https://developers.tokportal.com/mcp",
+    "description": "Schedule posts and track results on TikTok and Instagram accounts operated by human managers.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "TokPortal",
+    "official": true,
+    "tags": [
+      "social-media",
+      "tiktok",
+      "instagram"
+    ],
+    "repository": "https://github.com/tokportal/tokportal-mcp",
+    "license": "MIT",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://app.tokportal.com/api/ext/mcp"
+    },
+    "install": {
+      "command": "npx",
+      "package": "tokportal-mcp"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "name": "Genogram Symbols (GenogramAI)",
+    "url": "https://genogramai.com/mcp",
+    "description": "Hosted, read-only reference for standard genogram notation: meanings, drawing rules and SVGs for 177 symbols (people, partner, child and emotional relationship lines, medical shading), with tools to look up, search and explain them.",
+    "category": "utilities-and-examples",
+    "language": "TypeScript",
+    "provider": "GenogramAI",
+    "tags": [
+      "genogram",
+      "family-therapy",
+      "social-work",
+      "symbols",
+      "remote"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "free",
+    "endpoints": {
+      "streamableHttp": "https://genogramai.com/api/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ]
+  },
+  {
+    "name": "Minimo",
+    "url": "https://www.minimo.it/mcp",
+    "description": "Hosted MCP server to run email, WhatsApp and SMS campaigns, automations, contacts and the shared inbox of a Minimo workspace from Claude, ChatGPT or Cursor.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "Minimo",
+    "tags": [
+      "email",
+      "whatsapp",
+      "marketing-automation",
+      "sms",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/thebareminimo/minimo-mcp",
+    "license": "proprietary",
+    "pricing": "freemium",
+    "endpoints": {
+      "streamableHttp": "https://api.minimo.it/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
   }
 ]
