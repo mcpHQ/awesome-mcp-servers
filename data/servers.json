@@ -13909,6 +13909,34 @@
     ]
   },
   {
+    "name": "CryptoKeyhole",
+    "url": "https://cryptokeyhole.com/mcp/",
+    "description": "Read-only crypto market and on-chain data for Bitcoin, Ethereum and more, with on-chain metrics calculated from its own full nodes; free data needs no account or API key.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Python",
+    "provider": "CryptoKeyhole",
+    "tags": [
+      "crypto",
+      "bitcoin",
+      "ethereum",
+      "on-chain",
+      "market-data"
+    ],
+    "official": true,
+    "repository": "https://github.com/cryptokeyhole/cryptokeyhole-mcp",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none",
+      "api-key"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://cryptokeyhole.com/api/v1/mcp"
+    }
+  },
+  {
     "name": "PandaStock",
     "url": "https://github.com/D-Asce/pandastocksdk",
     "description": "A-share real-time market data MCP server with NATS-pushed quotes, Level2, DDX big orders, money flow and AI stock screening; 176 server-side endpoints, 22 open endpoints, free public test account.",
