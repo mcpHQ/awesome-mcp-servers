@@ -7940,6 +7940,30 @@
     "repository": "https://github.com/verma6uc/mach-gtm-mcp"
   },
   {
+    "name": "Hinge MCP",
+    "url": "https://f0rr0.github.io/hinge-mcp/",
+    "description": "Local MCP dating assistant that reviews Hinge profile prompts, reads your matches and conversations, and drafts replies in your writing style.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "Community",
+    "tags": [
+      "dating",
+      "hinge",
+      "messaging"
+    ],
+    "official": false,
+    "repository": "https://github.com/f0rr0/hinge-mcp",
+    "license": "source-available",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "hinge-mcp"
+    }
+  },
+  {
     "name": "Lava / 熔岩",
     "url": "https://github.com/dustinliang666-blip/lava-mcp",
     "description": "Read-only A-share stock and concept-board news-flow heat monitoring via structured remote MCP/REST for quant tools and AI agent market research; API key required.",
