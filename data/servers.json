@@ -27076,5 +27076,30 @@
       "none",
       "api-key"
     ]
+  },
+  {
+    "name": "Gmail MCP Server (neutral-Stage)",
+    "url": "https://neutral-Stage.github.io/gmail-mcp-server/",
+    "repository": "https://github.com/neutral-Stage/gmail-mcp-server",
+    "description": "100% local Gmail MCP server with 22 tools across search, threads, attachments, drafts, dry-run bulk filtering, 1,000-message batch modifications, contact extraction, and nested labels using gmail.modify scope only.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "neutral-Stage",
+    "tags": [
+      "gmail",
+      "email",
+      "local",
+      "oauth",
+      "productivity"
+    ],
+    "official": false,
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "oauth"
+    ]
   }
 ]
