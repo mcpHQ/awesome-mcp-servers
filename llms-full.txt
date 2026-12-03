@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1102 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1103 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -5123,6 +5123,21 @@ Hosted MCP for Freepost, an AI social media team for Chinese and global platform
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://freepost.io/api/mcp
+
+### Genviral
+
+Official hosted MCP server to plan, create, schedule, publish, and analyze social media content across TikTok, Instagram, YouTube, LinkedIn, Pinterest, Facebook, X, Bluesky, Telegram, and Mastodon.
+
+- URL: https://www.genviral.io/mcp
+- Language: Other
+- Provider: Genviral
+- Official: yes
+- Tags: social-media, marketing, scheduling, remote, oauth
+- Category: Communication and Productivity
+- Repository: https://github.com/Genviral/genviral-mcp
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://mcp.genviral.io/mcp
 
 ### Gesher
 
