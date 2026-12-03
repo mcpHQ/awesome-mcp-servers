@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1171 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1172 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -10361,6 +10361,22 @@ Latest restaurant health inspection grades, scores, violations and closures in N
 - Transport: streamable-http, stdio
 - Auth: none
 - Streamable HTTP endpoint: https://restaurant-health-inspection-scores-mcp.lipmichal.workers.dev/mcp
+
+### Rivalead
+
+Track competitor pricing and product changes, compare positioning, and prepare sales battlecards with a Rivalead workspace token.
+
+- URL: https://rivalead.com/integrations/mcp-server
+- Language: Python
+- Provider: Rivalead
+- Official: yes
+- Tags: competitive-intelligence, pricing, sales
+- Category: Data, Analytics, and BI
+- Repository: https://github.com/imiraoui/rivalead-mcp
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: api-key
+- Streamable HTTP endpoint: https://rivalead.com/mcp
 
 ### RoamSEO MCP
 
