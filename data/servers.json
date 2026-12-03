@@ -16245,6 +16245,33 @@
     ]
   },
   {
+    "name": "H1DR4",
+    "url": "https://h1dr4.dev/docs.md",
+    "description": "Hosted MCP server for finding public investigation reports, reading source-linked evidence and comparing sampled street-incident data by area. Public case reads require no account, and advanced research uses prepaid credits.",
+    "category": "browsers-search-and-web-automation",
+    "language": "JavaScript",
+    "provider": "H1DR4",
+    "tags": [
+      "osint",
+      "research",
+      "public-records",
+      "geospatial",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/nativ3ai/H1DR4",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://h1dr4.dev/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Phone Number Validator MCP",
     "url": "https://apify.com/publicrecords/phone-number-validator",
     "description": "Validate and format phone numbers to E.164 with country and line type from the numbering plan. Not a live carrier lookup.",
