@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1121 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1122 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -7584,6 +7584,21 @@ Stdio MCP server (MIT) for Mnemosyne OS, a desktop memory app where watched fold
 - Repository: https://github.com/Mnemosyne-OS/Mnemosyne-Neural-OS
 - License: MIT
 - Transport: stdio
+
+### Modelflare
+
+Generate and edit images and start video jobs in any MCP client with one Modelflare API key, using the image and video models available to your account.
+
+- URL: https://github.com/modelflare-ai/modelflare-mcp
+- Language: TypeScript
+- Provider: Modelflare
+- Official: yes
+- Tags: image-generation, video-generation, image-editing
+- Category: AI, Agents, and Memory
+- License: MIT
+- Transport: stdio
+- Auth: api-key
+- Install: npx @modelflare/mcp-server
 
 ### MuAPI MCP Server
 
