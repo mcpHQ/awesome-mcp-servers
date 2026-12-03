@@ -4876,7 +4876,7 @@
   {
     "name": "priorart",
     "url": "https://github.com/KhomDev/priorart",
-    "description": "Local stdio MCP and CLI that searches audit reports and public write-ups for prior art and duplicate findings. Offline; no network required.",
+    "description": "Local stdio MCP and CLI that searches audit reports and public write-ups for prior art and duplicate findings. Search and the MCP server read saved files only; priorart fetch is the one command that uses the network.",
     "category": "security-and-identity",
     "language": "Rust",
     "provider": "KhomDev",

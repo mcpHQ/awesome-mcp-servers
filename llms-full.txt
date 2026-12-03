@@ -10979,7 +10979,7 @@ Search and read PentestCompare, filter penetration testing providers, and read p
 
 ### priorart
 
-Local stdio MCP and CLI that searches audit reports and public write-ups for prior art and duplicate findings. Offline; no network required.
+Local stdio MCP and CLI that searches audit reports and public write-ups for prior art and duplicate findings. Search and the MCP server read saved files only; priorart fetch is the one command that uses the network.
 
 - URL: https://github.com/KhomDev/priorart
 - Language: Rust
