@@ -103,9 +103,9 @@
     "repository": "https://github.com/Nadeus/toolradar-mcp"
   },
   {
-    "name": "HookSlides",
-    "url": "https://hookslides.app/docs",
-    "repository": "https://github.com/tomoyaf/hookslides-mcp",
+    "name": "Slidenaut",
+    "url": "https://slidenaut.com/docs",
+    "repository": "https://github.com/tomoyaf/slidenaut-mcp",
     "description": "Official hosted server for making TikTok and Instagram slideshows: pick a hook shape, render slides inside the safe zones, post or schedule them, and read each post's views and saves.",
     "category": "communication-and-productivity",
     "language": "Other",
@@ -127,7 +127,7 @@
       "api-key"
     ],
     "endpoints": {
-      "streamableHttp": "https://hookslides.app/mcp"
+      "streamableHttp": "https://slidenaut.com/mcp"
     }
   },
   {
