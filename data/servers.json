@@ -14696,6 +14696,30 @@
     "pricing": "paid"
   },
   {
+    "name": "IndieAPIs",
+    "url": "https://indieapis.com/docs",
+    "description": "Discover and call REST APIs from the IndieAPIs marketplace with one API key and hard spending caps.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "JavaScript",
+    "provider": "IndieAPIs",
+    "tags": [
+      "api-marketplace",
+      "rest",
+      "remote"
+    ],
+    "official": true,
+    "pricing": "freemium",
+    "endpoints": {
+      "streamableHttp": "https://indieapis.com/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
     "name": "Qdrant MCP Server",
     "url": "https://github.com/qdrant/mcp-server-qdrant",
     "description": "Store and retrieve vectors in Qdrant for RAG workflows.",
