@@ -26604,5 +26604,33 @@
       "oauth",
       "api-key"
     ]
+  },
+  {
+    "name": "AI Science Tracker",
+    "url": "https://aisciencetracker.org/",
+    "description": "Search AI-enabled scientific discoveries, open research problems, AI math attack results and public vulnerabilities (CVE, OSV), each linked to original sources.",
+    "category": "data-analytics-and-bi",
+    "language": "JavaScript",
+    "provider": "AI Science Tracker",
+    "tags": [
+      "science",
+      "research",
+      "vulnerabilities",
+      "open-data",
+      "remote"
+    ],
+    "official": false,
+    "repository": "https://github.com/marcello-pichini/ai-science-tracker",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.aisciencetracker.org/mcp"
+    },
+    "auth": [
+      "none"
+    ]
   }
 ]
