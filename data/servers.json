@@ -27297,5 +27297,34 @@
     "auth": [
       "oauth"
     ]
+  },
+  {
+    "name": "ScrapingRabbit MCP",
+    "url": "https://github.com/pushkarsingh32/scrapingrabbit-mcp",
+    "description": "Read-only web data for AI agents: YouTube transcripts and comments, TikTok, Instagram, X, Amazon, Walmart, Google and SEO data through one API key.",
+    "category": "browsers-search-and-web-automation",
+    "language": "TypeScript",
+    "provider": "ScrapingRabbit",
+    "tags": [
+      "web-scraping",
+      "youtube-transcript",
+      "tiktok",
+      "seo",
+      "api"
+    ],
+    "official": true,
+    "repository": "https://github.com/pushkarsingh32/scrapingrabbit-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "scrapingrabbit-mcp"
+    },
+    "auth": [
+      "api-key"
+    ]
   }
 ]
