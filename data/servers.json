@@ -12730,6 +12730,35 @@
     "repository": "https://github.com/Orkas-AI/Orkas-VideoStudio"
   },
   {
+    "name": "Minimo",
+    "url": "https://www.minimo.it/mcp",
+    "description": "Hosted MCP server to run email, WhatsApp and SMS campaigns, automations, contacts and the shared inbox of a Minimo workspace from Claude, ChatGPT or Cursor.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "Minimo",
+    "tags": [
+      "email",
+      "whatsapp",
+      "marketing-automation",
+      "sms",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/thebareminimo/minimo-mcp",
+    "license": "proprietary",
+    "pricing": "freemium",
+    "endpoints": {
+      "streamableHttp": "https://api.minimo.it/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "House AI",
     "url": "https://www.houseaiapp.com/connector",
     "description": "AI interior and exterior design: redesign a room, house exterior or yard from a photo in 100+ styles, preview wall paint and flooring, and find real furniture and decor to match. OAuth sign-in with a House AI account.",
