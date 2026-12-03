@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1088 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1095 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -548,6 +548,22 @@ Read-only server that lints CLAUDE.md, AGENTS.md and SKILL.md against vendor rul
 - Tags: claude-md, agents-md, linting, prompt-injection, markdown
 - Category: Developer Tools and Code Intelligence
 
+### awesome-virtualbox-mcp
+
+Read-only MCP discovery server that compares community VirtualBox MCP servers by activity, features, client support, and blind spots.
+
+- URL: https://github.com/sandikodev/awesome-virtualbox-mcp
+- Language: TypeScript
+- Provider: Community
+- Official: no
+- Tags: virtualbox, mcp, discovery, read-only, landscape
+- Category: Developer Tools and Code Intelligence
+- License: MIT
+- Pricing: free
+- Transport: stdio
+- Auth: none
+- Verified: 2026-11-30
+
 ### ax
 
 Local-first MCP server for querying coding-agent sessions, tool calls, skills, and costs.
@@ -1026,6 +1042,23 @@ Hosted MCP server for Kite, a collaborative design tool: agents draw editable fr
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://kite.new/api/mcp
+
+### Klar
+
+Search a catalogue of 125 React charts drawn in plain SVG and 12 example dashboards, return a chart's props and usage, and copy its source into the local project.
+
+- URL: https://klar.run/mcp
+- Language: JavaScript
+- Provider: Klar
+- Official: yes
+- Tags: react, charts, data-visualization, svg, shadcn
+- Category: Developer Tools and Code Intelligence
+- Repository: https://github.com/klar-run/klar
+- License: MIT
+- Pricing: free
+- Transport: stdio
+- Auth: none
+- Install: npx klar-mcp
 
 ### Kleap
 
@@ -1679,6 +1712,23 @@ Behavioural verification engine for backends: compiles declared routes, mutation
 - License: source-available
 - Transport: stdio
 - Install: npx sparda-mcp
+
+### SpecGate
+
+Zero-login remote MCP server for deterministic OpenAPI 3.x breaking-change SemVer diffs, RFC 7208 SPF 10-lookup flattening, and WCAG 2.2 / EN 301 549 CI gates with SARIF output.
+
+- URL: https://specgate.profalexandrezamboni.workers.dev/integrations/mcp-server-cursor-claude-code
+- Language: Python
+- Provider: SpecGate
+- Official: yes
+- Tags: openapi, ci-cd, devops, accessibility, remote
+- Category: Developer Tools and Code Intelligence
+- Repository: https://github.com/profalexandrezamboni-ui/specgate-action
+- License: MIT
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://specgate.profalexandrezamboni.workers.dev/mcp
 
 ### Spinnaker MCP Server
 
@@ -3060,6 +3110,23 @@ AI-native search and content extraction for research agents.
 - Official: yes
 - Tags: search, research, agents
 - Category: Browsers, Search, and Web Automation
+
+### The SEO Agent MCP
+
+Technical SEO site audits, keyword planning, article generation, and CMS publishing workflows for AI assistants.
+
+- URL: https://www.theseoagent.ai/connect/mcp
+- Language: TypeScript
+- Provider: The SEO Agent
+- Official: yes
+- Tags: seo, search, audit, content
+- Category: Browsers, Search, and Web Automation
+- Repository: https://github.com/jeremy665/theseoagent-mcp
+- License: MIT
+- Pricing: paid
+- Transport: stdio
+- Auth: api-key
+- Install: npx theseoagent-mcp
 
 ### TinyRex MCP
 
@@ -6416,6 +6483,23 @@ Official hosted server for drafting and scheduling Substack Notes, managing arti
 - Category: Communication and Productivity
 - Transport: streamable-http
 - Streamable HTTP endpoint: https://www.writestack.io/api/mcp/mcp
+
+### ZeroBounce MCP
+
+Official ZeroBounce server to validate, score and find email addresses, clean lists in bulk, and run inbox placement tests and email warmup.
+
+- URL: https://github.com/zerobounce/zerobounce-mcp
+- Language: TypeScript
+- Provider: ZeroBounce
+- Official: yes
+- Tags: email, email-validation, deliverability, marketing
+- Category: Communication and Productivity
+- License: MIT
+- Pricing: freemium
+- Transport: stdio, streamable-http
+- Auth: oauth, api-key
+- Install: npx @zerobounce/mcp
+- Streamable HTTP endpoint: https://mcp.zerobounce.net/mcp
 
 ### Zoom MCP Server
 
@@ -11375,6 +11459,22 @@ Japanese company, invoice, postcode and EDINET data, plus people in Japan who ma
 - Auth: none
 - Streamable HTTP endpoint: https://askjapan.senpinai.com/mcp
 
+### AssetFeed
+
+Hosted server with market data for crypto, stocks, ETFs, forex and commodities, plus AI text detection.
+
+- URL: https://assetfeed.com/mcp
+- Language: Other
+- Provider: AssetFeed
+- Official: yes
+- Tags: finance, crypto, market-data, ai-detection, remote
+- Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/assetfeed/assetfeed-mcp
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://api.assetfeed.com/mcp
+
 ### Astral Twin
 
 Create and mint NFT asset packs on the Base blockchain from AI clients.
@@ -12708,6 +12808,24 @@ Lets an agent drive candlestick charts for crypto, stocks and forex in an open b
 - Official: yes
 - Tags: finance, trading, charts, crypto, backtesting
 - Category: Finance, Commerce, and Business Apps
+
+### Konverter Pro
+
+Converts German bank statements (PDF, CSV, MT940, camt.053) and PayPal, Stripe, SumUp or Shopify reports into verified DATEV, Lexware or MT940 booking files. Free preview; pay per job or use a plan via API key.
+
+- URL: https://konverter-pro.de/llms.txt
+- Language: Python
+- Provider: Konverter Pro
+- Official: yes
+- Tags: datev, accounting, bank-statements, germany, remote
+- Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/lamcearber-spec/konverter-pro-mcp
+- License: proprietary
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: none, api-key
+- Verified: 2026-11-29
+- Streamable HTTP endpoint: https://konverter-pro.de/api/v1/mcp
 
 ### Kooperativa.io
 
