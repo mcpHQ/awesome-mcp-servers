@@ -26550,5 +26550,30 @@
     "endpoints": {
       "streamableHttp": "https://specgate.profalexandrezamboni.workers.dev/mcp"
     }
+  },
+  {
+    "name": "Agent Readiness Docs MCP",
+    "url": "https://github.com/velaagentworks-bot/agent-readiness/tree/main/mcp-template",
+    "description": "Stdio MCP server exposing one site's saved public docs and FAQ through search_docs, get_page and list_pages, with source URLs and no API key.",
+    "category": "filesystems-and-documents",
+    "language": "Python",
+    "provider": "Community",
+    "tags": [
+      "docs",
+      "search",
+      "stdio",
+      "offline",
+      "source-cited"
+    ],
+    "official": false,
+    "repository": "https://github.com/velaagentworks-bot/agent-readiness",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "none"
+    ]
   }
 ]

@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1146-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1147-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -45,7 +45,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Databases and Storage](#databases-and-storage) (19)
 - [Developer Tools and Code Intelligence](#developer-tools-and-code-intelligence) (118)
 - [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (106)
-- [Filesystems and Documents](#filesystems-and-documents) (44)
+- [Filesystems and Documents](#filesystems-and-documents) (45)
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (43)
 - [Communication and Productivity](#communication-and-productivity) (153)
 - [AI, Agents, and Memory](#ai-agents-and-memory) (122)
@@ -600,6 +600,8 @@ Read and write files, convert documents, and connect to knowledge bases.
 
 - **[3Q Tools](https://getwold.com)** `Official` `JavaScript` — Buy-once Windows PDF and Excel tools with no subscription: 36 offline PDF commands and 8 auto-calculating spreadsheet templates, each with a direct checkout link.  
   `pdf` `excel` `documents` `offline` `remote`
+- **[Agent Readiness Docs MCP](https://github.com/velaagentworks-bot/agent-readiness/tree/main/mcp-template)** `Python` — Stdio MCP server exposing one site's saved public docs and FAQ through search_docs, get_page and list_pages, with source URLs and no API key. ([source](https://github.com/velaagentworks-bot/agent-readiness))  
+  `docs` `search` `stdio` `offline` `source-cited`
 - **[agentdrive](https://useagentdrive.com)** `Official` `TypeScript` — Hosted persistent file storage for AI agents: save, list, read and delete files, each with a browser link a person can open. ([source](https://github.com/plsoulie/agentdrive))  
   `files` `storage` `file-sharing` `remote`
 - **[AIAgentCycle MCP Server](https://aiagentcycle.com)** `Official` `Python` — Read-only, source-linked access to AIAgentCycle services, prices, integrations, cases, FAQs and company knowledge in Dutch and English. ([source](https://github.com/aiagentcycle/aiagentcycle-mcp))  
