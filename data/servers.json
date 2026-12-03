@@ -11406,6 +11406,33 @@
     ]
   },
   {
+    "name": "Genogram Symbols (GenogramAI)",
+    "url": "https://genogramai.com/mcp",
+    "description": "Hosted, read-only reference for standard genogram notation: meanings, drawing rules and SVGs for 177 symbols (people, partner, child and emotional relationship lines, medical shading), with tools to look up, search and explain them.",
+    "category": "utilities-and-examples",
+    "language": "TypeScript",
+    "provider": "GenogramAI",
+    "tags": [
+      "genogram",
+      "family-therapy",
+      "social-work",
+      "symbols",
+      "remote"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "free",
+    "endpoints": {
+      "streamableHttp": "https://genogramai.com/api/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "CodeDesign",
     "url": "https://github.com/codedesignapp/mcp",
     "description": "AI website builder: design a site from a short description, edit pages and text, check SEO issues, read form leads and analytics, and publish to your own domain.",
