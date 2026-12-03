@@ -4219,6 +4219,32 @@
     ]
   },
   {
+    "name": "EffectHub",
+    "url": "https://effecthub.net/mcp",
+    "description": "Read-only MCP server for the EffectHub catalog of 3,393 AI tools: search by name, job or category, read a tool card with pricing, Effect and Trust scores and last liveness check, list alternatives and compare tools; no API key, no account.",
+    "category": "browsers-search-and-web-automation",
+    "language": "TypeScript",
+    "provider": "EffectHub",
+    "tags": [
+      "search",
+      "directory",
+      "ai-tools",
+      "remote"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "free",
+    "endpoints": {
+      "streamableHttp": "https://effecthub.net/api/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "HubSpot MCP Server",
     "url": "https://developers.hubspot.com/docs/apps/developer-platform/build-apps/integrate-with-the-remote-hubspot-mcp-server",
     "description": "Access HubSpot contacts, deals, and marketing automation data.",
