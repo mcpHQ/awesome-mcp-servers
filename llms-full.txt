@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1088 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1089 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -11892,6 +11892,22 @@ Crypto exchange legality by country, true fee and spread calculator, and cold wa
 - Transport: streamable-http
 - Auth: none
 - Streamable HTTP endpoint: https://cryptoexchangein.com/mcp
+
+### CryptoKeyhole
+
+Read-only crypto market and on-chain data for Bitcoin, Ethereum and more, with on-chain metrics calculated from its own full nodes; free data needs no account or API key.
+
+- URL: https://cryptokeyhole.com/mcp/
+- Language: Python
+- Provider: CryptoKeyhole
+- Official: yes
+- Tags: crypto, bitcoin, ethereum, on-chain, market-data
+- Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/cryptokeyhole/cryptokeyhole-mcp
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: none, api-key
+- Streamable HTTP endpoint: https://cryptokeyhole.com/api/v1/mcp
 
 ### CueHQ
 
