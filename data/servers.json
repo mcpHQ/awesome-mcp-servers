@@ -10341,6 +10341,32 @@
     "repository": "https://github.com/mailveri/mailveri-mcp"
   },
   {
+    "name": "AI Training Pay",
+    "url": "https://www.aitrainingpay.com/developers",
+    "description": "Search open AI training jobs and the hourly pay each listing states, read from the public job boards of 16 platforms, with pay medians by field and platform; no key needed.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "AI Training Pay",
+    "tags": [
+      "jobs",
+      "pay",
+      "ai-training",
+      "open-data",
+      "remote"
+    ],
+    "official": true,
+    "endpoints": {
+      "streamableHttp": "https://www.aitrainingpay.com/api/mcp"
+    },
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "ReadShore",
     "url": "https://readshore.app/connect-ai-assistants/",
     "description": "Search, read and save to your own ReadShore read-later library: summaries, analysis and original text with numbered passages for citation. Adds links only; cannot delete.",
