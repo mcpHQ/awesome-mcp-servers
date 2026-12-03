@@ -26991,5 +26991,35 @@
     "endpoints": {
       "streamableHttp": "https://api.arche.fi/mcp"
     }
+  },
+  {
+    "name": "OursMeme MCP",
+    "url": "https://ours.meme",
+    "description": "Non-custodial BNB Chain perpetual DEX and launchpad MCP with 48 tools for 0-fee or low-fee BTC, ETH, and gold markets, calldata quotes, and on-chain vaults.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "OursMeme",
+    "tags": [
+      "bnb-chain",
+      "defi",
+      "perpetuals",
+      "trading",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/muranwirebaugh-cmyk/ours-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://devapi.ours.meme/api/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ]
   }
 ]
