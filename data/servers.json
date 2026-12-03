@@ -12232,6 +12232,32 @@
     ]
   },
   {
+    "name": "Modelflare",
+    "url": "https://github.com/modelflare-ai/modelflare-mcp",
+    "description": "Generate and edit images and start video jobs in any MCP client with one Modelflare API key, using the image and video models available to your account.",
+    "category": "ai-agents-and-memory",
+    "language": "TypeScript",
+    "provider": "Modelflare",
+    "tags": [
+      "image-generation",
+      "video-generation",
+      "image-editing"
+    ],
+    "official": true,
+    "repository": "https://github.com/modelflare-ai/modelflare-mcp",
+    "license": "MIT",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@modelflare/mcp-server"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
     "name": "A1 Gallery",
     "url": "https://www.a1.gallery/mcp",
     "description": "Search a hand-picked gallery of real live websites for design references: sections, full pages, fonts, font pairings, and colours, type sizes, and spacing measured off each live page.",
