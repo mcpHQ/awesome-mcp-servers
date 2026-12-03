@@ -13743,6 +13743,21 @@
     ]
   },
   {
+    "name": "Windsock",
+    "url": "https://windsock.ai/mcp",
+    "description": "Hosted MCP server for general aviation aircraft data: market values, comparables, FAA registry and records, airworthiness directives, STCs, flight activity and cost of ownership, from a US tail number.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Rust",
+    "provider": "Windsock",
+    "tags": ["aviation", "aircraft", "valuation", "faa", "remote"],
+    "official": true,
+    "repository": "https://github.com/team-windsock/windsock-mcp",
+    "pricing": "freemium",
+    "transport": ["streamable-http"],
+    "endpoints": {"streamableHttp": "https://windsock.ai/mcp"},
+    "auth": ["oauth"]
+  },
+  {
     "name": "Vadyu AI Video Ad Studio",
     "url": "https://vadyu.com/api-docs#mcp",
     "description": "Preview Shopify or DTC storefronts with zero auth and render multi-cut 9:16, 4:5, 1:1, and 16:9 commercial AI video ads with 3D studio lighting and voiceover.",
