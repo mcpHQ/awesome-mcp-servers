@@ -5975,6 +5975,35 @@
     ]
   },
   {
+    "name": "Soloknuckle",
+    "url": "https://github.com/z99wE/soloknuckle",
+    "description": "Zero-config local production-hygiene checks (secret scanning, forbidden patterns, lint/typecheck/tests, accessibility) as a CLI and MCP server.",
+    "category": "security-and-identity",
+    "language": "TypeScript",
+    "provider": "z99wE",
+    "tags": [
+      "security",
+      "secrets",
+      "hygiene",
+      "cli",
+      "mcp"
+    ],
+    "official": false,
+    "repository": "https://github.com/z99wE/soloknuckle",
+    "license": "ISC",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "soloknuckle"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "SaaSCity",
     "url": "https://github.com/nyyhao/saascity-mcp",
     "description": "Audit a homepage before launch, pick launch directories from 1,600+ by DR, link type and price, and list the product on SaaSCity.",
