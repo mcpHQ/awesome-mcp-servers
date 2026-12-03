@@ -13670,6 +13670,34 @@
     }
   },
   {
+    "name": "TradingAIHub directory",
+    "url": "https://tradingaihub.com/developers/",
+    "description": "Read-only, no-auth remote MCP server for searching TradingAIHub's directory of finance and trading MCP servers, agent skills and APIs.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "TradingAIHub",
+    "tags": [
+      "finance",
+      "trading",
+      "directory",
+      "market-data"
+    ],
+    "official": true,
+    "repository": "https://github.com/tradingaihub/tradingaihub",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
+    "verified": "2026-12-03",
+    "endpoints": {
+      "streamableHttp": "https://tradingaihub.com/mcp"
+    }
+  },
+  {
     "name": "Postman MCP Server",
     "url": "https://github.com/postmanlabs/postman-mcp-server",
     "description": "Explore and run Postman collections and API workflows from AI clients.",
