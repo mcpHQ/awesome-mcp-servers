@@ -8994,6 +8994,33 @@
     ]
   },
   {
+    "name": "Juncts",
+    "url": "https://juncts.com/docs/mcp-cloud-connectors?utm_source=mcphq&utm_medium=directory&utm_campaign=authority",
+    "description": "Hosted MCP server for a LinkedIn, X, Instagram, WhatsApp and Telegram inbox: read, search and label conversations and save reply drafts. Needs the Juncts inbox open in a desktop browser.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "Juncts",
+    "tags": [
+      "inbox",
+      "messaging",
+      "linkedin",
+      "whatsapp",
+      "oauth"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "paid",
+    "endpoints": {
+      "streamableHttp": "https://juncts.com/api/connectors/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "AlertForge",
     "url": "https://alertforge.ai/docs/agents",
     "description": "Plan, create, and export stream overlays, AI alerts, and transparent videos through a hosted service requiring an active paid subscription and generation credits.",
