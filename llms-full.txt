@@ -11601,20 +11601,6 @@ Remote MCP provides RPC and indexed Data API tools through /mcp with per-tool au
 - Auth: none
 - Streamable HTTP endpoint: https://docs.blockvectra.com/mcp
 
-### booksy-mcp
-
-MCP server for Booksy Biz (salon and barbershop software) that reads calendar, staff schedules, clients, payments and reports through your own logged-in Chrome tab, with no API key and no hosted service.
-
-- URL: https://github.com/PiotrZapolski/booksy-mcp
-- Language: TypeScript
-- Provider: Community
-- Official: no
-- Tags: booksy, salon, scheduling, chrome
-- Category: Finance, Commerce, and Business Apps
-- License: MIT
-- Pricing: free
-- Transport: stdio
-
 ### Budna MCP
 
 Read-only search and inspection of public listings, sellers, bids and ratings on Budna, a Swedish marketplace for new and pre-owned items; no account or API key.
