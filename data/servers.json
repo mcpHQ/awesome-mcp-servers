@@ -25030,5 +25030,33 @@
     "auth": [
       "none"
     ]
+  },
+  {
+    "name": "SpecGate",
+    "url": "https://specgate.profalexandrezamboni.workers.dev/integrations/mcp-server-cursor-claude-code",
+    "description": "Zero-login remote MCP server for deterministic OpenAPI 3.x breaking-change SemVer diffs, RFC 7208 SPF 10-lookup flattening, and WCAG 2.2 / EN 301 549 CI gates with SARIF output.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Python",
+    "provider": "SpecGate",
+    "tags": [
+      "openapi",
+      "ci-cd",
+      "devops",
+      "accessibility",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/profalexandrezamboni-ui/specgate-action",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://specgate.profalexandrezamboni.workers.dev/mcp"
+    }
   }
 ]
