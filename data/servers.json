@@ -11294,6 +11294,24 @@
     "repository": "https://github.com/gileshall/nanotea"
   },
   {
+    "name": "Checkout Outcome Index",
+    "url": "https://github.com/GoodOutcomes/checkout-outcome-index",
+    "description": "Read-only MCP server and JSON API for a 32-store US retailer guest-checkout reachability index, with check_checkout and list_stores tools.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "GoodOutcomes",
+    "tags": ["ecommerce", "checkout", "retail", "remote"],
+    "official": false,
+    "repository": "https://github.com/GoodOutcomes/checkout-outcome-index",
+    "pricing": "free",
+    "transport": ["stdio", "streamable-http"],
+    "auth": ["none"],
+    "endpoints": {
+      "streamableHttp": "https://checkout-outcome-index.goodoutcomes.workers.dev/mcp"
+    },
+    "verified": "2026-12-01"
+  },
+  {
     "name": "Agent360 Browser MCP",
     "url": "https://github.com/Agent360dk/browser-mcp",
     "description": "Chrome extension plus local MCP server that lets agents drive the user's signed-in Chrome and asks the person on screen for 2FA codes, CAPTCHAs or decisions.",
