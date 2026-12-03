@@ -27157,5 +27157,38 @@
     "endpoints": {
       "streamableHttp": "https://mcp.graviola.dev/api/mcp"
     }
+  },
+  {
+    "name": "Fetchproof",
+    "url": "https://docs.fetchproof.com/mcp",
+    "repository": "https://github.com/slurpsyrup/fetchproof-mcp",
+    "description": "Read-only public data from TikTok, Instagram, Facebook (including the Meta Ad Library) and YouTube with video transcripts, one tool per published API operation.",
+    "category": "data-analytics-and-bi",
+    "language": "JavaScript",
+    "provider": "Fetchproof",
+    "tags": [
+      "social-media",
+      "youtube",
+      "tiktok",
+      "ad-library",
+      "transcripts"
+    ],
+    "official": false,
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@fetchproof/mcp"
+    },
+    "auth": [
+      "api-key"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.fetchproof.com/mcp"
+    }
   }
 ]
