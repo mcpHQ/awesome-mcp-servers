@@ -14534,7 +14534,7 @@ Look up HS headings, read marketplace listing requirements, and screen environme
 
 ### Worklittle Jobs
 
-Remote job search MCP for exploring 4 million roles with visa, salary, and distance filters, swiping to apply, and saving roles to a Worklittle account via OAuth.
+Search 7.5M+ open jobs from over 52,000 company career pages by title, location, salary and visa sponsorship, and apply to jobs for the user from their connected Worklittle account.
 
 - URL: https://github.com/worklittle/jobs-mcp
 - Language: Other
@@ -14542,8 +14542,10 @@ Remote job search MCP for exploring 4 million roles with visa, salary, and dista
 - Official: yes
 - Tags: jobs, recruiting, remote, oauth
 - Category: Finance, Commerce, and Business Apps
+- License: MIT
+- Pricing: free
 - Transport: streamable-http
-- Auth: oauth
+- Auth: none, oauth, api-key
 - Streamable HTTP endpoint: https://mcp.worklittle.com/
 
 ### Zovo Invoice Generator
