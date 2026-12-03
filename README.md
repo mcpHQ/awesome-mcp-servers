@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1179-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1180-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -44,7 +44,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Official and Reference Servers](#official-and-reference) (11)
 - [Databases and Storage](#databases-and-storage) (19)
 - [Developer Tools and Code Intelligence](#developer-tools-and-code-intelligence) (121)
-- [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (111)
+- [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (112)
 - [Filesystems and Documents](#filesystems-and-documents) (45)
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (43)
 - [Communication and Productivity](#communication-and-productivity) (161)
@@ -463,6 +463,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `directory` `b2b` `uk` `cloud` `remote`
 - **[ContHunt](https://github.com/Synthenova/conthunt-mcp)** `Official` `Other` — Discover and research viral social content on TikTok, Instagram Reels, and YouTube Shorts.  
   `social` `content` `research` `tiktok`
+- **[Coronium Mobile Proxies](https://www.coronium.io/for-ai-agents)** `Official` `TypeScript` — Official MCP server for Coronium dedicated 4G/5G mobile proxy lines: list proxies with HTTP and SOCKS5 settings, test, rotate and replace a line, compare live plans and stock, quote renewals and open support tickets. ([source](https://github.com/coroniumio/coronium-proxy-mcp))  
+  `proxy` `mobile-proxy` `networking` `remote`
 - **[crawlbrulee mcp server](https://github.com/crawlbrulee/crawlbrulee-mcp)** `Official` `TypeScript` — Scrape any page into clean markdown, screenshots, metadata and links, or map a site's urls, with an EU-hosted web scraping api.  
   `scraping` `markdown` `screenshots` `eu`
 - **[crawlerpeek](https://github.com/crawlerpeek/crawlerpeek)** `TypeScript` — Check whether AI crawlers such as GPTBot, ClaudeBot and PerplexityBot can access a URL: robots.txt rules per bot (RFC 9309) plus the live HTTP status fetched with each bot's user agent.  
