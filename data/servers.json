@@ -19,7 +19,32 @@
       "stdio"
     ]
   },
-  {"name": "Lissin", "url": "https://github.com/lissin-audio-mcp/lissin-mcp", "description": "Hosted MCP server that creates podcasts and spoken audio shows from any topic, question or source: it researches, writes and voices the episode.", "category": "utilities-and-examples", "language": "Other", "provider": "The Audio Company Inc.", "tags": ["podcast", "audio", "text-to-speech", "remote"], "official": true, "license": "proprietary", "pricing": "freemium", "transport": ["streamable-http"], "endpoints": {"streamableHttp": "https://api.lissin.com/api/v1/mcp"}, "auth": ["oauth"]},
+  {
+    "name": "Lissin",
+    "url": "https://github.com/lissin-audio-mcp/lissin-mcp",
+    "description": "Hosted MCP server that creates podcasts and spoken audio shows from any topic, question or source: it researches, writes and voices the episode.",
+    "category": "utilities-and-examples",
+    "language": "Other",
+    "provider": "The Audio Company Inc.",
+    "tags": [
+      "podcast",
+      "audio",
+      "text-to-speech",
+      "remote"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.lissin.com/api/v1/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
   {
     "name": "IPO Radar MCP",
     "url": "https://github.com/songiangvan40006-boop/ipo-radar-mcp",
@@ -9466,7 +9491,29 @@
       "oauth"
     ]
   },
-  {"name": "Tenmomo Consumer Fees", "url": "https://github.com/ts7fx/tenmomo-consumer-fee-datasets-2026", "description": "Query 26 CC BY 4.0 datasets on US consumer fees and retail return policies with an offline Node.js MCP server and CLI.", "category": "finance-commerce-and-business-apps", "language": "TypeScript", "provider": "Tenmomo LLC", "tags": ["consumer-fees", "return-policies", "retail", "offline"], "official": true, "repository": "https://github.com/ts7fx/tenmomo-consumer-fee-datasets-2026", "pricing": "free", "transport": ["stdio"], "auth": ["none"]},
+  {
+    "name": "Tenmomo Consumer Fees",
+    "url": "https://github.com/ts7fx/tenmomo-consumer-fee-datasets-2026",
+    "description": "Query 26 CC BY 4.0 datasets on US consumer fees and retail return policies with an offline Node.js MCP server and CLI.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "Tenmomo LLC",
+    "tags": [
+      "consumer-fees",
+      "return-policies",
+      "retail",
+      "offline"
+    ],
+    "official": true,
+    "repository": "https://github.com/ts7fx/tenmomo-consumer-fee-datasets-2026",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "none"
+    ]
+  },
   {
     "name": "LurkAPI",
     "url": "https://lurkapi.com/docs",
@@ -11804,12 +11851,22 @@
     "category": "finance-commerce-and-business-apps",
     "language": "JavaScript",
     "provider": "GoodOutcomes",
-    "tags": ["ecommerce", "checkout", "retail", "remote"],
+    "tags": [
+      "ecommerce",
+      "checkout",
+      "retail",
+      "remote"
+    ],
     "official": false,
     "repository": "https://github.com/GoodOutcomes/checkout-outcome-index",
     "pricing": "free",
-    "transport": ["stdio", "streamable-http"],
-    "auth": ["none"],
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
     "endpoints": {
       "streamableHttp": "https://checkout-outcome-index.goodoutcomes.workers.dev/mcp"
     },
@@ -13039,6 +13096,36 @@
     "auth": [
       "oauth",
       "api-key"
+    ]
+  },
+  {
+    "name": "Tivrin MCP Server",
+    "url": "https://tivrin.com/connector",
+    "description": "Official Streamable HTTP MCP server for searching 600,000+ live company career-site job openings across 33,000+ employers and querying employer-stated salary benchmarks.",
+    "category": "browsers-search-and-web-automation",
+    "language": "JavaScript",
+    "provider": "Tivrin",
+    "tags": [
+      "jobs",
+      "careers",
+      "salaries",
+      "search",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/Tivrin/tivrin-mcp-server",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://tivrin.com/mcp/public"
+    },
+    "auth": [
+      "none",
+      "oauth"
     ]
   },
   {
