@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1179 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1180 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -16373,6 +16373,24 @@ RoboDebut, run by Boon who also builds LinkBunny, lets agents submit websites an
 - Transport: streamable-http
 - Auth: none
 - Streamable HTTP endpoint: https://robodebut.com/api/mcp
+
+### Seat Viewpoint MCP
+
+Offline read-only MCP server to search 269+ global stadiums, arenas, and domes in 12 languages and build direct 3D seat-view and side-by-side comparison links.
+
+- URL: https://seatvp.com/
+- Language: TypeScript
+- Provider: Seat Viewpoint
+- Official: no
+- Tags: stadiums, arenas, concerts, 3d, seating-charts
+- Category: Utilities and Examples
+- Repository: https://github.com/boh5/seatvp-mcp
+- License: MIT
+- Pricing: free
+- Transport: stdio
+- Auth: none
+- Install: npx seatvp-mcp
+- Verified: 2026-12-04
 
 ### SlickTrip
 
