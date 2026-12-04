@@ -11598,6 +11598,32 @@
     "repository": "https://github.com/motherduckdb/mcp-server-motherduck"
   },
   {
+    "name": "viaSocket",
+    "url": "https://viasocket.com/",
+    "description": "Infrastructure for building apps and AI agents, with integrations, automation and AI capabilities.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Other",
+    "provider": "Walkover",
+    "tags": [
+      "integrations",
+      "automation",
+      "oauth",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/walkover-mcp/viasocket",
+    "endpoints": {
+      "streamableHttp": "https://connect.viasocket.com/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none",
+      "oauth"
+    ]
+  },
+  {
     "name": "MuAPI MCP Server",
     "url": "https://muapi.ai/docs/mcp",
     "description": "Connect AI clients to MuAPI image, video, and audio generation through a hosted Streamable HTTP MCP endpoint.",
