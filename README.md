@@ -2165,7 +2165,7 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `finance` `accounting` `oauth` `remote`
 - **[Metaintro Job Search](https://www.metaintro.com/developers/mcp)** `Official` `TypeScript` — Search live jobs pulled straight from employer career sites, read postings, and see how employers hire and pay; free, no sign-in.  
   `jobs` `job-search` `careers` `hiring` `remote`
-- **[MimikFlow](https://mimikflow.com/features/mcp)** `Official` `Other` — Official hosted server for MimikFlow, an AI SDR: work hot leads (dated buying signals, post engagers, profile visitors), multichannel follow-up across LinkedIn, email, WhatsApp and phone, replies to approve and booked meetings. ([source](https://github.com/mohamedalani/mimikflow-mcp))  
+- **[MimikFlow](https://mimikflow.com/features/mcp)** `Official` `Other` — Official hosted server for MimikFlow, an AI SDR: work hot leads (dated buying signals, post engagers, profile visitors), multichannel follow-up across LinkedIn, email and WhatsApp, who to call first, replies to approve and booked meetings. ([source](https://github.com/mohamedalani/mimikflow-mcp))  
   `sales` `crm` `lead-generation` `remote` `oauth`
 - **[Moedux](https://www.moedux.com/llms.txt)** `Official` `Go` — Remote MCP for personal-finance diagnosis in Portuguese: from balance, monthly income and fixed expenses it projects your balance and the date your cash runs out (Mar Vermelho), without signup. ([source](https://github.com/jhonnysabino/moedux-agent-tools))  
   `personal-finance` `budgeting` `brazil` `remote` `diagnosis`

@@ -14278,7 +14278,7 @@ Search live jobs pulled straight from employer career sites, read postings, and 
 
 ### MimikFlow
 
-Official hosted server for MimikFlow, an AI SDR: work hot leads (dated buying signals, post engagers, profile visitors), multichannel follow-up across LinkedIn, email, WhatsApp and phone, replies to approve and booked meetings.
+Official hosted server for MimikFlow, an AI SDR: work hot leads (dated buying signals, post engagers, profile visitors), multichannel follow-up across LinkedIn, email and WhatsApp, who to call first, replies to approve and booked meetings.
 
 - URL: https://mimikflow.com/features/mcp
 - Language: Other
