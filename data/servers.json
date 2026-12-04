@@ -27229,7 +27229,7 @@
   {
     "name": "All AI Data API",
     "url": "https://github.com/aifusionone/allai-mcp",
-    "description": "Hosted MCP server with 97 tools for draft PDF/Word documents, invoices and e-invoices, SEPA, NACHA, Bacs, CPA-005 and ABA payment files, bank statement parsing (camt.053, MT940, BAI2) and IBAN/VAT checks.",
+    "description": "Hosted remote MCP (30 tools on /mcp, 1,192 in the full catalog) for invoice/quote PDFs, template fill, e-invoices, SEPA/NACHA/Bacs payment files, bank statement parsing, and IBAN/VAT checks, with 3 free trial calls a day and one-time prepaid credits from $0.99.",
     "category": "finance-commerce-and-business-apps",
     "language": "JavaScript",
     "provider": "All AI LLC",
