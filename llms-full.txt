@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1179 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1180 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -15693,6 +15693,21 @@ Search 7.5M+ open jobs from over 52,000 company career pages by title, location,
 - Transport: streamable-http
 - Auth: none, oauth, api-key
 - Streamable HTTP endpoint: https://mcp.worklittle.com/
+
+### ZeroAi MCP
+
+Read-only stdio MCP server for the ZeroAi storefront: search AI membership and CDK products, check stock, get purchase links. No orders or payments, no API key. 质保订阅，不保封号.
+
+- URL: https://github.com/shaodianzuo-code/zeroai-mcp
+- Language: TypeScript
+- Provider: Community
+- Official: no
+- Tags: ecommerce, storefront, catalog, read-only, stdio
+- Category: Finance, Commerce, and Business Apps
+- License: MIT
+- Pricing: free
+- Transport: stdio
+- Auth: none
 
 ### Zovo Invoice Generator
 

@@ -13042,6 +13042,31 @@
     ]
   },
   {
+    "name": "ZeroAi MCP",
+    "url": "https://github.com/shaodianzuo-code/zeroai-mcp",
+    "description": "Read-only stdio MCP server for the ZeroAi storefront: search AI membership and CDK products, check stock, get purchase links. No orders or payments, no API key. 质保订阅，不保封号.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "Community",
+    "tags": [
+      "ecommerce",
+      "storefront",
+      "catalog",
+      "read-only",
+      "stdio"
+    ],
+    "official": false,
+    "repository": "https://github.com/shaodianzuo-code/zeroai-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "ExpiryRegister",
     "url": "https://expiryregister.com/docs",
     "description": "Hosted register of business expiry and renewal dates that emails each item's named owner before it is due and escalates to the next contact until someone acknowledges.",
