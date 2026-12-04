@@ -16126,6 +16126,34 @@
     "official": true
   },
   {
+    "name": "Panda Research Tools",
+    "url": "https://github.com/pandadad0214/panda-research-tools",
+    "description": "Check citations for fake or retracted papers, format references, search OpenAlex and PubMed, find academic experts, and extract PDF tables.",
+    "category": "data-analytics-and-bi",
+    "language": "Python",
+    "provider": "Panda Federation",
+    "tags": [
+      "research",
+      "citations",
+      "pubmed",
+      "openalex",
+      "stdio"
+    ],
+    "official": false,
+    "repository": "https://github.com/pandadad0214/panda-research-tools",
+    "license": "MIT",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "uvx",
+      "package": "panda-research-tools"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
     "name": "Seonix",
     "url": "https://seonix.ai/mcp",
     "description": "Hosted read-only MCP server for a Seonix SEO project: Search Console and GA4 rankings and clicks, site audit issues, keyword clusters, articles, and brand mentions in ChatGPT, Gemini, Claude and Perplexity answers.",
