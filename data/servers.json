@@ -13688,6 +13688,31 @@
     ]
   },
   {
+    "name": "Cloudbrowser MCP",
+    "url": "https://cloudbrowser.tv/docs/mcp",
+    "description": "Use scoped Playwright tools in a persistent Chrome workspace to navigate Cloudbrowser pages and follow the same desktop in Live View.",
+    "category": "browsers-search-and-web-automation",
+    "language": "TypeScript",
+    "provider": "Cloudbrowser",
+    "tags": [
+      "browser",
+      "playwright",
+      "cloud",
+      "automation"
+    ],
+    "official": true,
+    "endpoints": {
+      "streamableHttp": "https://cloudbrowser.tv/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "api-key",
+      "oauth"
+    ]
+  },
+  {
     "name": "Spreadcast",
     "url": "https://spreadcast.app/docs/connect-ai-assistant",
     "description": "Official hosted server for designing, writing and scheduling social media posts to Instagram, Facebook, LinkedIn, TikTok, YouTube, Threads, Pinterest, Bluesky, Mastodon, Telegram and Discord, and reading how past posts did.",
