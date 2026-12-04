@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1185-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1186-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -48,7 +48,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Filesystems and Documents](#filesystems-and-documents) (45)
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (44)
 - [Communication and Productivity](#communication-and-productivity) (162)
-- [AI, Agents, and Memory](#ai-agents-and-memory) (123)
+- [AI, Agents, and Memory](#ai-agents-and-memory) (124)
 - [Data, Analytics, and BI](#data-analytics-and-bi) (150)
 - [Legal and Court Data](#legal-and-court-data) (13)
 - [Security and Identity](#security-and-identity) (58)
@@ -1277,6 +1277,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `agents` `mcp` `policy` `approvals` `recovery`
 - **[mem0 MCP Server](https://docs.mem0.ai/platform/mem0-mcp)** `Official` `Other` — Hosted persistent memory layer for personalized agent interactions.  
   `memory` `personalization` `agents`
+- **[Memoreal MCP](https://memoreal.kolivri.com/docs)** `Official` `JavaScript` — Deterministic long-term memory and polyglot code intelligence MCP server with 32 tools for cross-session recall, call trees, blast-radius impact, and multi-agent handoffs. ([source](https://github.com/kolivritech/memoreal-mcp))  
+  `memory` `code-intelligence` `knowledge-graph` `multi-agent` `remote`
 - **[MindPal](https://docs.mindpal.space/mcp)** `Official` `TypeScript` — Hosted MCP server for MindPal: build and run no-code agents, multi-step workflows, knowledge and published chatbots in your MindPal workspace from Claude, ChatGPT or other assistants.  
   `agents` `workflows` `no-code` `remote`
 - **[Mint](https://mint.gg/mcp-config-generator)** `Official` `Other` — Hosted Mint server for agents to generate, revise and approve 3D models and 3D worlds, upload reference images, and read assets, statuses and credits.  

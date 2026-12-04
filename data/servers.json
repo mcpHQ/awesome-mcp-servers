@@ -12049,6 +12049,40 @@
     }
   },
   {
+    "name": "Memoreal MCP",
+    "url": "https://memoreal.kolivri.com/docs",
+    "description": "Deterministic long-term memory and polyglot code intelligence MCP server with 32 tools for cross-session recall, call trees, blast-radius impact, and multi-agent handoffs.",
+    "category": "ai-agents-and-memory",
+    "language": "JavaScript",
+    "provider": "Kolivri",
+    "tags": [
+      "memory",
+      "code-intelligence",
+      "knowledge-graph",
+      "multi-agent",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/kolivritech/memoreal-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@kolivri/memoreal-mcp"
+    },
+    "auth": [
+      "api-key",
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.memoreal.kolivri.com/v1/mcp"
+    }
+  },
+  {
     "name": "NeverApply",
     "url": "https://github.com/kasovy/neverapply-mcp",
     "description": "AI job-search agent: search and match jobs, tailor resumes, answer screening questions, and apply with your approval.",
