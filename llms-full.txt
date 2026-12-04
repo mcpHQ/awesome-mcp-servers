@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1179 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1181 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -12779,6 +12779,24 @@ The AI-native creator marketplace for gaming: game studios, apps and brands pay 
 - Auth: oauth
 - Streamable HTTP endpoint: https://mcp.clippertask.com/mcp
 
+### CoinPaprika
+
+Crypto market data for 12,000+ coins: prices, tickers, exchanges and markets, historical OHLCV, coin search and price conversion.
+
+- URL: https://github.com/coinpaprika/coinpaprika-mcp
+- Language: JavaScript
+- Provider: CoinPaprika
+- Official: yes
+- Tags: crypto, market-data, prices, ohlcv, remote
+- Category: Finance, Commerce, and Business Apps
+- License: MIT
+- Pricing: freemium
+- Transport: stdio, streamable-http
+- Auth: none, api-key
+- Install: npx @coinpaprika/mcp
+- Verified: 2026-12-04
+- Streamable HTTP endpoint: https://mcp.coinpaprika.com/streamable-http
+
 ### Common Room Booking Platform
 
 Official read-only MCP server of common-room.hk, a Hong Kong venue booking site, for finding hourly hotels, party rooms, event venues, private dining rooms and boats with prices and hotel availability.
@@ -12988,6 +13006,24 @@ Hosted product search and seller prices across online shops worldwide, plus extr
 - Transport: streamable-http
 - Auth: api-key, oauth
 - Streamable HTTP endpoint: https://mcp.datawebot.com/mcp
+
+### DexPaprika
+
+On-chain DEX data across 35 chains: networks, DEXes, pool and token search, token prices, pool OHLCV and swaps.
+
+- URL: https://github.com/coinpaprika/dexpaprika-mcp
+- Language: JavaScript
+- Provider: DexPaprika
+- Official: yes
+- Tags: crypto, defi, dex, ohlcv, remote
+- Category: Finance, Commerce, and Business Apps
+- License: MIT
+- Pricing: freemium
+- Transport: stdio, streamable-http
+- Auth: none, api-key
+- Install: npx dexpaprika-mcp
+- Verified: 2026-12-04
+- Streamable HTTP endpoint: https://mcp.dexpaprika.com/streamable-http
 
 ### Dexra
 

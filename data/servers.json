@@ -10909,6 +10909,41 @@
     ]
   },
   {
+    "name": "DexPaprika",
+    "url": "https://github.com/coinpaprika/dexpaprika-mcp",
+    "description": "On-chain DEX data across 35 chains: networks, DEXes, pool and token search, token prices, pool OHLCV and swaps.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "DexPaprika",
+    "tags": [
+      "crypto",
+      "defi",
+      "dex",
+      "ohlcv",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/coinpaprika/dexpaprika-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.dexpaprika.com/streamable-http"
+    },
+    "install": {
+      "command": "npx",
+      "package": "dexpaprika-mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ],
+    "verified": "2026-12-04"
+  },
+  {
     "name": "HospitalAid",
     "url": "https://hospitalaid.org/for-ai/",
     "description": "Free, read-only lookup of US hospital charity care policies and health center sliding fees, with a source link for each number. Five tools find facilities, estimate eligibility, show the policy and the steps to apply.",
@@ -17171,6 +17206,41 @@
     "auth": [
       "oauth"
     ]
+  },
+  {
+    "name": "CoinPaprika",
+    "url": "https://github.com/coinpaprika/coinpaprika-mcp",
+    "description": "Crypto market data for 12,000+ coins: prices, tickers, exchanges and markets, historical OHLCV, coin search and price conversion.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "CoinPaprika",
+    "tags": [
+      "crypto",
+      "market-data",
+      "prices",
+      "ohlcv",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/coinpaprika/coinpaprika-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.coinpaprika.com/streamable-http"
+    },
+    "install": {
+      "command": "npx",
+      "package": "@coinpaprika/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ],
+    "verified": "2026-12-04"
   },
   {
     "name": "Symbioza",
