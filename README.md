@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1179-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1180-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -44,7 +44,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Official and Reference Servers](#official-and-reference) (11)
 - [Databases and Storage](#databases-and-storage) (19)
 - [Developer Tools and Code Intelligence](#developer-tools-and-code-intelligence) (121)
-- [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (111)
+- [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (112)
 - [Filesystems and Documents](#filesystems-and-documents) (45)
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (43)
 - [Communication and Productivity](#communication-and-productivity) (161)
@@ -577,6 +577,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `procurement` `tenders` `germany` `dach` `remote`
 - **[SpecStream](https://specstream.ai/docs/mcp)** `Official` `Python` — Hosted MCP server that returns structured records from the live web for requests in plain words, with the price shown before each run and billing per delivered row. ([source](https://github.com/specstream/specstream-tools))  
   `web-data` `structured-data` `enrichment` `remote`
+- **[Suprsonic](https://suprsonic.ai/mcp?utm_source=mcphq&utm_medium=listing)** `Official` `TypeScript` — Hosted Streamable HTTP MCP server (`https://suprsonic.ai/v1/mcp`) and stdio npm package giving AI agents 25+ capabilities: Google SERP search, anti-bot web scraping (#1 on Datacircle), screenshots, document extraction, work email finding and verification, company/profile enrichment, and media transcription. OAuth sign-in (25 free credits, no card) or pay-per-call via MPP/x402. ([source](https://github.com/O-mega-Enterprise/suprsonic-mcp))  
+  `search` `scraping` `enrichment` `remote` `oauth` `x402`
 - **[Tapline](https://tapline.sh/docs/mcp)** `Official` `Other` — Structured JSON from YouTube, Airbnb, TikTok, Instagram, Facebook, LinkedIn, Zillow and Google Maps. ([source](https://github.com/TaplineData/tapline-mcp))  
   `web-scraping` `data-extraction` `hosted` `oauth`
 - **[Tavily MCP Server](https://github.com/tavily-ai/tavily-mcp)** `Official` `Python` — AI-native search and content extraction for research agents.  
