@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1185 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1190 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -3042,6 +3042,22 @@ Hosted MCP server for searching the motionvideo.xyz catalog of AI-made motion vi
 - Transport: streamable-http
 - Auth: none, oauth
 - Streamable HTTP endpoint: https://mcp.motionvideo.xyz/mcp
+
+### Multi-ATS Career Jobs MCP
+
+Auto-detect ATS boards (Greenhouse, Lever, Ashby, Workable, SmartRecruiters) and extract live open jobs via Streamable HTTP MCP.
+
+- URL: https://apify.com/salmon_chaparral/ats-career-jobs-mcp
+- Language: TypeScript
+- Provider: CraftCamp1
+- Official: yes
+- Tags: jobs, ats, recruiting, remote, oauth
+- Category: Browsers, Search, and Web Automation
+- Repository: https://github.com/CraftCamp1/apify-mcp-servers
+- Pricing: freemium
+- Transport: streamable-http, stdio
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp
 
 ### Neeed Directory
 
@@ -10225,6 +10241,22 @@ Query Mixpanel funnels, retention, and event analytics.
 - Tags: analytics, funnels, product
 - Category: Data, Analytics, and BI
 
+### Mobile App Store Intel
+
+Search Apple App Store and Google Play, fetch app profiles, extract filtered user reviews, and pull top country charts via MCP.
+
+- URL: https://apify.com/salmon_chaparral/mobile-app-store-intel
+- Language: TypeScript
+- Provider: CraftCamp1
+- Official: yes
+- Tags: app-store, google-play, aso, remote, oauth
+- Category: Data, Analytics, and BI
+- Repository: https://github.com/CraftCamp1/apify-mcp-servers
+- Pricing: freemium
+- Transport: streamable-http, stdio
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://mcp.apify.com/?tools=salmon_chaparral/mobile-app-store-intel
+
 ### Mysocial
 
 Official hosted OAuth MCP for social media intelligence: connected content history, performance signals, and creator memory over Streamable HTTP.
@@ -10850,6 +10882,22 @@ Soccer across 17 leagues: fixtures, lineups, match events with shot locations an
 - Transport: streamable-http
 - Auth: oauth, api-key
 - Streamable HTTP endpoint: https://mcp.strikerapi.com/mcp
+
+### Technical SEO & llms.txt AI Auditor
+
+Audit page technical SEO, XML/gzip sitemaps, robots.txt AI crawler rules, and llms.txt readiness via pure-HTTP MCP.
+
+- URL: https://apify.com/salmon_chaparral/seo-llms-auditor
+- Language: TypeScript
+- Provider: CraftCamp1
+- Official: yes
+- Tags: seo, llms-txt, sitemaps, remote, oauth
+- Category: Data, Analytics, and BI
+- Repository: https://github.com/CraftCamp1/apify-mcp-servers
+- Pricing: freemium
+- Transport: streamable-http, stdio
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://mcp.apify.com/?tools=salmon_chaparral/seo-llms-auditor
 
 ### Tectova Runway Records
 
@@ -13096,6 +13144,22 @@ Read-only small-cap US dilution research from SEC filings: warrants, convertible
 - Auth: oauth
 - Streamable HTTP endpoint: https://mcp.dilutionscan.com/mcp
 
+### Domain Contact & Tech Stack Enricher
+
+Extract emails, phones, social profiles, DNS MX/SPF/DMARC deliverability hygiene, and 70+ website tech-stack signatures via MCP.
+
+- URL: https://apify.com/salmon_chaparral/domain-contact-tech-enricher
+- Language: TypeScript
+- Provider: CraftCamp1
+- Official: yes
+- Tags: enrichment, dns, lead-generation, remote, oauth
+- Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/CraftCamp1/apify-mcp-servers
+- Pricing: freemium
+- Transport: streamable-http, stdio
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://mcp.apify.com/?tools=salmon_chaparral/domain-contact-tech-enricher
+
 ### Dropify
 
 Looks up the official merch stores Dropify tracks for an artist or brand and returns the page where restock and drop alerts are set.
@@ -15103,6 +15167,22 @@ Community-maintained integration for Shopify products, orders, and store operati
 - Official: no
 - Tags: ecommerce, shopify, retail
 - Category: Finance, Commerce, and Business Apps
+
+### Shopify Store Intel
+
+Verify Shopify storefronts, detect 120+ installed apps and pixels, analyze catalog pricing and inventory, and export products via MCP.
+
+- URL: https://apify.com/salmon_chaparral/shopify-store-intel
+- Language: TypeScript
+- Provider: CraftCamp1
+- Official: yes
+- Tags: shopify, ecommerce, catalog, remote, oauth
+- Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/CraftCamp1/apify-mcp-servers
+- Pricing: freemium
+- Transport: streamable-http, stdio
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://mcp.apify.com/?tools=salmon_chaparral/shopify-store-intel
 
 ### Signal8
 
