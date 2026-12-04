@@ -15069,6 +15069,28 @@
       "streamableHttp": "https://tradingaihub.com/mcp"
     }
   },
+{
+    "name": "Knovum MCP Server",
+    "url": "https://github.com/madebyzan/knovum",
+    "description": "Loopback MCP server built into the Knovum desktop app that lets AI clients search and read a local knowledge base of notes, PDFs and audio transcripts.",
+    "category": "filesystems-and-documents",
+    "language": "Rust",
+    "provider": "Knovum",
+    "tags": [
+      "notes",
+      "knowledge-base",
+      "local-first",
+      "documents",
+      "offline"
+    ],
+    "official": true,
+    "repository": "https://github.com/madebyzan/knovum",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ]
+  },
   {
     "name": "Postman MCP Server",
     "url": "https://github.com/postmanlabs/postman-mcp-server",
