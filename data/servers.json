@@ -15681,6 +15681,32 @@
     ]
   },
   {
+    "name": "Masonry",
+    "url": "https://masonry.so/mcp-server",
+    "description": "Hosted MCP server that makes AI videos, reels, voiceovers, music and images in the user's own Masonry workspace, and joins clips, narration, music and captions into one finished video.",
+    "category": "utilities-and-examples",
+    "language": "Other",
+    "provider": "Masonry AI, Inc.",
+    "tags": [
+      "video",
+      "image-generation",
+      "audio",
+      "remote"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://masonry.so/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "IQFluence MCP",
     "url": "https://iqfluence.io/docs/mcp",
     "description": "Hosted MCP server for influencer analytics: search 455M+ Instagram, TikTok and YouTube creators, open audience reports with fake-follower checks, check audience overlap and build media plans.",
