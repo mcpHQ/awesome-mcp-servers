@@ -6205,6 +6205,22 @@ Official remote MCP server to post and schedule one video or image to many socia
 - Auth: oauth
 - Streamable HTTP endpoint: https://postonce.to/mcp
 
+### PostSyncer
+
+Official hosted server for social media scheduling: write, schedule and publish posts in your brand voice to 14 networks, answer comments and Google reviews, and read analytics.
+
+- URL: https://postsyncer.com/mcp-social-media
+- Language: PHP
+- Provider: PostSyncer
+- Official: yes
+- Tags: social-media, scheduling, marketing, remote, oauth
+- Category: Communication and Productivity
+- Repository: https://github.com/PostSyncer/claude-plugin
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://postsyncer.com/mcp
+
 ### Posty: Social Media Scheduler
 
 Hosted MCP server to write, schedule and publish posts to 20 social platforms, including Facebook, Instagram, X, LinkedIn, TikTok and YouTube, with a content calendar and full-quality media uploads.

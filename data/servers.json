@@ -13139,6 +13139,34 @@
     ]
   },
   {
+    "name": "PostSyncer",
+    "url": "https://postsyncer.com/mcp-social-media",
+    "repository": "https://github.com/PostSyncer/claude-plugin",
+    "description": "Official hosted server for social media scheduling: write, schedule and publish posts in your brand voice to 14 networks, answer comments and Google reviews, and read analytics.",
+    "category": "communication-and-productivity",
+    "language": "PHP",
+    "provider": "PostSyncer",
+    "tags": [
+      "social-media",
+      "scheduling",
+      "marketing",
+      "remote",
+      "oauth"
+    ],
+    "official": true,
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth",
+      "api-key"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://postsyncer.com/mcp"
+    }
+  },
+  {
     "name": "AI Review",
     "url": "https://github.com/purge-unlimited/ai-review",
     "description": "Zero-dependency MCP server that asks a second cloud or local OpenAI-compatible model for independent code review, architectural scrutiny, and second opinions.",

@@ -1006,6 +1006,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `social-media` `marketing` `scheduling` `telegram` `tiktok`
 - **[PostOnce](https://docs.postonce.to/mcp/docs)** `Official` `TypeScript` — Official remote MCP server to post and schedule one video or image to many social networks, including Instagram, TikTok, YouTube, X, LinkedIn, Facebook, Threads, Pinterest and Bluesky. ([source](https://github.com/postoncehq/postonce-skills))  
   `social-media` `scheduling` `crossposting` `remote` `oauth`
+- **[PostSyncer](https://postsyncer.com/mcp-social-media)** `Official` `PHP` — Official hosted server for social media scheduling: write, schedule and publish posts in your brand voice to 14 networks, answer comments and Google reviews, and read analytics. ([source](https://github.com/PostSyncer/claude-plugin))  
+  `social-media` `scheduling` `marketing` `remote` `oauth`
 - **[Posty: Social Media Scheduler](https://posty.hu/en/docs/mcp)** `Official` `TypeScript` — Hosted MCP server to write, schedule and publish posts to 20 social platforms, including Facebook, Instagram, X, LinkedIn, TikTok and YouTube, with a content calendar and full-quality media uploads.  
   `social-media` `scheduling` `publishing` `content-calendar` `remote`
 - **[Process Street MCP Server](https://github.com/process-street/process-street-mcp)** `Official` `Other` — Connect AI clients to Process Street workflows, workflow runs, tasks, users, data sets, and operational records.  
