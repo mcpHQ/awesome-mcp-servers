@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1180-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1181-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -46,7 +46,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Developer Tools and Code Intelligence](#developer-tools-and-code-intelligence) (121)
 - [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (111)
 - [Filesystems and Documents](#filesystems-and-documents) (45)
-- [Cloud and Infrastructure](#cloud-and-infrastructure) (43)
+- [Cloud and Infrastructure](#cloud-and-infrastructure) (44)
 - [Communication and Productivity](#communication-and-productivity) (162)
 - [AI, Agents, and Memory](#ai-agents-and-memory) (123)
 - [Data, Analytics, and BI](#data-analytics-and-bi) (150)
@@ -747,6 +747,8 @@ Manage cloud resources, deploy services, and operate infrastructure.
   `hosting` `deployment` `domains` `https` `remote`
 - **[Duplicacy MCP Server](https://github.com/GeiserX/duplicacy-mcp)** `Go` — Reads Duplicacy backup metrics from a duplicacy-exporter Prometheus endpoint: backup status, history, snapshots and prune status.  
   `duplicacy` `backup` `prometheus`
+- **[Embarko](https://embarko.ai)** `Official` `Other` — A shared workspace to publish, use and improve anything built with AI. ([source](https://github.com/walkover-mcp/embarko))  
+  `deployment` `hosting` `remote` `oauth`
 - **[Fly.io MCP Server](https://github.com/superfly/flymcp)** `Official` `TypeScript` — Manage Fly.io apps, machines, and deployments via MCP.  
   `fly` `deploy` `edge`
 - **[Ginta](https://ginta.app/website-builder-mcp/)** `Official` `TypeScript` — Hosted MCP server that builds, publishes and edits small-business websites with contact forms, bookings, an online shop and a blog, live on a ginta.page subdomain or a custom domain on paid plans. ([source](https://github.com/justlinuxnoob/ginta-mcp))  

@@ -11289,6 +11289,31 @@
     ]
   },
   {
+    "name": "Embarko",
+    "url": "https://embarko.ai",
+    "description": "A shared workspace to publish, use and improve anything built with AI.",
+    "category": "cloud-and-infrastructure",
+    "language": "Other",
+    "provider": "Walkover",
+    "tags": [
+      "deployment",
+      "hosting",
+      "remote",
+      "oauth"
+    ],
+    "official": true,
+    "repository": "https://github.com/walkover-mcp/embarko",
+    "endpoints": {
+      "streamableHttp": "https://mcp.embarko.ai/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "mem0 MCP Server",
     "url": "https://docs.mem0.ai/platform/mem0-mcp",
     "description": "Hosted persistent memory layer for personalized agent interactions.",
