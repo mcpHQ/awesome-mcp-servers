@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1179 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1180 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -817,6 +817,7 @@ Links under each category point at the upstream project, docs, or registry page.
 - [Verand](https://verand.ai/mcp): Your site's rankings, AI-answer visibility and compliance checks, plus drafts and fixes you approve, from any AI assistant. (TypeScript, official)
 - [Vergabeweiser](https://vergabeweiser.de/api#mcp): Hosted read-only MCP server for German public tenders and contract awards, with buyers, winners and award sums from open procurement data. (PHP)
 - [Viewlify](https://viewlify.app/tiktok-data-api): TikTok videos that beat their creator's usual views, plus the videos, hashtags and sounds rising by niche, from public TikTok data (read only). (TypeScript, official)
+- [West Kite](https://westkite.com/mcp): The data API for the physical world: US land, buildings, ownership, energy, transport, environmental risk and economic activity from 13,000+ sources, every fact sourced. (Other, official)
 - [Wikipedia Search, ECB FX & Treasury Yields MCP](https://apify.com/publicrecords/wikipedia-search): Search Wikipedia for article extracts, or fetch official ECB euro foreign-exchange reference rates and U.S. Treasury par yields. (JavaScript)
 - [World Monitor](https://github.com/koala73/worldmonitor): Real-time global intelligence on conflict, markets, energy, trade, shipping and cyber, with about 100 read-only tools over a remote OAuth server. (TypeScript, official)
 - [xsi Google Ads Transparency](https://github.com/xsi-hq/google-ads-transparency-mcp): Remote MCP server on Apify that returns a website's or advertiser's Google ads from the Google Ads Transparency Center as flat rows: ad copy, winning, new and stopped ads, promo codes and EU impression data. (JavaScript)

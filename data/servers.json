@@ -27457,5 +27457,33 @@
       "oauth",
       "api-key"
     ]
+  },
+  {
+    "name": "West Kite",
+    "url": "https://westkite.com/mcp",
+    "description": "The data API for the physical world: US land, buildings, ownership, energy, transport, environmental risk and economic activity from 13,000+ sources, every fact sourced.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "West Kite",
+    "tags": [
+      "geospatial",
+      "real-estate",
+      "property-data",
+      "location-intelligence",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/west-kite-org/west-kite-mcp",
+    "license": "proprietary",
+    "pricing": "freemium",
+    "endpoints": {
+      "streamableHttp": "https://app.westkite.com/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ]
   }
 ]
