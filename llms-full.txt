@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1179 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1180 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -3245,6 +3245,23 @@ Chrome extension plus hosted MCP server that lets MCP clients open and use tabs 
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://mcp.selan.ai/extension/mcp
+
+### Shortlist SaaS
+
+Search SaaS listings, rank products against a stated need, retrieve listing details, and list categories through a free remote MCP server.
+
+- URL: https://shortlistsaas.com/mcp-server
+- Language: TypeScript
+- Provider: ByteFinch Technologies
+- Official: yes
+- Tags: saas, software-discovery, search, remote
+- Category: Browsers, Search, and Web Automation
+- Repository: https://github.com/ByteFinch-Technologies/shortlist-mcp
+- License: proprietary
+- Pricing: free
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://shortlistsaas.com/mcp
 
 ### SitePatent
 

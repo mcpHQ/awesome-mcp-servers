@@ -13743,6 +13743,22 @@
     ]
   },
   {
+    "name": "Shortlist SaaS",
+    "url": "https://shortlistsaas.com/mcp-server",
+    "description": "Search SaaS listings, rank products against a stated need, retrieve listing details, and list categories through a free remote MCP server.",
+    "category": "browsers-search-and-web-automation",
+    "language": "TypeScript",
+    "provider": "ByteFinch Technologies",
+    "tags": ["saas", "software-discovery", "search", "remote"],
+    "official": true,
+    "repository": "https://github.com/ByteFinch-Technologies/shortlist-mcp",
+    "license": "proprietary",
+    "pricing": "free",
+    "endpoints": { "streamableHttp": "https://shortlistsaas.com/mcp" },
+    "transport": ["streamable-http"],
+    "auth": ["none"]
+  },
+  {
     "name": "Vadyu AI Video Ad Studio",
     "url": "https://vadyu.com/api-docs#mcp",
     "description": "Preview Shopify or DTC storefronts with zero auth and render multi-cut 9:16, 4:5, 1:1, and 16:9 commercial AI video ads with 3D studio lighting and voiceover.",
