@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1179-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1180-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -43,7 +43,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 
 - [Official and Reference Servers](#official-and-reference) (11)
 - [Databases and Storage](#databases-and-storage) (19)
-- [Developer Tools and Code Intelligence](#developer-tools-and-code-intelligence) (121)
+- [Developer Tools and Code Intelligence](#developer-tools-and-code-intelligence) (122)
 - [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (111)
 - [Filesystems and Documents](#filesystems-and-documents) (45)
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (43)
@@ -376,6 +376,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `status` `outages` `monitoring` `ai-apis` `remote`
 - **[Widejoin](https://widejoin.com/docs/connect/)** `Official` `PHP` — WordPress MCP server with typed tools for page builders, WooCommerce and SEO plugins; every change is recorded and most can be undone.  
   `wordpress` `woocommerce` `cms` `remote`
+- **[xbox-codemode](https://github.com/0xBreadguy/xbox-codemode)** `TypeScript` — Local-first Code Mode MCP server that exposes Xbox GDK, the xbox CLI, Xbox docs, and 763 PlayFab APIs to agents through two tools (search and execute).  
+  `xbox` `gdk` `playfab` `gamedev` `code-mode`
 - **[xmcp](https://xmcp.dev)** `Official` `TypeScript` — Search the xmcp TypeScript MCP framework documentation through a public read-only MCP server.  
   `documentation` `search` `typescript`
 
