@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1185-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1186-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -47,7 +47,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (111)
 - [Filesystems and Documents](#filesystems-and-documents) (45)
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (44)
-- [Communication and Productivity](#communication-and-productivity) (162)
+- [Communication and Productivity](#communication-and-productivity) (163)
 - [AI, Agents, and Memory](#ai-agents-and-memory) (123)
 - [Data, Analytics, and BI](#data-analytics-and-bi) (150)
 - [Legal and Court Data](#legal-and-court-data) (13)
@@ -1000,6 +1000,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `postcards` `photos` `mail`
 - **[Parlacall](https://parlacall.com/mcp)** `Official` `TypeScript` — Remote MCP server for phone calls from Claude and other MCP clients: checks per-minute rates, prices a number and opens a prefilled browser call page; the user presses Call. ([source](https://github.com/Parlacall/parlacall-mcp-server))  
   `phone-calls` `international-calls` `call-rates` `telephony` `remote`
+- **[Pear](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.AshtonAU%2Fpear/versions/latest)** `Official` `TypeScript` — Connect Apple iCloud and Microsoft 365 calendars, mail and contacts, Microsoft To Do, and Gmail to AI clients.  
+  `email` `calendar` `contacts` `tasks`
 - **[Peeve](https://docs.peeve.ai/mcp/overview)** `Official` `Other` — Official MCP server for Peeve, an AI customer support agent for SaaS: exposes a product's verified support capabilities to users' own AI agents as typed tools, each stating its effect, with per-user scoped grants.  
   `customer-support` `saas` `remote` `api-key`
 - **[Pinto Notes](https://github.com/pinto-notes/pinto-notes)** `Official` `TypeScript` — Hosted server for Pinto Notes, an open-source notes app for Mac, that lets an AI search, read and edit your notes, checklists and tables after you approve it over OAuth.  
