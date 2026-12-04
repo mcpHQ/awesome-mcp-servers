@@ -4311,8 +4311,7 @@ Manages Apidly, the AI developer platform, from an AI assistant; read-only by de
 - Official: no
 - Tags: gpu, cloud, infrastructure
 - Category: Cloud and Infrastructure
-- Repository: https://github.com/apidly-ltd/apidly-mcp
-- License: MIT
+- License: Apache-2.0
 - Transport: stdio
 - Auth: api-key
 
