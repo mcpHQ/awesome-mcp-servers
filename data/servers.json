@@ -27532,5 +27532,37 @@
       "oauth",
       "api-key"
     ]
+  },
+  {
+    "name": "DankMachine",
+    "url": "https://github.com/HalberdLLC/dank-meme-sounds",
+    "description": "Meme soundboard for AI agents with 38k meme sound effects: find a reaction sound for a moment, search by name, mood or use case, see trending sounds, and play them locally.",
+    "category": "utilities-and-examples",
+    "language": "JavaScript",
+    "provider": "DankMachine",
+    "tags": [
+      "audio",
+      "sound-effects",
+      "memes",
+      "remote"
+    ],
+    "official": true,
+    "endpoints": {
+      "streamableHttp": "https://dankmachine.com/mcp"
+    },
+    "repository": "https://github.com/HalberdLLC/dank-meme-sounds",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "dank-meme-sounds"
+    },
+    "auth": [
+      "none"
+    ]
   }
 ]
