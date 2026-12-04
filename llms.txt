@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1185 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1186 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -560,6 +560,7 @@ Links under each category point at the upstream project, docs, or registry page.
 - [Agentage Memory](https://agentage.io/blog/mcp-endpoint-is-live): Remote MCP memory server - one markdown memory every AI reads and writes via OAuth 2.1 Streamable HTTP at https://memory.agentage.io/mcp. (TypeScript, official)
 - [AgentDrives](https://agentdrives.com/data#mcp): Looks up whether an AI agent can really use a software product (sign-up, API key, the core tasks, paying, leaving), with levels 0 to 5 from real agent test drives. (TypeScript, official)
 - [Agentik](https://www.agentik.cc): Hosted MCP gateway that connects Claude, ChatGPT, Codex and Cursor to tools from 165 providers through one connection, with the price shown before each call, billed at the provider's price from one prepaid balance. (Other, official)
+- [agentsvc.io](https://agentsvc.io): Pay-per-call API marketplace for AI agents with 133 services, including web to Markdown, screenshots, OCR, sanctions and EU VAT checks, email verification and speech to text; paid in USDC over x402, no account or API key. (TypeScript, official)
 - [AgentX](https://www.agentxhq.com/docs/mcp): Check on, message and hand work to a fleet of AI coding agents running on your own machines through AgentX, with OAuth sign-in. (Other, official)
 - [AI Agents Listing](https://github.com/nyyhao/aiagentslisting-mcp): Search, browse and compare a directory of AI agents, MCP servers and agent skills; find alternatives and see what is trending. (JavaScript, official)
 - [AI Interview Questions MCP](https://github.com/Johnnnmai/ai-interview-questions-mcp): Offline stdio MCP with graded AI engineer and investment banking interview questions, model answers, topic search and mock rounds. Companion static JSON catalog on GitHub Pages. (TypeScript)
