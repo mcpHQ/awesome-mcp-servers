@@ -13962,6 +13962,34 @@
     ]
   },
   {
+    "name": "MimikFlow",
+    "url": "https://mimikflow.com/features/mcp",
+    "repository": "https://github.com/mohamedalani/mimikflow-mcp",
+    "description": "Official hosted server for MimikFlow, an AI SDR: work hot leads (dated buying signals, post engagers, profile visitors), multichannel follow-up across LinkedIn, email, WhatsApp and phone, replies to approve and booked meetings.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "MimikFlow",
+    "tags": [
+      "sales",
+      "crm",
+      "lead-generation",
+      "remote",
+      "oauth"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mimikflow.com/api/mcp"
+    }
+  },
+  {
     "name": "Aethel",
     "url": "https://aethel.pro/mcp",
     "description": "What 42 companies' own pages say about their AI and video interviews, each fact with its source page and the day it was read. Read-only; no sign-in.",
