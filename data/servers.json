@@ -28692,5 +28692,32 @@
     "auth": [
       "none"
     ]
+  },
+  {
+    "name": "NENE Video",
+    "url": "https://github.com/tengbot/nene-video-mcp",
+    "description": "Zero-auth remote MCP server for generating AI videos (Kling 4.0, Seedance 2.5, MiniMax H3, Gemini Omni 1.2), free preview images, and 60fps motion graphics storyboards.",
+    "category": "utilities-and-examples",
+    "language": "TypeScript",
+    "provider": "NENE Video",
+    "tags": [
+      "ai-video",
+      "motion-graphics",
+      "image-generation",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/tengbot/nene-video-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "endpoints": {
+      "streamableHttp": "https://mcp.nene.video/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ]
   }
 ]
