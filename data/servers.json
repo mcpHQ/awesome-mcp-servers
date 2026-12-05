@@ -24435,6 +24435,34 @@
     ]
   },
   {
+    "name": "NailDupe",
+    "url": "https://naildupe.com/mcp",
+    "description": "Remote read-only server for finding nail products on AliExpress by colour, finish or look, with prices for the delivery country and labels for what a listing needs or cannot prove, plus search and full text of the site's nail guides.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "NailDupe",
+    "tags": [
+      "nails",
+      "beauty",
+      "shopping",
+      "aliexpress",
+      "remote"
+    ],
+    "official": false,
+    "repository": "https://github.com/skazi1976/naildupe",
+    "license": "MIT",
+    "pricing": "free",
+    "endpoints": {
+      "streamableHttp": "https://naildupe.com/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "OneFindMe",
     "url": "https://onefindme.com/mcp",
     "description": "Remote read-only server for searching AliExpress in 21 languages, returning listings with local-currency prices, ratings, order counts and links, plus a budget-fitting basket builder.",
