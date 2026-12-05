@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1198-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1199-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -53,7 +53,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Legal and Court Data](#legal-and-court-data) (13)
 - [Security and Identity](#security-and-identity) (58)
 - [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (262)
-- [Utilities and Examples](#utilities-and-examples) (61)
+- [Utilities and Examples](#utilities-and-examples) (62)
 - [Logistics and Shipping](#logistics-and-shipping) (4)
 
 <a id="official-and-reference"></a>
@@ -2476,6 +2476,8 @@ Helpful utilities, templates, and starter servers for learning MCP.
   `logos` `branding` `images` `remote`
 - **[MakeItSay](https://makeitsay.com/docs/mcp)** `Official` `TypeScript` — Change the words in a screenshot or photo and keep the original font and layout, through a remote MCP server. ([source](https://github.com/makeitsay/makeitsay-mcp))  
   `image-editing` `screenshots` `ai-images` `remote`
+- **[Masonry](https://masonry.so/mcp-server)** `Official` `Other` — Hosted MCP server that makes AI videos, reels, voiceovers, music and images in the user's own Masonry workspace, and joins clips, narration, music and captions into one finished video.  
+  `video` `image-generation` `audio` `remote`
 - **[MCP Server Starter](https://github.com/modelcontextprotocol/create-typescript-server)** `Official` `TypeScript` — Official TypeScript scaffold for creating new MCP servers.  
   `template` `typescript` `starter`
 - **[MCP Server Templates](https://github.com/Data-Everything/mcp-server-templates)** `TypeScript` — Unified MCP platform connecting many apps behind one interface.  
