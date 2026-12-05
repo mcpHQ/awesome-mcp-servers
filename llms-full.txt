@@ -4426,18 +4426,17 @@ Query current and historical uptime for 285 third-party developer APIs (OpenAI, 
 - Transport: streamable-http
 - Streamable HTTP endpoint: https://apistatuscheck.com/api/mcp
 
-### Apidly Tools MCP Server
+### Apidly MCP Server
 
-Prices, launches and manages Apidly Cloud GPU servers from an AI assistant; read-only by default, with an optional hourly price cap for writes.
+Manages Apidly, the AI developer platform, from an AI assistant; read-only by default, with optional writes.
 
-- URL: https://github.com/idimetrix/apidly-tools/tree/main/mcp
+- URL: https://github.com/apidly-ltd/apidly-mcp
 - Language: TypeScript
-- Provider: Apidly Cloud
+- Provider: Apidly
 - Official: no
 - Tags: gpu, cloud, infrastructure
 - Category: Cloud and Infrastructure
-- Repository: https://github.com/idimetrix/apidly-tools
-- License: MIT
+- License: Apache-2.0
 - Transport: stdio
 - Auth: api-key
 
