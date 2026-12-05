@@ -23669,6 +23669,35 @@
     ]
   },
   {
+    "name": "StyleVault",
+    "url": "https://stylevaultdeals.com/mcp",
+    "description": "Remote read-only server for finding human hair wigs on AliExpress with starting prices for the delivery country, plus search and full text of wig and hair loss guides in six languages.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "StyleVault",
+    "tags": [
+      "wigs",
+      "hair-loss",
+      "shopping",
+      "aliexpress",
+      "multilingual",
+      "remote"
+    ],
+    "official": false,
+    "repository": "https://github.com/skazi1976/stylevault-plugin",
+    "license": "MIT",
+    "pricing": "free",
+    "endpoints": {
+      "streamableHttp": "https://stylevaultdeals.com/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Cassette Game Finder",
     "url": "https://registry.modelcontextprotocol.io/v0.1/servers/gg.cassette%2Ffind/versions/latest",
     "description": "Search browser games, read game details, find similar games and list genres on Cassette; read-only, no sign-in.",
