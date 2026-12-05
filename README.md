@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1185-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1186-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -52,7 +52,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Data, Analytics, and BI](#data-analytics-and-bi) (150)
 - [Legal and Court Data](#legal-and-court-data) (13)
 - [Security and Identity](#security-and-identity) (58)
-- [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (260)
+- [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (261)
 - [Utilities and Examples](#utilities-and-examples) (61)
 - [Logistics and Shipping](#logistics-and-shipping) (4)
 
@@ -2363,6 +2363,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `vat` `vies` `kyb` `sanctions` `e-invoicing`
 - **[Warden MCP](https://github.com/warden-protocol/warden-mcp)** `Official` `Other` — Remote MCP server for Warden Token Terminal: AI agents find tokens, quote swaps and trade onchain on Base, BNB Chain, Robinhood Chain and Arc within user-set limits.  
   `crypto` `trading` `defi` `onchain` `ai-agents`
+- **[WattyEnergie](https://github.com/BRDEV1990/wattyenergie-mcp)** `Official` `TypeScript` — Compare Dutch household energy contracts, calculate all-in costs, and retrieve published energy data. Includes disclosed supplier referrals; users sign contracts themselves.  
+  `energy` `netherlands` `comparison`
 - **[Whimbrel: Medtech Research](https://whimbrelresearch.com/)** `Official` `JavaScript` — Find US medical device clients and Contacts at each company, in ChatGPT, Claude or the web app. ([source](https://github.com/WhimbrelResearch/whimbrel-mcp))  
   `medtech` `fda` `company-research` `oauth` `remote`
 - **[Wine Labs](https://github.com/imiraoui/winelabs-mcp)** `Official` `Other` — Fine-wine matching, market prices, auctions, merchant offers, and portfolio intelligence through a hosted MCP server; browser OAuth and account plans or credits apply.  
