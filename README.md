@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1214-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1215-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -53,7 +53,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Legal and Court Data](#legal-and-court-data) (13)
 - [Security and Identity](#security-and-identity) (58)
 - [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (266)
-- [Utilities and Examples](#utilities-and-examples) (65)
+- [Utilities and Examples](#utilities-and-examples) (66)
 - [Logistics and Shipping](#logistics-and-shipping) (4)
 
 <a id="official-and-reference"></a>
@@ -2544,6 +2544,8 @@ Helpful utilities, templates, and starter servers for learning MCP.
   `music` `audio` `singing` `remote`
 - **[threenative-asset-mcp](https://github.com/ThreeNativeHQ/threenative-asset-mcp)** `Official` `TypeScript` — Search, inspect and download game-ready 3D models, textures, HDRIs, animations and audio from many sources; converts owned Unreal/Fab and Unity packs to GLB. Experimental.  
   `3d-assets` `gltf` `game-dev` `textures` `audio`
+- **[threenative-sculpt-mcp](https://github.com/ThreeNativeHQ/threenative-sculpt-mcp)** `Official` `TypeScript` — Twelve fail-closed MCP tools that turn a reference image into user-owned procedural Three.js source: plan, spec gate, compare and pass gate.  
+  `three-js` `3d-modeling` `game-dev` `image-to-3d`
 - **[TranscriptLab](https://transcriptlab.dev/mcp)** `Official` `TypeScript` — Pull timestamped YouTube captions, transcribe public audio and video links, search saved transcripts, export TXT/JSON/SRT/VTT/Markdown, and run batch jobs. ([source](https://github.com/hussamsi2040/transcriptlab-claude-plugin))  
   `youtube` `transcription` `captions` `media` `remote`
 - **[Transita](https://github.com/snenenenenenene/transita-mcp-server)** `JavaScript` — Matches a profile against 100+ immigration visa pathways in 16 countries and returns eligibility, costs, timelines and live intake status.  
