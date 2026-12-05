@@ -14513,6 +14513,30 @@
     "verified": "2026-11-25"
   },
   {
+    "name": "Kunavo MCP",
+    "url": "https://github.com/cooldk/kunavo-mcp",
+    "description": "List model prices, generate text and media, poll tasks, and inspect API-key usage through Kunavo.",
+    "category": "ai-agents-and-memory",
+    "language": "TypeScript",
+    "provider": "Kunavo",
+    "tags": [
+      "llm",
+      "media",
+      "usage"
+    ],
+    "official": true,
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "auth": [
+      "api-key"
+    ],
+    "repository": "https://github.com/cooldk/kunavo-mcp"
+  },
+  {
     "name": "Sortance",
     "url": "https://sortance.com/docs/mcp",
     "description": "Hosted MCP server that checks whether a signup email is real, disposable, role-based or risky and returns allow, review or block.",
