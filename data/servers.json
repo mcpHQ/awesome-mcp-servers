@@ -8403,6 +8403,28 @@
     ]
   },
   {
+    "name": "DVERA",
+    "url": "https://github.com/SuresoftTechnologies/dvera-plugin",
+    "description": "Local MCP server and agent skills that drive Suresoft CT to set up, generate and run C/C++ unit and integration tests; requires a licensed CT installation.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Python",
+    "provider": "Suresofttech Inc.",
+    "tags": [
+      "testing",
+      "c-cpp",
+      "unit-testing",
+      "functional-safety",
+      "stdio"
+    ],
+    "official": true,
+    "repository": "https://github.com/SuresoftTechnologies/dvera-plugin",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ]
+  },
+  {
     "name": "PlugMCP directory MCP",
     "url": "https://plugmcp.ai/directory-mcp",
     "description": "Search MCP servers and agent skills, compare them, and get install configs for Cursor, Claude, VS Code, Codex, Grok Bot and more.",
@@ -8980,6 +9002,31 @@
     ]
   },
   {
+    "name": "AppScreenshots MCP",
+    "url": "https://appscreenshots.net/docs/mcp",
+    "description": "Create and edit App Store and Google Play screenshot projects using templates and authorized assets, then review and export them in the AppScreenshots browser editor.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "TypeScript",
+    "provider": "AppScreenshots",
+    "tags": [
+      "app-store",
+      "google-play",
+      "screenshots"
+    ],
+    "official": true,
+    "repository": "https://github.com/horace68/appscreenshots-mcp",
+    "pricing": "freemium",
+    "endpoints": {
+      "streamableHttp": "https://appscreenshots.net/api/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "Speechyou MCP",
     "url": "https://speechyou.com/mcp",
     "description": "Search and read voice notes and meeting transcripts from Claude, with full transcripts, AI summaries, tags, recent notes and audio links through read-only OAuth access.",
@@ -9002,6 +9049,30 @@
     ],
     "auth": [
       "oauth"
+    ]
+  },
+  {
+    "name": "GimmePage",
+    "url": "https://gimmepage.com/docs/mcp",
+    "description": "Hosted MCP server for fetching public pages as Markdown, raw HTML or text, with optional browser rendering and prepaid usage.",
+    "category": "browsers-search-and-web-automation",
+    "language": "Rust",
+    "provider": "Oddbench",
+    "tags": [
+      "scraping",
+      "markdown",
+      "remote"
+    ],
+    "official": true,
+    "endpoints": {
+      "streamableHttp": "https://gimmepage.com/mcp"
+    },
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "api-key"
     ]
   },
   {
@@ -9824,6 +9895,30 @@
     },
     "auth": [
       "api-key"
+    ]
+  },
+  {
+    "name": "PapaHR",
+    "url": "https://papahr.com/",
+    "description": "Hosted MCP server for the PapaHR HR system: ask about employees, time off, probation, hiring, surveys and eNPS, goals and HR costs.",
+    "category": "communication-and-productivity",
+    "language": "PHP",
+    "provider": "PapaHR",
+    "tags": [
+      "hr",
+      "employees",
+      "hiring",
+      "remote"
+    ],
+    "official": true,
+    "endpoints": {
+      "streamableHttp": "https://papahr.com/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
     ]
   },
   {
@@ -11265,6 +11360,31 @@
     ]
   },
   {
+    "name": "Embarko",
+    "url": "https://embarko.ai",
+    "description": "A shared workspace to publish, use and improve anything built with AI.",
+    "category": "cloud-and-infrastructure",
+    "language": "Other",
+    "provider": "Walkover",
+    "tags": [
+      "deployment",
+      "hosting",
+      "remote",
+      "oauth"
+    ],
+    "official": true,
+    "repository": "https://github.com/walkover-mcp/embarko",
+    "endpoints": {
+      "streamableHttp": "https://mcp.embarko.ai/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "mem0 MCP Server",
     "url": "https://docs.mem0.ai/platform/mem0-mcp",
     "description": "Hosted persistent memory layer for personalized agent interactions.",
@@ -11547,6 +11667,32 @@
     ],
     "official": true,
     "repository": "https://github.com/motherduckdb/mcp-server-motherduck"
+  },
+  {
+    "name": "viaSocket",
+    "url": "https://viasocket.com/",
+    "description": "Infrastructure for building apps and AI agents, with integrations, automation and AI capabilities.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Other",
+    "provider": "Walkover",
+    "tags": [
+      "integrations",
+      "automation",
+      "oauth",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/walkover-mcp/viasocket",
+    "endpoints": {
+      "streamableHttp": "https://connect.viasocket.com/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none",
+      "oauth"
+    ]
   },
   {
     "name": "MuAPI MCP Server",
@@ -13741,6 +13887,21 @@
     "transport": [
       "streamable-http"
     ]
+  },
+  {
+    "name": "Windsock",
+    "url": "https://windsock.ai/mcp",
+    "description": "Hosted MCP server for general aviation aircraft data: market values, comparables, FAA registry and records, airworthiness directives, STCs, flight activity and cost of ownership, from a US tail number.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Rust",
+    "provider": "Windsock",
+    "tags": ["aviation", "aircraft", "valuation", "faa", "remote"],
+    "official": true,
+    "repository": "https://github.com/team-windsock/windsock-mcp",
+    "pricing": "freemium",
+    "transport": ["streamable-http"],
+    "endpoints": {"streamableHttp": "https://windsock.ai/mcp"},
+    "auth": ["oauth"]
   },
   {
     "name": "Vadyu AI Video Ad Studio",
@@ -17377,6 +17538,31 @@
     ],
     "auth": [
       "oauth"
+    ]
+  },
+  {
+    "name": "SURESOFT CT",
+    "url": "https://apps.suresofttech.com/ct/",
+    "description": "Read-only remote MCP server that answers questions about Suresoft CT, a C/C++ unit and integration testing tool, from its official product page, citing source URLs.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "JavaScript",
+    "provider": "Suresofttech Inc.",
+    "tags": [
+      "testing",
+      "c-cpp",
+      "product-docs",
+      "read-only",
+      "remote"
+    ],
+    "official": true,
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://apps.suresofttech.com/ct/mcp"
+    },
+    "auth": [
+      "none"
     ]
   },
   {
@@ -27456,6 +27642,98 @@
     "auth": [
       "oauth",
       "api-key"
+    ]
+  },
+  {
+    "name": "DankMachine",
+    "url": "https://github.com/HalberdLLC/dank-meme-sounds",
+    "description": "Meme soundboard for AI agents with 38k meme sound effects: find a reaction sound for a moment, search by name, mood or use case, see trending sounds, and play them locally.",
+    "category": "utilities-and-examples",
+    "language": "JavaScript",
+    "provider": "DankMachine",
+    "tags": [
+      "audio",
+      "sound-effects",
+      "memes",
+      "remote"
+    ],
+    "official": true,
+    "endpoints": {
+      "streamableHttp": "https://dankmachine.com/mcp"
+    },
+    "repository": "https://github.com/HalberdLLC/dank-meme-sounds",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "dank-meme-sounds"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
+    "name": "DocStar",
+    "url": "https://docstar.io",
+    "description": "Turns your product's API into published docs that your users' AI assistants can read and call.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "TypeScript",
+    "provider": "Walkover",
+    "tags": [
+      "api-docs",
+      "documentation",
+      "remote",
+      "oauth"
+    ],
+    "official": true,
+    "repository": "https://github.com/swayammaheshwari/docstar-mcp",
+    "license": "MIT",
+    "endpoints": {
+      "streamableHttp": "https://mcp.docstar.io/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none",
+      "oauth"
+    ]
+  },
+  {
+    "name": "Coronium Mobile Proxies",
+    "url": "https://www.coronium.io/for-ai-agents",
+    "description": "Official MCP server for Coronium dedicated 4G/5G mobile proxy lines: list proxies with HTTP and SOCKS5 settings, test, rotate and replace a line, compare live plans and stock, quote renewals and open support tickets.",
+    "category": "browsers-search-and-web-automation",
+    "language": "TypeScript",
+    "provider": "Coronium",
+    "tags": [
+      "proxy",
+      "mobile-proxy",
+      "networking",
+      "remote"
+    ],
+    "official": true,
+    "endpoints": {
+      "streamableHttp": "https://api.coronium.io/mcp"
+    },
+    "repository": "https://github.com/coroniumio/coronium-proxy-mcp",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "coronium-proxy-mcp"
+    },
+    "auth": [
+      "api-key",
+      "oauth"
     ]
   },
   {
