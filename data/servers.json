@@ -28471,5 +28471,34 @@
     "transport": [
       "stdio"
     ]
+  },
+  {
+    "name": "Propheus Digital Atlas",
+    "url": "https://propheus.com/digital-atlas/mcp",
+    "description": "Real-world US location intelligence for AI agents across 20 tools: demographics, spending, livability, H3 spatial economics, places, drive/walk trade areas, lookalike areas, and site scorecards.",
+    "category": "data-analytics-and-bi",
+    "language": "Python",
+    "provider": "Propheus",
+    "tags": [
+      "geospatial",
+      "location-intelligence",
+      "demographics",
+      "remote",
+      "oauth"
+    ],
+    "official": true,
+    "repository": "https://github.com/Propheus/digital-atlas",
+    "license": "MIT",
+    "pricing": "freemium",
+    "endpoints": {
+      "streamableHttp": "https://mcp.propheus.com/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
   }
 ]
