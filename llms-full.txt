@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1193 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1194 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -4557,6 +4557,22 @@ A shared workspace to publish, use and improve anything built with AI.
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://mcp.embarko.ai/mcp
+
+### Emisar
+
+Gives AI assistants scoped infrastructure tools through self-hosted runners with policy checks, human approvals, and audit logs.
+
+- URL: https://emisar.dev/docs/mcp-reference
+- Language: Go
+- Provider: Emisar
+- Official: yes
+- Tags: devops, automation, approvals
+- Category: Cloud and Infrastructure
+- Repository: https://github.com/AndrewDryga/emisar
+- License: source-available
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: oauth
 
 ### Fly.io MCP Server
 
