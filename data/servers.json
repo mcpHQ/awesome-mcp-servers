@@ -12340,6 +12340,33 @@
     ]
   },
   {
+    "name": "agentsvc.io",
+    "url": "https://agentsvc.io",
+    "description": "Pay-per-call API marketplace for AI agents with 133 services, including web to Markdown, screenshots, OCR, sanctions and EU VAT checks, email verification and speech to text; paid in USDC over x402, no account or API key.",
+    "category": "ai-agents-and-memory",
+    "language": "TypeScript",
+    "provider": "agentsvc.io",
+    "tags": [
+      "x402",
+      "marketplace",
+      "web-scraping",
+      "ocr",
+      "remote"
+    ],
+    "official": true,
+    "endpoints": {
+      "streamableHttp": "https://agentsvc.io/mcp"
+    },
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none",
+      "oauth"
+    ]
+  },
+  {
     "name": "SprutMonitor DLP",
     "url": "https://sprutmonitor.ru/mcp.html",
     "description": "Read-only SprutMonitor DLP Cloud MCP for risks, idle time, productivity, and employee monitoring. Runs locally.",
