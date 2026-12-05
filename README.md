@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1220-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1221-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -47,7 +47,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (117)
 - [Filesystems and Documents](#filesystems-and-documents) (46)
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (45)
-- [Communication and Productivity](#communication-and-productivity) (166)
+- [Communication and Productivity](#communication-and-productivity) (167)
 - [AI, Agents, and Memory](#ai-agents-and-memory) (126)
 - [Data, Analytics, and BI](#data-analytics-and-bi) (155)
 - [Legal and Court Data](#legal-and-court-data) (13)
@@ -1008,7 +1008,9 @@ Integrate chat, email, calendars, and team collaboration tools.
   `video` `shorts` `ai-video` `remote`
 - **[OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio)** `Official` `TypeScript` — Compose and assemble videos from editable JSON timelines through a source-installable CLI and MCP server.  
   `video` `editing` `automation` `mcp`
-- **[OsmO Phone Calls](https://github.com/Mountainheads-Private-limited/osmo-ai-plugins)** `Official` `Other` — OsmO's hosted MCP server places real phone calls to businesses and helplines after the user confirms, and returns the outcome, summary and transcript.  
+- **[OsmO AI Receptionist](https://github.com/getosmo/osmo-ai-receptionist)** `Official` `Other` — Reviews calls answered on a connected phone line, identifies callers who need a reply, and retrieves messages and bookings from the receptionist.  
+  `receptionist` `answering-service` `call-screening` `telephony`
+- **[OsmO Phone Calls](https://github.com/getosmo/osmo-ai-plugins)** `Official` `Other` — Calls businesses, helplines and eligible personal numbers, navigates phone menus and returns a call summary and transcript.  
   `phone-calls` `voice-agent` `telephony` `remote`
 - **[Outbound OS](https://github.com/RecepioHQ/outbound-os)** `Official` `JavaScript` — Local MCP tools for evidence-gated email outreach with default-disabled live sending  
   `email` `ai-agents` `outreach` `approval`
