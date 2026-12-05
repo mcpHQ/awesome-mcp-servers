@@ -27655,5 +27655,38 @@
       "none",
       "oauth"
     ]
+  },
+  {
+    "name": "Coronium Mobile Proxies",
+    "url": "https://www.coronium.io/for-ai-agents",
+    "description": "Official MCP server for Coronium dedicated 4G/5G mobile proxy lines: list proxies with HTTP and SOCKS5 settings, test, rotate and replace a line, compare live plans and stock, quote renewals and open support tickets.",
+    "category": "browsers-search-and-web-automation",
+    "language": "TypeScript",
+    "provider": "Coronium",
+    "tags": [
+      "proxy",
+      "mobile-proxy",
+      "networking",
+      "remote"
+    ],
+    "official": true,
+    "endpoints": {
+      "streamableHttp": "https://api.coronium.io/mcp"
+    },
+    "repository": "https://github.com/coroniumio/coronium-proxy-mcp",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "coronium-proxy-mcp"
+    },
+    "auth": [
+      "api-key",
+      "oauth"
+    ]
   }
 ]
