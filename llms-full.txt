@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1198 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1199 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -16473,6 +16473,22 @@ Change the words in a screenshot or photo and keep the original font and layout,
 - Transport: streamable-http
 - Auth: api-key
 - Streamable HTTP endpoint: https://makeitsay.com/mcp
+
+### Masonry
+
+Hosted MCP server that makes AI videos, reels, voiceovers, music and images in the user's own Masonry workspace, and joins clips, narration, music and captions into one finished video.
+
+- URL: https://masonry.so/mcp-server
+- Language: Other
+- Provider: Masonry AI, Inc.
+- Official: yes
+- Tags: video, image-generation, audio, remote
+- Category: Utilities and Examples
+- License: proprietary
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://masonry.so/mcp
 
 ### MCP Server Starter
 
