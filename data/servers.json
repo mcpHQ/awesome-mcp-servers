@@ -13821,6 +13821,38 @@
     "repository": "https://github.com/jaspertvdm/mcp-server-openai-bridge"
   },
   {
+    "name": "Sprites Ads MCP",
+    "url": "https://github.com/sprites-ai/ads-mcp-servers",
+    "description": "One hosted MCP server for Google, Meta, LinkedIn, TikTok, Reddit, Microsoft and Apple Ads, GA4, Search Console and Shopify. Every change waits for your approval.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "Sprites",
+    "tags": [
+      "ads",
+      "google-ads",
+      "meta-ads",
+      "seo",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/sprites-ai/ads-mcp-servers",
+    "license": "MIT",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.sprites.ai/mcp"
+    },
+    "install": {
+      "command": "npx",
+      "package": "github:sprites-ai/ads-mcp-servers"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "Openhook",
     "url": "https://github.com/openhook-dev/openhook-inbox",
     "description": "Open-source webhook inbox for AI agents to capture callbacks, inspect payloads, and wait for events over MCP; hosted or self-hosted, with private per-inbox access tokens.",
