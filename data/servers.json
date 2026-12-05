@@ -13681,6 +13681,33 @@
     "repository": "https://github.com/ateymoori/oh-my-android"
   },
   {
+    "name": "iTutorOnline",
+    "url": "https://itutoronline.com/book-a-tutor-with-ai",
+    "description": "Hosted MCP server to search ID-checked human tutors by subject, language and price and prepare a booking the user confirms.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "iTutorOnline",
+    "tags": [
+      "education",
+      "tutoring",
+      "booking",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/LouisVanh/itutoronline-mcp",
+    "license": "proprietary",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://itutoronline.com/api/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "FastScribe",
     "url": "https://registry.modelcontextprotocol.io/v0.1/servers/org.fastscribe%2Ffastscribe/versions/latest",
     "description": "Transcribe a supported public video link and retrieve the transcript as plain text, timestamped text, or SRT using a FastScribe access token.",
