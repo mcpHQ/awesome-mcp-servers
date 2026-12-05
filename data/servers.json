@@ -25225,6 +25225,33 @@
     }
   },
   {
+    "name": "ReleasePad",
+    "url": "https://www.releasepad.io/features/mcp-server/",
+    "description": "Draft, publish, schedule and analyze ReleasePad changelog posts from any MCP client. Hosted Streamable HTTP with OAuth 2.1; requires a ReleasePad Pro plan.",
+    "category": "communication-and-productivity",
+    "language": "Other",
+    "provider": "ReleasePad",
+    "tags": [
+      "changelog",
+      "release-notes",
+      "oauth",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/felixmacx/releasepad-mcp-server",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://pro.releasepad.io/mcp"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "verified": "2026-12-04"
+  },
+  {
     "name": "Tapline",
     "url": "https://tapline.sh/docs/mcp",
     "description": "Structured JSON from YouTube, Airbnb, TikTok, Instagram, Facebook, LinkedIn, Zillow and Google Maps.",
