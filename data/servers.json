@@ -9030,6 +9030,30 @@
     ]
   },
   {
+    "name": "GimmePage",
+    "url": "https://gimmepage.com/docs/mcp",
+    "description": "Hosted MCP server for fetching public pages as Markdown, raw HTML or text, with optional browser rendering and prepaid usage.",
+    "category": "browsers-search-and-web-automation",
+    "language": "Rust",
+    "provider": "Oddbench",
+    "tags": [
+      "scraping",
+      "markdown",
+      "remote"
+    ],
+    "official": true,
+    "endpoints": {
+      "streamableHttp": "https://gimmepage.com/mcp"
+    },
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
     "name": "depot.fitness",
     "url": "https://depot.fitness/connect",
     "description": "Hosted MCP server for strength training: search 101 written-out programs and 539 exercises, read training guides, and save programs or read recent workouts for signed-in users.",
