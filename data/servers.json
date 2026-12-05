@@ -28383,5 +28383,31 @@
     "auth": [
       "none"
     ]
+  },
+  {
+    "name": "Pear",
+    "url": "https://registry.modelcontextprotocol.io/v0.1/servers/io.github.AshtonAU%2Fpear/versions/latest",
+    "description": "Connect Apple iCloud and Microsoft 365 calendars, mail and contacts, Microsoft To Do, and Gmail to AI clients.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "Pear",
+    "tags": [
+      "email",
+      "calendar",
+      "contacts",
+      "tasks"
+    ],
+    "official": true,
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://pearmcp.com/api/mcp"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
   }
 ]
