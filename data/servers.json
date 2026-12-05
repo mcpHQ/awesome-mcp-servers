@@ -13904,6 +13904,29 @@
     ]
   },
   {
+    "name": "Emisar",
+    "url": "https://emisar.dev/docs/mcp-reference",
+    "description": "Gives AI assistants scoped infrastructure tools through self-hosted runners with policy checks, human approvals, and audit logs.",
+    "category": "cloud-and-infrastructure",
+    "language": "Go",
+    "provider": "Emisar",
+    "tags": [
+      "devops",
+      "automation",
+      "approvals"
+    ],
+    "official": true,
+    "repository": "https://github.com/AndrewDryga/emisar",
+    "license": "source-available",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "OpenAI MCP Bridge",
     "url": "https://github.com/jaspertvdm/mcp-server-openai-bridge",
     "description": "Bridge OpenAI GPT models into MCP-compatible agent workflows.",
