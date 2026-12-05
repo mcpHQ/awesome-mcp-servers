@@ -28450,5 +28450,26 @@
       "oauth",
       "api-key"
     ]
+  },
+  {
+    "name": "threenative-sculpt-mcp",
+    "url": "https://github.com/ThreeNativeHQ/threenative-sculpt-mcp",
+    "description": "Twelve fail-closed MCP tools that turn a reference image into user-owned procedural Three.js source: plan, spec gate, compare and pass gate.",
+    "category": "utilities-and-examples",
+    "language": "TypeScript",
+    "provider": "ThreeNative",
+    "tags": [
+      "three-js",
+      "3d-modeling",
+      "game-dev",
+      "image-to-3d"
+    ],
+    "official": true,
+    "repository": "https://github.com/ThreeNativeHQ/threenative-sculpt-mcp",
+    "license": "Apache-2.0",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ]
   }
 ]
