@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1223 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1224 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -16899,6 +16899,22 @@ Outside randomness for creative requests, so the same prompt gives different ans
 - Auth: none
 - Install: npx @modelsalt/model-salt
 - Streamable HTTP endpoint: https://modelsalt.com/mcp
+
+### NENE Video
+
+Zero-auth remote MCP server for generating AI videos (Kling 4.0, Seedance 2.5, MiniMax H3, Gemini Omni 1.2), free preview images, and 60fps motion graphics storyboards.
+
+- URL: https://github.com/tengbot/nene-video-mcp
+- Language: TypeScript
+- Provider: NENE Video
+- Official: yes
+- Tags: ai-video, motion-graphics, image-generation, remote
+- Category: Utilities and Examples
+- License: MIT
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://mcp.nene.video/mcp
 
 ### Nestbolt
 
