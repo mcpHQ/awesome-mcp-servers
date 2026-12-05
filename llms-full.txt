@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1224 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1225 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -14334,6 +14334,23 @@ Search live job postings from 30+ ATS feeds and job boards in one normalized sch
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://mcp.jobspipe.dev/mcp
+
+### Judaica Finder
+
+Remote read-only server for searching Judaica and Jewish gifts on AliExpress with prices for the delivery country and labels for what a listing cannot prove, plus search and full text of the site's buying guides.
+
+- URL: https://judaicafinder.com/mcp
+- Language: JavaScript
+- Provider: Judaica Finder
+- Official: no
+- Tags: judaica, jewish-gifts, shopping, aliexpress, remote
+- Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/skazi1976/judaica-finder
+- License: MIT
+- Pricing: free
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://judaicafinder.com/mcp
 
 ### Kandle
 
