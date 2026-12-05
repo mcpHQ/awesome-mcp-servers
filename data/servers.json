@@ -8980,6 +8980,31 @@
     ]
   },
   {
+    "name": "AppScreenshots MCP",
+    "url": "https://appscreenshots.net/docs/mcp",
+    "description": "Create and edit App Store and Google Play screenshot projects using templates and authorized assets, then review and export them in the AppScreenshots browser editor.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "TypeScript",
+    "provider": "AppScreenshots",
+    "tags": [
+      "app-store",
+      "google-play",
+      "screenshots"
+    ],
+    "official": true,
+    "repository": "https://github.com/horace68/appscreenshots-mcp",
+    "pricing": "freemium",
+    "endpoints": {
+      "streamableHttp": "https://appscreenshots.net/api/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "Speechyou MCP",
     "url": "https://speechyou.com/mcp",
     "description": "Search and read voice notes and meeting transcripts from Claude, with full transcripts, AI summaries, tags, recent notes and audio links through read-only OAuth access.",
@@ -9824,6 +9849,30 @@
     },
     "auth": [
       "api-key"
+    ]
+  },
+  {
+    "name": "PapaHR",
+    "url": "https://papahr.com/",
+    "description": "Hosted MCP server for the PapaHR HR system: ask about employees, time off, probation, hiring, surveys and eNPS, goals and HR costs.",
+    "category": "communication-and-productivity",
+    "language": "PHP",
+    "provider": "PapaHR",
+    "tags": [
+      "hr",
+      "employees",
+      "hiring",
+      "remote"
+    ],
+    "official": true,
+    "endpoints": {
+      "streamableHttp": "https://papahr.com/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
     ]
   },
   {
@@ -11265,6 +11314,31 @@
     ]
   },
   {
+    "name": "Embarko",
+    "url": "https://embarko.ai",
+    "description": "A shared workspace to publish, use and improve anything built with AI.",
+    "category": "cloud-and-infrastructure",
+    "language": "Other",
+    "provider": "Walkover",
+    "tags": [
+      "deployment",
+      "hosting",
+      "remote",
+      "oauth"
+    ],
+    "official": true,
+    "repository": "https://github.com/walkover-mcp/embarko",
+    "endpoints": {
+      "streamableHttp": "https://mcp.embarko.ai/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "mem0 MCP Server",
     "url": "https://docs.mem0.ai/platform/mem0-mcp",
     "description": "Hosted persistent memory layer for personalized agent interactions.",
@@ -11547,6 +11621,32 @@
     ],
     "official": true,
     "repository": "https://github.com/motherduckdb/mcp-server-motherduck"
+  },
+  {
+    "name": "viaSocket",
+    "url": "https://viasocket.com/",
+    "description": "Infrastructure for building apps and AI agents, with integrations, automation and AI capabilities.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Other",
+    "provider": "Walkover",
+    "tags": [
+      "integrations",
+      "automation",
+      "oauth",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/walkover-mcp/viasocket",
+    "endpoints": {
+      "streamableHttp": "https://connect.viasocket.com/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none",
+      "oauth"
+    ]
   },
   {
     "name": "MuAPI MCP Server",
@@ -27471,6 +27571,65 @@
     "auth": [
       "oauth",
       "api-key"
+    ]
+  },
+  {
+    "name": "DankMachine",
+    "url": "https://github.com/HalberdLLC/dank-meme-sounds",
+    "description": "Meme soundboard for AI agents with 38k meme sound effects: find a reaction sound for a moment, search by name, mood or use case, see trending sounds, and play them locally.",
+    "category": "utilities-and-examples",
+    "language": "JavaScript",
+    "provider": "DankMachine",
+    "tags": [
+      "audio",
+      "sound-effects",
+      "memes",
+      "remote"
+    ],
+    "official": true,
+    "endpoints": {
+      "streamableHttp": "https://dankmachine.com/mcp"
+    },
+    "repository": "https://github.com/HalberdLLC/dank-meme-sounds",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "dank-meme-sounds"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
+    "name": "DocStar",
+    "url": "https://docstar.io",
+    "description": "Turns your product's API into published docs that your users' AI assistants can read and call.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "TypeScript",
+    "provider": "Walkover",
+    "tags": [
+      "api-docs",
+      "documentation",
+      "remote",
+      "oauth"
+    ],
+    "official": true,
+    "repository": "https://github.com/swayammaheshwari/docstar-mcp",
+    "license": "MIT",
+    "endpoints": {
+      "streamableHttp": "https://mcp.docstar.io/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none",
+      "oauth"
     ]
   }
 ]
