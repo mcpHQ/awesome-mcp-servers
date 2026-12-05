@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1213 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1214 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -16950,6 +16950,21 @@ Find a song's key and tempo or move it up or down by up to 6 semitones, with the
 - Category: Utilities and Examples
 - Transport: streamable-http
 - Streamable HTTP endpoint: https://terastudio.co/mcp
+
+### threenative-asset-mcp
+
+Search, inspect and download game-ready 3D models, textures, HDRIs, animations and audio from many sources; converts owned Unreal/Fab and Unity packs to GLB. Experimental.
+
+- URL: https://github.com/ThreeNativeHQ/threenative-asset-mcp
+- Language: TypeScript
+- Provider: ThreeNative
+- Official: yes
+- Tags: 3d-assets, gltf, game-dev, textures, audio
+- Category: Utilities and Examples
+- License: MIT
+- Pricing: free
+- Transport: stdio
+- Install: npx threenative-asset-mcp
 
 ### TranscriptLab
 
