@@ -14365,6 +14365,21 @@
     }
   },
   {
+    "name": "WattyEnergie",
+    "url": "https://github.com/BRDEV1990/wattyenergie-mcp",
+    "description": "Compare Dutch household energy contracts, calculate all-in costs, and retrieve published energy data. Includes disclosed supplier referrals; users sign contracts themselves.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "WattyEnergie",
+    "tags": ["energy", "netherlands", "comparison"],
+    "official": true,
+    "transport": ["streamable-http"],
+    "auth": ["none"],
+    "endpoints": {
+      "streamableHttp": "https://www.wattyenergie.nl/mcp"
+    }
+  },
+  {
     "name": "House AI",
     "url": "https://www.houseaiapp.com/connector",
     "description": "AI interior and exterior design: redesign a room, house exterior or yard from a photo in 100+ styles, preview wall paint and flooring, and find real furniture and decor to match. OAuth sign-in with a House AI account.",
