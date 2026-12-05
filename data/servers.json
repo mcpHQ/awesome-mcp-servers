@@ -15219,6 +15219,32 @@
     }
   },
   {
+    "name": "Noland Context Capsules",
+    "url": "https://capsules.nolandsoftwarellc.com/llms.txt",
+    "description": "Hosted MCP server to search and preview dated, checksummed reference data packs (CSV, JSON, Markdown ZIPs) for AI agents. 3 free samples, the rest are paid downloads that a person pays for on Stripe Checkout.",
+    "category": "ai-agents-and-memory",
+    "language": "Other",
+    "provider": "Noland Software LLC",
+    "tags": [
+      "datasets",
+      "reference",
+      "agents",
+      "remote"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://capsules.nolandsoftwarellc.com/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Pinto Notes",
     "url": "https://github.com/pinto-notes/pinto-notes",
     "description": "Hosted server for Pinto Notes, an open-source notes app for Mac, that lets an AI search, read and edit your notes, checklists and tables after you approve it over OAuth.",
