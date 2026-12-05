@@ -13205,6 +13205,36 @@
     ]
   },
   {
+    "name": "xbox-codemode",
+    "url": "https://github.com/0xBreadguy/xbox-codemode",
+    "description": "Local-first Code Mode MCP server that exposes Xbox GDK, the xbox CLI, Xbox docs, and 763 PlayFab APIs to agents through two tools (search and execute).",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "TypeScript",
+    "provider": "Community",
+    "tags": [
+      "xbox",
+      "gdk",
+      "playfab",
+      "gamedev",
+      "code-mode"
+    ],
+    "official": false,
+    "repository": "https://github.com/0xBreadguy/xbox-codemode",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "xbox-codemode"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ]
+  },
+  {
     "name": "Netdata MCP Server",
     "url": "https://github.com/netdata/netdata",
     "description": "Real-time infrastructure monitoring and health metrics via MCP.",
