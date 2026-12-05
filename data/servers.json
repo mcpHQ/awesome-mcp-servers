@@ -13372,6 +13372,34 @@
     ]
   },
   {
+    "name": "TranscriptLab",
+    "url": "https://transcriptlab.dev/mcp",
+    "description": "Pull timestamped YouTube captions, transcribe public audio and video links, search saved transcripts, export TXT/JSON/SRT/VTT/Markdown, and run batch jobs.",
+    "category": "utilities-and-examples",
+    "language": "TypeScript",
+    "provider": "TranscriptLab",
+    "tags": [
+      "youtube",
+      "transcription",
+      "captions",
+      "media",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/hussamsi2040/transcriptlab-claude-plugin",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.transcriptlab.dev/mcp"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "verified": "2026-12-04"
+  },
+  {
     "name": "Xainvault",
     "url": "https://xainvault.com/docs/connect-agents",
     "description": "Serves AI agent skills that were scanned, checked against company policy and approved by a person, so Claude, ChatGPT, Cursor and VS Code only load approved versions.",
