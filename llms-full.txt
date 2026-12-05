@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1225 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1226 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -1601,6 +1601,21 @@ Local-first AI coding cost attribution and client PDF/Xero/QuickBooks invoice ge
 - Transport: stdio
 - Auth: none
 - Install: docker ghcr.io/danielneuron/promptbill:1.5.0
+
+### ProWebLook
+
+Remote Streamable HTTP MCP server exposing 19 real-time tools for phone, WhatsApp, email, caller ID, sub-10ms edge IP geolocation, blacklist checks, social scraping, Google SERP, and AI visibility auditing.
+
+- URL: https://proweblook.com/mcp
+- Language: TypeScript
+- Provider: ProWebLook
+- Official: yes
+- Tags: verification, whatsapp, email, geolocation, remote
+- Category: Developer Tools and Code Intelligence
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: api-key
+- Streamable HTTP endpoint: https://mcp.proweblook.com/mcp
 
 ### REA
 
