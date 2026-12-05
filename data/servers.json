@@ -28560,5 +28560,38 @@
     "auth": [
       "oauth"
     ]
+  },
+  {
+    "name": "AIPayGen",
+    "url": "https://aipaygen.com/start",
+    "description": "Pay-per-call tools for agents: web and company intel, crypto, media. Free API key with no card, or pay per call in USDC with x402.",
+    "category": "browsers-search-and-web-automation",
+    "language": "TypeScript",
+    "provider": "AIPayGen",
+    "tags": [
+      "web-search",
+      "company-intel",
+      "x402",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/Damien829/aipaygen",
+    "license": "MIT",
+    "pricing": "freemium",
+    "endpoints": {
+      "streamableHttp": "https://mcp.aipaygen.com/mcp"
+    },
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "aipaygen-mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ]
   }
 ]
