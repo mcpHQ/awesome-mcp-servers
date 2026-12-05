@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1186-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1207-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -43,17 +43,17 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 
 - [Official and Reference Servers](#official-and-reference) (11)
 - [Databases and Storage](#databases-and-storage) (19)
-- [Developer Tools and Code Intelligence](#developer-tools-and-code-intelligence) (124)
-- [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (111)
+- [Developer Tools and Code Intelligence](#developer-tools-and-code-intelligence) (127)
+- [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (115)
 - [Filesystems and Documents](#filesystems-and-documents) (45)
-- [Cloud and Infrastructure](#cloud-and-infrastructure) (44)
-- [Communication and Productivity](#communication-and-productivity) (162)
-- [AI, Agents, and Memory](#ai-agents-and-memory) (124)
-- [Data, Analytics, and BI](#data-analytics-and-bi) (150)
+- [Cloud and Infrastructure](#cloud-and-infrastructure) (45)
+- [Communication and Productivity](#communication-and-productivity) (164)
+- [AI, Agents, and Memory](#ai-agents-and-memory) (125)
+- [Data, Analytics, and BI](#data-analytics-and-bi) (154)
 - [Legal and Court Data](#legal-and-court-data) (13)
 - [Security and Identity](#security-and-identity) (58)
-- [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (260)
-- [Utilities and Examples](#utilities-and-examples) (61)
+- [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (264)
+- [Utilities and Examples](#utilities-and-examples) (63)
 - [Logistics and Shipping](#logistics-and-shipping) (4)
 
 <a id="official-and-reference"></a>
@@ -214,6 +214,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `api-docs` `documentation` `remote` `oauth`
 - **[Docsy](https://github.com/getremcp/docsy-plugin)** `Official` `TypeScript` — Retrieve version-specific developer documentation and original source links through five read-only remote MCP tools.  
   `documentation` `developer-tools` `versions` `oauth` `remote`
+- **[DVERA](https://github.com/SuresoftTechnologies/dvera-plugin)** `Official` `Python` — Local MCP server and agent skills that drive Suresoft CT to set up, generate and run C/C++ unit and integration tests; requires a licensed CT installation.  
+  `testing` `c-cpp` `unit-testing` `functional-safety` `stdio`
 - **[E2B MCP Server](https://docs.e2b.dev/mcp)** `Official` `Other` — Secure cloud sandboxes with a built-in MCP gateway for running code and MCP tools in agent workflows.  
   `sandbox` `code-execution` `agents`
 - **[eda-agent](https://github.com/salitronic/eda-agent)** `Official` `Python` — Drives a live Altium Designer session, with KiCad and EasyEDA Pro backends, through about 600 schematic, PCB, library and project tools.  
@@ -360,6 +362,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `spinnaker` `continuous-delivery` `devops`
 - **[SrcLog](https://github.com/srclogcom/srclog-mcp)** `Official` `PHP` — Search open-source GitHub repositories, find alternatives to any project, browse curated topics, and rank top developers and organizations by language and country.  
   `github` `open-source` `search` `developer-rankings` `alternatives`
+- **[SURESOFT CT](https://apps.suresofttech.com/ct/)** `Official` `JavaScript` — Read-only remote MCP server that answers questions about Suresoft CT, a C/C++ unit and integration testing tool, from its official product page, citing source URLs.  
+  `testing` `c-cpp` `product-docs` `read-only` `remote`
 - **[Tavero](https://github.com/baccaraaa/tavero)** `TypeScript` — Scans a running React 19 app (Vite or Next.js) for UI drift in buttons, cards, colors, and spacing, and returns fixes with file and line references to the coding agent.  
   `react` `ui-consistency` `design-system` `frontend`
 - **[Tech Stack Detector MCP](https://apify.com/publicrecords/tech-stack-detector)** `JavaScript` — Find what any website is built with: CMS, frameworks, analytics, CDN, hosting and more, with evidence for each match. ([source](https://github.com/GeminiGeorge22/publicrecords-mcp))  
@@ -382,6 +386,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `status` `outages` `monitoring` `ai-apis` `remote`
 - **[Widejoin](https://widejoin.com/docs/connect/)** `Official` `PHP` — WordPress MCP server with typed tools for page builders, WooCommerce and SEO plugins; every change is recorded and most can be undone.  
   `wordpress` `woocommerce` `cms` `remote`
+- **[xbox-codemode](https://github.com/0xBreadguy/xbox-codemode)** `TypeScript` — Local-first Code Mode MCP server that exposes Xbox GDK, the xbox CLI, Xbox docs, and 763 PlayFab APIs to agents through two tools (search and execute).  
+  `xbox` `gdk` `playfab` `gamedev` `code-mode`
 - **[xmcp](https://xmcp.dev)** `Official` `TypeScript` — Search the xmcp TypeScript MCP framework documentation through a public read-only MCP server.  
   `documentation` `search` `typescript`
 
@@ -469,6 +475,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `directory` `b2b` `uk` `cloud` `remote`
 - **[ContHunt](https://github.com/Synthenova/conthunt-mcp)** `Official` `Other` — Discover and research viral social content on TikTok, Instagram Reels, and YouTube Shorts.  
   `social` `content` `research` `tiktok`
+- **[Coronium Mobile Proxies](https://www.coronium.io/for-ai-agents)** `Official` `TypeScript` — Official MCP server for Coronium dedicated 4G/5G mobile proxy lines: list proxies with HTTP and SOCKS5 settings, test, rotate and replace a line, compare live plans and stock, quote renewals and open support tickets. ([source](https://github.com/coroniumio/coronium-proxy-mcp))  
+  `proxy` `mobile-proxy` `networking` `remote`
 - **[crawlbrulee mcp server](https://github.com/crawlbrulee/crawlbrulee-mcp)** `Official` `TypeScript` — Scrape any page into clean markdown, screenshots, metadata and links, or map a site's urls, with an EU-hosted web scraping api.  
   `scraping` `markdown` `screenshots` `eu`
 - **[crawlerpeek](https://github.com/crawlerpeek/crawlerpeek)** `TypeScript` — Check whether AI crawlers such as GPTBot, ClaudeBot and PerplexityBot can access a URL: robots.txt rules per bot (RFC 9309) plus the live HTTP status fetched with each bot's user agent.  
@@ -499,6 +507,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `youtube` `transcripts` `video` `search` `remote`
 - **[ghost-qa](https://github.com/avivgerz-hue/ghost-qa)** `TypeScript` — Headless Playwright QA for web apps that checks console errors, network failures, layout, accessibility and Core Web Vitals across desktop, tablet and mobile in light and dark themes, with a QA health score and regression diffing.  
   `qa` `testing` `playwright` `accessibility` `browser-automation`
+- **[GimmePage](https://gimmepage.com/docs/mcp)** `Official` `Rust` — Hosted MCP server for fetching public pages as Markdown, raw HTML or text, with optional browser rendering and prepaid usage.  
+  `scraping` `markdown` `remote`
 - **[GoVisit Tools](https://govisit.ai/en/docs/developers/mcp/overview)** `Official` `Other` — Search destinations and places and read published travel information through a hosted, read-only MCP server.  
   `travel` `destinations` `places` `remote` `read-only`
 - **[Groundsocial](https://groundsocial.dev/docs/mcp)** `Official` `TypeScript` — Read public data from 77 platforms (Reddit, X, TikTok, Instagram, YouTube, LinkedIn, Google, Amazon) as each platform's own JSON. Remote Streamable HTTP at https://api.groundsocial.dev/mcp. ([source](https://github.com/shivanshmehendiratta/groundsocial-mcp))  
@@ -569,6 +579,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `web-scraping` `youtube-transcript` `tiktok` `seo` `api`
 - **[Selan MCP Extension](https://selan.ai/browser?utm_source=mcphq&utm_medium=directory&utm_campaign=extension-mcp)** `Official` `Other` — Chrome extension plus hosted MCP server that lets MCP clients open and use tabs in your own signed-in Chrome, only in its own tab group and only on sites you allow; free, no account.  
   `chrome` `browser` `automation` `hosted`
+- **[Shortlist SaaS](https://shortlistsaas.com/mcp-server)** `Official` `TypeScript` — Search SaaS listings, rank products against a stated need, retrieve listing details, and list categories through a free remote MCP server. ([source](https://github.com/ByteFinch-Technologies/shortlist-mcp))  
+  `saas` `software-discovery` `search` `remote`
 - **[SitePatent](https://sitepatent.com/mcp)** `Official` `TypeScript` — Read-only MCP server for the SitePatent product discovery directory: search the websites, SaaS and AI tools listed there, read full listing profiles, find alternatives to a product and see what is trending; no API key, no account.  
   `search` `directory` `startups` `remote`
 - **[Skool Community Scraper](https://github.com/GeminiGeorge22/publicrecords-mcp)** `JavaScript` — Search Skool communities by keyword. Members, price, rating and estimated monthly revenue for each, plus daily growth tracking.  
@@ -591,6 +603,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `seo` `search` `audit` `content`
 - **[TinyRex MCP](https://github.com/emirmrkaljevic/tinyrex-mcp)** `Python` — Stdio MCP server that lists and runs public TinyRex Apify Store actors (remote jobs, store catalogs, company registers, tenders) with your own APIFY_TOKEN.  
   `scraping` `apify` `actors` `data`
+- **[Tivrin MCP Server](https://tivrin.com/connector)** `Official` `JavaScript` — Official Streamable HTTP MCP server for searching 600,000+ live company career-site job openings across 33,000+ employers and querying employer-stated salary benchmarks. ([source](https://github.com/Tivrin/tivrin-mcp-server))  
+  `jobs` `careers` `salaries` `search` `remote`
 - **[toolkb-mcp](https://github.com/jack-reson8/toolkb-mcp)** `JavaScript` — Local server that returns YouTube transcripts and playlists, web pages as Markdown and App Store reviews, with no API key or account.  
   `youtube` `transcripts` `markdown` `app-store`
 - **[Toolradar](https://github.com/Nadeus/toolradar-mcp)** `Official` `TypeScript` — Search, compare and price 10,000+ software tools with verified, dated pricing and real alternatives.  
@@ -755,6 +769,8 @@ Manage cloud resources, deploy services, and operate infrastructure.
   `duplicacy` `backup` `prometheus`
 - **[Embarko](https://embarko.ai)** `Official` `Other` — A shared workspace to publish, use and improve anything built with AI. ([source](https://github.com/walkover-mcp/embarko))  
   `deployment` `hosting` `remote` `oauth`
+- **[Emisar](https://emisar.dev/docs/mcp-reference)** `Official` `Go` — Gives AI assistants scoped infrastructure tools through self-hosted runners with policy checks, human approvals, and audit logs. ([source](https://github.com/AndrewDryga/emisar))  
+  `devops` `automation` `approvals`
 - **[Fly.io MCP Server](https://github.com/superfly/flymcp)** `Official` `TypeScript` — Manage Fly.io apps, machines, and deployments via MCP.  
   `fly` `deploy` `edge`
 - **[Ginta](https://ginta.app/website-builder-mcp/)** `Official` `TypeScript` — Hosted MCP server that builds, publishes and edits small-business websites with contact forms, bookings, an online shop and a blog, live on a ginta.page subdomain or a custom domain on paid plans. ([source](https://github.com/justlinuxnoob/ginta-mcp))  
@@ -928,6 +944,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `events` `registration` `email` `guests` `check-in`
 - **[InsertChat](https://insertchat.com)** `Official` `TypeScript` — AI receptionist and AI chatbot: triage calls and chats that need you, draft replies, look up leads, review reports, and train your assistant on web pages.  
   `customer-support` `receptionist` `crm` `remote` `oauth`
+- **[iTutorOnline](https://itutoronline.com/book-a-tutor-with-ai)** `Official` `TypeScript` — Hosted MCP server to search ID-checked human tutors by subject, language and price and prepare a booking the user confirms. ([source](https://github.com/LouisVanh/itutoronline-mcp))  
+  `education` `tutoring` `booking` `remote`
 - **[Juncts](https://juncts.com/docs/mcp-cloud-connectors?utm_source=mcphq&utm_medium=directory&utm_campaign=authority)** `Official` `TypeScript` — Hosted MCP server for a LinkedIn, X, Instagram, WhatsApp and Telegram inbox: read, search and label conversations and save reply drafts. Needs the Juncts inbox open in a desktop browser.  
   `inbox` `messaging` `linkedin` `whatsapp` `oauth`
 - **[KanbanMCP](https://kanbanmcp.com/docs/connect)** `Official` `Other` — Hosted kanban board with a remote MCP server where AI agents claim cards, check in while they work, and hand off with notes.  
@@ -1028,6 +1046,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `linkedin` `sales` `crm` `oauth` `remote`
 - **[Reddit MCP Publisher](https://github.com/Bl0ck154/reddit-mcp-publisher)** `TypeScript` — Self-hosted Reddit MCP server that reads account context and prepares browser-previewed, owner-approved posts, comments and direct messages.  
   `reddit` `publishing` `browser-automation` `approval`
+- **[ReleasePad](https://www.releasepad.io/features/mcp-server/)** `Official` `Other` — Draft, publish, schedule and analyze ReleasePad changelog posts from any MCP client. Hosted Streamable HTTP with OAuth 2.1; requires a ReleasePad Pro plan. ([source](https://github.com/felixmacx/releasepad-mcp-server))  
+  `changelog` `release-notes` `oauth` `remote`
 - **[RemixViral](https://remixviral.ai)** `Official` `Other` — Check clip jobs, videos and credits, and create faceless Shorts from a prompt.  
   `video` `shorts` `clips` `remote` `oauth`
 - **[Repostit for Claude](https://app.repostit.io/claude-connector.html)** `Official` `Other` — Official hosted MCP connector for managing connected social accounts, creating post and carousel drafts, scheduling publishing, cross-account workflows, and checking delivery status.  
@@ -1159,6 +1179,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `agents` `directory` `saas` `remote`
 - **[Agentik](https://www.agentik.cc)** `Official` `Other` — Hosted MCP gateway that connects Claude, ChatGPT, Codex and Cursor to tools from 165 providers through one connection, with the price shown before each call, billed at the provider's price from one prepaid balance.  
   `gateway` `hosted` `remote` `oauth` `pay-per-call`
+- **[agentsvc.io](https://agentsvc.io)** `Official` `TypeScript` — Pay-per-call API marketplace for AI agents with 133 services, including web to Markdown, screenshots, OCR, sanctions and EU VAT checks, email verification and speech to text; paid in USDC over x402, no account or API key.  
+  `x402` `marketplace` `web-scraping` `ocr` `remote`
 - **[AgentX](https://www.agentxhq.com/docs/mcp)** `Official` `Other` — Check on, message and hand work to a fleet of AI coding agents running on your own machines through AgentX, with OAuth sign-in.  
   `agents` `coding-agents` `remote` `oauth`
 - **[AI Agents Listing](https://github.com/nyyhao/aiagentslisting-mcp)** `Official` `JavaScript` — Search, browse and compare a directory of AI agents, MCP servers and agent skills; find alternatives and see what is trending.  
@@ -1492,6 +1514,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `public-data` `apify` `government` `market-research` `sec-filings`
 - **[ExtensionDash](https://extensiondash.com/)** `Official` `Ruby` — Query Chrome and Firefox extension users, ratings, and search-rank data through ExtensionDash's hosted MCP server with OAuth authentication.  
   `browser-extensions` `analytics` `chrome` `firefox` `remote`
+- **[EzStat](https://ezstat.dev/mcp)** `Official` `TypeScript` — Record counters and values, read stats and series, ask plain-English questions about your metrics and manage alerts through seven tools; hosted or run with npx. ([source](https://github.com/clira-dev/ezstat-mcp-server))  
+  `metrics` `monitoring` `alerts` `stathat` `remote`
 - **[FastballAPI](https://fastballapi.com)** `Official` `JavaScript` — MLB since 2015 plus college baseball: pitch-by-pitch data, plate appearances, box scores, ratings and sportsbook odds history. ([source](https://github.com/noahowsh/fastballapi-mcp))  
   `mlb` `baseball` `sports` `pitch-data` `remote`
 - **[Fetchproof](https://docs.fetchproof.com/mcp)** `JavaScript` — Read-only public data from TikTok, Instagram, Facebook (including the Meta Ad Library) and YouTube with video transcripts, one tool per published API operation. ([source](https://github.com/slurpsyrup/fetchproof-mcp))  
@@ -1608,6 +1632,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `open-data` `vies` `pubmed` `company-registry` `stdio`
 - **[OpenMapp](https://www.openmapp.com)** `Official` `Other` — Free remote MCP for a US Brazilian Jiu-Jitsu gym map: search 1,368 gyms across 664 cities for open mats, drop-in classes, weekly schedules, and visitor drop-in prices. ([source](https://github.com/burmanharry/openmapp))  
   `bjj` `gyms` `maps` `travel` `remote`
+- **[Panda Research Tools](https://github.com/pandadad0214/panda-research-tools)** `Python` — Check citations for fake or retracted papers, format references, search OpenAlex and PubMed, find academic experts, and extract PDF tables.  
+  `research` `citations` `pubmed` `openalex` `stdio`
 - **[PeekPanda](https://github.com/fdarkaou/peekpanda-mcp)** `Official` `Other` — Hosted competitor intelligence for iOS apps: see the Meta ads an app keeps paying for, the App Store searches it ranks for and the organic posts that went viral.  
   `ios` `app-store` `aso` `ads` `remote`
 - **[PinnFeed](https://pinnfeed.io/docs/mcp)** `Official` `Other` — Hosted Streamable HTTP MCP for live and prematch Pinnacle odds, no-vig fair prices, drops and closing lines, with a free plan. ([source](https://github.com/pinnfeed/pinnfeed-mcp))  
@@ -1616,6 +1642,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `lottery` `powerball` `mega-millions` `open-data`
 - **[PreReason](https://github.com/PreReason/mcp)** `Official` `JavaScript` — Financial market context for AI agents, reasoned in advance, from the economy and markets to listed companies' reported results; remote Streamable HTTP or npm stdio bridge.  
   `finance` `markets` `economics` `remote`
+- **[Present of AI](https://presentofai.com/mcp)** `Official` `Other` — Read-only remote MCP server exposing an open CC BY 4.0 AI timeline dataset (5,200+ events from 1,360+ publishers), a daily 16,700+ AI jobs tracker, and AI industry news.  
+  `ai-news` `ai-jobs` `dataset` `research` `remote`
 - **[Proofsource](https://proofsource.co/docs/chatgpt-and-claude)** `Official` `Go` — Hosted AI visibility server: which buyer questions name your brand in ChatGPT, Perplexity, Claude and Google AI Overviews, competitors named instead, cited sources, and fix tracking. OAuth.  
   `ai-visibility` `geo` `aeo` `marketing` `remote`
 - **[PuckAPI](https://puckapi.com)** `Official` `JavaScript` — NHL play-by-play with rink coordinates, xG and goalie stats, plus AHL, PWHL and junior leagues, standings and sportsbook odds history. ([source](https://github.com/PuckAPI/mcp))  
@@ -1686,6 +1714,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `public-tenders` `procurement` `germany` `contract-awards` `remote`
 - **[Viewlify](https://viewlify.app/tiktok-data-api)** `Official` `TypeScript` — TikTok videos that beat their creator's usual views, plus the videos, hashtags and sounds rising by niche, from public TikTok data (read only). ([source](https://github.com/benjaminb10/viewlify-mcp))  
   `tiktok` `social-media` `analytics` `trends` `remote`
+- **[West Kite](https://westkite.com/mcp)** `Official` `Other` — The data API for the physical world: US land, buildings, ownership, energy, transport, environmental risk and economic activity from 13,000+ sources, every fact sourced. ([source](https://github.com/west-kite-org/west-kite-mcp))  
+  `geospatial` `real-estate` `property-data` `location-intelligence` `remote`
 - **[Wikipedia Search, ECB FX & Treasury Yields MCP](https://apify.com/publicrecords/wikipedia-search)** `JavaScript` — Search Wikipedia for article extracts, or fetch official ECB euro foreign-exchange reference rates and U.S. Treasury par yields. ([source](https://github.com/GeminiGeorge22/publicrecords-mcp))  
   `wikipedia` `exchange-rates` `treasury` `remote`
 - **[World Monitor](https://github.com/koala73/worldmonitor)** `Official` `TypeScript` — Real-time global intelligence on conflict, markets, energy, trade, shipping and cyber, with about 100 read-only tools over a remote OAuth server.  
@@ -1971,6 +2001,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `recruiting` `hiring` `candidates` `remote` `oauth`
 - **[ClipperTask](https://clippertask.com/agents)** `Official` `Python` — The AI-native creator marketplace for gaming: game studios, apps and brands pay gaming creators per 1,000 verified views; AI creators and people's AI agents work it too. ([source](https://github.com/clippertask/clippertask-mcp))  
   `gaming` `creator-economy` `marketing` `remote` `oauth`
+- **[CoinPaprika](https://github.com/coinpaprika/coinpaprika-mcp)** `Official` `JavaScript` — Crypto market data for 12,000+ coins: prices, tickers, exchanges and markets, historical OHLCV, coin search and price conversion.  
+  `crypto` `market-data` `prices` `ohlcv` `remote`
 - **[Common Room Booking Platform](https://www.common-room.hk/mcp)** `Official` `JavaScript` — Official read-only MCP server of common-room.hk, a Hong Kong venue booking site, for finding hourly hotels, party rooms, event venues, private dining rooms and boats with prices and hotel availability.  
   `hong-kong` `venues` `booking` `hotels` `travel`
 - **[Contha](https://contha.com/ai?ref=mcphq)** `Official` `Other` — Personal and small-business books: ask Claude what you can spend, what you owe in US tax (Schedule C) and where money went. 22 read tools, 6 write tools; it cannot move money. ([source](https://github.com/noahowsh/contha-claude))  
@@ -1999,6 +2031,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `remote` `no-auth` `read-only` `sales` `pricing`
 - **[datawebot](https://github.com/datawebot/datawebot-mcp)** `Official` `Other` — Hosted product search and seller prices across online shops worldwide, plus extraction jobs for Amazon and Shopify pages, over remote Streamable HTTP with OAuth or an API key.  
   `ecommerce` `product-search` `prices` `remote` `oauth`
+- **[DexPaprika](https://github.com/coinpaprika/dexpaprika-mcp)** `Official` `JavaScript` — On-chain DEX data across 30+ chains: networks, DEXes, pool and token search, token prices, pool OHLCV and swaps.  
+  `crypto` `defi` `dex` `ohlcv` `remote`
 - **[Dexra](https://github.com/dexra-dev/mcp)** `Official` `JavaScript` — Read-only Solana risk verdicts for launches, tokens, wallets, pools and swaps; analytical tools need a registered account and API key, while service_stats and score_performance are public.  
   `solana` `crypto` `risk` `x402`
 - **[DilutionScan](https://dilutionscan.com/ai-agents)** `Official` `TypeScript` — Read-only small-cap US dilution research from SEC filings: warrants, convertibles, shelf and ATM capacity, cash runway, float and reverse splits, each figure cited to its filing.  
@@ -2367,6 +2401,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `crypto` `trading` `defi` `onchain` `ai-agents`
 - **[Whimbrel: Medtech Research](https://whimbrelresearch.com/)** `Official` `JavaScript` — Find US medical device clients and Contacts at each company, in ChatGPT, Claude or the web app. ([source](https://github.com/WhimbrelResearch/whimbrel-mcp))  
   `medtech` `fda` `company-research` `oauth` `remote`
+- **[Windsock](https://windsock.ai/mcp)** `Official` `Rust` — Hosted MCP server for general aviation aircraft data: market values, comparables, FAA registry and records, airworthiness directives, STCs, flight activity and cost of ownership, from a US tail number. ([source](https://github.com/team-windsock/windsock-mcp))  
+  `aviation` `aircraft` `valuation` `faa` `remote`
 - **[Wine Labs](https://github.com/imiraoui/winelabs-mcp)** `Official` `Other` — Fine-wine matching, market prices, auctions, merchant offers, and portfolio intelligence through a hosted MCP server; browser OAuth and account plans or credits apply.  
   `wine` `pricing` `auctions` `remote`
 - **[Winly](https://getwinly.ai/mcp/)** `Official` `Other` — Connects Instagram and Facebook DMs to AI agents to read the inbox, reply to leads, manage the pipeline and pull sales reports. ([source](https://github.com/getwinly/winly-mcp))  
@@ -2375,6 +2411,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `ecommerce` `customs` `marketplaces` `compliance`
 - **[Worklittle Jobs](https://github.com/worklittle/jobs-mcp)** `Official` `Other` — Search 7.5M+ open jobs from over 52,000 company career pages by title, location, salary and visa sponsorship, and apply to jobs for the user from their connected Worklittle account.  
   `jobs` `recruiting` `remote` `oauth`
+- **[ZeroAi MCP](https://github.com/shaodianzuo-code/zeroai-mcp)** `TypeScript` — Read-only stdio MCP server for the ZeroAi storefront: search AI membership and CDK products, check stock, get purchase links. No orders or payments, no API key. 质保订阅，不保封号.  
+  `ecommerce` `storefront` `catalog` `read-only` `stdio`
 - **[Zovo Invoice Generator](https://github.com/theluckystrike/mcp-invoice-generator)** `TypeScript` — Invoice creation, line items, totals, and PDF-ready billing documents over MCP; also available as a hosted Streamable HTTP endpoint.  
   `invoice` `billing` `pdf`
 - **[Zovo Invoice MCP](https://github.com/theluckystrike/mcp-servers/tree/main/servers/invoice)** `TypeScript` — Local PDF invoicing with sequential numbering, VAT per rate, and client management; also sold as a hosted streamable endpoint. ([source](https://github.com/theluckystrike/mcp-servers))  
@@ -2452,6 +2490,8 @@ Helpful utilities, templates, and starter servers for learning MCP.
   `logos` `branding` `images` `remote`
 - **[MakeItSay](https://makeitsay.com/docs/mcp)** `Official` `TypeScript` — Change the words in a screenshot or photo and keep the original font and layout, through a remote MCP server. ([source](https://github.com/makeitsay/makeitsay-mcp))  
   `image-editing` `screenshots` `ai-images` `remote`
+- **[Masonry](https://masonry.so/mcp-server)** `Official` `Other` — Hosted MCP server that makes AI videos, reels, voiceovers, music and images in the user's own Masonry workspace, and joins clips, narration, music and captions into one finished video.  
+  `video` `image-generation` `audio` `remote`
 - **[MCP Server Starter](https://github.com/modelcontextprotocol/create-typescript-server)** `Official` `TypeScript` — Official TypeScript scaffold for creating new MCP servers.  
   `template` `typescript` `starter`
 - **[MCP Server Templates](https://github.com/Data-Everything/mcp-server-templates)** `TypeScript` — Unified MCP platform connecting many apps behind one interface.  
@@ -2482,6 +2522,8 @@ Helpful utilities, templates, and starter servers for learning MCP.
   `qr-code` `image-generation` `design` `api-key` `remote`
 - **[RoboDebut](https://registry.modelcontextprotocol.io/v0.1/servers/com.robodebut%2Fsubmissions/versions/1.0.0)** `Official` `TypeScript` — RoboDebut, run by Boon who also builds LinkBunny, lets agents submit websites and startups for operator review through an anonymous MCP server; ordinary submissions need a followed homepage badge and private maker email.  
   `website-directory` `startup-directory` `agent-submission`
+- **[Seat Viewpoint MCP](https://seatvp.com/)** `TypeScript` — Offline read-only MCP server to search 269+ global stadiums, arenas, and domes in 12 languages and build direct 3D seat-view and side-by-side comparison links. ([source](https://github.com/boh5/seatvp-mcp))  
+  `stadiums` `arenas` `concerts` `3d` `seating-charts`
 - **[SlickTrip](https://github.com/sliktrip/slicktrip-mcp)** `Official` `Python` — Live flight, hotel and seat prices, cheapest-day calendars, and price-drop and seat alerts by email or text; hosted, with OAuth sign-in.  
   `travel` `flights` `hotels` `price-alerts` `oauth`
 - **[Stadiq](https://github.com/snenenenenenene/stadiq-mcp-server)** `JavaScript` — Road works, De Lijn transit disruptions, air quality and briefings for any point in Flanders and Brussels.  
