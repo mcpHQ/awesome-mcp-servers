@@ -9517,6 +9517,30 @@
     ]
   },
   {
+    "name": "FinTether",
+    "url": "https://github.com/finogeeks/fintether",
+    "description": "Self-hosted MCP gateway and outbound device daemon so an agent can use allowlisted tools and files on one paired machine, with browser write approvals and hash-chained audit.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Rust",
+    "provider": "Finogeeks",
+    "tags": [
+      "gateway",
+      "self-hosted",
+      "agents",
+      "audit"
+    ],
+    "official": false,
+    "repository": "https://github.com/finogeeks/fintether",
+    "license": "Apache-2.0",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "BrewPage",
     "url": "https://github.com/kochetkov-ma/brewpage-openapi",
     "description": "Publish HTML pages, Markdown, static sites, files, JSON and key-value data to free temporary HTTPS links with no signup or API key; content expires after a set TTL.",
