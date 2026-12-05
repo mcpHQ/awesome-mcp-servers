@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1216 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1217 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -15623,6 +15623,22 @@ Read-only US reverse stock split research: upcoming calendar with stage, ratio a
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://mcp.splitscanner.com/mcp
+
+### Sprites Ads MCP
+
+One hosted MCP server for Google, Meta, LinkedIn, TikTok, Reddit, Microsoft and Apple Ads, GA4, Search Console and Shopify. Every change waits for your approval.
+
+- URL: https://github.com/sprites-ai/ads-mcp-servers
+- Language: JavaScript
+- Provider: Sprites
+- Official: yes
+- Tags: ads, google-ads, meta-ads, seo, remote
+- Category: Finance, Commerce, and Business Apps
+- License: MIT
+- Transport: streamable-http, stdio
+- Auth: oauth
+- Install: npx github:sprites-ai/ads-mcp-servers
+- Streamable HTTP endpoint: https://mcp.sprites.ai/mcp
 
 ### Sprout
 
