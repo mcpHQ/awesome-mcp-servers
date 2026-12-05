@@ -17404,6 +17404,36 @@
     "repository": "https://github.com/alexcarney460-hue/walkie"
   },
   {
+    "name": "EzStat",
+    "url": "https://ezstat.dev/mcp",
+    "description": "Record counters and values, read stats and series, ask plain-English questions about your metrics and manage alerts through seven tools; hosted or run with npx.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "EzStat",
+    "tags": [
+      "metrics",
+      "monitoring",
+      "alerts",
+      "stathat",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/clira-dev/ezstat-mcp-server",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "ezstat-mcp-server"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
     "name": "StatOrigin",
     "url": "https://statorigin.org/docs/mcp",
     "description": "Read-only remote server for searching sourced industry statistics, each with its publisher, source document and source sentence.",
