@@ -27838,5 +27838,35 @@
     "auth": [
       "oauth"
     ]
+  },
+  {
+    "name": "Tivrin MCP Server",
+    "url": "https://tivrin.com/connector",
+    "description": "Official Streamable HTTP MCP server for searching 600,000+ live company career-site job openings across 33,000+ employers and querying employer-stated salary benchmarks.",
+    "category": "browsers-search-and-web-automation",
+    "language": "JavaScript",
+    "provider": "Tivrin",
+    "tags": [
+      "jobs",
+      "careers",
+      "salaries",
+      "search",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/Tivrin/tivrin-mcp-server",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://tivrin.com/mcp/public"
+    },
+    "auth": [
+      "none",
+      "oauth"
+    ]
   }
 ]
