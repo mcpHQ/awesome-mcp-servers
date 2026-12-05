@@ -14354,6 +14354,31 @@
     }
   },
   {
+    "name": "OsmO AI Receptionist",
+    "url": "https://github.com/getosmo/osmo-ai-receptionist",
+    "description": "Reviews calls answered on a connected phone line, identifies callers who need a reply, and retrieves messages and bookings from the receptionist.",
+    "category": "communication-and-productivity",
+    "language": "Other",
+    "provider": "OsmO AI",
+    "tags": [
+      "receptionist",
+      "answering-service",
+      "call-screening",
+      "telephony"
+    ],
+    "official": true,
+    "endpoints": {
+      "streamableHttp": "https://api.getosmo.app/mcp/receptionist"
+    },
+    "repository": "https://github.com/getosmo/osmo-ai-receptionist",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "ORANO",
     "url": "https://oranoai.com/mcp",
     "description": "Read-only access to a user's ORANO library: projects built from saved Reels, videos, articles and PDFs, selectable video context, ordered tasks and curated memory facts.",
@@ -23657,8 +23682,8 @@
   },
   {
     "name": "OsmO Phone Calls",
-    "url": "https://github.com/Mountainheads-Private-limited/osmo-ai-plugins",
-    "description": "OsmO's hosted MCP server places real phone calls to businesses and helplines after the user confirms, and returns the outcome, summary and transcript.",
+    "url": "https://github.com/getosmo/osmo-ai-plugins",
+    "description": "Calls businesses, helplines and eligible personal numbers, navigates phone menus and returns a call summary and transcript.",
     "category": "communication-and-productivity",
     "language": "Other",
     "provider": "OsmO AI",
@@ -23672,7 +23697,7 @@
     "endpoints": {
       "streamableHttp": "https://api.getosmo.app/mcp"
     },
-    "repository": "https://github.com/Mountainheads-Private-limited/osmo-ai-plugins",
+    "repository": "https://github.com/getosmo/osmo-ai-plugins",
     "pricing": "freemium",
     "transport": [
       "streamable-http"
