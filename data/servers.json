@@ -28642,5 +28642,29 @@
       "none",
       "api-key"
     ]
+  },
+  {
+    "name": "Free LLM API Hub",
+    "url": "https://github.com/pacocartones/free-llm-api-hub/tree/main/packages/mcp",
+    "repository": "https://github.com/pacocartones/free-llm-api-hub",
+    "description": "Read-only MCP server over an open dataset of free-tier and trial-credit LLM API providers, each entry dated and sourced to the provider's docs.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "JavaScript",
+    "provider": "Free LLM API Hub",
+    "tags": [
+      "llm",
+      "free-tier",
+      "datasets",
+      "read-only"
+    ],
+    "official": true,
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "none"
+    ]
   }
 ]
