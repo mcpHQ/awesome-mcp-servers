@@ -14234,6 +14234,32 @@
     "repository": "https://github.com/jaspertvdm/mcp-server-openai-bridge"
   },
   {
+    "name": "threenative-asset-mcp",
+    "url": "https://github.com/ThreeNativeHQ/threenative-asset-mcp",
+    "description": "Search, inspect and download game-ready 3D models, textures, HDRIs, animations and audio from many sources; converts owned Unreal/Fab and Unity packs to GLB. Experimental.",
+    "category": "utilities-and-examples",
+    "language": "TypeScript",
+    "provider": "ThreeNative",
+    "tags": [
+      "3d-assets",
+      "gltf",
+      "game-dev",
+      "textures",
+      "audio"
+    ],
+    "official": true,
+    "repository": "https://github.com/ThreeNativeHQ/threenative-asset-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "threenative-asset-mcp"
+    }
+  },
+  {
     "name": "Openhook",
     "url": "https://github.com/openhook-dev/openhook-inbox",
     "description": "Open-source webhook inbox for AI agents to capture callbacks, inspect payloads, and wait for events over MCP; hosted or self-hosted, with private per-inbox access tokens.",
