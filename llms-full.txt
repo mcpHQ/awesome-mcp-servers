@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1221 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1222 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -970,6 +970,22 @@ Investigate, resolve, snooze and assign errors, search logs, and find slow route
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://flareapp.io/mcp
+
+### Free LLM API Hub
+
+Read-only MCP server over an open dataset of free-tier and trial-credit LLM API providers, each entry dated and sourced to the provider's docs.
+
+- URL: https://github.com/pacocartones/free-llm-api-hub/tree/main/packages/mcp
+- Language: JavaScript
+- Provider: Free LLM API Hub
+- Official: yes
+- Tags: llm, free-tier, datasets, read-only
+- Category: Developer Tools and Code Intelligence
+- Repository: https://github.com/pacocartones/free-llm-api-hub
+- License: MIT
+- Pricing: free
+- Transport: stdio
+- Auth: none
 
 ### genesis-blackbox
 
