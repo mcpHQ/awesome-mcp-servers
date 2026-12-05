@@ -8403,6 +8403,28 @@
     ]
   },
   {
+    "name": "DVERA",
+    "url": "https://github.com/SuresoftTechnologies/dvera-plugin",
+    "description": "Local MCP server and agent skills that drive Suresoft CT to set up, generate and run C/C++ unit and integration tests; requires a licensed CT installation.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Python",
+    "provider": "Suresofttech Inc.",
+    "tags": [
+      "testing",
+      "c-cpp",
+      "unit-testing",
+      "functional-safety",
+      "stdio"
+    ],
+    "official": true,
+    "repository": "https://github.com/SuresoftTechnologies/dvera-plugin",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ]
+  },
+  {
     "name": "PlugMCP directory MCP",
     "url": "https://plugmcp.ai/directory-mcp",
     "description": "Search MCP servers and agent skills, compare them, and get install configs for Cursor, Claude, VS Code, Codex, Grok Bot and more.",
@@ -17516,6 +17538,31 @@
     ],
     "auth": [
       "oauth"
+    ]
+  },
+  {
+    "name": "SURESOFT CT",
+    "url": "https://apps.suresofttech.com/ct/",
+    "description": "Read-only remote MCP server that answers questions about Suresoft CT, a C/C++ unit and integration testing tool, from its official product page, citing source URLs.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "JavaScript",
+    "provider": "Suresofttech Inc.",
+    "tags": [
+      "testing",
+      "c-cpp",
+      "product-docs",
+      "read-only",
+      "remote"
+    ],
+    "official": true,
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://apps.suresofttech.com/ct/mcp"
+    },
+    "auth": [
+      "none"
     ]
   },
   {
