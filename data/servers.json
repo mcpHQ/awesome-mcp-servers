@@ -25190,6 +25190,33 @@
     ]
   },
   {
+    "name": "ChainIQ Crypto Cost Basis",
+    "url": "https://registry.modelcontextprotocol.io/v0.1/servers/org.kcbsolutions%2Fcrypto-cost-basis/versions/latest",
+    "description": "Preview a fictional crypto cost-basis CSV and request a quote for a FIFO workpaper from supplied USD spot fills, with optional x402 checkout on Base.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "KCB Solutions",
+    "tags": [
+      "crypto",
+      "cost-basis",
+      "tax",
+      "x402",
+      "remote"
+    ],
+    "official": true,
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://kcbsolutions.org/x402/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "verified": "2026-12-05"
+  },
+  {
     "name": "Peeve",
     "url": "https://docs.peeve.ai/mcp/overview",
     "description": "Official MCP server for Peeve, an AI customer support agent for SaaS: exposes a product's verified support capabilities to users' own AI agents as typed tools, each stating its effect, with per-user scoped grants.",
