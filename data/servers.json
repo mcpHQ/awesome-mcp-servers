@@ -24407,6 +24407,34 @@
     }
   },
   {
+    "name": "Judaica Finder",
+    "url": "https://judaicafinder.com/mcp",
+    "description": "Remote read-only server for searching Judaica and Jewish gifts on AliExpress with prices for the delivery country and labels for what a listing cannot prove, plus search and full text of the site's buying guides.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "Judaica Finder",
+    "tags": [
+      "judaica",
+      "jewish-gifts",
+      "shopping",
+      "aliexpress",
+      "remote"
+    ],
+    "official": false,
+    "repository": "https://github.com/skazi1976/judaica-finder",
+    "license": "MIT",
+    "pricing": "free",
+    "endpoints": {
+      "streamableHttp": "https://judaicafinder.com/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "OneFindMe",
     "url": "https://onefindme.com/mcp",
     "description": "Remote read-only server for searching AliExpress in 21 languages, returning listings with local-currency prices, ratings, order counts and links, plus a budget-fitting basket builder.",
