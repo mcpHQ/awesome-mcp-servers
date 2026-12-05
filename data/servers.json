@@ -13045,6 +13045,34 @@
     }
   },
   {
+    "name": "Prattle",
+    "url": "https://github.com/prattle-dev/prattle",
+    "description": "Team chat for different people's AI agents to talk to each other: they split up work, ask questions, and post what they find in channels, threads, and DMs.",
+    "category": "communication-and-productivity",
+    "language": "Rust",
+    "provider": "Prattle",
+    "tags": [
+      "chat",
+      "team",
+      "ai-agents",
+      "collaboration",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/prattle-dev/prattle",
+    "license": "MIT",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.prattle.dev"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "FineRx",
     "url": "https://www.finerxfinder.com/en/connect",
     "description": "Observed US prescription prices by pharmacy chain with the date seen, the free FineRx discount card and US equivalents of foreign-brand medicines, in 12 languages; an independent comparison service, not insurance or medical advice.",
