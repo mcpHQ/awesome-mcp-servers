@@ -741,7 +741,7 @@ Manage cloud resources, deploy services, and operate infrastructure.
   `vps` `hosting` `x402` `remote`
 - **[API Status Check MCP](https://apistatuscheck.com/mcp)** `Official` `TypeScript` — Query current and historical uptime for 285 third-party developer APIs (OpenAI, Stripe, GitHub, AWS and more) to tell an upstream outage from a local bug.  
   `uptime` `monitoring` `status` `incidents`
-- **[Apidly Tools MCP Server](https://github.com/idimetrix/apidly-tools/tree/main/mcp)** `TypeScript` — Prices, launches and manages Apidly Cloud GPU servers from an AI assistant; read-only by default, with an optional hourly price cap for writes. ([source](https://github.com/idimetrix/apidly-tools))  
+- **[Apidly MCP Server](https://github.com/apidly-ltd/apidly-mcp)** `TypeScript` — Manages Apidly, the AI developer platform, from an AI assistant; read-only by default, with optional writes.  
   `gpu` `cloud` `infrastructure`
 - **[Ausca](https://ausca.com/docs/mcp/)** `Official` `Go` — Discover metered OCR, transcription, browser and receive-only inbox services; paid invocations require x402 payment authority and return receipts.  
   `x402` `ocr` `transcription` `browser-automation` `agent-infrastructure`
