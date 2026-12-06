@@ -13720,6 +13720,35 @@
     "repository": "https://github.com/cisco-open/network-sketcher"
   },
   {
+    "name": "ColdMemory",
+    "url": "https://github.com/ColdStack-dev/coldstack",
+    "description": "Local-first, zero-dependency Python MCP memory server for plain Markdown notes and Obsidian vaults with live file:line citations, keyed decision overrides, secret redaction, and instant rm forget.",
+    "category": "ai-agents-and-memory",
+    "language": "Python",
+    "provider": "ColdStack",
+    "tags": [
+      "memory",
+      "markdown",
+      "obsidian",
+      "local",
+      "knowledge-base"
+    ],
+    "official": true,
+    "repository": "https://github.com/ColdStack-dev/coldstack",
+    "license": "Apache-2.0",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "uvx",
+      "package": "coldmemory"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Genviral",
     "url": "https://www.genviral.io/mcp",
     "repository": "https://github.com/Genviral/genviral-mcp",
