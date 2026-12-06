@@ -14081,6 +14081,32 @@
     ]
   },
   {
+    "name": "GlobalVisions Agent Data",
+    "url": "https://github.com/lrnzsp/globalvisions-agent-data-mcp",
+    "description": "16 live data and compliance MCP tools (SEC EDGAR, Polymarket, DeFiLlama, ECB FX, US Treasury, Federal Register, ClinicalTrials, openFDA, EU TED, OSV CVEs, EU AI Act) with free previews and optional API keys.",
+    "category": "data-analytics-and-bi",
+    "language": "Python",
+    "provider": "GlobalVisions",
+    "tags": [
+      "finance",
+      "sec-edgar",
+      "compliance",
+      "defi",
+      "regulatory"
+    ],
+    "official": true,
+    "repository": "https://github.com/lrnzsp/globalvisions-agent-data-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "none",
+      "api-key"
+    ]
+  },
+  {
     "name": "Cloudbrowser MCP",
     "url": "https://cloudbrowser.tv/docs/mcp",
     "description": "Use scoped Playwright tools in a persistent Chrome workspace to navigate Cloudbrowser pages and follow the same desktop in Live View.",
