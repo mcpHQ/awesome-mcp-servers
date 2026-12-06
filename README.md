@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1225-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1226-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -47,7 +47,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (117)
 - [Filesystems and Documents](#filesystems-and-documents) (46)
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (45)
-- [Communication and Productivity](#communication-and-productivity) (167)
+- [Communication and Productivity](#communication-and-productivity) (168)
 - [AI, Agents, and Memory](#ai-agents-and-memory) (127)
 - [Data, Analytics, and BI](#data-analytics-and-bi) (155)
 - [Legal and Court Data](#legal-and-court-data) (13)
@@ -960,6 +960,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `kanban` `project-management` `multi-agent` `remote`
 - **[Kanvas](https://github.com/open-kanvas/kanvas)** `TypeScript` — Gives an AI agent a screen in any browser to show tables, dashboards and diagrams.  
   `visualization` `display` `dashboard` `remote`
+- **[Keiki](https://onkeiki.com/content/imessage-api-for-ai-products)** `Official` `TypeScript` — Hosted MCP server that lets an agent text people over iMessage: share an sms: link, wait for the next message, read and reply to messages, and send tapbacks, stickers and files natively.  
+  `imessage` `messaging` `sms` `remote`
 - **[lemlist](https://help.lemlist.com/en/articles/13728466-set-up-the-lemlist-mcp-server-in-your-llm-client-oauth-or-api-key)** `Official` `TypeScript` — Official hosted lemlist server: run multichannel outreach campaigns, build email and LinkedIn sequences, add and search leads, read campaign stats and check sending-domain deliverability; OAuth or API key. ([source](https://github.com/l3mpire/lemlist-plugin))  
   `sales` `outreach` `cold-email` `linkedin` `remote`
 - **[LinkBunny Exchange](https://getlinkbunny.com/mcp)** `Official` `TypeScript` — Hosted MCP for contextual nofollow link exchanges: your coding agent gets a matched link request from a participating site, proposes a placement for you to approve, and reports it; OAuth.  
