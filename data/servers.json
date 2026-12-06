@@ -28531,7 +28531,7 @@
   },
   {
     "name": "Shortlist SaaS",
-    "url": "https://shortlistsaas.com/mcp-server",
+    "url": "https://shortlistsaas.com/mcp-server?ref=mcphq",
     "description": "Search SaaS listings, rank products against a stated need, retrieve listing details, and list categories through a free remote MCP server.",
     "category": "browsers-search-and-web-automation",
     "language": "TypeScript",
