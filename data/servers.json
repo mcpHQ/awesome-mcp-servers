@@ -13478,6 +13478,33 @@
     ]
   },
   {
+    "name": "Simafri Suite",
+    "url": "https://docs.simafri.com/en/suite/assistant-ia/",
+    "description": "Hosted MCP server for Simafri Suite, business email on your own domain: an assistant reads, searches, replies to, forwards, schedules and files mail and works helpdesk tickets, with the rights of the person who connected it.",
+    "category": "communication-and-productivity",
+    "language": "Other",
+    "provider": "Simafri",
+    "tags": [
+      "email",
+      "business-email",
+      "helpdesk",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/simafri/simafri-suite-mcp",
+    "pricing": "paid",
+    "endpoints": {
+      "streamableHttp": "https://suite-mcp.simafri.com/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "ExpiryRegister",
     "url": "https://expiryregister.com/docs",
     "description": "Hosted register of business expiry and renewal dates that emails each item's named owner before it is due and escalates to the next contact until someone acknowledges.",
