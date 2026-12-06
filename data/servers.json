@@ -6259,6 +6259,31 @@
     ]
   },
   {
+    "name": "Walmart Jobs API",
+    "url": "https://apify.com/apifmcpfactory/walmart-jobs-api",
+    "description": "Collect Walmart job listings as JSON or CSV, with change detection and hiring reports.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "job-listings",
+      "change-detection",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/walmart-jobs-api"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "WriteStack MCP Server",
     "url": "https://www.writestack.io/mcp",
     "description": "Official hosted server for drafting and scheduling Substack Notes, managing articles, and reading writing statistics in a WriteStack account.",
@@ -6326,6 +6351,31 @@
     ],
     "auth": [
       "oauth"
+    ]
+  },
+  {
+    "name": "Wise Jobs API",
+    "url": "https://apify.com/apifmcpfactory/wise-jobs-api",
+    "description": "Collect Wise job listings as JSON or CSV, with change detection and hiring reports.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "job-listings",
+      "change-detection",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/wise-jobs-api"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
     ]
   },
   {
@@ -7876,6 +7926,31 @@
     ],
     "auth": [
       "oauth"
+    ]
+  },
+  {
+    "name": "Tripadvisor Jobs API",
+    "url": "https://apify.com/apifmcpfactory/tripadvisor-jobs-api",
+    "description": "Collect Tripadvisor job listings as JSON or CSV, with change detection and hiring reports.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "job-listings",
+      "change-detection",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/tripadvisor-jobs-api"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
     ]
   },
   {
@@ -9945,6 +10020,31 @@
     ]
   },
   {
+    "name": "Bank of America Jobs API",
+    "url": "https://apify.com/apifmcpfactory/bankofamerica-jobs-api",
+    "description": "Collect Bank of America job listings as JSON or CSV, with change detection and hiring reports.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "job-listings",
+      "change-detection",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/bankofamerica-jobs-api"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "PapaHR",
     "url": "https://papahr.com/",
     "description": "Hosted MCP server for the PapaHR HR system: ask about employees, time off, probation, hiring, surveys and eNPS, goals and HR costs.",
@@ -10788,6 +10888,31 @@
     ],
     "official": false,
     "repository": "https://github.com/Data-Everything/mcp-server-templates"
+  },
+  {
+    "name": "Teleperformance Jobs API",
+    "url": "https://apify.com/apifmcpfactory/teleperformancebenelux-jobs-api",
+    "description": "Collect Teleperformance roles across Benelux and Suriname, with change detection and hiring reports.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "job-listings",
+      "change-detection",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/teleperformancebenelux-jobs-api"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
   },
   {
     "name": "MCP Time",
@@ -12534,6 +12659,31 @@
     ]
   },
   {
+    "name": "Twilio Jobs API",
+    "url": "https://apify.com/apifmcpfactory/twilio-jobs-api",
+    "description": "Collect Twilio job listings as JSON or CSV, with change detection and hiring reports.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "job-listings",
+      "change-detection",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/twilio-jobs-api"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "AlphaSift",
     "url": "https://alphasift.zhulinsen.tech/",
     "description": "Multi-market quantitative stock screening and empirical pattern validation MCP server with purged walk-forward track records across 7 equity markets.",
@@ -14224,6 +14374,31 @@
     ]
   },
   {
+    "name": "Lowe's Jobs API",
+    "url": "https://apify.com/apifmcpfactory/lowes-jobs-api",
+    "description": "Collect Lowe's job listings as JSON or CSV, with change detection and hiring reports.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "job-listings",
+      "change-detection",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/lowes-jobs-api"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "Emisar",
     "url": "https://emisar.dev/docs/mcp-reference",
     "description": "Gives AI assistants scoped infrastructure tools through self-hosted runners with policy checks, human approvals, and audit logs.",
@@ -14316,13 +14491,25 @@
     "category": "finance-commerce-and-business-apps",
     "language": "Rust",
     "provider": "Windsock",
-    "tags": ["aviation", "aircraft", "valuation", "faa", "remote"],
+    "tags": [
+      "aviation",
+      "aircraft",
+      "valuation",
+      "faa",
+      "remote"
+    ],
     "official": true,
     "repository": "https://github.com/team-windsock/windsock-mcp",
     "pricing": "freemium",
-    "transport": ["streamable-http"],
-    "endpoints": {"streamableHttp": "https://windsock.ai/mcp"},
-    "auth": ["oauth"]
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://windsock.ai/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
   },
   {
     "name": "Vadyu AI Video Ad Studio",
@@ -14450,10 +14637,18 @@
     "category": "finance-commerce-and-business-apps",
     "language": "TypeScript",
     "provider": "WattyEnergie",
-    "tags": ["energy", "netherlands", "comparison"],
+    "tags": [
+      "energy",
+      "netherlands",
+      "comparison"
+    ],
     "official": true,
-    "transport": ["streamable-http"],
-    "auth": ["none"],
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
     "endpoints": {
       "streamableHttp": "https://www.wattyenergie.nl/mcp"
     }
@@ -15560,6 +15755,31 @@
     }
   },
   {
+    "name": "Accenture Jobs API",
+    "url": "https://apify.com/apifmcpfactory/accenture-jobs-api",
+    "description": "Collect Accenture job listings as JSON or CSV, with change detection and hiring reports.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "job-listings",
+      "change-detection",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/accenture-jobs-api"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "Port MCP Server",
     "url": "https://github.com/port-labs/port-mcp-server",
     "description": "Manage software catalog, scorecards, and actions in Port.io.",
@@ -15669,7 +15889,7 @@
       "streamableHttp": "https://tradingaihub.com/mcp"
     }
   },
-{
+  {
     "name": "Knovum MCP Server",
     "url": "https://github.com/madebyzan/knovum",
     "description": "Loopback MCP server built into the Knovum desktop app that lets AI clients search and read a local knowledge base of notes, PDFs and audio transcripts.",
@@ -16379,6 +16599,31 @@
     ]
   },
   {
+    "name": "Target Jobs API",
+    "url": "https://apify.com/apifmcpfactory/target-jobs-api",
+    "description": "Collect Target job listings as JSON or CSV, with change detection and hiring reports.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "job-listings",
+      "change-detection",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/target-jobs-api"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "FindAIforWork",
     "url": "https://findaiforwork.com/llms.txt",
     "description": "Read-only MCP server for a human-reviewed AI tools directory organized by work scenario: search tools, list categories, read listing details and compare tools; no account or API key.",
@@ -16965,6 +17210,31 @@
     },
     "transport": [
       "streamable-http"
+    ]
+  },
+  {
+    "name": "Dropbox Jobs API",
+    "url": "https://apify.com/apifmcpfactory/dropbox-jobs-api",
+    "description": "Collect Dropbox job listings as JSON or CSV, with change detection and hiring reports.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "job-listings",
+      "change-detection",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/dropbox-jobs-api"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
     ]
   },
   {
@@ -18012,6 +18282,31 @@
       "api-key"
     ],
     "verified": "2026-12-04"
+  },
+  {
+    "name": "Wells Fargo Jobs API",
+    "url": "https://apify.com/apifmcpfactory/wellsfargo-jobs-api",
+    "description": "Collect Wells Fargo job listings as JSON or CSV, with change detection and hiring reports.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "job-listings",
+      "change-detection",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/wellsfargo-jobs-api"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
   },
   {
     "name": "Symbioza",
@@ -19943,6 +20238,31 @@
     ]
   },
   {
+    "name": "UPS Jobs API",
+    "url": "https://apify.com/apifmcpfactory/ups-jobs-api",
+    "description": "Collect UPS job listings as JSON or CSV, with change detection and hiring reports.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "job-listings",
+      "change-detection",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/ups-jobs-api"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "Yap MCP",
     "url": "https://github.com/founden-bot/yap-mcp",
     "description": "Transcribes local audio and video files on your computer with Parakeet TDT v3 (25 European languages, no API key, no upload) and searches your Yap dictation history.",
@@ -20944,6 +21264,31 @@
     }
   },
   {
+    "name": "Home Depot Jobs API",
+    "url": "https://apify.com/apifmcpfactory/homedepot-jobs-api",
+    "description": "Collect Home Depot job listings as JSON or CSV, with change detection and hiring reports.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "job-listings",
+      "change-detection",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/homedepot-jobs-api"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "doc2md-lite",
     "url": "https://github.com/tidybytetools/doc2md-lite",
     "description": "Turns local text PDFs and saved HTML pages into Markdown and keeps tables as Markdown tables.",
@@ -21641,6 +21986,31 @@
     },
     "auth": [
       "none"
+    ]
+  },
+  {
+    "name": "Take-Two Jobs API",
+    "url": "https://apify.com/apifmcpfactory/taketwo-jobs-api",
+    "description": "Collect Take-Two job listings as JSON or CSV, with change detection and hiring reports.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "job-listings",
+      "change-detection",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/taketwo-jobs-api"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
     ]
   },
   {
@@ -23294,6 +23664,31 @@
     "endpoints": {
       "streamableHttp": "https://mcp.aicarvideo.com/mcp"
     }
+  },
+  {
+    "name": "Workday Jobs API",
+    "url": "https://apify.com/apifmcpfactory/workday-jobs-api",
+    "description": "Collect Workday careers listings as JSON or CSV, with change detection and hiring reports.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "job-listings",
+      "change-detection",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/workday-jobs-api"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
   },
   {
     "name": "Headshot Photo Check",

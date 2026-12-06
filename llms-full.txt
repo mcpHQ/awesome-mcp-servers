@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1225 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1240 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -9189,6 +9189,21 @@ Search Crossref scholarly works or look up DOIs for title, authors, journal, cit
 - Auth: oauth, api-key
 - Streamable HTTP endpoint: https://mcp.apify.com?tools=publicrecords/crossref-papers-doi-lookup
 
+### Accenture Jobs API
+
+Collect Accenture job listings as JSON or CSV, with change detection and hiring reports.
+
+- URL: https://apify.com/apifmcpfactory/accenture-jobs-api
+- Language: Other
+- Provider: HTF Agentic
+- Official: no
+- Tags: job-listings, change-detection, remote
+- Category: Data, Analytics, and BI
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://mcp.apify.com?tools=apifmcpfactory/accenture-jobs-api
+
 ### AcesAPI
 
 ATP and WTA tennis since 2007: results with every set, draws, rankings, head to head, surface splits and Elo ratings.
@@ -9416,6 +9431,21 @@ Today avalanche danger ratings by zone and elevation, avalanche problems and bot
 - Transport: streamable-http, stdio
 - Auth: none
 - Streamable HTTP endpoint: https://avalanche-forecast-danger-rating-mcp.lipmichal.workers.dev/mcp
+
+### Bank of America Jobs API
+
+Collect Bank of America job listings as JSON or CSV, with change detection and hiring reports.
+
+- URL: https://apify.com/apifmcpfactory/bankofamerica-jobs-api
+- Language: Other
+- Provider: HTF Agentic
+- Official: no
+- Tags: job-listings, change-detection, remote
+- Category: Data, Analytics, and BI
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://mcp.apify.com?tools=apifmcpfactory/bankofamerica-jobs-api
 
 ### Basedash MCP Server
 
@@ -9752,6 +9782,21 @@ DC Hub is the orchestration layer for data center and energy intelligence: start
 - Category: Data, Analytics, and BI
 - Transport: streamable-http
 - Streamable HTTP endpoint: https://dchub.cloud/mcp
+
+### Dropbox Jobs API
+
+Collect Dropbox job listings as JSON or CSV, with change detection and hiring reports.
+
+- URL: https://apify.com/apifmcpfactory/dropbox-jobs-api
+- Language: Other
+- Provider: HTF Agentic
+- Official: no
+- Tags: job-listings, change-detection, remote
+- Category: Data, Analytics, and BI
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://mcp.apify.com?tools=apifmcpfactory/dropbox-jobs-api
 
 ### DunkAPI
 
@@ -10235,6 +10280,21 @@ Remote MCP tools for website technologies and company job listings; paid HTTP AP
 - Transport: streamable-http
 - Streamable HTTP endpoint: https://hirepulse-gateway.hirepulse-commerce-sandbox.workers.dev/mcp
 
+### Home Depot Jobs API
+
+Collect Home Depot job listings as JSON or CSV, with change detection and hiring reports.
+
+- URL: https://apify.com/apifmcpfactory/homedepot-jobs-api
+- Language: Other
+- Provider: HTF Agentic
+- Official: no
+- Tags: job-listings, change-detection, remote
+- Category: Data, Analytics, and BI
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://mcp.apify.com?tools=apifmcpfactory/homedepot-jobs-api
+
 ### Home Health and Hospice Ratings MCP
 
 Medicare Care Compare star ratings, patient and family survey results and quality measures for US home health agencies and hospices by ZIP code.
@@ -10456,6 +10516,21 @@ Read-only remote MCP server for Lomen, a cookie-free website analytics service i
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://lomenanalytics.com/mcp
+
+### Lowe's Jobs API
+
+Collect Lowe's job listings as JSON or CSV, with change detection and hiring reports.
+
+- URL: https://apify.com/apifmcpfactory/lowes-jobs-api
+- Language: Other
+- Provider: HTF Agentic
+- Official: no
+- Tags: job-listings, change-detection, remote
+- Category: Data, Analytics, and BI
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://mcp.apify.com?tools=apifmcpfactory/lowes-jobs-api
 
 ### MadeOnSol MCP Server
 
@@ -11245,6 +11320,36 @@ Soccer across 17 leagues: fixtures, lineups, match events with shot locations an
 - Auth: oauth, api-key
 - Streamable HTTP endpoint: https://mcp.strikerapi.com/mcp
 
+### Take-Two Jobs API
+
+Collect Take-Two job listings as JSON or CSV, with change detection and hiring reports.
+
+- URL: https://apify.com/apifmcpfactory/taketwo-jobs-api
+- Language: Other
+- Provider: HTF Agentic
+- Official: no
+- Tags: job-listings, change-detection, remote
+- Category: Data, Analytics, and BI
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://mcp.apify.com?tools=apifmcpfactory/taketwo-jobs-api
+
+### Target Jobs API
+
+Collect Target job listings as JSON or CSV, with change detection and hiring reports.
+
+- URL: https://apify.com/apifmcpfactory/target-jobs-api
+- Language: Other
+- Provider: HTF Agentic
+- Official: no
+- Tags: job-listings, change-detection, remote
+- Category: Data, Analytics, and BI
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://mcp.apify.com?tools=apifmcpfactory/target-jobs-api
+
 ### Tectova Runway Records
 
 Read-only remote MCP server for fashion runway records: models' careers, show casts, house histories and models by country.
@@ -11255,6 +11360,21 @@ Read-only remote MCP server for fashion runway records: models' careers, show ca
 - Official: yes
 - Tags: fashion, runway, fashion-week, models
 - Category: Data, Analytics, and BI
+
+### Teleperformance Jobs API
+
+Collect Teleperformance roles across Benelux and Suriname, with change detection and hiring reports.
+
+- URL: https://apify.com/apifmcpfactory/teleperformancebenelux-jobs-api
+- Language: Other
+- Provider: HTF Agentic
+- Official: no
+- Tags: job-listings, change-detection, remote
+- Category: Data, Analytics, and BI
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://mcp.apify.com?tools=apifmcpfactory/teleperformancebenelux-jobs-api
 
 ### Trends MCP
 
@@ -11268,6 +11388,21 @@ Gives AI assistants trend data (search interest over time, growth percentages an
 - Category: Data, Analytics, and BI
 - Transport: streamable-http
 - Streamable HTTP endpoint: https://api.trendsmcp.ai/mcp
+
+### Tripadvisor Jobs API
+
+Collect Tripadvisor job listings as JSON or CSV, with change detection and hiring reports.
+
+- URL: https://apify.com/apifmcpfactory/tripadvisor-jobs-api
+- Language: Other
+- Provider: HTF Agentic
+- Official: no
+- Tags: job-listings, change-detection, remote
+- Category: Data, Analytics, and BI
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://mcp.apify.com?tools=apifmcpfactory/tripadvisor-jobs-api
 
 ### TubeText Meta Ad Library & Video Ad Analyzer
 
@@ -11284,6 +11419,36 @@ Facebook/Instagram ads from Meta Ad Library plus AI teardowns of Meta and YouTub
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://mcp.apify.com/?tools=fetch-actor-details,tubetext/meta-ad-library-videos,tubetext/video-ad-analyzer
+
+### Twilio Jobs API
+
+Collect Twilio job listings as JSON or CSV, with change detection and hiring reports.
+
+- URL: https://apify.com/apifmcpfactory/twilio-jobs-api
+- Language: Other
+- Provider: HTF Agentic
+- Official: no
+- Tags: job-listings, change-detection, remote
+- Category: Data, Analytics, and BI
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://mcp.apify.com?tools=apifmcpfactory/twilio-jobs-api
+
+### UPS Jobs API
+
+Collect UPS job listings as JSON or CSV, with change detection and hiring reports.
+
+- URL: https://apify.com/apifmcpfactory/ups-jobs-api
+- Language: Other
+- Provider: HTF Agentic
+- Official: no
+- Tags: job-listings, change-detection, remote
+- Category: Data, Analytics, and BI
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://mcp.apify.com?tools=apifmcpfactory/ups-jobs-api
 
 ### Vaneform
 
@@ -11348,6 +11513,36 @@ TikTok videos that beat their creator's usual views, plus the videos, hashtags a
 - Auth: none, api-key
 - Streamable HTTP endpoint: https://viewlify.app/api/mcp
 
+### Walmart Jobs API
+
+Collect Walmart job listings as JSON or CSV, with change detection and hiring reports.
+
+- URL: https://apify.com/apifmcpfactory/walmart-jobs-api
+- Language: Other
+- Provider: HTF Agentic
+- Official: no
+- Tags: job-listings, change-detection, remote
+- Category: Data, Analytics, and BI
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://mcp.apify.com?tools=apifmcpfactory/walmart-jobs-api
+
+### Wells Fargo Jobs API
+
+Collect Wells Fargo job listings as JSON or CSV, with change detection and hiring reports.
+
+- URL: https://apify.com/apifmcpfactory/wellsfargo-jobs-api
+- Language: Other
+- Provider: HTF Agentic
+- Official: no
+- Tags: job-listings, change-detection, remote
+- Category: Data, Analytics, and BI
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://mcp.apify.com?tools=apifmcpfactory/wellsfargo-jobs-api
+
 ### West Kite
 
 The data API for the physical world: US land, buildings, ownership, energy, transport, environmental risk and economic activity from 13,000+ sources, every fact sourced.
@@ -11381,6 +11576,36 @@ Search Wikipedia for article extracts, or fetch official ECB euro foreign-exchan
 - Transport: streamable-http
 - Auth: oauth, api-key
 - Streamable HTTP endpoint: https://mcp.apify.com?tools=publicrecords/wikipedia-search
+
+### Wise Jobs API
+
+Collect Wise job listings as JSON or CSV, with change detection and hiring reports.
+
+- URL: https://apify.com/apifmcpfactory/wise-jobs-api
+- Language: Other
+- Provider: HTF Agentic
+- Official: no
+- Tags: job-listings, change-detection, remote
+- Category: Data, Analytics, and BI
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://mcp.apify.com?tools=apifmcpfactory/wise-jobs-api
+
+### Workday Jobs API
+
+Collect Workday careers listings as JSON or CSV, with change detection and hiring reports.
+
+- URL: https://apify.com/apifmcpfactory/workday-jobs-api
+- Language: Other
+- Provider: HTF Agentic
+- Official: no
+- Tags: job-listings, change-detection, remote
+- Category: Data, Analytics, and BI
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://mcp.apify.com?tools=apifmcpfactory/workday-jobs-api
 
 ### World Monitor
 
