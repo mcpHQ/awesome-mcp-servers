@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1225 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1226 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -5181,6 +5181,22 @@ Hosted MCP for reading AppStruct Social channels, posts and available analytics,
 - Transport: streamable-http
 - Auth: api-key
 - Streamable HTTP endpoint: https://api.appstruct.ai/v1/social/mcp
+
+### ArtifactKit
+
+Publish, version, and share HTML artifacts across agents and teammates through a hosted OAuth endpoint or the self-hosted kit.
+
+- URL: https://artifactkit.dev/docs/cloud/
+- Language: TypeScript
+- Provider: Left Hook
+- Official: yes
+- Tags: artifacts, publishing, collaboration, oauth
+- Category: Communication and Productivity
+- Repository: https://github.com/lefthookhq/artifactkit
+- License: MIT
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://mcp.artifactkit.dev/mcp
 
 ### ArtiGram
 
