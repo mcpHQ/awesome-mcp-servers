@@ -5356,6 +5356,31 @@
     }
   },
   {
+    "name": "llms.txt Suite",
+    "url": "https://apify.com/apifmcpfactory/llms-txt-suite",
+    "description": "Generate, audit and monitor llms.txt, with an AI-readiness score and a publishable file.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "llms-txt",
+      "monitoring",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/llms-txt-suite"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "Mailcoach",
     "url": "https://www.mailcoach.app/resources/learn-mailcoach/integrations/mcp-server/",
     "description": "Read Mailcoach email lists, subscribers, campaigns, statistics and transactional mail logs, and create draft campaigns, templates and test sends; it cannot send a campaign to a full list.",
@@ -6159,6 +6184,31 @@
     ]
   },
   {
+    "name": "X Post Evidence Review",
+    "url": "https://apify.com/apifmcpfactory/x-post-evidence-review",
+    "description": "Find cited links to X posts and check whether selected posts are available as embeds.",
+    "category": "browsers-search-and-web-automation",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "social-media",
+      "source-evidence",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/x-post-evidence-review"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "SlashYear",
     "url": "https://github.com/ctrl-maud/slashyear",
     "description": "Look up history by year, date and country, plus world leaders, historical prices and No. 1 songs, each line cited to a Wikipedia revision.",
@@ -6718,6 +6768,31 @@
     },
     "transport": [
       "streamable-http"
+    ]
+  },
+  {
+    "name": "Job Search and Eligibility Review",
+    "url": "https://apify.com/apifmcpfactory/job-search-eligibility-review",
+    "description": "Shortlist open USAJOBS and Jobicy postings with reported pay and eligibility details.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "job-search",
+      "eligibility",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/job-search-eligibility-review"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
     ]
   },
   {
@@ -8674,6 +8749,31 @@
     }
   },
   {
+    "name": "Facebook Page Post Change Review",
+    "url": "https://apify.com/apifmcpfactory/facebook-post-change-review",
+    "description": "Review changes in reported likes, comments and shares across two Facebook Page samples.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "facebook",
+      "change-detection",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/facebook-post-change-review"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "WebExtract",
     "url": "https://github.com/nyx464664816-stack/webextract",
     "description": "Turns a public URL into structured JSON (product, tables, metadata) plus clean Markdown. 20 free calls a day per caller IP, then x402 USDC or credits. Sandbox benchmark, 10 pages: markdown 38/40, extract 40/40 (webextract.dev/benchmark).",
@@ -9459,6 +9559,31 @@
     }
   },
   {
+    "name": "Facebook Comment Thread Audit",
+    "url": "https://apify.com/apifmcpfactory/facebook-comment-thread-audit",
+    "description": "Audit saved Facebook comment threads and spot replies with missing parent records.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "facebook",
+      "comment-threads",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/facebook-comment-thread-audit"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "AlertForge",
     "url": "https://alertforge.ai/docs/agents",
     "description": "Plan, create, and export stream overlays, AI alerts, and transparent videos through a hosted service requiring an active paid subscription and generation credits.",
@@ -9889,6 +10014,31 @@
     ],
     "auth": [
       "none"
+    ]
+  },
+  {
+    "name": "LinkedIn Post Topic Review",
+    "url": "https://apify.com/apifmcpfactory/linkedin-post-topic-review",
+    "description": "Review LinkedIn post leads with matching topics, original rank and direct source links.",
+    "category": "browsers-search-and-web-automation",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "linkedin",
+      "topic-research",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/linkedin-post-topic-review"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
     ]
   },
   {
@@ -10658,6 +10808,31 @@
     ]
   },
   {
+    "name": "Professional People Evidence Search",
+    "url": "https://apify.com/apifmcpfactory/professional-people-evidence-search",
+    "description": "Find a bounded list of people with public employer evidence and a source link for each match.",
+    "category": "browsers-search-and-web-automation",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "company-research",
+      "source-evidence",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/professional-people-evidence-search"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "MCP Registry",
     "url": "https://github.com/modelcontextprotocol/registry",
     "description": "Official MCP registry service and API for discovering publicly available MCP servers.",
@@ -10746,6 +10921,31 @@
     ]
   },
   {
+    "name": "TikTok Discovery Change Review",
+    "url": "https://apify.com/apifmcpfactory/tiktok-discovery-review",
+    "description": "Compare two dated TikTok samples, with engagement changes and original source links.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "tiktok",
+      "change-detection",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/tiktok-discovery-review"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "Trading Signals MCP",
     "url": "https://github.com/gdietsch/trading-signals-mcp",
     "description": "Pay-per-call market data for AI agents: ES futures event-risk gate, SEC insider buys, and AI trade briefs.",
@@ -10773,6 +10973,31 @@
       "api-key"
     ],
     "verified": "2026-11-11"
+  },
+  {
+    "name": "Facebook Page Identity Review",
+    "url": "https://apify.com/apifmcpfactory/facebook-page-identity-review",
+    "description": "Find source-backed Facebook Page links and compare dated Page records for identity changes.",
+    "category": "browsers-search-and-web-automation",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "facebook",
+      "source-evidence",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/facebook-page-identity-review"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
   },
   {
     "name": "MCP Server Templates",
@@ -10803,6 +11028,31 @@
     ],
     "official": true,
     "repository": "https://github.com/modelcontextprotocol/servers"
+  },
+  {
+    "name": "Reddit Thread Evidence Review",
+    "url": "https://apify.com/apifmcpfactory/reddit-thread-evidence-review",
+    "description": "Find Reddit threads cited by Wikipedia or compare metrics in authorised dated datasets.",
+    "category": "browsers-search-and-web-automation",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "reddit",
+      "source-evidence",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/reddit-thread-evidence-review"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
   },
   {
     "name": "Genaya Connect",
@@ -11172,6 +11422,31 @@
     ]
   },
   {
+    "name": "Jobs API - All Sources",
+    "url": "https://apify.com/apifmcpfactory/jobs-api-all-sources",
+    "description": "Collect roles from supported careers platforms, with a common schema, change detection and reports.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "job-search",
+      "change-detection",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/jobs-api-all-sources"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "Market News API",
     "url": "https://github.com/takashidoyle/crypto-news-x402-examples",
     "description": "Hosted MCP for crypto and market news headlines with AI crypto-impact scores: free discovery tools, and news data paid per call in USDC over x402.",
@@ -11371,6 +11646,31 @@
     ],
     "official": true,
     "repository": "https://github.com/XAGI-Lab/melra"
+  },
+  {
+    "name": "Website Business Contact Review",
+    "url": "https://apify.com/apifmcpfactory/website-business-contact-review",
+    "description": "Find published organisation inboxes, telephone links and contact forms with their source pages.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "business-contacts",
+      "source-evidence",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/website-business-contact-review"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
   },
   {
     "name": "Mint",
@@ -12133,6 +12433,31 @@
     ]
   },
   {
+    "name": "LinkedIn Profile Post Timeline Review",
+    "url": "https://apify.com/apifmcpfactory/linkedin-post-timeline-review",
+    "description": "Compare authorised LinkedIn post snapshots for new posts, text changes and available counts.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "linkedin",
+      "change-detection",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/linkedin-post-timeline-review"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "Crevio",
     "url": "https://crevio.co/docs/developer/mcp",
     "description": "Delegate work to an AI agent that runs your small business (products, orders, customers, email, sites), or run scripts against the Crevio API and 3,000+ connected apps.",
@@ -12531,6 +12856,31 @@
     ],
     "auth": [
       "none"
+    ]
+  },
+  {
+    "name": "Career Site Posting Index",
+    "url": "https://apify.com/apifmcpfactory/career-site-posting-index",
+    "description": "Find source-linked postings by employer domain and check whether saved jobs were removed.",
+    "category": "browsers-search-and-web-automation",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "job-search",
+      "career-sites",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/career-site-posting-index"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
     ]
   },
   {
@@ -14316,13 +14666,25 @@
     "category": "finance-commerce-and-business-apps",
     "language": "Rust",
     "provider": "Windsock",
-    "tags": ["aviation", "aircraft", "valuation", "faa", "remote"],
+    "tags": [
+      "aviation",
+      "aircraft",
+      "valuation",
+      "faa",
+      "remote"
+    ],
     "official": true,
     "repository": "https://github.com/team-windsock/windsock-mcp",
     "pricing": "freemium",
-    "transport": ["streamable-http"],
-    "endpoints": {"streamableHttp": "https://windsock.ai/mcp"},
-    "auth": ["oauth"]
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://windsock.ai/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
   },
   {
     "name": "Vadyu AI Video Ad Studio",
@@ -14450,13 +14812,46 @@
     "category": "finance-commerce-and-business-apps",
     "language": "TypeScript",
     "provider": "WattyEnergie",
-    "tags": ["energy", "netherlands", "comparison"],
+    "tags": [
+      "energy",
+      "netherlands",
+      "comparison"
+    ],
     "official": true,
-    "transport": ["streamable-http"],
-    "auth": ["none"],
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
     "endpoints": {
       "streamableHttp": "https://www.wattyenergie.nl/mcp"
     }
+  },
+  {
+    "name": "TikTok Comment Question Review",
+    "url": "https://apify.com/apifmcpfactory/tiktok-comment-question-review",
+    "description": "Rank questions found in permitted saved TikTok comments for content planning.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "tiktok",
+      "content-planning",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/tiktok-comment-question-review"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
   },
   {
     "name": "House AI",
@@ -15575,6 +15970,31 @@
     "repository": "https://github.com/port-labs/port-mcp-server"
   },
   {
+    "name": "Website Technology Detector",
+    "url": "https://apify.com/apifmcpfactory/tech-stack-detector",
+    "description": "Identify website technologies for lead qualification and competitor research.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "technology-detection",
+      "web-research",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/tech-stack-detector"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "Signatoro",
     "url": "https://signatoro.com/docs/install-signature/agent/mcp",
     "description": "Hosted MCP server for email signatures: make a free signature without signing in, fetch or update the saved one so emails an agent sends carry it, and manage a company's people.",
@@ -15669,7 +16089,7 @@
       "streamableHttp": "https://tradingaihub.com/mcp"
     }
   },
-{
+  {
     "name": "Knovum MCP Server",
     "url": "https://github.com/madebyzan/knovum",
     "description": "Loopback MCP server built into the Knovum desktop app that lets AI clients search and read a local knowledge base of notes, PDFs and audio transcripts.",
@@ -16125,6 +16545,31 @@
     ]
   },
   {
+    "name": "LinkedIn Profile Evidence Review",
+    "url": "https://apify.com/apifmcpfactory/linkedin-profile-evidence-review",
+    "description": "Review supplied professional records with source references, dates and date warnings.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "linkedin",
+      "source-evidence",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/linkedin-profile-evidence-review"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "RestoSignals",
     "url": "https://github.com/paperandbeyond23-gif/restosignals-mcp",
     "description": "Finds US restaurants and bars 1-6 months before they open by fusing public liquor-license, food-permit and new-business filings into scored venues with owner contact.",
@@ -16258,6 +16703,31 @@
     ],
     "official": true,
     "repository": "https://github.com/xozxro/dropify-mcp"
+  },
+  {
+    "name": "Instagram Content Test Planner",
+    "url": "https://apify.com/apifmcpfactory/htf-instagram-discovery",
+    "description": "Compare two public Instagram feeds, plan format tests and review three post pairs after publishing.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "instagram",
+      "content-testing",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/htf-instagram-discovery"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
   },
   {
     "name": "RunAPI MCP Server",
@@ -21219,6 +21689,31 @@
     }
   },
   {
+    "name": "Employer Job Search and Pay Review",
+    "url": "https://apify.com/apifmcpfactory/employer-job-search-pay-review",
+    "description": "Search employer boards from Ashby, Greenhouse and Lever and compare published pay bands.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "job-search",
+      "compensation",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/employer-job-search-pay-review"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "ThreadShelf",
     "url": "https://github.com/ChrystianSchutz/ThreadShelf",
     "description": "Local-first archive with semantic and exact search over exported ChatGPT, Claude, Google AI Studio, OpenRouter, LM Studio and Grok chats, with tools to list collections, search and read full threads.",
@@ -22491,6 +22986,31 @@
     "auth": [
       "api-key",
       "oauth"
+    ]
+  },
+  {
+    "name": "Trending Now Region Review",
+    "url": "https://apify.com/apifmcpfactory/trending-now-region-review",
+    "description": "Review current Google Trends topics by country and compare matching titles across regions.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "google-trends",
+      "regional-analysis",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/trending-now-region-review"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
     ]
   },
   {
