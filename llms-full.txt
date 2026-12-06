@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1225 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1226 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -14834,6 +14834,21 @@ A tool first: create print-ready NFC artwork proofs with correct vector art for 
 - Transport: streamable-http
 - Auth: none, api-key
 - Streamable HTTP endpoint: https://tap.giving/mcp
+
+### Nolvi
+
+Read deals, proposals, projects, time entries and invoices in a self-hosted Nolvi instance, log time and prepare proposal and invoice drafts that are never issued, sent or signed.
+
+- URL: https://github.com/Nolvihq/nolvi
+- Language: TypeScript
+- Provider: Nolvi
+- Official: yes
+- Tags: crm, invoicing, time-tracking, self-hosted, factur-x
+- Category: Finance, Commerce, and Business Apps
+- License: AGPL-3.0
+- Pricing: free
+- Transport: streamable-http
+- Auth: oauth, api-key
 
 ### Noonlaunch
 
