@@ -2369,6 +2369,31 @@
     ]
   },
   {
+    "name": "Sanctions Screening",
+    "url": "https://apify.com/apifmcpfactory/sanctions-screening",
+    "description": "Screen names against sanctions and PEP watchlists, with monitoring and export tools.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "sanctions",
+      "compliance",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/sanctions-screening"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "Cloudflare MCP Server",
     "url": "https://github.com/cloudflare/mcp-server-cloudflare",
     "description": "Manage Workers, KV, R2, and Cloudflare platform resources.",
@@ -3553,6 +3578,31 @@
     "repository": "https://github.com/8itlab/reflex-computer-use"
   },
   {
+    "name": "EU Procurement Lead Review",
+    "url": "https://apify.com/apifmcpfactory/eu-procurement-lead-review",
+    "description": "Review published EU tenders by CPV and prioritise leads by the original tender dates.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "procurement",
+      "tenders",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/eu-procurement-lead-review"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "FirstSales MCP",
     "url": "https://developer.firstsales.io/agents/mcp-server",
     "description": "Retrieve CRM contacts, deals, lists and workflows, and create contacts in approved workspaces via hosted OAuth MCP; requires an eligible paid FirstSales plan.",
@@ -4606,6 +4656,31 @@
     },
     "transport": [
       "streamable-http"
+    ]
+  },
+  {
+    "name": "llms.txt Generator",
+    "url": "https://apify.com/apifmcpfactory/llms-txt-generator",
+    "description": "Generate llms.txt from a website's public pages and metadata.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "llms-txt",
+      "documentation",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/llms-txt-generator"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
     ]
   },
   {
@@ -9969,6 +10044,31 @@
     ]
   },
   {
+    "name": "Employer Job Change Monitor",
+    "url": "https://apify.com/apifmcpfactory/employer-job-change-monitor",
+    "description": "Review public Lever jobs entering a saved search, changing or needing a source check.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "job-postings",
+      "change-monitoring",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/employer-job-change-monitor"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "Cooper Email",
     "url": "https://cooperemail.com/docs/mcp",
     "description": "Gives AI agents their own email inbox: send, read, reply, and wait for the next message or a sign-up code over a hosted MCP server. API key or OAuth; free tier.",
@@ -10132,6 +10232,31 @@
     },
     "transport": [
       "streamable-http"
+    ]
+  },
+  {
+    "name": "llms.txt Checker",
+    "url": "https://apify.com/apifmcpfactory/llms-txt-checker",
+    "description": "Audit llms.txt, AI crawler rules and sitemap presence; get a score and concrete fixes.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "llms-txt",
+      "website-audit",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/llms-txt-checker"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
     ]
   },
   {
@@ -10362,6 +10487,31 @@
       "read-only"
     ],
     "official": true
+  },
+  {
+    "name": "Legal Entity Identity Review",
+    "url": "https://apify.com/apifmcpfactory/legal-entity-identity-review",
+    "description": "Review legal names and countries against LEI records, with ambiguity flags and dated evidence.",
+    "category": "legal-and-court-data",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "legal-entity",
+      "lei",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/legal-entity-identity-review"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
   },
   {
     "name": "Ahel",
@@ -10622,6 +10772,31 @@
     "endpoints": {
       "streamableHttp": "https://mcp.fal.ai/mcp-relay"
     }
+  },
+  {
+    "name": "Barcode Price History",
+    "url": "https://apify.com/apifmcpfactory/retail-catalog-change-evidence",
+    "description": "Compare dated barcode price observations from Open Prices by retailer, date and currency.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "barcodes",
+      "price-history",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/retail-catalog-change-evidence"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
   },
   {
     "name": "MCP Python SDK",
@@ -11245,6 +11420,31 @@
     "repository": "https://github.com/duaraghav8/MCPJungle"
   },
   {
+    "name": "Company Profile Evidence Review",
+    "url": "https://apify.com/apifmcpfactory/company-profile-evidence-review",
+    "description": "Review company links, listed websites and dated staffing figures with source evidence.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "company-research",
+      "sources",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/company-profile-evidence-review"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "MedBillAnalyzer",
     "url": "https://medbillanalyzer.com",
     "description": "Checks a medical bill against the insurer's Explanation of Benefits and reports where they disagree; free summary, optional $10-per-bill unlock for full detail and a dispute letter.",
@@ -11371,6 +11571,31 @@
     ],
     "official": true,
     "repository": "https://github.com/XAGI-Lab/melra"
+  },
+  {
+    "name": "UK Food Venue Finder",
+    "url": "https://apify.com/apifmcpfactory/food-venue-review",
+    "description": "Compare UK food venue samples and recheck a shortlist against official hygiene inspection records.",
+    "category": "browsers-search-and-web-automation",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "food-hygiene",
+      "public-data",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/food-venue-review"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
   },
   {
     "name": "Mint",
@@ -12482,6 +12707,31 @@
     }
   },
   {
+    "name": "Google Search Position Review",
+    "url": "https://apify.com/apifmcpfactory/google-search-position-review",
+    "description": "Compare domain positions and leading landing pages across two comparable Google Search samples.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "google-search",
+      "serp",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/google-search-position-review"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "CodeDesign",
     "url": "https://github.com/codedesignapp/mcp",
     "description": "AI website builder: design a site from a short description, edit pages and text, check SEO issues, read form leads and analytics, and publish to your own domain.",
@@ -12531,6 +12781,31 @@
     ],
     "auth": [
       "none"
+    ]
+  },
+  {
+    "name": "Career Board Feed",
+    "url": "https://apify.com/apifmcpfactory/career-board-feed",
+    "description": "Combine named Greenhouse, Lever and Ashby boards into one feed with per-board coverage.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "job-boards",
+      "job-feed",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/career-board-feed"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
     ]
   },
   {
@@ -14512,6 +14787,31 @@
     }
   },
   {
+    "name": "IBAN Validator",
+    "url": "https://apify.com/apifmcpfactory/iban-validator",
+    "description": "Bulk-check IBAN checksums and country structures for customer or supplier payment review.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "iban",
+      "banking",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/iban-validator"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "Aethel",
     "url": "https://aethel.pro/mcp",
     "description": "What 42 companies' own pages say about their AI and video interviews, each fact with its source page and the day it was read. Read-only; no sign-in.",
@@ -14757,6 +15057,31 @@
     "official": true,
     "repository": "https://github.com/happywpco/pdftomarkdown-mcp",
     "pricing": "freemium"
+  },
+  {
+    "name": "Email & Domain Auth Checker",
+    "url": "https://apify.com/apifmcpfactory/email-domain-checker",
+    "description": "Check MX, SPF, DKIM and DMARC records and email-domain signals without probing mailboxes.",
+    "category": "communication-and-productivity",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "email",
+      "dns",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/email-domain-checker"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
   },
   {
     "name": "PeekPanda",
@@ -17045,6 +17370,31 @@
     ]
   },
   {
+    "name": "Google Maps Place ID Review",
+    "url": "https://apify.com/apifmcpfactory/google-maps-place-review",
+    "description": "Review supplied location rows before linking them to Google Maps.",
+    "category": "browsers-search-and-web-automation",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "google-maps",
+      "places",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/google-maps-place-review"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "Temp Mail Agency MCP",
     "url": "https://temp-mail.agency/mcp-server.html",
     "description": "Free MCP server and REST API for temporary email: create disposable inboxes, read messages, and extract verification codes.",
@@ -19032,6 +19382,31 @@
     "endpoints": {
       "streamableHttp": "https://smartdrugs.com.br/mcp"
     }
+  },
+  {
+    "name": "PDF Toolkit",
+    "url": "https://apify.com/apifmcpfactory/pdf-toolkit",
+    "description": "Merge, split, compress, convert, rotate and watermark PDFs, including batch jobs.",
+    "category": "filesystems-and-documents",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "pdf",
+      "document-conversion",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/pdf-toolkit"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
   },
   {
     "name": "vibe-testing",
@@ -23501,6 +23876,31 @@
     "url": "https://remixviral.ai"
   },
   {
+    "name": "Meta Ad Library Change Review",
+    "url": "https://apify.com/apifmcpfactory/meta-ad-change-review",
+    "description": "Compare two dated Meta Ad Library samples and review changes with source evidence.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "advertising",
+      "meta-ad-library",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/meta-ad-change-review"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "auth": [
       "oauth"
     ],
@@ -24356,6 +24756,31 @@
     }
   },
   {
+    "name": "EU VAT Validator",
+    "url": "https://apify.com/apifmcpfactory/eu-vat-validator",
+    "description": "Bulk-check EU VAT IDs against VIES and return validation details for invoice review.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "vat",
+      "vies",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/eu-vat-validator"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "PentestCompare MCP",
     "url": "https://pentestcompare.com/developers/",
     "repository": "https://github.com/Excession-Labs/mcp-servers",
@@ -24508,6 +24933,31 @@
       "streamable-http"
     ],
     "auth": [
+      "api-key"
+    ]
+  },
+  {
+    "name": "YouTube Video Review Queue",
+    "url": "https://apify.com/apifmcpfactory/youtube-video-review",
+    "description": "Create a dated watch, cite or skip queue from eligible YouTube results, with source links.",
+    "category": "browsers-search-and-web-automation",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "youtube",
+      "video-review",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/youtube-video-review"
+    },
+    "auth": [
+      "oauth",
       "api-key"
     ]
   },
@@ -25133,6 +25583,31 @@
     "endpoints": {
       "streamableHttp": "https://mcp.appy.to"
     }
+  },
+  {
+    "name": "Domain Health Audit",
+    "url": "https://apify.com/apifmcpfactory/domain-health-audit",
+    "description": "Review DNS, WHOIS, TLS, HTTP and email-authentication problems, with exportable reports.",
+    "category": "cloud-and-infrastructure",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "dns",
+      "tls",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/domain-health-audit"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
   },
   {
     "name": "Fourth Feed",
@@ -25999,6 +26474,31 @@
     "auth": [
       "api-key",
       "oauth"
+    ]
+  },
+  {
+    "name": "Storefront Catalog Review",
+    "url": "https://apify.com/apifmcpfactory/storefront-catalog-review",
+    "description": "Review public Shopify and WooCommerce prices and availability with source and currency.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "shopify",
+      "woocommerce",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/storefront-catalog-review"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
     ]
   },
   {
