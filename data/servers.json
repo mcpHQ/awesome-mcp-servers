@@ -3470,6 +3470,30 @@
     "repository": "https://github.com/sweesama/favicondl.com"
   },
   {
+    "name": "Prow",
+    "url": "https://prowdex.com/docs/api/quick-start",
+    "description": "Hosted MCP server for Prow, a non-custodial perp DEX aggregator for Hyperliquid, Aster and Lighter: read markets, accounts and bots, and build bot drafts; API keys cannot withdraw or transfer funds.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "Prow",
+    "tags": [
+      "finance",
+      "trading",
+      "crypto",
+      "remote"
+    ],
+    "official": true,
+    "endpoints": {
+      "streamableHttp": "https://app.prowdex.com/api/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
     "name": "Fincept MCP",
     "url": "https://github.com/Fincept-Corporation/fincept-mcp-docs",
     "description": "Hosted MCP server for Fincept Terminal: quotes, candles, option chains, fundamentals, economic data, SEC filings, news, backtests, paper trading and 15 quant engines, with OAuth sign-in.",
