@@ -12374,6 +12374,35 @@
     ]
   },
   {
+    "name": "Invited",
+    "url": "https://invited.you/mcp-and-cli",
+    "description": "Hosted MCP server for Invited, an AI profile you connect to any assistant or agent so it can read the fragments of information you chose to share and give answers personalised to you.",
+    "category": "ai-agents-and-memory",
+    "language": "TypeScript",
+    "provider": "Invited Labs Ltd",
+    "tags": [
+      "ai-profile",
+      "personalization",
+      "personal-context",
+      "memory",
+      "oauth"
+    ],
+    "official": true,
+    "repository": "https://github.com/invited-labs/invited-mcp",
+    "license": "proprietary",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://invited.you/mcp"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "verified": "2026-12-06"
+  },
+  {
     "name": "agentsvc.io",
     "url": "https://agentsvc.io",
     "description": "Pay-per-call API marketplace for AI agents with 133 services, including web to Markdown, screenshots, OCR, sanctions and EU VAT checks, email verification and speech to text; paid in USDC over x402, no account or API key.",
