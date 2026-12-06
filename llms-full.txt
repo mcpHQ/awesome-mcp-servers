@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1225 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1226 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -2973,6 +2973,20 @@ Hyperresearch is an AI deep research API. One question in, an adversarially revi
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://mcp.hyperresearch.ai/mcp
+
+### Impact Relay
+
+Hosted MCP servers on one Impact Relay API key: Search (web search, X search, and a multi-agent research tool that returns a cited report) and Creative Studio (image and video generation), each served over Streamable HTTP.
+
+- URL: https://impact-relay.com/docs/mcp
+- Language: Other
+- Provider: Impact Relay
+- Official: yes
+- Tags: web-search, research, image-generation, video-generation, remote
+- Category: Browsers, Search, and Web Automation
+- Pricing: paid
+- Transport: streamable-http
+- Auth: api-key
 
 ### Karma.Domains Expired Domains
 
