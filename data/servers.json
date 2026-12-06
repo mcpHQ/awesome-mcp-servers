@@ -13703,6 +13703,29 @@
     "repository": "https://github.com/crawlbrulee/crawlbrulee-mcp"
   },
   {
+    "name": "Youtube Advanced Suite",
+    "url": "https://github.com/nicklaunches/youtube-advanced-suite",
+    "description": "Read-only MCP over your own YouTube channel analytics (traffic, CTR, retention, audience, comments) captured locally from YouTube Studio into SQLite. Run with npx -y plaudo-yt mcp. Unofficial.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "Community",
+    "tags": [
+      "youtube",
+      "analytics",
+      "sqlite",
+      "local-first"
+    ],
+    "official": false,
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Network Sketcher",
     "url": "https://github.com/cisco-open/network-sketcher",
     "description": "Local-first MCP server for AI-driven network design, L1/L2/L3 topology diagrams, device tables, and AI Context generation.",
