@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1225 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1228 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -10107,6 +10107,36 @@ Connect agents to BigQuery, Cloud SQL, Spanner, and other Google data sources.
 - Tags: bigquery, gcp, data
 - Category: Data, Analytics, and BI
 
+### Google Sheets Keyed Reconciliation
+
+Previews SKU-keyed changes to Google Sheets, checks approved writes against the destination, and exports the review.
+
+- URL: https://apify.com/apifmcpfactory/sheet-keyed-reconciliation
+- Language: JavaScript
+- Provider: HTF Agentic
+- Official: no
+- Tags: google-sheets, reconciliation, remote
+- Category: Data, Analytics, and BI
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://mcp.apify.com?tools=apifmcpfactory/sheet-keyed-reconciliation
+
+### Google Trends History Review
+
+Compares supplied Google Trends CSVs or licensed archives for leading terms, missing periods, and source values.
+
+- URL: https://apify.com/apifmcpfactory/google-trends-history-review
+- Language: JavaScript
+- Provider: HTF Agentic
+- Official: no
+- Tags: google-trends, analytics, remote
+- Category: Data, Analytics, and BI
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://mcp.apify.com?tools=apifmcpfactory/google-trends-history-review
+
 ### Gov Tenders MCP
 
 Public-sector tenders, grants and awards (SAM.gov, Grants.gov, USAspending, UK Find a Tender, EU TED) plus Legistar city council agendas and minutes, each with its official source link.
@@ -11111,6 +11141,21 @@ Hosted SEO server: track rankings, search traffic and AI visibility, monitor pub
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://app.serpier.com/api/mcp
+
+### Sheet Transfer Review
+
+Previews a bounded Google Sheets transfer and verifies the values and types copied into a new tab.
+
+- URL: https://apify.com/apifmcpfactory/sheet-transfer-review
+- Language: JavaScript
+- Provider: HTF Agentic
+- Official: no
+- Tags: google-sheets, data-transfer, remote
+- Category: Data, Analytics, and BI
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://mcp.apify.com?tools=apifmcpfactory/sheet-transfer-review
 
 ### Skald
 
