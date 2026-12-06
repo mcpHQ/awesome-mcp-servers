@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1225-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1245-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -43,16 +43,16 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 
 - [Official and Reference Servers](#official-and-reference) (11)
 - [Databases and Storage](#databases-and-storage) (19)
-- [Developer Tools and Code Intelligence](#developer-tools-and-code-intelligence) (128)
-- [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (117)
+- [Developer Tools and Code Intelligence](#developer-tools-and-code-intelligence) (130)
+- [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (123)
 - [Filesystems and Documents](#filesystems-and-documents) (46)
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (45)
 - [Communication and Productivity](#communication-and-productivity) (167)
 - [AI, Agents, and Memory](#ai-agents-and-memory) (127)
-- [Data, Analytics, and BI](#data-analytics-and-bi) (155)
+- [Data, Analytics, and BI](#data-analytics-and-bi) (166)
 - [Legal and Court Data](#legal-and-court-data) (13)
 - [Security and Identity](#security-and-identity) (58)
-- [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (268)
+- [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (269)
 - [Utilities and Examples](#utilities-and-examples) (67)
 - [Logistics and Shipping](#logistics-and-shipping) (4)
 
@@ -270,6 +270,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `issues` `project-management` `product`
 - **[link-check-lite](https://github.com/tidybytetools/link-check-lite)** `Python` — Checks a list of web links and reports each status code, final URL and redirect chain.  
   `links` `http` `seo`
+- **[llms.txt Suite](https://apify.com/apifmcpfactory/llms-txt-suite)** `Other` — Generate, audit and monitor llms.txt, with an AI-readiness score and a publishable file.  
+  `llms-txt` `monitoring` `remote`
 - **[LogBrew](https://docs.logbrew.co/guides/mcp)** `Official` `Rust` — Read LogBrew error tracking and application monitoring data in your coding agent, including issues, logs, traces, metrics, and releases, and with the write scope resolve, assign, and prioritize issues. Hosted remote server with OAuth. ([source](https://github.com/LogBrewCo/mcp))  
   `error-tracking` `logs` `observability` `remote` `oauth`
 - **[Louis Studios](https://studios.lou15.com/agents?ref=mcp)** `Official` `TypeScript` — Hosted designer for coding agents that plans React pages and installs animated components fitted to a brand.  
@@ -384,6 +386,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `architecture` `code-quality` `ai-coding` `local`
 - **[vibe-testing](https://github.com/AishwaryShrivastav/vibe-testing)** `TypeScript` — Scan web app routes and forms, run Playwright browser checks, and produce HTML QA reports through a local MCP server.  
   `testing` `browser` `playwright` `qa` `mcp`
+- **[Website Technology Detector](https://apify.com/apifmcpfactory/tech-stack-detector)** `Other` — Identify website technologies for lead qualification and competitor research.  
+  `technology-detection` `web-research` `remote`
 - **[WhatsDownNow](https://whatsdownnow.com/developers)** `Official` `TypeScript` — Live outage status, incident history, AI API fallback suggestions, and free alert stacks for 250 services. ([source](https://github.com/jacobpmiller/whatsdownnow-mcp))  
   `status` `outages` `monitoring` `ai-apis` `remote`
 - **[Widejoin](https://widejoin.com/docs/connect/)** `Official` `PHP` — WordPress MCP server with typed tools for page builders, WooCommerce and SEO plugins; every change is recorded and most can be undone.  
@@ -459,6 +463,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `social-media` `remote` `tiktok` `instagram` `youtube`
 - **[CaptureBatch](https://capturebatch.com/docs)** `Official` `TypeScript` — Capture screenshots of many web pages, schedule repeats and keep 12 months of dated history. ([source](https://github.com/capturebatch/website-screenshot-mcp-server))  
   `screenshots` `full-page` `scheduling` `remote`
+- **[Career Site Posting Index](https://apify.com/apifmcpfactory/career-site-posting-index)** `Other` — Find source-linked postings by employer domain and check whether saved jobs were removed.  
+  `job-search` `career-sites` `remote`
 - **[Cassette Game Finder](https://registry.modelcontextprotocol.io/v0.1/servers/gg.cassette%2Ffind/versions/latest)** `Official` `Rust` — Search browser games, read game details, find similar games and list genres on Cassette; read-only, no sign-in.  
   `games` `search` `browser-games`
 - **[CheaterBusting](https://cheaterbusting.com/agents.md)** `Official` `JavaScript` — Checks Tinder, Bumble, Hinge and 9 more dating apps for a public profile matching a photo, name, age and city: plans, apps covered, how it works, and the start link. Read-only, no sign-in. ([source](https://github.com/MindCraftersGroup/cheaterbusting-plugin))  
@@ -499,6 +505,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `search` `directory` `ai-tools` `remote`
 - **[Exa MCP Server](https://github.com/exa-labs/exa-mcp-server)** `Official` `TypeScript` — Neural and keyword web search optimized for AI research workflows.  
   `search` `research` `web`
+- **[Facebook Page Identity Review](https://apify.com/apifmcpfactory/facebook-page-identity-review)** `Other` — Find source-backed Facebook Page links and compare dated Page records for identity changes.  
+  `facebook` `source-evidence` `remote`
 - **[Fairquery Website Tech, SEO & AI-Readiness](https://github.com/fairquery/website-tech-seo-ai-readiness)** `Official` `TypeScript` — Seven free tools for a site's tech stack, SEO score, AI-crawler robots.txt rules, llms.txt, sitemap and security headers, plus an optional paid bulk audit.  
   `seo` `llms-txt` `robots-txt` `tech-stack`
 - **[FindAIforWork](https://findaiforwork.com/llms.txt)** `Official` `TypeScript` — Read-only MCP server for a human-reviewed AI tools directory organized by work scenario: search tools, list categories, read listing details and compare tools; no account or API key.  
@@ -537,6 +545,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `product-discovery` `recommendations` `read-only` `remote`
 - **[LinkBunny Placement Checker](https://getlinkbunny.com/tools/backlink-placement-checker)** `Official` `TypeScript` — Free hosted MCP that fetches one public page and checks it for one expected backlink: anchor text, rel values including nofollow, and the declared canonical. No account or API key.  
   `seo` `backlinks` `link-checker` `nofollow` `remote`
+- **[LinkedIn Post Topic Review](https://apify.com/apifmcpfactory/linkedin-post-topic-review)** `Other` — Review LinkedIn post leads with matching topics, original rank and direct source links.  
+  `linkedin` `topic-research` `remote`
 - **[looot](https://github.com/loootai/looot-mcp)** `Official` `TypeScript` — Hosted remote MCP server to search, price and run 2,500+ data API endpoints from 90+ providers with one key and a prepaid balance.  
   `data` `enrichment` `search` `api-gateway`
 - **[Lordevo Shop](https://shop.lordevo.com)** `Official` `Other` — Hosted pay-per-call MCP server with 64 tools for website, DNS, SEO and data checks, paid in USDC on Base via x402; no account or API key. ([source](https://github.com/forbot26/lordevo-shop-mcp))  
@@ -561,6 +571,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `web-data` `web-scraping` `structured-data` `search` `remote`
 - **[Playwright MCP](https://github.com/microsoft/playwright-mcp)** `Official` `TypeScript` — Official Microsoft Playwright server for browser automation via accessibility snapshots.  
   `browser` `playwright` `automation`
+- **[Professional People Evidence Search](https://apify.com/apifmcpfactory/professional-people-evidence-search)** `Other` — Find a bounded list of people with public employer evidence and a source link for each match.  
+  `company-research` `source-evidence` `remote`
 - **[Proxies.sx](https://agents.proxies.sx/mcp/)** `Official` `TypeScript` — Mobile and residential proxies for agents, metered per GB: check live stock by country, build rotating or sticky HTTP and SOCKS5 proxy URLs, rotate IPs, read usage and gateway errors, and rent a dedicated 4G/5G modem by day, week or month. ([source](https://github.com/bolivian-peru/proxies-sx-mcp-server))  
   `proxy` `residential-proxy` `mobile-proxy` `web-scraping` `remote`
 - **[Puppeteer MCP Server](https://github.com/merajmehrabi/puppeteer-mcp-server)** `TypeScript` — Headless Chrome automation using Puppeteer for scraping and testing.  
@@ -569,6 +581,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `browser-automation` `agent-completion` `playwright` `cdp` `verification`
 - **[RecordHTML](https://recordhtml.com/mcp)** `Official` `TypeScript` — Record public web pages or HTML5 creatives (banners, ads, animations) to MP4, WebM or GIF in a real browser and get a signed video link; remote Streamable HTTP with OAuth 2.1 or an API key.  
   `video` `screen-recording` `html5-ads` `remote` `oauth`
+- **[Reddit Thread Evidence Review](https://apify.com/apifmcpfactory/reddit-thread-evidence-review)** `Other` — Find Reddit threads cited by Wikipedia or compare metrics in authorised dated datasets.  
+  `reddit` `source-evidence` `remote`
 - **[Rolês em SP](https://rolesemsp.com.br/connect.md)** `Official` `JavaScript` — Curated São Paulo cultural outing discovery through a hosted MCP endpoint requiring OAuth.  
   `travel` `events` `sao-paulo` `remote` `streamable-http`
 - **[Ruin Everything](https://github.com/yuki4266/ruin-everything)** `Python` — Inspects application verification prompts in local Chrome and retrieves saved Ashby submission receipts by job URL.  
@@ -627,6 +641,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `web-scraping` `markdown` `structured-data` `x402` `remote`
 - **[Weir](https://github.com/tarun-khatri/weir-mcp)** `Official` `TypeScript` — Search and read public X (Twitter) and Reddit data: posts, replies, threads, profiles, followers, subreddits and comments, plus monitors for new matches.  
   `twitter` `reddit` `social-media` `remote` `oauth`
+- **[X Post Evidence Review](https://apify.com/apifmcpfactory/x-post-evidence-review)** `Other` — Find cited links to X posts and check whether selected posts are available as embeds.  
+  `social-media` `source-evidence` `remote`
 - **[XActions](https://github.com/nirholas/xactions)** `JavaScript` — X/Twitter toolkit with an MCP server, CLI and browser scripts to scrape profiles, followers and tweets, monitor analytics and automate engagement without API fees.  
   `twitter` `scraping` `social-data` `automation`
 - **[Xquik MCP Server](https://github.com/Xquik-dev/x-twitter-scraper)** `Official` `TypeScript` — Search, monitor, and extract X/Twitter data from Xquik through MCP.  
@@ -1522,6 +1538,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `nba` `basketball` `sports` `shot-charts` `remote`
 - **[Eigenheim Berlin Market Data](https://github.com/magicSEO/eigenheim-mcp)** `Official` `TypeScript` — Hosted, no-key, read-only MCP for Berlin real estate data: prices per m², rental yield, official land values, forecasts and listings.  
   `real-estate` `berlin` `market-data` `remote`
+- **[Employer Job Search and Pay Review](https://apify.com/apifmcpfactory/employer-job-search-pay-review)** `Other` — Search employer boards from Ashby, Greenhouse and Lever and compare published pay bands.  
+  `job-search` `compensation` `remote`
 - **[EndzoneAPI](https://endzoneapi.com)** `Official` `JavaScript` — NFL and college football since 1999: play-by-play with EPA, stats, injuries, depth charts, snap counts and sportsbook odds history. ([source](https://github.com/noahowsh/endzoneapi-mcp))  
   `nfl` `football` `sports` `epa` `remote`
 - **[EventSend](https://eventsend.io/docs/mcp)** `Official` `Other` — Ask your AI about your product's events, delivery health and usage: search events, follow a customer's timeline, and see why a Slack, Discord or webhook notification failed. Read-only, over OAuth.  
@@ -1534,6 +1552,10 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `browser-extensions` `analytics` `chrome` `firefox` `remote`
 - **[EzStat](https://ezstat.dev/mcp)** `Official` `TypeScript` — Record counters and values, read stats and series, ask plain-English questions about your metrics and manage alerts through seven tools; hosted or run with npx. ([source](https://github.com/clira-dev/ezstat-mcp-server))  
   `metrics` `monitoring` `alerts` `stathat` `remote`
+- **[Facebook Comment Thread Audit](https://apify.com/apifmcpfactory/facebook-comment-thread-audit)** `Other` — Audit saved Facebook comment threads and spot replies with missing parent records.  
+  `facebook` `comment-threads` `remote`
+- **[Facebook Page Post Change Review](https://apify.com/apifmcpfactory/facebook-post-change-review)** `Other` — Review changes in reported likes, comments and shares across two Facebook Page samples.  
+  `facebook` `change-detection` `remote`
 - **[FastballAPI](https://fastballapi.com)** `Official` `JavaScript` — MLB since 2015 plus college baseball: pitch-by-pitch data, plate appearances, box scores, ratings and sportsbook odds history. ([source](https://github.com/noahowsh/fastballapi-mcp))  
   `mlb` `baseball` `sports` `pitch-data` `remote`
 - **[Fetchproof](https://docs.fetchproof.com/mcp)** `JavaScript` — Read-only public data from TikTok, Instagram, Facebook (including the Meta Ad Library) and YouTube with video transcripts, one tool per published API operation. ([source](https://github.com/slurpsyrup/fetchproof-mcp))  
@@ -1590,10 +1612,16 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `healthcare` `hospitals` `medicare` `cms`
 - **[HospitalAid](https://hospitalaid.org/for-ai/)** `Official` `JavaScript` — Free, read-only lookup of US hospital charity care policies and health center sliding fees, with a source link for each number. Five tools find facilities, estimate eligibility, show the policy and the steps to apply.  
   `healthcare` `hospital-bills` `charity-care` `public-data` `remote`
+- **[Instagram Content Test Planner](https://apify.com/apifmcpfactory/htf-instagram-discovery)** `Other` — Compare two public Instagram feeds, plan format tests and review three post pairs after publishing.  
+  `instagram` `content-testing` `remote`
 - **[Invokely](https://invokely.ai/docs)** `Official` `Other` — Query source-cited official statistics by indicator, place and period; retrieve values and time series, compare places, and rank regions. No-account MCP trial allows 25 calls per IP per day.  
   `official-statistics` `public-data` `time-series` `source-citations` `remote`
 - **[IQFluence MCP](https://iqfluence.io/docs/mcp)** `Official` `Python` — Hosted MCP server for influencer analytics: search 455M+ Instagram, TikTok and YouTube creators, open audience reports with fake-follower checks, check audience overlap and build media plans. ([source](https://github.com/iqfluence/iqfluence-mcp))  
   `influencer-marketing` `instagram` `tiktok` `youtube` `remote`
+- **[Job Search and Eligibility Review](https://apify.com/apifmcpfactory/job-search-eligibility-review)** `Other` — Shortlist open USAJOBS and Jobicy postings with reported pay and eligibility details.  
+  `job-search` `eligibility` `remote`
+- **[Jobs API - All Sources](https://apify.com/apifmcpfactory/jobs-api-all-sources)** `Other` — Collect roles from supported careers platforms, with a common schema, change detection and reports.  
+  `job-search` `change-detection` `remote`
 - **[Kineticist](https://github.com/colinize/kineticist-mcp)** `Official` `TypeScript` — Pinball news, games and editions, designers, places to play and the Hype Index from Kineticist, with a free hosted endpoint and a local npm package.  
   `pinball` `games` `news` `remote`
 - **[KissMyPost](https://kissmypost.com/mcp)** `Official` `TypeScript` — Hosted read-only server for Reddit audience research: subreddit search by topic, member growth, audience demographics, best time to post, posting rules and brand mention counts. ([source](https://github.com/krutytskyi/kissmypost-mcp))  
@@ -1604,6 +1632,10 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `telegram` `ad-attribution` `analytics` `marketing` `remote`
 - **[LinkDR](https://linkdr.com/docs/mcp)** `Official` `TypeScript` — Domain rating and backlink research, SERP and keyword analysis, AI search visibility checks, publisher site approvals, and managed backlink ordering. ([source](https://github.com/Illyism/linkdr-mcp))  
   `seo` `backlinks` `serp` `remote` `oauth`
+- **[LinkedIn Profile Evidence Review](https://apify.com/apifmcpfactory/linkedin-profile-evidence-review)** `Other` — Review supplied professional records with source references, dates and date warnings.  
+  `linkedin` `source-evidence` `remote`
+- **[LinkedIn Profile Post Timeline Review](https://apify.com/apifmcpfactory/linkedin-post-timeline-review)** `Other` — Compare authorised LinkedIn post snapshots for new posts, text changes and available counts.  
+  `linkedin` `change-detection` `remote`
 - **[LLM Pulse MCP Server](https://github.com/LLM-Pulse/llmpulse-mcp)** `Official` `JavaScript` — Analyze AI search visibility, citations, sentiment, share of voice, and AI traffic.  
   `ai-visibility` `analytics` `marketing`
 - **[Local SEO Data](https://localseodata.com/docs/mcp-server)** `Official` `TypeScript` — Local SEO data for agents: local pack and Maps rankings, Business Profile and reviews, citation audits, geogrid scans and AI visibility. ([source](https://github.com/localseodata/mcp-server))  
@@ -1722,6 +1754,12 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `soccer` `football` `sports` `xg` `remote`
 - **[Tectova Runway Records](https://tectova.com/tools/mcp)** `Official` `TypeScript` — Read-only remote MCP server for fashion runway records: models' careers, show casts, house histories and models by country.  
   `fashion` `runway` `fashion-week` `models`
+- **[TikTok Comment Question Review](https://apify.com/apifmcpfactory/tiktok-comment-question-review)** `Other` — Rank questions found in permitted saved TikTok comments for content planning.  
+  `tiktok` `content-planning` `remote`
+- **[TikTok Discovery Change Review](https://apify.com/apifmcpfactory/tiktok-discovery-review)** `Other` — Compare two dated TikTok samples, with engagement changes and original source links.  
+  `tiktok` `change-detection` `remote`
+- **[Trending Now Region Review](https://apify.com/apifmcpfactory/trending-now-region-review)** `Other` — Review current Google Trends topics by country and compare matching titles across regions.  
+  `google-trends` `regional-analysis` `remote`
 - **[Trends MCP](https://github.com/trendsmcp-ai/Trends-MCP)** `Official` `Python` — Gives AI assistants trend data (search interest over time, growth percentages and live top-trends boards) from Google Search, YouTube, TikTok, Reddit, Amazon, Wikipedia, news, npm, Steam and app stores through one remote MCP server.  
   `trends` `search-interest` `market-research` `remote`
 - **[TubeText Meta Ad Library & Video Ad Analyzer](https://github.com/LMSlay/tubetext-mcp/tree/main/registry/ad-intelligence)** `Official` `Other` — Facebook/Instagram ads from Meta Ad Library plus AI teardowns of Meta and YouTube video ads. Hosted on Apify (OAuth), pay per result. ([source](https://github.com/LMSlay/tubetext-mcp))  
@@ -2427,6 +2465,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `crypto` `trading` `defi` `onchain` `ai-agents`
 - **[WattyEnergie](https://github.com/BRDEV1990/wattyenergie-mcp)** `Official` `TypeScript` — Compare Dutch household energy contracts, calculate all-in costs, and retrieve published energy data. Includes disclosed supplier referrals; users sign contracts themselves.  
   `energy` `netherlands` `comparison`
+- **[Website Business Contact Review](https://apify.com/apifmcpfactory/website-business-contact-review)** `Other` — Find published organisation inboxes, telephone links and contact forms with their source pages.  
+  `business-contacts` `source-evidence` `remote`
 - **[Whimbrel: Medtech Research](https://whimbrelresearch.com/)** `Official` `JavaScript` — Find US medical device clients and Contacts at each company, in ChatGPT, Claude or the web app. ([source](https://github.com/WhimbrelResearch/whimbrel-mcp))  
   `medtech` `fda` `company-research` `oauth` `remote`
 - **[Windsock](https://windsock.ai/mcp)** `Official` `Rust` — Hosted MCP server for general aviation aircraft data: market values, comparables, FAA registry and records, airworthiness directives, STCs, flight activity and cost of ownership, from a US tail number. ([source](https://github.com/team-windsock/windsock-mcp))  
