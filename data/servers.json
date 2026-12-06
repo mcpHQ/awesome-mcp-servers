@@ -28747,5 +28747,37 @@
     "auth": [
       "none"
     ]
+  },
+  {
+    "name": "Fundedlytics",
+    "url": "https://fundedlytics.com/developers/mcp",
+    "description": "Read-only prop firm data: payouts counted from public blockchain transfers, firm rules side by side, a dated rule-change log and rule checks for a set of trades, each result with its source link.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "Fundedlytics",
+    "tags": [
+      "finance",
+      "trading",
+      "prop-firms",
+      "payouts",
+      "blockchain"
+    ],
+    "official": true,
+    "license": "MIT",
+    "pricing": "freemium",
+    "endpoints": {
+      "streamableHttp": "https://fundedlytics.com/mcp"
+    },
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "fundedlytics-mcp"
+    },
+    "auth": [
+      "api-key"
+    ]
   }
 ]
