@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1225 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1226 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -9797,6 +9797,22 @@ NFL and college football since 1999: play-by-play with EPA, stats, injuries, dep
 - Transport: streamable-http
 - Auth: oauth, api-key
 - Streamable HTTP endpoint: https://mcp.endzoneapi.com/mcp
+
+### EU C&I BESS Grid MCP
+
+Read-only MCP server for European C&I battery storage (30 kW-5 MWh) grid compliance (VDE-AR-N 4105/4110, DE/AT/CH/DK), EU CN 2026/ADR codes, and inverter-battery compatibility.
+
+- URL: https://github.com/Linker-Technology-GmbH/eu-bess-grid-mcp
+- Language: JavaScript
+- Provider: Linker Technology GmbH
+- Official: yes
+- Tags: energy-storage, grid-compliance, europe, read-only, remote
+- Category: Data, Analytics, and BI
+- License: MIT
+- Pricing: free
+- Transport: stdio, streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://eu-bess-grid-mcp.srchesterjohn.workers.dev/mcp
 
 ### EventSend
 
