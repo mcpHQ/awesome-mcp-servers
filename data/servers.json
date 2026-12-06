@@ -14537,6 +14537,33 @@
     ]
   },
   {
+    "name": "Firmkit",
+    "url": "https://firmkit.cc/docs",
+    "description": "Hosted MCP server where your AI starts and runs a company with you: website and app hosting, own domain, company email, Stripe payments, analytics and Git repos.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "Firmkit",
+    "tags": [
+      "business",
+      "hosting",
+      "email",
+      "payments",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/janwilmake/openpolsia",
+    "license": "AGPL-3.0",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://firmkit.cc/mcp?ref=mcphq"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "OutreachGenie",
     "url": "https://github.com/Outreachgenie/outreachgenie-linkedin-mcp",
     "description": "Manage saved prospects, lists, outreach flows and campaign drafts in an OutreachGenie workspace over hosted MCP; requires an account and OAuth or a bearer API key, with broader permissions for API keys.",
