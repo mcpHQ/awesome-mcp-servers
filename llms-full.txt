@@ -3730,17 +3730,6 @@ Hosted MCP server and API that fetch a public URL as markdown, HTML, text or a s
 
 ### Weir
 
-
-
-
-
-
-
-
-
-
-
-
 Search and read public X (Twitter) and Reddit data: posts, replies, threads, profiles, followers, subreddits and comments, plus monitors for new matches.
 
 - URL: https://github.com/tarun-khatri/weir-mcp
