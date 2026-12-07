@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1225 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1226 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -2269,6 +2269,19 @@ Search and read dated AI news briefings on model releases, dev tools, funding ro
 - Repository: https://github.com/Drix10/ai-resources
 - Auth: none
 
+### AI观潮 News MCP
+
+Curated AI news, daily briefs, trending stories and an LLM leaderboard; summaries in Chinese with source links. Needs a personal token (free daily quota).
+
+- URL: https://aiguanchao.com/en/agent
+- Language: Go
+- Provider: AI观潮
+- Official: yes
+- Tags: news, ai-news, chinese, remote
+- Category: Browsers, Search, and Web Automation
+- Transport: streamable-http
+- Streamable HTTP endpoint: https://aiguanchao.com/mcp
+
 ### AIHOT
 
 Searches Chinese-language AI industry news and retrieves daily, weekly, and monthly briefings.
@@ -2303,19 +2316,6 @@ Pay-per-call tools for agents: web and company intel, crypto, media. Free API ke
 - Auth: none, api-key
 - Install: npx aipaygen-mcp
 - Streamable HTTP endpoint: https://mcp.aipaygen.com/mcp
-
-### AI观潮 News MCP
-
-Curated AI news, daily briefs, trending stories and an LLM leaderboard; summaries in Chinese with source links. Needs a personal token (free daily quota).
-
-- URL: https://aiguanchao.com/en/agent
-- Language: Go
-- Provider: AI观潮
-- Official: yes
-- Tags: news, ai-news, chinese, remote
-- Category: Browsers, Search, and Web Automation
-- Transport: streamable-http
-- Streamable HTTP endpoint: https://aiguanchao.com/mcp
 
 ### Allscreenshots
 
@@ -13646,6 +13646,22 @@ Hosted sales pipeline, contacts and meeting workflows via approved Elori actions
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://elori.app/mcp
+
+### Elsinore TikTok Shop Alerts
+
+Tracks US TikTok Shop price drops, promotions and new products as daily diffs over a zero-auth Streamable HTTP endpoint with 5 tools, 3 prompts and 2 resources.
+
+- URL: https://github.com/yeongjunyoo/elsinore-tiktok-shop-alerts
+- Language: JavaScript
+- Provider: Elsinore
+- Official: yes
+- Tags: tiktok-shop, ecommerce, price-tracking, remote
+- Category: Finance, Commerce, and Business Apps
+- License: MIT
+- Pricing: free
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://api.elsinore.app/mcp
 
 ### Equibles
 

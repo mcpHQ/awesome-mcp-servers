@@ -13329,6 +13329,33 @@
     ]
   },
   {
+    "name": "Elsinore TikTok Shop Alerts",
+    "url": "https://github.com/yeongjunyoo/elsinore-tiktok-shop-alerts",
+    "description": "Tracks US TikTok Shop price drops, promotions and new products as daily diffs over a zero-auth Streamable HTTP endpoint with 5 tools, 3 prompts and 2 resources.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "Elsinore",
+    "tags": [
+      "tiktok-shop",
+      "ecommerce",
+      "price-tracking",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/yeongjunyoo/elsinore-tiktok-shop-alerts",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.elsinore.app/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "xbox-codemode",
     "url": "https://github.com/0xBreadguy/xbox-codemode",
     "description": "Local-first Code Mode MCP server that exposes Xbox GDK, the xbox CLI, Xbox docs, and 763 PlayFab APIs to agents through two tools (search and execute).",
