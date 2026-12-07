@@ -13714,19 +13714,6 @@
     "endpoints": {"streamableHttp": "https://mcp.webfetch.run/mcp"},
     "transport": ["streamable-http"],
     "auth": ["oauth", "api-key"]
-
-
-
-
-
-
-
-
-
-
-
-
-
   },
   {
     "name": "Network Sketcher",
