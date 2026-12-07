@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1225 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1226 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -11751,6 +11751,22 @@ Checks a paid x402 seller or remote MCP server before an agent pays it: latest u
 - Pricing: freemium
 - Transport: streamable-http
 - Streamable HTTP endpoint: https://botsrated.com/mcp
+
+### BotVow
+
+Create and verify Ed25519 co-signed, hash-chained receipts between agents over a local stdio MCP server.
+
+- URL: https://github.com/Santiago1971/botvow
+- Language: Python
+- Provider: Community
+- Official: no
+- Tags: receipts, signatures, ed25519, agents, stdio
+- Category: Security and Identity
+- License: MIT
+- Pricing: free
+- Transport: stdio
+- Auth: none
+- Install: uvx botvow
 
 ### Bridge Watch
 
