@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1225-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1226-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -51,7 +51,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [AI, Agents, and Memory](#ai-agents-and-memory) (127)
 - [Data, Analytics, and BI](#data-analytics-and-bi) (155)
 - [Legal and Court Data](#legal-and-court-data) (13)
-- [Security and Identity](#security-and-identity) (58)
+- [Security and Identity](#security-and-identity) (59)
 - [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (268)
 - [Utilities and Examples](#utilities-and-examples) (67)
 - [Logistics and Shipping](#logistics-and-shipping) (4)
@@ -1874,6 +1874,8 @@ Secrets, vulnerability scanning, authentication, and security operations.
   `security` `static-analysis` `smart-contracts` `foundry` `solana`
 - **[Scalekit MCP Server](https://github.com/scalekit-inc/scalekit-mcp-server)** `Official` `TypeScript` — Manage Scalekit organizations, users, SSO connections, and MCP OAuth from an official hosted server.  
   `auth` `identity` `oauth` `mcp`
+- **[Scanify](https://scanify.to/developers/agents)** `Official` `JavaScript` — Checks a link before an AI agent opens it, and a sign-in or payment page before it types a password or pays, answering allow, review or block with the reasons. ([source](https://github.com/techkar1m/scanify-mcp))  
+  `phishing` `url-scanner` `link-safety` `agent-safety` `remote`
 - **[ScanMalware](https://mcp.scanmalware.com/)** `Official` `Python` — Submits URLs for analysis in isolated environments and searches the public scan archive by domain, IP, ASN, JARM or favicon hash, with AI classification of suspicious pages by scam type. ([source](https://github.com/scanmalware/mcp-server))  
   `phishing` `url-scanning` `threat-intelligence` `osint` `remote`
 - **[Snyk MCP Server](https://github.com/snyk/studio-mcp)** `Official` `TypeScript` — Scan dependencies and code for vulnerabilities with Snyk.  

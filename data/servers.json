@@ -14994,6 +14994,36 @@
     ]
   },
   {
+    "name": "Scanify",
+    "url": "https://scanify.to/developers/agents",
+    "description": "Checks a link before an AI agent opens it, and a sign-in or payment page before it types a password or pays, answering allow, review or block with the reasons.",
+    "category": "security-and-identity",
+    "language": "JavaScript",
+    "provider": "Scanify",
+    "tags": [
+      "phishing",
+      "url-scanner",
+      "link-safety",
+      "agent-safety",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/techkar1m/scanify-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "endpoints": {
+      "streamableHttp": "https://mcp.scanify.to/mcp"
+    },
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "auth": [
+      "none",
+      "api-key"
+    ]
+  },
+  {
     "name": "Hermoso",
     "url": "https://github.com/hermoso-ai/hermoso",
     "description": "AI marketing agent: research competitor ads, make image and video ads, publish and schedule posts to your own social channels, and run and report on ad campaigns.",

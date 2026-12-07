@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1225 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1226 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -12251,6 +12251,23 @@ Manage Scalekit organizations, users, SSO connections, and MCP OAuth from an off
 - Tags: auth, identity, oauth, mcp
 - Category: Security and Identity
 - Auth: oauth
+
+### Scanify
+
+Checks a link before an AI agent opens it, and a sign-in or payment page before it types a password or pays, answering allow, review or block with the reasons.
+
+- URL: https://scanify.to/developers/agents
+- Language: JavaScript
+- Provider: Scanify
+- Official: yes
+- Tags: phishing, url-scanner, link-safety, agent-safety, remote
+- Category: Security and Identity
+- Repository: https://github.com/techkar1m/scanify-mcp
+- License: MIT
+- Pricing: freemium
+- Transport: stdio, streamable-http
+- Auth: none, api-key
+- Streamable HTTP endpoint: https://mcp.scanify.to/mcp
 
 ### ScanMalware
 
