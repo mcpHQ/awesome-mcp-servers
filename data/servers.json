@@ -13703,6 +13703,32 @@
     "repository": "https://github.com/crawlbrulee/crawlbrulee-mcp"
   },
   {
+    "name": "webfetch",
+    "url": "https://registry.modelcontextprotocol.io/v0.1/servers/run.webfetch%2Fwebfetch/versions/latest",
+    "description": "Hosted MCP server and API that fetch a public URL as markdown, HTML, text or a screenshot, rendering JavaScript in a real browser. A failed or blocked fetch is not charged.",
+    "category": "browsers-search-and-web-automation",
+    "language": "Other",
+    "provider": "webfetch",
+    "tags": ["web-scraping", "markdown", "browser-rendering", "remote", "fetch"],
+    "official": true,
+    "endpoints": {"streamableHttp": "https://mcp.webfetch.run/mcp"},
+    "transport": ["streamable-http"],
+    "auth": ["oauth", "api-key"]
+
+
+
+
+
+
+
+
+
+
+
+
+
+  },
+  {
     "name": "Network Sketcher",
     "url": "https://github.com/cisco-open/network-sketcher",
     "description": "Local-first MCP server for AI-driven network design, L1/L2/L3 topology diagrams, device tables, and AI Context generation.",
