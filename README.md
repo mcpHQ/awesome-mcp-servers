@@ -1442,6 +1442,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `perfume` `fragrance` `reference-data` `remote`
 - **[Academic Paper Search & DOI Lookup MCP](https://apify.com/publicrecords/crossref-papers-doi-lookup)** `JavaScript` — Search Crossref scholarly works or look up DOIs for title, authors, journal, citation counts and retraction flags. ([source](https://github.com/GeminiGeorge22/publicrecords-mcp))  
   `crossref` `doi` `research` `remote`
+- **[Apex Platform Genome Radar](https://github.com/pjrpjr/apex-platform-genome-radar)** `Python` — Pure external reverse-engineering intelligence across Top 116 Agent-Native platforms & YC25/26 standouts: S/A/B launches, X launch video hooks, interactive playgrounds, and monotonic diff_feed.  
+  `analytics` `market-intelligence` `x402` `yc26` `zero-dependencies`
 - **[AcesAPI](https://acesapi.com)** `Official` `JavaScript` — ATP and WTA tennis since 2007: results with every set, draws, rankings, head to head, surface splits and Elo ratings. ([source](https://github.com/noahowsh/acesapi-mcp))  
   `tennis` `atp` `wta` `sports` `remote`
 - **[Adspy](https://www.adspy.sh)** `Official` `Other` — Hosted MCP server for ad research: brands' public Meta and Google ads, TikTok and Pinterest ads in listed regions, and organic TikTok, YouTube and Instagram posts, from Claude, ChatGPT, Claude Code or Codex. No spend or ROAS.  
