@@ -13703,6 +13703,33 @@
     "repository": "https://github.com/crawlbrulee/crawlbrulee-mcp"
   },
   {
+    "name": "CarsXE",
+    "url": "https://api.carsxe.com",
+    "description": "Vehicle data for AI agents: VIN decoding, international VIN, license plate decoding, specs, market value, history, recalls, lien and theft checks, images, and OBD code diagnosis.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "CarsXE",
+    "tags": [
+      "automotive",
+      "vehicle-data",
+      "vin",
+      "api",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/carsxe/carsxe-mcp-server",
+    "license": "MIT",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.carsxe.com/mcp?source=mcphq"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "Network Sketcher",
     "url": "https://github.com/cisco-open/network-sketcher",
     "description": "Local-first MCP server for AI-driven network design, L1/L2/L3 topology diagrams, device tables, and AI Context generation.",
