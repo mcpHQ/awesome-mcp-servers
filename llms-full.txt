@@ -8570,7 +8570,7 @@ Bridge OpenAI GPT models into MCP-compatible agent workflows.
 
 ### OpenAny
 
-The B2A (business to agent) marketplace. One MCP endpoint for 3,200+ APIs and 168+ AI models. Browse free; pay per call.
+The B2A Gateway: give your agent access to models, data APIs, and tools to get real work done, with 168+ models and 4,200+ APIs on pay-per-use pricing and no subscriptions.
 
 - URL: https://openany.si/mcp/
 - Language: Go
