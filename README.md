@@ -394,6 +394,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `documentation` `search` `typescript`
 
 <a id="browsers-search-and-web-automation"></a>
+- **[godsagent-ace](https://github.com/DDG0808/godsagent-ace-mcp)** `JavaScript` — Free cloud-hosted semantic codebase search, AST symbol outline, cross-file call-graph, and real-time incremental workspace sync MCP server for Claude Code, Cursor, Codex CLI, Windsurf, and Cline.  
+  `code-search` `semantic-search` `call-graph` `ast` `mcp`
 
 ## Browsers, Search, and Web Automation
 
