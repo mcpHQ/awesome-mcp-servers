@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1225 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1226 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -3401,6 +3401,19 @@ Read-only web data for AI agents: YouTube transcripts and comments, TikTok, Inst
 - Transport: stdio
 - Auth: api-key
 - Install: npx scrapingrabbit-mcp
+
+### search-console-mcp
+
+Google Search Console for any MCP client - 30-second login, no Google Cloud project. Read-only.
+
+- URL: https://github.com/sudomichael/search-console-mcp
+- Language: TypeScript
+- Provider: sudomichael
+- Official: yes
+- Tags: claude, cursor, google-search-console, seo
+- Category: Browsers, Search, and Web Automation
+- Transport: stdio
+- Install: npx search-console-mcp-server
 
 ### Selan MCP Extension
 
