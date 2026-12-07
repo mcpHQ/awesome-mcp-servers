@@ -14176,6 +14176,33 @@
     ]
   },
   {
+    "name": "AppTierList",
+    "url": "https://apptierlist.com/agents/",
+    "description": "Ranked iPhone app lists by use case (S to F) from public App Store data: find the best app for a job, alternatives to an app, and comparisons; read-only, no key.",
+    "category": "browsers-search-and-web-automation",
+    "language": "TypeScript",
+    "provider": "AppTierList",
+    "tags": [
+      "ios",
+      "app-store",
+      "recommendations",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/apptierlist/mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "endpoints": {
+      "streamableHttp": "https://apptierlist.com/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "BeReach",
     "url": "https://bereach.ai/linkedin-claude",
     "description": "Find people and companies that match an ideal customer description, read profiles and post engagers, spot buying signals, find work emails and draft first messages.",
