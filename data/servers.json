@@ -16752,6 +16752,30 @@
     }
   },
   {
+    "name": "AllRatesToday Central Bank Rates",
+    "url": "https://github.com/AllRates-Today/central-bank-mcp",
+    "description": "Official exchange rates from 141 central banks and 68 tax and customs authorities, each with the institution's own rate date; dated tables and rate history need a paid plan.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "AllRatesToday",
+    "tags": [
+      "exchange-rates",
+      "central-banks",
+      "currency",
+      "tax"
+    ],
+    "official": true,
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@allratestoday/central-bank-mcp"
+    }
+  },
+  {
     "name": "Flypify",
     "url": "https://flypify.com/docs",
     "description": "Hosted MCP server for e-commerce: find TikTok Shop products that are already selling and their ads, match suppliers, build stores, run split tests and set up Meta ad campaigns. Paid plan required.",
