@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1225-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1226-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -52,7 +52,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Data, Analytics, and BI](#data-analytics-and-bi) (155)
 - [Legal and Court Data](#legal-and-court-data) (13)
 - [Security and Identity](#security-and-identity) (58)
-- [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (268)
+- [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (269)
 - [Utilities and Examples](#utilities-and-examples) (67)
 - [Logistics and Shipping](#logistics-and-shipping) (4)
 
@@ -2005,6 +2005,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `finance` `backtesting` `statistics` `quant` `remote`
 - **[Car Listing Check](https://aicarvideo.com/mcp/)** `Official` `TypeScript` — Checks a vehicle listing you supply and returns a 0-100 completeness score, missing fields and prioritised fixes, plus listing checklists for Germany, the US, the UK or a generic market. ([source](https://github.com/TRW123123/car-listing-check-mcp))  
   `automotive` `car-dealer` `listings` `checklist` `remote`
+- **[CarsXE](https://api.carsxe.com)** `Official` `TypeScript` — Vehicle data for AI agents: VIN decoding, international VIN, license plate decoding, specs, market value, history, recalls, lien and theft checks, images, and OBD code diagnosis. ([source](https://github.com/carsxe/carsxe-mcp-server))  
+  `automotive` `vehicle-data` `vin` `api` `remote`
 - **[CartViral](https://cartviral.com/mcp)** `Official` `TypeScript` — Hosted server that imports products from a store or product link and makes AI product videos for TikTok, Reels and Shorts, product photos, carousels, static ads and listing copy, returning download links. ([source](https://github.com/artemecom/cartviral-mcp))  
   `ecommerce` `video` `marketing` `remote` `oauth`
 - **[CheapCarRent search](https://cheapcarent.com/developers)** `Official` `JavaScript` — Read-only remote MCP server that lists CheapCarRent pickup cities and airports and searches live car rental offers from local rental companies (15,000 pickup points in 46 countries). ([source](https://github.com/aleksandrjefimov4-crypto/cheapcarent-mcp))  
