@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1225-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1228-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -44,15 +44,15 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Official and Reference Servers](#official-and-reference) (11)
 - [Databases and Storage](#databases-and-storage) (19)
 - [Developer Tools and Code Intelligence](#developer-tools-and-code-intelligence) (128)
-- [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (117)
+- [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (118)
 - [Filesystems and Documents](#filesystems-and-documents) (46)
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (45)
 - [Communication and Productivity](#communication-and-productivity) (167)
 - [AI, Agents, and Memory](#ai-agents-and-memory) (127)
-- [Data, Analytics, and BI](#data-analytics-and-bi) (155)
+- [Data, Analytics, and BI](#data-analytics-and-bi) (156)
 - [Legal and Court Data](#legal-and-court-data) (13)
 - [Security and Identity](#security-and-identity) (58)
-- [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (268)
+- [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (269)
 - [Utilities and Examples](#utilities-and-examples) (67)
 - [Logistics and Shipping](#logistics-and-shipping) (4)
 
@@ -509,6 +509,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `google-search` `youtube` `transcripts` `research` `data-api`
 - **[Geekflare MCP Server](https://github.com/geekflare/geekflare-api-mcp)** `Official` `TypeScript` — Web scraping, web and Google SERP search, site crawling, screenshots and website checks through the Geekflare API.  
   `scraping` `search` `crawl` `screenshot` `web`
+- **[GeoFix E-Commerce GEO & EU EAA Auto-Fix](https://little7-qaq.github.io/geofix-llmstxt-toolkit/)** `JavaScript` — Audit AI search crawlers, validate /llms.txt and Schema.org citability, and generate EU EAA accessibility patches for storefronts via Apify MCP. ([source](https://github.com/little7-qaq/geofix-llmstxt-toolkit))  
+  `geo` `llms-txt` `seo` `accessibility`
 - **[GetYouTubeTranscript](https://github.com/tubeagentkit/youtube-mcp)** `Official` `JavaScript` — YouTube transcripts and data over MCP: fetch a video's captions (language choice, optional timestamps), search YouTube, and browse channels, playlists and related videos.  
   `youtube` `transcripts` `video` `search` `remote`
 - **[ghost-qa](https://github.com/avivgerz-hue/ghost-qa)** `TypeScript` — Headless Playwright QA for web apps that checks console errors, network failures, layout, accessibility and Core Web Vitals across desktop, tablet and mobile in light and dark themes, with a QA health score and regression diffing.  
@@ -1466,6 +1468,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `app-store` `google-play` `app-reviews` `product-research` `remote`
 - **[Apparent](https://apparent.fyi/app-analytics-mcp)** `Official` `TypeScript` — Read-only remote MCP server that lets an AI agent ask in plain words how your mobile apps are doing: app changes, timelines, topics and ad campaigns.  
   `mobile-apps` `app-analytics` `read-only` `remote`
+- **[Apple App Store Reviews Pain-Point Analyzer](https://little7-qaq.github.io/app-store-reviews-pain-analyzer/)** `JavaScript` — Scrape iOS App Store reviews across 150+ storefronts with deterministic 7-bucket pain-point tagging and per-version regression detection via Apify MCP. ([source](https://github.com/little7-qaq/app-store-reviews-pain-analyzer))  
+  `app-store` `ios` `reviews` `product-analytics`
 - **[ats-jobs-mcp](https://github.com/benkrasin/ats-jobs-mcp)** `JavaScript` — Zero-dependency stdio server and CLI that lists and filters a company's open jobs from its public Greenhouse, Lever or Ashby job board in one normalized shape, with no API keys.  
   `jobs` `recruiting` `greenhouse` `lever` `ashby`
 - **[AttriKit](https://github.com/KamyarTaher/attrikit-mcp)** `Official` `TypeScript` — Web-to-app attribution for iOS and Android apps that buy ads: create campaign links, import ad spend, read each campaign's scale, cut or hold call, manage Meta, TikTok and RevenueCat connections, and export installs and events.  
@@ -2341,6 +2345,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `shopify` `app-store` `ecommerce` `market-research` `remote`
 - **[Shopify MCP Server](https://github.com/GeLi2001/shopify-mcp)** `TypeScript` — Community-maintained integration for Shopify products, orders, and store operations.  
   `ecommerce` `shopify` `retail`
+- **[Shopify Store Intelligence Scraper](https://little7-qaq.github.io/shopify-store-intelligence-scraper/)** `JavaScript` — Extract Shopify product catalogs, SKU pricing, compare-at discounts, 90-day new launches, installed marketing apps, and public contacts via Apify MCP. ([source](https://github.com/little7-qaq/shopify-store-intelligence-scraper))  
+  `shopify` `ecommerce` `competitor-analysis` `pricing`
 - **[Signal8](https://signal8.ai/mcp)** `Official` `TypeScript` — Read-only SEC filing data and market data for US-listed companies: dilution snapshots, insider and institutional ownership, congressional trades, FEC campaign finance, float, short interest and trading halts. ([source](https://github.com/signal8ai/signal8-mcp))  
   `finance` `stocks` `sec-filings` `dilution` `insider-trading`
 - **[Silicon Floor](https://github.com/Baptoshi/silicon-floor)** `Official` `TypeScript` — Ownership, insider trades, short interest and financial statements as filed for listed AI and semiconductor companies, each figure dated and linked to its SEC or FINRA source.  

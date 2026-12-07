@@ -13703,6 +13703,60 @@
     "repository": "https://github.com/crawlbrulee/crawlbrulee-mcp"
   },
   {
+    "name": "Shopify Store Intelligence Scraper",
+    "url": "https://little7-qaq.github.io/shopify-store-intelligence-scraper/",
+    "description": "Extract Shopify product catalogs, SKU pricing, compare-at discounts, 90-day new launches, installed marketing apps, and public contacts via Apify MCP.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "GeoFix Labs",
+    "tags": [
+      "shopify",
+      "ecommerce",
+      "competitor-analysis",
+      "pricing"
+    ],
+    "official": false,
+    "repository": "https://github.com/little7-qaq/shopify-store-intelligence-scraper",
+    "license": "MIT",
+    "pricing": "free"
+  },
+  {
+    "name": "Apple App Store Reviews Pain-Point Analyzer",
+    "url": "https://little7-qaq.github.io/app-store-reviews-pain-analyzer/",
+    "description": "Scrape iOS App Store reviews across 150+ storefronts with deterministic 7-bucket pain-point tagging and per-version regression detection via Apify MCP.",
+    "category": "data-analytics-and-bi",
+    "language": "JavaScript",
+    "provider": "GeoFix Labs",
+    "tags": [
+      "app-store",
+      "ios",
+      "reviews",
+      "product-analytics"
+    ],
+    "official": false,
+    "repository": "https://github.com/little7-qaq/app-store-reviews-pain-analyzer",
+    "license": "MIT",
+    "pricing": "free"
+  },
+  {
+    "name": "GeoFix E-Commerce GEO & EU EAA Auto-Fix",
+    "url": "https://little7-qaq.github.io/geofix-llmstxt-toolkit/",
+    "description": "Audit AI search crawlers, validate /llms.txt and Schema.org citability, and generate EU EAA accessibility patches for storefronts via Apify MCP.",
+    "category": "browsers-search-and-web-automation",
+    "language": "JavaScript",
+    "provider": "GeoFix Labs",
+    "tags": [
+      "geo",
+      "llms-txt",
+      "seo",
+      "accessibility"
+    ],
+    "official": false,
+    "repository": "https://github.com/little7-qaq/geofix-llmstxt-toolkit",
+    "license": "MIT",
+    "pricing": "free"
+  },
+  {
     "name": "Network Sketcher",
     "url": "https://github.com/cisco-open/network-sketcher",
     "description": "Local-first MCP server for AI-driven network design, L1/L2/L3 topology diagrams, device tables, and AI Context generation.",
@@ -14316,13 +14370,25 @@
     "category": "finance-commerce-and-business-apps",
     "language": "Rust",
     "provider": "Windsock",
-    "tags": ["aviation", "aircraft", "valuation", "faa", "remote"],
+    "tags": [
+      "aviation",
+      "aircraft",
+      "valuation",
+      "faa",
+      "remote"
+    ],
     "official": true,
     "repository": "https://github.com/team-windsock/windsock-mcp",
     "pricing": "freemium",
-    "transport": ["streamable-http"],
-    "endpoints": {"streamableHttp": "https://windsock.ai/mcp"},
-    "auth": ["oauth"]
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://windsock.ai/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
   },
   {
     "name": "Vadyu AI Video Ad Studio",
@@ -14450,10 +14516,18 @@
     "category": "finance-commerce-and-business-apps",
     "language": "TypeScript",
     "provider": "WattyEnergie",
-    "tags": ["energy", "netherlands", "comparison"],
+    "tags": [
+      "energy",
+      "netherlands",
+      "comparison"
+    ],
     "official": true,
-    "transport": ["streamable-http"],
-    "auth": ["none"],
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
     "endpoints": {
       "streamableHttp": "https://www.wattyenergie.nl/mcp"
     }
@@ -15669,7 +15743,7 @@
       "streamableHttp": "https://tradingaihub.com/mcp"
     }
   },
-{
+  {
     "name": "Knovum MCP Server",
     "url": "https://github.com/madebyzan/knovum",
     "description": "Loopback MCP server built into the Knovum desktop app that lets AI clients search and read a local knowledge base of notes, PDFs and audio transcripts.",

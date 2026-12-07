@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1225 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1228 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -2852,6 +2852,20 @@ Web scraping, web and Google SERP search, site crawling, screenshots and website
 - Transport: stdio, streamable-http
 - Auth: api-key, oauth
 - Install: npx @geekflare/mcp
+
+### GeoFix E-Commerce GEO & EU EAA Auto-Fix
+
+Audit AI search crawlers, validate /llms.txt and Schema.org citability, and generate EU EAA accessibility patches for storefronts via Apify MCP.
+
+- URL: https://little7-qaq.github.io/geofix-llmstxt-toolkit/
+- Language: JavaScript
+- Provider: GeoFix Labs
+- Official: no
+- Tags: geo, llms-txt, seo, accessibility
+- Category: Browsers, Search, and Web Automation
+- Repository: https://github.com/little7-qaq/geofix-llmstxt-toolkit
+- License: MIT
+- Pricing: free
 
 ### GetYouTubeTranscript
 
@@ -9373,6 +9387,20 @@ Read-only remote MCP server that lets an AI agent ask in plain words how your mo
 - Auth: api-key
 - Streamable HTTP endpoint: https://app.apparent.fyi/mcp
 
+### Apple App Store Reviews Pain-Point Analyzer
+
+Scrape iOS App Store reviews across 150+ storefronts with deterministic 7-bucket pain-point tagging and per-version regression detection via Apify MCP.
+
+- URL: https://little7-qaq.github.io/app-store-reviews-pain-analyzer/
+- Language: JavaScript
+- Provider: GeoFix Labs
+- Official: no
+- Tags: app-store, ios, reviews, product-analytics
+- Category: Data, Analytics, and BI
+- Repository: https://github.com/little7-qaq/app-store-reviews-pain-analyzer
+- License: MIT
+- Pricing: free
+
 ### ats-jobs-mcp
 
 Zero-dependency stdio server and CLI that lists and filters a company's open jobs from its public Greenhouse, Lever or Ashby job board in one normalized shape, with no API keys.
@@ -15584,6 +15612,20 @@ Community-maintained integration for Shopify products, orders, and store operati
 - Official: no
 - Tags: ecommerce, shopify, retail
 - Category: Finance, Commerce, and Business Apps
+
+### Shopify Store Intelligence Scraper
+
+Extract Shopify product catalogs, SKU pricing, compare-at discounts, 90-day new launches, installed marketing apps, and public contacts via Apify MCP.
+
+- URL: https://little7-qaq.github.io/shopify-store-intelligence-scraper/
+- Language: JavaScript
+- Provider: GeoFix Labs
+- Official: no
+- Tags: shopify, ecommerce, competitor-analysis, pricing
+- Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/little7-qaq/shopify-store-intelligence-scraper
+- License: MIT
+- Pricing: free
 
 ### Signal8
 
