@@ -28747,5 +28747,29 @@
     "auth": [
       "none"
     ]
+  },
+  {
+    "name": "Liliphant",
+    "url": "https://liliphant.com/",
+    "description": "Liliphant joins your meetings and remembers the work across all of them.",
+    "category": "communication-and-productivity",
+    "language": "Other",
+    "provider": "Walkover",
+    "tags": [
+      "meetings",
+      "remote",
+      "oauth"
+    ],
+    "official": true,
+    "repository": "https://github.com/walkover-mcp/liliphant",
+    "endpoints": {
+      "streamableHttp": "https://mcp.liliphant.com/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ]
   }
 ]
