@@ -13703,6 +13703,21 @@
     "repository": "https://github.com/crawlbrulee/crawlbrulee-mcp"
   },
   {
+    "name": "Versabot",
+    "url": "https://www.versabot.co/mcp-server",
+    "repository": "https://github.com/tcmartin/versabot-agents",
+    "description": "Official hosted server for Versabot, a marketing workspace for small businesses and agencies: check leads and revenue by source, read funnel reports, draft social posts, build landing pages and start A/B tests.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "DataStreams Solutions",
+    "tags": ["marketing", "crm", "social-media", "remote", "oauth"],
+    "official": true,
+    "pricing": "paid",
+    "transport": ["streamable-http"],
+    "endpoints": {"streamableHttp": "https://www.versabot.co/api/growth/v2/mcp"},
+    "auth": ["oauth"]
+  },
+  {
     "name": "Network Sketcher",
     "url": "https://github.com/cisco-open/network-sketcher",
     "description": "Local-first MCP server for AI-driven network design, L1/L2/L3 topology diagrams, device tables, and AI Context generation.",
