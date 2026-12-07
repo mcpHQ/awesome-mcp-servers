@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1225 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1226 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -12676,6 +12676,21 @@ Hosted MCP server with 97 tools for draft PDF/Word documents, invoices and e-inv
 - Transport: streamable-http
 - Auth: none, api-key
 - Streamable HTTP endpoint: https://allai-api.allaihq.workers.dev/mcp
+
+### AllRatesToday Central Bank Rates
+
+Official exchange rates from 141 central banks and 68 tax and customs authorities, each with the institution's own rate date; dated tables and rate history need a paid plan.
+
+- URL: https://github.com/AllRates-Today/central-bank-mcp
+- Language: TypeScript
+- Provider: AllRatesToday
+- Official: yes
+- Tags: exchange-rates, central-banks, currency, tax
+- Category: Finance, Commerce, and Business Apps
+- License: MIT
+- Pricing: freemium
+- Transport: stdio
+- Install: npx @allratestoday/central-bank-mcp
 
 ### AllSwap MCP Server
 
