@@ -20,6 +20,34 @@
     ]
   },
   {
+    "name": "GrooveSheet",
+    "url": "https://www.groovesheet.net/developers/docs",
+    "description": "Search GrooveSheet's library of AI transcriptions for songs and get sheet music, MIDI, isolated stems, PDF and Guitar Pro links.",
+    "category": "utilities-and-examples",
+    "language": "Other",
+    "provider": "GrooveSheet (Kelin Studio Pte. Ltd.)",
+    "tags": [
+      "music",
+      "sheet-music",
+      "midi",
+      "stems",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/groovesheet/groovesheet-mcp",
+    "license": "MIT",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.groovesheet.net/mcp/public"
+    },
+    "auth": [
+      "none",
+      "oauth"
+    ]
+  },
+  {
     "name": "Lissin",
     "url": "https://github.com/lissin-audio-mcp/lissin-mcp",
     "description": "Hosted MCP server that creates podcasts and spoken audio shows from any topic, question or source: it researches, writes and voices the episode.",
