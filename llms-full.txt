@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1225 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1226 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -6062,6 +6062,23 @@ Billable time tracking from an AI chat: timers, time entries, reports, CSV expor
 - Auth: api-key
 - Install: npx @theluckystrike/mcp-time-tracker
 - Verified: 2026-11-06
+
+### MCPEmails
+
+Hosted MCP server that connects Gmail, Outlook / Microsoft 365, iCloud, Yahoo, Fastmail or any IMAP/SMTP mailbox to AI clients to read, search, send, draft, organize and schedule email; mail is fetched live and never stored.
+
+- URL: https://mcpemails.com/docs
+- Language: TypeScript
+- Provider: MCPEmails
+- Official: yes
+- Tags: email, imap, outlook, gmail, remote
+- Category: Communication and Productivity
+- Repository: https://github.com/Albretsen/MCPEmails
+- License: AGPL-3.0
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://mcpemails.com/api/mcp
 
 ### Microsoft Teams MCP Server
 
