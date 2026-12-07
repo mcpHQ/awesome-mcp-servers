@@ -13703,6 +13703,32 @@
     "repository": "https://github.com/crawlbrulee/crawlbrulee-mcp"
   },
   {
+    "name": "Masjidbox",
+    "url": "https://hub.masjidbox.com/docs/mcp",
+    "description": "Hosted read-only MCP server to find a masjid (mosque) by name or place and read its prayer times, jumu'ah times and donation campaigns.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "Masjidbox",
+    "tags": [
+      "prayer-times",
+      "mosque",
+      "masjid",
+      "read-only"
+    ],
+    "official": true,
+    "repository": "https://github.com/masjidbox/mcp",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.masjidbox.com/public"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Network Sketcher",
     "url": "https://github.com/cisco-open/network-sketcher",
     "description": "Local-first MCP server for AI-driven network design, L1/L2/L3 topology diagrams, device tables, and AI Context generation.",
