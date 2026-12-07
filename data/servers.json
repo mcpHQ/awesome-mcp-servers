@@ -69,6 +69,36 @@
     ]
   },
   {
+    "name": "Sovereign Verify MCP",
+    "url": "https://pjrpjr.github.io/sovereign-verify-mcp/",
+    "description": "Zero-dependency pure Python stdlib MCP server exposing 14 offline compliance and FinOps verifiers (EU AI Act Annex IV, DORA RoI, NIS2, SEC 8-K, CRA SBOM, Datadog-to-MetricsQL).",
+    "category": "security-and-identity",
+    "language": "Python",
+    "provider": "pjrpjr",
+    "tags": [
+      "compliance",
+      "security",
+      "audit",
+      "sbom",
+      "finops"
+    ],
+    "official": true,
+    "repository": "https://github.com/pjrpjr/sovereign-verify-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": {
+      "command": "docker",
+      "package": "ghcr.io/pjrpjr/sovereign-verify-mcp:0.6.0"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "ZUGFeRD-Bereit",
     "url": "https://zugferd-bereit.de/llms.txt",
     "description": "Validates and creates German ZUGFeRD 2.4 PDF/A-3 and XRechnung 3.0.2 e-invoices (EN 16931, KoSIT 1.6.3, veraPDF). Free validation & preview; EUR 1.00 net Single Orders or paid API key.",
@@ -14316,13 +14346,25 @@
     "category": "finance-commerce-and-business-apps",
     "language": "Rust",
     "provider": "Windsock",
-    "tags": ["aviation", "aircraft", "valuation", "faa", "remote"],
+    "tags": [
+      "aviation",
+      "aircraft",
+      "valuation",
+      "faa",
+      "remote"
+    ],
     "official": true,
     "repository": "https://github.com/team-windsock/windsock-mcp",
     "pricing": "freemium",
-    "transport": ["streamable-http"],
-    "endpoints": {"streamableHttp": "https://windsock.ai/mcp"},
-    "auth": ["oauth"]
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://windsock.ai/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
   },
   {
     "name": "Vadyu AI Video Ad Studio",
@@ -14450,10 +14492,18 @@
     "category": "finance-commerce-and-business-apps",
     "language": "TypeScript",
     "provider": "WattyEnergie",
-    "tags": ["energy", "netherlands", "comparison"],
+    "tags": [
+      "energy",
+      "netherlands",
+      "comparison"
+    ],
     "official": true,
-    "transport": ["streamable-http"],
-    "auth": ["none"],
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
     "endpoints": {
       "streamableHttp": "https://www.wattyenergie.nl/mcp"
     }
@@ -15669,7 +15719,7 @@
       "streamableHttp": "https://tradingaihub.com/mcp"
     }
   },
-{
+  {
     "name": "Knovum MCP Server",
     "url": "https://github.com/madebyzan/knovum",
     "description": "Loopback MCP server built into the Knovum desktop app that lets AI clients search and read a local knowledge base of notes, PDFs and audio transcripts.",
