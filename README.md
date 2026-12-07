@@ -441,6 +441,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `search` `web` `hosted`
 - **[Baizhi Cloud Browser (CapyBrowser)](https://github.com/chaitin/baizhi-cloud-browser)** `Official` `Other` — Manage cloud browser sessions, saved profiles, human handoff and downloads via hosted MCP; page actions require a CDP client, and a Baizhi API key and paid browser runtime apply.  
   `browser` `remote` `session-management`
+- **[bazaar-people](https://github.com/pjrpjr/bazaar-people)** `Official` `Python` — Verified-only B2B email discovery, pre-auth 10% ArchiveCache router, live MX/SMTP canary gating ($0 on dead/off-domain misses), and ATS/HN buying-trigger outreach synthesis. ([portal](https://pjrpjr.github.io/bazaar-people/))  
+  `people` `b2b` `email-verification` `x402` `stdio`
 - **[BGPT MCP](https://bgpt.pro/mcp/)** `Python` — Search full-text scientific papers and return structured evidence for research agents.  
   `search` `research` `science` `literature`
 - **[Bowmark](https://github.com/bowmark-ai/mcp)** `Official` `Python` — Remote MCP server that gives agents typed, tested functions for live websites such as LinkedIn, YouTube, Amazon and flight search.  
