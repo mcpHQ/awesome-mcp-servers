@@ -2149,6 +2149,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `recruiting` `resume-parsing` `hiring` `remote` `oauth`
 - **[HubSpot MCP Server](https://developers.hubspot.com/docs/apps/developer-platform/build-apps/integrate-with-the-remote-hubspot-mcp-server)** `Official` `TypeScript` — Access HubSpot contacts, deals, and marketing automation data.  
   `crm` `marketing` `sales`
+- **[IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp)** `Official` `TypeScript` — MIT-licensed hosted keyless docs MCP (`https://imbawallet.com/mcp/docs`) and Ed25519 spend MCP for USDT-funded virtual Visa/Mastercard cards (Apple/Google Pay), travel eSIMs (150+ countries), ~20,000 gift cards, and KYT checks.
+  `payments` `virtual-cards` `esim` `crypto` `remote`
 - **[Inbox eSIM](https://inboxesim.com/mcp-docs)** `Official` `TypeScript` — Find travel eSIM plans for about 200 places, compare brands' prices, check a phone for eSIM support and get a checkout link the traveller pays on.  
   `travel` `esim` `commerce` `remote`
 - **[inReels](https://github.com/inreels-ai/inreels-mcp)** `Official` `JavaScript` — Generate video ads, UGC ads, static image ads, voiceover and faceless videos from an agent, with exact credit quotes before spending.  
