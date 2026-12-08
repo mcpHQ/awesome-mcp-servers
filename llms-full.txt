@@ -16361,6 +16361,23 @@ Validates and creates German ZUGFeRD 2.4 PDF/A-3 and XRechnung 3.0.2 e-invoices 
 
 Helpful utilities, templates, and starter servers for learning MCP.
 
+### 500Toolbox
+
+Hosted MCP server exposing 30 tools for PDF and image processing, file and data conversion, web and SEO checks, text and developer utilities, and calculators.
+
+- URL: https://www.npmjs.com/package/@500toolbox/mcp
+- Language: JavaScript
+- Provider: 500Toolbox
+- Official: yes
+- Tags: pdf, image-processing, file-conversion, seo, calculators
+- Category: Utilities and Examples
+- License: MIT
+- Pricing: freemium
+- Transport: stdio, streamable-http
+- Auth: api-key, oauth
+- Install: npx @500toolbox/mcp
+- Streamable HTTP endpoint: https://api.500toolbox.com/api/v1/mcp
+
 ### A2ASearch MCP
 
 Search thousands of MCP servers, agents, and CLI tools by capability.
