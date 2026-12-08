@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1225 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1226 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -11737,6 +11737,23 @@ Read-only crypto safety checks for Base, Ethereum and BNB Chain (tx explainer, a
 - Tags: crypto, security, x402, base, remote
 - Category: Security and Identity
 - Pricing: paid
+
+### AxiVault Security & DeFi x402 MCP
+
+Remote and local MCP server for EVM bytecode audits, GHSA/EPSS supply-chain gates, Rollup EIP-4844/Celestia DA quotes, CoW Swap MEV, and DeFi risk feeds with free samples and x402 Base USDC calls.
+
+- URL: https://x402.yyfhub.space/docs
+- Language: Python
+- Provider: Axi Security & Alpha Labs
+- Official: yes
+- Tags: evm-security, supply-chain, defi, x402, remote
+- Category: Security and Identity
+- Repository: https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit
+- License: MIT
+- Pricing: freemium
+- Transport: streamable-http, stdio
+- Auth: none
+- Streamable HTTP endpoint: https://x402.yyfhub.space/mcp
 
 ### BotsRated
 
