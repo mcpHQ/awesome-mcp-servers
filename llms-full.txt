@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1225 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1226 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -16466,6 +16466,23 @@ Hosted read-only server that converts units, counts words, scores readability, c
 - Transport: streamable-http
 - Auth: none
 - Streamable HTTP endpoint: https://arteontools.com/mcp
+
+### Brass Perch
+
+Remote Streamable HTTP and stdio MCP server for an anti-whale crypto mining economy on Base L2 with 14 tools for PoW arcade challenges, rig crafting, P2P market orders, and BaseScan-verified USDC proof of reserves.
+
+- URL: https://brassperch.com/mcp-guide
+- Language: JavaScript
+- Provider: Brass Perch
+- Official: yes
+- Tags: gaming, base, usdc, ai-agents, remote
+- Category: Utilities and Examples
+- Repository: https://github.com/BergerBerger/brass-perch-agent
+- License: MIT
+- Pricing: free
+- Transport: streamable-http, stdio
+- Auth: none
+- Streamable HTTP endpoint: https://brassperch.com/mcp
 
 ### CareClinic Health Tracker
 
