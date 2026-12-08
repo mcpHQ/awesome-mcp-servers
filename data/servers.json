@@ -14310,6 +14310,33 @@
     ]
   },
   {
+    "name": "Homelo",
+    "url": "https://homelo.app/en/ai-agents",
+    "description": "Search rooms, flat shares and apartments across Europe and manage listings, viewings and applications (remote, OAuth).",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "Homelo",
+    "tags": [
+      "real-estate",
+      "housing",
+      "apartments",
+      "remote",
+      "oauth"
+    ],
+    "official": true,
+    "repository": "https://github.com/aaad-studio/homelo-mcp",
+    "license": "MIT",
+    "endpoints": {
+      "streamableHttp": "https://homelo.app/api/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "Windsock",
     "url": "https://windsock.ai/mcp",
     "description": "Hosted MCP server for general aviation aircraft data: market values, comparables, FAA registry and records, airworthiness directives, STCs, flight activity and cost of ownership, from a US tail number.",
