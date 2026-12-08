@@ -13771,6 +13771,37 @@
     ]
   },
   {
+    "name": "Capgo",
+    "url": "https://capgo.app/docs/ai/mcp/",
+    "description": "Capgo: push fixes to your Capacitor users in minutes, build signed iOS and Android apps without a Mac, and roll back in one click.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "TypeScript",
+    "provider": "Capgo",
+    "tags": [
+      "capacitor",
+      "mobile",
+      "live-updates",
+      "ota"
+    ],
+    "official": true,
+    "repository": "https://github.com/Cap-go/capgo.app",
+    "license": "AGPL-3.0",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.capgo.app/mcp"
+    },
+    "install": {
+      "command": "npx",
+      "package": "@capgo/cli"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "NotFair",
     "url": "https://github.com/nowork-studio/NotFair",
     "description": "Open-source Claude Code agent skills for SEO, GEO, Google Ads, and Meta Ads, connecting to live data via Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP.",
