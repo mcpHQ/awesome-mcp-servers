@@ -13720,6 +13720,36 @@
     "repository": "https://github.com/cisco-open/network-sketcher"
   },
   {
+    "name": "Lizard MCP",
+    "url": "https://github.com/lizard-build/lizard-mcp",
+    "description": "Deploy and manage apps and databases, read logs and run code in Lizard Sandboxes (Firecracker microVMs) on Lizard (lizard.build); hosted at https://lizard.build/mcp with OAuth or an API key.",
+    "category": "cloud-and-infrastructure",
+    "language": "TypeScript",
+    "provider": "Lizard",
+    "tags": [
+      "sandbox",
+      "code-execution",
+      "deploy",
+      "paas",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/lizard-build/lizard-mcp",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://lizard.build/mcp"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "Genviral",
     "url": "https://www.genviral.io/mcp",
     "repository": "https://github.com/Genviral/genviral-mcp",

@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1225 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1226 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -4773,6 +4773,22 @@ GPU rental price comparison across providers with cited rates, each price's age 
 - Install: uvx lantern-works-deals-mcp
 - Verified: 2026-11-10
 - Streamable HTTP endpoint: https://lantern-works-mcp.lantern-works.workers.dev/mcp?ref=fg-mcphq
+
+### Lizard MCP
+
+Deploy and manage apps and databases, read logs and run code in Lizard Sandboxes (Firecracker microVMs) on Lizard (lizard.build); hosted at https://lizard.build/mcp with OAuth or an API key.
+
+- URL: https://github.com/lizard-build/lizard-mcp
+- Language: TypeScript
+- Provider: Lizard
+- Official: yes
+- Tags: sandbox, code-execution, deploy, paas, remote
+- Category: Cloud and Infrastructure
+- License: MIT
+- Pricing: paid
+- Transport: streamable-http, stdio
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://lizard.build/mcp
 
 ### mountable.io
 
