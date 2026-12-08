@@ -9002,6 +9002,31 @@
     ]
   },
   {
+    "name": "Neuro Home",
+    "url": "https://neurohome.us/ai/",
+    "description": "Hosted MCP server for booking home repair and handyman visits: describe or photograph the problem, see the matching service, pick an arrival window, then track, move or cancel the visit.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "Neuro Home",
+    "tags": [
+      "home-services",
+      "booking",
+      "handyman",
+      "remote"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.neurohome.us/neuro-home/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "Joxo",
     "url": "https://joxo.ai",
     "description": "Shared team project for coding agents: read and claim board tasks, post handoffs and decisions, and message teammates and their agents.",
@@ -17833,6 +17858,31 @@
     ],
     "official": false,
     "repository": "https://github.com/sunglasses-dev/sunglasses"
+  },
+  {
+    "name": "NeurLead AI CRM",
+    "url": "https://neurlead.com/connect",
+    "description": "Hosted MCP server for a home-service business CRM: see who is waiting for a reply, draft replies and estimates from your price list, check the schedule, technicians and unpaid invoices.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "NeurLead",
+    "tags": [
+      "crm",
+      "home-services",
+      "scheduling",
+      "remote"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.neurlead.com/connect/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
   },
   {
     "name": "ReMCP",
