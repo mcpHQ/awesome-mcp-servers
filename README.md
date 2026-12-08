@@ -465,7 +465,7 @@ Browse the web, scrape content, search, and automate browser interactions.
   `dating` `search` `lifestyle` `remote`
 - **[Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp)** `Official` `TypeScript` — Control and inspect Chrome through DevTools protocol for debugging and automation.  
   `chrome` `devtools` `debugging`
-- **[Chrome MCP Bridge](https://github.com/xiaokillua/chrome-mcp-bridge)** `TypeScript` — Use MCP to read, scroll, fill forms and inspect diagnostics in assigned tabs in an existing Chrome profile.  
+- **[Chrome MCP Bridge](https://github.com/xiaokillua/chrome-mcp-bridge/blob/main/docs/INSTALL.md)** `TypeScript` — Use MCP to read, scroll, fill forms and inspect diagnostics in assigned tabs in an existing Chrome profile. ([source](https://github.com/xiaokillua/chrome-mcp-bridge))  
   `chrome` `browser-automation` `chrome-extension` `developer-tools`
 - **[ClearFetch MCP](https://clearfetch.dev)** `Official` `TypeScript` — Unblocked web scraping and token-optimized Markdown reader with residential anti-bot challenge bypass. ([source](https://github.com/zenkdom/clearfetch))  
   `scraping` `web` `markdown` `anti-bot`
