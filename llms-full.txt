@@ -2550,12 +2550,13 @@ Control and inspect Chrome through DevTools protocol for debugging and automatio
 
 Use MCP to read, scroll, fill forms and inspect diagnostics in assigned tabs in an existing Chrome profile.
 
-- URL: https://github.com/xiaokillua/chrome-mcp-bridge
+- URL: https://github.com/xiaokillua/chrome-mcp-bridge/blob/main/docs/INSTALL.md
 - Language: TypeScript
 - Provider: Community
 - Official: no
 - Tags: chrome, browser-automation, chrome-extension, developer-tools
 - Category: Browsers, Search, and Web Automation
+- Repository: https://github.com/xiaokillua/chrome-mcp-bridge
 - License: MIT
 - Pricing: free
 - Transport: stdio, streamable-http

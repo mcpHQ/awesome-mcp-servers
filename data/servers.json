@@ -8407,7 +8407,7 @@
   },
   {
     "name": "Chrome MCP Bridge",
-    "url": "https://github.com/xiaokillua/chrome-mcp-bridge",
+    "url": "https://github.com/xiaokillua/chrome-mcp-bridge/blob/main/docs/INSTALL.md",
     "description": "Use MCP to read, scroll, fill forms and inspect diagnostics in assigned tabs in an existing Chrome profile.",
     "category": "browsers-search-and-web-automation",
     "language": "TypeScript",
