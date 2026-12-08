@@ -13703,6 +13703,61 @@
     "repository": "https://github.com/crawlbrulee/crawlbrulee-mcp"
   },
   {
+    "name": "The Face Report",
+    "url": "https://thefacereport.com/plugin",
+    "description": "Remote read-only MCP server that classifies face shapes from four observations, lists hairstyles, glasses frames, and beard styles for each shape, and serves face shape statistics from 2,048,842 analyses with no photo upload.",
+    "category": "utilities-and-examples",
+    "language": "TypeScript",
+    "provider": "The Face Report",
+    "tags": [
+      "face-shape",
+      "hairstyles",
+      "styling",
+      "statistics",
+      "remote"
+    ],
+    "official": true,
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://thefacereport.com/api/mcp"
+    }
+  },
+  {
+    "name": "Taro's Tarot Card Data",
+    "url": "https://tarostarot.com/tarot-card-data",
+    "description": "Free read-only MCP server for all 78 tarot cards with lookup, filtering by arcana, suit, element, or yes/no answer, 1-10 card draws, and UTC daily card, backed by CC BY 4.0 data and public-domain 1909 Rider-Waite-Smith card images.",
+    "category": "utilities-and-examples",
+    "language": "JavaScript",
+    "provider": "Taro's Tarot",
+    "tags": [
+      "tarot",
+      "open-data",
+      "cards",
+      "remote",
+      "stdio"
+    ],
+    "official": true,
+    "repository": "https://github.com/TaroSchenker/tarot-card-data",
+    "license": "CC-BY-4.0",
+    "pricing": "free",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "auth": [
+      "none"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://tarostarot.com/api/tarot-card-data/mcp"
+    }
+  },
+  {
     "name": "Network Sketcher",
     "url": "https://github.com/cisco-open/network-sketcher",
     "description": "Local-first MCP server for AI-driven network design, L1/L2/L3 topology diagrams, device tables, and AI Context generation.",
@@ -14316,13 +14371,25 @@
     "category": "finance-commerce-and-business-apps",
     "language": "Rust",
     "provider": "Windsock",
-    "tags": ["aviation", "aircraft", "valuation", "faa", "remote"],
+    "tags": [
+      "aviation",
+      "aircraft",
+      "valuation",
+      "faa",
+      "remote"
+    ],
     "official": true,
     "repository": "https://github.com/team-windsock/windsock-mcp",
     "pricing": "freemium",
-    "transport": ["streamable-http"],
-    "endpoints": {"streamableHttp": "https://windsock.ai/mcp"},
-    "auth": ["oauth"]
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://windsock.ai/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
   },
   {
     "name": "Vadyu AI Video Ad Studio",
@@ -14450,10 +14517,18 @@
     "category": "finance-commerce-and-business-apps",
     "language": "TypeScript",
     "provider": "WattyEnergie",
-    "tags": ["energy", "netherlands", "comparison"],
+    "tags": [
+      "energy",
+      "netherlands",
+      "comparison"
+    ],
     "official": true,
-    "transport": ["streamable-http"],
-    "auth": ["none"],
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
     "endpoints": {
       "streamableHttp": "https://www.wattyenergie.nl/mcp"
     }
@@ -15669,7 +15744,7 @@
       "streamableHttp": "https://tradingaihub.com/mcp"
     }
   },
-{
+  {
     "name": "Knovum MCP Server",
     "url": "https://github.com/madebyzan/knovum",
     "description": "Loopback MCP server built into the Knovum desktop app that lets AI clients search and read a local knowledge base of notes, PDFs and audio transcripts.",
