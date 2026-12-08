@@ -14027,6 +14027,33 @@
     ]
   },
   {
+    "name": "Kleo",
+    "url": "https://kleooai.com/video-generation-mcp/",
+    "description": "Hosted MCP server for making videos (Seedance 2.5, Kling 4.0, Wan 3.0), pictures (Nano Banana Pro, GPT Image 2.5, FLUX 3), voiceovers, music and narrated films; each generation first returns its credit price.",
+    "category": "ai-agents-and-memory",
+    "language": "Other",
+    "provider": "Kleo AI",
+    "tags": [
+      "video-generation",
+      "image-generation",
+      "ai-video",
+      "remote",
+      "oauth"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "freemium",
+    "endpoints": {
+      "streamableHttp": "https://mcp.kleooai.com/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "awesome-virtualbox-mcp",
     "url": "https://github.com/sandikodev/awesome-virtualbox-mcp",
     "description": "Read-only MCP discovery server that compares community VirtualBox MCP servers by activity, features, client support, and blind spots.",
