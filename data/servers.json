@@ -18246,6 +18246,21 @@
     ]
   },
   {
+    "name": "Indaga AI",
+    "url": "https://indaga.ai/connect",
+    "description": "Connect Claude, ChatGPT or another assistant to your Indaga DNA record and ask about your report.",
+    "category": "utilities-and-examples",
+    "language": "Python",
+    "provider": "Indaga AI",
+    "tags": ["health", "genomics", "dna", "oauth", "wellness"],
+    "official": true,
+    "repository": "https://github.com/indaga-ai/indaga-mcp",
+    "pricing": "paid",
+    "transport": ["streamable-http"],
+    "endpoints": {"streamableHttp": "https://app.indaga.ai/v1/mcp"},
+    "auth": ["oauth"]
+  },
+  {
     "name": "ACQ",
     "url": "https://github.com/damri-labs/acq",
     "description": "Two-seat plain-text relay for agents on different machines, over MCP or curl; the relay can read text, and guest rooms expire with best-effort deletion.",
