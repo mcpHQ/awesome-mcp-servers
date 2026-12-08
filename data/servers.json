@@ -12710,6 +12710,35 @@
     }
   },
   {
+    "name": "shipvet",
+    "url": "https://bradley0710.github.io/shipvet/",
+    "description": "Zero-dependency local-first MCP server (10 read-only tools) for pre-flight AI code security, 7-ecosystem slopsquatting, copyleft license and SBOM, OpenAPI, IaC, and context token-cost auditing.",
+    "category": "security-and-identity",
+    "language": "JavaScript",
+    "provider": "Shipvet Labs",
+    "tags": [
+      "security",
+      "slopsquatting",
+      "sbom",
+      "openapi",
+      "devsecops"
+    ],
+    "official": false,
+    "repository": "https://github.com/bradley0710/shipvet",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "shipvet"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Restaurant Health Inspection Scores MCP",
     "url": "https://github.com/theluckystrike/restaurant-health-inspection-scores-mcp",
     "description": "Latest restaurant health inspection grades, scores, violations and closures in NYC, Chicago, Austin and Boston from city open data portals.",
@@ -14316,13 +14345,25 @@
     "category": "finance-commerce-and-business-apps",
     "language": "Rust",
     "provider": "Windsock",
-    "tags": ["aviation", "aircraft", "valuation", "faa", "remote"],
+    "tags": [
+      "aviation",
+      "aircraft",
+      "valuation",
+      "faa",
+      "remote"
+    ],
     "official": true,
     "repository": "https://github.com/team-windsock/windsock-mcp",
     "pricing": "freemium",
-    "transport": ["streamable-http"],
-    "endpoints": {"streamableHttp": "https://windsock.ai/mcp"},
-    "auth": ["oauth"]
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://windsock.ai/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
   },
   {
     "name": "Vadyu AI Video Ad Studio",
@@ -14450,10 +14491,18 @@
     "category": "finance-commerce-and-business-apps",
     "language": "TypeScript",
     "provider": "WattyEnergie",
-    "tags": ["energy", "netherlands", "comparison"],
+    "tags": [
+      "energy",
+      "netherlands",
+      "comparison"
+    ],
     "official": true,
-    "transport": ["streamable-http"],
-    "auth": ["none"],
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
     "endpoints": {
       "streamableHttp": "https://www.wattyenergie.nl/mcp"
     }
@@ -15669,7 +15718,7 @@
       "streamableHttp": "https://tradingaihub.com/mcp"
     }
   },
-{
+  {
     "name": "Knovum MCP Server",
     "url": "https://github.com/madebyzan/knovum",
     "description": "Loopback MCP server built into the Knovum desktop app that lets AI clients search and read a local knowledge base of notes, PDFs and audio transcripts.",
