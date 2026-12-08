@@ -9686,18 +9686,18 @@
   {
     "name": "OpenAny",
     "url": "https://openany.si/mcp/",
-    "description": "The B2A Gateway: give your agent access to models, data APIs, and tools to get real work done, with 168+ models and 4,200+ APIs on pay-per-use pricing and no subscriptions.",
+    "description": "The B2A Gateway: give your agent AI models, data APIs and tools to get real work done, on pay-per-use pricing with no subscriptions.",
     "category": "ai-agents-and-memory",
     "language": "Go",
     "provider": "Alephant AI LLC",
     "tags": [
-      "marketplace",
+      "gateway",
       "apis",
       "models",
       "remote"
     ],
     "official": true,
-    "repository": "https://github.com/openanysi/openany-mcp",
+    "repository": "https://github.com/siopenany/openany-mcp",
     "license": "MIT",
     "pricing": "freemium",
     "transport": [
@@ -9708,7 +9708,7 @@
       "api-key"
     ],
     "endpoints": {
-      "streamableHttp": "https://mcp.openany.si"
+      "streamableHttp": "https://mcp.openany.si/"
     }
   },
   {

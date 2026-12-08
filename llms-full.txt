@@ -8570,20 +8570,20 @@ Bridge OpenAI GPT models into MCP-compatible agent workflows.
 
 ### OpenAny
 
-The B2A Gateway: give your agent access to models, data APIs, and tools to get real work done, with 168+ models and 4,200+ APIs on pay-per-use pricing and no subscriptions.
+The B2A Gateway: give your agent AI models, data APIs and tools to get real work done, on pay-per-use pricing with no subscriptions.
 
 - URL: https://openany.si/mcp/
 - Language: Go
 - Provider: Alephant AI LLC
 - Official: yes
-- Tags: marketplace, apis, models, remote
+- Tags: gateway, apis, models, remote
 - Category: AI, Agents, and Memory
-- Repository: https://github.com/openanysi/openany-mcp
+- Repository: https://github.com/siopenany/openany-mcp
 - License: MIT
 - Pricing: freemium
 - Transport: streamable-http
 - Auth: none, api-key
-- Streamable HTTP endpoint: https://mcp.openany.si
+- Streamable HTTP endpoint: https://mcp.openany.si/
 
 ### ORANO
 
