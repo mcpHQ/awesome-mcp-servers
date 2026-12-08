@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1225-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1226-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -44,7 +44,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Official and Reference Servers](#official-and-reference) (11)
 - [Databases and Storage](#databases-and-storage) (19)
 - [Developer Tools and Code Intelligence](#developer-tools-and-code-intelligence) (128)
-- [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (117)
+- [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (118)
 - [Filesystems and Documents](#filesystems-and-documents) (46)
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (45)
 - [Communication and Productivity](#communication-and-productivity) (167)
@@ -555,6 +555,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `software-discovery` `directory` `search` `remote` `oauth`
 - **[No Stairs Please](https://nostairsplease.com/mcp)** `Official` `TypeScript` — Search 4,300+ under-400-capacity North American live music venues, room capacities, booking contacts, and tour routing via Streamable HTTP.  
   `live-music` `venues` `touring` `directory` `remote`
+- **[OpenData Best Web Data](https://github.com/kaneliu120/opendata-best-web-data-mcp)** `Official` `Python` — Remote MCP server with 298 tools for real-time structured data from 170 public websites (ecommerce, travel, jobs, real estate, local business). Pay per call in USDC via x402, priced per row; no account or API key.  
+  `web-data` `structured-data` `x402` `ecommerce` `real-estate`
 - **[Outscraper MCP](https://mcp.outscraper.com/)** `Official` `TypeScript` — Business catalog search, Google Maps scraping, reviews, and enrichment through a local Node bridge using an API key or the hosted OAuth MCP endpoint. ([source](https://github.com/outscraper/outscraper-mcp-server))  
   `business-data` `google-maps` `reviews` `enrichment` `web-scraping`
 - **[Perceptlayer](https://docs.perceptlayer.com/ai-agents)** `Official` `JavaScript` — Searches and calls 1,659 data endpoints across 248 websites (maps, real estate, jobs, travel, search) over a hosted MCP endpoint and returns structured JSON; free tier included.  
