@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1225 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1226 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -11298,6 +11298,23 @@ Hosted MCP for website traffic estimates, domain compare, registry facts and key
 - Transport: streamable-http
 - Auth: api-key
 - Streamable HTTP endpoint: https://vaneform.com/mcp
+
+### Variafy
+
+Hosted MCP server that lets AI assistants read Meta Ads, Google Ads, Amazon Ads and GA4 results, match CRM payments to ads, and make Meta ad changes only after a preview and confirmation.
+
+- URL: https://www.variafy.com
+- Language: TypeScript
+- Provider: Variafy
+- Official: yes
+- Tags: meta-ads, google-ads, marketing, crm, remote
+- Category: Data, Analytics, and BI
+- Repository: https://github.com/DenysVolynskyi/variafy-plugins
+- License: proprietary
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://www.variafy.com/mcp
 
 ### Verand
 

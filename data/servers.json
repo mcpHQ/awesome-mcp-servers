@@ -11487,6 +11487,34 @@
     ]
   },
   {
+    "name": "Variafy",
+    "url": "https://www.variafy.com",
+    "description": "Hosted MCP server that lets AI assistants read Meta Ads, Google Ads, Amazon Ads and GA4 results, match CRM payments to ads, and make Meta ad changes only after a preview and confirmation.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "Variafy",
+    "tags": [
+      "meta-ads",
+      "google-ads",
+      "marketing",
+      "crm",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/DenysVolynskyi/variafy-plugins",
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://www.variafy.com/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "Metabase MCP Server",
     "url": "https://www.metabase.com/docs/latest/ai/mcp",
     "description": "Query dashboards and explore data in Metabase BI.",
