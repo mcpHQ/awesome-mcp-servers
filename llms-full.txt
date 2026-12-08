@@ -5438,16 +5438,17 @@ Read and send messages in Discord servers and channels.
 
 ### DropSlop
 
-Hosted AI-writing checker that marks the sentences and phrases in a text that read as AI-written, so a person can fix them; no key needed for a few calls a day.
+Hosted AI-writing checker that marks the sentences and phrases in a text that read as AI-written, so a person can fix them; the repo adds a stdio bridge that forwards to the hosted server; no key needed for a few calls a day.
 
 - URL: https://github.com/DropSlop/dropslop-mcp
-- Language: Other
+- Language: Python
 - Provider: DropSlop
 - Official: yes
 - Tags: writing, ai-detection, editing, content, remote
 - Category: Communication and Productivity
+- License: MIT
 - Pricing: freemium
-- Transport: streamable-http
+- Transport: streamable-http, stdio
 - Auth: none, api-key
 - Streamable HTTP endpoint: https://dropslop.ai/mcp
 

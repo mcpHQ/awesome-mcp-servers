@@ -896,7 +896,7 @@ Integrate chat, email, calendars, and team collaboration tools.
   `fitness` `strength-training` `workouts` `remote` `oauth`
 - **[Discord MCP Server](https://github.com/SaseQ/discord-mcp)** `Python` — Read and send messages in Discord servers and channels.  
   `discord` `chat` `community`
-- **[DropSlop](https://github.com/DropSlop/dropslop-mcp)** `Official` `Other` — Hosted AI-writing checker that marks the sentences and phrases in a text that read as AI-written, so a person can fix them; no key needed for a few calls a day.  
+- **[DropSlop](https://github.com/DropSlop/dropslop-mcp)** `Official` `Python` — Hosted AI-writing checker that marks the sentences and phrases in a text that read as AI-written, so a person can fix them; the repo adds a stdio bridge that forwards to the hosted server; no key needed for a few calls a day.  
   `writing` `ai-detection` `editing` `content` `remote`
 - **[EasyMail Pro](https://easymailpro.tech/mcp)** `Official` `JavaScript` — Local-first MCP server for EasyMail Pro that lets AI assistants search, read, extract attachments, draft, snooze, organize, and send email across Gmail, Outlook, and IMAP. ([source](https://github.com/mdsolutionsdk/easymailpro-mcp))  
   `email` `gmail` `outlook` `imap` `local-first`

@@ -13067,9 +13067,9 @@
   {
     "name": "DropSlop",
     "url": "https://github.com/DropSlop/dropslop-mcp",
-    "description": "Hosted AI-writing checker that marks the sentences and phrases in a text that read as AI-written, so a person can fix them; no key needed for a few calls a day.",
+    "description": "Hosted AI-writing checker that marks the sentences and phrases in a text that read as AI-written, so a person can fix them; the repo adds a stdio bridge that forwards to the hosted server; no key needed for a few calls a day.",
     "category": "communication-and-productivity",
-    "language": "Other",
+    "language": "Python",
     "provider": "DropSlop",
     "tags": [
       "writing",
@@ -13079,9 +13079,12 @@
       "remote"
     ],
     "official": true,
+    "repository": "https://github.com/DropSlop/dropslop-mcp",
+    "license": "MIT",
     "pricing": "freemium",
     "transport": [
-      "streamable-http"
+      "streamable-http",
+      "stdio"
     ],
     "endpoints": {
       "streamableHttp": "https://dropslop.ai/mcp"
