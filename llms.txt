@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1225 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1226 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1157,6 +1157,7 @@ Links under each category point at the upstream project, docs, or registry page.
 - [SkyAccess](https://github.com/sky-access/skyaccess-mcp): Search 5,000+ live empty leg flights, get charter price estimates and booking links. No account or API key. (JavaScript, official)
 - [SoChain](https://sochain.com/docs): Hosted MCP server for Bitcoin, Litecoin, Dogecoin and Zcash: address balances and history, transactions, blocks and mempool fee estimates. Lookups work without an API key; a key raises the limits. (Other, official)
 - [SONAR KYB](https://github.com/Ivanolegvak/getsonar-mcp): KYB due diligence on vendors and partners: company register lookups in 30 countries, officers, sanctions and PEP screening, ICIJ Offshore Leaks and adverse media, with a source for each finding. (Python, official)
+- [Sovereign Tariff Fleet](https://tariff.fastmesh.dev/mcp): Remote and stdio MCP server with 11 tools for live USITC 2026HTSRev24 Ch.99 Z3 tariff audits, US Census 19 U.S.C. 1313(j)(2) duty-drawback liquidity, SEC EDGAR refund disclosures, SAM.gov TAA sourcing, and US CIT 1581(i) catalysts. (Python)
 - [SpellBook Finance](https://spellbook-finance.com/agent/mcp.md): Source, list, and run a trading-card store through MCP with market research, inventory management, pricing controls, and marketplace tools. (TypeScript, official)
 - [SplitScanner](https://splitscanner.com/ai-agents): Read-only US reverse stock split research: upcoming calendar with stage, ratio and approval route, ended splits, split history and post-split moves, each row cited to its SEC filing or exchange notice. (TypeScript, official)
 - [Sprites Ads MCP](https://github.com/sprites-ai/ads-mcp-servers): One hosted MCP server for Google, Meta, LinkedIn, TikTok, Reddit, Microsoft and Apple Ads, GA4, Search Console and Shopify. Every change waits for your approval. (JavaScript, official)

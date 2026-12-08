@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1225 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1226 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -15707,6 +15707,23 @@ KYB due diligence on vendors and partners: company register lookups in 30 countr
 - Auth: api-key, oauth
 - Install: uvx getsonar-mcp
 - Streamable HTTP endpoint: https://sonar-mcp.sonar-mcp-remote.workers.dev/mcp
+
+### Sovereign Tariff Fleet
+
+Remote and stdio MCP server with 11 tools for live USITC 2026HTSRev24 Ch.99 Z3 tariff audits, US Census 19 U.S.C. 1313(j)(2) duty-drawback liquidity, SEC EDGAR refund disclosures, SAM.gov TAA sourcing, and US CIT 1581(i) catalysts.
+
+- URL: https://tariff.fastmesh.dev/mcp
+- Language: Python
+- Provider: Sovereign Tariff Fleet
+- Official: no
+- Tags: tariff, customs, sec-edgar, govcon, z3
+- Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/pjrpjr/sovereign-tariff-fleet
+- License: MIT
+- Pricing: free
+- Transport: streamable-http, stdio
+- Auth: none
+- Streamable HTTP endpoint: https://tariff.fastmesh.dev/mcp
 
 ### SpellBook Finance
 
