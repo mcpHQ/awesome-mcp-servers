@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1225-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1226-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -47,7 +47,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (117)
 - [Filesystems and Documents](#filesystems-and-documents) (46)
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (45)
-- [Communication and Productivity](#communication-and-productivity) (167)
+- [Communication and Productivity](#communication-and-productivity) (168)
 - [AI, Agents, and Memory](#ai-agents-and-memory) (127)
 - [Data, Analytics, and BI](#data-analytics-and-bi) (155)
 - [Legal and Court Data](#legal-and-court-data) (13)
@@ -896,6 +896,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `fitness` `strength-training` `workouts` `remote` `oauth`
 - **[Discord MCP Server](https://github.com/SaseQ/discord-mcp)** `Python` — Read and send messages in Discord servers and channels.  
   `discord` `chat` `community`
+- **[DropSlop](https://github.com/DropSlop/dropslop-mcp)** `Official` `Other` — Hosted AI-writing checker that marks the sentences and phrases in a text that read as AI-written, so a person can fix them; no key needed for a few calls a day.  
+  `writing` `ai-detection` `editing` `content` `remote`
 - **[EasyMail Pro](https://easymailpro.tech/mcp)** `Official` `JavaScript` — Local-first MCP server for EasyMail Pro that lets AI assistants search, read, extract attachments, draft, snooze, organize, and send email across Gmail, Outlook, and IMAP. ([source](https://github.com/mdsolutionsdk/easymailpro-mcp))  
   `email` `gmail` `outlook` `imap` `local-first`
 - **[Edusign MCP](https://developers.edusign.com/docs/mcp)** `Official` `TypeScript` — Access Edusign attendance, courses, learners, documents, and API documentation through a hosted OAuth 2.1 MCP server.  

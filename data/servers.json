@@ -13065,6 +13065,33 @@
     "verified": "2026-11-29"
   },
   {
+    "name": "DropSlop",
+    "url": "https://github.com/DropSlop/dropslop-mcp",
+    "description": "Hosted AI-writing checker that marks the sentences and phrases in a text that read as AI-written, so a person can fix them; no key needed for a few calls a day.",
+    "category": "communication-and-productivity",
+    "language": "Other",
+    "provider": "DropSlop",
+    "tags": [
+      "writing",
+      "ai-detection",
+      "editing",
+      "content",
+      "remote"
+    ],
+    "official": true,
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://dropslop.ai/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ]
+  },
+  {
     "name": "Inkspira",
     "url": "https://inkspira.de/tattoo-generator/",
     "description": "Plan a tattoo with style and placement options, prefilled generator links, actual-size 3 cm and 5 cm print samples, and a photo placement preview.",
