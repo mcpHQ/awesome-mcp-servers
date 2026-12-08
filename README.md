@@ -1347,8 +1347,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `agents` `collaboration` `tasks` `encrypted`
 - **[OpenAI MCP Bridge](https://github.com/jaspertvdm/mcp-server-openai-bridge)** `Python` — Bridge OpenAI GPT models into MCP-compatible agent workflows.  
   `openai` `gpt` `inference`
-- **[OpenAny](https://openany.si/mcp/)** `Official` `Go` — The B2A Gateway: give your agent access to models, data APIs, and tools to get real work done, with 168+ models and 4,200+ APIs on pay-per-use pricing and no subscriptions. ([source](https://github.com/siopenany/openany-mcp))  
-  `marketplace` `apis` `models` `remote`
+- **[OpenAny](https://openany.si/mcp/)** `Official` `Go` — The B2A Gateway: give your agent AI models, data APIs and tools to get real work done, on pay-per-use pricing with no subscriptions. ([source](https://github.com/siopenany/openany-mcp))  
+  `gateway` `apis` `models` `remote`
 - **[ORANO](https://oranoai.com/mcp)** `Official` `Python` — Read-only access to a user's ORANO library: projects built from saved Reels, videos, articles and PDFs, selectable video context, ordered tasks and curated memory facts.  
   `memory` `knowledge` `video` `remote`
 - **[Phasoric](https://developers.phasoric.com/mcp-client-setup)** `Official` `JavaScript` — Search, read, and safely update Markdown notes in explicitly connected Phasoric knowledge vaults.  
