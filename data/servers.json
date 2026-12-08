@@ -13703,6 +13703,33 @@
     "repository": "https://github.com/crawlbrulee/crawlbrulee-mcp"
   },
   {
+    "name": "Scavenger Security Labs",
+    "url": "https://api.leanupjs.org/docs",
+    "description": "Pay-per-call x402 v2 Base USDC on-chain security audits exposing EVM bytecode and EIP-3009 hook checks ($0.02) and Solana SPL rug-pull concentration audits ($0.05).",
+    "category": "security-and-identity",
+    "language": "Python",
+    "provider": "Scavenger Security Labs",
+    "tags": [
+      "security",
+      "web3",
+      "solana",
+      "evm",
+      "x402"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.leanupjs.org/mcp"
+    }
+  },
+  {
     "name": "Network Sketcher",
     "url": "https://github.com/cisco-open/network-sketcher",
     "description": "Local-first MCP server for AI-driven network design, L1/L2/L3 topology diagrams, device tables, and AI Context generation.",
