@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1225 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1226 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -3401,6 +3401,22 @@ Read-only web data for AI agents: YouTube transcripts and comments, TikTok, Inst
 - Transport: stdio
 - Auth: api-key
 - Install: npx scrapingrabbit-mcp
+
+### SearchApi
+
+Official hosted MCP server for real-time search results as structured JSON: Google (web, Maps, Shopping, Flights, Hotels, News, Scholar, Jobs, Trends), Bing, YouTube, Amazon and 100+ other engines.
+
+- URL: https://www.searchapi.io/integrations/mcp
+- Language: Other
+- Provider: SearchApi
+- Official: yes
+- Tags: search, serp, google, web, remote
+- Category: Browsers, Search, and Web Automation
+- Repository: https://github.com/SearchApi/searchapi-mcp
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://www.searchapi.io/mcp
 
 ### Selan MCP Extension
 
