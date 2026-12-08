@@ -13938,6 +13938,35 @@
     "repository": "https://github.com/Asgoresmilelong/officegrep"
   },
   {
+    "name": "SensAI GSC",
+    "url": "https://sensai.io/gsc/",
+    "description": "Free MCP server and CLI for read-only access to Google Search Console: list properties, query search performance, export CSV, check sitemaps and inspect indexed URLs.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "SensAI",
+    "tags": [
+      "google-search-console",
+      "seo",
+      "search-analytics",
+      "stdio"
+    ],
+    "official": true,
+    "repository": "https://github.com/sensai-academy/sensai-gsc",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@sensaiio/gsc"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "verified": "2026-12-08"
+  },
+  {
     "name": "Scoopkit",
     "url": "https://github.com/nateslabach/scoopkit-mcp",
     "description": "Hosted AI-industry news server: returns each story once as a taxonomy-classified event with sources and correction history; no key needed to start, Pro adds semantic search.",
