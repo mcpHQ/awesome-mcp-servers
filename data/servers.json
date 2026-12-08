@@ -14081,6 +14081,34 @@
     ]
   },
   {
+    "name": "auttickn",
+    "url": "https://github.com/diego-alexsander/auttickn-skill",
+    "description": "Hosted MCP server that records a narrated tutorial video and a help article with one screenshot per step of a feature, on your published app, from steps your coding agent declares.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "TypeScript",
+    "provider": "auttickn",
+    "tags": [
+      "tutorial",
+      "documentation",
+      "video",
+      "remote",
+      "oauth"
+    ],
+    "official": true,
+    "repository": "https://github.com/diego-alexsander/auttickn-skill",
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.auttickn.com/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "Cloudbrowser MCP",
     "url": "https://cloudbrowser.tv/docs/mcp",
     "description": "Use scoped Playwright tools in a persistent Chrome workspace to navigate Cloudbrowser pages and follow the same desktop in Live View.",
