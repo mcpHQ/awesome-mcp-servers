@@ -14176,6 +14176,35 @@
     ]
   },
   {
+    "name": "cloudmail Email MCP Server",
+    "url": "https://github.com/cloudmail-hq/email-mcp-server",
+    "description": "Official cloudmail email server: read, search, draft, send, reply, forward and schedule email on your own domain, and manage labels, rules and agent inboxes, with every send held for approval.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "cloudmail",
+    "tags": [
+      "email",
+      "inbox",
+      "smtp",
+      "agents"
+    ],
+    "official": true,
+    "repository": "https://github.com/cloudmail-hq/email-mcp-server",
+    "license": "MIT",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@cloudmail/email-mcp-server"
+    },
+    "auth": [
+      "api-key",
+      "oauth"
+    ]
+  },
+  {
     "name": "BeReach",
     "url": "https://bereach.ai/linkedin-claude",
     "description": "Find people and companies that match an ideal customer description, read profiles and post engagers, spot buying signals, find work emails and draft first messages.",
