@@ -2629,6 +2629,34 @@
     "repository": "https://github.com/CSOAI-ORG/councilof-ai"
   },
   {
+    "name": "Marchés du Maroc",
+    "url": "https://marchesdumaroc.com/mcp",
+    "description": "Hosted read-only MCP server for Moroccan public procurement: tenders, purchase orders, buyers, winning companies and price benchmarks.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "AY Automate",
+    "tags": [
+      "morocco",
+      "public-procurement",
+      "tenders",
+      "public-data",
+      "remote"
+    ],
+    "official": false,
+    "repository": "https://github.com/walidboulanouar/marches-du-maroc-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://marchesdumaroc.com/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Court Rules MCP",
     "url": "https://github.com/foklepoint/court-rules-mcp",
     "description": "Read U.S. federal and state court filing rules, local rules, judge standing orders, and court holiday calendars, with a citation back to the source document.",
