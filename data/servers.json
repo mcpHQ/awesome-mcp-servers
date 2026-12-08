@@ -14537,6 +14537,30 @@
     ]
   },
   {
+    "name": "Devplan (devplan.com)",
+    "url": "https://docs.devplan.com/mcp-integration/",
+    "description": "Product memory for AI agents: what customers asked for, what the team decided and what actually shipped, with every answer traced to its source.",
+    "category": "communication-and-productivity",
+    "language": "Other",
+    "provider": "Devplan",
+    "tags": [
+      "product-management",
+      "product-memory",
+      "remote",
+      "oauth"
+    ],
+    "official": true,
+    "endpoints": {
+      "streamableHttp": "https://app.devplan.com/api/v1/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "OutreachGenie",
     "url": "https://github.com/Outreachgenie/outreachgenie-linkedin-mcp",
     "description": "Manage saved prospects, lists, outreach flows and campaign drafts in an OutreachGenie workspace over hosted MCP; requires an account and OAuth or a bearer API key, with broader permissions for API keys.",
