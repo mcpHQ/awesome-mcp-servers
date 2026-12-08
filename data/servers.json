@@ -11487,6 +11487,34 @@
     ]
   },
   {
+    "name": "LandAxis",
+    "url": "https://www.land-axis.com/conector-ia",
+    "description": "Hosted MCP server with zoning and lot data for Curitiba, Brazil: look up a lot by address or tax ID, its zoning parameters, outorga onerosa simulation, neighboring lots and average price per m².",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "LandAxis",
+    "tags": [
+      "real-estate",
+      "zoning",
+      "urban-planning",
+      "brazil",
+      "remote"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://www.land-axis.com/mcp"
+    },
+    "auth": [
+      "none",
+      "oauth"
+    ]
+  },
+  {
     "name": "Metabase MCP Server",
     "url": "https://www.metabase.com/docs/latest/ai/mcp",
     "description": "Query dashboards and explore data in Metabase BI.",
