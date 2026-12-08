@@ -1858,6 +1858,8 @@ Secrets, vulnerability scanning, authentication, and security operations.
   `npm` `supply-chain` `vulnerabilities` `malware` `remote`
 - **[OffSeq Threat Radar](https://radar.offseq.com/api-docs?tab=mcp)** `Official` `JavaScript` — Vulnerability intelligence for agents: CVE search with CISA KEV, EPSS and exploit status, SBOM and lockfile scans, patch-order ranking, IOC checks and monitored-host findings.  
   `vulnerability-intelligence` `cve` `sbom` `threat-intelligence`
+- **[OLEG Verification & Security Audit](https://x402.fored.id)** `Official` `TypeScript` — Hosted remote MCP server for DNS/TLS & security-header audits, GitHub supply-chain trust scoring, and x402 compliance probing paid per call via Base USDC (no API key). ([source](https://github.com/foredstudio/oleg-x402-tools))  
+  `security` `dns` `tls` `x402` `remote`
 - **[OmniForge Launch Audit MCP](https://github.com/zColdWater/mcp-launch-audit)** `Official` `JavaScript` — Read-only pre-deploy web security, Supabase RLS, SPF/DKIM/DMARC email DNS, RDAP domain, and llms.txt readiness MCP server.  
   `security` `dns` `dmarc` `supabase` `devtools`
 - **[OpenBait Lookalike Domains](https://openbait.com/tools/typosquat-check)** `Official` `Go` — Hosted MCP server that lists lookalike domains of a brand's website and shows which resolve in DNS and what their front page shows.  
