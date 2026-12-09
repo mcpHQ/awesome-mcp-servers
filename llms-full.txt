@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1281 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1282 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -6295,6 +6295,23 @@ Read Mailcoach email lists, subscribers, campaigns, statistics and transactional
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://mcp.mailcoach.app
+
+### Mailtrap MCP
+
+Official Mailtrap server to send transactional and bulk email, manage templates, contacts, domains, webhooks and suppressions, and read email logs and sending stats.
+
+- URL: https://github.com/mailtrap/mailtrap-mcp
+- Language: TypeScript
+- Provider: Mailtrap
+- Official: yes
+- Tags: email, transactional-email, bulk-email, email-logs
+- Category: Communication and Productivity
+- License: MIT
+- Pricing: freemium
+- Transport: stdio
+- Auth: api-key
+- Install: npx mcp-mailtrap
+- Verified: 2026-12-09
 
 ### MailVeri MCP
 

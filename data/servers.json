@@ -14314,6 +14314,35 @@
     ]
   },
   {
+    "name": "Mailtrap MCP",
+    "url": "https://github.com/mailtrap/mailtrap-mcp",
+    "description": "Official Mailtrap server to send transactional and bulk email, manage templates, contacts, domains, webhooks and suppressions, and read email logs and sending stats.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "Mailtrap",
+    "tags": [
+      "email",
+      "transactional-email",
+      "bulk-email",
+      "email-logs"
+    ],
+    "official": true,
+    "repository": "https://github.com/mailtrap/mailtrap-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "mcp-mailtrap"
+    },
+    "auth": [
+      "api-key"
+    ],
+    "verified": "2026-12-09"
+  },
+  {
     "name": "NotFair",
     "url": "https://github.com/nowork-studio/NotFair",
     "description": "Open-source Claude Code agent skills for SEO, GEO, Google Ads, and Meta Ads, connecting to live data via Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP.",
