@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1225 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1226 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -1546,6 +1546,23 @@ AI personas test a web app in a real browser and return findings and fix prompts
 - Auth: api-key, oauth
 - Install: npx github:YaakovTzedek/persqo-mcp
 - Streamable HTTP endpoint: https://persqo.com/api/mcp
+
+### Playbook MCP
+
+Hosted MCP server with field-tested playbooks on launching, growing and shipping software that a coding agent can list, search and read chapter by chapter.
+
+- URL: https://playbookmcp.com
+- Language: Other
+- Provider: Halberd LLC
+- Official: yes
+- Tags: playbooks, agent-skills, devtools, remote
+- Category: Developer Tools and Code Intelligence
+- Repository: https://github.com/HalberdLLC/playbook-plugin
+- License: proprietary
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: none, api-key
+- Streamable HTTP endpoint: https://playbookmcp.com/mcp
 
 ### pluginscope
 

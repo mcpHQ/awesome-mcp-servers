@@ -13703,6 +13703,34 @@
     "repository": "https://github.com/crawlbrulee/crawlbrulee-mcp"
   },
   {
+    "name": "Playbook MCP",
+    "url": "https://playbookmcp.com",
+    "description": "Hosted MCP server with field-tested playbooks on launching, growing and shipping software that a coding agent can list, search and read chapter by chapter.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Other",
+    "provider": "Halberd LLC",
+    "tags": [
+      "playbooks",
+      "agent-skills",
+      "devtools",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/HalberdLLC/playbook-plugin",
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://playbookmcp.com/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ]
+  },
+  {
     "name": "Network Sketcher",
     "url": "https://github.com/cisco-open/network-sketcher",
     "description": "Local-first MCP server for AI-driven network design, L1/L2/L3 topology diagrams, device tables, and AI Context generation.",
