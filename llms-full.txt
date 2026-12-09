@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1225 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1226 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -7988,6 +7988,23 @@ Temporal knowledge graphs for agent memory and context building.
 - Official: yes
 - Tags: knowledge-graph, memory, temporal
 - Category: AI, Agents, and Memory
+
+### Hemmingway
+
+Draft, rewrite, and audit prose via remote Streamable HTTP MCP or local stdio with Hemmingway Cloud models and offline AI-cliche scanning.
+
+- URL: https://hemmingway.io/mcp/
+- Language: JavaScript
+- Provider: Hemmingway
+- Official: yes
+- Tags: writing, prose, editing, openai-compatible, remote
+- Category: AI, Agents, and Memory
+- Repository: https://github.com/lukeckprobierts/hemmingway-mcp-server
+- License: MIT
+- Pricing: freemium
+- Transport: stdio, streamable-http
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://hemmingway.io/api/mcp
 
 ### House AI
 
