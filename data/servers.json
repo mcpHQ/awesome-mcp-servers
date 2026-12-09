@@ -19961,6 +19961,23 @@
     ]
   },
   {
+    "name": "MCPfinder",
+    "url": "https://mcpfinder.dev/",
+    "description": "MCP server that finds MCP servers: searches the Official MCP Registry and Glama, shows trust signals for each candidate, and writes the client install config. Local stdio via npx, or hosted Streamable HTTP.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "JavaScript",
+    "provider": "MCPfinder",
+    "tags": ["discovery", "registry", "search", "install-config", "devtools"],
+    "official": false,
+    "repository": "https://github.com/mcpfinder/mcpfinder",
+    "license": "AGPL-3.0",
+    "pricing": "free",
+    "transport": ["stdio", "streamable-http"],
+    "install": {"command": "npx", "package": "@mcpfinder/server"},
+    "auth": ["none"],
+    "endpoints": {"streamableHttp": "https://mcpfinder.dev/mcp"}
+  },
+  {
     "name": "Weather MCP Server",
     "url": "https://github.com/isdaniel/mcp_weather_server",
     "description": "Fetch current weather and forecasts from public weather APIs.",
