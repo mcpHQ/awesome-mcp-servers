@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1225 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1226 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -1965,6 +1965,21 @@ Read files at a pinned Git revision and submit changes that survive workspace cl
 - Repository: https://github.com/ArtAndrew/TreeHarbor
 - License: source-available
 - Transport: stdio
+
+### uberdesigner
+
+Hosted MCP server that connects AI coding tools to 400+ designed website templates: name a template or describe a site and the agent builds it from a finished design.
+
+- URL: https://registry.modelcontextprotocol.io/v0.1/servers/ai.uberdesigner%2Flibrary/versions/latest
+- Language: Other
+- Provider: ubernatural
+- Official: yes
+- Tags: website-templates, web-design, frontend, remote
+- Category: Developer Tools and Code Intelligence
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://uberdesigner.ai/api/mcp
 
 ### UI Verify MCP Server
 

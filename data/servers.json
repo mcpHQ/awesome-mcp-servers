@@ -13400,6 +13400,31 @@
     ]
   },
   {
+    "name": "uberdesigner",
+    "url": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.uberdesigner%2Flibrary/versions/latest",
+    "description": "Hosted MCP server that connects AI coding tools to 400+ designed website templates: name a template or describe a site and the agent builds it from a finished design.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Other",
+    "provider": "ubernatural",
+    "tags": [
+      "website-templates",
+      "web-design",
+      "frontend",
+      "remote"
+    ],
+    "official": true,
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://uberdesigner.ai/api/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "TranscriptLab",
     "url": "https://transcriptlab.dev/mcp",
     "description": "Pull timestamped YouTube captions, transcribe public audio and video links, search saved transcripts, export TXT/JSON/SRT/VTT/Markdown, and run batch jobs.",
