@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1225 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1229 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -396,6 +396,8 @@ Links under each category point at the upstream project, docs, or registry page.
 - [Vercel MCP Server](https://vercel.com/docs/agent-resources/vercel-mcp): Deploy and manage Vercel projects and deployments from AI clients. (Other, official)
 - [Webprompter.ai MCP](https://webprompter.ai): Deploy static sites and connect custom domains from coding agents over hosted MCP. (TypeScript, official)
 - [while.sh](https://while.sh/en/docs/get-started/connect-your-agent/): Deploy and share tools built with Claude or ChatGPT: your team, a client or everyone. Your AI agent deploys each tool with its PostgreSQL database, file storage and scheduled jobs, then reads its logs. Hosted in France, no sign-up. (TypeScript, official)
+- [ZeroLog Firmware Index](https://firmware-index.zerolog.ch/api-docs): Read-only MCP server for vendor-neutral hardware firmware lookups, security advisories, errata tracking, and lifecycle checks across servers, storage, networking, and UPS hardware. (Other, official)
+- [ZeroLog Infrastructure Reference](https://infrastructure-reference.zerolog.ch/api-docs): Read-only MCP server for searching SNMP OIDs, IETF and vendor MIB trees, hardware events, and platform error codes with explicit ambiguity notices. (Other, official)
 
 ## Communication and Productivity
 
@@ -870,6 +872,7 @@ Links under each category point at the upstream project, docs, or registry page.
 - [Pandex](https://www.pandex.io/docs): Official legislation and case law for AI agents (EU, UK, DE, FR, ES, NL, AT, CH and more): every past version with dates, citations linked to the passage. Remote MCP, free tier. (Python, official)
 - [Polish MCP Servers](https://github.com/kamilkaczmareksolutions/polish-mcp-servers): Stdio server with 12 read-only tools for Polish law and public registers (Sejm ELI acts, SAOS judgments, tenders, building permits, land parcels and zoning), each running a public Apify Actor billed to your Apify account. (TypeScript)
 - [US Code MCP](https://github.com/lrehmann/uscode-mcp): Read-only U.S. Code search, section retrieval, and title browsing with citations linked to uscode.ecfr.io and published OLRC release metadata; independent OLRC corpus mirror, not a government service. (TypeScript)
+- [ZeroLog Public Records Observatory](https://records.zerolog.ch/api): Read-only MCP server for searching Swiss and European public procurement notices, parliamentary items, legal publications, and official gazettes with source provenance links. (Other, official)
 
 ## Security and Identity
 
@@ -1199,6 +1202,7 @@ Links under each category point at the upstream project, docs, or registry page.
 - [WISEPIM Commerce Reference](https://github.com/lldiegon/wisepim-commerce-mcp): Look up HS headings, read marketplace listing requirements, and screen environmental claims in product copy offline. (TypeScript, official)
 - [Worklittle Jobs](https://github.com/worklittle/jobs-mcp): Search 7.5M+ open jobs from over 52,000 company career pages by title, location, salary and visa sponsorship, and apply to jobs for the user from their connected Worklittle account. (Other, official)
 - [ZeroAi MCP](https://github.com/shaodianzuo-code/zeroai-mcp): Read-only stdio MCP server for the ZeroAi storefront: search AI membership and CDK products, check stock, get purchase links. No orders or payments, no API key. 质保订阅，不保封号. (TypeScript)
+- [ZeroLog Payment Monitor](https://payment-monitor.zerolog.ch/api-docs): Read-only MCP server for live status, incident timelines, and maintenance notices across Swiss and European payment rails including TWINT, SIC, PostFinance, SEPA, T2, and TIPS. (Other, official)
 - [Zovo Invoice Generator](https://github.com/theluckystrike/mcp-invoice-generator): Invoice creation, line items, totals, and PDF-ready billing documents over MCP; also available as a hosted Streamable HTTP endpoint. (TypeScript)
 - [Zovo Invoice MCP](https://github.com/theluckystrike/mcp-servers/tree/main/servers/invoice): Local PDF invoicing with sequential numbering, VAT per rate, and client management; also sold as a hosted streamable endpoint. (TypeScript)
 - [ZUGFeRD-Bereit](https://zugferd-bereit.de/llms.txt): Validates and creates German ZUGFeRD 2.4 PDF/A-3 and XRechnung 3.0.2 e-invoices (EN 16931, KoSIT 1.6.3, veraPDF). Free validation & preview; EUR 1.00 net Single Orders or paid API key. (TypeScript, official)

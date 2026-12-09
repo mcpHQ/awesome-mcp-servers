@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1225-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1229-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -46,13 +46,13 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Developer Tools and Code Intelligence](#developer-tools-and-code-intelligence) (128)
 - [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (117)
 - [Filesystems and Documents](#filesystems-and-documents) (46)
-- [Cloud and Infrastructure](#cloud-and-infrastructure) (45)
+- [Cloud and Infrastructure](#cloud-and-infrastructure) (47)
 - [Communication and Productivity](#communication-and-productivity) (167)
 - [AI, Agents, and Memory](#ai-agents-and-memory) (127)
 - [Data, Analytics, and BI](#data-analytics-and-bi) (155)
-- [Legal and Court Data](#legal-and-court-data) (13)
+- [Legal and Court Data](#legal-and-court-data) (14)
 - [Security and Identity](#security-and-identity) (58)
-- [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (268)
+- [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (269)
 - [Utilities and Examples](#utilities-and-examples) (67)
 - [Logistics and Shipping](#logistics-and-shipping) (4)
 
@@ -829,6 +829,10 @@ Manage cloud resources, deploy services, and operate infrastructure.
   `hosting` `static-sites` `deploy` `domains` `remote`
 - **[while.sh](https://while.sh/en/docs/get-started/connect-your-agent/)** `Official` `TypeScript` — Deploy and share tools built with Claude or ChatGPT: your team, a client or everyone. Your AI agent deploys each tool with its PostgreSQL database, file storage and scheduled jobs, then reads its logs. Hosted in France, no sign-up. ([source](https://github.com/while-sh/while))  
   `paas` `deployment` `hosting` `postgres` `remote`
+- **[ZeroLog Firmware Index](https://firmware-index.zerolog.ch/api-docs)** `Official` `Other` — Read-only MCP server for vendor-neutral hardware firmware lookups, security advisories, errata tracking, and lifecycle checks across servers, storage, networking, and UPS hardware.  
+  `firmware` `hardware` `security-advisories` `infrastructure` `remote`
+- **[ZeroLog Infrastructure Reference](https://infrastructure-reference.zerolog.ch/api-docs)** `Official` `Other` — Read-only MCP server for searching SNMP OIDs, IETF and vendor MIB trees, hardware events, and platform error codes with explicit ambiguity notices.  
+  `snmp` `mib` `oid` `networking` `remote`
 
 <a id="communication-and-productivity"></a>
 
@@ -1781,6 +1785,8 @@ Court records, legal research, case search, and judicial workflow data.
   `legal` `court-data` `poland` `public-registers` `apify`
 - **[US Code MCP](https://github.com/lrehmann/uscode-mcp)** `TypeScript` — Read-only U.S. Code search, section retrieval, and title browsing with citations linked to uscode.ecfr.io and published OLRC release metadata; independent OLRC corpus mirror, not a government service.  
   `legal` `statutes` `us-code` `citations`
+- **[ZeroLog Public Records Observatory](https://records.zerolog.ch/api)** `Official` `Other` — Read-only MCP server for searching Swiss and European public procurement notices, parliamentary items, legal publications, and official gazettes with source provenance links.  
+  `public-records` `procurement` `legislation` `switzerland` `remote`
 
 <a id="security-and-identity"></a>
 
@@ -2441,6 +2447,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `jobs` `recruiting` `remote` `oauth`
 - **[ZeroAi MCP](https://github.com/shaodianzuo-code/zeroai-mcp)** `TypeScript` — Read-only stdio MCP server for the ZeroAi storefront: search AI membership and CDK products, check stock, get purchase links. No orders or payments, no API key. 质保订阅，不保封号.  
   `ecommerce` `storefront` `catalog` `read-only` `stdio`
+- **[ZeroLog Payment Monitor](https://payment-monitor.zerolog.ch/api-docs)** `Official` `Other` — Read-only MCP server for live status, incident timelines, and maintenance notices across Swiss and European payment rails including TWINT, SIC, PostFinance, SEPA, T2, and TIPS.  
+  `payments` `status-monitoring` `switzerland` `sepa` `remote`
 - **[Zovo Invoice Generator](https://github.com/theluckystrike/mcp-invoice-generator)** `TypeScript` — Invoice creation, line items, totals, and PDF-ready billing documents over MCP; also available as a hosted Streamable HTTP endpoint.  
   `invoice` `billing` `pdf`
 - **[Zovo Invoice MCP](https://github.com/theluckystrike/mcp-servers/tree/main/servers/invoice)** `TypeScript` — Local PDF invoicing with sequential numbering, VAT per rate, and client management; also sold as a hosted streamable endpoint. ([source](https://github.com/theluckystrike/mcp-servers))  
