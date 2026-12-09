@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1225 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1226 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -8370,6 +8370,24 @@ Deterministic long-term memory and polyglot code intelligence MCP server with 32
 - Auth: api-key, oauth
 - Install: npx @kolivri/memoreal-mcp
 - Streamable HTTP endpoint: https://mcp.memoreal.kolivri.com/v1/mcp
+
+### MemoryRouter
+
+Hosted memory vault shared across the AI clients a person connects: search, save, consolidate and inspect memories over MCP, with per-user OAuth and a chosen vault.
+
+- URL: https://memoryrouter.ai/mcp
+- Language: TypeScript
+- Provider: MemoryRouter
+- Official: yes
+- Tags: memory, remote, persistent-context, oauth
+- Category: AI, Agents, and Memory
+- Repository: https://github.com/John-Rood/memoryrouter-sdk
+- License: proprietary
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth
+- Verified: 2026-12-09
+- Streamable HTTP endpoint: https://mcp.memoryrouter.ai/mcp
 
 ### MindPal
 
