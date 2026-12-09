@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1225-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1226-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -45,7 +45,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Databases and Storage](#databases-and-storage) (19)
 - [Developer Tools and Code Intelligence](#developer-tools-and-code-intelligence) (128)
 - [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (117)
-- [Filesystems and Documents](#filesystems-and-documents) (46)
+- [Filesystems and Documents](#filesystems-and-documents) (47)
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (45)
 - [Communication and Productivity](#communication-and-productivity) (167)
 - [AI, Agents, and Memory](#ai-agents-and-memory) (127)
@@ -688,6 +688,8 @@ Read and write files, convert documents, and connect to knowledge bases.
   `c2pa` `provenance` `metadata` `ai-detection` `remote`
 - **[JustFill PDF Forms](https://justfill.app/mcp)** `Official` `Python` — Detect, visually preview, and fill fields in flat, scanned, and AcroForm PDF forms with reusable templates. ([source](https://github.com/mrmaciej1/justfill-mcp))  
   `pdf` `forms` `documents` `ocr` `templates`
+- **[KDP Preflight MCP](https://github.com/xiaomo945/kdp-preflight-mcp)** `Official` `JavaScript` — Zero-dependency local MCP server and CLI that computes Amazon KDP paperback spine width, 300-DPI cover wrap dimensions, interior bleed/gutter specs, and royalty estimates.  
+  `amazon-kdp` `self-publishing` `pdf-preflight` `bleed` `cover-wrap`
 - **[Knovum MCP Server](https://github.com/madebyzan/knovum)** `Official` `Rust` — Loopback MCP server built into the Knovum desktop app that lets AI clients search and read a local knowledge base of notes, PDFs and audio transcripts.  
   `notes` `knowledge-base` `local-first` `documents` `offline`
 - **[Koru MCP Server](https://github.com/koruworks/mono)** `Official` `Rust` — Search and read documents and files, and create and edit documents, in the local database of the Koru notes, docs and files app.  
