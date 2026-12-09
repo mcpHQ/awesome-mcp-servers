@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1225 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1226 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -891,6 +891,22 @@ Retrieve version-specific developer documentation and original source links thro
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://docsy.remcp.site/mcp/registry
+
+### Dotslug
+
+Hosted MCP server for domain availability across 30+ TLDs, 30 developer and social handles with 3-state verdicts, and neutral 7-registrar renewal and 3-year pricing (zero affiliates).
+
+- URL: https://dotslug.com/mcp-server
+- Language: TypeScript
+- Provider: Dotslug
+- Official: yes
+- Tags: domains, usernames, rdap, remote, api-key
+- Category: Developer Tools and Code Intelligence
+- License: proprietary
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: none, api-key
+- Streamable HTTP endpoint: https://dotslug.com/mcp
 
 ### DVERA
 
