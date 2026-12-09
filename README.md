@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1225-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1226-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -52,7 +52,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Data, Analytics, and BI](#data-analytics-and-bi) (155)
 - [Legal and Court Data](#legal-and-court-data) (13)
 - [Security and Identity](#security-and-identity) (58)
-- [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (268)
+- [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (269)
 - [Utilities and Examples](#utilities-and-examples) (67)
 - [Logistics and Shipping](#logistics-and-shipping) (4)
 
@@ -2147,6 +2147,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `jobs` `recruiting` `resumes` `self-hosted`
 - **[HireLayer](https://github.com/HireLayer/hirelayer-mcp)** `Official` `TypeScript` — Parse resumes and CVs into structured JSON, extract weighted criteria from a job description, match and rank candidates with per-criterion explanations, and normalize skills.  
   `recruiting` `resume-parsing` `hiring` `remote` `oauth`
+- **[Hostemi: AI Short-Term Rental Manager](https://hostemi.com/docs/mcp)** `Official` `TypeScript` — Hosted MCP server for vacation rentals: one calendar, prices and minimum stays across Airbnb, Booking.com, Vrbo and more, plus bookings, guest messages, reviews and reports, with every change previewed for the host first. ([source](https://github.com/norbertlevente/hostemi-agent))  
+  `vacation-rental` `property-management` `airbnb` `booking` `remote`
 - **[HubSpot MCP Server](https://developers.hubspot.com/docs/apps/developer-platform/build-apps/integrate-with-the-remote-hubspot-mcp-server)** `Official` `TypeScript` — Access HubSpot contacts, deals, and marketing automation data.  
   `crm` `marketing` `sales`
 - **[Inbox eSIM](https://inboxesim.com/mcp-docs)** `Official` `TypeScript` — Find travel eSIM plans for about 200 places, compare brands' prices, check a phone for eSIM support and get a checkout link the traveller pays on.  
