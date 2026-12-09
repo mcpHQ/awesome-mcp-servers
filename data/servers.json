@@ -11356,6 +11356,32 @@
     ]
   },
   {
+    "name": "Hostemi: AI Short-Term Rental Manager",
+    "url": "https://hostemi.com/docs/mcp",
+    "description": "Hosted MCP server for vacation rentals: one calendar, prices and minimum stays across Airbnb, Booking.com, Vrbo and more, plus bookings, guest messages, reviews and reports, with every change previewed for the host first.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "Hostemi",
+    "tags": [
+      "vacation-rental",
+      "property-management",
+      "airbnb",
+      "booking",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/norbertlevente/hostemi-agent",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.hostemi.com/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "MELRA",
     "url": "https://github.com/XAGI-Lab/melra",
     "description": "Local MCP runtime for agent tool calls that rechecks policy and scoped approvals, verifies declared outcomes, records redacted receipts, and parks interrupted writes for reconciliation.",
