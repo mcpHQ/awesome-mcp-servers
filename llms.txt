@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1225 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1226 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -501,6 +501,7 @@ Links under each category point at the upstream project, docs, or registry page.
 - [PlaceCall](https://github.com/voygr-tech/placecall): VOYGR's hosted MCP server whose voice agent places real outbound calls to US businesses for reservations, appointments, inquiries and quotes, gets through phone menus and hold, and reports back the outcome, transcript and recording. (Python, official)
 - [Polidict](https://polidict.com): Official hosted MCP server for the Polidict vocabulary app: save words to your vocabulary, look up meanings and images, and practice them with FSRS spaced repetition. (TypeScript, official)
 - [Postbag MCP Server](https://github.com/faahim/postbag): Open-source agent-native form backend that receives contact-form POSTs, stores submissions with status, and delivers to email, Telegram, or webhooks. (TypeScript)
+- [Postemi: AI Social Media Scheduler](https://postemi.com/docs/mcp): Hosted MCP server to plan, write and schedule posts to Facebook, Instagram, TikTok, LinkedIn, YouTube, X, Threads, Pinterest and 28 more platforms from one calendar, with previews, rescheduling, retries and analytics. (TypeScript, official)
 - [Postmately](https://postmately.com/en/mcp-social-media/): Make carousels and short videos, schedule and publish social posts to TikTok, YouTube, Instagram, Telegram, VK and other networks, and read post metrics. (TypeScript, official)
 - [PostOnce](https://docs.postonce.to/mcp/docs): Official remote MCP server to post and schedule one video or image to many social networks, including Instagram, TikTok, YouTube, X, LinkedIn, Facebook, Threads, Pinterest and Bluesky. (TypeScript, official)
 - [Posty: Social Media Scheduler](https://posty.hu/en/docs/mcp): Hosted MCP server to write, schedule and publish posts to 20 social platforms, including Facebook, Instagram, X, LinkedIn, TikTok and YouTube, with a content calendar and full-quality media uploads. (TypeScript, official)

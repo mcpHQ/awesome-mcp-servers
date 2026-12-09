@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1225 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1226 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -6470,6 +6470,21 @@ Open-source agent-native form backend that receives contact-form POSTs, stores s
 - Official: no
 - Tags: forms, email, webhooks, self-hosted
 - Category: Communication and Productivity
+
+### Postemi: AI Social Media Scheduler
+
+Hosted MCP server to plan, write and schedule posts to Facebook, Instagram, TikTok, LinkedIn, YouTube, X, Threads, Pinterest and 28 more platforms from one calendar, with previews, rescheduling, retries and analytics.
+
+- URL: https://postemi.com/docs/mcp
+- Language: TypeScript
+- Provider: Postemi
+- Official: yes
+- Tags: social-media, scheduling, publishing, content-calendar, remote
+- Category: Communication and Productivity
+- Repository: https://github.com/norbertlevente/postemi-agent
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://mcp.postemi.com/mcp
 
 ### Postmately
 
