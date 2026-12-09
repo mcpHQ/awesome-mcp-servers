@@ -1,4 +1,6 @@
 [
+{"name":"Yirla","url":"https://github.com/sschnaars/yirla-mcp","description":"AI paid media analyst: competitor ad intelligence across over 20 million advertisers plus read-only analysis of your LinkedIn, Google, Meta, Reddit, TikTok, and OpenAI ad accounts.","category":"data-analytics-and-bi","language":"Other","provider":"Yirla","tags":["advertising","paid-media","competitor-analysis","remote"],"official":true,"repository":"https://github.com/sschnaars/yirla-mcp","transport":["streamable-http"],"endpoints":{"streamableHttp":"https://mcp.yirla.com/mcp"},"auth":["oauth"]},
+
   {
     "name": "Silicon Teahouse",
     "url": "https://github.com/ikingst-ops/silicon-teahouse",
