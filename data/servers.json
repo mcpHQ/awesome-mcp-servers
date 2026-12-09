@@ -14176,6 +14176,35 @@
     ]
   },
   {
+    "name": "getmcpindex-mcp",
+    "url": "https://github.com/tekvisions/getmcpindex-mcp",
+    "description": "Read-only search of 35,000+ active MCP servers from getmcpindex.com with install commands for Claude Code, Cursor, Codex and Gemini CLI.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "TypeScript",
+    "provider": "Kymata Labs",
+    "tags": [
+      "mcp-directory",
+      "search",
+      "install",
+      "read-only",
+      "registry"
+    ],
+    "official": false,
+    "repository": "https://github.com/tekvisions/getmcpindex-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "getmcpindex-mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "BeReach",
     "url": "https://bereach.ai/linkedin-claude",
     "description": "Find people and companies that match an ideal customer description, read profiles and post engagers, spot buying signals, find work emails and draft first messages.",

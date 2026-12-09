@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1225 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1226 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -997,6 +997,22 @@ Deterministic runtime flight recorder, AST blast-radius analyzer, and causal cra
 - Official: no
 - Tags: debugging, devtools, python, typescript, testing
 - Category: Developer Tools and Code Intelligence
+
+### getmcpindex-mcp
+
+Read-only search of 35,000+ active MCP servers from getmcpindex.com with install commands for Claude Code, Cursor, Codex and Gemini CLI.
+
+- URL: https://github.com/tekvisions/getmcpindex-mcp
+- Language: TypeScript
+- Provider: Kymata Labs
+- Official: no
+- Tags: mcp-directory, search, install, read-only, registry
+- Category: Developer Tools and Code Intelligence
+- License: MIT
+- Pricing: free
+- Transport: stdio
+- Auth: none
+- Install: npx getmcpindex-mcp
 
 ### GitHub MCP Server
 
