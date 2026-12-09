@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1225-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1226-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -48,7 +48,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Filesystems and Documents](#filesystems-and-documents) (46)
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (45)
 - [Communication and Productivity](#communication-and-productivity) (167)
-- [AI, Agents, and Memory](#ai-agents-and-memory) (127)
+- [AI, Agents, and Memory](#ai-agents-and-memory) (128)
 - [Data, Analytics, and BI](#data-analytics-and-bi) (155)
 - [Legal and Court Data](#legal-and-court-data) (13)
 - [Security and Identity](#security-and-identity) (58)
@@ -1273,6 +1273,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `agents` `capabilities` `media-generation` `receipts`
 - **[Hyperconsciousness](https://github.com/louis030195/hyperconsciousness)** `Rust` — Developer-alpha encrypted knowledge store with MCP search and retrieval through scoped, expiring grants.  
   `memory` `knowledge` `encryption` `local`
+- **[HyperFrames by HeyGen](https://hyperframes.heygen.com/guides/mcp)** `Official` `Other` — Official hosted HyperFrames server: make, revise and render MP4 videos from a chat, built as HTML compositions with the open-source HyperFrames framework.  
+  `ai-video` `video-generation` `html-to-video` `remote`
 - **[I2v.ai MCP Server](https://i2v.ai/docs/mcp)** `Official` `TypeScript` — Generate images and videos with 12 image models and 16 video models through 13 tools covering cost estimates, capped job submission, polling, and usage. ([source](https://github.com/i2v-ai/i2v-mcp))  
   `image-generation` `video-generation` `media` `remote`
 - **[imageat](https://github.com/incendies/imageat-mcp)** `Official` `Other` — AI image generation and editing, video, and 20+ image-edit tools. Run `npx @imageat/mcp` with an API key, or use the hosted Streamable HTTP server with OAuth. Credits per generation.  
