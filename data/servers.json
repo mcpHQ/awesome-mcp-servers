@@ -13529,6 +13529,33 @@
     ]
   },
   {
+    "name": "QuoteMem",
+    "url": "https://quotemem.github.io/QuoteMem/",
+    "description": "Local long-term memory for AI agents where each memory keeps the exact quote it came from, with versioned updates, history and provenance lookup, and a two-step forget.",
+    "category": "ai-agents-and-memory",
+    "language": "Python",
+    "provider": "QuoteMem",
+    "tags": [
+      "memory",
+      "provenance",
+      "local-first"
+    ],
+    "official": true,
+    "repository": "https://github.com/QuoteMem/QuoteMem",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "quotemem"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Apidly MCP Server",
     "url": "https://github.com/apidly-ltd/apidly-mcp",
     "description": "Manages Apidly, the AI developer platform, from an AI assistant; read-only by default, with optional writes.",
