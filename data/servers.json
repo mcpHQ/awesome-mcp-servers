@@ -7008,6 +7008,23 @@
     "repository": "https://github.com/Johnnnmai/interview-questions-mcp"
   },
   {
+    "name": "MemoryRouter",
+    "url": "https://memoryrouter.ai/mcp",
+    "description": "Hosted memory vault shared across the AI clients a person connects: search, save, consolidate and inspect memories over MCP, with per-user OAuth and a chosen vault.",
+    "category": "ai-agents-and-memory",
+    "language": "TypeScript",
+    "provider": "MemoryRouter",
+    "tags": ["memory", "remote", "persistent-context", "oauth"],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "paid",
+    "transport": ["streamable-http"],
+    "endpoints": {"streamableHttp": "https://mcp.memoryrouter.ai/mcp"},
+    "auth": ["oauth"],
+    "repository": "https://github.com/John-Rood/memoryrouter-sdk",
+    "verified": "2026-12-09"
+  },
+  {
     "name": "BORME API",
     "url": "https://github.com/bormeapi/borme-mcp",
     "description": "Spain's company registry gazette (BORME) as typed events: more than 9.6 million events since 2009, with company, officer and insolvency lookups, over a hosted Streamable HTTP server with an API key or OAuth.",
