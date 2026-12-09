@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1225 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1226 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -16685,6 +16685,22 @@ Geocoding, directions, and place search via Google Maps.
 - Tags: maps, location, geo
 - Category: Utilities and Examples
 - Repository: https://github.com/modelcontextprotocol/servers-archived
+
+### Hàbil
+
+Remote MCP server for public holidays, business-day maths and business-hours SLA deadlines in 250 countries and 70+ market calendars, plus Spanish legal deadlines.
+
+- URL: https://github.com/bartomeuagusti-prog/habil-api
+- Language: JavaScript
+- Provider: CHEFANDVIP SL
+- Official: yes
+- Tags: holidays, business-days, calendar, sla, remote
+- Category: Utilities and Examples
+- License: MIT
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: none, api-key
+- Streamable HTTP endpoint: https://habil-api.mute-bush-e248.workers.dev/mcp
 
 ### Headshot Photo Check
 
