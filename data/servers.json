@@ -9035,6 +9035,32 @@
     ]
   },
   {
+    "name": "Deep Blue Alpha",
+    "url": "https://deepbluealpha.io/mcp",
+    "description": "Read-only Ethereum whale-flow data from 20,000+ tracked whale wallets: per-token flows, recent large moves and a daily sentiment index, each move labelled as an exchange deposit, exchange withdrawal or DEX swap.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Python",
+    "provider": "Deep Blue Alpha",
+    "tags": [
+      "ethereum",
+      "on-chain",
+      "whale-tracking",
+      "crypto",
+      "remote"
+    ],
+    "official": true,
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://deepbluealpha.io/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Toolbox POD",
     "url": "https://toolboxpod.com/docs/mcp",
     "description": "Design custom tees and hoodies, see mockups, and order prints made and shipped from Utah: price an order and get a checkout link to pay on toolboxpod.com.",
