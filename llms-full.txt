@@ -3402,6 +3402,22 @@ Read-only web data for AI agents: YouTube transcripts and comments, TikTok, Inst
 - Auth: api-key
 - Install: npx scrapingrabbit-mcp
 
+### SearchApi
+
+Official hosted MCP server for real-time search results as structured JSON: Google (web, Maps, Shopping, Flights, Hotels, News, Scholar, Jobs, Trends), Bing, YouTube, Amazon and 100+ other engines.
+
+- URL: https://www.searchapi.io/integrations/mcp
+- Language: Other
+- Provider: SearchApi
+- Official: yes
+- Tags: search, serp, google, web, remote
+- Category: Browsers, Search, and Web Automation
+- Repository: https://github.com/SearchApi/searchapi-mcp
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://www.searchapi.io/mcp
+
 ### Selan MCP Extension
 
 Chrome extension plus hosted MCP server that lets MCP clients open and use tabs in your own signed-in Chrome, only in its own tab group and only on sites you allow; free, no account.

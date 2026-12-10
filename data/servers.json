@@ -13732,6 +13732,34 @@
     "repository": "https://github.com/crawlbrulee/crawlbrulee-mcp"
   },
   {
+    "name": "SearchApi",
+    "url": "https://www.searchapi.io/integrations/mcp",
+    "description": "Official hosted MCP server for real-time search results as structured JSON: Google (web, Maps, Shopping, Flights, Hotels, News, Scholar, Jobs, Trends), Bing, YouTube, Amazon and 100+ other engines.",
+    "category": "browsers-search-and-web-automation",
+    "language": "Other",
+    "provider": "SearchApi",
+    "tags": [
+      "search",
+      "serp",
+      "google",
+      "web",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/SearchApi/searchapi-mcp",
+    "pricing": "freemium",
+    "endpoints": {
+      "streamableHttp": "https://www.searchapi.io/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "Network Sketcher",
     "url": "https://github.com/cisco-open/network-sketcher",
     "description": "Local-first MCP server for AI-driven network design, L1/L2/L3 topology diagrams, device tables, and AI Context generation.",
