@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1226 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1261 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -468,6 +468,22 @@ Zero-dependency MCP server that asks a second cloud or local OpenAI-compatible m
 - Transport: stdio
 - Verified: 2026-11-25
 
+### AiSCent
+
+App Store release assistant for AI clients: App Store Connect metadata, localization, screenshots, StoreKit and readiness checks.
+
+- URL: https://aiscentmcp.com
+- Language: TypeScript
+- Provider: SMAT Designs
+- Official: yes
+- Tags: app-store, ios, localization, screenshots
+- Category: Developer Tools and Code Intelligence
+- License: proprietary
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://aiscentmcp.com/mcp
+
 ### Animate4Me
 
 Official hosted MCP server for Animate4Me: turn your picture into a ready Spine 2D animation, edit it in plain words, split a one-piece picture into moving parts, and save the Spine files into your project.
@@ -527,6 +543,23 @@ Manage Google Play Console, App Store Connect and AdMob through their official A
 - Tags: google-play, app-store-connect, admob, mobile, local-stdio
 - Category: Developer Tools and Code Intelligence
 - Transport: stdio
+
+### AppDev Atlas
+
+Apple developer intelligence for coding agents: WWDC sessions, Swift and SwiftUI, HIG and App Review guidance across 45 read-only tools.
+
+- URL: https://wwdcmcp.smatdesigns.com
+- Language: TypeScript
+- Provider: SMAT Designs
+- Official: yes
+- Tags: apple, wwdc, swift, documentation
+- Category: Developer Tools and Code Intelligence
+- Repository: https://github.com/jabbertones-cloud/wwdc-mcp-server
+- License: MIT
+- Pricing: free
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://wwdc-mcp.smatdesigns.com/mcp
 
 ### Apple Docs 2.0 MCP
 
@@ -1979,6 +2012,22 @@ Review a pull request's visual diffs, read the AI judge's verdict on each change
 - Transport: streamable-http
 - Streamable HTTP endpoint: https://uiverify.ai/api/mcp
 
+### Unloopr
+
+Code coach for AI-generated code: history-backed incident research, static checks on unified diffs, coaching cycles and fix verification.
+
+- URL: https://unloopr.com
+- Language: Python
+- Provider: SMAT Designs
+- Official: yes
+- Tags: code-review, static-analysis, coaching
+- Category: Developer Tools and Code Intelligence
+- License: proprietary
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://mcp.unloopr.com/mcp
+
 ### unslop
 
 Design-craft linter with 72 rules for CSS, Tailwind and React that audits contrast, typography and spacing, exposed to MCP clients through 4 tools.
@@ -2062,6 +2111,24 @@ WordPress MCP server with typed tools for page builders, WooCommerce and SEO plu
 - Transport: streamable-http
 - Auth: oauth, api-key
 - Streamable HTTP endpoint: https://widejoin.com/mcp
+
+### Wunderlust
+
+Search hand-picked sites, skills, UI components and AI tools, with the idea worth exploring and its caveats.
+
+- URL: https://wunderlust.xyz/connect
+- Language: JavaScript
+- Provider: Wunderlust
+- Official: yes
+- Tags: design, inspiration, remote, cursor, claude
+- Category: Developer Tools and Code Intelligence
+- Repository: https://github.com/wunderlustxyz/wunderlust
+- License: MIT
+- Pricing: free
+- Transport: streamable-http
+- Auth: none
+- Verified: 2026-12-05
+- Streamable HTTP endpoint: https://wunderlust.xyz/api/mcp
 
 ### xbox-codemode
 
@@ -11641,6 +11708,20 @@ Remote MCP server on Apify that returns a website's or advertiser's Google ads f
 - Auth: api-key
 - Streamable HTTP endpoint: https://xsi--google-ads-transparency.apify.actor/mcp
 
+### Yirla
+
+AI paid media analyst: competitor ad intelligence across over 20 million advertisers plus read-only analysis of your LinkedIn, Google, Meta, Reddit, TikTok, and OpenAI ad accounts.
+
+- URL: https://github.com/sschnaars/yirla-mcp
+- Language: Other
+- Provider: Yirla
+- Official: yes
+- Tags: advertising, paid-media, competitor-analysis, remote
+- Category: Data, Analytics, and BI
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://mcp.yirla.com/mcp
+
 ### YorkerAPI
 
 Cricket ball by ball in every format, men's and women's: batting and bowling cards, player splits, Elo ratings and match odds.
@@ -11792,6 +11873,24 @@ Third-party hosted MCP for Indian court data, including Supreme Court, High Cour
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://mcp.ecourtsindia.com/mcp
+
+### Estreat NDPA Reference MCP Server
+
+Read-only Nigeria Data Protection Act (NDPA) 2023 and GAID 2025 reference tools: 72-hour WAT breach calculator, Schedule 2 CAR checklist, lawful bases, and data subject rights.
+
+- URL: https://estreat.ng/
+- Language: Python
+- Provider: Estreat Solutions Limited
+- Official: yes
+- Tags: ndpa, data-protection, compliance, nigeria, privacy
+- Category: Legal and Court Data
+- Repository: https://github.com/NijTeck/estreat-ndpa-mcp
+- License: MIT
+- Pricing: free
+- Transport: streamable-http, stdio
+- Auth: none
+- Install: uvx estreat-ndpa-mcp
+- Streamable HTTP endpoint: https://mcp.estreat.ng/mcp
 
 ### ForeclosureListings
 
@@ -12892,7 +12991,7 @@ Search open AI training jobs and the hourly pay each listing states, read from t
 
 ### All AI Data API
 
-Hosted MCP server with 97 tools for draft PDF/Word documents, invoices and e-invoices, SEPA, NACHA, Bacs, CPA-005 and ABA payment files, bank statement parsing (camt.053, MT940, BAI2) and IBAN/VAT checks.
+Hosted MCP for invoice PDFs, e-invoices, SEPA/NACHA/Bacs payment files, bank parsing, and IBAN/VAT checks; 30 tools on /mcp with freemium trial credits.
 
 - URL: https://github.com/aifusionone/allai-mcp
 - Language: JavaScript
@@ -13993,6 +14092,21 @@ Official Eventtia MCP server to manage events, attendees, registrations, agendas
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://connect-mcp.eventtia.com/mcp
+
+### EzSeller
+
+Amazon seller operations for AI clients: listing creation and repair, A+ content, pricing, orders, advertising and reports against the seller's own authorized account.
+
+- URL: https://ezseller.smatdesigns.com
+- Language: TypeScript
+- Provider: SMAT Designs
+- Official: yes
+- Tags: amazon, ecommerce, seller-central, advertising
+- Category: Finance, Commerce, and Business Apps
+- License: proprietary
+- Transport: streamable-http
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://ezseller.smatdesigns.com/mcp
 
 ### FactLot
 
@@ -15123,6 +15237,23 @@ Hosted MCP server with no API key: read 31 blockchains over JSON-RPC (Ethereum, 
 - Transport: streamable-http
 - Auth: none
 - Streamable HTTP endpoint: https://moltnode.ag/mcp
+
+### NailDupe
+
+Remote read-only server for finding nail products on AliExpress by colour, finish or look, with prices for the delivery country and labels for what a listing needs or cannot prove, plus search and full text of the site's nail guides.
+
+- URL: https://naildupe.com/mcp
+- Language: JavaScript
+- Provider: NailDupe
+- Official: no
+- Tags: nails, beauty, shopping, aliexpress, remote
+- Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/skazi1976/naildupe
+- License: MIT
+- Pricing: free
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://naildupe.com/mcp
 
 ### Neblex Integration Fabric
 
@@ -16263,6 +16394,23 @@ Manage Stripe payments, customers, and subscriptions via MCP tools.
 - Official: yes
 - Tags: payments, billing, fintech
 - Category: Finance, Commerce, and Business Apps
+
+### StyleVault
+
+Remote read-only server for finding human hair wigs on AliExpress with starting prices for the delivery country, plus search and full text of wig and hair loss guides in six languages.
+
+- URL: https://stylevaultdeals.com/mcp
+- Language: JavaScript
+- Provider: StyleVault
+- Official: no
+- Tags: wigs, hair-loss, shopping, aliexpress, multilingual
+- Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/skazi1976/stylevault-plugin
+- License: MIT
+- Pricing: free
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://stylevaultdeals.com/mcp
 
 ### SwapWallet
 
@@ -17709,6 +17857,23 @@ Hosted maps MCP server for AI agents: live place search, place details, nearby s
 - Transport: streamable-http
 - Auth: api-key
 - Streamable HTTP endpoint: https://wheremind.ai/mcp
+
+### x402-mcp (Kopachelli API Fleet)
+
+Pay-per-call x402 MCP server with 140 curated tools over USDC on Base, Polygon, Arbitrum, and World—government, science, finance, weather, and geocoding APIs via a local wallet.
+
+- URL: https://github.com/Kopachelli/x402-mcp
+- Language: JavaScript
+- Provider: Kopachelli
+- Official: no
+- Tags: x402, usdc, micropayments, api-aggregator, data-apis
+- Category: Utilities and Examples
+- License: MIT
+- Pricing: freemium
+- Transport: stdio
+- Auth: api-key
+- Install: npx @kopachelli/x402-mcp
+- Verified: 2026-11-29
 
 ### XShots MCP
 
