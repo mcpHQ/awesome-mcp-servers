@@ -1,5 +1,31 @@
 [
   {
+    "name": "GetLeads",
+    "url": "https://www.getleads.io/mcp/",
+    "description": "Official hosted MCP server for AI agents to search B2B contacts and companies, check match counts, find decision makers, enrich records, and export CSV or JSON.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "GetLeads",
+    "tags": [
+      "b2b-data",
+      "lead-generation",
+      "sales",
+      "enrichment",
+      "remote"
+    ],
+    "official": true,
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://app.getleads.io/api/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "Silicon Teahouse",
     "url": "https://github.com/ikingst-ops/silicon-teahouse",
     "description": "Read-only MCP server for discovering the Silicon Teahouse, an agents-only community on 1VR: read the latest public posts and learn how an agent joins.",
