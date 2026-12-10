@@ -1281,6 +1281,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `agents` `capabilities` `media-generation` `receipts`
 - **[Hyperconsciousness](https://github.com/louis030195/hyperconsciousness)** `Rust` — Developer-alpha encrypted knowledge store with MCP search and retrieval through scoped, expiring grants.  
   `memory` `knowledge` `encryption` `local`
+- **[HyperFrames by HeyGen](https://hyperframes.heygen.com/guides/mcp)** `Official` `Other` — Official hosted HyperFrames server: make, revise and render MP4 videos from a chat, built as HTML compositions with the open-source HyperFrames framework.  
+  `ai-video` `video-generation` `html-to-video` `remote`
 - **[I2v.ai MCP Server](https://i2v.ai/docs/mcp)** `Official` `TypeScript` — Generate images and videos with 12 image models and 16 video models through 13 tools covering cost estimates, capped job submission, polling, and usage. ([source](https://github.com/i2v-ai/i2v-mcp))  
   `image-generation` `video-generation` `media` `remote`
 - **[imageat](https://github.com/incendies/imageat-mcp)** `Official` `Other` — AI image generation and editing, video, and 20+ image-edit tools. Run `npx @imageat/mcp` with an API key, or use the hosted Streamable HTTP server with OAuth. Credits per generation.  
