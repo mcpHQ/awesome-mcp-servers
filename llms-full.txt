@@ -8469,6 +8469,24 @@ Deterministic long-term memory and polyglot code intelligence MCP server with 32
 - Install: npx @kolivri/memoreal-mcp
 - Streamable HTTP endpoint: https://mcp.memoreal.kolivri.com/v1/mcp
 
+### MemoryRouter
+
+Hosted memory vault shared across the AI clients a person connects: search, save, consolidate and inspect memories over MCP, with per-user OAuth and a chosen vault.
+
+- URL: https://memoryrouter.ai/mcp
+- Language: TypeScript
+- Provider: MemoryRouter
+- Official: yes
+- Tags: memory, remote, persistent-context, oauth
+- Category: AI, Agents, and Memory
+- Repository: https://github.com/John-Rood/memoryrouter-sdk
+- License: proprietary
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth
+- Verified: 2026-12-09
+- Streamable HTTP endpoint: https://mcp.memoryrouter.ai/mcp
+
 ### MindPal
 
 Hosted MCP server for MindPal: build and run no-code agents, multi-step workflows, knowledge and published chatbots in your MindPal workspace from Claude, ChatGPT or other assistants.
