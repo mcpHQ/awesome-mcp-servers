@@ -9712,6 +9712,35 @@
     }
   },
   {
+    "name": "Straitly MCP",
+    "url": "https://github.com/Straitly-ai/straitly-mcp",
+    "description": "Official local MCP server for Straitly that lists its 100+ models, shows each maker's list price next to the Straitly price, compares 2 to 5 models side by side, and runs chat completions through Straitly's OpenAI-compatible API.",
+    "category": "ai-agents-and-memory",
+    "language": "JavaScript",
+    "provider": "Straitly",
+    "tags": [
+      "llm",
+      "llm-gateway",
+      "model-pricing",
+      "stdio"
+    ],
+    "official": true,
+    "repository": "https://github.com/Straitly-ai/straitly-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "straitly-mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ]
+  },
+  {
     "name": "FlightQueue",
     "url": "https://flightqueue.com/mcp",
     "description": "Airport security wait times, forecasts, FAA delays, EES border queues and baggage stats for 8,000+ airports over a hosted MCP server.",
