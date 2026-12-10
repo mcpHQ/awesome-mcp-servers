@@ -1993,7 +1993,7 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `e-signature` `contracts` `documents` `remote` `api-key`
 - **[Apiwren Amazon Data MCP](https://apiwren.com/mcp)** `TypeScript` — Search Amazon products and retrieve details, ratings, reviews, seller offers, deals, and best sellers across 23 marketplaces. ([source](https://github.com/apiwren/amazon-data-api))  
   `amazon` `e-commerce` `product-data`
-- **[Apogee](https://www.apogee.ad/developers/mcp/)** `Official` `Other` — Bulk-launch and manage Meta, TikTok and Snapchat ads across many accounts; read Pinterest results. ([source](https://github.com/ApogeeGIT/apogee-mcp))  
+- **[Apogee](https://www.apogee.ad/developers/mcp/)** `Official` `Other` — The agentic ad system: AI agents launch & scale Meta, TikTok, Snapchat ads in bulk. Pinterest stats. ([source](https://github.com/ApogeeGIT/apogee-mcp))  
   `advertising` `meta-ads` `tiktok-ads` `snapchat-ads` `remote`
 - **[Arche](https://docs.arche.fi/mcp/quickstart)** `Official` `Python` — Official hosted server for SEC EDGAR filings, XBRL facts and normalized financial statements of US public companies, point-in-time by filing acceptance. ([source](https://github.com/arche-mcp-api/arche-mcp))  
   `sec-edgar` `xbrl` `financial-statements` `remote` `oauth`

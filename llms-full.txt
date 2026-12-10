@@ -13103,7 +13103,7 @@ Search Amazon products and retrieve details, ratings, reviews, seller offers, de
 
 ### Apogee
 
-Bulk-launch and manage Meta, TikTok and Snapchat ads across many accounts; read Pinterest results.
+The agentic ad system: AI agents launch & scale Meta, TikTok, Snapchat ads in bulk. Pinterest stats.
 
 - URL: https://www.apogee.ad/developers/mcp/
 - Language: Other
