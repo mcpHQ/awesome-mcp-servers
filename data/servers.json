@@ -17862,6 +17862,37 @@
     ]
   },
   {
+    "name": "x402-mcp (Kopachelli API Fleet)",
+    "url": "https://github.com/Kopachelli/x402-mcp",
+    "description": "MCP server exposing 476 pay-per-call x402 data APIs (1,502 endpoints: government open data, scientific APIs, finance, weather, geocoding) as 140 curated tools plus a catalog/router. Agents sign USDC payments locally from their own wallet on Base, Polygon, Arbitrum and World via the CDP facilitator.",
+    "category": "utilities-and-examples",
+    "language": "JavaScript",
+    "provider": "Kopachelli",
+    "tags": [
+      "x402",
+      "usdc",
+      "micropayments",
+      "api-aggregator",
+      "data-apis",
+      "cloudflare-workers"
+    ],
+    "official": false,
+    "repository": "https://github.com/Kopachelli/x402-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@kopachelli/x402-mcp"
+    },
+    "auth": [
+      "env-api-key"
+    ],
+    "verified": "2026-11-29"
+  },
+  {
     "name": "Shopify MCP Server",
     "url": "https://github.com/GeLi2001/shopify-mcp",
     "description": "Community-maintained integration for Shopify products, orders, and store operations.",
