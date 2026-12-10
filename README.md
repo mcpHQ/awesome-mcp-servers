@@ -1032,8 +1032,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `phone-calls` `international-calls` `call-rates` `telephony` `remote`
 - **[Pear](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.AshtonAU%2Fpear/versions/latest)** `Official` `TypeScript` — Connect Apple iCloud and Microsoft 365 calendars, mail and contacts, Microsoft To Do, and Gmail to AI clients.  
   `email` `calendar` `contacts` `tasks`
-- **[Peeve](https://docs.peeve.ai/mcp/overview)** `Official` `Other` — Official MCP server for Peeve, an AI customer support agent for SaaS: exposes a product's verified support capabilities to users' own AI agents as typed tools, each stating its effect, with per-user scoped grants.  
-  `customer-support` `saas` `remote` `api-key`
+- **[Peeve](https://docs.peeve.ai/mcp/overview)** `Official` `Other` — Hosted MCP server for Peeve, an AI customer support agent that replaces your help desk or syncs with Zendesk, Freshdesk or Intercom. Work in Peeve as the signed-in user.  
+  `customer-support` `help-desk` `remote` `oauth`
 - **[Pinto Notes](https://github.com/pinto-notes/pinto-notes)** `Official` `TypeScript` — Hosted server for Pinto Notes, an open-source notes app for Mac, that lets an AI search, read and edit your notes, checklists and tables after you approve it over OAuth.  
   `notes` `apple-notes` `markdown` `oauth`
 - **[PlaceCall](https://github.com/voygr-tech/placecall)** `Official` `Python` — VOYGR's hosted MCP server whose voice agent places real outbound calls to US businesses for reservations, appointments, inquiries and quotes, gets through phone menus and hold, and reports back the outcome, transcript and recording.  
