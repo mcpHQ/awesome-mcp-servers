@@ -6474,6 +6474,32 @@
     "repository": "https://github.com/crawlerpeek/crawlerpeek"
   },
   {
+    "name": "EzSeller",
+    "url": "https://ezseller.smatdesigns.com",
+    "description": "Amazon seller operations for AI clients: listing creation and repair, A+ content, pricing, orders, advertising and reports against the seller's own authorized account.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "SMAT Designs",
+    "tags": [
+      "amazon",
+      "ecommerce",
+      "seller-central",
+      "advertising"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://ezseller.smatdesigns.com/mcp"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "pgwarden",
     "url": "https://github.com/B0yko/pgwarden",
     "description": "Self-hosted PostgreSQL MCP gateway with OIDC login, per-user database roles, read-only queries, human-approved writes, and audit logging.",
@@ -7733,6 +7759,32 @@
     ],
     "official": false,
     "repository": "https://github.com/mybolide/coding-tools-mcp"
+  },
+  {
+    "name": "AiSCent",
+    "url": "https://aiscentmcp.com",
+    "description": "App Store release assistant for AI clients: App Store Connect metadata, localization, screenshots, StoreKit and readiness checks.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "TypeScript",
+    "provider": "SMAT Designs",
+    "tags": [
+      "app-store",
+      "ios",
+      "localization",
+      "screenshots"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://aiscentmcp.com/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
   },
   {
     "name": "Globatics",
@@ -20966,6 +21018,31 @@
     ]
   },
   {
+    "name": "Unloopr",
+    "url": "https://unloopr.com",
+    "description": "Code coach for AI-generated code: history-backed incident research, static checks on unified diffs, coaching cycles and fix verification.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Python",
+    "provider": "SMAT Designs",
+    "tags": [
+      "code-review",
+      "static-analysis",
+      "coaching"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.unloopr.com/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "FactLot",
     "url": "https://factlot.com",
     "description": "Commercial real estate calculators that return every step and a versioned formula ID, plus parcel and entity IDs and fact validation. Free hosted endpoint, no API key.",
@@ -23441,6 +23518,33 @@
     "endpoints": {
       "streamableHttp": "https://numradar.app/mcp"
     }
+  },
+  {
+    "name": "AppDev Atlas",
+    "url": "https://wwdcmcp.smatdesigns.com",
+    "description": "Apple developer intelligence for coding agents: WWDC sessions, Swift and SwiftUI, HIG and App Review guidance across 45 read-only tools.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "TypeScript",
+    "provider": "SMAT Designs",
+    "tags": [
+      "apple",
+      "wwdc",
+      "swift",
+      "documentation"
+    ],
+    "official": true,
+    "repository": "https://github.com/jabbertones-cloud/wwdc-mcp-server",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://wwdc-mcp.smatdesigns.com/mcp"
+    },
+    "auth": [
+      "none"
+    ]
   },
   {
     "name": "Smarter.Poker MCP Server",
