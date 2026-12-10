@@ -15969,6 +15969,23 @@ KYB due diligence on vendors and partners: company register lookups in 30 countr
 - Install: uvx getsonar-mcp
 - Streamable HTTP endpoint: https://sonar-mcp.sonar-mcp-remote.workers.dev/mcp
 
+### Sovereign Tariff Fleet
+
+Remote and stdio MCP server with 11 tools for live USITC 2026HTSRev24 Ch.99 Z3 tariff audits, US Census 19 U.S.C. 1313(j)(2) duty-drawback liquidity, SEC EDGAR refund disclosures, SAM.gov TAA sourcing, and US CIT 1581(i) catalysts.
+
+- URL: https://tariff.fastmesh.dev/mcp
+- Language: Python
+- Provider: Sovereign Tariff Fleet
+- Official: no
+- Tags: tariff, customs, sec-edgar, govcon, z3
+- Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/pjrpjr/sovereign-tariff-fleet
+- License: MIT
+- Pricing: free
+- Transport: streamable-http, stdio
+- Auth: none
+- Streamable HTTP endpoint: https://tariff.fastmesh.dev/mcp
+
 ### SpellBook Finance
 
 Source, list, and run a trading-card store through MCP with market research, inventory management, pricing controls, and marketplace tools.
