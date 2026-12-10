@@ -14285,6 +14285,23 @@ Generate video ads, UGC ads, static image ads, voiceover and faceless videos fro
 - Transport: streamable-http
 - Streamable HTTP endpoint: https://www.inreels.ai/api/mcp
 
+### InStockFetch
+
+Read-only Target US product search, store inventory by ZIP code, prices, reviews, and store lookup using an InStockFetch API key.
+
+- URL: https://instockfetch.com/target-mcp-server
+- Language: TypeScript
+- Provider: Ricci Flow
+- Official: yes
+- Tags: retail, inventory, ecommerce, remote
+- Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/ecom-crawl/instockfetch-mcp
+- License: proprietary
+- Pricing: paid
+- Transport: streamable-http
+- Auth: api-key
+- Streamable HTTP endpoint: https://instockfetch.com/api/mcp
+
 ### Investboard
 
 Analyze holdings, fund overlap, performance and portfolio changes against your investment plan, with two public tools and OAuth-protected account tools.
