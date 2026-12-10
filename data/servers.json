@@ -14663,6 +14663,33 @@
     }
   },
   {
+    "name": "Referralmeter",
+    "url": "https://referralmeter.com",
+    "description": "Runs a SaaS's affiliate program from an agent: install tracking in the codebase, verify it fires, read affiliate clicks/signups/commissions/payouts, approve or reject affiliates, and create Stripe promo codes.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "Referralmeter",
+    "tags": [
+      "affiliate",
+      "referral",
+      "commissions",
+      "stripe",
+      "saas"
+    ],
+    "official": true,
+    "endpoints": {
+      "streamableHttp": "https://referralmeter.com/api/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "api-key"
+    ],
+    "license": "proprietary",
+    "pricing": "freemium"
+  },
+  {
     "name": "OsmO AI Receptionist",
     "url": "https://github.com/getosmo/osmo-ai-receptionist",
     "description": "Reviews calls answered on a connected phone line, identifies callers who need a reply, and retrieves messages and bookings from the receptionist.",
