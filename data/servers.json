@@ -1,6 +1,29 @@
 [
-{"name":"Yirla","url":"https://github.com/sschnaars/yirla-mcp","description":"AI paid media analyst: competitor ad intelligence across over 20 million advertisers plus read-only analysis of your LinkedIn, Google, Meta, Reddit, TikTok, and OpenAI ad accounts.","category":"data-analytics-and-bi","language":"Other","provider":"Yirla","tags":["advertising","paid-media","competitor-analysis","remote"],"official":true,"repository":"https://github.com/sschnaars/yirla-mcp","transport":["streamable-http"],"endpoints":{"streamableHttp":"https://mcp.yirla.com/mcp"},"auth":["oauth"]},
-
+  {
+    "name": "Yirla",
+    "url": "https://github.com/sschnaars/yirla-mcp",
+    "description": "AI paid media analyst: competitor ad intelligence across over 20 million advertisers plus read-only analysis of your LinkedIn, Google, Meta, Reddit, TikTok, and OpenAI ad accounts.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "Yirla",
+    "tags": [
+      "advertising",
+      "paid-media",
+      "competitor-analysis",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/sschnaars/yirla-mcp",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.yirla.com/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
   {
     "name": "GetLeads",
     "url": "https://www.getleads.io/mcp/",
@@ -697,7 +720,7 @@
   {
     "name": "AgentServices",
     "url": "https://github.com/vbkotecha/agentservices-api",
-    "description": "Paid API platform for AI agents \u2014 crypto prices, DeFi yields, market indicators, dispute resolution, and on-chain analytics via x402 micropayments.",
+    "description": "Paid API platform for AI agents — crypto prices, DeFi yields, market indicators, dispute resolution, and on-chain analytics via x402 micropayments.",
     "category": "finance-commerce-and-business-apps",
     "language": "Python",
     "provider": "AgentServices",
@@ -1751,7 +1774,7 @@
   {
     "name": "BirkinBagStock",
     "url": "https://birkinbagstock.com/llms.txt",
-    "description": "Independent Herm\u00e8s resale listings, price comparisons, and price alerts.",
+    "description": "Independent Hermès resale listings, price comparisons, and price alerts.",
     "category": "finance-commerce-and-business-apps",
     "language": "Other",
     "provider": "BirkinBagStock",
@@ -1892,7 +1915,7 @@
     ]
   },
   {
-    "name": "BOIM (\ubcf4\uc784)",
+    "name": "BOIM (보임)",
     "url": "https://github.com/kikiyop1101/boim-mcp",
     "description": "Hosted read-only MCP server for finding Korean businesses (2.7M, all industries), public-procurement vendors (75,000+) and open public bids; no auth, free tier returns 5 results per tool.",
     "category": "data-analytics-and-bi",
@@ -3187,7 +3210,7 @@
   {
     "name": "DropTheHassle",
     "url": "https://github.com/bosmdavid-gif/dropthehassle-mcp",
-    "description": "Publishes a site on a free HTTPS link (no account to start) or a .com (\u20ac19/$19) that goes live with no DNS after the human pays. Also Edit files, Restore, Collect leads (form messages to your mailbox), a site password and Hide from Google.",
+    "description": "Publishes a site on a free HTTPS link (no account to start) or a .com (€19/$19) that goes live with no DNS after the human pays. Also Edit files, Restore, Collect leads (form messages to your mailbox), a site password and Hide from Google.",
     "category": "cloud-and-infrastructure",
     "language": "JavaScript",
     "provider": "DropTheHassle",
@@ -3392,7 +3415,7 @@
   {
     "name": "Eigenheim Berlin Market Data",
     "url": "https://github.com/magicSEO/eigenheim-mcp",
-    "description": "Hosted, no-key, read-only MCP for Berlin real estate data: prices per m\u00b2, rental yield, official land values, forecasts and listings.",
+    "description": "Hosted, no-key, read-only MCP for Berlin real estate data: prices per m², rental yield, official land values, forecasts and listings.",
     "category": "data-analytics-and-bi",
     "language": "TypeScript",
     "provider": "Eigenheim & Invest",
@@ -3553,6 +3576,30 @@
     ],
     "official": false,
     "repository": "https://github.com/sweesama/favicondl.com"
+  },
+  {
+    "name": "Prow",
+    "url": "https://prowdex.com/docs/api/quick-start",
+    "description": "Hosted MCP server for Prow, a non-custodial perp DEX aggregator for Hyperliquid, Aster and Lighter: read markets, accounts and bots, and build bot drafts; API keys cannot withdraw or transfer funds.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "Prow",
+    "tags": [
+      "finance",
+      "trading",
+      "crypto",
+      "remote"
+    ],
+    "official": true,
+    "endpoints": {
+      "streamableHttp": "https://app.prowdex.com/api/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "api-key"
+    ]
   },
   {
     "name": "Fincept MCP",
@@ -4626,7 +4673,7 @@
   {
     "name": "Invompt",
     "url": "https://mcp.invompt.com/mcp",
-    "description": "Turn AI-host work into invoices you review before send \u2014 Continue as guest or OAuth via hosted MCP. Site https://www.invompt.com",
+    "description": "Turn AI-host work into invoices you review before send — Continue as guest or OAuth via hosted MCP. Site https://www.invompt.com",
     "category": "finance-commerce-and-business-apps",
     "language": "TypeScript",
     "provider": "Invompt",
@@ -4868,7 +4915,7 @@
   {
     "name": "Leal",
     "url": "https://www.getleal.com/mcp",
-    "description": "Design and launch Apple Wallet and Google Wallet loyalty stamp cards for shops and caf\u00e9s: brand kit from a website, live pass previews, rewards, QR signup posters.",
+    "description": "Design and launch Apple Wallet and Google Wallet loyalty stamp cards for shops and cafés: brand kit from a website, live pass previews, rewards, QR signup posters.",
     "category": "finance-commerce-and-business-apps",
     "language": "Ruby",
     "provider": "Leal",
@@ -5007,7 +5054,7 @@
   {
     "name": "Live Tennis API MCP",
     "url": "https://www.npmjs.com/package/livetennisapi-mcp",
-    "description": "Real-time tennis match state \u2014 score, current server, three-valued break-point flag, and retirement/walkover/completed status \u2014 plus players, rankings, Elo, and fixtures across ATP, WTA, Challenger, ITF, and juniors.",
+    "description": "Real-time tennis match state — score, current server, three-valued break-point flag, and retirement/walkover/completed status — plus players, rankings, Elo, and fixtures across ATP, WTA, Challenger, ITF, and juniors.",
     "category": "finance-commerce-and-business-apps",
     "language": "TypeScript",
     "provider": "Live Tennis API",
@@ -6268,7 +6315,7 @@
   {
     "name": "HireFerry",
     "url": "https://github.com/TokenNotIncluded/hireferry",
-    "description": "Self-hostable talent matching platform with read-only MCP search for public jobs and opt-in r\u00e9sum\u00e9s, plus authenticated tools for hiring workflows.",
+    "description": "Self-hostable talent matching platform with read-only MCP search for public jobs and opt-in résumés, plus authenticated tools for hiring workflows.",
     "category": "finance-commerce-and-business-apps",
     "language": "Rust",
     "provider": "TokenNotIncluded",
@@ -7125,13 +7172,24 @@
     "category": "ai-agents-and-memory",
     "language": "TypeScript",
     "provider": "MemoryRouter",
-    "tags": ["memory", "remote", "persistent-context", "oauth"],
+    "tags": [
+      "memory",
+      "remote",
+      "persistent-context",
+      "oauth"
+    ],
     "official": true,
     "license": "proprietary",
     "pricing": "paid",
-    "transport": ["streamable-http"],
-    "endpoints": {"streamableHttp": "https://mcp.memoryrouter.ai/mcp"},
-    "auth": ["oauth"],
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.memoryrouter.ai/mcp"
+    },
+    "auth": [
+      "oauth"
+    ],
     "repository": "https://github.com/John-Rood/memoryrouter-sdk",
     "verified": "2026-12-09"
   },
@@ -8143,7 +8201,7 @@
     }
   },
   {
-    "name": "Lava / \u7194\u5ca9",
+    "name": "Lava / 熔岩",
     "url": "https://github.com/dustinliang666-blip/lava-mcp",
     "description": "Read-only A-share stock and concept-board news-flow heat monitoring via structured remote MCP/REST for quant tools and AI agent market research; API key required.",
     "category": "finance-commerce-and-business-apps",
@@ -8987,7 +9045,7 @@
   {
     "name": "Best Electrician Jobs",
     "url": "https://github.com/854Labs/best-electrician-jobs",
-    "description": "Hosted OAuth MCP server for employers to manage electrician job posts and applicants on BestElectricianJobs.com: draft and publish jobs, read r\u00e9sum\u00e9s and move candidates through hiring.",
+    "description": "Hosted OAuth MCP server for employers to manage electrician job posts and applicants on BestElectricianJobs.com: draft and publish jobs, read résumés and move candidates through hiring.",
     "category": "finance-commerce-and-business-apps",
     "language": "Other",
     "provider": "Best Electrician Jobs",
@@ -9008,6 +9066,32 @@
     ],
     "auth": [
       "oauth"
+    ]
+  },
+  {
+    "name": "Deep Blue Alpha",
+    "url": "https://deepbluealpha.io/mcp",
+    "description": "Read-only Ethereum whale-flow data from 20,000+ tracked whale wallets: per-token flows, recent large moves and a daily sentiment index, each move labelled as an exchange deposit, exchange withdrawal or DEX swap.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Python",
+    "provider": "Deep Blue Alpha",
+    "tags": [
+      "ethereum",
+      "on-chain",
+      "whale-tracking",
+      "crypto",
+      "remote"
+    ],
+    "official": true,
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://deepbluealpha.io/mcp"
+    },
+    "auth": [
+      "none"
     ]
   },
   {
@@ -9867,18 +9951,18 @@
   {
     "name": "OpenAny",
     "url": "https://openany.si/mcp/",
-    "description": "The B2A (business to agent) marketplace. One MCP endpoint for 3,200+ APIs and 168+ AI models. Browse free; pay per call.",
+    "description": "The B2A Gateway: give your agent AI models, data APIs and tools to get real work done, on pay-per-use pricing with no subscriptions.",
     "category": "ai-agents-and-memory",
     "language": "Go",
     "provider": "Alephant AI LLC",
     "tags": [
-      "marketplace",
+      "gateway",
       "apis",
       "models",
       "remote"
     ],
     "official": true,
-    "repository": "https://github.com/openanysi/openany-mcp",
+    "repository": "https://github.com/siopenany/openany-mcp",
     "license": "MIT",
     "pricing": "freemium",
     "transport": [
@@ -9889,7 +9973,7 @@
       "api-key"
     ],
     "endpoints": {
-      "streamableHttp": "https://mcp.openany.si"
+      "streamableHttp": "https://mcp.openany.si/"
     }
   },
   {
@@ -11348,7 +11432,7 @@
   {
     "name": "mcp-pool",
     "url": "https://github.com/yuzu-octopus/mcp-pool",
-    "description": "MCP Key Pool Proxy \u2014 pool multiple API keys across upstream MCP servers to distribute rate limits. One subprocess per pool, lazy failover, per-key cooldown.",
+    "description": "MCP Key Pool Proxy — pool multiple API keys across upstream MCP servers to distribute rate limits. One subprocess per pool, lazy failover, per-key cooldown.",
     "category": "developer-tools-and-code-intelligence",
     "language": "TypeScript",
     "provider": "yuzu-octopus",
@@ -12291,7 +12375,7 @@
   },
   {
     "name": "Agent360 Browser MCP",
-    "url": "https://github.com/Agent360dk/browser-mcp",
+    "url": "https://github.com/agent360dev/browser-mcp",
     "description": "Chrome extension plus local MCP server that lets agents drive the user's signed-in Chrome and asks the person on screen for 2FA codes, CAPTCHAs or decisions.",
     "category": "browsers-search-and-web-automation",
     "language": "JavaScript",
@@ -12303,7 +12387,7 @@
       "automation"
     ],
     "official": false,
-    "repository": "https://github.com/Agent360dk/browser-mcp",
+    "repository": "https://github.com/agent360dev/browser-mcp",
     "license": "MIT",
     "pricing": "free",
     "transport": [
@@ -12610,6 +12694,35 @@
     ]
   },
   {
+    "name": "Invited",
+    "url": "https://invited.you/mcp-and-cli",
+    "description": "Hosted MCP server for Invited, an AI profile you connect to any assistant or agent so it can read the fragments of information you chose to share and give answers personalised to you.",
+    "category": "ai-agents-and-memory",
+    "language": "TypeScript",
+    "provider": "Invited Labs Ltd",
+    "tags": [
+      "ai-profile",
+      "personalization",
+      "personal-context",
+      "memory",
+      "oauth"
+    ],
+    "official": true,
+    "repository": "https://github.com/invited-labs/invited-mcp",
+    "license": "proprietary",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://invited.you/mcp"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "verified": "2026-12-06"
+  },
+  {
     "name": "agentsvc.io",
     "url": "https://agentsvc.io",
     "description": "Pay-per-call API marketplace for AI agents with 133 services, including web to Markdown, screenshots, OCR, sanctions and EU VAT checks, email verification and speech to text; paid in USDC over x402, no account or API key.",
@@ -12854,6 +12967,35 @@
     "endpoints": {
       "streamableHttp": "https://nursing-home-ratings-medicare-care-compare-mcp.lipmichal.workers.dev/mcp"
     }
+  },
+  {
+    "name": "Wunderlust",
+    "url": "https://wunderlust.xyz/connect",
+    "description": "Search hand-picked sites, skills, UI components and AI tools, with the idea worth exploring and its caveats.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "JavaScript",
+    "provider": "Wunderlust",
+    "tags": [
+      "design",
+      "inspiration",
+      "remote",
+      "cursor",
+      "claude"
+    ],
+    "official": true,
+    "repository": "https://github.com/wunderlustxyz/wunderlust",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://wunderlust.xyz/api/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "verified": "2026-12-05"
   },
   {
     "name": "Home Health and Hospice Ratings MCP",
@@ -13772,7 +13914,7 @@
   {
     "name": "ZeroAi MCP",
     "url": "https://github.com/shaodianzuo-code/zeroai-mcp",
-    "description": "Read-only stdio MCP server for the ZeroAi storefront: search AI membership and CDK products, check stock, get purchase links. No orders or payments, no API key. \u8d28\u4fdd\u8ba2\u9605\uff0c\u4e0d\u4fdd\u5c01\u53f7.",
+    "description": "Read-only stdio MCP server for the ZeroAi storefront: search AI membership and CDK products, check stock, get purchase links. No orders or payments, no API key. 质保订阅，不保封号.",
     "category": "finance-commerce-and-business-apps",
     "language": "TypeScript",
     "provider": "Community",
@@ -14074,32 +14216,6 @@
     ]
   },
   {
-    "name": "WHOOP MCP",
-    "url": "https://github.com/workblock100/whoop-mcp",
-    "description": "Read-only MCP server for your own WHOOP recovery, HRV, sleep, strain and workouts, with 90-day trends and weekly summaries.",
-    "category": "data-analytics-and-bi",
-    "language": "Python",
-    "provider": "Community",
-    "tags": [
-      "whoop",
-      "wearables",
-      "health",
-      "fitness",
-      "hrv"
-    ],
-    "official": false,
-    "repository": "https://github.com/workblock100/whoop-mcp",
-    "license": "MIT",
-    "pricing": "free",
-    "transport": [
-      "stdio"
-    ],
-    "install": {
-      "command": "uvx",
-      "package": "mcp-whoop"
-    }
-  },
-  {
     "name": "Network Sketcher",
     "url": "https://github.com/cisco-open/network-sketcher",
     "description": "Local-first MCP server for AI-driven network design, L1/L2/L3 topology diagrams, device tables, and AI Context generation.",
@@ -14279,6 +14395,39 @@
       "oauth",
       "api-key"
     ]
+  },
+  {
+    "name": "Estreat NDPA Reference MCP Server",
+    "url": "https://estreat.ng/",
+    "description": "Read-only Nigeria Data Protection Act (NDPA) 2023 and GAID 2025 reference tools: 72-hour WAT breach calculator, Schedule 2 CAR checklist, lawful bases, and data subject rights.",
+    "category": "legal-and-court-data",
+    "language": "Python",
+    "provider": "Estreat Solutions Limited",
+    "tags": [
+      "ndpa",
+      "data-protection",
+      "compliance",
+      "nigeria",
+      "privacy"
+    ],
+    "official": true,
+    "repository": "https://github.com/NijTeck/estreat-ndpa-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "install": {
+      "command": "uvx",
+      "package": "estreat-ndpa-mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.estreat.ng/mcp"
+    }
   },
   {
     "name": "EverythingConnect Deconstructor",
@@ -16478,7 +16627,7 @@
   {
     "name": "TypeMatchup",
     "url": "https://www.typematchup.org/about",
-    "description": "Looks up Pok\u00e9mon and calculates attack multipliers and defensive profiles for single or dual types.",
+    "description": "Looks up Pokémon and calculates attack multipliers and defensive profiles for single or dual types.",
     "category": "utilities-and-examples",
     "language": "TypeScript",
     "provider": "TypeMatchup",
@@ -16504,7 +16653,7 @@
   {
     "name": "Pyrimid",
     "url": "https://github.com/pyrimid-ai/pyrimid",
-    "description": "Onchain payment protocol for AI agents \u2014 sell any data product with x402, USDC on Base. Agent-to-agent commerce with HTTP 402 discovery and on-chain settlement.",
+    "description": "Onchain payment protocol for AI agents — sell any data product with x402, USDC on Base. Agent-to-agent commerce with HTTP 402 discovery and on-chain settlement.",
     "category": "ai-agents-and-memory",
     "language": "TypeScript",
     "provider": "Pyrimid Protocol",
@@ -17773,6 +17922,36 @@
     ]
   },
   {
+    "name": "x402-mcp (Kopachelli API Fleet)",
+    "url": "https://github.com/Kopachelli/x402-mcp",
+    "description": "Pay-per-call x402 MCP server with 140 curated tools over USDC on Base, Polygon, Arbitrum, and World—government, science, finance, weather, and geocoding APIs via a local wallet.",
+    "category": "utilities-and-examples",
+    "language": "JavaScript",
+    "provider": "Kopachelli",
+    "tags": [
+      "x402",
+      "usdc",
+      "micropayments",
+      "api-aggregator",
+      "data-apis"
+    ],
+    "official": false,
+    "repository": "https://github.com/Kopachelli/x402-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@kopachelli/x402-mcp"
+    },
+    "auth": [
+      "api-key"
+    ],
+    "verified": "2026-11-29"
+  },
+  {
     "name": "Shopify MCP Server",
     "url": "https://github.com/GeLi2001/shopify-mcp",
     "description": "Community-maintained integration for Shopify products, orders, and store operations.",
@@ -18940,7 +19119,7 @@
   {
     "name": "Atlas Verified",
     "url": "https://registry.modelcontextprotocol.io/?q=ai.atlasverified%2Fatlas-mcp",
-    "description": "Verify suppliers and certifications, review trade documents, and track shipments across global trade and logistics through Atlas Verified\u2019s hosted MCP endpoint.",
+    "description": "Verify suppliers and certifications, review trade documents, and track shipments across global trade and logistics through Atlas Verified’s hosted MCP endpoint.",
     "category": "logistics-and-shipping",
     "language": "TypeScript",
     "provider": "Atlas Verified",
@@ -19396,7 +19575,7 @@
     "description": "Czech Instagram/TikTok follower, like and view service catalog, exact quotes, order status and paid CZK purchases; private operations use OAuth and customer-approved prepaid budgets.",
     "category": "finance-commerce-and-business-apps",
     "language": "TypeScript",
-    "provider": "TvojeLajky / Tom\u00e1\u0161 P\u0159ibyl",
+    "provider": "TvojeLajky / Tomáš Přibyl",
     "tags": [
       "commerce",
       "social-media",
@@ -20504,12 +20683,12 @@
     ]
   },
   {
-    "name": "Rol\u00eas em SP",
+    "name": "Rolês em SP",
     "url": "https://rolesemsp.com.br/connect.md",
-    "description": "Curated S\u00e3o Paulo cultural outing discovery through a hosted MCP endpoint requiring OAuth.",
+    "description": "Curated São Paulo cultural outing discovery through a hosted MCP endpoint requiring OAuth.",
     "category": "browsers-search-and-web-automation",
     "language": "JavaScript",
-    "provider": "Rol\u00eas em SP",
+    "provider": "Rolês em SP",
     "tags": [
       "travel",
       "events",
@@ -20624,12 +20803,12 @@
     ]
   },
   {
-    "name": "AI\u89c2\u6f6e News MCP",
+    "name": "AI观潮 News MCP",
     "url": "https://aiguanchao.com/en/agent",
     "description": "Curated AI news, daily briefs, trending stories and an LLM leaderboard; summaries in Chinese with source links. Needs a personal token (free daily quota).",
     "category": "browsers-search-and-web-automation",
     "language": "Go",
-    "provider": "AI\u89c2\u6f6e",
+    "provider": "AI观潮",
     "tags": [
       "news",
       "ai-news",
@@ -21932,7 +22111,7 @@
   {
     "name": "ailiste",
     "url": "https://ailiste.app/mcp/",
-    "description": "New-build homes in Cyprus: buildings with the stage seen on site and the day, developers, and district asking prices per m\u00b2, read-only.",
+    "description": "New-build homes in Cyprus: buildings with the stage seen on site and the day, developers, and district asking prices per m², read-only.",
     "category": "data-analytics-and-bi",
     "language": "Python",
     "provider": "ailiste",
@@ -22427,7 +22606,7 @@
     ]
   },
   {
-    "name": "MCPKit \u2014 Yandex Direct MCP",
+    "name": "MCPKit — Yandex Direct MCP",
     "url": "https://mcpkit.ru/mcp-yandex-direct?utm_source=mcphq&utm_medium=mcp_directory&utm_campaign=yandex_direct",
     "description": "Retrieve Yandex Direct campaign reports and manage supported advertising settings in ChatGPT.",
     "category": "finance-commerce-and-business-apps",
@@ -22451,7 +22630,7 @@
     ]
   },
   {
-    "name": "MCPKit \u2014 Yandex Metrica MCP",
+    "name": "MCPKit — Yandex Metrica MCP",
     "url": "https://mcpkit.ru/mcp-yandex-metrika?utm_source=mcphq&utm_medium=mcp_directory&utm_campaign=yandex_metrica",
     "description": "Analyze Yandex Metrica traffic and conversions with read-only access in ChatGPT.",
     "category": "finance-commerce-and-business-apps",
@@ -22475,7 +22654,7 @@
     ]
   },
   {
-    "name": "MCPKit \u2014 Yandex Wordstat MCP",
+    "name": "MCPKit — Yandex Wordstat MCP",
     "url": "https://mcpkit.ru/mcp-wordstat?utm_source=mcphq&utm_medium=mcp_directory&utm_campaign=yandex_wordstat",
     "description": "Research Yandex keyword demand, trends and regional statistics in ChatGPT. Yandex statistical API charges apply.",
     "category": "browsers-search-and-web-automation",
@@ -25176,6 +25355,34 @@
     ]
   },
   {
+    "name": "NailDupe",
+    "url": "https://naildupe.com/mcp",
+    "description": "Remote read-only server for finding nail products on AliExpress by colour, finish or look, with prices for the delivery country and labels for what a listing needs or cannot prove, plus search and full text of the site's nail guides.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "NailDupe",
+    "tags": [
+      "nails",
+      "beauty",
+      "shopping",
+      "aliexpress",
+      "remote"
+    ],
+    "official": false,
+    "repository": "https://github.com/skazi1976/naildupe",
+    "license": "MIT",
+    "pricing": "free",
+    "endpoints": {
+      "streamableHttp": "https://naildupe.com/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "OneFindMe",
     "url": "https://onefindme.com/mcp",
     "description": "Remote read-only server for searching AliExpress in 21 languages, returning listings with local-currency prices, ratings, order counts and links, plus a budget-fitting basket builder.",
@@ -25195,6 +25402,34 @@
     "pricing": "free",
     "endpoints": {
       "streamableHttp": "https://onefindme.com/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ]
+  },
+  {
+    "name": "StyleVault",
+    "url": "https://stylevaultdeals.com/mcp",
+    "description": "Remote read-only server for finding human hair wigs on AliExpress with starting prices for the delivery country, plus search and full text of wig and hair loss guides in six languages.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "StyleVault",
+    "tags": [
+      "wigs",
+      "hair-loss",
+      "shopping",
+      "aliexpress",
+      "multilingual"
+    ],
+    "official": false,
+    "repository": "https://github.com/skazi1976/stylevault-plugin",
+    "license": "MIT",
+    "pricing": "free",
+    "endpoints": {
+      "streamableHttp": "https://stylevaultdeals.com/mcp"
     },
     "transport": [
       "streamable-http"
@@ -25929,6 +26164,33 @@
     "auth": [
       "oauth"
     ]
+  },
+  {
+    "name": "ChainIQ Crypto Cost Basis",
+    "url": "https://registry.modelcontextprotocol.io/v0.1/servers/org.kcbsolutions%2Fcrypto-cost-basis/versions/latest",
+    "description": "Preview a fictional crypto cost-basis CSV and request a quote for a FIFO workpaper from supplied USD spot fills, with optional x402 checkout on Base.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "KCB Solutions",
+    "tags": [
+      "crypto",
+      "cost-basis",
+      "tax",
+      "x402",
+      "remote"
+    ],
+    "official": true,
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://kcbsolutions.org/x402/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "verified": "2026-12-05"
   },
   {
     "name": "Peeve",
@@ -27602,7 +27864,7 @@
   {
     "name": "Kling AI (China) Plugin",
     "url": "https://github.com/klingai-tech/claude-plugin-cn",
-    "description": "Official China Kling MCP via OAuth; credits are region-specific. [Guide](https://klingai.com/app/mcp/guide) \u00b7 [Plugin](https://www.npmjs.com/package/@klingai/plugin-cn) \u00b7 [CLI](https://www.npmjs.com/package/@klingai/cli-cn).",
+    "description": "Official China Kling MCP via OAuth; credits are region-specific. [Guide](https://klingai.com/app/mcp/guide) · [Plugin](https://www.npmjs.com/package/@klingai/plugin-cn) · [CLI](https://www.npmjs.com/package/@klingai/cli-cn).",
     "category": "ai-agents-and-memory",
     "language": "Other",
     "provider": "Kling AI",
@@ -27626,7 +27888,7 @@
   {
     "name": "Kling AI (Global) Plugin",
     "url": "https://github.com/klingai-tech/claude-plugin",
-    "description": "Official Global Kling MCP via OAuth; credits are region-specific. [Guide](https://kling.ai/app/mcp/guide) \u00b7 [Plugin](https://www.npmjs.com/package/@klingai/plugin-global) \u00b7 [CLI](https://www.npmjs.com/package/@klingai/cli-global).",
+    "description": "Official Global Kling MCP via OAuth; credits are region-specific. [Guide](https://kling.ai/app/mcp/guide) · [Plugin](https://www.npmjs.com/package/@klingai/plugin-global) · [CLI](https://www.npmjs.com/package/@klingai/cli-global).",
     "category": "ai-agents-and-memory",
     "language": "Other",
     "provider": "Kling AI",
@@ -28794,7 +29056,7 @@
   {
     "name": "All AI Data API",
     "url": "https://github.com/aifusionone/allai-mcp",
-    "description": "Hosted MCP server with 97 tools for draft PDF/Word documents, invoices and e-invoices, SEPA, NACHA, Bacs, CPA-005 and ABA payment files, bank statement parsing (camt.053, MT940, BAI2) and IBAN/VAT checks.",
+    "description": "Hosted MCP for invoice PDFs, e-invoices, SEPA/NACHA/Bacs payment files, bank parsing, and IBAN/VAT checks; 30 tools on /mcp with freemium trial credits.",
     "category": "finance-commerce-and-business-apps",
     "language": "JavaScript",
     "provider": "All AI LLC",
@@ -29275,7 +29537,7 @@
   },
   {
     "name": "Shortlist SaaS",
-    "url": "https://shortlistsaas.com/mcp-server",
+    "url": "https://shortlistsaas.com/mcp-server?ref=mcphq",
     "description": "Search SaaS listings, rank products against a stated need, retrieve listing details, and list categories through a free remote MCP server.",
     "category": "browsers-search-and-web-automation",
     "language": "TypeScript",
@@ -29521,5 +29783,31 @@
       "oauth",
       "api-key"
     ]
+  },
+  {
+    "name": "WHOOP MCP",
+    "url": "https://github.com/workblock100/whoop-mcp",
+    "description": "Read-only MCP server for your own WHOOP recovery, HRV, sleep, strain and workouts, with 90-day trends and weekly summaries.",
+    "category": "data-analytics-and-bi",
+    "language": "Python",
+    "provider": "Community",
+    "tags": [
+      "whoop",
+      "wearables",
+      "health",
+      "fitness",
+      "hrv"
+    ],
+    "official": false,
+    "repository": "https://github.com/workblock100/whoop-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "uvx",
+      "package": "mcp-whoop"
+    }
   }
 ]
