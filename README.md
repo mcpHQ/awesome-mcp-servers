@@ -415,7 +415,7 @@ Browse the web, scrape content, search, and automate browser interactions.
   `browser-automation` `mcp` `chrome` `live-viewer`
 - **[Agent Flights](https://lowest.flights/connect)** `Official` `TypeScript` — Cheap flights worldwide. Fare search, price calendars, cheap destinations and booking links through a hosted MCP server. ([source](https://github.com/lomiafrica/agent-flights-mcp))  
   `travel` `flights` `remote`
-- **[Agent360 Browser MCP](https://github.com/Agent360dk/browser-mcp)** `JavaScript` — Chrome extension plus local MCP server that lets agents drive the user's signed-in Chrome and asks the person on screen for 2FA codes, CAPTCHAs or decisions.  
+- **[Agent360 Browser MCP](https://github.com/agent360dev/browser-mcp)** `JavaScript` — Chrome extension plus local MCP server that lets agents drive the user's signed-in Chrome and asks the person on screen for 2FA codes, CAPTCHAs or decisions.  
   `browser` `chrome-extension` `human-in-the-loop` `automation`
 - **[AgentRender](https://github.com/corbinvachal48/agentrender-mcp)** `Official` `Python` — Turns a URL into a screenshot, PDF, or structured extract (title, text, links) via a hosted render API. Local `uvx agentrender-mcp` or remote endpoint; free API key, no card.  
   `screenshot` `pdf` `web-extraction` `remote`

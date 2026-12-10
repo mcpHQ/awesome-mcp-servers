@@ -12291,7 +12291,7 @@
   },
   {
     "name": "Agent360 Browser MCP",
-    "url": "https://github.com/Agent360dk/browser-mcp",
+    "url": "https://github.com/agent360dev/browser-mcp",
     "description": "Chrome extension plus local MCP server that lets agents drive the user's signed-in Chrome and asks the person on screen for 2FA codes, CAPTCHAs or decisions.",
     "category": "browsers-search-and-web-automation",
     "language": "JavaScript",
@@ -12303,7 +12303,7 @@
       "automation"
     ],
     "official": false,
-    "repository": "https://github.com/Agent360dk/browser-mcp",
+    "repository": "https://github.com/agent360dev/browser-mcp",
     "license": "MIT",
     "pricing": "free",
     "transport": [

@@ -2186,7 +2186,7 @@ Cheap flights worldwide. Fare search, price calendars, cheap destinations and bo
 
 Chrome extension plus local MCP server that lets agents drive the user's signed-in Chrome and asks the person on screen for 2FA codes, CAPTCHAs or decisions.
 
-- URL: https://github.com/Agent360dk/browser-mcp
+- URL: https://github.com/agent360dev/browser-mcp
 - Language: JavaScript
 - Provider: Agent360
 - Official: no
