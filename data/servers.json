@@ -15704,6 +15704,33 @@
     ]
   },
   {
+    "name": "Kuotia",
+    "url": "https://kuotia.com/servidor-mcp/",
+    "description": "Spanish tax calendar checked against the AEAT, cuota de autónomos (RETA) and yearly IRPF and net income estimates, and guides with official sources for the self-employed in Spain; no account needed.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "Kuotia",
+    "tags": [
+      "tax",
+      "spain",
+      "accounting",
+      "self-employed",
+      "remote"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://kuotia.com/mcp"
+    },
+    "auth": [
+      "none",
+      "oauth"
+    ]
+  },
+  {
     "name": "Postbag MCP Server",
     "url": "https://github.com/faahim/postbag",
     "description": "Open-source agent-native form backend that receives contact-form POSTs, stores submissions with status, and delivers to email, Telegram, or webhooks.",
