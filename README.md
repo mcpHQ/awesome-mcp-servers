@@ -2395,6 +2395,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `bitcoin` `litecoin` `dogecoin` `zcash` `blockchain`
 - **[SONAR KYB](https://github.com/Ivanolegvak/getsonar-mcp)** `Official` `Python` — KYB due diligence on vendors and partners: company register lookups in 30 countries, officers, sanctions and PEP screening, ICIJ Offshore Leaks and adverse media, with a source for each finding.  
   `kyb` `due-diligence` `sanctions` `company-data` `remote`
+- **[Sovereign Tariff Fleet](https://tariff.fastmesh.dev/mcp)** `Python` — Remote and stdio MCP server with 11 tools for live USITC 2026HTSRev24 Ch.99 Z3 tariff audits, US Census 19 U.S.C. 1313(j)(2) duty-drawback liquidity, SEC EDGAR refund disclosures, SAM.gov TAA sourcing, and US CIT 1581(i) catalysts. ([source](https://github.com/pjrpjr/sovereign-tariff-fleet))  
+  `tariff` `customs` `sec-edgar` `govcon` `z3`
 - **[SpellBook Finance](https://spellbook-finance.com/agent/mcp.md)** `Official` `TypeScript` — Source, list, and run a trading-card store through MCP with market research, inventory management, pricing controls, and marketplace tools.  
   `trading-cards` `market-data` `inventory` `ecommerce` `remote`
 - **[SplitScanner](https://splitscanner.com/ai-agents)** `Official` `TypeScript` — Read-only US reverse stock split research: upcoming calendar with stage, ratio and approval route, ended splits, split history and post-split moves, each row cited to its SEC filing or exchange notice.  
