@@ -14459,6 +14459,21 @@ People and company data from Kooperativa.io: enrich and search profiles, hiring 
 - Tags: b2b-data, enrichment, people-search, hiring-signals
 - Category: Finance, Commerce, and Business Apps
 
+### Kuotia
+
+Spanish tax calendar checked against the AEAT, cuota de autónomos (RETA) and yearly IRPF and net income estimates, and guides with official sources for the self-employed in Spain; no account needed.
+
+- URL: https://kuotia.com/servidor-mcp/
+- Language: Other
+- Provider: Kuotia
+- Official: yes
+- Tags: tax, spain, accounting, self-employed, remote
+- Category: Finance, Commerce, and Business Apps
+- License: proprietary
+- Transport: streamable-http
+- Auth: none, oauth
+- Streamable HTTP endpoint: https://kuotia.com/mcp
+
 ### Landed MCP
 
 Search AI and tech jobs ranked against a role brief, read a job's application form fields, and fetch free interview prep through a hosted MCP endpoint.
