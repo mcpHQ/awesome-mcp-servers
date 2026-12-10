@@ -2159,6 +2159,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `travel` `esim` `commerce` `remote`
 - **[inReels](https://github.com/inreels-ai/inreels-mcp)** `Official` `JavaScript` — Generate video ads, UGC ads, static image ads, voiceover and faceless videos from an agent, with exact credit quotes before spending.  
   `video-generation` `ads` `ugc` `marketing` `remote`
+- **[InStockFetch](https://instockfetch.com/target-mcp-server)** `Official` `TypeScript` — Read-only Target US product search, store inventory by ZIP code, prices, reviews, and store lookup using an InStockFetch API key. ([source](https://github.com/ecom-crawl/instockfetch-mcp))  
+  `retail` `inventory` `ecommerce` `remote`
 - **[Investboard](https://investboard.com/product/mcp)** `Official` `TypeScript` — Analyze holdings, fund overlap, performance and portfolio changes against your investment plan, with two public tools and OAuth-protected account tools.  
   `investing` `portfolio` `funds` `performance` `remote`
 - **[Invompt](https://mcp.invompt.com/mcp)** `Official` `TypeScript` — Turn AI-host work into invoices you review before send — Continue as guest or OAuth via hosted MCP. Site https://www.invompt.com  
