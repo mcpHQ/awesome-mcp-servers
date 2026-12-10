@@ -1888,6 +1888,8 @@ Secrets, vulnerability scanning, authentication, and security operations.
   `security` `dns` `dmarc` `supabase` `devtools`
 - **[OpenBait Lookalike Domains](https://openbait.com/tools/typosquat-check)** `Official` `Go` — Hosted MCP server that lists lookalike domains of a brand's website and shows which resolve in DNS and what their front page shows.  
   `security` `domains` `typosquatting` `remote`
+- **[OLEG x402 Verification & Security Audit](https://github.com/foredstudio/oleg-x402-tools)** `TypeScript` — Hosted remote MCP server (`https://x402.fored.id/mcp`) with 81 tools (41 paid x402 Base USDC APIs + 40 free previews) for DNS/TLS, HTTP security headers, X.509 certificates, OpenAPI linting, RDAP, email anti-spoofing, and npm/PyPI/GitHub supply-chain audits.  
+  `security` `x402` `base` `audit` `remote`
 - **[Penetration Test Services MCP](https://penetrationtestservices.com/developers/)** `Official` `JavaScript` — Check HTTP security headers, search penetration testing guides, and request a penetration test. ([source](https://github.com/Excession-Labs/mcp-servers))  
   `penetration-testing` `security-headers` `security-audit` `remote`
 - **[PentestCompare MCP](https://pentestcompare.com/developers/)** `Official` `JavaScript` — Search and read PentestCompare, filter penetration testing providers, and read provider profiles. ([source](https://github.com/Excession-Labs/mcp-servers))  
