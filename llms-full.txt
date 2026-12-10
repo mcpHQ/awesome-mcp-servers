@@ -4602,6 +4602,22 @@ Free public status pages for up to five HTTPS sites with a daily check: read any
 - Auth: none, oauth
 - Streamable HTTP endpoint: https://connecty.nl/mcp
 
+### Costory
+
+Official hosted FinOps server for platform teams: query allocated cloud, Kubernetes and AI spend read only, explain cost changes, and set alerts and reports. Costory recommends changes and never applies them.
+
+- URL: https://docs.costory.io/features/mcp
+- Language: Other
+- Provider: Costory
+- Official: yes
+- Tags: finops, cloud-costs, kubernetes, remote, oauth
+- Category: Cloud and Infrastructure
+- Repository: https://github.com/costory-io/finops-skills
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://app-api.costory.io/mcp
+
 ### deed.page
 
 Publishes HTML or a static folder to a permanent HTTPS URL with no account; update, version, restore and delete sites through a remote MCP server.

@@ -767,6 +767,8 @@ Manage cloud resources, deploy services, and operate infrastructure.
   `websites` `hosting` `oauth` `remote`
 - **[Connecty](https://connecty.nl/en/ai-assistant?utm_source=mcphq&utm_medium=directory)** `Official` `TypeScript` — Free public status pages for up to five HTTPS sites with a daily check: read any page without signing in, or list, add and remove your own sites after OAuth sign-in.  
   `status-page` `uptime` `monitoring` `oauth` `remote`
+- **[Costory](https://docs.costory.io/features/mcp)** `Official` `Other` — Official hosted FinOps server for platform teams: query allocated cloud, Kubernetes and AI spend read only, explain cost changes, and set alerts and reports. Costory recommends changes and never applies them. ([source](https://github.com/costory-io/finops-skills))  
+  `finops` `cloud-costs` `kubernetes` `remote` `oauth`
 - **[deed.page](https://deed.page/docs)** `Official` `TypeScript` — Publishes HTML or a static folder to a permanent HTTPS URL with no account; update, version, restore and delete sites through a remote MCP server.  
   `hosting` `static-sites` `deploy` `publish` `remote`
 - **[Droply](https://docs.droply.so/#mcp)** `Official` `TypeScript` — Hosted MCP server that publishes HTML pages, documents and files as shareable links on name.droply.page and updates them without changing the link.  
