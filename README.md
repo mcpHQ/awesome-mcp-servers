@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1225-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1226-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -48,7 +48,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Filesystems and Documents](#filesystems-and-documents) (46)
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (45)
 - [Communication and Productivity](#communication-and-productivity) (167)
-- [AI, Agents, and Memory](#ai-agents-and-memory) (127)
+- [AI, Agents, and Memory](#ai-agents-and-memory) (128)
 - [Data, Analytics, and BI](#data-analytics-and-bi) (155)
 - [Legal and Court Data](#legal-and-court-data) (13)
 - [Security and Identity](#security-and-identity) (58)
@@ -1389,6 +1389,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `video` `content-creation` `agents` `publishing`
 - **[Shotboard](https://github.com/freeman14/shotboard-mcp)** `Official` `TypeScript` — Local server built into the Shotboard Mac app: search Meta and TikTok ads, extract scripts from links, and generate images, video and audio on a canvas with 100 media models.  
   `image-generation` `video-generation` `ads` `macos`
+- **[ShotGuard](https://287523023qq-hue.github.io/ai-cinematic-skills/)** `Python` — Local zero-dependency stdio MCP server that lints AI video camera prompts against 10 physics rules (C01-C10) in 5ms, rewrites broken prompts, searches cinema movements, and generates character lock sheets for Kling, Runway, Sora & Veo. ([source](https://github.com/287523023qq-hue/camera-prompt-quickcheck))  
+  `ai-video` `prompt-engineering` `kling` `runway` `local`
 - **[SightRadar Face Recognition API MCP](https://github.com/sightradar-hq/sightradar-mcp)** `Official` `TypeScript` — Official MCP server for the SightRadar face recognition API: index photos, find every photo of a person from one selfie, compare and detect faces, and run batches.  
   `face-recognition` `face-search` `computer-vision` `remote` `oauth`
 - **[SigRank MCP](https://github.com/SunrisesIllNeverSee/sigrank-mcp)** `JavaScript` — AI operator token-efficiency leaderboard + yield cascade metrics. 15 tools for agents to measure, rank, and improve token usage.  
