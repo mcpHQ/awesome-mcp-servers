@@ -109,6 +109,7 @@ export const SERVER_LOGO_URLS = {
   Frantic: "https://gofrantic.com/favicon-512.png",
   Ausca:
     "https://raw.githubusercontent.com/auscahq/ausca-plugin/main/assets/marketplace-icon.svg",
+  Rixl: "https://rixl.com/icon.png",
 };
 
 export const PROVIDER_DOMAINS = {

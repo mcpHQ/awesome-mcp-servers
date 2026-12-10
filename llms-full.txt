@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1225 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1226 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -4884,6 +4884,22 @@ Local stdio MCP server that executes shell commands on remote computers through 
 - Tags: remote-shell, relay, command-execution, stdio
 - Category: Cloud and Infrastructure
 - Transport: stdio
+
+### Rixl
+
+Official read-only MCP server and AI agent skills for Rixl media infrastructure — search API endpoints and query videos, images, feeds, analytics, and project resources.
+
+- URL: https://developers.rixl.com
+- Language: Other
+- Provider: Rixl
+- Official: yes
+- Tags: media, video, analytics, remote, read-only
+- Category: Cloud and Infrastructure
+- Repository: https://github.com/rixlhq/skills
+- License: Apache-2.0
+- Transport: streamable-http
+- Auth: api-key
+- Streamable HTTP endpoint: https://api.rixl.com/mcp
 
 ### Sakupa
 
