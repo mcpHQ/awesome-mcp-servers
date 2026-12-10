@@ -8258,6 +8258,24 @@ AI Engineer interview questions with scoring rubrics: browse topics, get questio
 - Tags: interview, education, ai-engineering, practice
 - Category: AI, Agents, and Memory
 
+### Invited
+
+Hosted MCP server for Invited, an AI profile you connect to any assistant or agent so it can read the fragments of information you chose to share and give answers personalised to you.
+
+- URL: https://invited.you/mcp-and-cli
+- Language: TypeScript
+- Provider: Invited Labs Ltd
+- Official: yes
+- Tags: ai-profile, personalization, personal-context, memory, oauth
+- Category: AI, Agents, and Memory
+- Repository: https://github.com/invited-labs/invited-mcp
+- License: proprietary
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth
+- Verified: 2026-12-06
+- Streamable HTTP endpoint: https://invited.you/mcp
+
 ### Jev Agent
 
 Independent hosted MCP service for probability-based text judgments, classification, rubric scoring, version comparison, and essay/resume evaluation; not affiliated with TypeSafe.
