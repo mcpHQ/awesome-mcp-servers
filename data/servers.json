@@ -14176,6 +14176,60 @@
     ]
   },
   {
+    "name": "Library of Alexandria",
+    "url": "https://github.com/ltvspot/library-of-alexandria-mcp",
+    "description": "Search 200,000+ classic books in 25 languages to read and listen to, with a free preview of every book and a free trial; no key needed.",
+    "category": "utilities-and-examples",
+    "language": "Other",
+    "provider": "Library of Alexandria",
+    "tags": [
+      "books",
+      "literature",
+      "audiobooks",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/ltvspot/library-of-alexandria-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.libraryofalexandria.com/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  {
     "name": "BeReach",
     "url": "https://bereach.ai/linkedin-claude",
     "description": "Find people and companies that match an ideal customer description, read profiles and post engagers, spot buying signals, find work emails and draft first messages.",
