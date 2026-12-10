@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1225 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1226 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -16916,6 +16916,23 @@ Outside randomness for creative requests, so the same prompt gives different ans
 - Auth: none
 - Install: npx @modelsalt/model-salt
 - Streamable HTTP endpoint: https://modelsalt.com/mcp
+
+### Movoa
+
+Unlimited AI video generator with sound: hosted Remote MCP server for text-to-video and image-to-video with native audio via MiniMax H3, Seedance 2.5, and Veo 3.1 Fast.
+
+- URL: https://movoa.ai/
+- Language: TypeScript
+- Provider: Movoa
+- Official: yes
+- Tags: ai-video, text-to-video, image-to-video, remote
+- Category: Utilities and Examples
+- Repository: https://github.com/abirhasan7636/movoa-video-skill
+- License: MIT
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: api-key
+- Streamable HTTP endpoint: https://movoa.ai/api/mcp
 
 ### NENE Video
 
