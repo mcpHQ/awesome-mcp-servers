@@ -14316,13 +14316,25 @@
     "category": "finance-commerce-and-business-apps",
     "language": "Rust",
     "provider": "Windsock",
-    "tags": ["aviation", "aircraft", "valuation", "faa", "remote"],
+    "tags": [
+      "aviation",
+      "aircraft",
+      "valuation",
+      "faa",
+      "remote"
+    ],
     "official": true,
     "repository": "https://github.com/team-windsock/windsock-mcp",
     "pricing": "freemium",
-    "transport": ["streamable-http"],
-    "endpoints": {"streamableHttp": "https://windsock.ai/mcp"},
-    "auth": ["oauth"]
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://windsock.ai/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
   },
   {
     "name": "Vadyu AI Video Ad Studio",
@@ -14450,10 +14462,18 @@
     "category": "finance-commerce-and-business-apps",
     "language": "TypeScript",
     "provider": "WattyEnergie",
-    "tags": ["energy", "netherlands", "comparison"],
+    "tags": [
+      "energy",
+      "netherlands",
+      "comparison"
+    ],
     "official": true,
-    "transport": ["streamable-http"],
-    "auth": ["none"],
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
     "endpoints": {
       "streamableHttp": "https://www.wattyenergie.nl/mcp"
     }
@@ -14637,6 +14657,145 @@
     ],
     "auth": [
       "oauth"
+    ]
+  },
+  {
+    "name": "MCP Shield x402",
+    "url": "https://mcp-shield.psyverse.fun",
+    "description": "Security scanner for Streamable HTTP MCP servers and tool manifests detecting prompt-injection, hidden Unicode, SSRF risks, and missing annotations.",
+    "category": "security-and-identity",
+    "language": "JavaScript",
+    "provider": "Psyverse",
+    "tags": [
+      "mcp",
+      "security",
+      "audit",
+      "prompt-injection",
+      "remote"
+    ],
+    "official": false,
+    "repository": "https://github.com/gewenbo01-debug/mcp-shield-x402",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp-shield.psyverse.fun/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
+    "name": "TokenMargin Radar",
+    "url": "https://tokenmargin.psyverse.fun",
+    "description": "LLM unit-economics calculator and model routing advisor comparing prompt caching and batch discounts across frontier models.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "JavaScript",
+    "provider": "Psyverse",
+    "tags": [
+      "llm",
+      "pricing",
+      "finops",
+      "routing",
+      "remote"
+    ],
+    "official": false,
+    "repository": "https://github.com/gewenbo01-debug/tokenmargin-radar",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://tokenmargin.psyverse.fun/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
+    "name": "x402 LaunchKit",
+    "url": "https://x402-kit.psyverse.fun",
+    "description": "10-point readiness auditor for x402 and MCP endpoints verifying discovery manifests, 402-first headers, and payment schemas.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "JavaScript",
+    "provider": "Psyverse",
+    "tags": [
+      "x402",
+      "mcp",
+      "validation",
+      "devtools",
+      "remote"
+    ],
+    "official": false,
+    "repository": "https://github.com/gewenbo01-debug/x402-launch-kit",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://x402-kit.psyverse.fun/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
+    "name": "OddsPulse x402",
+    "url": "https://oddspulse.psyverse.fun",
+    "description": "Zero-key prediction market quantitative oracle for Polymarket L2 orderbook slippage, cross-venue arbitrage, and Kelly sizing.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "Psyverse",
+    "tags": [
+      "prediction-markets",
+      "polymarket",
+      "arbitrage",
+      "quant",
+      "remote"
+    ],
+    "official": false,
+    "repository": "https://github.com/gewenbo01-debug/oddspulse-x402",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://oddspulse.psyverse.fun/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
+    "name": "NichePulse x402",
+    "url": "https://nichepulse.psyverse.fun",
+    "description": "Zero-key market demand and saturation validator scanning App Store ratings, Hacker News discussions, and npm supply for micro-SaaS opportunities.",
+    "category": "data-analytics-and-bi",
+    "language": "JavaScript",
+    "provider": "Psyverse",
+    "tags": [
+      "market-research",
+      "demand",
+      "saas",
+      "analytics",
+      "remote"
+    ],
+    "official": false,
+    "repository": "https://github.com/gewenbo01-debug/nichepulse-x402",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://nichepulse.psyverse.fun/mcp"
+    },
+    "auth": [
+      "none"
     ]
   },
   {
@@ -15669,7 +15828,7 @@
       "streamableHttp": "https://tradingaihub.com/mcp"
     }
   },
-{
+  {
     "name": "Knovum MCP Server",
     "url": "https://github.com/madebyzan/knovum",
     "description": "Loopback MCP server built into the Knovum desktop app that lets AI clients search and read a local knowledge base of notes, PDFs and audio transcripts.",

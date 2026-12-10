@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1225 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1230 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -1952,6 +1952,22 @@ Read-only search and comparison over a scored developer tools catalogue and cura
 - Auth: none
 - Streamable HTTP endpoint: https://mcp.tekyous.dev/mcp
 
+### TokenMargin Radar
+
+LLM unit-economics calculator and model routing advisor comparing prompt caching and batch discounts across frontier models.
+
+- URL: https://tokenmargin.psyverse.fun
+- Language: JavaScript
+- Provider: Psyverse
+- Official: no
+- Tags: llm, pricing, finops, routing, remote
+- Category: Developer Tools and Code Intelligence
+- Repository: https://github.com/gewenbo01-debug/tokenmargin-radar
+- Pricing: freemium
+- Transport: streamable-http, stdio
+- Auth: none
+- Streamable HTTP endpoint: https://tokenmargin.psyverse.fun/mcp
+
 ### TreeHarbor MCP
 
 Read files at a pinned Git revision and submit changes that survive workspace cleanup through a local TreeHarbor service.
@@ -2062,6 +2078,22 @@ WordPress MCP server with typed tools for page builders, WooCommerce and SEO plu
 - Transport: streamable-http
 - Auth: oauth, api-key
 - Streamable HTTP endpoint: https://widejoin.com/mcp
+
+### x402 LaunchKit
+
+10-point readiness auditor for x402 and MCP endpoints verifying discovery manifests, 402-first headers, and payment schemas.
+
+- URL: https://x402-kit.psyverse.fun
+- Language: JavaScript
+- Provider: Psyverse
+- Official: no
+- Tags: x402, mcp, validation, devtools, remote
+- Category: Developer Tools and Code Intelligence
+- Repository: https://github.com/gewenbo01-debug/x402-launch-kit
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://x402-kit.psyverse.fun/mcp
 
 ### xbox-codemode
 
@@ -10642,6 +10674,22 @@ New job postings since any date or window (24h, 7d, 30d) from Ashby, Greenhouse,
 - Transport: stdio
 - Install: npx github:GeminiGeorge22/ats-jobs-mcp
 
+### NichePulse x402
+
+Zero-key market demand and saturation validator scanning App Store ratings, Hacker News discussions, and npm supply for micro-SaaS opportunities.
+
+- URL: https://nichepulse.psyverse.fun
+- Language: JavaScript
+- Provider: Psyverse
+- Official: no
+- Tags: market-research, demand, saas, analytics, remote
+- Category: Data, Analytics, and BI
+- Repository: https://github.com/gewenbo01-debug/nichepulse-x402
+- Pricing: freemium
+- Transport: streamable-http, stdio
+- Auth: none
+- Streamable HTTP endpoint: https://nichepulse.psyverse.fun/mcp
+
 ### Nimbus BCI
 
 Lets AI agents build, validate, train and analyze BCI/EEG pipelines on public MOABB/BNCI datasets, with plots, BIDS export and a leaderboard.
@@ -12060,6 +12108,22 @@ Agent trust layer: a dated receipt on a named entity. REST lookup plus MCP disco
 - Official: yes
 - Tags: trust, receipts, agents, security
 - Category: Security and Identity
+
+### MCP Shield x402
+
+Security scanner for Streamable HTTP MCP servers and tool manifests detecting prompt-injection, hidden Unicode, SSRF risks, and missing annotations.
+
+- URL: https://mcp-shield.psyverse.fun
+- Language: JavaScript
+- Provider: Psyverse
+- Official: no
+- Tags: mcp, security, audit, prompt-injection, remote
+- Category: Security and Identity
+- Repository: https://github.com/gewenbo01-debug/mcp-shield-x402
+- Pricing: freemium
+- Transport: streamable-http, stdio
+- Auth: none
+- Streamable HTTP endpoint: https://mcp-shield.psyverse.fun/mcp
 
 ### mcp-gatehouse
 
@@ -14872,6 +14936,22 @@ Hosted server that sends trade alerts from an MCP client to Nyria Paper or a con
 - Category: Finance, Commerce, and Business Apps
 - Transport: streamable-http
 - Streamable HTTP endpoint: https://api.nyria.io/mcp
+
+### OddsPulse x402
+
+Zero-key prediction market quantitative oracle for Polymarket L2 orderbook slippage, cross-venue arbitrage, and Kelly sizing.
+
+- URL: https://oddspulse.psyverse.fun
+- Language: JavaScript
+- Provider: Psyverse
+- Official: no
+- Tags: prediction-markets, polymarket, arbitrage, quant, remote
+- Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/gewenbo01-debug/oddspulse-x402
+- Pricing: freemium
+- Transport: streamable-http, stdio
+- Auth: none
+- Streamable HTTP endpoint: https://oddspulse.psyverse.fun/mcp
 
 ### OMX for Hyperliquid
 
