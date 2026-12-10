@@ -8805,6 +8805,23 @@ Helps MCP clients explore language models and estimate memory and API or self-ho
 - Transport: stdio
 - Auth: none
 
+### QuoteMem
+
+Local long-term memory for AI agents where each memory keeps the exact quote it came from, with versioned updates, history and provenance lookup, and a two-step forget.
+
+- URL: https://quotemem.github.io/QuoteMem/
+- Language: Python
+- Provider: QuoteMem
+- Official: yes
+- Tags: memory, provenance, local-first
+- Category: AI, Agents, and Memory
+- Repository: https://github.com/QuoteMem/QuoteMem
+- License: MIT
+- Pricing: free
+- Transport: stdio
+- Auth: none
+- Install: npx quotemem
+
 ### ReadShore
 
 Search, read and save to your own ReadShore read-later library: summaries, analysis and original text with numbered passages for citation. Adds links only; cannot delete.

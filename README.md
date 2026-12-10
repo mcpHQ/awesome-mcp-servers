@@ -1380,6 +1380,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `x402` `ai-agent` `payments` `base` `usdc`
 - **[QuelLLM MCP](https://quelllm.fr/)** `Official` `Python` — Helps MCP clients explore language models and estimate memory and API or self-hosting costs; estimates are indicative. ([source](https://github.com/MGM-FALCON/quelllm-mcp))  
   `llm` `models` `hardware`
+- **[QuoteMem](https://quotemem.github.io/QuoteMem/)** `Official` `Python` — Local long-term memory for AI agents where each memory keeps the exact quote it came from, with versioned updates, history and provenance lookup, and a two-step forget. ([source](https://github.com/QuoteMem/QuoteMem))  
+  `memory` `provenance` `local-first`
 - **[ReadShore](https://readshore.app/connect-ai-assistants/)** `Official` `TypeScript` — Search, read and save to your own ReadShore read-later library: summaries, analysis and original text with numbered passages for citation. Adds links only; cannot delete. ([source](https://github.com/flsteven87/readshore-mcp))  
   `read-later` `knowledge` `reading` `remote`
 - **[recall (fainir)](https://github.com/fainir/recall)** `JavaScript` — Reads and writes Claude Code's auto memory, Markdown files with wiki-links, so Codex, Cursor and other agents share the same memories over MCP or from code.  
