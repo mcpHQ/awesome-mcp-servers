@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1225 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1226 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -4601,6 +4601,22 @@ Free public status pages for up to five HTTPS sites with a daily check: read any
 - Transport: streamable-http
 - Auth: none, oauth
 - Streamable HTTP endpoint: https://connecty.nl/mcp
+
+### Costory
+
+Official hosted FinOps server for platform teams: query allocated cloud, Kubernetes and AI spend read only, explain cost changes, and set alerts and reports. Costory recommends changes and never applies them.
+
+- URL: https://docs.costory.io/features/mcp
+- Language: Other
+- Provider: Costory
+- Official: yes
+- Tags: finops, cloud-costs, kubernetes, remote, oauth
+- Category: Cloud and Infrastructure
+- Repository: https://github.com/costory-io/finops-skills
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://app-api.costory.io/mcp
 
 ### deed.page
 
