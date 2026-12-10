@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1261 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1263 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -3667,6 +3667,22 @@ Hosted MCP server that returns structured records from the live web for requests
 - Transport: streamable-http
 - Auth: oauth, api-key
 - Streamable HTTP endpoint: https://api.specstream.ai/mcp
+
+### StaticBox Staging Checks
+
+Check verified staging pages in hosted Chrome for page errors, failed requests, and layout issues, with a report and screenshot.
+
+- URL: https://staticbox.co/staging?ref=mcphq_staging
+- Language: JavaScript
+- Provider: StaticBox
+- Official: yes
+- Tags: browser, testing, staging, ci-cd
+- Category: Browsers, Search, and Web Automation
+- Repository: https://github.com/staticbox-co/staticbox-staging-checks
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://staticbox.co/staging/mcp
 
 ### Tapline
 
@@ -13869,6 +13885,21 @@ Hosted product search and seller prices across online shops worldwide, plus extr
 - Transport: streamable-http
 - Auth: api-key, oauth
 - Streamable HTTP endpoint: https://mcp.datawebot.com/mcp
+
+### Deep Blue Alpha
+
+Read-only Ethereum whale-flow data from 20,000+ tracked whale wallets: per-token flows, recent large moves and a daily sentiment index, each move labelled as an exchange deposit, exchange withdrawal or DEX swap.
+
+- URL: https://deepbluealpha.io/mcp
+- Language: Python
+- Provider: Deep Blue Alpha
+- Official: yes
+- Tags: ethereum, on-chain, whale-tracking, crypto, remote
+- Category: Finance, Commerce, and Business Apps
+- Pricing: free
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://deepbluealpha.io/mcp
 
 ### DexPaprika
 

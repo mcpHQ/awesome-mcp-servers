@@ -10829,6 +10829,32 @@
     ]
   },
   {
+    "name": "StaticBox Staging Checks",
+    "url": "https://staticbox.co/staging?ref=mcphq_staging",
+    "description": "Check verified staging pages in hosted Chrome for page errors, failed requests, and layout issues, with a report and screenshot.",
+    "category": "browsers-search-and-web-automation",
+    "language": "JavaScript",
+    "provider": "StaticBox",
+    "tags": [
+      "browser",
+      "testing",
+      "staging",
+      "ci-cd"
+    ],
+    "official": true,
+    "repository": "https://github.com/staticbox-co/staticbox-staging-checks",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://staticbox.co/staging/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "MCP Inspector",
     "url": "https://github.com/modelcontextprotocol/inspector",
     "description": "Visual testing tool for debugging MCP server capabilities and messages.",
