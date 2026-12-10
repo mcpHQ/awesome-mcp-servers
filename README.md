@@ -46,7 +46,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Developer Tools and Code Intelligence](#developer-tools-and-code-intelligence) (128)
 - [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (117)
 - [Filesystems and Documents](#filesystems-and-documents) (46)
-- [Cloud and Infrastructure](#cloud-and-infrastructure) (45)
+- [Cloud and Infrastructure](#cloud-and-infrastructure) (46)
 - [Communication and Productivity](#communication-and-productivity) (167)
 - [AI, Agents, and Memory](#ai-agents-and-memory) (128)
 - [Data, Analytics, and BI](#data-analytics-and-bi) (155)
@@ -809,6 +809,8 @@ Manage cloud resources, deploy services, and operate infrastructure.
   `railway` `deploy` `paas`
 - **[remotify-mcp](https://github.com/onlsol/relay.remotify.run)** `JavaScript` — Local stdio MCP server that executes shell commands on remote computers through an HTTP relay, with optional per-command approval.  
   `remote-shell` `relay` `command-execution` `stdio`
+- **[Rixl](https://developers.rixl.com)** `Official` `Other` — Official read-only MCP server and AI agent skills for Rixl media infrastructure — search API endpoints and query videos, images, feeds, analytics, and project resources. ([source](https://github.com/rixlhq/skills))  
+  `media` `video` `analytics` `remote` `read-only`
 - **[Sakupa](https://www.npmjs.com/package/@sakupa/mcp)** `Official` `TypeScript` — Create, deploy and manage static company websites through a local stdio MCP server, with a 30-day free preview and optional paid hosting.  
   `website-hosting` `deployment` `static-sites` `small-business`
 - **[serverdoctor](https://github.com/SalyyS1/serverdoctor)** `Kotlin` — Offline diagnostic MCP server for Minecraft Paper, Folia, and Spigot server logs, JVM G1GC and ZGC flags, crash reports, region worlds, and cross-file configs across 111 rules.  

@@ -4885,6 +4885,22 @@ Local stdio MCP server that executes shell commands on remote computers through 
 - Category: Cloud and Infrastructure
 - Transport: stdio
 
+### Rixl
+
+Official read-only MCP server and AI agent skills for Rixl media infrastructure — search API endpoints and query videos, images, feeds, analytics, and project resources.
+
+- URL: https://developers.rixl.com
+- Language: Other
+- Provider: Rixl
+- Official: yes
+- Tags: media, video, analytics, remote, read-only
+- Category: Cloud and Infrastructure
+- Repository: https://github.com/rixlhq/skills
+- License: Apache-2.0
+- Transport: streamable-http
+- Auth: api-key
+- Streamable HTTP endpoint: https://api.rixl.com/mcp
+
 ### Sakupa
 
 Create, deploy and manage static company websites through a local stdio MCP server, with a 30-day free preview and optional paid hosting.
