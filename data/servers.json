@@ -12909,6 +12909,35 @@
     }
   },
   {
+    "name": "Wunderlust",
+    "url": "https://wunderlust.xyz/connect",
+    "description": "Search hand-picked sites, skills, UI components and AI tools, with the idea worth exploring and its caveats.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "JavaScript",
+    "provider": "Wunderlust",
+    "tags": [
+      "design",
+      "inspiration",
+      "remote",
+      "cursor",
+      "claude"
+    ],
+    "official": true,
+    "repository": "https://github.com/wunderlustxyz/wunderlust",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://wunderlust.xyz/api/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "verified": "2026-12-05"
+  },
+  {
     "name": "Home Health and Hospice Ratings MCP",
     "url": "https://github.com/theluckystrike/home-health-hospice-ratings-care-compare-mcp",
     "description": "Medicare Care Compare star ratings, patient and family survey results and quality measures for US home health agencies and hospices by ZIP code.",
