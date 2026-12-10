@@ -25296,24 +25296,27 @@
   {
     "name": "Peeve",
     "url": "https://docs.peeve.ai/mcp/overview",
-    "description": "Official MCP server for Peeve, an AI customer support agent for SaaS: exposes a product's verified support capabilities to users' own AI agents as typed tools, each stating its effect, with per-user scoped grants.",
+    "description": "Hosted MCP server for Peeve, an AI customer support agent that replaces your help desk or syncs with Zendesk, Freshdesk or Intercom. Work in Peeve as the signed-in user.",
     "category": "communication-and-productivity",
     "language": "Other",
     "provider": "Peeve",
     "tags": [
       "customer-support",
-      "saas",
+      "help-desk",
       "remote",
-      "api-key"
+      "oauth"
     ],
     "official": true,
     "license": "proprietary",
-    "pricing": "paid",
+    "pricing": "freemium",
+    "endpoints": {
+      "streamableHttp": "https://mcp.peeve.ai/mcp"
+    },
     "transport": [
       "streamable-http"
     ],
     "auth": [
-      "api-key"
+      "oauth"
     ]
   },
   {
