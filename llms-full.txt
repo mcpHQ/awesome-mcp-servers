@@ -3485,7 +3485,7 @@ Chrome extension plus hosted MCP server that lets MCP clients open and use tabs 
 
 Search SaaS listings, rank products against a stated need, retrieve listing details, and list categories through a free remote MCP server.
 
-- URL: https://shortlistsaas.com/mcp-server
+- URL: https://shortlistsaas.com/mcp-server?ref=mcphq
 - Language: TypeScript
 - Provider: ByteFinch Technologies
 - Official: yes
