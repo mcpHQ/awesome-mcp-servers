@@ -136,6 +136,9 @@ Query, manage, and explore databases, vector stores, and data warehouses.
 
 Repositories, CI/CD, observability, and coding workflows for software teams.
 
+- **[OLEG x402 Security & DevTools](https://x402.fored.id)** `Community` `TypeScript` — Hosted Streamable HTTP MCP server (`https://x402.fored.id/mcp`) with 250+ live DNS/TLS, HTTP security headers, OpenAPI, Dockerfile, Solidity, and supply-chain audit tools paid via Base USDC x402.
+  `security` `audit` `x402`
+
 - **[Harness MCP Server](https://github.com/harness/mcp-server)** `Official` `TypeScript` — Official Harness.io MCP server for CI/CD pipelines, deployments, GitOps, and platform engineering workflows.  
   `harness` `cicd` `devops`
 - **[A1 Gallery](https://www.a1.gallery/mcp)** `Official` `TypeScript` — Search a hand-picked gallery of real live websites for design references: sections, full pages, fonts, font pairings, and colours, type sizes, and spacing measured off each live page. ([source](https://github.com/a1-gallery/a1-mcp))  
