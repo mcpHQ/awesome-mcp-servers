@@ -1822,6 +1822,8 @@ Secrets, vulnerability scanning, authentication, and security operations.
   `endpoint` `security` `soc`
 - **[Darkmoon MCP Server](https://github.com/ASCIT31/darkmoon-mcp-server)** `Official` `TypeScript` — Start autonomous AI pentest runs, poll status, list campaigns and read findings on a self-hosted Darkmoon Pro instance over stdio.  
   `pentest` `vulnerabilities` `security` `stdio`
+- **[Dexmond MCP Server](https://github.com/Dexmond-Technologies/dexmond-sdk/tree/main/packages/mcp-server)** `Official` `JavaScript` — Zero-dependency EU-hosted security, compliance, and DevSecOps MCP server (`@dexmond/mcp-server`) exposing 34 annotated tools for 62-detector DLP/PII redaction, OWASP LLM01 Prompt Guard, MCP tool-poisoning audit, 17-CWE code review, PostgreSQL/Supabase RLS audit, static malware/APK inspection, and EU GDPR/AI Act screening.  
+  `security` `dlp` `prompt-guard` `devsecops` `compliance`
 - **[doc.cheap](https://doc.cheap/mcp)** `Official` `TypeScript` — Reads passports, ID cards and driver's licences from an image and returns the printed fields and the MRZ as structured JSON, hosted or over stdio. ([source](https://github.com/cheap-doc/ocr-mcp))  
   `passport` `ocr` `mrz` `id-card` `remote`
 - **[Domain Mail Check](https://tools.openkrill.app/#mailcheck)** `Official` `TypeScript` — Checks a domain's SPF, DKIM and DMARC records, whether Gmail and Outlook will accept its mail, and its DNS and registration data; hosted, no key or sign-up.  
