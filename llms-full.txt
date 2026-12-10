@@ -2269,6 +2269,22 @@ Search and read dated AI news briefings on model releases, dev tools, funding ro
 - Repository: https://github.com/Drix10/ai-resources
 - Auth: none
 
+### AIDriveLab AI News
+
+Searches AI industry news and retrieves daily, weekly, and monthly briefings with trending topics.
+
+- URL: https://github.com/aidrivelab/ai-news-mcp
+- Language: TypeScript
+- Provider: AIDriveLab
+- Official: no
+- Tags: news, search, chinese, remote
+- Category: Browsers, Search, and Web Automation
+- License: MIT
+- Pricing: free
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://ainews.pcfox.cn/api/mcp
+
 ### AIHOT
 
 Searches Chinese-language AI industry news and retrieves daily, weekly, and monthly briefings.
