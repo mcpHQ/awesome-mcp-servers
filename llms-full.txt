@@ -8121,6 +8121,21 @@ Developer-alpha encrypted knowledge store with MCP search and retrieval through 
 - Tags: memory, knowledge, encryption, local
 - Category: AI, Agents, and Memory
 
+### HyperFrames by HeyGen
+
+Official hosted HyperFrames server: make, revise and render MP4 videos from a chat, built as HTML compositions with the open-source HyperFrames framework.
+
+- URL: https://hyperframes.heygen.com/guides/mcp
+- Language: Other
+- Provider: HeyGen
+- Official: yes
+- Tags: ai-video, video-generation, html-to-video, remote
+- Category: AI, Agents, and Memory
+- License: proprietary
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://mcp.heygen.com/mcp/hyperframes/
+
 ### I2v.ai MCP Server
 
 Generate images and videos with 12 image models and 16 video models through 13 tools covering cost estimates, capped job submission, polling, and usage.

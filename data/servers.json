@@ -13510,6 +13510,31 @@
     ]
   },
   {
+    "name": "HyperFrames by HeyGen",
+    "url": "https://hyperframes.heygen.com/guides/mcp",
+    "description": "Official hosted HyperFrames server: make, revise and render MP4 videos from a chat, built as HTML compositions with the open-source HyperFrames framework.",
+    "category": "ai-agents-and-memory",
+    "language": "Other",
+    "provider": "HeyGen",
+    "tags": [
+      "ai-video",
+      "video-generation",
+      "html-to-video",
+      "remote"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "endpoints": {
+      "streamableHttp": "https://mcp.heygen.com/mcp/hyperframes/"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "TranscriptLab",
     "url": "https://transcriptlab.dev/mcp",
     "description": "Pull timestamped YouTube captions, transcribe public audio and video links, search saved transcripts, export TXT/JSON/SRT/VTT/Markdown, and run batch jobs.",
