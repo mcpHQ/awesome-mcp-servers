@@ -6404,18 +6404,19 @@ Connect Apple iCloud and Microsoft 365 calendars, mail and contacts, Microsoft T
 
 ### Peeve
 
-Official MCP server for Peeve, an AI customer support agent for SaaS: exposes a product's verified support capabilities to users' own AI agents as typed tools, each stating its effect, with per-user scoped grants.
+Hosted MCP server for Peeve, an AI customer support agent that replaces your help desk or syncs with Zendesk, Freshdesk or Intercom. Work in Peeve as the signed-in user.
 
 - URL: https://docs.peeve.ai/mcp/overview
 - Language: Other
 - Provider: Peeve
 - Official: yes
-- Tags: customer-support, saas, remote, api-key
+- Tags: customer-support, help-desk, remote, oauth
 - Category: Communication and Productivity
 - License: proprietary
-- Pricing: paid
+- Pricing: freemium
 - Transport: streamable-http
-- Auth: api-key
+- Auth: oauth
+- Streamable HTTP endpoint: https://mcp.peeve.ai/mcp
 
 ### Pinto Notes
 
