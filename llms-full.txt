@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1225 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1226 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -1951,6 +1951,21 @@ Read-only search and comparison over a scored developer tools catalogue and cura
 - Transport: streamable-http
 - Auth: none
 - Streamable HTTP endpoint: https://mcp.tekyous.dev/mcp
+
+### traceroot
+
+Read AI agent traces, sessions, findings, alerts, datasets and evaluation runs from a traceroot project, with read-only SQL.
+
+- URL: https://traceroot.ai/docs/mcp/get-started
+- Language: TypeScript
+- Provider: traceroot
+- Official: yes
+- Tags: observability, tracing, evaluation, ai-agents
+- Category: Developer Tools and Code Intelligence
+- Repository: https://github.com/traceroot-ai/traceroot
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: oauth
 
 ### TreeHarbor MCP
 

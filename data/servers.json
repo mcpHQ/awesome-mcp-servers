@@ -16727,6 +16727,29 @@
     "repository": "https://github.com/masondelan/selvedge"
   },
   {
+    "name": "traceroot",
+    "url": "https://traceroot.ai/docs/mcp/get-started",
+    "description": "Read AI agent traces, sessions, findings, alerts, datasets and evaluation runs from a traceroot project, with read-only SQL.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "TypeScript",
+    "provider": "traceroot",
+    "tags": [
+      "observability",
+      "tracing",
+      "evaluation",
+      "ai-agents"
+    ],
+    "official": true,
+    "repository": "https://github.com/traceroot-ai/traceroot",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "LFG Atlas",
     "url": "https://lfgatlas.pages.dev/developers/",
     "description": "Find LFG groups for 110 games, official game news, live player counts and what's hot.",
