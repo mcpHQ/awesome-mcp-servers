@@ -14080,6 +14080,21 @@ Hosted MCP gateway for 16 ad and analytics sources, including Meta, Google Ads, 
 - Auth: oauth
 - Streamable HTTP endpoint: https://mcp.getmcpads.com/mcp
 
+### GetLeads
+
+Official hosted MCP server for AI agents to search B2B contacts and companies, check match counts, find decision makers, enrich records, and export CSV or JSON.
+
+- URL: https://www.getleads.io/mcp/
+- Language: Other
+- Provider: GetLeads
+- Official: yes
+- Tags: b2b-data, lead-generation, sales, enrichment, remote
+- Category: Finance, Commerce, and Business Apps
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://app.getleads.io/api/mcp
+
 ### Glongus MCP
 
 Lets an agent buy and sell physical goods on the Glongus UK marketplace, with haggling, escrow, shipping and seller reputation.
