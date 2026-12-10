@@ -2170,6 +2170,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `jobs` `recruiting` `resumes` `self-hosted`
 - **[HireLayer](https://github.com/HireLayer/hirelayer-mcp)** `Official` `TypeScript` — Parse resumes and CVs into structured JSON, extract weighted criteria from a job description, match and rank candidates with per-criterion explanations, and normalize skills.  
   `recruiting` `resume-parsing` `hiring` `remote` `oauth`
+- **[Hostemi: AI Short-Term Rental Manager](https://hostemi.com/docs/mcp)** `Official` `TypeScript` — Hosted MCP server for vacation rentals: one calendar, prices and minimum stays across Airbnb, Booking.com, Vrbo and more, plus bookings, guest messages, reviews and reports, with every change previewed for the host first. ([source](https://github.com/norbertlevente/hostemi-agent))  
+  `vacation-rental` `property-management` `airbnb` `booking` `remote`
 - **[HubSpot MCP Server](https://developers.hubspot.com/docs/apps/developer-platform/build-apps/integrate-with-the-remote-hubspot-mcp-server)** `Official` `TypeScript` — Access HubSpot contacts, deals, and marketing automation data.  
   `crm` `marketing` `sales`
 - **[Inbox eSIM](https://inboxesim.com/mcp-docs)** `Official` `TypeScript` — Find travel eSIM plans for about 200 places, compare brands' prices, check a phone for eSIM support and get a checkout link the traveller pays on.  
