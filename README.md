@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1225-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1226-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -52,7 +52,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Data, Analytics, and BI](#data-analytics-and-bi) (155)
 - [Legal and Court Data](#legal-and-court-data) (13)
 - [Security and Identity](#security-and-identity) (58)
-- [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (268)
+- [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (269)
 - [Utilities and Examples](#utilities-and-examples) (67)
 - [Logistics and Shipping](#logistics-and-shipping) (4)
 
@@ -1989,6 +1989,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `ecommerce` `resale` `price-comparison` `remote`
 - **[BKK Staff](https://app.bkkstaff.com/mcp)** `Official` `Other` — Automated resume screening for small businesses: create and manage job posts, rank applicants (strong/possible/weak), search candidates and email applicants via a hosted OAuth MCP server.  
   `recruiting` `hiring` `resume-screening` `remote` `oauth`
+- **[Black Flag Alert](https://blackflagalert.com/api/mcp)** `Official` `Python` — Remote and Python MCP server for UK company credit-risk checks across 5.1M England & Wales companies: R-Score credit ratings, 5 years of Companies House accounts, CCJs, winding-up petitions and director checks. ([source](https://github.com/lorquaid/black-flag-alert-mcp))  
+  `uk-companies` `credit-risk` `companies-house` `insolvency` `remote`
 - **[BlazePhoenix](https://github.com/blazephoenixxyz-crypto/blazephoenix-mcp)** `Official` `JavaScript` — Official remote MCP server for the BlazePhoenix DEX aggregator on Base, Optimism, Arbitrum and Robinhood Chain: prepare a quote to run on your own RPC, decode it, and get verified calldata. No API key.  
   `defi` `dex` `evm` `calldata` `remote`
 - **[BlockVectra](https://docs.blockvectra.com/en/guides/mcp-server/)** `Official` `Other` — Remote MCP provides RPC and indexed Data API tools through /mcp with per-tool authentication, plus account- and key-free documentation search and reading through /mcp/docs. ([source](https://github.com/blockvectra/mcp))  
