@@ -2334,6 +2334,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `accounting` `finance` `bookkeeping`
 - **[QuoteBuild](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.joea836%2Fquotebuild/versions/latest)** `Official` `TypeScript` — UK building calculators, estimate comparisons and account-scoped quoting and job costs.  
   `construction` `estimating` `quoting`
+- **[Referralmeter](https://referralmeter.com)** `Official` `TypeScript` — Runs a SaaS's affiliate program from an agent: install tracking in the codebase, verify it fires, read affiliate clicks/signups/commissions/payouts, approve or reject affiliates, and create Stripe promo codes.  
+  `affiliate` `referral` `commissions` `stripe` `saas`
 - **[Relaticle](https://github.com/relaticle/relaticle)** `Official` `PHP` — Open-source CRM your AI agents can read and update: companies, people, opportunities, tasks, notes and custom fields.  
   `crm` `sales` `oauth` `remote`
 - **[RentReboot](https://github.com/imiraoui/rentreboot-mcp)** `Official` `Other` — Search NYC apartments and renter guides, explore rent data, and access personal alerts and saved searches with scoped OAuth; website alert plans are separate.  
