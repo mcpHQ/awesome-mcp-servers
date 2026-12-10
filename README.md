@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1225-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1226-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -44,7 +44,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Official and Reference Servers](#official-and-reference) (11)
 - [Databases and Storage](#databases-and-storage) (19)
 - [Developer Tools and Code Intelligence](#developer-tools-and-code-intelligence) (128)
-- [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (117)
+- [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (118)
 - [Filesystems and Documents](#filesystems-and-documents) (46)
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (45)
 - [Communication and Productivity](#communication-and-productivity) (167)
@@ -455,6 +455,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `chrome` `browser-automation` `local`
 - **[Browserbase MCP Server](https://github.com/browserbase/mcp-server-browserbase)** `Official` `TypeScript` — Cloud browser automation for navigation, scraping, and form filling.  
   `browser` `cloud` `automation`
+- **[Browz](https://gobrowz.com/docs/ai-agents?ref=gh-mcphq-awesome-mcp-servers)** `Official` `JavaScript` — Gives each agent a separate, persistent browser profile in the Browz desktop app, with its own proxy, cookies and logins; open, navigate, snapshot, click and type, then close or keep the profile.  
+  `browser` `browser-automation` `browser-profiles` `proxy`
 - **[BusyBee](https://github.com/danfeistar/busybee-mcp)** `Python` — Hosted remote MCP server for public social media data across TikTok, Instagram, YouTube, X, Douyin and Xiaohongshu: search posts and creators, read post detail, pull comments and comment insights, and read trending topics.  
   `social-media` `remote` `tiktok` `instagram` `youtube`
 - **[CaptureBatch](https://capturebatch.com/docs)** `Official` `TypeScript` — Capture screenshots of many web pages, schedule repeats and keep 12 months of dated history. ([source](https://github.com/capturebatch/website-screenshot-mcp-server))  

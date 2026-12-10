@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1225 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1226 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -2476,6 +2476,23 @@ Cloud browser automation for navigation, scraping, and form filling.
 - Official: yes
 - Tags: browser, cloud, automation
 - Category: Browsers, Search, and Web Automation
+
+### Browz
+
+Gives each agent a separate, persistent browser profile in the Browz desktop app, with its own proxy, cookies and logins; open, navigate, snapshot, click and type, then close or keep the profile.
+
+- URL: https://gobrowz.com/docs/ai-agents?ref=gh-mcphq-awesome-mcp-servers
+- Language: JavaScript
+- Provider: Browz
+- Official: yes
+- Tags: browser, browser-automation, browser-profiles, proxy
+- Category: Browsers, Search, and Web Automation
+- License: proprietary
+- Pricing: freemium
+- Transport: stdio, streamable-http
+- Auth: none, oauth, api-key
+- Install: npx @browz/mcp
+- Streamable HTTP endpoint: https://mcp.gobrowz.com/mcp
 
 ### BusyBee
 
