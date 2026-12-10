@@ -13703,6 +13703,36 @@
     "repository": "https://github.com/crawlbrulee/crawlbrulee-mcp"
   },
   {
+    "name": "Wattlas",
+    "url": "https://wattlas.io/mcp/",
+    "description": "Remote MCP server for US data center projects, local moratoriums, power markets and cited government filings.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "Wattlas",
+    "tags": [
+      "data-centers",
+      "power-markets",
+      "government-filings",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/WattlasIO/wattlas-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://app.wattlas.io/mcp"
+    },
+    "auth": [
+      "none",
+      "oauth",
+      "api-key"
+    ],
+    "verified": "2026-12-10"
+  },
+  {
     "name": "Network Sketcher",
     "url": "https://github.com/cisco-open/network-sketcher",
     "description": "Local-first MCP server for AI-driven network design, L1/L2/L3 topology diagrams, device tables, and AI Context generation.",
