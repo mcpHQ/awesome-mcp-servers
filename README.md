@@ -2051,6 +2051,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `automotive` `car-dealer` `listings` `checklist` `remote`
 - **[CartViral](https://cartviral.com/mcp)** `Official` `TypeScript` — Hosted server that imports products from a store or product link and makes AI product videos for TikTok, Reels and Shorts, product photos, carousels, static ads and listing copy, returning download links. ([source](https://github.com/artemecom/cartviral-mcp))  
   `ecommerce` `video` `marketing` `remote` `oauth`
+- **[ChainIQ Crypto Cost Basis](https://registry.modelcontextprotocol.io/v0.1/servers/org.kcbsolutions%2Fcrypto-cost-basis/versions/latest)** `Official` `Other` — Preview a fictional crypto cost-basis CSV and request a quote for a FIFO workpaper from supplied USD spot fills, with optional x402 checkout on Base.  
+  `crypto` `cost-basis` `tax` `x402` `remote`
 - **[CheapCarRent search](https://cheapcarent.com/developers)** `Official` `JavaScript` — Read-only remote MCP server that lists CheapCarRent pickup cities and airports and searches live car rental offers from local rental companies (15,000 pickup points in 46 countries). ([source](https://github.com/aleksandrjefimov4-crypto/cheapcarent-mcp))  
   `car-rental` `travel` `search`
 - **[Checkout Outcome Index](https://github.com/GoodOutcomes/checkout-outcome-index)** `JavaScript` — Read-only MCP server and JSON API for a 32-store US retailer guest-checkout reachability index, with check_checkout and list_stores tools.  
