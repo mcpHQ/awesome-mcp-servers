@@ -14342,6 +14342,21 @@ Parse resumes and CVs into structured JSON, extract weighted criteria from a job
 - Auth: oauth
 - Streamable HTTP endpoint: https://hirelayer.co/mcp
 
+### Hostemi: AI Short-Term Rental Manager
+
+Hosted MCP server for vacation rentals: one calendar, prices and minimum stays across Airbnb, Booking.com, Vrbo and more, plus bookings, guest messages, reviews and reports, with every change previewed for the host first.
+
+- URL: https://hostemi.com/docs/mcp
+- Language: TypeScript
+- Provider: Hostemi
+- Official: yes
+- Tags: vacation-rental, property-management, airbnb, booking, remote
+- Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/norbertlevente/hostemi-agent
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://mcp.hostemi.com/mcp
+
 ### HubSpot MCP Server
 
 Access HubSpot contacts, deals, and marketing automation data.
