@@ -2309,6 +2309,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `crypto-payments` `usdt` `usdc` `x402` `checkout`
 - **[PayPal MCP Server](https://github.com/paypal/agent-toolkit)** `Official` `TypeScript` — Process PayPal payments and manage merchant operations.  
   `payments` `commerce` `fintech`
+- **[PeptideCompare.co](https://peptidecompare.co/developers)** `Official` `TypeScript` — Hosted MCP server with dated prices from US online clinics for prescribed peptides and NAD+, each read from the clinic's own page, plus each compound's FDA status. Read-only, no API key.  
+  `healthcare` `drug-prices` `peptides` `remote`
 - **[Perklo](https://www.perklo.lol/developers)** `Official` `PHP` — Hosted MCP server for live UK deals in GBP, US deals in USD, global voucher codes, price checks, luxury brand list prices and UK ticket onsale announcements, with no API key needed to read. ([source](https://github.com/tianrich/perklo-mcp))  
   `deals` `vouchers` `ecommerce` `uk` `remote`
 - **[Perq](https://perq.sh)** `Official` `Other` — Remote MCP server and agent skill for looking up verified free AI credits, startup programs and perks, each with a source link and last-verified date. ([source](https://github.com/f-o-x11/perq-skill))  

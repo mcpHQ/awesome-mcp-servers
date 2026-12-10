@@ -15339,6 +15339,22 @@ Process PayPal payments and manage merchant operations.
 - Tags: payments, commerce, fintech
 - Category: Finance, Commerce, and Business Apps
 
+### PeptideCompare.co
+
+Hosted MCP server with dated prices from US online clinics for prescribed peptides and NAD+, each read from the clinic's own page, plus each compound's FDA status. Read-only, no API key.
+
+- URL: https://peptidecompare.co/developers
+- Language: TypeScript
+- Provider: PeptideCompare.co (O-mega Enterprise, Inc.)
+- Official: yes
+- Tags: healthcare, drug-prices, peptides, remote
+- Category: Finance, Commerce, and Business Apps
+- License: proprietary
+- Pricing: free
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://peptidecompare.co/mcp
+
 ### Perklo
 
 Hosted MCP server for live UK deals in GBP, US deals in USD, global voucher codes, price checks, luxury brand list prices and UK ticket onsale announcements, with no API key needed to read.
