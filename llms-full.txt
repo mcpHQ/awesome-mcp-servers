@@ -16480,9 +16480,10 @@ Deterministic True Solar Time BaZi (Four Pillars), hourly Qi Men Dun Jia Nine Pa
 - Repository: https://github.com/lkj1998/cardmove-bazi-mcp
 - License: MIT
 - Pricing: free
-- Transport: stdio
+- Transport: stdio, streamable-http
 - Auth: none
 - Install: npx cardmove-bazi-mcp
+- Streamable HTTP endpoint: https://nextmove.im/mcp
 
 ### CareClinic Health Tracker
 

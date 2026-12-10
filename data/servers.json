@@ -14575,7 +14575,8 @@
     "license": "MIT",
     "pricing": "free",
     "transport": [
-      "stdio"
+      "stdio",
+      "streamable-http"
     ],
     "install": {
       "command": "npx",
@@ -14583,7 +14584,10 @@
     },
     "auth": [
       "none"
-    ]
+    ],
+    "endpoints": {
+      "streamableHttp": "https://nextmove.im/mcp"
+    }
   },
   {
     "name": "OutreachGenie",
