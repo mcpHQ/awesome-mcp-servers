@@ -5003,6 +5003,34 @@
     ]
   },
   {
+    "name": "Apogee",
+    "url": "https://www.apogee.ad/developers/mcp/",
+    "repository": "https://github.com/ApogeeGIT/apogee-mcp",
+    "description": "Bulk-launch and manage Meta, TikTok and Snapchat ads across many accounts; read Pinterest results.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "Apogee",
+    "tags": [
+      "advertising",
+      "meta-ads",
+      "tiktok-ads",
+      "snapchat-ads",
+      "remote"
+    ],
+    "official": true,
+    "endpoints": {
+      "streamableHttp": "https://app.apogee.ad/mcp"
+    },
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "LinkMCP",
     "url": "https://app.linkmcp.io",
     "description": "Hosted LinkedIn MCP server for your own LinkedIn account: profile, company, people and Sales Navigator search, inbox, posts, connection requests and work email finding; OAuth 2.1 or access key, paid plans with a 7-day free trial.",
