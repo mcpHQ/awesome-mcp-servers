@@ -14074,6 +14074,32 @@
     ]
   },
   {
+    "name": "WHOOP MCP",
+    "url": "https://github.com/workblock100/whoop-mcp",
+    "description": "Read-only MCP server for your own WHOOP recovery, HRV, sleep, strain and workouts, with 90-day trends and weekly summaries.",
+    "category": "data-analytics-and-bi",
+    "language": "Python",
+    "provider": "Community",
+    "tags": [
+      "whoop",
+      "wearables",
+      "health",
+      "fitness",
+      "hrv"
+    ],
+    "official": false,
+    "repository": "https://github.com/workblock100/whoop-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "uvx",
+      "package": "mcp-whoop"
+    }
+  },
+  {
     "name": "Network Sketcher",
     "url": "https://github.com/cisco-open/network-sketcher",
     "description": "Local-first MCP server for AI-driven network design, L1/L2/L3 topology diagrams, device tables, and AI Context generation.",

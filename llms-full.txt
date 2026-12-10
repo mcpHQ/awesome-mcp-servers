@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1226 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1254 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -468,6 +468,22 @@ Zero-dependency MCP server that asks a second cloud or local OpenAI-compatible m
 - Transport: stdio
 - Verified: 2026-11-25
 
+### AiSCent
+
+App Store release assistant for AI clients: App Store Connect metadata, localization, screenshots, StoreKit and readiness checks.
+
+- URL: https://aiscentmcp.com
+- Language: TypeScript
+- Provider: SMAT Designs
+- Official: yes
+- Tags: app-store, ios, localization, screenshots
+- Category: Developer Tools and Code Intelligence
+- License: proprietary
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://aiscentmcp.com/mcp
+
 ### Animate4Me
 
 Official hosted MCP server for Animate4Me: turn your picture into a ready Spine 2D animation, edit it in plain words, split a one-piece picture into moving parts, and save the Spine files into your project.
@@ -527,6 +543,23 @@ Manage Google Play Console, App Store Connect and AdMob through their official A
 - Tags: google-play, app-store-connect, admob, mobile, local-stdio
 - Category: Developer Tools and Code Intelligence
 - Transport: stdio
+
+### AppDev Atlas
+
+Apple developer intelligence for coding agents: WWDC sessions, Swift and SwiftUI, HIG and App Review guidance across 45 read-only tools.
+
+- URL: https://wwdcmcp.smatdesigns.com
+- Language: TypeScript
+- Provider: SMAT Designs
+- Official: yes
+- Tags: apple, wwdc, swift, documentation
+- Category: Developer Tools and Code Intelligence
+- Repository: https://github.com/jabbertones-cloud/wwdc-mcp-server
+- License: MIT
+- Pricing: free
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://wwdc-mcp.smatdesigns.com/mcp
 
 ### Apple Docs 2.0 MCP
 
@@ -1978,6 +2011,22 @@ Review a pull request's visual diffs, read the AI judge's verdict on each change
 - Category: Developer Tools and Code Intelligence
 - Transport: streamable-http
 - Streamable HTTP endpoint: https://uiverify.ai/api/mcp
+
+### Unloopr
+
+Code coach for AI-generated code: history-backed incident research, static checks on unified diffs, coaching cycles and fix verification.
+
+- URL: https://unloopr.com
+- Language: Python
+- Provider: SMAT Designs
+- Official: yes
+- Tags: code-review, static-analysis, coaching
+- Category: Developer Tools and Code Intelligence
+- License: proprietary
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://mcp.unloopr.com/mcp
 
 ### unslop
 
@@ -11576,6 +11625,21 @@ The data API for the physical world: US land, buildings, ownership, energy, tran
 - Auth: oauth
 - Streamable HTTP endpoint: https://app.westkite.com/mcp
 
+### WHOOP MCP
+
+Read-only MCP server for your own WHOOP recovery, HRV, sleep, strain and workouts, with 90-day trends and weekly summaries.
+
+- URL: https://github.com/workblock100/whoop-mcp
+- Language: Python
+- Provider: Community
+- Official: no
+- Tags: whoop, wearables, health, fitness, hrv
+- Category: Data, Analytics, and BI
+- License: MIT
+- Pricing: free
+- Transport: stdio
+- Install: uvx mcp-whoop
+
 ### Wikipedia Search, ECB FX & Treasury Yields MCP
 
 Search Wikipedia for article extracts, or fetch official ECB euro foreign-exchange reference rates and U.S. Treasury par yields.
@@ -11622,6 +11686,20 @@ Remote MCP server on Apify that returns a website's or advertiser's Google ads f
 - Transport: streamable-http
 - Auth: api-key
 - Streamable HTTP endpoint: https://xsi--google-ads-transparency.apify.actor/mcp
+
+### Yirla
+
+AI paid media analyst: competitor ad intelligence across over 20 million advertisers plus read-only analysis of your LinkedIn, Google, Meta, Reddit, TikTok, and OpenAI ad accounts.
+
+- URL: https://github.com/sschnaars/yirla-mcp
+- Language: Other
+- Provider: Yirla
+- Official: yes
+- Tags: advertising, paid-media, competitor-analysis, remote
+- Category: Data, Analytics, and BI
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://mcp.yirla.com/mcp
 
 ### YorkerAPI
 
@@ -13959,6 +14037,21 @@ Official Eventtia MCP server to manage events, attendees, registrations, agendas
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://connect-mcp.eventtia.com/mcp
+
+### EzSeller
+
+Amazon seller operations for AI clients: listing creation and repair, A+ content, pricing, orders, advertising and reports against the seller's own authorized account.
+
+- URL: https://ezseller.smatdesigns.com
+- Language: TypeScript
+- Provider: SMAT Designs
+- Official: yes
+- Tags: amazon, ecommerce, seller-central, advertising
+- Category: Finance, Commerce, and Business Apps
+- License: proprietary
+- Transport: streamable-http
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://ezseller.smatdesigns.com/mcp
 
 ### FactLot
 
