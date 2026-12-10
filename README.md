@@ -593,6 +593,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `scraping` `web` `search` `extraction` `remote`
 - **[ScrapingRabbit MCP](https://github.com/pushkarsingh32/scrapingrabbit-mcp)** `Official` `TypeScript` — Read-only web data for AI agents: YouTube transcripts and comments, TikTok, Instagram, X, Amazon, Walmart, Google and SEO data through one API key.  
   `web-scraping` `youtube-transcript` `tiktok` `seo` `api`
+- **[search-console-mcp](https://github.com/sudomichael/search-console-mcp)** `Official` `TypeScript` — Google Search Console for any MCP client - 30-second login, no Google Cloud project. Read-only.  
+  `claude` `cursor` `google-search-console` `seo`
 - **[Selan MCP Extension](https://selan.ai/browser?utm_source=mcphq&utm_medium=directory&utm_campaign=extension-mcp)** `Official` `Other` — Chrome extension plus hosted MCP server that lets MCP clients open and use tabs in your own signed-in Chrome, only in its own tab group and only on sites you allow; free, no account.  
   `chrome` `browser` `automation` `hosted`
 - **[Shortlist SaaS](https://shortlistsaas.com/mcp-server)** `Official` `TypeScript` — Search SaaS listings, rank products against a stated need, retrieve listing details, and list categories through a free remote MCP server. ([source](https://github.com/ByteFinch-Technologies/shortlist-mcp))  

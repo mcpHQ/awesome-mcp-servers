@@ -3452,6 +3452,19 @@ Read-only web data for AI agents: YouTube transcripts and comments, TikTok, Inst
 - Auth: api-key
 - Install: npx scrapingrabbit-mcp
 
+### search-console-mcp
+
+Google Search Console for any MCP client - 30-second login, no Google Cloud project. Read-only.
+
+- URL: https://github.com/sudomichael/search-console-mcp
+- Language: TypeScript
+- Provider: sudomichael
+- Official: yes
+- Tags: claude, cursor, google-search-console, seo
+- Category: Browsers, Search, and Web Automation
+- Transport: stdio
+- Install: npx search-console-mcp-server
+
 ### Selan MCP Extension
 
 Chrome extension plus hosted MCP server that lets MCP clients open and use tabs in your own signed-in Chrome, only in its own tab group and only on sites you allow; free, no account.

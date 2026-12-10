@@ -14708,6 +14708,28 @@
     ]
   },
   {
+    "name": "search-console-mcp",
+    "url": "https://github.com/sudomichael/search-console-mcp",
+    "description": "Google Search Console for any MCP client - 30-second login, no Google Cloud project. Read-only.",
+    "category": "browsers-search-and-web-automation",
+    "language": "TypeScript",
+    "provider": "sudomichael",
+    "tags": [
+      "claude",
+      "cursor",
+      "google-search-console",
+      "seo"
+    ],
+    "official": true,
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "search-console-mcp-server"
+    }
+  },
+  {
     "name": "OpenAI MCP Bridge",
     "url": "https://github.com/jaspertvdm/mcp-server-openai-bridge",
     "description": "Bridge OpenAI GPT models into MCP-compatible agent workflows.",
