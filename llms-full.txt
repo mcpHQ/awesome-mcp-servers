@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1225 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1226 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -15011,6 +15011,23 @@ Manage saved prospects, lists, outreach flows and campaign drafts in an Outreach
 - Transport: streamable-http
 - Auth: api-key, oauth
 - Streamable HTTP endpoint: https://api.outreachgenie.ai/mcp
+
+### Overhearly
+
+Find people on X who need your product right now, and get the reply or DM to send them, in your own voice. You send every message yourself.
+
+- URL: https://overhearly.com/assistants
+- Language: TypeScript
+- Provider: Overhearly
+- Official: yes
+- Tags: lead-generation, sales, marketing, x, remote
+- Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/shken1/overhearly-claude-plugin
+- License: proprietary
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://overhearly.com/mcp
 
 ### Panda Greetings
 
