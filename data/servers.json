@@ -14255,6 +14255,39 @@
     ]
   },
   {
+    "name": "Estreat NDPA Reference MCP Server",
+    "url": "https://estreat.ng/",
+    "description": "Read-only Nigeria Data Protection Act (NDPA) 2023 and GAID 2025 reference tools: 72-hour WAT breach calculator, Schedule 2 CAR checklist, lawful bases, and data subject rights.",
+    "category": "legal-and-court-data",
+    "language": "Python",
+    "provider": "Estreat Solutions Limited",
+    "tags": [
+      "ndpa",
+      "data-protection",
+      "compliance",
+      "nigeria",
+      "privacy"
+    ],
+    "official": true,
+    "repository": "https://github.com/NijTeck/estreat-ndpa-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "install": {
+      "command": "uvx",
+      "package": "estreat-ndpa-mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.estreat.ng/mcp"
+    }
+  },
+  {
     "name": "EverythingConnect Deconstructor",
     "url": "https://github.com/jiangxingfan1-coder/EverythingConnect",
     "description": "Local MCP server for inspecting application metadata and drafting ConnectIR definitions; requires local setup and approved read roots.",
