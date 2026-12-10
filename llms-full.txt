@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1225 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1226 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -6443,6 +6443,21 @@ VOYGR's hosted MCP server whose voice agent places real outbound calls to US bus
 - Category: Communication and Productivity
 - Transport: streamable-http
 - Streamable HTTP endpoint: https://api.voygr.tech/mcp
+
+### Podhoc
+
+Generates a podcast from source material at a chosen length, language and voice, with a credit estimate before creation.
+
+- URL: https://podhoc.com/integrations/ai-agents/
+- Language: Python
+- Provider: Nexo Apex
+- Official: yes
+- Tags: podcasts, audio, research
+- Category: Communication and Productivity
+- Pricing: paid
+- Transport: streamable-http
+- Auth: api-key
+- Streamable HTTP endpoint: https://api-ext.podhoc.com/v1/mcp
 
 ### Polidict
 

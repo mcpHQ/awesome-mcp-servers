@@ -13703,6 +13703,30 @@
     "repository": "https://github.com/crawlbrulee/crawlbrulee-mcp"
   },
   {
+    "name": "Podhoc",
+    "url": "https://podhoc.com/integrations/ai-agents/",
+    "description": "Generates a podcast from source material at a chosen length, language and voice, with a credit estimate before creation.",
+    "category": "communication-and-productivity",
+    "language": "Python",
+    "provider": "Nexo Apex",
+    "tags": [
+      "podcasts",
+      "audio",
+      "research"
+    ],
+    "official": true,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api-ext.podhoc.com/v1/mcp"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
     "name": "Network Sketcher",
     "url": "https://github.com/cisco-open/network-sketcher",
     "description": "Local-first MCP server for AI-driven network design, L1/L2/L3 topology diagrams, device tables, and AI Context generation.",
