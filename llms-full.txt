@@ -12888,6 +12888,21 @@ Hosted MCP server with 97 tools for draft PDF/Word documents, invoices and e-inv
 - Auth: none, api-key
 - Streamable HTTP endpoint: https://allai-api.allaihq.workers.dev/mcp
 
+### AllRatesToday Central Bank Rates
+
+Official exchange rates from 141 central banks and 68 tax and customs authorities, each with the institution's own rate date; dated tables and rate history need a paid plan.
+
+- URL: https://github.com/AllRates-Today/central-bank-mcp
+- Language: TypeScript
+- Provider: AllRatesToday
+- Official: yes
+- Tags: exchange-rates, central-banks, currency, tax
+- Category: Finance, Commerce, and Business Apps
+- License: MIT
+- Pricing: freemium
+- Transport: stdio
+- Install: npx @allratestoday/central-bank-mcp
+
 ### AllSwap MCP Server
 
 Read-only stdio server with three tools: filter AllSwap's public asset catalog, list AllSwap's official channels and company details, and build block-explorer links for transaction hashes.
