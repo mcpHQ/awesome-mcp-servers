@@ -1332,6 +1332,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `memory` `personalization` `agents`
 - **[Memoreal MCP](https://memoreal.kolivri.com/docs)** `Official` `JavaScript` — Deterministic long-term memory and polyglot code intelligence MCP server with 32 tools for cross-session recall, call trees, blast-radius impact, and multi-agent handoffs. ([source](https://github.com/kolivritech/memoreal-mcp))  
   `memory` `code-intelligence` `knowledge-graph` `multi-agent` `remote`
+- **[MemoryRouter](https://memoryrouter.ai/mcp)** `Official` `TypeScript` — Hosted memory vault shared across the AI clients a person connects: search, save, consolidate and inspect memories over MCP, with per-user OAuth and a chosen vault. ([source](https://github.com/John-Rood/memoryrouter-sdk))  
+  `memory` `remote` `persistent-context` `oauth`
 - **[MindPal](https://docs.mindpal.space/mcp)** `Official` `TypeScript` — Hosted MCP server for MindPal: build and run no-code agents, multi-step workflows, knowledge and published chatbots in your MindPal workspace from Claude, ChatGPT or other assistants.  
   `agents` `workflows` `no-code` `remote`
 - **[Mint](https://mint.gg/mcp-config-generator)** `Official` `Other` — Hosted Mint server for agents to generate, revise and approve 3D models and 3D worlds, upload reference images, and read assets, statuses and credits.  
