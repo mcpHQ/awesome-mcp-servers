@@ -12832,6 +12832,32 @@
     }
   },
   {
+    "name": "PeptideCompare.co",
+    "url": "https://peptidecompare.co/developers",
+    "description": "Hosted MCP server with dated prices from US online clinics for prescribed peptides and NAD+, each read from the clinic's own page, plus each compound's FDA status. Read-only, no API key.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "PeptideCompare.co (O-mega Enterprise, Inc.)",
+    "tags": [
+      "healthcare",
+      "drug-prices",
+      "peptides",
+      "remote"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://peptidecompare.co/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "doc.cheap",
     "url": "https://doc.cheap/mcp",
     "description": "Reads passports, ID cards and driver's licences from an image and returns the printed fields and the MRZ as structured JSON, hosted or over stdio.",
