@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1225-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1226-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -53,7 +53,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Legal and Court Data](#legal-and-court-data) (13)
 - [Security and Identity](#security-and-identity) (58)
 - [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (268)
-- [Utilities and Examples](#utilities-and-examples) (67)
+- [Utilities and Examples](#utilities-and-examples) (68)
 - [Logistics and Shipping](#logistics-and-shipping) (4)
 
 <a id="official-and-reference"></a>
@@ -423,12 +423,12 @@ Browse the web, scrape content, search, and automate browser interactions.
   `proxy` `residential-proxy` `x402` `remote`
 - **[AI Resources](https://github.com/Drix10/ai-resources/tree/main/mcp)** `Official` `JavaScript` — Search and read dated AI news briefings on model releases, dev tools, funding rounds and research, each linking to the original post; no API key. ([source](https://github.com/Drix10/ai-resources))  
   `ai-news` `search` `research` `citations`
+- **[AI观潮 News MCP](https://aiguanchao.com/en/agent)** `Official` `Go` — Curated AI news, daily briefs, trending stories and an LLM leaderboard; summaries in Chinese with source links. Needs a personal token (free daily quota).  
+  `news` `ai-news` `chinese` `remote`
 - **[AIHOT](https://aihot.news/agent?tab=mcp)** `Official` `TypeScript` — Searches Chinese-language AI industry news and retrieves daily, weekly, and monthly briefings. ([source](https://github.com/KKKKhazix/AIHOT))  
   `news` `search` `chinese` `remote`
 - **[AIPayGen](https://aipaygen.com/start)** `Official` `TypeScript` — Pay-per-call tools for agents: web and company intel, crypto, media. Free API key with no card, or pay per call in USDC with x402. ([source](https://github.com/Damien829/aipaygen))  
   `web-search` `company-intel` `x402` `remote`
-- **[AI观潮 News MCP](https://aiguanchao.com/en/agent)** `Official` `Go` — Curated AI news, daily briefs, trending stories and an LLM leaderboard; summaries in Chinese with source links. Needs a personal token (free daily quota).  
-  `news` `ai-news` `chinese` `remote`
 - **[Allscreenshots](https://github.com/allscreenshots/allscreenshots-plugin)** `Official` `Python` — Captures website screenshots, runs bulk captures, and manages screenshot schedules and history via the Allscreenshots API; available as a local Python server or a remote endpoint.  
   `screenshot` `web-capture` `remote`
 - **[Apify MCP Server](https://github.com/apify/apify-mcp-server)** `Official` `TypeScript` — Run Apify Actors and extract web datasets at scale.  
@@ -2470,6 +2470,8 @@ Helpful utilities, templates, and starter servers for learning MCP.
   `smart-links` `deep-linking` `click-analytics` `app-attribution` `remote`
 - **[Arteon Tools](https://arteontools.com/ai-assistants)** `Official` `TypeScript` — Hosted read-only server that converts units, counts words, scores readability, checks WCAG contrast and converts colors and Roman numerals. ([source](https://github.com/OskarWiktor/arteontools))  
   `unit-conversion` `text-analysis` `readability` `accessibility` `color`
+- **[CardMove BaZi, Qi Men, I Ching & Almanac](https://nextmove.im/docs/en/features/open-api)** `Official` `JavaScript` — Deterministic True Solar Time BaZi (Four Pillars), hourly Qi Men Dun Jia Nine Palaces, 64 I Ching hexagrams, and Chinese Lunar Almanac server verified against 22 astronomical test vectors. ([source](https://github.com/lkj1998/cardmove-bazi-mcp))  
+  `bazi` `i-ching` `qimen-dunjia` `chinese-calendar` `astronomy`
 - **[CareClinic Health Tracker](https://github.com/tandemloop/careclinic_mcp)** `Other` — Track symptoms, mood, medications, and wellness patterns through a remote OAuth MCP server.  
   `health` `tracking` `oauth` `wellness`
 - **[ChessMoveCalc](https://chessmovecalc.com/mcp/)** `PHP` — Remote MCP server with chess calculators: Elo rating change, win probability, performance rating, FEN validation and SAN move explanations. ([source](https://github.com/chessmovecalc-spec/chessmovecalc-mcp))  

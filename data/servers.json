@@ -14316,13 +14316,25 @@
     "category": "finance-commerce-and-business-apps",
     "language": "Rust",
     "provider": "Windsock",
-    "tags": ["aviation", "aircraft", "valuation", "faa", "remote"],
+    "tags": [
+      "aviation",
+      "aircraft",
+      "valuation",
+      "faa",
+      "remote"
+    ],
     "official": true,
     "repository": "https://github.com/team-windsock/windsock-mcp",
     "pricing": "freemium",
-    "transport": ["streamable-http"],
-    "endpoints": {"streamableHttp": "https://windsock.ai/mcp"},
-    "auth": ["oauth"]
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://windsock.ai/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
   },
   {
     "name": "Vadyu AI Video Ad Studio",
@@ -14450,10 +14462,18 @@
     "category": "finance-commerce-and-business-apps",
     "language": "TypeScript",
     "provider": "WattyEnergie",
-    "tags": ["energy", "netherlands", "comparison"],
+    "tags": [
+      "energy",
+      "netherlands",
+      "comparison"
+    ],
     "official": true,
-    "transport": ["streamable-http"],
-    "auth": ["none"],
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
     "endpoints": {
       "streamableHttp": "https://www.wattyenergie.nl/mcp"
     }
@@ -14532,6 +14552,35 @@
     "transport": [
       "streamable-http"
     ],
+    "auth": [
+      "none"
+    ]
+  },
+  {
+    "name": "CardMove BaZi, Qi Men, I Ching & Almanac",
+    "url": "https://nextmove.im/docs/en/features/open-api",
+    "description": "Deterministic True Solar Time BaZi (Four Pillars), hourly Qi Men Dun Jia Nine Palaces, 64 I Ching hexagrams, and Chinese Lunar Almanac server verified against 22 astronomical test vectors.",
+    "category": "utilities-and-examples",
+    "language": "JavaScript",
+    "provider": "CardMove",
+    "tags": [
+      "bazi",
+      "i-ching",
+      "qimen-dunjia",
+      "chinese-calendar",
+      "astronomy"
+    ],
+    "official": true,
+    "repository": "https://github.com/lkj1998/cardmove-bazi-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "cardmove-bazi-mcp"
+    },
     "auth": [
       "none"
     ]
@@ -15669,7 +15718,7 @@
       "streamableHttp": "https://tradingaihub.com/mcp"
     }
   },
-{
+  {
     "name": "Knovum MCP Server",
     "url": "https://github.com/madebyzan/knovum",
     "description": "Loopback MCP server built into the Knovum desktop app that lets AI clients search and read a local knowledge base of notes, PDFs and audio transcripts.",
