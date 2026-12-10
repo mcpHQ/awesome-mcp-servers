@@ -44,7 +44,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Official and Reference Servers](#official-and-reference) (11)
 - [Databases and Storage](#databases-and-storage) (19)
 - [Developer Tools and Code Intelligence](#developer-tools-and-code-intelligence) (128)
-- [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (117)
+- [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (118)
 - [Filesystems and Documents](#filesystems-and-documents) (46)
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (46)
 - [Communication and Productivity](#communication-and-productivity) (167)
@@ -423,6 +423,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `proxy` `residential-proxy` `x402` `remote`
 - **[AI Resources](https://github.com/Drix10/ai-resources/tree/main/mcp)** `Official` `JavaScript` — Search and read dated AI news briefings on model releases, dev tools, funding rounds and research, each linking to the original post; no API key. ([source](https://github.com/Drix10/ai-resources))  
   `ai-news` `search` `research` `citations`
+- **[AIDriveLab AI News](https://github.com/aidrivelab/ai-news-mcp)** `TypeScript` — Searches AI industry news and retrieves daily, weekly, and monthly briefings with trending topics.  
+  `news` `search` `chinese` `remote`
 - **[AIHOT](https://aihot.news/agent?tab=mcp)** `Official` `TypeScript` — Searches Chinese-language AI industry news and retrieves daily, weekly, and monthly briefings. ([source](https://github.com/KKKKhazix/AIHOT))  
   `news` `search` `chinese` `remote`
 - **[AIPayGen](https://aipaygen.com/start)** `Official` `TypeScript` — Pay-per-call tools for agents: web and company intel, crypto, media. Free API key with no card, or pay per call in USDC with x402. ([source](https://github.com/Damien829/aipaygen))  
