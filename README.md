@@ -2345,6 +2345,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `email-marketing` `popups` `analytics` `segmentation` `oauth`
 - **[Prime Rate SOFR Fed Funds Rate Today MCP](https://github.com/theluckystrike/prime-rate-sofr-fed-funds-rate-today-mcp)** `TypeScript` — Prime rate, SOFR averages and the fed funds target and effective rate from the New York Fed, with FOMC rate changes and a prime or SOFR based loan rate calculator.  
   `interest-rates` `sofr` `fed-funds` `prime-rate`
+- **[Prow](https://prowdex.com/docs/api/quick-start)** `Official` `Other` — Hosted MCP server for Prow, a non-custodial perp DEX aggregator for Hyperliquid, Aster and Lighter: read markets, accounts and bots, and build bot drafts; API keys cannot withdraw or transfer funds.  
+  `finance` `trading` `crypto` `remote`
 - **[Puley](https://puley.com)** `Official` `Other` — Gives ChatGPT and Claude live data and real jobs: local business leads from Google Maps, competitors' live Meta and Google ads, TikTok, Instagram and YouTube stats and transcripts, price comparison and change alerts.  
   `lead-generation` `marketing` `competitor-ads` `remote` `oauth`
 - **[QR Cloud](https://qr-cloud.com/mcp-server/)** `Official` `PHP` — Creates dynamic QR codes and short links, sets up QR Reviews that route guests to Google or Tripadvisor, and reads click, scan and review statistics from a QR Cloud account.  

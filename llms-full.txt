@@ -15561,6 +15561,20 @@ Prime rate, SOFR averages and the fed funds target and effective rate from the N
 - Auth: none
 - Streamable HTTP endpoint: https://prime-rate-sofr-fed-funds-rate-today-mcp.lipmichal.workers.dev/mcp
 
+### Prow
+
+Hosted MCP server for Prow, a non-custodial perp DEX aggregator for Hyperliquid, Aster and Lighter: read markets, accounts and bots, and build bot drafts; API keys cannot withdraw or transfer funds.
+
+- URL: https://prowdex.com/docs/api/quick-start
+- Language: Other
+- Provider: Prow
+- Official: yes
+- Tags: finance, trading, crypto, remote
+- Category: Finance, Commerce, and Business Apps
+- Transport: streamable-http
+- Auth: api-key
+- Streamable HTTP endpoint: https://app.prowdex.com/api/mcp
+
 ### Puley
 
 Gives ChatGPT and Claude live data and real jobs: local business leads from Google Maps, competitors' live Meta and Google ads, TikTok, Instagram and YouTube stats and transcripts, price comparison and change alerts.
