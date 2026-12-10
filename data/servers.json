@@ -8289,6 +8289,33 @@
     ]
   },
   {
+    "name": "AIDriveLab AI News",
+    "url": "https://github.com/aidrivelab/ai-news-mcp",
+    "description": "Searches AI industry news and retrieves daily, weekly, and monthly briefings with trending topics.",
+    "category": "browsers-search-and-web-automation",
+    "language": "TypeScript",
+    "provider": "AIDriveLab",
+    "tags": [
+      "news",
+      "search",
+      "chinese",
+      "remote"
+    ],
+    "official": false,
+    "repository": "https://github.com/aidrivelab/ai-news-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://ainews.pcfox.cn/api/mcp"
+    }
+  },
+  {
     "name": "Sequenzy",
     "url": "https://github.com/Sequenzy/mcp",
     "description": "Manage email contacts, campaigns, automation sequences, transactional email and analytics.",
@@ -14316,13 +14343,25 @@
     "category": "finance-commerce-and-business-apps",
     "language": "Rust",
     "provider": "Windsock",
-    "tags": ["aviation", "aircraft", "valuation", "faa", "remote"],
+    "tags": [
+      "aviation",
+      "aircraft",
+      "valuation",
+      "faa",
+      "remote"
+    ],
     "official": true,
     "repository": "https://github.com/team-windsock/windsock-mcp",
     "pricing": "freemium",
-    "transport": ["streamable-http"],
-    "endpoints": {"streamableHttp": "https://windsock.ai/mcp"},
-    "auth": ["oauth"]
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://windsock.ai/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
   },
   {
     "name": "Vadyu AI Video Ad Studio",
@@ -14450,10 +14489,18 @@
     "category": "finance-commerce-and-business-apps",
     "language": "TypeScript",
     "provider": "WattyEnergie",
-    "tags": ["energy", "netherlands", "comparison"],
+    "tags": [
+      "energy",
+      "netherlands",
+      "comparison"
+    ],
     "official": true,
-    "transport": ["streamable-http"],
-    "auth": ["none"],
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
     "endpoints": {
       "streamableHttp": "https://www.wattyenergie.nl/mcp"
     }
@@ -15669,7 +15716,7 @@
       "streamableHttp": "https://tradingaihub.com/mcp"
     }
   },
-{
+  {
     "name": "Knovum MCP Server",
     "url": "https://github.com/madebyzan/knovum",
     "description": "Loopback MCP server built into the Knovum desktop app that lets AI clients search and read a local knowledge base of notes, PDFs and audio transcripts.",
