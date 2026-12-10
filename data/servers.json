@@ -22128,6 +22128,29 @@
     ]
   },
   {
+    "name": "Hermes Labs Evidence Review",
+    "url": "https://hermes-labs.ai/services#evidence-review-mcp",
+    "description": "Read a sample AI agent evaluation, check a failure brief for missing evidence, and scope the next review.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "TypeScript",
+    "provider": "Hermes Labs",
+    "tags": [
+      "agent-evaluation",
+      "developer-tools",
+      "evidence-review"
+    ],
+    "official": true,
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://hermes-labs.ai/api/mcp"
+    }
+  },
+  {
     "name": "Model Salt",
     "url": "https://modelsalt.com",
     "description": "Outside randomness for creative requests, so the same prompt gives different answers that still do what was asked.",
