@@ -14958,7 +14958,7 @@
   {
     "name": "x402-mcp (Kopachelli API Fleet)",
     "url": "https://github.com/Kopachelli/x402-mcp",
-    "description": "MCP server exposing 486 pay-per-call x402 data APIs (1,528 endpoints: government open data, scientific APIs, finance, weather, geocoding) as 140 curated tools plus a catalog/router. Agents sign USDC payments locally from their own wallet on Base, Polygon, Arbitrum and World via the CDP facilitator.",
+    "description": "MCP server exposing 476 pay-per-call x402 data APIs (1,502 endpoints: government open data, scientific APIs, finance, weather, geocoding) as 140 curated tools plus a catalog/router. Agents sign USDC payments locally from their own wallet on Base, Polygon, Arbitrum and World via the CDP facilitator.",
     "category": "utilities-and-examples",
     "language": "JavaScript",
     "provider": "Kopachelli",
