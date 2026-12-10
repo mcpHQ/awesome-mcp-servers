@@ -457,6 +457,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `chrome` `browser-automation` `local`
 - **[Browserbase MCP Server](https://github.com/browserbase/mcp-server-browserbase)** `Official` `TypeScript` — Cloud browser automation for navigation, scraping, and form filling.  
   `browser` `cloud` `automation`
+- **[Browz](https://gobrowz.com/docs/ai-agents?ref=gh-mcphq-awesome-mcp-servers)** `Official` `JavaScript` — Gives each agent a separate, persistent browser profile in the Browz desktop app, with its own proxy, cookies and logins; open, navigate, snapshot, click and type, then close or keep the profile.  
+  `browser` `browser-automation` `browser-profiles` `proxy`
 - **[BusyBee](https://github.com/danfeistar/busybee-mcp)** `Python` — Hosted remote MCP server for public social media data across TikTok, Instagram, YouTube, X, Douyin and Xiaohongshu: search posts and creators, read post detail, pull comments and comment insights, and read trending topics.  
   `social-media` `remote` `tiktok` `instagram` `youtube`
 - **[CaptureBatch](https://capturebatch.com/docs)** `Official` `TypeScript` — Capture screenshots of many web pages, schedule repeats and keep 12 months of dated history. ([source](https://github.com/capturebatch/website-screenshot-mcp-server))  

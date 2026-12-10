@@ -2493,6 +2493,23 @@ Cloud browser automation for navigation, scraping, and form filling.
 - Tags: browser, cloud, automation
 - Category: Browsers, Search, and Web Automation
 
+### Browz
+
+Gives each agent a separate, persistent browser profile in the Browz desktop app, with its own proxy, cookies and logins; open, navigate, snapshot, click and type, then close or keep the profile.
+
+- URL: https://gobrowz.com/docs/ai-agents?ref=gh-mcphq-awesome-mcp-servers
+- Language: JavaScript
+- Provider: Browz
+- Official: yes
+- Tags: browser, browser-automation, browser-profiles, proxy
+- Category: Browsers, Search, and Web Automation
+- License: proprietary
+- Pricing: freemium
+- Transport: stdio, streamable-http
+- Auth: none, oauth, api-key
+- Install: npx @browz/mcp
+- Streamable HTTP endpoint: https://mcp.gobrowz.com/mcp
+
 ### BusyBee
 
 Hosted remote MCP server for public social media data across TikTok, Instagram, YouTube, X, Douyin and Xiaohongshu: search posts and creators, read post detail, pull comments and comment insights, and read trending topics.
