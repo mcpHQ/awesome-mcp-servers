@@ -14537,6 +14537,33 @@
     ]
   },
   {
+    "name": "Costory",
+    "url": "https://docs.costory.io/features/mcp",
+    "repository": "https://github.com/costory-io/finops-skills",
+    "description": "Official hosted FinOps server for platform teams: query allocated cloud, Kubernetes and AI spend read only, explain cost changes, and set alerts and reports. Costory recommends changes and never applies them.",
+    "category": "cloud-and-infrastructure",
+    "language": "Other",
+    "provider": "Costory",
+    "tags": [
+      "finops",
+      "cloud-costs",
+      "kubernetes",
+      "remote",
+      "oauth"
+    ],
+    "official": true,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://app-api.costory.io/mcp"
+    }
+  },
+  {
     "name": "OutreachGenie",
     "url": "https://github.com/Outreachgenie/outreachgenie-linkedin-mcp",
     "description": "Manage saved prospects, lists, outreach flows and campaign drafts in an OutreachGenie workspace over hosted MCP; requires an account and OAuth or a bearer API key, with broader permissions for API keys.",
