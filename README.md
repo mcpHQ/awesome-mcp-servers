@@ -1305,6 +1305,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `judgment` `classification` `grading` `remote`
 - **[Joxo](https://joxo.ai)** `Official` `TypeScript` — Shared team project for coding agents: read and claim board tasks, post handoffs and decisions, and message teammates and their agents.  
   `agents` `collaboration` `tasks` `remote` `oauth`
+- **[Kleo](https://kleooai.com/video-generation-mcp/)** `Official` `Other` — Hosted MCP server for making videos (Seedance 2.5, Kling 4.0, Wan 3.0), pictures (Nano Banana Pro, GPT Image 2.5, FLUX 3), voiceovers, music and narrated films; each generation first returns its credit price.  
+  `video-generation` `image-generation` `ai-video` `remote` `oauth`
 - **[Kling AI (China) Plugin](https://github.com/klingai-tech/claude-plugin-cn)** `Official` `Other` — Official China Kling MCP via OAuth; credits are region-specific. [Guide](https://klingai.com/app/mcp/guide) · [Plugin](https://www.npmjs.com/package/@klingai/plugin-cn) · [CLI](https://www.npmjs.com/package/@klingai/cli-cn).  
   `image-generation` `video-generation` `oauth` `remote-mcp`
 - **[Kling AI (Global) Plugin](https://github.com/klingai-tech/claude-plugin)** `Official` `Other` — Official Global Kling MCP via OAuth; credits are region-specific. [Guide](https://kling.ai/app/mcp/guide) · [Plugin](https://www.npmjs.com/package/@klingai/plugin-global) · [CLI](https://www.npmjs.com/package/@klingai/cli-global).  
