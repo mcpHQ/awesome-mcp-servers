@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1261 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1263 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -433,6 +433,7 @@ Links under each category point at the upstream project, docs, or registry page.
 - [CiteWing](https://citewing.com/docs): Find AI-cited publisher prospects, review outreach and publisher replies, and draft emails requesting brand mentions. (TypeScript, official)
 - [ClipUGC](https://github.com/clipugc/ClipUGC-CLI): Makes vertical UGC videos for mobile apps with an AI influencer who keeps the same face, then merges the app screen recording and a hook into the video. (TypeScript, official)
 - [CodeDesign](https://github.com/codedesignapp/mcp): AI website builder: design a site from a short description, edit pages and text, check SEO issues, read form leads and analytics, and publish to your own domain. (Other, official)
+- [Constructable](https://constructable.ai/api-docs/mcp): Hosted MCP server for Constructable construction management: read and update a general contractor's projects, RFIs, submittals, drawings, and daily logs. (Ruby, official)
 - [Cooper Email](https://cooperemail.com/docs/mcp): Gives AI agents their own email inbox: send, read, reply, and wait for the next message or a sign-up code over a hosted MCP server. API key or OAuth; free tier. (TypeScript, official)
 - [Crispy](https://crispy.sh): Hosted LinkedIn MCP server. Sign in with OAuth, or use a Bearer API key. Search people and companies, read profile and company data, and send and read messages. (TypeScript)
 - [CVPosh](https://cvposh.com): Read your resumes, check ATS compatibility and match keywords to a job posting. (Other, official)
@@ -1027,6 +1028,7 @@ Links under each category point at the upstream project, docs, or registry page.
 - [Darioa Web Developer](https://www.darioa.nl/llms.txt): Remote server for a one-person web developer in the Netherlands: list fixed-price websites, booking sites, webshops and web apps, get the price for a described need, see client work and ask for contact. (TypeScript, official)
 - [Datacircle](https://datacircle.dev/docs/mcp): Datacircle lists all the GTM APIs. Our MCP server is open to anyone, with no key: add api.datacircle.dev/mcp to Claude, ChatGPT or Cursor. (Python, official)
 - [datawebot](https://github.com/datawebot/datawebot-mcp): Hosted product search and seller prices across online shops worldwide, plus extraction jobs for Amazon and Shopify pages, over remote Streamable HTTP with OAuth or an API key. (Other, official)
+- [Deep Blue Alpha](https://deepbluealpha.io/mcp): Read-only Ethereum whale-flow data from 20,000+ tracked whale wallets: per-token flows, recent large moves and a daily sentiment index, each move labelled as an exchange deposit, exchange withdrawal or DEX swap. (Python, official)
 - [DexPaprika](https://github.com/coinpaprika/dexpaprika-mcp): On-chain DEX data across 30+ chains: networks, DEXes, pool and token search, token prices, pool OHLCV and swaps. (JavaScript, official)
 - [Dexra](https://github.com/dexra-dev/mcp): Read-only Solana risk verdicts for launches, tokens, wallets, pools and swaps; analytical tools need a registered account and API key, while service_stats and score_performance are public. (JavaScript, official)
 - [DilutionScan](https://dilutionscan.com/ai-agents): Read-only small-cap US dilution research from SEC filings: warrants, convertibles, shelf and ATM capacity, cash runway, float and reverse splits, each figure cited to its filing. (TypeScript, official)

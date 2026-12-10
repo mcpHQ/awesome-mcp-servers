@@ -13384,6 +13384,32 @@
     ]
   },
   {
+    "name": "Constructable",
+    "url": "https://constructable.ai/api-docs/mcp",
+    "description": "Hosted MCP server for Constructable construction management: read and update a general contractor's projects, RFIs, submittals, drawings, and daily logs.",
+    "category": "communication-and-productivity",
+    "language": "Ruby",
+    "provider": "Constructable",
+    "tags": [
+      "construction",
+      "project-management",
+      "graphql",
+      "remote"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.constructable.ai/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "booksy-mcp",
     "url": "https://github.com/PiotrZapolski/booksy-mcp",
     "description": "MCP server for Booksy Biz (salon and barbershop software) that reads calendar, staff schedules, clients, payments and reports through your own logged-in Chrome tab, with no API key and no hosted service.",
