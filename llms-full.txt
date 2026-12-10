@@ -3228,6 +3228,22 @@ Search 4,300+ under-400-capacity North American live music venues, room capaciti
 - Transport: streamable-http
 - Streamable HTTP endpoint: https://nostairsplease.com/mcp
 
+### OpenData Best Web Data
+
+Remote MCP server with 298 tools for real-time structured data from 170 public websites (ecommerce, travel, jobs, real estate, local business). Pay per call in USDC via x402, priced per row; no account or API key.
+
+- URL: https://github.com/kaneliu120/opendata-best-web-data-mcp
+- Language: Python
+- Provider: OpenData Best
+- Official: yes
+- Tags: web-data, structured-data, x402, ecommerce, real-estate
+- Category: Browsers, Search, and Web Automation
+- License: MIT
+- Pricing: paid
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://x402.opendata.best/via/mcphq/mcp
+
 ### Outscraper MCP
 
 Business catalog search, Google Maps scraping, reviews, and enrichment through a local Node bridge using an API key or the hosted OAuth MCP endpoint.

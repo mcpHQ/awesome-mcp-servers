@@ -15400,6 +15400,34 @@
     ]
   },
   {
+    "name": "OpenData Best Web Data",
+    "url": "https://github.com/kaneliu120/opendata-best-web-data-mcp",
+    "description": "Remote MCP server with 298 tools for real-time structured data from 170 public websites (ecommerce, travel, jobs, real estate, local business). Pay per call in USDC via x402, priced per row; no account or API key.",
+    "category": "browsers-search-and-web-automation",
+    "language": "Python",
+    "provider": "OpenData Best",
+    "tags": [
+      "web-data",
+      "structured-data",
+      "x402",
+      "ecommerce",
+      "real-estate"
+    ],
+    "official": true,
+    "repository": "https://github.com/kaneliu120/opendata-best-web-data-mcp",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://x402.opendata.best/via/mcphq/mcp"
+    }
+  },
+  {
     "name": "DROP File Transfer",
     "url": "https://drop.space/en/agent-file-transfer/#desktop-or-remote-mcp",
     "description": "Send selected files, collect client uploads through file requests, and share approved results from an agent with expiring download links.",
