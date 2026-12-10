@@ -2512,7 +2512,7 @@ Helpful utilities, templates, and starter servers for learning MCP.
   `tattoo` `design` `printables` `remote`
 - **[LFG Atlas](https://lfgatlas.pages.dev/developers/)** `Official` `Other` — Find LFG groups for 110 games, official game news, live player counts and what's hot.  
   `gaming` `lfg` `news` `remote`
-- **[Library of Alexandria](https://github.com/ltvspot/library-of-alexandria-mcp)** `Official` `Other` — Search 200,000+ classic books in 25 languages to read and listen to, with a free preview of every book and a free trial; no key needed.
+- **[Library of Alexandria](https://github.com/ltvspot/library-of-alexandria-mcp)** `Official` `Other` — Search 200,000+ classic books in 25 languages to read and listen to, with a free preview of every book and a free trial; no key needed.  
   `books` `literature` `audiobooks` `remote`
 - **[Lissin](https://github.com/lissin-audio-mcp/lissin-mcp)** `Official` `Other` — Hosted MCP server that creates podcasts and spoken audio shows from any topic, question or source: it researches, writes and voices the episode.  
   `podcast` `audio` `text-to-speech` `remote`
