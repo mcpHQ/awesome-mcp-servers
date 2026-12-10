@@ -8055,6 +8055,23 @@ Temporal knowledge graphs for agent memory and context building.
 - Tags: knowledge-graph, memory, temporal
 - Category: AI, Agents, and Memory
 
+### Hemmingway
+
+Draft, rewrite, and audit prose via remote Streamable HTTP MCP or local stdio with Hemmingway Cloud models and offline AI-cliche scanning.
+
+- URL: https://hemmingway.io/mcp/
+- Language: JavaScript
+- Provider: Hemmingway
+- Official: yes
+- Tags: writing, prose, editing, openai-compatible, remote
+- Category: AI, Agents, and Memory
+- Repository: https://github.com/lukeckprobierts/hemmingway-mcp-server
+- License: MIT
+- Pricing: freemium
+- Transport: stdio, streamable-http
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://hemmingway.io/api/mcp
+
 ### House AI
 
 AI interior and exterior design: redesign a room, house exterior or yard from a photo in 100+ styles, preview wall paint and flooring, and find real furniture and decor to match. OAuth sign-in with a House AI account.

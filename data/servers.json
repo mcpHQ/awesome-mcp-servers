@@ -13147,6 +13147,36 @@
     ]
   },
   {
+    "name": "Hemmingway",
+    "url": "https://hemmingway.io/mcp/",
+    "description": "Draft, rewrite, and audit prose via remote Streamable HTTP MCP or local stdio with Hemmingway Cloud models and offline AI-cliche scanning.",
+    "category": "ai-agents-and-memory",
+    "language": "JavaScript",
+    "provider": "Hemmingway",
+    "tags": [
+      "writing",
+      "prose",
+      "editing",
+      "openai-compatible",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/lukeckprobierts/hemmingway-mcp-server",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://hemmingway.io/api/mcp"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "Konverter Pro",
     "url": "https://konverter-pro.de/llms.txt",
     "description": "Converts German bank statements (PDF, CSV, MT940, camt.053) and PayPal, Stripe, SumUp or Shopify reports into verified DATEV, Lexware or MT940 booking files. Free preview; pay per job or use a plan via API key.",
