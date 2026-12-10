@@ -17864,7 +17864,7 @@
   {
     "name": "x402-mcp (Kopachelli API Fleet)",
     "url": "https://github.com/Kopachelli/x402-mcp",
-    "description": "MCP server exposing 476 pay-per-call x402 data APIs (1,502 endpoints: government open data, scientific APIs, finance, weather, geocoding) as 140 curated tools plus a catalog/router. Agents sign USDC payments locally from their own wallet on Base, Polygon, Arbitrum and World via the CDP facilitator.",
+    "description": "Pay-per-call x402 MCP server with 140 curated tools over USDC on Base, Polygon, Arbitrum, and World—government, science, finance, weather, and geocoding APIs via a local wallet.",
     "category": "utilities-and-examples",
     "language": "JavaScript",
     "provider": "Kopachelli",
@@ -17873,8 +17873,7 @@
       "usdc",
       "micropayments",
       "api-aggregator",
-      "data-apis",
-      "cloudflare-workers"
+      "data-apis"
     ],
     "official": false,
     "repository": "https://github.com/Kopachelli/x402-mcp",
@@ -17888,7 +17887,7 @@
       "package": "@kopachelli/x402-mcp"
     },
     "auth": [
-      "env-api-key"
+      "api-key"
     ],
     "verified": "2026-11-29"
   },
@@ -25363,8 +25362,7 @@
       "hair-loss",
       "shopping",
       "aliexpress",
-      "multilingual",
-      "remote"
+      "multilingual"
     ],
     "official": false,
     "repository": "https://github.com/skazi1976/stylevault-plugin",
@@ -28998,7 +28996,7 @@
   {
     "name": "All AI Data API",
     "url": "https://github.com/aifusionone/allai-mcp",
-    "description": "Hosted remote MCP (30 tools on /mcp, 1,192 in the full catalog) for invoice/quote PDFs, template fill, e-invoices, SEPA/NACHA/Bacs payment files, bank statement parsing, and IBAN/VAT checks, with 3 free trial calls a day and one-time prepaid credits from $0.99.",
+    "description": "Hosted MCP for invoice PDFs, e-invoices, SEPA/NACHA/Bacs payment files, bank parsing, and IBAN/VAT checks; 30 tools on /mcp with freemium trial credits.",
     "category": "finance-commerce-and-business-apps",
     "language": "JavaScript",
     "provider": "All AI LLC",
