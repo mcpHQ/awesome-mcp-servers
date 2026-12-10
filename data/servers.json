@@ -22340,6 +22340,33 @@
     ]
   },
   {
+    "name": "InStockFetch",
+    "url": "https://instockfetch.com/target-mcp-server",
+    "description": "Read-only Target US product search, store inventory by ZIP code, prices, reviews, and store lookup using an InStockFetch API key.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "Ricci Flow",
+    "tags": [
+      "retail",
+      "inventory",
+      "ecommerce",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/ecom-crawl/instockfetch-mcp",
+    "license": "proprietary",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://instockfetch.com/api/mcp"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
     "name": "Lantern Works",
     "url": "https://thelanternworks.com/for-agents/?ref=fg-mcphq",
     "description": "GPU rental price comparison across providers with cited rates, each price's age and job-cost estimates. Keyless MCP: the local uvx package is read-only; the hosted endpoint adds optional price watches and alerts.",
