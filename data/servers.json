@@ -46,6 +46,34 @@
     ]
   },
   {
+    "name": "Overhearly",
+    "url": "https://overhearly.com/assistants",
+    "description": "Find people on X who need your product right now, and get the reply or DM to send them, in your own voice. You send every message yourself.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "Overhearly",
+    "tags": [
+      "lead-generation",
+      "sales",
+      "marketing",
+      "x",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/shken1/overhearly-claude-plugin",
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://overhearly.com/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "IPO Radar MCP",
     "url": "https://github.com/songiangvan40006-boop/ipo-radar-mcp",
     "description": "Free hosted MCP with live India IPO GMP, subscription, upcoming IPOs, and GMP accuracy for Claude/ChatGPT/Cursor.",
