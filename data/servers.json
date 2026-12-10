@@ -14107,6 +14107,33 @@
     }
   },
   {
+    "name": "reccd",
+    "url": "https://app.getreccd.app/developers",
+    "description": "Check whether ChatGPT, Gemini, Perplexity and Claude recommend an app or website, who they name instead and which pages they cite, then rank and write the fixes you approve.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "reccd",
+    "tags": [
+      "marketing",
+      "seo",
+      "aeo",
+      "ai-visibility",
+      "remote"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://app.getreccd.app/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "LeadMerlin",
     "url": "https://github.com/HalberdLLC/leadmerlin-mcp",
     "description": "Search local businesses (Google Maps) by niche and city, then get each one enriched with owner name, emails checked against the mail server, phone line type and website tech; API key, 100 free leads on signup.",
