@@ -30189,5 +30189,31 @@
     "auth": [
       "oauth"
     ]
+  },
+  {
+    "name": "Nolvi",
+    "url": "https://github.com/Nolvihq/nolvi",
+    "description": "Read deals, proposals, projects, time entries and invoices in a self-hosted Nolvi instance, log time and prepare proposal and invoice drafts that are never issued, sent or signed.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "Nolvi",
+    "tags": [
+      "crm",
+      "invoicing",
+      "time-tracking",
+      "self-hosted",
+      "factur-x"
+    ],
+    "official": true,
+    "repository": "https://github.com/Nolvihq/nolvi",
+    "license": "AGPL-3.0",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
   }
 ]
