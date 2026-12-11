@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1368-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1369-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -49,7 +49,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (51)
 - [Communication and Productivity](#communication-and-productivity) (188)
 - [AI, Agents, and Memory](#ai-agents-and-memory) (142)
-- [Data, Analytics, and BI](#data-analytics-and-bi) (171)
+- [Data, Analytics, and BI](#data-analytics-and-bi) (172)
 - [Legal and Court Data](#legal-and-court-data) (15)
 - [Security and Identity](#security-and-identity) (64)
 - [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (299)
@@ -1788,6 +1788,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `sales-research` `lead-enrichment` `firmographics` `apify` `local`
 - **[Manifold MCP](https://www.manifoldmcp.com)** `Official` `Other` — An MCP for marketers that gives agents tools for SEO, AEO, socials and ads data, from keywords, backlinks and Search Console to AI answer visibility, ad libraries and social platforms, with a generous free tier.  
   `marketing` `seo` `aeo` `social-media` `remote`
+- **[Marchés du Maroc](https://marchesdumaroc.com/mcp)** `Other` — Hosted read-only MCP server for Moroccan public procurement: tenders, purchase orders, buyers, winning companies and price benchmarks. ([source](https://github.com/walidboulanouar/marches-du-maroc-mcp))  
+  `morocco` `public-procurement` `tenders` `public-data` `remote`
 - **[maviapi](https://maviapi.com/docs#mcp)** `Official` `TypeScript` — The unofficial API for any website, as MCP tools: search ready site APIs, read their endpoints, call them for live structured JSON, or have a new one built. Data only; it never acts on the target sites. ([source](https://github.com/kuzenlabs/maviapi-mcp))  
   `structured-data` `json` `site-apis` `remote`
 - **[Measles Cases by State Outbreak MCP](https://github.com/theluckystrike/measles-cases-by-state-outbreak-mcp)** `TypeScript` — CDC confirmed US measles cases by state, outbreak counts, hospitalizations, weekly trends and kindergarten MMR vaccination rates.  

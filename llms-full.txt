@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1368 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1369 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -11852,6 +11852,23 @@ An MCP for marketers that gives agents tools for SEO, AEO, socials and ads data,
 - Category: Data, Analytics, and BI
 - Transport: streamable-http
 - Streamable HTTP endpoint: https://mcp.manifoldmcp.com/mcp
+
+### Marchés du Maroc
+
+Hosted read-only MCP server for Moroccan public procurement: tenders, purchase orders, buyers, winning companies and price benchmarks.
+
+- URL: https://marchesdumaroc.com/mcp
+- Language: Other
+- Provider: AY Automate
+- Official: no
+- Tags: morocco, public-procurement, tenders, public-data, remote
+- Category: Data, Analytics, and BI
+- Repository: https://github.com/walidboulanouar/marches-du-maroc-mcp
+- License: MIT
+- Pricing: free
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://marchesdumaroc.com/mcp
 
 ### maviapi
 
