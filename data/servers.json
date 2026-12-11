@@ -8621,6 +8621,31 @@
     ]
   },
   {
+    "name": "Outrank",
+    "url": "https://www.outrank.so/docs/mcp",
+    "description": "Official Outrank server to plan SEO keywords, write and publish articles to WordPress, Webflow, Shopify and more, refresh declining pages, and read Search Console, backlink and internal-linking data.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "Outrank",
+    "tags": [
+      "seo",
+      "content",
+      "google-search-console",
+      "backlinks",
+      "remote"
+    ],
+    "official": true,
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://www.outrank.so/api/mcp"
+    }
+  },
+  {
     "name": "LAYIQ Jobs",
     "url": "https://www.layiq.co/connectors/claude",
     "description": "Search public job listings and read job details from LAYIQ, a candidate-first job search workspace without sponsored listings. Read-only; no account or API key.",
@@ -16935,6 +16960,30 @@
     ]
   },
   {
+    "name": "Bazzly",
+    "url": "https://www.bazzly.ai/mcp",
+    "description": "Official Bazzly server to find the Reddit threads where people ask for a product like yours, draft replies in your brand voice, queue them once approved, and follow the leads they bring.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "Bazzly",
+    "tags": [
+      "reddit",
+      "marketing",
+      "lead-generation",
+      "remote"
+    ],
+    "official": true,
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.bazzly.ai/mcp/connect"
+    }
+  },
+  {
     "name": "Nicelydone",
     "url": "https://github.com/nicelydoneapp/mcp",
     "description": "Search web app screens, UI elements, and user flows for design research. Requires Nicelydone Premium.",
@@ -22729,6 +22778,30 @@
       "oauth"
     ],
     "verified": "2026-11-09"
+  },
+  {
+    "name": "Squad",
+    "url": "https://squad.so",
+    "description": "Official Squad server to work with your AI teammates: see what is waiting on you, message a teammate or the whole squad, hand off and follow tasks, and change routines and integrations.",
+    "category": "ai-agents-and-memory",
+    "language": "TypeScript",
+    "provider": "Squad",
+    "tags": [
+      "agents",
+      "tasks",
+      "collaboration",
+      "remote"
+    ],
+    "official": true,
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://squad.so/mcp"
+    }
   },
   {
     "name": "gizmoanalytics-mcp",

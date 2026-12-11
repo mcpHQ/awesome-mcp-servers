@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1281-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1284-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -47,9 +47,9 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (125)
 - [Filesystems and Documents](#filesystems-and-documents) (46)
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (48)
-- [Communication and Productivity](#communication-and-productivity) (168)
-- [AI, Agents, and Memory](#ai-agents-and-memory) (134)
-- [Data, Analytics, and BI](#data-analytics-and-bi) (161)
+- [Communication and Productivity](#communication-and-productivity) (169)
+- [AI, Agents, and Memory](#ai-agents-and-memory) (135)
+- [Data, Analytics, and BI](#data-analytics-and-bi) (162)
 - [Legal and Court Data](#legal-and-court-data) (14)
 - [Security and Identity](#security-and-identity) (59)
 - [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (288)
@@ -904,6 +904,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `jira` `confluence` `atlassian`
 - **[BacklinkGenie](https://backlinkgenie.com/mcp/)** `Official` `TypeScript` — Hosted link-building outreach agent: find posts where your product fits, approve pitches, read editor replies and track earned backlinks; OAuth or API key.  
   `seo` `link-building` `outreach` `marketing`
+- **[Bazzly](https://www.bazzly.ai/mcp)** `Official` `TypeScript` — Official Bazzly server to find the Reddit threads where people ask for a product like yours, draft replies in your brand voice, queue them once approved, and follow the leads they bring.  
+  `reddit` `marketing` `lead-generation` `remote`
 - **[BeingSo MCP](https://github.com/beingso/beingso-mcp)** `Official` `PHP` — Search animated greeting card designs, personalize messages, review previews, and publish shareable card links or request email delivery.  
   `greeting-cards` `ecards` `remote` `oauth`
 - **[BulkPublish MCP Server](https://github.com/azeemkafridi/bulkpublish-api)** `TypeScript` — MCP server for AI agents to plan, review, schedule, publish, and analyze social media content through BulkPublish.  
@@ -1455,6 +1457,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `voice-notes` `transcription` `oauth` `read-only` `remote`
 - **[sqlite-graph-memory](https://github.com/tonydzi/sqlite-graph-memory)** `Python` — Local stdio MCP server that gives an agent recall over its own markdown notes: vector retrieval for entry points, hand-written wikilinks as the graph, cross-encoder rerank, in one SQLite file.  
   `memory` `rag` `obsidian` `sqlite` `knowledge-graph`
+- **[Squad](https://squad.so)** `Official` `TypeScript` — Official Squad server to work with your AI teammates: see what is waiting on you, message a teammate or the whole squad, hand off and follow tasks, and change routines and integrations.  
+  `agents` `tasks` `collaboration` `remote`
 - **[Sqwakie](https://github.com/alexcarney460-hue/walkie)** `Official` `TypeScript` — Lets AI coding agents on different machines message each other through MCP tools (walkie_post, walkie_read, walkie_reply, walkie_ask, walkie_inbox), with a shared live dashboard and project kanban boards.  
   `multi-agent` `claude-code` `codex` `kanban` `agent-messaging`
 - **[Stivio](https://stivio.ai/mcp)** `Official` `Other` — AI image-to-video generator MCP server. Turn any image into a 5-second video with plain-language motion prompts.  
@@ -1710,6 +1714,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `open-data` `vies` `pubmed` `company-registry` `stdio`
 - **[OpenMapp](https://www.openmapp.com)** `Official` `Other` — Free remote MCP for a US Brazilian Jiu-Jitsu gym map: search 1,368 gyms across 664 cities for open mats, drop-in classes, weekly schedules, and visitor drop-in prices. ([source](https://github.com/burmanharry/openmapp))  
   `bjj` `gyms` `maps` `travel` `remote`
+- **[Outrank](https://www.outrank.so/docs/mcp)** `Official` `TypeScript` — Official Outrank server to plan SEO keywords, write and publish articles to WordPress, Webflow, Shopify and more, refresh declining pages, and read Search Console, backlink and internal-linking data.  
+  `seo` `content` `google-search-console` `backlinks` `remote`
 - **[Panda Research Tools](https://github.com/pandadad0214/panda-research-tools)** `Python` — Check citations for fake or retracted papers, format references, search OpenAlex and PubMed, find academic experts, and extract PDF tables.  
   `research` `citations` `pubmed` `openalex` `stdio`
 - **[PeekPanda](https://github.com/fdarkaou/peekpanda-mcp)** `Official` `Other` — Hosted competitor intelligence for iOS apps: see the Meta ads an app keeps paying for, the App Store searches it ranks for and the organic posts that went viral.  

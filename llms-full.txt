@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1281 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1284 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -5534,6 +5534,20 @@ Hosted link-building outreach agent: find posts where your product fits, approve
 - Auth: api-key, oauth
 - Streamable HTTP endpoint: https://app.backlinkgenie.com/mcp
 
+### Bazzly
+
+Official Bazzly server to find the Reddit threads where people ask for a product like yours, draft replies in your brand voice, queue them once approved, and follow the leads they bring.
+
+- URL: https://www.bazzly.ai/mcp
+- Language: TypeScript
+- Provider: Bazzly
+- Official: yes
+- Tags: reddit, marketing, lead-generation, remote
+- Category: Communication and Productivity
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://api.bazzly.ai/mcp/connect
+
 ### BeingSo MCP
 
 Search animated greeting card designs, personalize messages, review previews, and publish shareable card links or request email delivery.
@@ -9381,6 +9395,20 @@ Local stdio MCP server that gives an agent recall over its own markdown notes: v
 - Category: AI, Agents, and Memory
 - Transport: stdio
 
+### Squad
+
+Official Squad server to work with your AI teammates: see what is waiting on you, message a teammate or the whole squad, hand off and follow tasks, and change routines and integrations.
+
+- URL: https://squad.so
+- Language: TypeScript
+- Provider: Squad
+- Official: yes
+- Tags: agents, tasks, collaboration, remote
+- Category: AI, Agents, and Memory
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://squad.so/mcp
+
 ### Sqwakie
 
 Lets AI coding agents on different machines message each other through MCP tools (walkie_post, walkie_read, walkie_reply, walkie_ask, walkie_inbox), with a shared live dashboard and project kanban boards.
@@ -11214,6 +11242,20 @@ Free remote MCP for a US Brazilian Jiu-Jitsu gym map: search 1,368 gyms across 6
 - Transport: streamable-http
 - Auth: none
 - Streamable HTTP endpoint: https://www.openmapp.com/mcp
+
+### Outrank
+
+Official Outrank server to plan SEO keywords, write and publish articles to WordPress, Webflow, Shopify and more, refresh declining pages, and read Search Console, backlink and internal-linking data.
+
+- URL: https://www.outrank.so/docs/mcp
+- Language: TypeScript
+- Provider: Outrank
+- Official: yes
+- Tags: seo, content, google-search-console, backlinks, remote
+- Category: Data, Analytics, and BI
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://www.outrank.so/api/mcp
 
 ### Panda Research Tools
 
