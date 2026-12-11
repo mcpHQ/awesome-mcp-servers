@@ -32635,5 +32635,32 @@
       "oauth",
       "api-key"
     ]
+  },
+  {
+    "name": "secuveri",
+    "url": "https://app.secuveri.com/docs/mcp",
+    "description": "Official hosted MCP server for secuveri identity and age verification: create verification links, read verification outcomes, build verification workflows, manage block and allow lists and run sanctions/PEP screenings.",
+    "category": "security-and-identity",
+    "language": "Other",
+    "provider": "secuveri GmbH",
+    "tags": [
+      "identity-verification",
+      "kyc",
+      "age-verification",
+      "aml",
+      "remote"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.secuveri.com/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
   }
 ]
