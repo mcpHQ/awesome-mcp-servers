@@ -30745,5 +30745,32 @@
     "transport": [
       "stdio"
     ]
+  },
+  {
+    "name": "Subnano",
+    "url": "https://subnano.ai/mcp",
+    "description": "Search free and paid digital work, datasets, templates, and open Requests on Subnano via keyless Streamable HTTP MCP or local stdio with Nano (XNO) and Base USDC (x402).",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "Subnano",
+    "tags": [
+      "marketplace",
+      "x402",
+      "nano",
+      "datasets",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/subnano-ai/hermes-plugin",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.subnano.ai/mcp"
+    },
+    "auth": [
+      "none"
+    ]
   }
 ]
