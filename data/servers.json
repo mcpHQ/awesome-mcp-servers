@@ -32229,5 +32229,34 @@
     "auth": [
       "api-key"
     ]
+  },
+  {
+    "name": "KDP Preflight MCP",
+    "url": "https://github.com/xiaomo945/kdp-preflight-mcp",
+    "description": "Zero-dependency local MCP server and CLI that computes Amazon KDP paperback spine width, 300-DPI cover wrap dimensions, interior bleed/gutter specs, and royalty estimates.",
+    "category": "filesystems-and-documents",
+    "language": "JavaScript",
+    "provider": "Xiao Mo",
+    "tags": [
+      "amazon-kdp",
+      "self-publishing",
+      "pdf-preflight",
+      "bleed",
+      "cover-wrap"
+    ],
+    "official": true,
+    "repository": "https://github.com/xiaomo945/kdp-preflight-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "github:xiaomo945/kdp-preflight-mcp"
+    },
+    "auth": [
+      "none"
+    ]
   }
 ]
