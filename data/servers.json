@@ -14450,10 +14450,6 @@
     "transport": [
       "stdio"
     ],
-    "install": {
-      "command": "cargo",
-      "package": "diypets"
-    },
     "auth": [
       "none"
     ]
