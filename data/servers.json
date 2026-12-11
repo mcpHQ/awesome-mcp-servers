@@ -33319,5 +33319,34 @@
     "auth": [
       "api-key"
     ]
+  },
+  {
+    "name": "MCPEmails",
+    "url": "https://mcpemails.com/docs",
+    "description": "Hosted MCP server that connects Gmail, Outlook / Microsoft 365, iCloud, Yahoo, Fastmail or any IMAP/SMTP mailbox to AI clients to read, search, send, draft, organize and schedule email; mail is fetched live and never stored.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "MCPEmails",
+    "tags": [
+      "email",
+      "imap",
+      "outlook",
+      "gmail",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/Albretsen/MCPEmails",
+    "license": "AGPL-3.0",
+    "pricing": "freemium",
+    "endpoints": {
+      "streamableHttp": "https://mcpemails.com/api/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
   }
 ]
