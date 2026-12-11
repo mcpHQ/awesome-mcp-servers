@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1286 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1287 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -13744,6 +13744,21 @@ Read-only search and inspection of public listings, sellers, bids and ratings on
 - Tags: marketplace, second-hand, shopping, sweden
 - Category: Finance, Commerce, and Business Apps
 - Auth: api-key
+
+### Buhalteris.ai
+
+Free read-only Lithuanian tax, company check, and compliance MCP server with 20 tools and 4 prompts covering 2026-2027 calculators, VMI/VIES VAT lookup, Bank of Lithuania FX rates, deadlines, and sourced guides.
+
+- URL: https://buhalteris.ai/mcp-serveris/
+- Language: TypeScript
+- Provider: Buhalteris.ai
+- Official: yes
+- Tags: lithuania, tax, accounting, vat, remote
+- Category: Finance, Commerce, and Business Apps
+- Pricing: free
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://buhalteris.ai/mcp
 
 ### Buy-Box
 
