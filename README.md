@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1347-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1348-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -47,7 +47,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (130)
 - [Filesystems and Documents](#filesystems-and-documents) (46)
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (51)
-- [Communication and Productivity](#communication-and-productivity) (182)
+- [Communication and Productivity](#communication-and-productivity) (183)
 - [AI, Agents, and Memory](#ai-agents-and-memory) (141)
 - [Data, Analytics, and BI](#data-analytics-and-bi) (169)
 - [Legal and Court Data](#legal-and-court-data) (15)
@@ -954,6 +954,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `sms` `notifications` `human-in-the-loop` `coding-agents`
 - **[Carbon](https://github.com/CarbonDataSolutions/carbon-mcp)** `Official` `Other` — Hire skills-assessed data professionals from any MCP host. Post your role free. Hosted Streamable HTTP server with OAuth.  
   `hiring` `talent` `data` `remote` `oauth`
+- **[Chime Scheduler](https://schedule.getchime.co/?utm_source=github_mcpHQ&utm_medium=directory&utm_campaign=scheduler_listings)** `Official` `Other` — Hosted MCP server that schedules and publishes social posts to 15 networks, including LinkedIn, X, YouTube, Pinterest and Bluesky. Free with no channel limit, except X at 5 cents a post (75 cents with a link).  
+  `social-media` `scheduling` `linkedin` `remote` `oauth`
 - **[CiteWing](https://citewing.com/docs)** `Official` `TypeScript` — Find AI-cited publisher prospects, review outreach and publisher replies, and draft emails requesting brand mentions.  
   `marketing` `seo` `outreach` `email` `oauth`
 - **[ClearProse](https://clearprose.ai/developers)** `Official` `JavaScript` — Paragraph-level AI and synonym-spinner detector plus 5-pass fact-locked prose rewriter with zero-signup MCP onboarding. ([source](https://github.com/crazyleg/clearprose-mcp))  

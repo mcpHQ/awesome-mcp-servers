@@ -12009,6 +12009,33 @@
     ]
   },
   {
+    "name": "Chime Scheduler",
+    "url": "https://schedule.getchime.co/?utm_source=github_mcpHQ&utm_medium=directory&utm_campaign=scheduler_listings",
+    "description": "Hosted MCP server that schedules and publishes social posts to 15 networks, including LinkedIn, X, YouTube, Pinterest and Bluesky. Free with no channel limit, except X at 5 cents a post (75 cents with a link).",
+    "category": "communication-and-productivity",
+    "language": "Other",
+    "provider": "Wednesday Solutions",
+    "tags": [
+      "social-media",
+      "scheduling",
+      "linkedin",
+      "remote",
+      "oauth"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://schedule.getchime.co/mcp"
+    }
+  },
+  {
     "name": "NXTL eSIM",
     "url": "https://nxtlsim.com/mcp/",
     "repository": "https://github.com/nxtlsim/nxtl-esim-mcp",
