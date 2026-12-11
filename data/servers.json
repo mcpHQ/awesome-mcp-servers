@@ -32178,5 +32178,31 @@
       "none",
       "api-key"
     ]
+  },
+  {
+    "name": "ScrapeAtlas",
+    "url": "https://scrapeatlas.com/mcp/",
+    "description": "Hosted MCP server for public social media and marketplace data from 60 platforms, returned as JSON, with 435 documented endpoints.",
+    "category": "communication-and-productivity",
+    "language": "Other",
+    "provider": "ScrapeAtlas",
+    "tags": [
+      "social-media",
+      "data",
+      "research",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/ScrapeAtlas/social-media-agent-skills",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.scrapeatlas.com/mcp"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
   }
 ]
