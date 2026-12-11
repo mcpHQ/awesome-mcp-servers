@@ -35360,5 +35360,30 @@
       "none",
       "api-key"
     ]
+  },
+  {
+    "name": "AudioSmith",
+    "url": "https://actnow.dev/audiosmith",
+    "description": "Local Apple Silicon (MLX) macOS app and built-in MCP server for text-to-speech, voice cloning, multi-speaker stories, audiobooks, dubbing, and transcription.",
+    "category": "utilities-and-examples",
+    "language": "Go",
+    "provider": "hehehai",
+    "tags": [
+      "tts",
+      "voice-cloning",
+      "audio",
+      "transcription",
+      "macos"
+    ],
+    "official": false,
+    "repository": "https://github.com/hehehai/AudioSmith",
+    "license": "AGPL-3.0",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "none"
+    ]
   }
 ]
