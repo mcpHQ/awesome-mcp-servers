@@ -31820,5 +31820,31 @@
     "auth": [
       "none"
     ]
+  },
+  {
+    "name": "Kreatix",
+    "url": "https://kreatix.cc/ai-agents/",
+    "description": "Hosted MCP server to schedule a video or text post on many Instagram, TikTok, YouTube, Facebook, X, LinkedIn and Pinterest accounts or page groups, move or cancel planned posts, and read view and follower stats.",
+    "category": "communication-and-productivity",
+    "language": "JavaScript",
+    "provider": "Kreatix",
+    "tags": [
+      "social-media",
+      "scheduling",
+      "publishing",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/abrahimceylan/kreatix-mcp",
+    "pricing": "paid",
+    "endpoints": {
+      "streamableHttp": "https://api.kreatix.cc/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ]
   }
 ]
