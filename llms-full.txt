@@ -11178,6 +11178,21 @@ Medicare Care Compare star ratings, nurse staffing hours, turnover, inspection d
 - Auth: none
 - Streamable HTTP endpoint: https://nursing-home-ratings-medicare-care-compare-mcp.lipmichal.workers.dev/mcp
 
+### Ojo de Fuego Radar
+
+Read-only server for firefighter (bombero/SPEIS) public job calls in Spain: open calls, deadlines, official documents and approved posts not yet called; no account or API key.
+
+- URL: https://ojodefuego.com/ia
+- Language: Python
+- Provider: Ojo de Fuego
+- Official: yes
+- Tags: jobs, spain, government-data, firefighters, remote
+- Category: Data, Analytics, and BI
+- Pricing: free
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://ojodefuego.com/mcp
+
 ### OMOPHub
 
 Search, map and navigate the OHDSI OMOP standardized vocabularies (11M+ concepts, including SNOMED CT, ICD-10, LOINC and RxNorm) from AI agents, with concept hierarchies and cross-vocabulary mappings.
