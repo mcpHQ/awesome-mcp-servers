@@ -29807,5 +29807,33 @@
     "auth": [
       "api-key"
     ]
+  },
+  {
+    "name": "Solderwright",
+    "url": "https://solderwright.com/connect/",
+    "description": "Describe a circuit to your AI, then review, simulate and export KiCad and fab files. You remain responsible.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "TypeScript",
+    "provider": "Solderwright",
+    "tags": [
+      "pcb",
+      "kicad",
+      "electronics",
+      "simulation",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/solderwright/solderwright-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.solderwright.com/mcp"
+    }
   }
 ]
