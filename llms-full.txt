@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1364 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1365 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -656,6 +656,22 @@ Read-only server that lints CLAUDE.md, AGENTS.md and SKILL.md against vendor rul
 - Official: yes
 - Tags: claude-md, agents-md, linting, prompt-injection, markdown
 - Category: Developer Tools and Code Intelligence
+
+### auttickn
+
+Hosted MCP server that records a narrated tutorial video and a help article with one screenshot per step of a feature, on your published app, from steps your coding agent declares.
+
+- URL: https://github.com/diego-alexsander/auttickn-skill
+- Language: TypeScript
+- Provider: auttickn
+- Official: yes
+- Tags: tutorial, documentation, video, remote, oauth
+- Category: Developer Tools and Code Intelligence
+- License: proprietary
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://api.auttickn.com/mcp
 
 ### awesome-virtualbox-mcp
 
