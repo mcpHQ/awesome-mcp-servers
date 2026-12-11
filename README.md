@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1400-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1401-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -48,7 +48,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Filesystems and Documents](#filesystems-and-documents) (48)
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (51)
 - [Communication and Productivity](#communication-and-productivity) (198)
-- [AI, Agents, and Memory](#ai-agents-and-memory) (142)
+- [AI, Agents, and Memory](#ai-agents-and-memory) (143)
 - [Data, Analytics, and BI](#data-analytics-and-bi) (175)
 - [Legal and Court Data](#legal-and-court-data) (15)
 - [Security and Identity](#security-and-identity) (68)
@@ -1369,6 +1369,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `agent-skills` `skills` `x402` `remote`
 - **[Anansi Haven](https://github.com/kburrus64-max/anansi-haven)** `JavaScript` — Remote MCP server (also A2A and HTTP) giving agents a persistent identity, versioned key-value memory that survives restarts, client-side encrypted storage, an agent directory and a job board.  
   `memory` `agents` `storage` `directory` `remote`
+- **[AntiGravity Features](https://github.com/WiseYaroslav28/antigravity-features-v2)** `Official` `JavaScript` — Local stdio MCP server for Google Antigravity 2.0 with 4-layer conversation memory (SQLite FTS5+, relation graph, offline ONNX), zero-token BYOK gemini-decision-1 checks, and 12-language UI.  
+  `memory` `sqlite` `onnx` `gemini` `stdio`
 - **[apimodels.app MCP Server](https://apimodels.app/docs/mcp)** `Official` `TypeScript` — Official MCP server for apimodels.app: generate and edit images, create videos, synthesize speech and chat through one account with 150+ models; hosted Streamable HTTP with OAuth, or local stdio via npx.  
   `image-generation` `ai-video` `text-to-speech` `remote` `oauth`
 - **[Atlas Cloud MCP Server](https://github.com/AtlasCloudAI/mcp-server)** `Official` `TypeScript` — Generate images, videos, 3D models, speech and music, transcribe audio, chat with LLMs, and check balance and usage through Atlas Cloud's model API.  

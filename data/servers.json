@@ -33511,5 +33511,25 @@
     "auth": [
       "oauth"
     ]
+  },
+  {
+    "name": "AntiGravity Features",
+    "url": "https://github.com/WiseYaroslav28/antigravity-features-v2",
+    "description": "Local stdio MCP server for Google Antigravity 2.0 with 4-layer conversation memory (SQLite FTS5+, relation graph, offline ONNX), zero-token BYOK gemini-decision-1 checks, and 12-language UI.",
+    "category": "ai-agents-and-memory",
+    "language": "JavaScript",
+    "provider": "WiseYaroslav28",
+    "tags": [
+      "memory",
+      "sqlite",
+      "onnx",
+      "gemini",
+      "stdio"
+    ],
+    "official": true,
+    "repository": "https://github.com/WiseYaroslav28/antigravity-features-v2",
+    "transport": [
+      "stdio"
+    ]
   }
 ]
