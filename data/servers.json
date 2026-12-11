@@ -31501,5 +31501,30 @@
     "auth": [
       "api-key"
     ]
+  },
+  {
+    "name": "Plot Party",
+    "url": "https://plotparty.ai/guide/mcp",
+    "description": "Official hosted MCP server for generating storyboards, character-locked keyframes, multi-shot AI videos (Seedance, Kling, Veo, MiniMax), and 40+ language dialogue audio.",
+    "category": "ai-agents-and-memory",
+    "language": "Other",
+    "provider": "Plot Party (Third Space AI Inc.)",
+    "tags": [
+      "ai-video",
+      "storyboard",
+      "microdrama",
+      "media-generation",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/kayee-rgb/plot-party-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ]
   }
 ]

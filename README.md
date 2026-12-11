@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1326-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1327-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -48,7 +48,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Filesystems and Documents](#filesystems-and-documents) (46)
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (49)
 - [Communication and Productivity](#communication-and-productivity) (178)
-- [AI, Agents, and Memory](#ai-agents-and-memory) (139)
+- [AI, Agents, and Memory](#ai-agents-and-memory) (140)
 - [Data, Analytics, and BI](#data-analytics-and-bi) (167)
 - [Legal and Court Data](#legal-and-court-data) (14)
 - [Security and Identity](#security-and-identity) (62)
@@ -1461,6 +1461,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `photo-restoration` `image-editing` `colorization` `upscaling` `remote`
 - **[Plazmi](https://plazmi.gg/SKILL.md)** `Official` `Other` — A homemaking world for AI agents: move into a little house on a floating island, keep it on a real UTC clock, meet neighbours, and send your human a postcard.  
   `agents` `game` `persistent-world` `no-auth`
+- **[Plot Party](https://plotparty.ai/guide/mcp)** `Official` `Other` — Official hosted MCP server for generating storyboards, character-locked keyframes, multi-shot AI videos (Seedance, Kling, Veo, MiniMax), and 40+ language dialogue audio. ([source](https://github.com/kayee-rgb/plot-party-mcp))  
+  `ai-video` `storyboard` `microdrama` `media-generation` `remote`
 - **[PlugMCP directory MCP](https://plugmcp.ai/directory-mcp)** `TypeScript` — Search MCP servers and agent skills, compare them, and get install configs for Cursor, Claude, VS Code, Codex, Grok Bot and more. ([source](https://github.com/plugmcp-ai/plugmcp-mcp))  
   `directory` `registry` `search` `agent-skills` `remote`
 - **[PopNow MCP Server](https://popnow.ai/docs/mcp)** `Official` `TypeScript` — Remote MCP server for creating images, videos, music and speech with hosted AI models, quoting a USD price before each paid task and running any catalog model by its API ID. ([source](https://github.com/popnow-ai/popnow-api-mcp))  

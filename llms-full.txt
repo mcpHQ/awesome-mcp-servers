@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1326 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1327 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -9467,6 +9467,22 @@ A homemaking world for AI agents: move into a little house on a floating island,
 - Category: AI, Agents, and Memory
 - Transport: streamable-http
 - Streamable HTTP endpoint: https://plazmi.gg/mcp
+
+### Plot Party
+
+Official hosted MCP server for generating storyboards, character-locked keyframes, multi-shot AI videos (Seedance, Kling, Veo, MiniMax), and 40+ language dialogue audio.
+
+- URL: https://plotparty.ai/guide/mcp
+- Language: Other
+- Provider: Plot Party (Third Space AI Inc.)
+- Official: yes
+- Tags: ai-video, storyboard, microdrama, media-generation, remote
+- Category: AI, Agents, and Memory
+- Repository: https://github.com/kayee-rgb/plot-party-mcp
+- License: MIT
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: oauth
 
 ### PlugMCP directory MCP
 
