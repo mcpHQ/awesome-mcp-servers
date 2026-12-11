@@ -10229,6 +10229,32 @@
     ]
   },
   {
+    "name": "Food in Sight",
+    "url": "https://myfoodinsight.com/ai",
+    "description": "Search and save a household's recipes, see and change what's in the fridge, freezer and pantry, plan the week's meals and keep the shared shopping list; hosted, with OAuth sign-in to a Food in Sight account.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "Food in Sight",
+    "tags": [
+      "recipes",
+      "meal-planning",
+      "kitchen-inventory",
+      "shopping-list",
+      "remote"
+    ],
+    "official": true,
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.myfoodinsight.com/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "Cooper Email",
     "url": "https://cooperemail.com/docs/mcp",
     "description": "Gives AI agents their own email inbox: send, read, reply, and wait for the next message or a sign-up code over a hosted MCP server. API key or OAuth; free tier.",

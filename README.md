@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1261-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1263-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -47,12 +47,12 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (121)
 - [Filesystems and Documents](#filesystems-and-documents) (46)
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (48)
-- [Communication and Productivity](#communication-and-productivity) (167)
+- [Communication and Productivity](#communication-and-productivity) (168)
 - [AI, Agents, and Memory](#ai-agents-and-memory) (134)
 - [Data, Analytics, and BI](#data-analytics-and-bi) (156)
 - [Legal and Court Data](#legal-and-court-data) (14)
 - [Security and Identity](#security-and-identity) (58)
-- [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (283)
+- [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (284)
 - [Utilities and Examples](#utilities-and-examples) (68)
 - [Logistics and Shipping](#logistics-and-shipping) (4)
 
@@ -946,6 +946,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `email` `imap` `google-chat` `telegram` `remote`
 - **[Flaghand](https://flaghand.com/?utm_source=mcphq&utm_medium=directory&utm_campaign=listing_nov2026)** `Official` `JavaScript` — Hosted OAuth MCP server where agents draft X, LinkedIn, Bluesky and TikTok posts; only the owner's passkey approval of the exact post publishes it.  
   `social-media` `publishing` `approvals` `remote` `oauth`
+- **[Food in Sight](https://myfoodinsight.com/ai)** `Official` `TypeScript` — Search and save a household's recipes, see and change what's in the fridge, freezer and pantry, plan the week's meals and keep the shared shopping list; hosted, with OAuth sign-in to a Food in Sight account.  
+  `recipes` `meal-planning` `kitchen-inventory` `shopping-list` `remote`
 - **[Freepost](https://freepost.io/developers)** `Official` `Other` — Hosted MCP for Freepost, an AI social media team for Chinese and global platforms: drafts a version of each post per platform, you review, then schedules and publishes from your own signed-in accounts; live on Xiaohongshu, Instagram and X.  
   `social-media` `scheduling` `publishing` `remote` `oauth`
 - **[Genviral](https://www.genviral.io/mcp)** `Official` `Other` — Official hosted MCP server to plan, create, schedule, publish, and analyze social media content across TikTok, Instagram, YouTube, LinkedIn, Pinterest, Facebook, X, Bluesky, Telegram, and Mastodon. ([source](https://github.com/Genviral/genviral-mcp))  
@@ -2097,6 +2099,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `remote` `no-auth` `read-only` `sales` `pricing`
 - **[datawebot](https://github.com/datawebot/datawebot-mcp)** `Official` `Other` — Hosted product search and seller prices across online shops worldwide, plus extraction jobs for Amazon and Shopify pages, over remote Streamable HTTP with OAuth or an API key.  
   `ecommerce` `product-search` `prices` `remote` `oauth`
+- **[Deep Blue Alpha](https://deepbluealpha.io/mcp)** `Official` `Python` — Read-only Ethereum whale-flow data from 20,000+ tracked whale wallets: per-token flows, recent large moves and a daily sentiment index, each move labelled as an exchange deposit, exchange withdrawal or DEX swap.  
+  `ethereum` `on-chain` `whale-tracking` `crypto` `remote`
 - **[DexPaprika](https://github.com/coinpaprika/dexpaprika-mcp)** `Official` `JavaScript` — On-chain DEX data across 30+ chains: networks, DEXes, pool and token search, token prices, pool OHLCV and swaps.  
   `crypto` `defi` `dex` `ohlcv` `remote`
 - **[Dexra](https://github.com/dexra-dev/mcp)** `Official` `JavaScript` — Read-only Solana risk verdicts for launches, tokens, wallets, pools and swaps; analytical tools need a registered account and API key, while service_stats and score_performance are public.  
