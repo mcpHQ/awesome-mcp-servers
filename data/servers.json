@@ -31664,6 +31664,59 @@
     ]
   },
   {
+    "name": "Music Tutor",
+    "url": "https://musictutor.app",
+    "description": "Free hosted remote MCP server for interactive Verovio sheet music notation, piano and guitar audio playback, chord and scale diagrams, classical harmony examples, graded sight-reading, part-writing checks, and ear-training quizzes.",
+    "category": "utilities-and-examples",
+    "language": "TypeScript",
+    "provider": "Music Tutor",
+    "tags": [
+      "music",
+      "music-theory",
+      "sheet-music",
+      "education",
+      "remote"
+    ],
+    "official": true,
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://musictutor.app/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
+    "name": "Library of Alexandria",
+    "url": "https://github.com/ltvspot/library-of-alexandria-mcp",
+    "description": "Search 200,000+ classic books in 25 languages to read and listen to, with a free preview of every book and a free trial; no key needed.",
+    "category": "utilities-and-examples",
+    "language": "Other",
+    "provider": "Library of Alexandria",
+    "tags": [
+      "books",
+      "literature",
+      "audiobooks",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/ltvspot/library-of-alexandria-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.libraryofalexandria.com/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Scavenger Security Labs",
     "url": "https://api.leanupjs.org/docs",
     "description": "Pay-per-call x402 v2 Base USDC security audit MCP server exposing 8 live checks ($0.01-$0.05): EVM/Solana rug & hook audits, wallet risk, URL safety, npm/PyPI supply-chain, MCP server, and domain DNS/RDAP/TLS audits.",

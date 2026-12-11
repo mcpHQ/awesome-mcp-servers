@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1333 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1335 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -18450,6 +18450,22 @@ Find LFG groups for 110 games, official game news, live player counts and what's
 - Auth: none
 - Streamable HTTP endpoint: https://lfgatlas-bot.jonsimm36.workers.dev/mcp
 
+### Library of Alexandria
+
+Search 200,000+ classic books in 25 languages to read and listen to, with a free preview of every book and a free trial; no key needed.
+
+- URL: https://github.com/ltvspot/library-of-alexandria-mcp
+- Language: Other
+- Provider: Library of Alexandria
+- Official: yes
+- Tags: books, literature, audiobooks, remote
+- Category: Utilities and Examples
+- License: MIT
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://mcp.libraryofalexandria.com/mcp
+
 ### Lissin
 
 Hosted MCP server that creates podcasts and spoken audio shows from any topic, question or source: it researches, writes and voices the episode.
@@ -18617,6 +18633,21 @@ Unlimited AI video generator with sound: hosted Remote MCP server for text-to-vi
 - Transport: streamable-http
 - Auth: api-key
 - Streamable HTTP endpoint: https://movoa.ai/api/mcp
+
+### Music Tutor
+
+Free hosted remote MCP server for interactive Verovio sheet music notation, piano and guitar audio playback, chord and scale diagrams, classical harmony examples, graded sight-reading, part-writing checks, and ear-training quizzes.
+
+- URL: https://musictutor.app
+- Language: TypeScript
+- Provider: Music Tutor
+- Official: yes
+- Tags: music, music-theory, sheet-music, education, remote
+- Category: Utilities and Examples
+- Pricing: free
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://musictutor.app/mcp
 
 ### NENE Video
 
