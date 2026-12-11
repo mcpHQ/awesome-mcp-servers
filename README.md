@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1371-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1372-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -49,7 +49,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (51)
 - [Communication and Productivity](#communication-and-productivity) (188)
 - [AI, Agents, and Memory](#ai-agents-and-memory) (142)
-- [Data, Analytics, and BI](#data-analytics-and-bi) (173)
+- [Data, Analytics, and BI](#data-analytics-and-bi) (174)
 - [Legal and Court Data](#legal-and-court-data) (15)
 - [Security and Identity](#security-and-identity) (64)
 - [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (299)
@@ -1770,6 +1770,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `pinball` `games` `news` `remote`
 - **[KissMyPost](https://kissmypost.com/mcp)** `Official` `TypeScript` — Hosted read-only server for Reddit audience research: subreddit search by topic, member growth, audience demographics, best time to post, posting rules and brand mention counts. ([source](https://github.com/krutytskyi/kissmypost-mcp))  
   `reddit` `audience-research` `subreddits` `analytics` `remote`
+- **[LandAxis](https://www.land-axis.com/conector-ia)** `Official` `TypeScript` — Hosted MCP server with zoning and lot data for Curitiba, Brazil: look up a lot by address or tax ID, its zoning parameters, outorga onerosa simulation, neighboring lots and average price per m².  
+  `real-estate` `zoning` `urban-planning` `brazil` `remote`
 - **[Last Frost Date Hardiness Zone MCP](https://github.com/theluckystrike/last-frost-date-hardiness-zone-mcp)** `TypeScript` — USDA hardiness zone by ZIP code, median last spring and first fall frost dates from 30 seasons of weather history, a frost forecast and a planting calendar.  
   `gardening` `hardiness-zone` `frost-dates` `weather`
 - **[leadli.me](https://leadli.me/en/guides/mcp-server)** `Official` `TypeScript` — Connects AI assistants to subscriber reports and Meta/TikTok ad attribution for Telegram channels and bots, with an organization API key.  
