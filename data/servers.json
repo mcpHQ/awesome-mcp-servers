@@ -30468,5 +30468,33 @@
     "endpoints": {
       "streamableHttp": "https://buhalteris.ai/mcp"
     }
+  },
+  {
+    "name": "Slay Money",
+    "url": "https://www.slay.money/ai",
+    "description": "Prediction-market API and remote MCP server for Polymarket and Hyperliquid HIP-4: search markets, quote both order books and place trades, with $1,000 of practice money for bots and AI agents.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "Slay Money",
+    "tags": [
+      "prediction-markets",
+      "polymarket",
+      "hyperliquid",
+      "trading",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/krn-gill/slay-predict-agent-kit",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://www.slay.money/api/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ]
   }
 ]
