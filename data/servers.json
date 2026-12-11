@@ -13703,6 +13703,23 @@
     "repository": "https://github.com/crawlbrulee/crawlbrulee-mcp"
   },
   {
+    "name": "Ekamula",
+    "url": "https://ekamula.com/",
+    "description": "Long-term memory for your AI.",
+    "category": "ai-agents-and-memory",
+    "language": "Other",
+    "provider": "Walkover",
+    "tags": ["memory", "remote", "oauth"],
+    "official": true,
+    "repository": "https://github.com/walkover-mcp/ekamula",
+    "license": "MIT",
+    "endpoints": {
+      "streamableHttp": "https://mcp.ekamula.com/mcp"
+    },
+    "transport": ["streamable-http"],
+    "auth": ["oauth"]
+  },
+  {
     "name": "Network Sketcher",
     "url": "https://github.com/cisco-open/network-sketcher",
     "description": "Local-first MCP server for AI-driven network design, L1/L2/L3 topology diagrams, device tables, and AI Context generation.",
