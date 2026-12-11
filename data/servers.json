@@ -12723,6 +12723,32 @@
     "verified": "2026-12-06"
   },
   {
+    "name": "Ojo de Fuego Radar",
+    "url": "https://ojodefuego.com/ia",
+    "description": "Read-only server for firefighter (bombero/SPEIS) public job calls in Spain: open calls, deadlines, official documents and approved posts not yet called; no account or API key.",
+    "category": "data-analytics-and-bi",
+    "language": "Python",
+    "provider": "Ojo de Fuego",
+    "tags": [
+      "jobs",
+      "spain",
+      "government-data",
+      "firefighters",
+      "remote"
+    ],
+    "official": true,
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://ojodefuego.com/mcp"
+    }
+  },
+  {
     "name": "agentsvc.io",
     "url": "https://agentsvc.io",
     "description": "Pay-per-call API marketplace for AI agents with 133 services, including web to Markdown, screenshots, OCR, sanctions and EU VAT checks, email verification and speech to text; paid in USDC over x402, no account or API key.",
