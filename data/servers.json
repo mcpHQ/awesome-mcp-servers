@@ -35199,5 +35199,28 @@
       "oauth",
       "api-key"
     ]
+  },
+  {
+    "name": "Impact Relay",
+    "url": "https://impact-relay.com/docs/mcp",
+    "description": "Hosted MCP servers on one Impact Relay API key: Search (web search, X search, and a multi-agent research tool that returns a cited report) and Creative Studio (image and video generation), each served over Streamable HTTP.",
+    "category": "browsers-search-and-web-automation",
+    "language": "Other",
+    "provider": "Impact Relay",
+    "tags": [
+      "web-search",
+      "research",
+      "image-generation",
+      "video-generation",
+      "remote"
+    ],
+    "official": true,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "api-key"
+    ]
   }
 ]
