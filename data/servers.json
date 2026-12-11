@@ -32690,5 +32690,39 @@
     "auth": [
       "none"
     ]
+  },
+  {
+    "name": "StructMint Automation MCP",
+    "url": "https://github.com/stqnbapxao-source/structmint-b2b-automation-kit",
+    "description": "MCP server for PDF table extraction and diffing, OCR, Whisper podcast transcription, bulk media WebP/R2/S3 downloads, CSV/Excel deduplication, and Google Sheets sync via Apify.",
+    "category": "filesystems-and-documents",
+    "language": "TypeScript",
+    "provider": "StructMint",
+    "tags": [
+      "pdf",
+      "ocr",
+      "audio",
+      "csv",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/stqnbapxao-source/structmint-b2b-automation-kit",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "install": {
+      "command": "docker",
+      "package": "ghcr.io/stqnbapxao-source/structmint-mcp-server:1.1.5"
+    },
+    "endpoints": {
+      "streamableHttp": "https://structmint-mcp.denkiz-aurora-web.workers.dev/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ]
   }
 ]
