@@ -13170,6 +13170,38 @@
     }
   },
   {
+    "name": "Crypto Swap No KYC",
+    "url": "https://github.com/zcashswap/crypto-swap-no-kyc-mcp",
+    "description": "Hosted MCP server for crypto swaps with no KYC and no account: find a coin by name and network, read limits, quote any pair among 600+ coins and tokens on 69 networks, check the payout address, open the swap and track it to payout.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "PHP",
+    "provider": "Zcash Swap",
+    "tags": [
+      "crypto",
+      "swap",
+      "no-kyc",
+      "zcash",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/zcashswap/crypto-swap-no-kyc-mcp",
+    "license": "MIT",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://zcashswap.app/mcp"
+    },
+    "install": {
+      "command": "npx",
+      "package": "crypto-swap-no-kyc-mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Avalanche Forecast Danger Rating MCP",
     "url": "https://github.com/theluckystrike/avalanche-forecast-danger-rating-mcp",
     "description": "Today avalanche danger ratings by zone and elevation, avalanche problems and bottom line summaries from US avalanche centers.",
