@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1328 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1329 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -18067,6 +18067,24 @@ Hosted read-only server that converts units, counts words, scores readability, c
 - Transport: streamable-http
 - Auth: none
 - Streamable HTTP endpoint: https://arteontools.com/mcp
+
+### CardMove BaZi, Qi Men, I Ching & Almanac
+
+Deterministic True Solar Time BaZi (Four Pillars), hourly Qi Men Dun Jia Nine Palaces, 64 I Ching hexagrams, and Chinese Lunar Almanac server verified against 22 astronomical test vectors.
+
+- URL: https://nextmove.im/docs/en/features/open-api
+- Language: JavaScript
+- Provider: CardMove
+- Official: yes
+- Tags: bazi, i-ching, qimen-dunjia, chinese-calendar, astronomy
+- Category: Utilities and Examples
+- Repository: https://github.com/lkj1998/cardmove-bazi-mcp
+- License: MIT
+- Pricing: free
+- Transport: stdio, streamable-http
+- Auth: none
+- Install: npx cardmove-bazi-mcp
+- Streamable HTTP endpoint: https://nextmove.im/mcp
 
 ### CareClinic Health Tracker
 
