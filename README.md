@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1468-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1469-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -49,7 +49,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (52)
 - [Communication and Productivity](#communication-and-productivity) (200)
 - [AI, Agents, and Memory](#ai-agents-and-memory) (145)
-- [Data, Analytics, and BI](#data-analytics-and-bi) (209)
+- [Data, Analytics, and BI](#data-analytics-and-bi) (210)
 - [Legal and Court Data](#legal-and-court-data) (16)
 - [Security and Identity](#security-and-identity) (68)
 - [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (315)
@@ -1822,6 +1822,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `customer-research` `interviews` `voice` `remote` `oauth`
 - **[Fuel Economy Gas Mileage MPG MCP](https://github.com/theluckystrike/fuel-economy-gas-mileage-mpg-mcp)** `TypeScript` — EPA city, highway and combined MPG, EV range and annual fuel cost for any car by year, make and model from fueleconomy.gov, with side-by-side comparisons.  
   `fuel-economy` `mpg` `vehicles` `epa`
+- **[GaugeDB](https://gaugedb.com/chatgpt)** `Official` `TypeScript` — Steam game data: live player counts, reviews, regional prices with historical lows, deals, top and upcoming games, and player and price history.  
+  `steam` `games` `prices` `player-counts` `remote`
 - **[gizmoanalytics-mcp](https://github.com/sudomichael/gizmoanalytics-mcp)** `Official` `JavaScript` — Cookieless web analytics for AI coding agents.  
   `data-analytics` `analytics` `dashboard` `ide` `remote`
 - **[Global Database](https://api.globaldatabase.com/docs/v2/#mcp-server)** `Official` `Other` — Hosted MCP server for company profiles, financials, ownership, officers, business contacts and KYB checks, with browser-based OAuth authentication.  

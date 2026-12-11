@@ -35222,5 +35222,32 @@
     "auth": [
       "api-key"
     ]
+  },
+  {
+    "name": "GaugeDB",
+    "url": "https://gaugedb.com/chatgpt",
+    "description": "Steam game data: live player counts, reviews, regional prices with historical lows, deals, top and upcoming games, and player and price history.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "GaugeDB",
+    "tags": [
+      "steam",
+      "games",
+      "prices",
+      "player-counts",
+      "remote"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://gaugedb.com/integrations/public-games/mcp"
+    },
+    "auth": [
+      "none"
+    ]
   }
 ]
