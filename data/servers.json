@@ -11704,6 +11704,35 @@
     ]
   },
   {
+    "name": "ClearProse",
+    "url": "https://clearprose.ai/developers",
+    "description": "Paragraph-level AI and synonym-spinner detector plus 5-pass fact-locked prose rewriter with zero-signup MCP onboarding.",
+    "category": "communication-and-productivity",
+    "language": "JavaScript",
+    "provider": "ClearProse",
+    "tags": [
+      "writing",
+      "ai-detector",
+      "prose",
+      "editing"
+    ],
+    "official": true,
+    "repository": "https://github.com/crazyleg/clearprose-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "auth": [
+      "none",
+      "api-key"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://clearprose.ai/mcp"
+    }
+  },
+  {
     "name": "MELRA",
     "url": "https://github.com/XAGI-Lab/melra",
     "description": "Local MCP runtime for agent tool calls that rechecks policy and scoped approvals, verifies declared outcomes, records redacted receipts, and parks interrupted writes for reconciliation.",
