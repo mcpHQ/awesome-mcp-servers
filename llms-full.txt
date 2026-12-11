@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1367 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1368 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -13912,6 +13912,22 @@ Submits URLs for analysis in isolated environments and searches the public scan 
 - Transport: streamable-http
 - Auth: none
 - Streamable HTTP endpoint: https://mcp.scanmalware.com/mcp
+
+### secuveri
+
+Official hosted MCP server for secuveri identity and age verification: create verification links, read verification outcomes, build verification workflows, manage block and allow lists and run sanctions/PEP screenings.
+
+- URL: https://app.secuveri.com/docs/mcp
+- Language: Other
+- Provider: secuveri GmbH
+- Official: yes
+- Tags: identity-verification, kyc, age-verification, aml, remote
+- Category: Security and Identity
+- License: proprietary
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://mcp.secuveri.com/mcp
 
 ### Snyk MCP Server
 
