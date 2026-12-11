@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1477 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1478 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -6421,6 +6421,22 @@ Job search workspace exposing 93 tools for job search, ATS resume and cover lett
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://mcp.careerboom.ai
+
+### Chime Scheduler
+
+Hosted MCP server that schedules and publishes social posts to 15 networks, including LinkedIn, X, YouTube, Pinterest and Bluesky. Free with no channel limit, except X at 5 cents a post (75 cents with a link).
+
+- URL: https://schedule.getchime.co/?utm_source=github_mcpHQ&utm_medium=directory&utm_campaign=scheduler_listings
+- Language: Other
+- Provider: Wednesday Solutions
+- Official: yes
+- Tags: social-media, scheduling, linkedin, remote, oauth
+- Category: Communication and Productivity
+- License: proprietary
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://schedule.getchime.co/mcp
 
 ### CiteWing
 
