@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1261 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1263 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -9842,6 +9842,22 @@ Remote MCP server for US healthcare jobs: search 170,000+ open jobs read daily f
 - Auth: none
 - Streamable HTTP endpoint: https://carejobs.now/api/mcp
 
+### Casa x Truth
+
+Official data for any address in Spain: flood zones, radon, seismic acceleration, noise, sun and cadastre, each with its source. Remote, read-only, no key.
+
+- URL: https://github.com/Kyryl-ph/casaxtruth-mcp
+- Language: Other
+- Provider: Casa x Truth
+- Official: yes
+- Tags: spain, real-estate, geospatial, open-data, remote
+- Category: Data, Analytics, and BI
+- License: MIT
+- Pricing: free
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://casaxtruth.eu/mcp
+
 ### Check Engine SEO
 
 Whole-site SEO audits from the Check Engine desktop app for Mac and Windows, 99 checks ranked into one fix plan, plus a hosted server with five read-only one-page checks.
@@ -13869,6 +13885,21 @@ Hosted product search and seller prices across online shops worldwide, plus extr
 - Transport: streamable-http
 - Auth: api-key, oauth
 - Streamable HTTP endpoint: https://mcp.datawebot.com/mcp
+
+### Deep Blue Alpha
+
+Read-only Ethereum whale-flow data from 20,000+ tracked whale wallets: per-token flows, recent large moves and a daily sentiment index, each move labelled as an exchange deposit, exchange withdrawal or DEX swap.
+
+- URL: https://deepbluealpha.io/mcp
+- Language: Python
+- Provider: Deep Blue Alpha
+- Official: yes
+- Tags: ethereum, on-chain, whale-tracking, crypto, remote
+- Category: Finance, Commerce, and Business Apps
+- Pricing: free
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://deepbluealpha.io/mcp
 
 ### DexPaprika
 
