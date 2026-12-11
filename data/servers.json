@@ -33374,5 +33374,38 @@
     "auth": [
       "none"
     ]
+  },
+  {
+    "name": "DiffCI",
+    "url": "https://diffci.com/mcp-server",
+    "description": "Verification for AI coding agents: works out which tests and checks a change affects, runs them before push, and falls back to the full suite when the evidence is incomplete.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "TypeScript",
+    "provider": "DiffCI",
+    "tags": [
+      "testing",
+      "ci",
+      "test-selection",
+      "coding-agents",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/DiffCI/core",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://diffci.com/mcp/v1"
+    },
+    "install": {
+      "command": "npx",
+      "package": "@diffci.com/diffci"
+    },
+    "auth": [
+      "none"
+    ]
   }
 ]
