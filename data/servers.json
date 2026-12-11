@@ -30442,5 +30442,31 @@
       "api-key"
     ],
     "verified": "2026-12-11"
+  },
+  {
+    "name": "Buhalteris.ai",
+    "url": "https://buhalteris.ai/mcp-serveris/",
+    "description": "Free read-only Lithuanian tax, company check, and compliance MCP server with 20 tools and 4 prompts covering 2026-2027 calculators, VMI/VIES VAT lookup, Bank of Lithuania FX rates, deadlines, and sourced guides.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "Buhalteris.ai",
+    "tags": [
+      "lithuania",
+      "tax",
+      "accounting",
+      "vat",
+      "remote"
+    ],
+    "official": true,
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://buhalteris.ai/mcp"
+    }
   }
 ]
