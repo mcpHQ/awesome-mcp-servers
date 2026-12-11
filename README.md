@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1295-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1296-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -47,7 +47,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (126)
 - [Filesystems and Documents](#filesystems-and-documents) (46)
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (48)
-- [Communication and Productivity](#communication-and-productivity) (171)
+- [Communication and Productivity](#communication-and-productivity) (172)
 - [AI, Agents, and Memory](#ai-agents-and-memory) (137)
 - [Data, Analytics, and BI](#data-analytics-and-bi) (164)
 - [Legal and Court Data](#legal-and-court-data) (14)
@@ -1212,6 +1212,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `connectors` `social-media` `marketing` `google` `ecommerce`
 - **[WriteStack MCP Server](https://www.writestack.io/mcp)** `Official` `TypeScript` — Official hosted server for drafting and scheduling Substack Notes, managing articles, and reading writing statistics in a WriteStack account.  
   `substack` `writing` `newsletter` `social-media` `remote`
+- **[Zebracat](https://www.zebracat.ai/mcp)** `Official` `Other` — Create, automate and publish AI videos: text, scripts, photos or blogs to finished videos with voiceover and captions. ([source](https://github.com/zebracatai/skills))  
+  `video` `video-generation` `social-media` `remote`
 - **[ZeroBounce MCP](https://github.com/zerobounce/zerobounce-mcp)** `Official` `TypeScript` — Official ZeroBounce server to validate, score and find email addresses, clean lists in bulk, and run inbox placement tests and email warmup.  
   `email` `email-validation` `deliverability` `marketing`
 - **[Zoom MCP Server](https://developers.zoom.us/docs/mcp/)** `Official` `Other` — Official hosted Zoom MCP servers for meetings, chat, docs, and whiteboards.  
