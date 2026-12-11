@@ -33239,5 +33239,59 @@
     "auth": [
       "none"
     ]
+  },
+  {
+    "name": "Shopify Store Intelligence Scraper",
+    "url": "https://little7-qaq.github.io/shopify-store-intelligence-scraper/",
+    "description": "Extract Shopify product catalogs, SKU pricing, compare-at discounts, 90-day new launches, installed marketing apps, and public contacts via Apify MCP.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "GeoFix Labs",
+    "tags": [
+      "shopify",
+      "ecommerce",
+      "competitor-analysis",
+      "pricing"
+    ],
+    "official": false,
+    "repository": "https://github.com/little7-qaq/shopify-store-intelligence-scraper",
+    "license": "MIT",
+    "pricing": "free"
+  },
+  {
+    "name": "Apple App Store Reviews Pain-Point Analyzer",
+    "url": "https://little7-qaq.github.io/app-store-reviews-pain-analyzer/",
+    "description": "Scrape iOS App Store reviews across 150+ storefronts with deterministic 7-bucket pain-point tagging and per-version regression detection via Apify MCP.",
+    "category": "data-analytics-and-bi",
+    "language": "JavaScript",
+    "provider": "GeoFix Labs",
+    "tags": [
+      "app-store",
+      "ios",
+      "reviews",
+      "product-analytics"
+    ],
+    "official": false,
+    "repository": "https://github.com/little7-qaq/app-store-reviews-pain-analyzer",
+    "license": "MIT",
+    "pricing": "free"
+  },
+  {
+    "name": "GeoFix E-Commerce GEO & EU EAA Auto-Fix",
+    "url": "https://little7-qaq.github.io/geofix-llmstxt-toolkit/",
+    "description": "Audit AI search crawlers, validate /llms.txt and Schema.org citability, and generate EU EAA accessibility patches for storefronts via Apify MCP.",
+    "category": "browsers-search-and-web-automation",
+    "language": "JavaScript",
+    "provider": "GeoFix Labs",
+    "tags": [
+      "geo",
+      "llms-txt",
+      "seo",
+      "accessibility"
+    ],
+    "official": false,
+    "repository": "https://github.com/little7-qaq/geofix-llmstxt-toolkit",
+    "license": "MIT",
+    "pricing": "free"
   }
 ]
