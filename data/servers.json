@@ -15220,6 +15220,30 @@
     "repository": "https://github.com/Orkas-AI/Orkas-VideoStudio"
   },
   {
+    "name": "AutoCat Scan",
+    "url": "https://autocatsol.com/mcp",
+    "description": "Read-only Solana token risk checks over stdio: mint and freeze authority, holder concentration, liquidity and the RugCheck score, with no API key or wallet connection.",
+    "category": "security-and-identity",
+    "language": "JavaScript",
+    "provider": "Community",
+    "tags": [
+      "solana",
+      "security",
+      "token-risk",
+      "read-only"
+    ],
+    "official": false,
+    "repository": "https://github.com/ij8055563-wq/Autocat-mec",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "AssetFeed",
     "url": "https://assetfeed.com/mcp",
     "repository": "https://github.com/assetfeed/assetfeed-mcp",
