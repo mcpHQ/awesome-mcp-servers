@@ -16796,6 +16796,25 @@
     "repository": "https://github.com/morluto/rea"
   },
   {
+    "name": "Antigravity Codex Monitor",
+    "url": "https://github.com/Lyl101010/antigravity-codex-monitor",
+    "description": "Dispatch and steer local Codex CLI and DeepSeek Harness tasks from the Antigravity side panel, with live progress.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Python",
+    "provider": "Community",
+    "tags": [
+      "antigravity",
+      "codex",
+      "mcp-app"
+    ],
+    "official": false,
+    "repository": "https://github.com/Lyl101010/antigravity-codex-monitor",
+    "license": "MIT",
+    "transport": [
+      "stdio"
+    ]
+  },
+  {
     "name": "rea-captcha",
     "url": "https://github.com/masakaai/rea-captcha",
     "description": "MCP server that completes authorized test or owned verification flows in an agent's existing Playwright or CDP session, then resumes after fresh server validation.",
