@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1362 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1363 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -9391,6 +9391,22 @@ Find open-weight AI models that fit your hardware, with weight file sizes, memor
 - Transport: streamable-http
 - Auth: none
 - Streamable HTTP endpoint: https://localaipicks.com/mcp
+
+### Lyravox
+
+Hosted text-to-speech server that turns a script into an MP3 voiceover with 120+ voices in 23 languages and inline emotion and pause tags.
+
+- URL: https://lyravox.app/developers#mcp
+- Language: TypeScript
+- Provider: Lyravox
+- Official: yes
+- Tags: text-to-speech, voiceover, audio, remote, oauth
+- Category: AI, Agents, and Memory
+- License: proprietary
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://lyravox.app/api/mcp
 
 ### Magic Hour MCP Server
 

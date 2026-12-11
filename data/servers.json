@@ -32492,5 +32492,33 @@
     "auth": [
       "oauth"
     ]
+  },
+  {
+    "name": "Lyravox",
+    "url": "https://lyravox.app/developers#mcp",
+    "description": "Hosted text-to-speech server that turns a script into an MP3 voiceover with 120+ voices in 23 languages and inline emotion and pause tags.",
+    "category": "ai-agents-and-memory",
+    "language": "TypeScript",
+    "provider": "Lyravox",
+    "tags": [
+      "text-to-speech",
+      "voiceover",
+      "audio",
+      "remote",
+      "oauth"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://lyravox.app/api/mcp"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
   }
 ]
