@@ -31169,5 +31169,38 @@
       "oauth",
       "api-key"
     ]
+  },
+  {
+    "name": "SafeToCall",
+    "url": "https://safetocall.xyz",
+    "description": "Token and contract risk check for AI agents before a swap, approval or deposit: honeypot and rug-pull signals (simulated buy/sell, taxes, owner powers), recent proxy upgrades, queued timelock changes. Read-only. Not an audit.",
+    "category": "security-and-identity",
+    "language": "Python",
+    "provider": "SafeToCall",
+    "tags": [
+      "crypto",
+      "security",
+      "honeypot",
+      "rug-pull",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/AvrahamAdvisory/safetocall-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": {
+      "command": "uvx",
+      "package": "safetocall-mcp"
+    },
+    "endpoints": {
+      "streamableHttp": "https://safetocall.xyz/mcp"
+    },
+    "auth": [
+      "none"
+    ]
   }
 ]
