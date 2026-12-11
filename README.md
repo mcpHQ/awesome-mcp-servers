@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1343-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1344-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -47,7 +47,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (130)
 - [Filesystems and Documents](#filesystems-and-documents) (46)
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (51)
-- [Communication and Productivity](#communication-and-productivity) (180)
+- [Communication and Productivity](#communication-and-productivity) (181)
 - [AI, Agents, and Memory](#ai-agents-and-memory) (141)
 - [Data, Analytics, and BI](#data-analytics-and-bi) (169)
 - [Legal and Court Data](#legal-and-court-data) (15)
@@ -1124,6 +1124,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `vocabulary` `language-learning` `flashcards` `spaced-repetition` `remote`
 - **[Postbag MCP Server](https://github.com/faahim/postbag)** `TypeScript` — Open-source agent-native form backend that receives contact-form POSTs, stores submissions with status, and delivers to email, Telegram, or webhooks.  
   `forms` `email` `webhooks` `self-hosted`
+- **[Postemi: AI Social Media Scheduler](https://postemi.com/docs/mcp)** `Official` `TypeScript` — Hosted MCP server to plan, write and schedule posts to Facebook, Instagram, TikTok, LinkedIn, YouTube, X, Threads, Pinterest and 28 more platforms from one calendar, with previews, rescheduling, retries and analytics. ([source](https://github.com/norbertlevente/postemi-agent))  
+  `social-media` `scheduling` `publishing` `content-calendar` `remote`
 - **[Postgale](https://github.com/postgale/postgale-mcp)** `Official` `Other` — Hosted MCP server and REST API for AI agents to publish and schedule posts to Instagram, Facebook Pages, Threads, TikTok, LinkedIn, Bluesky, Mastodon, Telegram, Discord and WhatsApp Business, with optional human approval.  
   `social-media` `publishing` `scheduling` `human-approval` `remote`
 - **[Postmately](https://postmately.com/en/mcp-social-media/)** `Official` `TypeScript` — Make carousels and short videos, schedule and publish social posts to TikTok, YouTube, Instagram, Telegram, VK and other networks, and read post metrics. ([source](https://github.com/YakovlevCoded/postmately-smm-autopilot))  
