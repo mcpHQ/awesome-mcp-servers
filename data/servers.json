@@ -35124,5 +35124,80 @@
       "oauth",
       "api-key"
     ]
+  },
+  {
+    "name": "Sheet Transfer Review",
+    "url": "https://apify.com/apifmcpfactory/sheet-transfer-review",
+    "description": "Previews a bounded Google Sheets transfer and verifies the values and types copied into a new tab.",
+    "category": "data-analytics-and-bi",
+    "language": "JavaScript",
+    "provider": "HTF Agentic",
+    "tags": [
+      "google-sheets",
+      "data-transfer",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/sheet-transfer-review"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
+    "name": "Google Sheets Keyed Reconciliation",
+    "url": "https://apify.com/apifmcpfactory/sheet-keyed-reconciliation",
+    "description": "Previews SKU-keyed changes to Google Sheets, checks approved writes against the destination, and exports the review.",
+    "category": "data-analytics-and-bi",
+    "language": "JavaScript",
+    "provider": "HTF Agentic",
+    "tags": [
+      "google-sheets",
+      "reconciliation",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/sheet-keyed-reconciliation"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
+    "name": "Google Trends History Review",
+    "url": "https://apify.com/apifmcpfactory/google-trends-history-review",
+    "description": "Compares supplied Google Trends CSVs or licensed archives for leading terms, missing periods, and source values.",
+    "category": "data-analytics-and-bi",
+    "language": "JavaScript",
+    "provider": "HTF Agentic",
+    "tags": [
+      "google-trends",
+      "analytics",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/google-trends-history-review"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
   }
 ]
