@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1361-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1362-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -49,7 +49,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (51)
 - [Communication and Productivity](#communication-and-productivity) (186)
 - [AI, Agents, and Memory](#ai-agents-and-memory) (141)
-- [Data, Analytics, and BI](#data-analytics-and-bi) (170)
+- [Data, Analytics, and BI](#data-analytics-and-bi) (171)
 - [Legal and Court Data](#legal-and-court-data) (15)
 - [Security and Identity](#security-and-identity) (62)
 - [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (299)
@@ -1902,6 +1902,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `ad-library` `meta-ads` `video-analysis` `remote`
 - **[Vaneform](https://github.com/vaneform/vaneform-mcp)** `Official` `TypeScript` — Hosted MCP for website traffic estimates, domain compare, registry facts and keyword briefs; API key required.  
   `traffic` `analytics` `seo` `remote` `api-key`
+- **[Variafy](https://www.variafy.com)** `Official` `TypeScript` — Hosted MCP server that lets AI assistants read Meta Ads, Google Ads, Amazon Ads and GA4 results, match CRM payments to ads, and make Meta ad changes only after a preview and confirmation. ([source](https://github.com/DenysVolynskyi/variafy-plugins))  
+  `meta-ads` `google-ads` `marketing` `crm` `remote`
 - **[Verand](https://verand.ai/mcp)** `Official` `TypeScript` — Your site's rankings, AI-answer visibility and compliance checks, plus drafts and fixes you approve, from any AI assistant. ([source](https://github.com/verand-ai/verand-mcp))  
   `seo` `marketing` `ai-visibility` `compliance` `remote`
 - **[Vergabeweiser](https://vergabeweiser.de/api#mcp)** `PHP` — Hosted read-only MCP server for German public tenders and contract awards, with buyers, winners and award sums from open procurement data.  
