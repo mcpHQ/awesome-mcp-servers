@@ -35281,5 +35281,31 @@
     "auth": [
       "api-key"
     ]
+  },
+  {
+    "name": "ArtifactKit",
+    "url": "https://artifactkit.dev/docs/cloud/",
+    "description": "Publish, version, and share HTML artifacts across agents and teammates through a hosted OAuth endpoint or the self-hosted kit.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "Left Hook",
+    "tags": [
+      "artifacts",
+      "publishing",
+      "collaboration",
+      "oauth"
+    ],
+    "official": true,
+    "repository": "https://github.com/lefthookhq/artifactkit",
+    "license": "MIT",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.artifactkit.dev/mcp"
+    }
   }
 ]
