@@ -34124,5 +34124,505 @@
       "oauth",
       "api-key"
     ]
+  },
+  {
+    "name": "llms.txt Suite",
+    "url": "https://apify.com/apifmcpfactory/llms-txt-suite",
+    "description": "Generate, audit and monitor llms.txt, with an AI-readiness score and a publishable file.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "llms-txt",
+      "monitoring",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/llms-txt-suite"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
+    "name": "X Post Evidence Review",
+    "url": "https://apify.com/apifmcpfactory/x-post-evidence-review",
+    "description": "Find cited links to X posts and check whether selected posts are available as embeds.",
+    "category": "browsers-search-and-web-automation",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "social-media",
+      "source-evidence",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/x-post-evidence-review"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
+    "name": "Job Search and Eligibility Review",
+    "url": "https://apify.com/apifmcpfactory/job-search-eligibility-review",
+    "description": "Shortlist open USAJOBS and Jobicy postings with reported pay and eligibility details.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "job-search",
+      "eligibility",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/job-search-eligibility-review"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
+    "name": "Facebook Page Post Change Review",
+    "url": "https://apify.com/apifmcpfactory/facebook-post-change-review",
+    "description": "Review changes in reported likes, comments and shares across two Facebook Page samples.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "facebook",
+      "change-detection",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/facebook-post-change-review"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
+    "name": "Facebook Comment Thread Audit",
+    "url": "https://apify.com/apifmcpfactory/facebook-comment-thread-audit",
+    "description": "Audit saved Facebook comment threads and spot replies with missing parent records.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "facebook",
+      "comment-threads",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/facebook-comment-thread-audit"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
+    "name": "LinkedIn Post Topic Review",
+    "url": "https://apify.com/apifmcpfactory/linkedin-post-topic-review",
+    "description": "Review LinkedIn post leads with matching topics, original rank and direct source links.",
+    "category": "browsers-search-and-web-automation",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "linkedin",
+      "topic-research",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/linkedin-post-topic-review"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
+    "name": "Professional People Evidence Search",
+    "url": "https://apify.com/apifmcpfactory/professional-people-evidence-search",
+    "description": "Find a bounded list of people with public employer evidence and a source link for each match.",
+    "category": "browsers-search-and-web-automation",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "company-research",
+      "source-evidence",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/professional-people-evidence-search"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
+    "name": "TikTok Discovery Change Review",
+    "url": "https://apify.com/apifmcpfactory/tiktok-discovery-review",
+    "description": "Compare two dated TikTok samples, with engagement changes and original source links.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "tiktok",
+      "change-detection",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/tiktok-discovery-review"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
+    "name": "Facebook Page Identity Review",
+    "url": "https://apify.com/apifmcpfactory/facebook-page-identity-review",
+    "description": "Find source-backed Facebook Page links and compare dated Page records for identity changes.",
+    "category": "browsers-search-and-web-automation",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "facebook",
+      "source-evidence",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/facebook-page-identity-review"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
+    "name": "Reddit Thread Evidence Review",
+    "url": "https://apify.com/apifmcpfactory/reddit-thread-evidence-review",
+    "description": "Find Reddit threads cited by Wikipedia or compare metrics in authorised dated datasets.",
+    "category": "browsers-search-and-web-automation",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "reddit",
+      "source-evidence",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/reddit-thread-evidence-review"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
+    "name": "Jobs API - All Sources",
+    "url": "https://apify.com/apifmcpfactory/jobs-api-all-sources",
+    "description": "Collect roles from supported careers platforms, with a common schema, change detection and reports.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "job-search",
+      "change-detection",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/jobs-api-all-sources"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
+    "name": "Website Business Contact Review",
+    "url": "https://apify.com/apifmcpfactory/website-business-contact-review",
+    "description": "Find published organisation inboxes, telephone links and contact forms with their source pages.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "business-contacts",
+      "source-evidence",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/website-business-contact-review"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
+    "name": "LinkedIn Profile Post Timeline Review",
+    "url": "https://apify.com/apifmcpfactory/linkedin-post-timeline-review",
+    "description": "Compare authorised LinkedIn post snapshots for new posts, text changes and available counts.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "linkedin",
+      "change-detection",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/linkedin-post-timeline-review"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
+    "name": "Career Site Posting Index",
+    "url": "https://apify.com/apifmcpfactory/career-site-posting-index",
+    "description": "Find source-linked postings by employer domain and check whether saved jobs were removed.",
+    "category": "browsers-search-and-web-automation",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "job-search",
+      "career-sites",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/career-site-posting-index"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
+    "name": "TikTok Comment Question Review",
+    "url": "https://apify.com/apifmcpfactory/tiktok-comment-question-review",
+    "description": "Rank questions found in permitted saved TikTok comments for content planning.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "tiktok",
+      "content-planning",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/tiktok-comment-question-review"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
+    "name": "Website Technology Detector",
+    "url": "https://apify.com/apifmcpfactory/tech-stack-detector",
+    "description": "Identify website technologies for lead qualification and competitor research.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "technology-detection",
+      "web-research",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/tech-stack-detector"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
+    "name": "LinkedIn Profile Evidence Review",
+    "url": "https://apify.com/apifmcpfactory/linkedin-profile-evidence-review",
+    "description": "Review supplied professional records with source references, dates and date warnings.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "linkedin",
+      "source-evidence",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/linkedin-profile-evidence-review"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
+    "name": "Instagram Content Test Planner",
+    "url": "https://apify.com/apifmcpfactory/htf-instagram-discovery",
+    "description": "Compare two public Instagram feeds, plan format tests and review three post pairs after publishing.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "instagram",
+      "content-testing",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/htf-instagram-discovery"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
+    "name": "Employer Job Search and Pay Review",
+    "url": "https://apify.com/apifmcpfactory/employer-job-search-pay-review",
+    "description": "Search employer boards from Ashby, Greenhouse and Lever and compare published pay bands.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "job-search",
+      "compensation",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/employer-job-search-pay-review"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
+    "name": "Trending Now Region Review",
+    "url": "https://apify.com/apifmcpfactory/trending-now-region-review",
+    "description": "Review current Google Trends topics by country and compare matching titles across regions.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "google-trends",
+      "regional-analysis",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/trending-now-region-review"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
   }
 ]

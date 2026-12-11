@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1424 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1444 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -1482,6 +1482,21 @@ Checks a list of web links and reports each status code, final URL and redirect 
 - Auth: none
 - Install: uvx link-check-lite
 
+### llms.txt Suite
+
+Generate, audit and monitor llms.txt, with an AI-readiness score and a publishable file.
+
+- URL: https://apify.com/apifmcpfactory/llms-txt-suite
+- Language: Other
+- Provider: HTF Agentic
+- Official: no
+- Tags: llms-txt, monitoring, remote
+- Category: Developer Tools and Code Intelligence
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://mcp.apify.com?tools=apifmcpfactory/llms-txt-suite
+
 ### LogBrew
 
 Read LogBrew error tracking and application monitoring data in your coding agent, including issues, logs, traces, metrics, and releases, and with the write scope resolve, assign, and prioritize issues. Hosted remote server with OAuth.
@@ -2415,6 +2430,21 @@ Scan web app routes and forms, run Playwright browser checks, and produce HTML Q
 - Tags: testing, browser, playwright, qa, mcp
 - Category: Developer Tools and Code Intelligence
 
+### Website Technology Detector
+
+Identify website technologies for lead qualification and competitor research.
+
+- URL: https://apify.com/apifmcpfactory/tech-stack-detector
+- Language: Other
+- Provider: HTF Agentic
+- Official: no
+- Tags: technology-detection, web-research, remote
+- Category: Developer Tools and Code Intelligence
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://mcp.apify.com?tools=apifmcpfactory/tech-stack-detector
+
 ### WhatsDownNow
 
 Live outage status, incident history, AI API fallback suggestions, and free alert stacks for 250 services.
@@ -2972,6 +3002,21 @@ Capture screenshots of many web pages, schedule repeats and keep 12 months of da
 - Auth: oauth
 - Streamable HTTP endpoint: https://mcp.capturebatch.com/mcp
 
+### Career Site Posting Index
+
+Find source-linked postings by employer domain and check whether saved jobs were removed.
+
+- URL: https://apify.com/apifmcpfactory/career-site-posting-index
+- Language: Other
+- Provider: HTF Agentic
+- Official: no
+- Tags: job-search, career-sites, remote
+- Category: Browsers, Search, and Web Automation
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://mcp.apify.com?tools=apifmcpfactory/career-site-posting-index
+
 ### Cassette Game Finder
 
 Search browser games, read game details, find similar games and list genres on Cassette; read-only, no sign-in.
@@ -3270,6 +3315,21 @@ Neural and keyword web search optimized for AI research workflows.
 - Official: yes
 - Tags: search, research, web
 - Category: Browsers, Search, and Web Automation
+
+### Facebook Page Identity Review
+
+Find source-backed Facebook Page links and compare dated Page records for identity changes.
+
+- URL: https://apify.com/apifmcpfactory/facebook-page-identity-review
+- Language: Other
+- Provider: HTF Agentic
+- Official: no
+- Tags: facebook, source-evidence, remote
+- Category: Browsers, Search, and Web Automation
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://mcp.apify.com?tools=apifmcpfactory/facebook-page-identity-review
 
 ### Fairquery Website Tech, SEO & AI-Readiness
 
@@ -3596,6 +3656,21 @@ Free hosted MCP that fetches one public page and checks it for one expected back
 - Auth: none
 - Streamable HTTP endpoint: https://mcp.getlinkbunny.com/mcp
 
+### LinkedIn Post Topic Review
+
+Review LinkedIn post leads with matching topics, original rank and direct source links.
+
+- URL: https://apify.com/apifmcpfactory/linkedin-post-topic-review
+- Language: Other
+- Provider: HTF Agentic
+- Official: no
+- Tags: linkedin, topic-research, remote
+- Category: Browsers, Search, and Web Automation
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://mcp.apify.com?tools=apifmcpfactory/linkedin-post-topic-review
+
 ### looot
 
 Hosted remote MCP server to search, price and run 2,500+ data API endpoints from 90+ providers with one key and a prepaid balance.
@@ -3829,6 +3904,21 @@ Official Microsoft Playwright server for browser automation via accessibility sn
 - Tags: browser, playwright, automation
 - Category: Browsers, Search, and Web Automation
 
+### Professional People Evidence Search
+
+Find a bounded list of people with public employer evidence and a source link for each match.
+
+- URL: https://apify.com/apifmcpfactory/professional-people-evidence-search
+- Language: Other
+- Provider: HTF Agentic
+- Official: no
+- Tags: company-research, source-evidence, remote
+- Category: Browsers, Search, and Web Automation
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://mcp.apify.com?tools=apifmcpfactory/professional-people-evidence-search
+
 ### Proxies.sx
 
 Mobile and residential proxies for agents, metered per GB: check live stock by country, build rotating or sticky HTTP and SOCKS5 proxy URLs, rotate IPs, read usage and gateway errors, and rent a dedicated 4G/5G modem by day, week or month.
@@ -3882,6 +3972,21 @@ Record public web pages or HTML5 creatives (banners, ads, animations) to MP4, We
 - Transport: streamable-http
 - Auth: api-key, oauth
 - Streamable HTTP endpoint: https://mcp.recordhtml.com
+
+### Reddit Thread Evidence Review
+
+Find Reddit threads cited by Wikipedia or compare metrics in authorised dated datasets.
+
+- URL: https://apify.com/apifmcpfactory/reddit-thread-evidence-review
+- Language: Other
+- Provider: HTF Agentic
+- Official: no
+- Tags: reddit, source-evidence, remote
+- Category: Browsers, Search, and Web Automation
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://mcp.apify.com?tools=apifmcpfactory/reddit-thread-evidence-review
 
 ### Rolês em SP
 
@@ -4425,6 +4530,21 @@ Search and read public X (Twitter) and Reddit data: posts, replies, threads, pro
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://api.weirapp.io/mcp
+
+### X Post Evidence Review
+
+Find cited links to X posts and check whether selected posts are available as embeds.
+
+- URL: https://apify.com/apifmcpfactory/x-post-evidence-review
+- Language: Other
+- Provider: HTF Agentic
+- Official: no
+- Tags: social-media, source-evidence, remote
+- Category: Browsers, Search, and Web Automation
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://mcp.apify.com?tools=apifmcpfactory/x-post-evidence-review
 
 ### XActions
 
@@ -11536,6 +11656,21 @@ Hosted, no-key, read-only MCP for Berlin real estate data: prices per m², renta
 - Tags: real-estate, berlin, market-data, remote
 - Category: Data, Analytics, and BI
 
+### Employer Job Search and Pay Review
+
+Search employer boards from Ashby, Greenhouse and Lever and compare published pay bands.
+
+- URL: https://apify.com/apifmcpfactory/employer-job-search-pay-review
+- Language: Other
+- Provider: HTF Agentic
+- Official: no
+- Tags: job-search, compensation, remote
+- Category: Data, Analytics, and BI
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://mcp.apify.com?tools=apifmcpfactory/employer-job-search-pay-review
+
 ### EndzoneAPI
 
 NFL and college football since 1999: play-by-play with EPA, stats, injuries, depth charts, snap counts and sportsbook odds history.
@@ -11647,6 +11782,36 @@ Record counters and values, read stats and series, ask plain-English questions a
 - Transport: stdio, streamable-http
 - Auth: api-key
 - Install: npx ezstat-mcp-server
+
+### Facebook Comment Thread Audit
+
+Audit saved Facebook comment threads and spot replies with missing parent records.
+
+- URL: https://apify.com/apifmcpfactory/facebook-comment-thread-audit
+- Language: Other
+- Provider: HTF Agentic
+- Official: no
+- Tags: facebook, comment-threads, remote
+- Category: Data, Analytics, and BI
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://mcp.apify.com?tools=apifmcpfactory/facebook-comment-thread-audit
+
+### Facebook Page Post Change Review
+
+Review changes in reported likes, comments and shares across two Facebook Page samples.
+
+- URL: https://apify.com/apifmcpfactory/facebook-post-change-review
+- Language: Other
+- Provider: HTF Agentic
+- Official: no
+- Tags: facebook, change-detection, remote
+- Category: Data, Analytics, and BI
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://mcp.apify.com?tools=apifmcpfactory/facebook-post-change-review
 
 ### FastballAPI
 
@@ -12081,6 +12246,21 @@ Free, read-only lookup of US hospital charity care policies and health center sl
 - Auth: none
 - Streamable HTTP endpoint: https://hospitalaid.org/mcp
 
+### Instagram Content Test Planner
+
+Compare two public Instagram feeds, plan format tests and review three post pairs after publishing.
+
+- URL: https://apify.com/apifmcpfactory/htf-instagram-discovery
+- Language: Other
+- Provider: HTF Agentic
+- Official: no
+- Tags: instagram, content-testing, remote
+- Category: Data, Analytics, and BI
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://mcp.apify.com?tools=apifmcpfactory/htf-instagram-discovery
+
 ### Invokely
 
 Query source-cited official statistics by indicator, place and period; retrieve values and time series, compare places, and rank regions. No-account MCP trial allows 25 calls per IP per day.
@@ -12109,6 +12289,36 @@ Hosted MCP server for influencer analytics: search 455M+ Instagram, TikTok and Y
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://mcp.iqfluence.io/mcp
+
+### Job Search and Eligibility Review
+
+Shortlist open USAJOBS and Jobicy postings with reported pay and eligibility details.
+
+- URL: https://apify.com/apifmcpfactory/job-search-eligibility-review
+- Language: Other
+- Provider: HTF Agentic
+- Official: no
+- Tags: job-search, eligibility, remote
+- Category: Data, Analytics, and BI
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://mcp.apify.com?tools=apifmcpfactory/job-search-eligibility-review
+
+### Jobs API - All Sources
+
+Collect roles from supported careers platforms, with a common schema, change detection and reports.
+
+- URL: https://apify.com/apifmcpfactory/jobs-api-all-sources
+- Language: Other
+- Provider: HTF Agentic
+- Official: no
+- Tags: job-search, change-detection, remote
+- Category: Data, Analytics, and BI
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://mcp.apify.com?tools=apifmcpfactory/jobs-api-all-sources
 
 ### Kineticist
 
@@ -12202,6 +12412,36 @@ Domain rating and backlink research, SERP and keyword analysis, AI search visibi
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://linkdr.com/mcp
+
+### LinkedIn Profile Evidence Review
+
+Review supplied professional records with source references, dates and date warnings.
+
+- URL: https://apify.com/apifmcpfactory/linkedin-profile-evidence-review
+- Language: Other
+- Provider: HTF Agentic
+- Official: no
+- Tags: linkedin, source-evidence, remote
+- Category: Data, Analytics, and BI
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://mcp.apify.com?tools=apifmcpfactory/linkedin-profile-evidence-review
+
+### LinkedIn Profile Post Timeline Review
+
+Compare authorised LinkedIn post snapshots for new posts, text changes and available counts.
+
+- URL: https://apify.com/apifmcpfactory/linkedin-post-timeline-review
+- Language: Other
+- Provider: HTF Agentic
+- Official: no
+- Tags: linkedin, change-detection, remote
+- Category: Data, Analytics, and BI
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://mcp.apify.com?tools=apifmcpfactory/linkedin-post-timeline-review
 
 ### LLM Pulse MCP Server
 
@@ -13244,6 +13484,51 @@ Collect Teleperformance roles across Benelux and Suriname, with change detection
 - Transport: streamable-http
 - Auth: oauth, api-key
 - Streamable HTTP endpoint: https://mcp.apify.com?tools=apifmcpfactory/teleperformancebenelux-jobs-api
+
+### TikTok Comment Question Review
+
+Rank questions found in permitted saved TikTok comments for content planning.
+
+- URL: https://apify.com/apifmcpfactory/tiktok-comment-question-review
+- Language: Other
+- Provider: HTF Agentic
+- Official: no
+- Tags: tiktok, content-planning, remote
+- Category: Data, Analytics, and BI
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://mcp.apify.com?tools=apifmcpfactory/tiktok-comment-question-review
+
+### TikTok Discovery Change Review
+
+Compare two dated TikTok samples, with engagement changes and original source links.
+
+- URL: https://apify.com/apifmcpfactory/tiktok-discovery-review
+- Language: Other
+- Provider: HTF Agentic
+- Official: no
+- Tags: tiktok, change-detection, remote
+- Category: Data, Analytics, and BI
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://mcp.apify.com?tools=apifmcpfactory/tiktok-discovery-review
+
+### Trending Now Region Review
+
+Review current Google Trends topics by country and compare matching titles across regions.
+
+- URL: https://apify.com/apifmcpfactory/trending-now-region-review
+- Language: Other
+- Provider: HTF Agentic
+- Official: no
+- Tags: google-trends, regional-analysis, remote
+- Category: Data, Analytics, and BI
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://mcp.apify.com?tools=apifmcpfactory/trending-now-region-review
 
 ### Trends MCP
 
@@ -19154,6 +19439,21 @@ Compare Dutch household energy contracts, calculate all-in costs, and retrieve p
 - Transport: streamable-http
 - Auth: none
 - Streamable HTTP endpoint: https://www.wattyenergie.nl/mcp
+
+### Website Business Contact Review
+
+Find published organisation inboxes, telephone links and contact forms with their source pages.
+
+- URL: https://apify.com/apifmcpfactory/website-business-contact-review
+- Language: Other
+- Provider: HTF Agentic
+- Official: no
+- Tags: business-contacts, source-evidence, remote
+- Category: Finance, Commerce, and Business Apps
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://mcp.apify.com?tools=apifmcpfactory/website-business-contact-review
 
 ### Whimbrel: Medtech Research
 
