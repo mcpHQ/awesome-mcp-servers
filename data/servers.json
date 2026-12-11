@@ -32380,5 +32380,34 @@
     "auth": [
       "oauth"
     ]
+  },
+  {
+    "name": "SensAI GSC",
+    "url": "https://sensai.io/gsc/",
+    "description": "Free MCP server and CLI for read-only access to Google Search Console: list properties, query search performance, export CSV, check sitemaps and inspect indexed URLs.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "SensAI",
+    "tags": [
+      "google-search-console",
+      "seo",
+      "search-analytics",
+      "stdio"
+    ],
+    "official": true,
+    "repository": "https://github.com/sensai-academy/sensai-gsc",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@sensaiio/gsc"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "verified": "2026-12-08"
   }
 ]

@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1358-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1359-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -49,7 +49,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (51)
 - [Communication and Productivity](#communication-and-productivity) (185)
 - [AI, Agents, and Memory](#ai-agents-and-memory) (141)
-- [Data, Analytics, and BI](#data-analytics-and-bi) (169)
+- [Data, Analytics, and BI](#data-analytics-and-bi) (170)
 - [Legal and Court Data](#legal-and-court-data) (15)
 - [Security and Identity](#security-and-identity) (62)
 - [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (298)
@@ -1858,6 +1858,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `social-media` `scraping` `transcripts` `remote` `oauth`
 - **[Screpy SEO MCP](https://screpy.com/feature/seo-mcp/)** `Official` `Other` — Hosted SEO MCP for project-scoped crawl, rank tracking, stored AI visibility, Core Web Vitals, and uptime data via OAuth.  
   `seo` `analytics` `ai-visibility` `remote` `oauth`
+- **[SensAI GSC](https://sensai.io/gsc/)** `Official` `TypeScript` — Free MCP server and CLI for read-only access to Google Search Console: list properties, query search performance, export CSV, check sitemaps and inspect indexed URLs. ([source](https://github.com/sensai-academy/sensai-gsc))  
+  `google-search-console` `seo` `search-analytics` `stdio`
 - **[SEOclar](https://seoclar.com/mcp-tools)** `Official` `TypeScript` — Provides keyword research, live SERPs, backlink analysis, site audits, and AI visibility data through a remote MCP server.  
   `seo` `keyword-research` `serp` `backlinks` `site-audit`
 - **[SEOcrawl AI](https://seocrawl.ai/mcp)** `Official` `JavaScript` — Hosted MCP server for Google Search Console, GA4, site audits, keyword and page analysis, SEO tasks and AI visibility tracking across AI search engines. ([source](https://github.com/SEOcrawl/seocrawl-mcp))  
