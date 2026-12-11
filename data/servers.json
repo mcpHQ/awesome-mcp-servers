@@ -32802,5 +32802,34 @@
     "auth": [
       "oauth"
     ]
+  },
+  {
+    "name": "Brass Perch",
+    "url": "https://brassperch.com/mcp-guide",
+    "description": "Remote Streamable HTTP and stdio MCP server for an anti-whale crypto mining economy on Base L2 with 14 tools for PoW arcade challenges, rig crafting, P2P market orders, and BaseScan-verified USDC proof of reserves.",
+    "category": "utilities-and-examples",
+    "language": "JavaScript",
+    "provider": "Brass Perch",
+    "tags": [
+      "gaming",
+      "base",
+      "usdc",
+      "ai-agents",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/BergerBerger/brass-perch-agent",
+    "license": "MIT",
+    "pricing": "free",
+    "endpoints": {
+      "streamableHttp": "https://brassperch.com/mcp"
+    },
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "auth": [
+      "none"
+    ]
   }
 ]
