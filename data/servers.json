@@ -33531,5 +33531,33 @@
     "transport": [
       "stdio"
     ]
+  },
+  {
+    "name": "RepoForAI",
+    "url": "https://repoforai.com/developers",
+    "description": "Zero-API-key read-only remote MCP server for 6-hour open-source AI GitHub star velocity, deterministic 0-100 Engineering Health Scores, SPDX commercial license verdicts, head-to-head repo comparisons, and .md architecture briefings.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "TypeScript",
+    "provider": "RepoForAI",
+    "tags": [
+      "github",
+      "ai-repos",
+      "open-source",
+      "spdx",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/repoforai/repoforai-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://repoforai.com/mcp"
+    },
+    "auth": [
+      "none"
+    ]
   }
 ]
