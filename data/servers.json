@@ -31744,5 +31744,30 @@
       "none",
       "api-key"
     ]
+  },
+  {
+    "name": "Company Signals MCP",
+    "url": "https://apify.com/redfoxscout/company-signals-mcp",
+    "description": "Search 240,000+ open jobs at 7,500+ startups, list one company's live jobs from its own career board, and detect which applicant tracking system it uses. Pay per call on Apify.",
+    "category": "data-analytics-and-bi",
+    "language": "JavaScript",
+    "provider": "Red Fox Scout",
+    "tags": [
+      "jobs",
+      "hiring",
+      "recruiting",
+      "remote"
+    ],
+    "official": true,
+    "endpoints": {
+      "streamableHttp": "https://redfoxscout--company-signals-mcp.apify.actor/mcp"
+    },
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "api-key"
+    ]
   }
 ]

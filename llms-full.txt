@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1335 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1336 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -10580,6 +10580,21 @@ Hosted MCP server for higher-ed institutional research teams to manage IR data r
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://mcp.clema.ai/mcp
+
+### Company Signals MCP
+
+Search 240,000+ open jobs at 7,500+ startups, list one company's live jobs from its own career board, and detect which applicant tracking system it uses. Pay per call on Apify.
+
+- URL: https://apify.com/redfoxscout/company-signals-mcp
+- Language: JavaScript
+- Provider: Red Fox Scout
+- Official: yes
+- Tags: jobs, hiring, recruiting, remote
+- Category: Data, Analytics, and BI
+- Pricing: paid
+- Transport: streamable-http
+- Auth: api-key
+- Streamable HTTP endpoint: https://redfoxscout--company-signals-mcp.apify.actor/mcp
 
 ### CompanyProof
 
