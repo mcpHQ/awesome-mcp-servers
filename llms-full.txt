@@ -881,7 +881,6 @@ Desktop mascot engine in Rust with a built-in stdio MCP server for agent-driven 
 - Pricing: free
 - Transport: stdio
 - Auth: none
-- Install: cargo diypets
 
 ### DNS Lookup MCP
 
