@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1271-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1272-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -43,7 +43,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 
 - [Official and Reference Servers](#official-and-reference) (11)
 - [Databases and Storage](#databases-and-storage) (19)
-- [Developer Tools and Code Intelligence](#developer-tools-and-code-intelligence) (134)
+- [Developer Tools and Code Intelligence](#developer-tools-and-code-intelligence) (135)
 - [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (123)
 - [Filesystems and Documents](#filesystems-and-documents) (46)
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (48)
@@ -324,6 +324,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `api` `testing` `http`
 - **[PromptBill](https://github.com/danielneuron/promptbill)** `Official` `TypeScript` — Local-first AI coding cost attribution and client PDF/Xero/QuickBooks invoice generator for Claude Code, Codex CLI, Gemini CLI, Cline, and Roo Code logs.  
   `claude-code` `cost-tracking` `invoicing` `local-first` `pdf`
+- **[ProWebLook](https://proweblook.com/mcp)** `Official` `TypeScript` — Remote Streamable HTTP MCP server exposing 19 real-time tools for phone, WhatsApp, email, caller ID, sub-10ms edge IP geolocation, blacklist checks, social scraping, Google SERP, and AI visibility auditing.  
+  `verification` `whatsapp` `email` `geolocation` `remote`
 - **[REA](https://github.com/morluto/rea)** `TypeScript` — Local CLI and MCP server for agent-assisted reverse engineering of native binaries, JavaScript/Electron apps, and .NET assemblies.  
   `reverse-engineering` `binary-analysis` `devtools`
 - **[Reflex Computer Use](https://github.com/8itlab/reflex-computer-use)** `Python` — Control macOS and Windows desktops, including remote Windows over SSH, using accessibility trees and Jev for element selection and action verification.  
