@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1402-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1403-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -43,7 +43,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 
 - [Official and Reference Servers](#official-and-reference) (11)
 - [Databases and Storage](#databases-and-storage) (20)
-- [Developer Tools and Code Intelligence](#developer-tools-and-code-intelligence) (152)
+- [Developer Tools and Code Intelligence](#developer-tools-and-code-intelligence) (153)
 - [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (134)
 - [Filesystems and Documents](#filesystems-and-documents) (48)
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (51)
@@ -224,6 +224,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `csharp` `dotnet` `roslyn` `code-analysis`
 - **[DiffCI](https://diffci.com/mcp-server)** `Official` `TypeScript` — Verification for AI coding agents: works out which tests and checks a change affects, runs them before push, and falls back to the full suite when the evidence is incomplete. ([source](https://github.com/DiffCI/core))  
   `testing` `ci` `test-selection` `coding-agents` `remote`
+- **[DIYPets](https://github.com/smresponsibilities/diypets)** `Rust` — Desktop mascot engine in Rust with a built-in stdio MCP server for agent-driven pet reactions, speech bubbles, toys, SVG mascot creation, and herds of up to eight pets.  
+  `desktop-pets` `rust` `claude-code` `cursor` `codex`
 - **[DNS Lookup MCP](https://apify.com/publicrecords/dns-lookup)** `JavaScript` — Bulk DNS lookup for a list of domains: A, MX, NS, TXT, SPF, DMARC and email provider, one row per domain. ([source](https://github.com/GeminiGeorge22/publicrecords-mcp))  
   `dns` `mx` `spf` `dmarc` `remote`
 - **[Docker MCP Server](https://github.com/docker/mcp-gateway)** `Official` `Go` — Manage containers, images, and Docker environments through MCP.  

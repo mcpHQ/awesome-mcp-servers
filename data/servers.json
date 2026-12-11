@@ -33559,5 +33559,30 @@
     "auth": [
       "none"
     ]
+  },
+  {
+    "name": "DIYPets",
+    "url": "https://github.com/smresponsibilities/diypets",
+    "description": "Desktop mascot engine in Rust with a built-in stdio MCP server for agent-driven pet reactions, speech bubbles, toys, SVG mascot creation, and herds of up to eight pets.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Rust",
+    "provider": "Community",
+    "tags": [
+      "desktop-pets",
+      "rust",
+      "claude-code",
+      "cursor",
+      "codex"
+    ],
+    "official": false,
+    "repository": "https://github.com/smresponsibilities/diypets",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "none"
+    ]
   }
 ]
