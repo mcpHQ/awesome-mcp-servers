@@ -35560,5 +35560,158 @@
     ],
     "verified": "2026-12-03",
     "official": false
+  },
+  {
+    "name": "hookcut-mcp",
+    "url": "https://github.com/CancelYourSaas/hookcut-mcp",
+    "description": "Turn long videos (podcasts, interviews, talks, streams) into branded, captioned vertical shorts. The agent reads the word-timed transcript, picks and scores the moments, and the clips render on your own computer.",
+    "category": "communication-and-productivity",
+    "language": "Python",
+    "provider": "CancelYourSaas",
+    "tags": [
+      "video",
+      "shorts",
+      "captions",
+      "clipping"
+    ],
+    "official": false,
+    "repository": "https://github.com/CancelYourSaas/hookcut-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@cancelyoursaas/hookcut-mcp"
+    }
+  },
+  {
+    "name": "slidecut-mcp",
+    "url": "https://github.com/CancelYourSaas/slidecut-mcp",
+    "description": "Make TikTok and Instagram photo slideshows: the agent writes the slides, finds photos on Unsplash (free API key, optional), and slidecut renders one JPEG per slide (optionally an MP4).",
+    "category": "communication-and-productivity",
+    "language": "Python",
+    "provider": "CancelYourSaas",
+    "tags": [
+      "slideshow",
+      "tiktok",
+      "instagram",
+      "unsplash"
+    ],
+    "official": false,
+    "repository": "https://github.com/CancelYourSaas/slidecut-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@cancelyoursaas/slidecut-mcp"
+    }
+  },
+  {
+    "name": "publishr-mcp",
+    "url": "https://github.com/CancelYourSaas/publishr-mcp",
+    "description": "Write, score and publish SEO articles: on-page SEO scoring and an AI-copy check, then saves drafts to WordPress, Ghost, Notion, Shopify, HubSpot or a webhook. No LLM API key needed.",
+    "category": "communication-and-productivity",
+    "language": "Python",
+    "provider": "CancelYourSaas",
+    "tags": [
+      "seo",
+      "content",
+      "wordpress",
+      "ghost",
+      "cms"
+    ],
+    "official": false,
+    "repository": "https://github.com/CancelYourSaas/publishr-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@cancelyoursaas/publishr-mcp"
+    }
+  },
+  {
+    "name": "seo-mcp",
+    "url": "https://github.com/CancelYourSaas/seo-mcp",
+    "description": "SEO and AI-search ranking server: Google Search Console, GA4, Bing Webmaster and IndexNow, plus site crawling, page speed, and AI-visibility checks for ChatGPT, Claude and Perplexity.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "CancelYourSaas",
+    "tags": [
+      "seo",
+      "search-console",
+      "ga4",
+      "bing",
+      "indexnow"
+    ],
+    "official": false,
+    "repository": "https://github.com/CancelYourSaas/seo-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@cancelyoursaas/seo-mcp"
+    }
+  },
+  {
+    "name": "ai-detector",
+    "url": "https://github.com/CancelYourSaas/ai-detector",
+    "description": "Flag AI-sounding copy in drafts, repos and live sites with explainable tell rules plus a local open-weights classifier. Also ships as a CLI and a git-push gate.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "TypeScript",
+    "provider": "CancelYourSaas",
+    "tags": [
+      "ai-detection",
+      "writing",
+      "linting",
+      "cli"
+    ],
+    "official": false,
+    "repository": "https://github.com/CancelYourSaas/ai-detector",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@cancelyoursaas/ai-detector"
+    }
+  },
+  {
+    "name": "x-mcp",
+    "url": "https://github.com/CancelYourSaas/x-mcp",
+    "description": "Run your X (Twitter) account from your agent: find top posts and reply chances, draft, schedule and post, with your approval before anything goes out. Works through a small Chrome extension in your own logged-in browser, no paid X API.",
+    "category": "communication-and-productivity",
+    "language": "JavaScript",
+    "provider": "CancelYourSaas",
+    "tags": [
+      "x",
+      "twitter",
+      "social-media",
+      "scheduling",
+      "chrome-extension"
+    ],
+    "official": false,
+    "repository": "https://github.com/CancelYourSaas/x-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@cancelyoursaas/x-mcp"
+    }
   }
 ]
