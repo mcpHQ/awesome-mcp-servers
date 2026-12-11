@@ -30408,5 +30408,39 @@
     "auth": [
       "oauth"
     ]
+  },
+  {
+    "name": "Pinin",
+    "url": "https://github.com/Pinin-ai/pinin-mcp",
+    "description": "Restores damaged old photographs over MCP: repairs dust, scratches, tears and fading, colorizes black-and-white and sepia scans, and upscales or deblurs soft images, with eight tools covering jobs, downloads, account and modes.",
+    "category": "ai-agents-and-memory",
+    "language": "JavaScript",
+    "provider": "Pinin",
+    "tags": [
+      "photo-restoration",
+      "image-editing",
+      "colorization",
+      "upscaling",
+      "remote"
+    ],
+    "official": true,
+    "endpoints": {
+      "streamableHttp": "https://pinin.ai/api/mcp"
+    },
+    "repository": "https://github.com/Pinin-ai/pinin-mcp",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "pinin-mcp"
+    },
+    "auth": [
+      "api-key"
+    ],
+    "verified": "2026-12-11"
   }
 ]
