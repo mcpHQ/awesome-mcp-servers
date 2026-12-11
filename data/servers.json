@@ -29785,6 +29785,518 @@
     ]
   },
   {
+    "name": "MapExporter",
+    "url": "https://mapexporter.app/google-maps-scraper-mcp/",
+    "description": "Hosted remote MCP server for Google Maps data: search places, read reviews and list public photos as structured JSON.",
+    "category": "browsers-search-and-web-automation",
+    "language": "Other",
+    "provider": "MapExporter",
+    "tags": [
+      "google-maps",
+      "scraping",
+      "places",
+      "reviews",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/zbhydra/google-maps-scraper-examples",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
+    "name": "Solderwright",
+    "url": "https://solderwright.com/connect/",
+    "description": "Describe a circuit to your AI, then review, simulate and export KiCad and fab files. You remain responsible.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "TypeScript",
+    "provider": "Solderwright",
+    "tags": [
+      "pcb",
+      "kicad",
+      "electronics",
+      "simulation",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/solderwright/solderwright-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.solderwright.com/mcp"
+    }
+  },
+  {
+    "name": "PostSyncer",
+    "url": "https://postsyncer.com/mcp-social-media",
+    "repository": "https://github.com/PostSyncer/claude-plugin",
+    "description": "Official hosted server for social media scheduling: write, schedule and publish posts in your brand voice to 14 networks, answer comments and Google reviews, and read analytics.",
+    "category": "communication-and-productivity",
+    "language": "PHP",
+    "provider": "PostSyncer",
+    "tags": [
+      "social-media",
+      "scheduling",
+      "marketing",
+      "remote",
+      "oauth"
+    ],
+    "official": true,
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth",
+      "api-key"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://postsyncer.com/mcp"
+    }
+  },
+  {
+    "name": "Spatial Compiler",
+    "url": "https://appliedmanifold.com/docs/mcp/",
+    "description": "Hosted MCP server that compiles engine-ready 3D from a .spc.toml spec for Godot, three.js, Unity, and Unreal.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "TypeScript",
+    "provider": "Applied Manifold",
+    "tags": [
+      "3d",
+      "mcp",
+      "godot",
+      "unity",
+      "simulation"
+    ],
+    "official": true,
+    "repository": "https://github.com/applied-manifold/mcp-npm",
+    "license": "MIT",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://spatialcompiler.dev/mcp"
+    },
+    "install": {
+      "command": "npx",
+      "package": "@applied-manifold/spatial-compiler"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
+    "name": "Multi-ATS Career Jobs MCP",
+    "url": "https://apify.com/salmon_chaparral/ats-career-jobs-mcp",
+    "description": "Auto-detect ATS boards (Greenhouse, Lever, Ashby, Workable, SmartRecruiters) and extract live open jobs via Streamable HTTP MCP.",
+    "category": "browsers-search-and-web-automation",
+    "language": "TypeScript",
+    "provider": "CraftCamp1",
+    "tags": [
+      "jobs",
+      "ats",
+      "recruiting",
+      "remote",
+      "oauth"
+    ],
+    "official": true,
+    "repository": "https://github.com/CraftCamp1/apify-mcp-servers",
+    "pricing": "freemium",
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp"
+    },
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
+    "name": "Domain Contact & Tech Stack Enricher",
+    "url": "https://apify.com/salmon_chaparral/domain-contact-tech-enricher",
+    "description": "Extract emails, phones, social profiles, DNS MX/SPF/DMARC deliverability hygiene, and 70+ website tech-stack signatures via MCP.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "CraftCamp1",
+    "tags": [
+      "enrichment",
+      "dns",
+      "lead-generation",
+      "remote",
+      "oauth"
+    ],
+    "official": true,
+    "repository": "https://github.com/CraftCamp1/apify-mcp-servers",
+    "pricing": "freemium",
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com/?tools=salmon_chaparral/domain-contact-tech-enricher"
+    },
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
+    "name": "Shopify Store Intel",
+    "url": "https://apify.com/salmon_chaparral/shopify-store-intel",
+    "description": "Verify Shopify storefronts, detect 120+ installed apps and pixels, analyze catalog pricing and inventory, and export products via MCP.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "CraftCamp1",
+    "tags": [
+      "shopify",
+      "ecommerce",
+      "catalog",
+      "remote",
+      "oauth"
+    ],
+    "official": true,
+    "repository": "https://github.com/CraftCamp1/apify-mcp-servers",
+    "pricing": "freemium",
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com/?tools=salmon_chaparral/shopify-store-intel"
+    },
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
+    "name": "Technical SEO & llms.txt AI Auditor",
+    "url": "https://apify.com/salmon_chaparral/seo-llms-auditor",
+    "description": "Audit page technical SEO, XML/gzip sitemaps, robots.txt AI crawler rules, and llms.txt readiness via pure-HTTP MCP.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "CraftCamp1",
+    "tags": [
+      "seo",
+      "llms-txt",
+      "sitemaps",
+      "remote",
+      "oauth"
+    ],
+    "official": true,
+    "repository": "https://github.com/CraftCamp1/apify-mcp-servers",
+    "pricing": "freemium",
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com/?tools=salmon_chaparral/seo-llms-auditor"
+    },
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
+    "name": "Mobile App Store Intel",
+    "url": "https://apify.com/salmon_chaparral/mobile-app-store-intel",
+    "description": "Search Apple App Store and Google Play, fetch app profiles, extract filtered user reviews, and pull top country charts via MCP.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "CraftCamp1",
+    "tags": [
+      "app-store",
+      "google-play",
+      "aso",
+      "remote",
+      "oauth"
+    ],
+    "official": true,
+    "repository": "https://github.com/CraftCamp1/apify-mcp-servers",
+    "pricing": "freemium",
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com/?tools=salmon_chaparral/mobile-app-store-intel"
+    },
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
+    "name": "ProWebLook",
+    "url": "https://proweblook.com/mcp",
+    "description": "Remote Streamable HTTP MCP server exposing 19 real-time tools for phone, WhatsApp, email, caller ID, sub-10ms edge IP geolocation, blacklist checks, social scraping, Google SERP, and AI visibility auditing.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "TypeScript",
+    "provider": "ProWebLook",
+    "tags": [
+      "verification",
+      "whatsapp",
+      "email",
+      "geolocation",
+      "remote"
+    ],
+    "official": true,
+    "pricing": "freemium",
+    "endpoints": {
+      "streamableHttp": "https://mcp.proweblook.com/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
+    "name": "App Store Tools by Volution Technology",
+    "url": "https://volutiontechnology.com/apps/guides/app-store-mcp-in-claude-cursor-vs-code/",
+    "description": "Hosted MCP tools for App Store keyword ranks, review insights, top charts and competitor app changes, pay per result on Apify.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "Volution Technology",
+    "tags": [
+      "app-store",
+      "aso",
+      "reviews",
+      "keyword-rank"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com/?tools=volutiontech/app-store-keyword-rank-tracker,volutiontech/app-store-review-insights,volutiontech/app-store-top-charts-tracker,volutiontech/app-store-app-monitor"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
+    "name": "Wall MCP for Independent Products",
+    "url": "https://wall.sololemonx.com/en/mcp-guide",
+    "description": "Searches live independent projects by name, description, website, or category and returns their public links.",
+    "category": "browsers-search-and-web-automation",
+    "language": "TypeScript",
+    "provider": "solo lemon.",
+    "tags": [
+      "product-discovery",
+      "micro-saas",
+      "directory"
+    ],
+    "official": true,
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://wall.sololemonx.com/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
+    "name": "Solo Lemon MCP for Ukrainian Founder News",
+    "url": "https://sololemonx.com/en/mcp-guide",
+    "description": "Searches Ukrainian solo-founder news, guides, and archived Telegram posts and returns published Markdown with source links.",
+    "category": "browsers-search-and-web-automation",
+    "language": "TypeScript",
+    "provider": "solo lemon.",
+    "tags": [
+      "founder-news",
+      "telegram",
+      "ukrainian"
+    ],
+    "official": true,
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://sololemonx.com/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
+    "name": "grounded-screen",
+    "url": "https://github.com/argus-forge/grounded-screen",
+    "description": "Two paid tools, Grounded Extract at 0.005 USDC per call and Grounded Screen at 0.003 USDC per call, paid per call over x402.",
+    "category": "security-and-identity",
+    "language": "Python",
+    "provider": "ArgusForge",
+    "tags": [
+      "security",
+      "x402"
+    ],
+    "official": false,
+    "repository": "https://github.com/argus-forge/grounded-screen",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "pip",
+      "package": "grounded-screen[mcp]"
+    }
+  },
+  {
+    "name": "FinTether",
+    "url": "https://github.com/finogeeks/fintether",
+    "description": "Self-hosted MCP gateway and outbound device daemon so an agent can use allowlisted tools and files on one paired machine, with browser write approvals and hash-chained audit.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Rust",
+    "provider": "Finogeeks",
+    "tags": [
+      "gateway",
+      "self-hosted",
+      "agents",
+      "audit"
+    ],
+    "official": false,
+    "repository": "https://github.com/finogeeks/fintether",
+    "license": "Apache-2.0",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
+    "name": "Nolvi",
+    "url": "https://github.com/Nolvihq/nolvi",
+    "description": "Read deals, proposals, projects, time entries and invoices in a self-hosted Nolvi instance, log time and prepare proposal and invoice drafts that are never issued, sent or signed.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "Nolvi",
+    "tags": [
+      "crm",
+      "invoicing",
+      "time-tracking",
+      "self-hosted",
+      "factur-x"
+    ],
+    "official": true,
+    "repository": "https://github.com/Nolvihq/nolvi",
+    "license": "AGPL-3.0",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
+    "name": "Youtube Advanced Suite",
+    "url": "https://github.com/nicklaunches/youtube-advanced-suite",
+    "description": "Read-only MCP over your own YouTube channel analytics (traffic, CTR, retention, audience, comments) captured locally from YouTube Studio into SQLite. Run with npx -y plaudo-yt mcp. Unofficial.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "Community",
+    "tags": [
+      "youtube",
+      "analytics",
+      "sqlite",
+      "local-first"
+    ],
+    "official": false,
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "none"
+    ]
+  },
+  {
+    "name": "EU C&I BESS Grid MCP",
+    "url": "https://github.com/Linker-Technology-GmbH/eu-bess-grid-mcp",
+    "description": "Read-only MCP server for European C&I battery storage (30 kW-5 MWh) grid compliance (VDE-AR-N 4105/4110, DE/AT/CH/DK), EU CN 2026/ADR codes, and inverter-battery compatibility.",
+    "category": "data-analytics-and-bi",
+    "language": "JavaScript",
+    "provider": "Linker Technology GmbH",
+    "tags": [
+      "energy-storage",
+      "grid-compliance",
+      "europe",
+      "read-only",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/Linker-Technology-GmbH/eu-bess-grid-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://eu-bess-grid-mcp.srchesterjohn.workers.dev/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
+    "name": "Workspace369",
+    "url": "https://workspace369.com/integrations/mcp/",
+    "description": "Official remote MCP server for Workspace369: manage CRM clients, proposals signed online, invoices, payments, projects, time tracking, and shared inbox with approval-gated client sends.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "Workspace369 LLC",
+    "tags": [
+      "crm",
+      "invoicing",
+      "proposals",
+      "remote",
+      "oauth"
+    ],
+    "official": true,
+    "repository": "https://github.com/Workspace369-LLC/workspace369-mcp",
+    "license": "proprietary",
+    "pricing": "paid",
+    "endpoints": {
+      "streamableHttp": "https://mcp.workspace369.com/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "Scavenger Security Labs",
     "url": "https://api.leanupjs.org/docs",
     "description": "Pay-per-call x402 v2 Base USDC security audit MCP server exposing 8 live checks ($0.01-$0.05): EVM/Solana rug & hook audits, wallet risk, URL safety, npm/PyPI supply-chain, MCP server, and domain DNS/RDAP/TLS audits.",
