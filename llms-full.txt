@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1382 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1383 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -7813,6 +7813,23 @@ Official remote server that monitors news sources, clusters articles by topic an
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://mcp.semantichub.app/mcp
+
+### Send MCP
+
+Hosted cold email infrastructure for Claude: buy sending domains and mailboxes, then let an agent check capacity, send emails you approve, read and answer replies, and suppress opt-outs.
+
+- URL: https://send-mcp.com
+- Language: TypeScript
+- Provider: Solvent Global Inc
+- Official: yes
+- Tags: email, cold-email, outreach, mailboxes, remote
+- Category: Communication and Productivity
+- Repository: https://github.com/SolventLife/send-mcp
+- License: proprietary
+- Pricing: paid
+- Transport: streamable-http
+- Auth: api-key
+- Streamable HTTP endpoint: https://api.send-mcp.com/mcp
 
 ### Sequenzy
 

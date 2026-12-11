@@ -33040,5 +33040,33 @@
     "auth": [
       "none"
     ]
+  },
+  {
+    "name": "Send MCP",
+    "url": "https://send-mcp.com",
+    "description": "Hosted cold email infrastructure for Claude: buy sending domains and mailboxes, then let an agent check capacity, send emails you approve, read and answer replies, and suppress opt-outs.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "Solvent Global Inc",
+    "tags": [
+      "email",
+      "cold-email",
+      "outreach",
+      "mailboxes",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/SolventLife/send-mcp",
+    "license": "proprietary",
+    "pricing": "paid",
+    "endpoints": {
+      "streamableHttp": "https://api.send-mcp.com/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "api-key"
+    ]
   }
 ]
