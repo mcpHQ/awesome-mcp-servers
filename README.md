@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1276-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1277-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -43,7 +43,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 
 - [Official and Reference Servers](#official-and-reference) (11)
 - [Databases and Storage](#databases-and-storage) (19)
-- [Developer Tools and Code Intelligence](#developer-tools-and-code-intelligence) (135)
+- [Developer Tools and Code Intelligence](#developer-tools-and-code-intelligence) (136)
 - [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (125)
 - [Filesystems and Documents](#filesystems-and-documents) (46)
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (48)
@@ -228,6 +228,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `android` `mobile` `testing` `automation`
 - **[EverythingConnect Deconstructor](https://github.com/jiangxingfan1-coder/EverythingConnect)** `Official` `TypeScript` — Local MCP server for inspecting application metadata and drafting ConnectIR definitions; requires local setup and approved read roots.  
   `developer-tools` `desktop` `stdio`
+- **[FinTether](https://github.com/finogeeks/fintether)** `Rust` — Self-hosted MCP gateway and outbound device daemon so an agent can use allowlisted tools and files on one paired machine, with browser write approvals and hash-chained audit.  
+  `gateway` `self-hosted` `agents` `audit`
 - **[Flare](https://flareapp.io/docs/flare/general/our-mcp-server)** `Official` `PHP` — Investigate, resolve, snooze and assign errors, search logs, and find slow routes, queries and jobs in Flare, Spatie's error tracking and performance monitoring for Laravel and PHP.  
   `error-tracking` `observability` `laravel` `php` `oauth`
 - **[Free LLM API Hub](https://github.com/pacocartones/free-llm-api-hub/tree/main/packages/mcp)** `Official` `JavaScript` — Read-only MCP server over an open dataset of free-tier and trial-credit LLM API providers, each entry dated and sourced to the provider's docs. ([source](https://github.com/pacocartones/free-llm-api-hub))  
