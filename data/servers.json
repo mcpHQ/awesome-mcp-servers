@@ -17437,6 +17437,32 @@
     ]
   },
   {
+    "name": "Ledgorithm",
+    "url": "https://ledgorithm.com/resources/docs/mcp",
+    "description": "Remote MCP server for small business and rental accounting: ask about your books, categorize bank lines, and draft invoices and bills for owner approval.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "Ledgorithm",
+    "tags": [
+      "accounting",
+      "bookkeeping",
+      "invoicing",
+      "finance",
+      "remote"
+    ],
+    "official": true,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://ledgorithm.com/api/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "Masonry",
     "url": "https://masonry.so/mcp-server",
     "description": "Hosted MCP server that makes AI videos, reels, voiceovers, music and images in the user's own Masonry workspace, and joins clips, narration, music and captions into one finished video.",
