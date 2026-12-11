@@ -31746,6 +31746,57 @@
     ]
   },
   {
+    "name": "Company Signals MCP",
+    "url": "https://apify.com/redfoxscout/company-signals-mcp",
+    "description": "Search 240,000+ open jobs at 7,500+ startups, list one company's live jobs from its own career board, and detect which applicant tracking system it uses. Pay per call on Apify.",
+    "category": "data-analytics-and-bi",
+    "language": "JavaScript",
+    "provider": "Red Fox Scout",
+    "tags": [
+      "jobs",
+      "hiring",
+      "recruiting",
+      "remote"
+    ],
+    "official": true,
+    "endpoints": {
+      "streamableHttp": "https://redfoxscout--company-signals-mcp.apify.actor/mcp"
+    },
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
+    "name": "JustRaised",
+    "url": "https://github.com/854Labs/justraised",
+    "description": "Hosted OAuth 2.1 MCP server exposing 12 tools for 4,500+ funded startups, 1,310+ SEC EDGAR Form D quiet raises, 24 live buying triggers, Client-VC warm-proof ICP matching, and VC dry powder filings.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "JustRaised",
+    "tags": [
+      "startups",
+      "funding",
+      "sec-edgar",
+      "sales",
+      "oauth"
+    ],
+    "official": true,
+    "endpoints": {
+      "streamableHttp": "https://justraisedfunding.com/mcp"
+    },
+    "repository": "https://github.com/854Labs/justraised",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "Scavenger Security Labs",
     "url": "https://api.leanupjs.org/docs",
     "description": "Pay-per-call x402 v2 Base USDC security audit MCP server exposing 8 live checks ($0.01-$0.05): EVM/Solana rug & hook audits, wallet risk, URL safety, npm/PyPI supply-chain, MCP server, and domain DNS/RDAP/TLS audits.",

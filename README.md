@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1336-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1338-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -49,10 +49,10 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (49)
 - [Communication and Productivity](#communication-and-productivity) (179)
 - [AI, Agents, and Memory](#ai-agents-and-memory) (141)
-- [Data, Analytics, and BI](#data-analytics-and-bi) (168)
+- [Data, Analytics, and BI](#data-analytics-and-bi) (169)
 - [Legal and Court Data](#legal-and-court-data) (14)
 - [Security and Identity](#security-and-identity) (63)
-- [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (295)
+- [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (296)
 - [Utilities and Examples](#utilities-and-examples) (73)
 - [Logistics and Shipping](#logistics-and-shipping) (4)
 
@@ -1620,6 +1620,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `china` `government` `policy` `indicators` `bilingual`
 - **[Clema](https://clema.ai/docs/mcp)** `Official` `Other` — Hosted MCP server for higher-ed institutional research teams to manage IR data request tickets and run read-only SQL on public IPEDS and College Scorecard data. ([source](https://github.com/wilsonbright/clema-mcp))  
   `higher-education` `ipeds` `college-scorecard` `institutional-research` `sql`
+- **[Company Signals MCP](https://apify.com/redfoxscout/company-signals-mcp)** `Official` `JavaScript` — Search 240,000+ open jobs at 7,500+ startups, list one company's live jobs from its own career board, and detect which applicant tracking system it uses. Pay per call on Apify.  
+  `jobs` `hiring` `recruiting` `remote`
 - **[CompanyProof](https://companyproof.ai/docs/mcp)** `Official` `Other` — Hosted company search, registry profiles and verification of six company identity fields with source evidence, OAuth or API key access, and shared account credits.  
   `company-data` `verification` `registry` `evidence` `remote`
 - **[Competitor Ads (Google Ads Transparency + LinkedIn Ad Library)](https://apify.com/dheerajitbhu/google-ads-transparency?utm_source=mcphq&utm_medium=directory&utm_campaign=google-ads-transparency)** `Other` — Hosted MCP (Apify) returning competitor ad creatives from Google Ads Transparency Center and LinkedIn Ad Library by domain, advertiser, or keyword, with dates and formats.  
@@ -2349,6 +2351,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `jobs` `hiring` `job-postings` `remote` `oauth`
 - **[Judaica Finder](https://judaicafinder.com/mcp)** `JavaScript` — Remote read-only server for searching Judaica and Jewish gifts on AliExpress with prices for the delivery country and labels for what a listing cannot prove, plus search and full text of the site's buying guides. ([source](https://github.com/skazi1976/judaica-finder))  
   `judaica` `jewish-gifts` `shopping` `aliexpress` `remote`
+- **[JustRaised](https://github.com/854Labs/justraised)** `Official` `Other` — Hosted OAuth 2.1 MCP server exposing 12 tools for 4,500+ funded startups, 1,310+ SEC EDGAR Form D quiet raises, 24 live buying triggers, Client-VC warm-proof ICP matching, and VC dry powder filings.  
+  `startups` `funding` `sec-edgar` `sales` `oauth`
 - **[Kandle](https://github.com/Kernel-Hunter/kandle)** `Official` `TypeScript` — Lets an agent drive candlestick charts for crypto, stocks and forex in an open browser tab: read candles and indicator values, draw levels, set alerts, run scripts and strategy backtests, and take screenshots.  
   `finance` `trading` `charts` `crypto` `backtesting`
 - **[Konverter Pro](https://konverter-pro.de/llms.txt)** `Official` `Python` — Converts German bank statements (PDF, CSV, MT940, camt.053) and PayPal, Stripe, SumUp or Shopify reports into verified DATEV, Lexware or MT940 booking files. Free preview; pay per job or use a plan via API key. ([source](https://github.com/lamcearber-spec/konverter-pro-mcp))  
