@@ -31769,5 +31769,31 @@
     "auth": [
       "api-key"
     ]
+  },
+  {
+    "name": "JustRaised",
+    "url": "https://github.com/854Labs/justraised",
+    "description": "Hosted OAuth 2.1 MCP server exposing 12 tools for 4,500+ funded startups, 1,310+ SEC EDGAR Form D quiet raises, 24 live buying triggers, Client-VC warm-proof ICP matching, and VC dry powder filings.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "JustRaised",
+    "tags": [
+      "startups",
+      "funding",
+      "sec-edgar",
+      "sales",
+      "oauth"
+    ],
+    "official": true,
+    "endpoints": {
+      "streamableHttp": "https://justraisedfunding.com/mcp"
+    },
+    "repository": "https://github.com/854Labs/justraised",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ]
   }
 ]
