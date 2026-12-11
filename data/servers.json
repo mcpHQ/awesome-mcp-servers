@@ -30142,5 +30142,28 @@
     "auth": [
       "none"
     ]
+  },
+  {
+    "name": "grounded-screen",
+    "url": "https://github.com/argus-forge/grounded-screen",
+    "description": "Two paid tools, Grounded Extract at 0.005 USDC per call and Grounded Screen at 0.003 USDC per call, paid per call over x402.",
+    "category": "security-and-identity",
+    "language": "Python",
+    "provider": "ArgusForge",
+    "tags": [
+      "security",
+      "x402"
+    ],
+    "official": false,
+    "repository": "https://github.com/argus-forge/grounded-screen",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "pip",
+      "package": "grounded-screen[mcp]"
+    }
   }
 ]
