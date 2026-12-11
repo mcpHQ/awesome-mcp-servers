@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1281-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1282-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -52,7 +52,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Data, Analytics, and BI](#data-analytics-and-bi) (161)
 - [Legal and Court Data](#legal-and-court-data) (14)
 - [Security and Identity](#security-and-identity) (59)
-- [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (288)
+- [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (289)
 - [Utilities and Examples](#utilities-and-examples) (68)
 - [Logistics and Shipping](#logistics-and-shipping) (4)
 
@@ -2499,6 +2499,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `consumer-fees` `return-policies` `retail` `offline`
 - **[Tera Ads](https://teraads.co/connect)** `Official` `Python` — Meta Ads from Claude, ChatGPT, Cursor or Claude Code with approval before changes, undo for pauses and budgets, and Shopify profit after returns.  
   `meta-ads` `advertising` `shopify` `ecommerce` `remote`
+- **[Thred MCP](https://www.npmjs.com/package/thred-mcp)** `Official` `TypeScript` — Lets Claude, ChatGPT and other MCP clients read and work with a Thred Ledger: invoices, bills, payments, bank transactions, journal entries and reports.  
+  `accounting` `bookkeeping` `invoices` `finance`
 - **[Toll](https://t0ll.xyz)** `Official` `TypeScript` — Safety checks an AI agent calls before it buys, signs or pays on Robinhood Chain: rug, bundle, dev and LP checks, ALLOW/WARN/BLOCK for transactions, EIP-712 and x402 payments, and ERC-8004 agent checks.  
   `crypto` `security` `x402` `robinhood-chain` `remote`
 - **[Toolbox POD](https://toolboxpod.com/docs/mcp)** `Official` `TypeScript` — Design custom tees and hoodies, see mockups, and order prints made and shipped from Utah: price an order and get a checkout link to pay on toolboxpod.com. ([source](https://github.com/Toolbox-POD/toolbox-pod-mcp))  

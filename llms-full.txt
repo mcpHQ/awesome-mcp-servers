@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1281 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1282 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -16802,6 +16802,21 @@ Meta Ads from Claude, ChatGPT, Cursor or Claude Code with approval before change
 - Category: Finance, Commerce, and Business Apps
 - Transport: streamable-http
 - Streamable HTTP endpoint: https://teraads.co/mcp
+
+### Thred MCP
+
+Lets Claude, ChatGPT and other MCP clients read and work with a Thred Ledger: invoices, bills, payments, bank transactions, journal entries and reports.
+
+- URL: https://www.npmjs.com/package/thred-mcp
+- Language: TypeScript
+- Provider: Thred
+- Official: yes
+- Tags: accounting, bookkeeping, invoices, finance
+- Category: Finance, Commerce, and Business Apps
+- License: MIT
+- Transport: stdio
+- Auth: api-key
+- Install: npx thred-mcp
 
 ### Toll
 
