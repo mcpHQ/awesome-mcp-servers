@@ -35485,5 +35485,32 @@
     "endpoints": {
       "streamableHttp": "https://schedule.getchime.co/mcp"
     }
+  },
+  {
+    "name": "Indaga AI",
+    "url": "https://indaga.ai/connect",
+    "description": "Connect Claude, ChatGPT or another assistant to your Indaga DNA record and ask about your report.",
+    "category": "utilities-and-examples",
+    "language": "Python",
+    "provider": "Indaga AI",
+    "tags": [
+      "health",
+      "genomics",
+      "dna",
+      "oauth",
+      "wellness"
+    ],
+    "official": true,
+    "repository": "https://github.com/indaga-ai/indaga-mcp",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://app.indaga.ai/v1/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
   }
 ]
