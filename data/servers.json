@@ -32881,5 +32881,32 @@
     "auth": [
       "oauth"
     ]
+  },
+  {
+    "name": "Scavenger Security Labs",
+    "url": "https://api.leanupjs.org/docs",
+    "description": "Pay-per-call x402 v2 Base USDC security audit MCP server exposing 8 live checks ($0.01-$0.05): EVM/Solana rug & hook audits, wallet risk, URL safety, npm/PyPI supply-chain, MCP server, and domain DNS/RDAP/TLS audits.",
+    "category": "security-and-identity",
+    "language": "Python",
+    "provider": "Scavenger Security Labs",
+    "tags": [
+      "security",
+      "web3",
+      "solana",
+      "evm",
+      "x402"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.leanupjs.org/mcp"
+    }
   }
 ]
