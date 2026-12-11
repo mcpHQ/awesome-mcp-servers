@@ -32292,5 +32292,33 @@
       "api-key",
       "oauth"
     ]
+  },
+  {
+    "name": "Playbook MCP",
+    "url": "https://playbookmcp.com",
+    "description": "Hosted MCP server with field-tested playbooks on launching, growing and shipping software that a coding agent can list, search and read chapter by chapter.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Other",
+    "provider": "Halberd LLC",
+    "tags": [
+      "playbooks",
+      "agent-skills",
+      "devtools",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/HalberdLLC/playbook-plugin",
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://playbookmcp.com/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ]
   }
 ]
