@@ -32204,5 +32204,30 @@
       "oauth",
       "api-key"
     ]
+  },
+  {
+    "name": "EdgePost",
+    "url": "https://github.com/gyq901545-rgb/edgepost",
+    "repository": "https://github.com/gyq901545-rgb/edgepost",
+    "description": "Self-hosted mail domain on Cloudflare Workers + D1 for humans and AI agents. Features Hosted Remote MCP (Streamable HTTP) and local stdio MCP, prefix-scoped tokens, OTP/magic-link long-poll extraction, and HTMLRewriter prompt-injection s...",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "Community",
+    "tags": [
+      "email",
+      "cloudflare-workers",
+      "self-hosted",
+      "remote",
+      "otp"
+    ],
+    "official": false,
+    "pricing": "free",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "auth": [
+      "api-key"
+    ]
   }
 ]
