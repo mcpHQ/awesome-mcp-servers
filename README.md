@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1266-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1271-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -44,15 +44,15 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Official and Reference Servers](#official-and-reference) (11)
 - [Databases and Storage](#databases-and-storage) (19)
 - [Developer Tools and Code Intelligence](#developer-tools-and-code-intelligence) (134)
-- [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (122)
+- [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (123)
 - [Filesystems and Documents](#filesystems-and-documents) (46)
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (48)
 - [Communication and Productivity](#communication-and-productivity) (168)
 - [AI, Agents, and Memory](#ai-agents-and-memory) (134)
-- [Data, Analytics, and BI](#data-analytics-and-bi) (156)
+- [Data, Analytics, and BI](#data-analytics-and-bi) (158)
 - [Legal and Court Data](#legal-and-court-data) (14)
 - [Security and Identity](#security-and-identity) (58)
-- [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (284)
+- [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (286)
 - [Utilities and Examples](#utilities-and-examples) (68)
 - [Logistics and Shipping](#logistics-and-shipping) (4)
 
@@ -569,6 +569,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `testing` `browser` `qa` `remote` `oauth`
 - **[MotionVideo](https://motionvideo.xyz/docs/mcp)** `Official` `TypeScript` — Hosted MCP server for searching the motionvideo.xyz catalog of AI-made motion videos, pulling the original prompt behind an entry, and browsing motion tools and studios. ([source](https://github.com/motionvideohq/motionvideo-mcp))  
   `video` `motion-design` `prompts` `animation` `remote`
+- **[Multi-ATS Career Jobs MCP](https://apify.com/salmon_chaparral/ats-career-jobs-mcp)** `Official` `TypeScript` — Auto-detect ATS boards (Greenhouse, Lever, Ashby, Workable, SmartRecruiters) and extract live open jobs via Streamable HTTP MCP. ([source](https://github.com/CraftCamp1/apify-mcp-servers))  
+  `jobs` `ats` `recruiting` `remote` `oauth`
 - **[Neeed Directory](https://neeed.directory/docs/api)** `Official` `TypeScript` — Search curated software and digital products, create private listing drafts, and manage your own listings with OAuth.  
   `software-discovery` `directory` `search` `remote` `oauth`
 - **[No Stairs Please](https://nostairsplease.com/mcp)** `Official` `TypeScript` — Search 4,300+ under-400-capacity North American live music venues, room capacities, booking contacts, and tour routing via Streamable HTTP.  
@@ -1672,6 +1674,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `bi` `dashboards` `sql`
 - **[Mixpanel MCP Server](https://docs.mixpanel.com/docs/mcp)** `Official` `TypeScript` — Query Mixpanel funnels, retention, and event analytics.  
   `analytics` `funnels` `product`
+- **[Mobile App Store Intel](https://apify.com/salmon_chaparral/mobile-app-store-intel)** `Official` `TypeScript` — Search Apple App Store and Google Play, fetch app profiles, extract filtered user reviews, and pull top country charts via MCP. ([source](https://github.com/CraftCamp1/apify-mcp-servers))  
+  `app-store` `google-play` `aso` `remote` `oauth`
 - **[Mysocial](https://github.com/mysocialio/mysocial-intelligence)** `Official` `JavaScript` — Official hosted OAuth MCP for social media intelligence: connected content history, performance signals, and creator memory over Streamable HTTP.  
   `social-media` `content-memory` `analytics` `oauth`
 - **[NameIO](https://getnameio.com/docs/mcp)** `Official` `TypeScript` — Hosted OAuth 2.1 MCP server for AI visibility tracking across ChatGPT, Gemini, Google AI Overviews, and Perplexity, plus GSC/GA4 diagnostics, SERP research, and reviewable page-fix drafts. ([source](https://github.com/ludditenoti-maker/nameio-plugin))  
@@ -1764,6 +1768,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `statistics` `open-data` `citations` `remote`
 - **[StrikerAPI](https://strikerapi.com)** `Official` `JavaScript` — Soccer across 17 leagues: fixtures, lineups, match events with shot locations and xG, standings, Elo ratings and sportsbook odds history. ([source](https://github.com/noahowsh/strikerapi-mcp))  
   `soccer` `football` `sports` `xg` `remote`
+- **[Technical SEO & llms.txt AI Auditor](https://apify.com/salmon_chaparral/seo-llms-auditor)** `Official` `TypeScript` — Audit page technical SEO, XML/gzip sitemaps, robots.txt AI crawler rules, and llms.txt readiness via pure-HTTP MCP. ([source](https://github.com/CraftCamp1/apify-mcp-servers))  
+  `seo` `llms-txt` `sitemaps` `remote` `oauth`
 - **[Tectova Runway Records](https://tectova.com/tools/mcp)** `Official` `TypeScript` — Read-only remote MCP server for fashion runway records: models' careers, show casts, house histories and models by country.  
   `fashion` `runway` `fashion-week` `models`
 - **[Trends MCP](https://github.com/trendsmcp-ai/Trends-MCP)** `Official` `Python` — Gives AI assistants trend data (search interest over time, growth percentages and live top-trends boards) from Google Search, YouTube, TikTok, Reddit, Amazon, Wikipedia, news, npm, Steam and app stores through one remote MCP server.  
@@ -2113,6 +2119,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `solana` `crypto` `risk` `x402`
 - **[DilutionScan](https://dilutionscan.com/ai-agents)** `Official` `TypeScript` — Read-only small-cap US dilution research from SEC filings: warrants, convertibles, shelf and ATM capacity, cash runway, float and reverse splits, each figure cited to its filing.  
   `finance` `stocks` `sec-filings` `dilution` `remote`
+- **[Domain Contact & Tech Stack Enricher](https://apify.com/salmon_chaparral/domain-contact-tech-enricher)** `Official` `TypeScript` — Extract emails, phones, social profiles, DNS MX/SPF/DMARC deliverability hygiene, and 70+ website tech-stack signatures via MCP. ([source](https://github.com/CraftCamp1/apify-mcp-servers))  
+  `enrichment` `dns` `lead-generation` `remote` `oauth`
 - **[Dropify](https://github.com/xozxro/dropify-mcp)** `Official` `TypeScript` — Looks up the official merch stores Dropify tracks for an artist or brand and returns the page where restock and drop alerts are set.  
   `merch` `restock-alerts` `shopping` `music`
 - **[easyrender](https://easyrender.ai/mcp)** `Official` `TypeScript` — Turn a product photo into a textured 3D model (GLB), with a free angle-sheet preview, then build with account credits. ([source](https://github.com/easyrenderai/easyrender.ai))  
@@ -2417,6 +2425,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `shopify` `app-store` `ecommerce` `market-research` `remote`
 - **[Shopify MCP Server](https://github.com/GeLi2001/shopify-mcp)** `TypeScript` — Community-maintained integration for Shopify products, orders, and store operations.  
   `ecommerce` `shopify` `retail`
+- **[Shopify Store Intel](https://apify.com/salmon_chaparral/shopify-store-intel)** `Official` `TypeScript` — Verify Shopify storefronts, detect 120+ installed apps and pixels, analyze catalog pricing and inventory, and export products via MCP. ([source](https://github.com/CraftCamp1/apify-mcp-servers))  
+  `shopify` `ecommerce` `catalog` `remote` `oauth`
 - **[Signal8](https://signal8.ai/mcp)** `Official` `TypeScript` — Read-only SEC filing data and market data for US-listed companies: dilution snapshots, insider and institutional ownership, congressional trades, FEC campaign finance, float, short interest and trading halts. ([source](https://github.com/signal8ai/signal8-mcp))  
   `finance` `stocks` `sec-filings` `dilution` `insider-trading`
 - **[Silicon Floor](https://github.com/Baptoshi/silicon-floor)** `Official` `TypeScript` — Ownership, insider trades, short interest and financial statements as filed for listed AI and semiconductor companies, each figure dated and linked to its SEC or FINRA source.  
