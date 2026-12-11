@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1273 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1275 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -3704,6 +3704,21 @@ Offline public social-data operation discovery, schema inspection and request pr
 - Transport: stdio
 - Auth: none, api-key
 
+### Solo Lemon MCP for Ukrainian Founder News
+
+Searches Ukrainian solo-founder news, guides, and archived Telegram posts and returns published Markdown with source links.
+
+- URL: https://sololemonx.com/en/mcp-guide
+- Language: TypeScript
+- Provider: solo lemon.
+- Official: yes
+- Tags: founder-news, telegram, ukrainian
+- Category: Browsers, Search, and Web Automation
+- Pricing: free
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://sololemonx.com/mcp
+
 ### Solvecha
 
 Solves reCAPTCHA v2 image grids, text captchas, GeeTest sliders and FunCAPTCHA for AI agents over a hosted MCP endpoint; free tier included.
@@ -3892,6 +3907,21 @@ anonymous SEO MCP (remote Streamable HTTP, no auth) + stdio bridge via npx @visd
 - Tags: seo, ai-crawlers, remote, stdio
 - Category: Browsers, Search, and Web Automation
 - Transport: stdio
+
+### Wall MCP for Independent Products
+
+Searches live independent projects by name, description, website, or category and returns their public links.
+
+- URL: https://wall.sololemonx.com/en/mcp-guide
+- Language: TypeScript
+- Provider: solo lemon.
+- Official: yes
+- Tags: product-discovery, micro-saas, directory
+- Category: Browsers, Search, and Web Automation
+- Pricing: free
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://wall.sololemonx.com/mcp
 
 ### Web2MD MCP
 

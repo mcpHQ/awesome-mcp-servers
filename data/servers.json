@@ -30094,5 +30094,53 @@
       "oauth",
       "api-key"
     ]
+  },
+  {
+    "name": "Wall MCP for Independent Products",
+    "url": "https://wall.sololemonx.com/en/mcp-guide",
+    "description": "Searches live independent projects by name, description, website, or category and returns their public links.",
+    "category": "browsers-search-and-web-automation",
+    "language": "TypeScript",
+    "provider": "solo lemon.",
+    "tags": [
+      "product-discovery",
+      "micro-saas",
+      "directory"
+    ],
+    "official": true,
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://wall.sololemonx.com/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
+    "name": "Solo Lemon MCP for Ukrainian Founder News",
+    "url": "https://sololemonx.com/en/mcp-guide",
+    "description": "Searches Ukrainian solo-founder news, guides, and archived Telegram posts and returns published Markdown with source links.",
+    "category": "browsers-search-and-web-automation",
+    "language": "TypeScript",
+    "provider": "solo lemon.",
+    "tags": [
+      "founder-news",
+      "telegram",
+      "ukrainian"
+    ],
+    "official": true,
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://sololemonx.com/mcp"
+    },
+    "auth": [
+      "none"
+    ]
   }
 ]
