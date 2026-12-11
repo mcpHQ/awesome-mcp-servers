@@ -33749,5 +33749,380 @@
       "oauth"
     ],
     "verified": "2026-12-06"
+  },
+  {
+    "name": "Walmart Jobs API",
+    "url": "https://apify.com/apifmcpfactory/walmart-jobs-api",
+    "description": "Collect Walmart job listings as JSON or CSV, with change detection and hiring reports.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "job-listings",
+      "change-detection",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/walmart-jobs-api"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
+    "name": "Wise Jobs API",
+    "url": "https://apify.com/apifmcpfactory/wise-jobs-api",
+    "description": "Collect Wise job listings as JSON or CSV, with change detection and hiring reports.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "job-listings",
+      "change-detection",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/wise-jobs-api"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
+    "name": "Tripadvisor Jobs API",
+    "url": "https://apify.com/apifmcpfactory/tripadvisor-jobs-api",
+    "description": "Collect Tripadvisor job listings as JSON or CSV, with change detection and hiring reports.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "job-listings",
+      "change-detection",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/tripadvisor-jobs-api"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
+    "name": "Bank of America Jobs API",
+    "url": "https://apify.com/apifmcpfactory/bankofamerica-jobs-api",
+    "description": "Collect Bank of America job listings as JSON or CSV, with change detection and hiring reports.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "job-listings",
+      "change-detection",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/bankofamerica-jobs-api"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
+    "name": "Teleperformance Jobs API",
+    "url": "https://apify.com/apifmcpfactory/teleperformancebenelux-jobs-api",
+    "description": "Collect Teleperformance roles across Benelux and Suriname, with change detection and hiring reports.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "job-listings",
+      "change-detection",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/teleperformancebenelux-jobs-api"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
+    "name": "Twilio Jobs API",
+    "url": "https://apify.com/apifmcpfactory/twilio-jobs-api",
+    "description": "Collect Twilio job listings as JSON or CSV, with change detection and hiring reports.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "job-listings",
+      "change-detection",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/twilio-jobs-api"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
+    "name": "Lowe's Jobs API",
+    "url": "https://apify.com/apifmcpfactory/lowes-jobs-api",
+    "description": "Collect Lowe's job listings as JSON or CSV, with change detection and hiring reports.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "job-listings",
+      "change-detection",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/lowes-jobs-api"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
+    "name": "Accenture Jobs API",
+    "url": "https://apify.com/apifmcpfactory/accenture-jobs-api",
+    "description": "Collect Accenture job listings as JSON or CSV, with change detection and hiring reports.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "job-listings",
+      "change-detection",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/accenture-jobs-api"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
+    "name": "Target Jobs API",
+    "url": "https://apify.com/apifmcpfactory/target-jobs-api",
+    "description": "Collect Target job listings as JSON or CSV, with change detection and hiring reports.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "job-listings",
+      "change-detection",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/target-jobs-api"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
+    "name": "Dropbox Jobs API",
+    "url": "https://apify.com/apifmcpfactory/dropbox-jobs-api",
+    "description": "Collect Dropbox job listings as JSON or CSV, with change detection and hiring reports.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "job-listings",
+      "change-detection",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/dropbox-jobs-api"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
+    "name": "Wells Fargo Jobs API",
+    "url": "https://apify.com/apifmcpfactory/wellsfargo-jobs-api",
+    "description": "Collect Wells Fargo job listings as JSON or CSV, with change detection and hiring reports.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "job-listings",
+      "change-detection",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/wellsfargo-jobs-api"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
+    "name": "UPS Jobs API",
+    "url": "https://apify.com/apifmcpfactory/ups-jobs-api",
+    "description": "Collect UPS job listings as JSON or CSV, with change detection and hiring reports.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "job-listings",
+      "change-detection",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/ups-jobs-api"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
+    "name": "Home Depot Jobs API",
+    "url": "https://apify.com/apifmcpfactory/homedepot-jobs-api",
+    "description": "Collect Home Depot job listings as JSON or CSV, with change detection and hiring reports.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "job-listings",
+      "change-detection",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/homedepot-jobs-api"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
+    "name": "Take-Two Jobs API",
+    "url": "https://apify.com/apifmcpfactory/taketwo-jobs-api",
+    "description": "Collect Take-Two job listings as JSON or CSV, with change detection and hiring reports.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "job-listings",
+      "change-detection",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/taketwo-jobs-api"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
+    "name": "Workday Jobs API",
+    "url": "https://apify.com/apifmcpfactory/workday-jobs-api",
+    "description": "Collect Workday careers listings as JSON or CSV, with change detection and hiring reports.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "job-listings",
+      "change-detection",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/workday-jobs-api"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
   }
 ]

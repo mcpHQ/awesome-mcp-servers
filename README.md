@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1409-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1424-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -49,7 +49,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (51)
 - [Communication and Productivity](#communication-and-productivity) (199)
 - [AI, Agents, and Memory](#ai-agents-and-memory) (145)
-- [Data, Analytics, and BI](#data-analytics-and-bi) (176)
+- [Data, Analytics, and BI](#data-analytics-and-bi) (191)
 - [Legal and Court Data](#legal-and-court-data) (15)
 - [Security and Identity](#security-and-identity) (68)
 - [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (307)
@@ -1648,6 +1648,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `analytics` `seo` `ai-crawlers` `revenue` `remote`
 - **[Academic Paper Search & DOI Lookup MCP](https://apify.com/publicrecords/crossref-papers-doi-lookup)** `JavaScript` — Search Crossref scholarly works or look up DOIs for title, authors, journal, citation counts and retraction flags. ([source](https://github.com/GeminiGeorge22/publicrecords-mcp))  
   `crossref` `doi` `research` `remote`
+- **[Accenture Jobs API](https://apify.com/apifmcpfactory/accenture-jobs-api)** `Other` — Collect Accenture job listings as JSON or CSV, with change detection and hiring reports.  
+  `job-listings` `change-detection` `remote`
 - **[AcesAPI](https://acesapi.com)** `Official` `JavaScript` — ATP and WTA tennis since 2007: results with every set, draws, rankings, head to head, surface splits and Elo ratings. ([source](https://github.com/noahowsh/acesapi-mcp))  
   `tennis` `atp` `wta` `sports` `remote`
 - **[Adspy](https://www.adspy.sh)** `Official` `Other` — Hosted MCP server for ad research: brands' public Meta and Google ads, TikTok and Pinterest ads in listed regions, and organic TikTok, YouTube and Instagram posts, from Claude, ChatGPT, Claude Code or Codex. No spend or ROAS.  
@@ -1682,6 +1684,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `attribution` `mobile-apps` `advertising` `marketing-analytics` `api-key`
 - **[Avalanche Forecast Danger Rating MCP](https://github.com/theluckystrike/avalanche-forecast-danger-rating-mcp)** `TypeScript` — Today avalanche danger ratings by zone and elevation, avalanche problems and bottom line summaries from US avalanche centers.  
   `weather` `avalanche` `backcountry` `safety`
+- **[Bank of America Jobs API](https://apify.com/apifmcpfactory/bankofamerica-jobs-api)** `Other` — Collect Bank of America job listings as JSON or CSV, with change detection and hiring reports.  
+  `job-listings` `change-detection` `remote`
 - **[Basedash MCP Server](https://github.com/Basedash/mcp)** `Official` `Other` — Governed BI MCP. Ask questions of live company data and list workspace sources via OAuth.  
   `bi` `dashboards` `sql`
 - **[BatchData](https://github.com/batchdataco/batchdata-mcp-server)** `Official` `Other` — Hosted MCP server for U.S. property data: property search, comps, owner skip tracing, and phone and address verification. OAuth 2.1 or API token.  
@@ -1734,6 +1738,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `dbt` `analytics` `transform`
 - **[DC Hub](https://github.com/azmartone67/dchub-mcp-server)** `Official` `JavaScript` — DC Hub is the orchestration layer for data center and energy intelligence: start with execute_plan for electricity prices and power grid questions. Publishes the Data Center Power Index (DCPI) for 300+ markets. DCHUB_API_KEY is optional.  
   `data-centers` `electricity-prices` `power-grid` `site-selection` `remote`
+- **[Dropbox Jobs API](https://apify.com/apifmcpfactory/dropbox-jobs-api)** `Other` — Collect Dropbox job listings as JSON or CSV, with change detection and hiring reports.  
+  `job-listings` `change-detection` `remote`
 - **[DunkAPI](https://dunkapi.com)** `Official` `JavaScript` — NBA, WNBA and college basketball: play-by-play with shot locations, box scores, ratings and sportsbook odds and player prop history. ([source](https://github.com/noahowsh/dunkapi-mcp))  
   `nba` `basketball` `sports` `shot-charts` `remote`
 - **[Eigenheim Berlin Market Data](https://github.com/magicSEO/eigenheim-mcp)** `Official` `TypeScript` — Hosted, no-key, read-only MCP for Berlin real estate data: prices per m², rental yield, official land values, forecasts and listings.  
@@ -1800,6 +1806,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `blockchain` `robinhood-chain` `research` `open-data`
 - **[HirePulse Agent Gateway](https://hirepulse-gateway.hirepulse-commerce-sandbox.workers.dev/)** `Official` `Other` — Remote MCP tools for website technologies and company job listings; paid HTTP API calls use x402 on Base.  
   `remote` `jobs` `technology` `x402`
+- **[Home Depot Jobs API](https://apify.com/apifmcpfactory/homedepot-jobs-api)** `Other` — Collect Home Depot job listings as JSON or CSV, with change detection and hiring reports.  
+  `job-listings` `change-detection` `remote`
 - **[Home Health and Hospice Ratings MCP](https://github.com/theluckystrike/home-health-hospice-ratings-care-compare-mcp)** `TypeScript` — Medicare Care Compare star ratings, patient and family survey results and quality measures for US home health agencies and hospices by ZIP code.  
   `healthcare` `home-health` `hospice` `cms`
 - **[Hoot Lens](https://github.com/Parallel-Platforms/hootlens-mcp)** `Official` `TypeScript` — Read website session replays, click heatmaps and broken clicks, trace one to its JavaScript error and source line, and check whether a shipped change helped.  
@@ -1832,6 +1840,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `seo` `geo` `marketing` `remote` `oauth`
 - **[Lomen Analytics](https://lomenanalytics.com/docs)** `Official` `TypeScript` — Read-only remote MCP server for Lomen, a cookie-free website analytics service in public beta: list your sites, read 30-day traffic, top pages and sources, and ask why one day differed from usual. OAuth sign-in.  
   `web-analytics` `privacy` `remote` `oauth`
+- **[Lowe's Jobs API](https://apify.com/apifmcpfactory/lowes-jobs-api)** `Other` — Collect Lowe's job listings as JSON or CSV, with change detection and hiring reports.  
+  `job-listings` `change-detection` `remote`
 - **[MadeOnSol MCP Server](https://github.com/MadeOnSol/mcp-server-madeonsol)** `Official` `TypeScript` — Solana KOL trades, wallet analytics, token and deployer intelligence, and DEX data via an API key or keyless x402 pay-per-call in USDC.  
   `solana` `crypto` `analytics` `x402`
 - **[Mamba Labs GTM Suite MCP Server](https://github.com/mambalabsdev/mcp-gtm-suite)** `Official` `TypeScript` — 21 account intelligence tools for sales research: company identity, firmographics, hiring, tech stack, funding signals and ICP scoring, with Clay-ready JSON output.  
@@ -1954,14 +1964,26 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `statistics` `open-data` `citations` `remote`
 - **[StrikerAPI](https://strikerapi.com)** `Official` `JavaScript` — Soccer across 17 leagues: fixtures, lineups, match events with shot locations and xG, standings, Elo ratings and sportsbook odds history. ([source](https://github.com/noahowsh/strikerapi-mcp))  
   `soccer` `football` `sports` `xg` `remote`
+- **[Take-Two Jobs API](https://apify.com/apifmcpfactory/taketwo-jobs-api)** `Other` — Collect Take-Two job listings as JSON or CSV, with change detection and hiring reports.  
+  `job-listings` `change-detection` `remote`
+- **[Target Jobs API](https://apify.com/apifmcpfactory/target-jobs-api)** `Other` — Collect Target job listings as JSON or CSV, with change detection and hiring reports.  
+  `job-listings` `change-detection` `remote`
 - **[Technical SEO & llms.txt AI Auditor](https://apify.com/salmon_chaparral/seo-llms-auditor)** `Official` `TypeScript` — Audit page technical SEO, XML/gzip sitemaps, robots.txt AI crawler rules, and llms.txt readiness via pure-HTTP MCP. ([source](https://github.com/CraftCamp1/apify-mcp-servers))  
   `seo` `llms-txt` `sitemaps` `remote` `oauth`
 - **[Tectova Runway Records](https://tectova.com/tools/mcp)** `Official` `TypeScript` — Read-only remote MCP server for fashion runway records: models' careers, show casts, house histories and models by country.  
   `fashion` `runway` `fashion-week` `models`
+- **[Teleperformance Jobs API](https://apify.com/apifmcpfactory/teleperformancebenelux-jobs-api)** `Other` — Collect Teleperformance roles across Benelux and Suriname, with change detection and hiring reports.  
+  `job-listings` `change-detection` `remote`
 - **[Trends MCP](https://github.com/trendsmcp-ai/Trends-MCP)** `Official` `Python` — Gives AI assistants trend data (search interest over time, growth percentages and live top-trends boards) from Google Search, YouTube, TikTok, Reddit, Amazon, Wikipedia, news, npm, Steam and app stores through one remote MCP server.  
   `trends` `search-interest` `market-research` `remote`
+- **[Tripadvisor Jobs API](https://apify.com/apifmcpfactory/tripadvisor-jobs-api)** `Other` — Collect Tripadvisor job listings as JSON or CSV, with change detection and hiring reports.  
+  `job-listings` `change-detection` `remote`
 - **[TubeText Meta Ad Library & Video Ad Analyzer](https://github.com/LMSlay/tubetext-mcp/tree/main/registry/ad-intelligence)** `Official` `Other` — Facebook/Instagram ads from Meta Ad Library plus AI teardowns of Meta and YouTube video ads. Hosted on Apify (OAuth), pay per result. ([source](https://github.com/LMSlay/tubetext-mcp))  
   `ad-library` `meta-ads` `video-analysis` `remote`
+- **[Twilio Jobs API](https://apify.com/apifmcpfactory/twilio-jobs-api)** `Other` — Collect Twilio job listings as JSON or CSV, with change detection and hiring reports.  
+  `job-listings` `change-detection` `remote`
+- **[UPS Jobs API](https://apify.com/apifmcpfactory/ups-jobs-api)** `Other` — Collect UPS job listings as JSON or CSV, with change detection and hiring reports.  
+  `job-listings` `change-detection` `remote`
 - **[Vaneform](https://github.com/vaneform/vaneform-mcp)** `Official` `TypeScript` — Hosted MCP for website traffic estimates, domain compare, registry facts and keyword briefs; API key required.  
   `traffic` `analytics` `seo` `remote` `api-key`
 - **[Variafy](https://www.variafy.com)** `Official` `TypeScript` — Hosted MCP server that lets AI assistants read Meta Ads, Google Ads, Amazon Ads and GA4 results, match CRM payments to ads, and make Meta ad changes only after a preview and confirmation. ([source](https://github.com/DenysVolynskyi/variafy-plugins))  
@@ -1972,14 +1994,22 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `public-tenders` `procurement` `germany` `contract-awards` `remote`
 - **[Viewlify](https://viewlify.app/tiktok-data-api)** `Official` `TypeScript` — TikTok videos that beat their creator's usual views, plus the videos, hashtags and sounds rising by niche, from public TikTok data (read only). ([source](https://github.com/benjaminb10/viewlify-mcp))  
   `tiktok` `social-media` `analytics` `trends` `remote`
+- **[Walmart Jobs API](https://apify.com/apifmcpfactory/walmart-jobs-api)** `Other` — Collect Walmart job listings as JSON or CSV, with change detection and hiring reports.  
+  `job-listings` `change-detection` `remote`
 - **[Wattlas](https://wattlas.io/mcp/)** `Official` `Other` — Remote MCP server for US data center projects, local moratoriums, power markets and cited government filings. ([source](https://github.com/WattlasIO/wattlas-mcp))  
   `data-centers` `power-markets` `government-filings` `remote`
+- **[Wells Fargo Jobs API](https://apify.com/apifmcpfactory/wellsfargo-jobs-api)** `Other` — Collect Wells Fargo job listings as JSON or CSV, with change detection and hiring reports.  
+  `job-listings` `change-detection` `remote`
 - **[West Kite](https://westkite.com/mcp)** `Official` `Other` — The data API for the physical world: US land, buildings, ownership, energy, transport, environmental risk and economic activity from 13,000+ sources, every fact sourced. ([source](https://github.com/west-kite-org/west-kite-mcp))  
   `geospatial` `real-estate` `property-data` `location-intelligence` `remote`
 - **[WHOOP MCP](https://github.com/workblock100/whoop-mcp)** `Python` — Read-only MCP server for your own WHOOP recovery, HRV, sleep, strain and workouts, with 90-day trends and weekly summaries.  
   `whoop` `wearables` `health` `fitness` `hrv`
 - **[Wikipedia Search, ECB FX & Treasury Yields MCP](https://apify.com/publicrecords/wikipedia-search)** `JavaScript` — Search Wikipedia for article extracts, or fetch official ECB euro foreign-exchange reference rates and U.S. Treasury par yields. ([source](https://github.com/GeminiGeorge22/publicrecords-mcp))  
   `wikipedia` `exchange-rates` `treasury` `remote`
+- **[Wise Jobs API](https://apify.com/apifmcpfactory/wise-jobs-api)** `Other` — Collect Wise job listings as JSON or CSV, with change detection and hiring reports.  
+  `job-listings` `change-detection` `remote`
+- **[Workday Jobs API](https://apify.com/apifmcpfactory/workday-jobs-api)** `Other` — Collect Workday careers listings as JSON or CSV, with change detection and hiring reports.  
+  `job-listings` `change-detection` `remote`
 - **[World Monitor](https://github.com/koala73/worldmonitor)** `Official` `TypeScript` — Real-time global intelligence on conflict, markets, energy, trade, shipping and cyber, with about 100 read-only tools over a remote OAuth server.  
   `geopolitics` `news` `markets` `osint` `remote`
 - **[xsi Google Ads Transparency](https://github.com/xsi-hq/google-ads-transparency-mcp)** `JavaScript` — Remote MCP server on Apify that returns a website's or advertiser's Google ads from the Google Ads Transparency Center as flat rows: ad copy, winning, new and stopped ads, promo codes and EU impression data.  
