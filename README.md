@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1396-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1397-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -47,7 +47,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (134)
 - [Filesystems and Documents](#filesystems-and-documents) (48)
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (51)
-- [Communication and Productivity](#communication-and-productivity) (196)
+- [Communication and Productivity](#communication-and-productivity) (197)
 - [AI, Agents, and Memory](#ai-agents-and-memory) (142)
 - [Data, Analytics, and BI](#data-analytics-and-bi) (175)
 - [Legal and Court Data](#legal-and-court-data) (15)
@@ -1090,6 +1090,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `social-media` `scheduling` `publishing` `remote`
 - **[lemlist](https://help.lemlist.com/en/articles/13728466-set-up-the-lemlist-mcp-server-in-your-llm-client-oauth-or-api-key)** `Official` `TypeScript` — Official hosted lemlist server: run multichannel outreach campaigns, build email and LinkedIn sequences, add and search leads, read campaign stats and check sending-domain deliverability; OAuth or API key. ([source](https://github.com/l3mpire/lemlist-plugin))  
   `sales` `outreach` `cold-email` `linkedin` `remote`
+- **[Liliphant](https://liliphant.com/)** `Official` `Other` — Liliphant joins your meetings and remembers the work across all of them. ([source](https://github.com/walkover-mcp/liliphant))  
+  `meetings` `remote` `oauth`
 - **[LinkBunny Exchange](https://getlinkbunny.com/mcp)** `Official` `TypeScript` — Hosted MCP for contextual nofollow link exchanges: your coding agent gets a matched link request from a participating site, proposes a placement for you to approve, and reports it; OAuth.  
   `seo` `link-building` `backlinks` `nofollow` `remote`
 - **[Linkedcamp](https://docs.linkedcamp.com/mcp/overview)** `Official` `Other` — Hosted MCP server for Linkedcamp LinkedIn and email outreach: campaigns, unified inbox, leads and analytics in 133 tools across 15 groups; OAuth 2.1 or API key, paid plans from $79/mo with a 14-day free trial. ([source](https://github.com/LinkedCamp/linkedcamp-mcp))  

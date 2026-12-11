@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1396 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1397 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -6927,6 +6927,21 @@ Official hosted lemlist server: run multichannel outreach campaigns, build email
 - Transport: streamable-http
 - Auth: oauth, api-key
 - Streamable HTTP endpoint: https://app.lemlist.com/mcp
+
+### Liliphant
+
+Liliphant joins your meetings and remembers the work across all of them.
+
+- URL: https://liliphant.com/
+- Language: Other
+- Provider: Walkover
+- Official: yes
+- Tags: meetings, remote, oauth
+- Category: Communication and Productivity
+- Repository: https://github.com/walkover-mcp/liliphant
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://mcp.liliphant.com/mcp
 
 ### LinkBunny Exchange
 
