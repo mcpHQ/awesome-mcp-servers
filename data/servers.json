@@ -35307,5 +35307,32 @@
     "endpoints": {
       "streamableHttp": "https://mcp.artifactkit.dev/mcp"
     }
+  },
+  {
+    "name": "Simafri Suite",
+    "url": "https://docs.simafri.com/en/suite/assistant-ia/",
+    "description": "Hosted MCP server for Simafri Suite, business email on your own domain: an assistant reads, searches, replies to, forwards, schedules and files mail and works helpdesk tickets, with the rights of the person who connected it.",
+    "category": "communication-and-productivity",
+    "language": "Other",
+    "provider": "Simafri",
+    "tags": [
+      "email",
+      "business-email",
+      "helpdesk",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/simafri/simafri-suite-mcp",
+    "pricing": "paid",
+    "endpoints": {
+      "streamableHttp": "https://suite-mcp.simafri.com/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
   }
 ]
