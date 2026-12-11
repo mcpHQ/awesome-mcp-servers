@@ -14182,6 +14182,30 @@
     ]
   },
   {
+    "name": "Calorie Cub",
+    "url": "https://caloriecub.com/calorie-tracker-mcp-server",
+    "description": "Log meals, calories, and macros in a private food diary backed by USDA data and menus from 70+ US restaurant chains.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "Intuico Digital",
+    "tags": [
+      "nutrition",
+      "calories",
+      "food-diary",
+      "health"
+    ],
+    "official": true,
+    "repository": "https://github.com/intuico/calorie-cub-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "Network Sketcher",
     "url": "https://github.com/cisco-open/network-sketcher",
     "description": "Local-first MCP server for AI-driven network design, L1/L2/L3 topology diagrams, device tables, and AI Context generation.",
