@@ -30082,12 +30082,12 @@
     ]
   },
   {
-    "name": "Solderwright",
-    "url": "https://solderwright.com/connect/",
+    "name": "CircuitRecall",
+    "url": "https://circuitrecall.com/connect/",
     "description": "Describe a circuit to your AI, then review, simulate and export KiCad and fab files. You remain responsible.",
     "category": "developer-tools-and-code-intelligence",
     "language": "TypeScript",
-    "provider": "Solderwright",
+    "provider": "CircuitRecall",
     "tags": [
       "pcb",
       "kicad",
@@ -30106,7 +30106,7 @@
       "none"
     ],
     "endpoints": {
-      "streamableHttp": "https://mcp.solderwright.com/mcp"
+      "streamableHttp": "https://mcp.circuitrecall.com/mcp"
     }
   },
   {

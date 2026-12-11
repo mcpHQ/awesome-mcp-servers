@@ -204,6 +204,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `web3` `infrastructure` `discovery` `remote`
 - **[Chattee](https://chattee.ai/docs/mcp)** `Official` `JavaScript` — Lets AI assistants create, change, deploy and publish full web apps on Chattee. ([source](https://github.com/chattee-ai/plugins))  
   `app-builder` `web-apps` `deploy` `hosting`
+- **[CircuitRecall](https://circuitrecall.com/connect/)** `Official` `TypeScript` — Describe a circuit to your AI, then review, simulate and export KiCad and fab files. You remain responsible. ([source](https://github.com/solderwright/solderwright-mcp))  
+  `pcb` `kicad` `electronics` `simulation` `remote`
 - **[cocoindex-code](https://github.com/cocoindex-io/cocoindex-code)** `Official` `Python` — AST-based semantic code search for coding agents: tree-sitter chunks, embeddings in sqlite-vec from a local model or a cloud provider, incremental re-indexing; ccc CLI, agent skill and stdio MCP server.  
   `code-search` `semantic-search` `tree-sitter` `embeddings` `coding-agents`
 - **[Coding Tools MCP](https://github.com/mybolide/coding-tools-mcp)** `Rust` — Rust + Tauri 2 desktop app that turns a local project into an MCP workspace for AI agents: file read/edit, command and test execution, Git status, and project-local history sessions that restore context in a new conversation.  
@@ -400,8 +402,6 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `agent-skills` `developer-tools` `search`
 - **[Skillporter](https://github.com/Shanmukh-l33t/skillporter)** `Python` — Inspects the agent skills in a workspace: lockfile drift, broken symlinks, duplicates, installed harnesses and static security scans; read-only unless writes are enabled.  
   `agent-skills` `developer-tools` `security` `stdio`
-- **[Solderwright](https://solderwright.com/connect/)** `Official` `TypeScript` — Describe a circuit to your AI, then review, simulate and export KiCad and fab files. You remain responsible. ([source](https://github.com/solderwright/solderwright-mcp))  
-  `pcb` `kicad` `electronics` `simulation` `remote`
 - **[Sourcegraph Cody MCP](https://sourcegraph.com/docs/api/mcp)** `Official` `TypeScript` — Code intelligence and search across large codebases with Cody.  
   `code-search` `ai` `enterprise`
 - **[SPARDA](https://github.com/zakariagharzouli/sparda)** `JavaScript` — Behavioural verification engine for backends: compiles declared routes, mutations, guards, effects and constraints into a deterministic graph, then evaluates verification obligations on it, and runs offline with a CLI and an MCP runtime.  

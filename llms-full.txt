@@ -844,6 +844,23 @@ Lets AI assistants create, change, deploy and publish full web apps on Chattee.
 - Auth: oauth, api-key
 - Streamable HTTP endpoint: https://chattee.ai/mcp/connect
 
+### CircuitRecall
+
+Describe a circuit to your AI, then review, simulate and export KiCad and fab files. You remain responsible.
+
+- URL: https://circuitrecall.com/connect/
+- Language: TypeScript
+- Provider: CircuitRecall
+- Official: yes
+- Tags: pcb, kicad, electronics, simulation, remote
+- Category: Developer Tools and Code Intelligence
+- Repository: https://github.com/solderwright/solderwright-mcp
+- License: MIT
+- Pricing: free
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://mcp.circuitrecall.com/mcp
+
 ### cocoindex-code
 
 AST-based semantic code search for coding agents: tree-sitter chunks, embeddings in sqlite-vec from a local model or a cloud provider, incremental re-indexing; ccc CLI, agent skill and stdio MCP server.
@@ -2189,23 +2206,6 @@ Inspects the agent skills in a workspace: lockfile drift, broken symlinks, dupli
 - Pricing: free
 - Transport: stdio
 - Auth: none
-
-### Solderwright
-
-Describe a circuit to your AI, then review, simulate and export KiCad and fab files. You remain responsible.
-
-- URL: https://solderwright.com/connect/
-- Language: TypeScript
-- Provider: Solderwright
-- Official: yes
-- Tags: pcb, kicad, electronics, simulation, remote
-- Category: Developer Tools and Code Intelligence
-- Repository: https://github.com/solderwright/solderwright-mcp
-- License: MIT
-- Pricing: free
-- Transport: streamable-http
-- Auth: none
-- Streamable HTTP endpoint: https://mcp.solderwright.com/mcp
 
 ### Sourcegraph Cody MCP
 
