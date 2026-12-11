@@ -30041,5 +30041,31 @@
       "oauth",
       "api-key"
     ]
+  },
+  {
+    "name": "ProWebLook",
+    "url": "https://proweblook.com/mcp",
+    "description": "Remote Streamable HTTP MCP server exposing 19 real-time tools for phone, WhatsApp, email, caller ID, sub-10ms edge IP geolocation, blacklist checks, social scraping, Google SERP, and AI visibility auditing.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "TypeScript",
+    "provider": "ProWebLook",
+    "tags": [
+      "verification",
+      "whatsapp",
+      "email",
+      "geolocation",
+      "remote"
+    ],
+    "official": true,
+    "pricing": "freemium",
+    "endpoints": {
+      "streamableHttp": "https://mcp.proweblook.com/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "api-key"
+    ]
   }
 ]
