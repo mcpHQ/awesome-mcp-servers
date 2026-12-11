@@ -32607,5 +32607,33 @@
     "auth": [
       "none"
     ]
+  },
+  {
+    "name": "SocialFaktory",
+    "url": "https://www.socialfaktory.com/docs/mcp",
+    "description": "Social media MCP server: write posts in a brand's voice, generate short video, and schedule or publish on TikTok, Instagram, YouTube, X, LinkedIn, Facebook, Pinterest and Threads.",
+    "category": "communication-and-productivity",
+    "language": "Other",
+    "provider": "SocialFaktory",
+    "tags": [
+      "social-media",
+      "content-scheduling",
+      "video-generation",
+      "brand-voice",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/socialfaktory/socialfaktory-mcp",
+    "pricing": "paid",
+    "endpoints": {
+      "streamableHttp": "https://www.socialfaktory.com/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
   }
 ]
