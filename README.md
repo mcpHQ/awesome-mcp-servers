@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1310-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1311-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -44,7 +44,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Official and Reference Servers](#official-and-reference) (11)
 - [Databases and Storage](#databases-and-storage) (20)
 - [Developer Tools and Code Intelligence](#developer-tools-and-code-intelligence) (139)
-- [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (128)
+- [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (129)
 - [Filesystems and Documents](#filesystems-and-documents) (46)
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (49)
 - [Communication and Productivity](#communication-and-productivity) (175)
@@ -651,6 +651,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `search` `research` `agents`
 - **[The SEO Agent MCP](https://www.theseoagent.ai/connect/mcp)** `Official` `TypeScript` — Technical SEO site audits, keyword planning, article generation, and CMS publishing workflows for AI assistants. ([source](https://github.com/jeremy665/theseoagent-mcp))  
   `seo` `search` `audit` `content`
+- **[TinyFish](https://docs.tinyfish.ai/mcp-integration)** `Official` `TypeScript` — Hosted MCP server for live web search, reading pages as Markdown, and a web agent that runs multi-step tasks in a real browser. ([source](https://github.com/tinyfish-io/tinyfish-mcp-server))  
+  `search` `web-fetch` `browser-automation` `remote`
 - **[TinyRex MCP](https://github.com/emirmrkaljevic/tinyrex-mcp)** `Python` — Stdio MCP server that lists and runs public TinyRex Apify Store actors (remote jobs, store catalogs, company registers, tenders) with your own APIFY_TOKEN.  
   `scraping` `apify` `actors` `data`
 - **[Tivrin MCP Server](https://tivrin.com/connector)** `Official` `JavaScript` — Official Streamable HTTP MCP server for searching 600,000+ live company career-site job openings across 33,000+ employers and querying employer-stated salary benchmarks. ([source](https://github.com/Tivrin/tivrin-mcp-server))  
