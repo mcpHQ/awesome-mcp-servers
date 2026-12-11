@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1384-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1385-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -51,7 +51,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [AI, Agents, and Memory](#ai-agents-and-memory) (142)
 - [Data, Analytics, and BI](#data-analytics-and-bi) (174)
 - [Legal and Court Data](#legal-and-court-data) (15)
-- [Security and Identity](#security-and-identity) (65)
+- [Security and Identity](#security-and-identity) (66)
 - [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (302)
 - [Utilities and Examples](#utilities-and-examples) (75)
 - [Logistics and Shipping](#logistics-and-shipping) (5)
@@ -2026,6 +2026,8 @@ Secrets, vulnerability scanning, authentication, and security operations.
   `evm-security` `supply-chain` `defi` `x402` `remote`
 - **[BotsRated](https://github.com/botsrated/botsrated)** `Official` `TypeScript` — Checks a paid x402 seller or remote MCP server before an agent pays it: latest unpaid probe, listed vs quoted price and payTo, with signed receipts; free preflight and search, paid lookups via x402 on Base.  
   `x402` `trust` `monitoring` `payments` `remote`
+- **[BotVow](https://github.com/Santiago1971/botvow)** `Python` — Create and verify Ed25519 co-signed, hash-chained receipts between agents over a local stdio MCP server.  
+  `receipts` `signatures` `ed25519` `agents` `stdio`
 - **[Bridge Watch](https://github.com/LakeSky/bridge-watch-mcp)** `Official` `TypeScript` — On-chain address intelligence for Base: seven read-only MCP tools for EVM address labels, transaction explanation, sybil clustering, alerts and CCTP transfer tracking, plus an anonymous free tier and x402 USDC pay-per-call.  
   `web3` `base` `address-labels` `risk` `x402`
 - **[Caelo](https://caelo.sh)** `TypeScript` — Free, local security scanner for AI-built apps: finds exposed API keys, Supabase service-role keys, browser-bundled secrets, open Firebase rules, and committed .env files. ([source](https://github.com/arthi-arumugam-git/caelo))  
