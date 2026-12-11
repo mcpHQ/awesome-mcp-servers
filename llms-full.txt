@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1378 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1379 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -6071,6 +6071,20 @@ Paragraph-level AI and synonym-spinner detector plus 5-pass fact-locked prose re
 - Transport: streamable-http, stdio
 - Auth: none, api-key
 - Streamable HTTP endpoint: https://clearprose.ai/mcp
+
+### Clinko
+
+Hosted Streamable HTTP MCP server with OAuth 2.1 for finding people and messaging mutual connections from an AI agent.
+
+- URL: https://github.com/billxfan/clinko-plugin
+- Language: Other
+- Provider: Clinko
+- Official: yes
+- Tags: networking, messaging, remote, oauth
+- Category: Communication and Productivity
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://clinko.ai/mcp
 
 ### ClipUGC
 
