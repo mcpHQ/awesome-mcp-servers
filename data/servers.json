@@ -31717,6 +31717,35 @@
     ]
   },
   {
+    "name": "Hàbil",
+    "url": "https://github.com/bartomeuagusti-prog/habil-api",
+    "description": "Remote MCP server for public holidays, business-day maths and business-hours SLA deadlines in 250 countries and 70+ market calendars, plus Spanish legal deadlines.",
+    "category": "utilities-and-examples",
+    "language": "JavaScript",
+    "provider": "CHEFANDVIP SL",
+    "tags": [
+      "holidays",
+      "business-days",
+      "calendar",
+      "sla",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/bartomeuagusti-prog/habil-api",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://habil-api.mute-bush-e248.workers.dev/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ]
+  },
+  {
     "name": "Scavenger Security Labs",
     "url": "https://api.leanupjs.org/docs",
     "description": "Pay-per-call x402 v2 Base USDC security audit MCP server exposing 8 live checks ($0.01-$0.05): EVM/Solana rug & hook audits, wallet risk, URL safety, npm/PyPI supply-chain, MCP server, and domain DNS/RDAP/TLS audits.",
