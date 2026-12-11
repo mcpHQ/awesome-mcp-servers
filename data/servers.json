@@ -31846,5 +31846,113 @@
     "auth": [
       "oauth"
     ]
+  },
+  {
+    "name": "ZeroLog Payment Monitor",
+    "url": "https://payment-monitor.zerolog.ch/api-docs",
+    "description": "Read-only MCP server for live status, incident timelines, and maintenance notices across Swiss and European payment rails including TWINT, SIC, PostFinance, SEPA, T2, and TIPS.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "ZeroLog",
+    "tags": [
+      "payments",
+      "status-monitoring",
+      "switzerland",
+      "sepa",
+      "remote"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://payment-monitor.zerolog.ch/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
+    "name": "ZeroLog Infrastructure Reference",
+    "url": "https://infrastructure-reference.zerolog.ch/api-docs",
+    "description": "Read-only MCP server for searching SNMP OIDs, IETF and vendor MIB trees, hardware events, and platform error codes with explicit ambiguity notices.",
+    "category": "cloud-and-infrastructure",
+    "language": "Other",
+    "provider": "ZeroLog",
+    "tags": [
+      "snmp",
+      "mib",
+      "oid",
+      "networking",
+      "remote"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://infrastructure-reference.zerolog.ch/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
+    "name": "ZeroLog Firmware Index",
+    "url": "https://firmware-index.zerolog.ch/api-docs",
+    "description": "Read-only MCP server for vendor-neutral hardware firmware lookups, security advisories, errata tracking, and lifecycle checks across servers, storage, networking, and UPS hardware.",
+    "category": "cloud-and-infrastructure",
+    "language": "Other",
+    "provider": "ZeroLog",
+    "tags": [
+      "firmware",
+      "hardware",
+      "security-advisories",
+      "infrastructure",
+      "remote"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://firmware-index.zerolog.ch/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
+    "name": "ZeroLog Public Records Observatory",
+    "url": "https://records.zerolog.ch/api",
+    "description": "Read-only MCP server for searching Swiss and European public procurement notices, parliamentary items, legal publications, and official gazettes with source provenance links.",
+    "category": "legal-and-court-data",
+    "language": "Other",
+    "provider": "ZeroLog",
+    "tags": [
+      "public-records",
+      "procurement",
+      "legislation",
+      "switzerland",
+      "remote"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://records.zerolog.ch/mcp"
+    },
+    "auth": [
+      "none"
+    ]
   }
 ]

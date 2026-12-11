@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1339 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1343 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -5542,6 +5542,38 @@ Self-hosted server for the complete Zabbix API: hosts, triggers, problems, graph
 - License: AGPL-3.0
 - Transport: stdio, streamable-http
 - Auth: oauth
+
+### ZeroLog Firmware Index
+
+Read-only MCP server for vendor-neutral hardware firmware lookups, security advisories, errata tracking, and lifecycle checks across servers, storage, networking, and UPS hardware.
+
+- URL: https://firmware-index.zerolog.ch/api-docs
+- Language: Other
+- Provider: ZeroLog
+- Official: yes
+- Tags: firmware, hardware, security-advisories, infrastructure, remote
+- Category: Cloud and Infrastructure
+- License: proprietary
+- Pricing: free
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://firmware-index.zerolog.ch/mcp
+
+### ZeroLog Infrastructure Reference
+
+Read-only MCP server for searching SNMP OIDs, IETF and vendor MIB trees, hardware events, and platform error codes with explicit ambiguity notices.
+
+- URL: https://infrastructure-reference.zerolog.ch/api-docs
+- Language: Other
+- Provider: ZeroLog
+- Official: yes
+- Tags: snmp, mib, oid, networking, remote
+- Category: Cloud and Infrastructure
+- License: proprietary
+- Pricing: free
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://infrastructure-reference.zerolog.ch/mcp
 
 ## Communication and Productivity
 
@@ -12831,6 +12863,22 @@ Read-only U.S. Code search, section retrieval, and title browsing with citations
 - Tags: legal, statutes, us-code, citations
 - Category: Legal and Court Data
 
+### ZeroLog Public Records Observatory
+
+Read-only MCP server for searching Swiss and European public procurement notices, parliamentary items, legal publications, and official gazettes with source provenance links.
+
+- URL: https://records.zerolog.ch/api
+- Language: Other
+- Provider: ZeroLog
+- Official: yes
+- Tags: public-records, procurement, legislation, switzerland, remote
+- Category: Legal and Court Data
+- License: proprietary
+- Pricing: free
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://records.zerolog.ch/mcp
+
 ## Security and Identity
 
 Secrets, vulnerability scanning, authentication, and security operations.
@@ -18006,6 +18054,22 @@ Read-only stdio MCP server for the ZeroAi storefront: search AI membership and C
 - Pricing: free
 - Transport: stdio
 - Auth: none
+
+### ZeroLog Payment Monitor
+
+Read-only MCP server for live status, incident timelines, and maintenance notices across Swiss and European payment rails including TWINT, SIC, PostFinance, SEPA, T2, and TIPS.
+
+- URL: https://payment-monitor.zerolog.ch/api-docs
+- Language: Other
+- Provider: ZeroLog
+- Official: yes
+- Tags: payments, status-monitoring, switzerland, sepa, remote
+- Category: Finance, Commerce, and Business Apps
+- License: proprietary
+- Pricing: free
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://payment-monitor.zerolog.ch/mcp
 
 ### Zovo Invoice Generator
 
