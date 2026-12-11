@@ -33665,5 +33665,55 @@
     "auth": [
       "none"
     ]
+  },
+  {
+    "name": "Creative Cut Comparison",
+    "url": "https://apify.com/apifmcpfactory/creative-cut-comparison",
+    "description": "Compare two of your own MP4 edits for opening and pacing against the same brief.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "video-editing",
+      "creative-review",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/creative-cut-comparison"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
+    "name": "News Coverage Evidence",
+    "url": "https://apify.com/apifmcpfactory/news-coverage-evidence",
+    "description": "Find source-linked GDELT coverage and GOV.UK announcements with dates and coverage notes.",
+    "category": "browsers-search-and-web-automation",
+    "language": "Other",
+    "provider": "HTF Agentic",
+    "tags": [
+      "news-research",
+      "source-verification",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/news-coverage-evidence"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
   }
 ]

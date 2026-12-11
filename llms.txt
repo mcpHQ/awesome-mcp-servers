@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1406 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1408 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -294,6 +294,7 @@ Links under each category point at the upstream project, docs, or registry page.
 - [MotionVideo](https://motionvideo.xyz/docs/mcp): Hosted MCP server for searching the motionvideo.xyz catalog of AI-made motion videos, pulling the original prompt behind an entry, and browsing motion tools and studios. (TypeScript, official)
 - [Multi-ATS Career Jobs MCP](https://apify.com/salmon_chaparral/ats-career-jobs-mcp): Auto-detect ATS boards (Greenhouse, Lever, Ashby, Workable, SmartRecruiters) and extract live open jobs via Streamable HTTP MCP. (TypeScript, official)
 - [Neeed Directory](https://neeed.directory/docs/api): Search curated software and digital products, create private listing drafts, and manage your own listings with OAuth. (TypeScript, official)
+- [News Coverage Evidence](https://apify.com/apifmcpfactory/news-coverage-evidence): Find source-linked GDELT coverage and GOV.UK announcements with dates and coverage notes. (Other)
 - [No Stairs Please](https://nostairsplease.com/mcp): Search 4,300+ under-400-capacity North American live music venues, room capacities, booking contacts, and tour routing via Streamable HTTP. (TypeScript, official)
 - [OpenData Best Web Data](https://github.com/kaneliu120/opendata-best-web-data-mcp): Remote MCP server with 298 tools for real-time structured data from 170 public websites (ecommerce, travel, jobs, real estate, local business). Pay per call in USDC via x402, priced per row; no account or API key. (Python, official)
 - [Outscraper MCP](https://mcp.outscraper.com/): Business catalog search, Google Maps scraping, reviews, and enrichment through a local Node bridge using an API key or the hosted OAuth MCP endpoint. (TypeScript, official)
@@ -840,6 +841,7 @@ Links under each category point at the upstream project, docs, or registry page.
 - [CoworkingView](https://coworkingview.com/en/mcp): Hosted, no-key, read-only MCP server for coworking spaces, private offices and city price medians in European and UAE cities. (Other, official)
 - [CrakSEO Search Console MCP](https://docs.crakseo.com/mcp-servers/search-console): Free remote MCP access to owned-site Google Search Console and Bing Webmaster data; CrakSEO authentication and authorization for the user's own properties required. (Other, official)
 - [CrakSEO SEO MCP](https://docs.crakseo.com/seo-mcp/connect): Hosted SEO MCP server for keyword research, SERP data, backlinks, rank tracking, site audits and local SEO, with pay-as-you-go API credits and a free balance check. (Other, official)
+- [Creative Cut Comparison](https://apify.com/apifmcpfactory/creative-cut-comparison): Compare two of your own MP4 edits for opening and pacing against the same brief. (Other)
 - [Cygnix SEO MCP](https://mcp.cygnixlabs.com): Hosted SEO and AI-search (AEO) audits with guided top-5 fixes and a before/after re-audit, plus llms.txt, keyword and Search Console tools; free tier and paid plans. (TypeScript, official)
 - [Datadog MCP Server](https://github.com/datadog-labs/mcp-server): Query metrics, logs, and monitors from Datadog via the official Datadog Labs MCP server. (Python, official)
 - [dbt MCP Server](https://github.com/dbt-labs/dbt-mcp): Run dbt models, tests, and documentation workflows via MCP. (Python, official)
