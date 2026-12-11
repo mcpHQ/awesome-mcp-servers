@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1331 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1332 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -9751,6 +9751,22 @@ Local server built into the Shotboard Mac app: search Meta and TikTok ads, extra
 - License: proprietary
 - Pricing: paid
 - Transport: streamable-http
+- Auth: none
+
+### ShotGuard
+
+Local zero-dependency stdio MCP server that lints AI video camera prompts against 10 physics rules (C01-C10) in 5ms, rewrites broken prompts, searches cinema movements, and generates character lock sheets for Kling, Runway, Sora & Veo.
+
+- URL: https://287523023qq-hue.github.io/ai-cinematic-skills/
+- Language: Python
+- Provider: Guopeng
+- Official: no
+- Tags: ai-video, prompt-engineering, kling, runway, local
+- Category: AI, Agents, and Memory
+- Repository: https://github.com/287523023qq-hue/camera-prompt-quickcheck
+- License: MIT
+- Pricing: free
+- Transport: stdio
 - Auth: none
 
 ### SightRadar Face Recognition API MCP
