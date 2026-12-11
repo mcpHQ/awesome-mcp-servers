@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1477 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1483 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -483,6 +483,21 @@ Zero-dependency MCP server that asks a second cloud or local OpenAI-compatible m
 - Pricing: free
 - Transport: stdio
 - Verified: 2026-11-25
+
+### ai-detector
+
+Flag AI-sounding copy in drafts, repos and live sites with explainable tell rules plus a local open-weights classifier. Also ships as a CLI and a git-push gate.
+
+- URL: https://github.com/CancelYourSaas/ai-detector
+- Language: TypeScript
+- Provider: CancelYourSaas
+- Official: no
+- Tags: ai-detection, writing, linting, cli
+- Category: Developer Tools and Code Intelligence
+- License: MIT
+- Pricing: free
+- Transport: stdio
+- Install: npx @cancelyoursaas/ai-detector
 
 ### AiSCent
 
@@ -7058,6 +7073,21 @@ Local MCP dating assistant that reviews Hinge profile prompts, reads your matche
 - Transport: stdio
 - Install: npx hinge-mcp
 
+### hookcut-mcp
+
+Turn long videos (podcasts, interviews, talks, streams) into branded, captioned vertical shorts. The agent reads the word-timed transcript, picks and scores the moments, and the clips render on your own computer.
+
+- URL: https://github.com/CancelYourSaas/hookcut-mcp
+- Language: Python
+- Provider: CancelYourSaas
+- Official: no
+- Tags: video, shorts, captions, clipping
+- Category: Communication and Productivity
+- License: MIT
+- Pricing: free
+- Transport: stdio
+- Install: npx @cancelyoursaas/hookcut-mcp
+
 ### HumanCalls
 
 A real person phones a US or Canadian business for your agent, asks your questions and returns typed answers, a summary, the recording and a transcript.
@@ -8070,6 +8100,21 @@ Connect AI clients to Process Street workflows, workflow runs, tasks, users, dat
 - Tags: workflows, tasks, process-management, operations
 - Category: Communication and Productivity
 
+### publishr-mcp
+
+Write, score and publish SEO articles: on-page SEO scoring and an AI-copy check, then saves drafts to WordPress, Ghost, Notion, Shopify, HubSpot or a webhook. No LLM API key needed.
+
+- URL: https://github.com/CancelYourSaas/publishr-mcp
+- Language: Python
+- Provider: CancelYourSaas
+- Official: no
+- Tags: seo, content, wordpress, ghost, cms
+- Category: Communication and Productivity
+- License: MIT
+- Pricing: free
+- Transport: stdio
+- Install: npx @cancelyoursaas/publishr-mcp
+
 ### Publora
 
 Hosted MCP server to draft, schedule and publish posts to LinkedIn, X, Instagram, Threads, TikTok, YouTube, Facebook, Bluesky, Mastodon and Telegram, with media uploads, post and profile stats, and agency workspaces with approvals.
@@ -8398,6 +8443,21 @@ Send messages and interact with Slack channels and workspaces.
 - Tags: slack, chat, team
 - Category: Communication and Productivity
 - Repository: https://github.com/modelcontextprotocol/servers-archived
+
+### slidecut-mcp
+
+Make TikTok and Instagram photo slideshows: the agent writes the slides, finds photos on Unsplash (free API key, optional), and slidecut renders one JPEG per slide (optionally an MP4).
+
+- URL: https://github.com/CancelYourSaas/slidecut-mcp
+- Language: Python
+- Provider: CancelYourSaas
+- Official: no
+- Tags: slideshow, tiktok, instagram, unsplash
+- Category: Communication and Productivity
+- License: MIT
+- Pricing: free
+- Transport: stdio
+- Install: npx @cancelyoursaas/slidecut-mcp
 
 ### Slidenaut
 
@@ -8953,6 +9013,21 @@ Official hosted server for drafting and scheduling Substack Notes, managing arti
 - Category: Communication and Productivity
 - Transport: streamable-http
 - Streamable HTTP endpoint: https://www.writestack.io/api/mcp/mcp
+
+### x-mcp
+
+Run your X (Twitter) account from your agent: find top posts and reply chances, draft, schedule and post, with your approval before anything goes out. Works through a small Chrome extension in your own logged-in browser, no paid X API.
+
+- URL: https://github.com/CancelYourSaas/x-mcp
+- Language: JavaScript
+- Provider: CancelYourSaas
+- Official: no
+- Tags: x, twitter, social-media, scheduling, chrome-extension
+- Category: Communication and Productivity
+- License: MIT
+- Pricing: free
+- Transport: stdio
+- Install: npx @cancelyoursaas/x-mcp
 
 ### Zebracat
 
@@ -13512,6 +13587,21 @@ Free MCP server and CLI for read-only access to Google Search Console: list prop
 - Auth: oauth
 - Install: npx @sensaiio/gsc
 - Verified: 2026-12-08
+
+### seo-mcp
+
+SEO and AI-search ranking server: Google Search Console, GA4, Bing Webmaster and IndexNow, plus site crawling, page speed, and AI-visibility checks for ChatGPT, Claude and Perplexity.
+
+- URL: https://github.com/CancelYourSaas/seo-mcp
+- Language: TypeScript
+- Provider: CancelYourSaas
+- Official: no
+- Tags: seo, search-console, ga4, bing, indexnow
+- Category: Data, Analytics, and BI
+- License: MIT
+- Pricing: free
+- Transport: stdio
+- Install: npx @cancelyoursaas/seo-mcp
 
 ### SEOclar
 
