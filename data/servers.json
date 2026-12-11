@@ -30267,5 +30267,33 @@
     "auth": [
       "none"
     ]
+  },
+  {
+    "name": "Workspace369",
+    "url": "https://workspace369.com/integrations/mcp/",
+    "description": "Official remote MCP server for Workspace369: manage CRM clients, proposals signed online, invoices, payments, projects, time tracking, and shared inbox with approval-gated client sends.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "Workspace369 LLC",
+    "tags": [
+      "crm",
+      "invoicing",
+      "proposals",
+      "remote",
+      "oauth"
+    ],
+    "official": true,
+    "repository": "https://github.com/Workspace369-LLC/workspace369-mcp",
+    "license": "proprietary",
+    "pricing": "paid",
+    "endpoints": {
+      "streamableHttp": "https://mcp.workspace369.com/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ]
   }
 ]
