@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1472-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1473-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -49,7 +49,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (52)
 - [Communication and Productivity](#communication-and-productivity) (202)
 - [AI, Agents, and Memory](#ai-agents-and-memory) (145)
-- [Data, Analytics, and BI](#data-analytics-and-bi) (210)
+- [Data, Analytics, and BI](#data-analytics-and-bi) (211)
 - [Legal and Court Data](#legal-and-court-data) (16)
 - [Security and Identity](#security-and-identity) (68)
 - [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (316)
@@ -1832,6 +1832,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `data-analytics` `analytics` `dashboard` `ide` `remote`
 - **[Global Database](https://api.globaldatabase.com/docs/v2/#mcp-server)** `Official` `Other` — Hosted MCP server for company profiles, financials, ownership, officers, business contacts and KYB checks, with browser-based OAuth authentication.  
   `company-data` `business-intelligence` `kyb` `oauth`
+- **[GlobalVisions Agent Data](https://github.com/lrnzsp/globalvisions-agent-data-mcp)** `Official` `Python` — 16 live data and compliance MCP tools (SEC EDGAR, Polymarket, DeFiLlama, ECB FX, US Treasury, Federal Register, ClinicalTrials, openFDA, EU TED, OSV CVEs, EU AI Act) with free previews and optional API keys.  
+  `finance` `sec-edgar` `compliance` `defi` `regulatory`
 - **[Globatics](https://globatics.live/docs/mcp)** `Official` `Other` — Read-only remote MCP server to query your own Globatics web analytics reports; a paid hosted tool, available on the Pro and Business plans.  
   `web-analytics` `privacy` `remote` `api-key`
 - **[GoAnyAPI MCP](https://goanyapi.com)** `Official` `Other` — Public SEO, website and ads data for agents: traffic, domain rating and history, backlinks, keywords, Google and Bing SERP, autocomplete, Google Trends, AdSense and Google Ads Transparency. ([source](https://github.com/GoAnyAPI/goanyapi-mcp))  
