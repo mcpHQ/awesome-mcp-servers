@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1363-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1364-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -47,7 +47,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (131)
 - [Filesystems and Documents](#filesystems-and-documents) (47)
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (51)
-- [Communication and Productivity](#communication-and-productivity) (186)
+- [Communication and Productivity](#communication-and-productivity) (187)
 - [AI, Agents, and Memory](#ai-agents-and-memory) (142)
 - [Data, Analytics, and BI](#data-analytics-and-bi) (171)
 - [Legal and Court Data](#legal-and-court-data) (15)
@@ -990,6 +990,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `fitness` `strength-training` `workouts` `remote` `oauth`
 - **[Discord MCP Server](https://github.com/SaseQ/discord-mcp)** `Python` — Read and send messages in Discord servers and channels.  
   `discord` `chat` `community`
+- **[DropSlop](https://github.com/DropSlop/dropslop-mcp)** `Official` `Python` — Hosted AI-writing checker that marks the sentences and phrases in a text that read as AI-written, so a person can fix them; the repo adds a stdio bridge that forwards to the hosted server; no key needed for a few calls a day.  
+  `writing` `ai-detection` `editing` `content` `remote`
 - **[EasyMail Pro](https://easymailpro.tech/mcp)** `Official` `JavaScript` — Local-first MCP server for EasyMail Pro that lets AI assistants search, read, extract attachments, draft, snooze, organize, and send email across Gmail, Outlook, and IMAP. ([source](https://github.com/mdsolutionsdk/easymailpro-mcp))  
   `email` `gmail` `outlook` `imap` `local-first`
 - **[EdgePost](https://github.com/gyq901545-rgb/edgepost)** `TypeScript` — Self-hosted mail domain on Cloudflare Workers + D1 for humans and AI agents. Features Hosted Remote MCP (Streamable HTTP) and local stdio MCP, prefix-scoped tokens, OTP/magic-link long-poll extraction, and HTMLRewriter prompt-injection s...  
