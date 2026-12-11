@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1395 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1396 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -959,6 +959,24 @@ Extracts structural C# context with Roslyn and builds an incremental knowledge g
 - Official: no
 - Tags: csharp, dotnet, roslyn, code-analysis
 - Category: Developer Tools and Code Intelligence
+
+### DiffCI
+
+Verification for AI coding agents: works out which tests and checks a change affects, runs them before push, and falls back to the full suite when the evidence is incomplete.
+
+- URL: https://diffci.com/mcp-server
+- Language: TypeScript
+- Provider: DiffCI
+- Official: yes
+- Tags: testing, ci, test-selection, coding-agents, remote
+- Category: Developer Tools and Code Intelligence
+- Repository: https://github.com/DiffCI/core
+- License: MIT
+- Pricing: free
+- Transport: stdio, streamable-http
+- Auth: none
+- Install: npx @diffci.com/diffci
+- Streamable HTTP endpoint: https://diffci.com/mcp/v1
 
 ### DNS Lookup MCP
 
