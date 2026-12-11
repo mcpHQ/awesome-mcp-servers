@@ -30496,5 +30496,33 @@
       "none",
       "api-key"
     ]
+  },
+  {
+    "name": "PostWharf",
+    "url": "https://postwharf.com/mcp",
+    "description": "Official hosted server to draft, schedule and publish posts to Instagram, TikTok, X, LinkedIn, YouTube, Facebook, Threads, Pinterest, Bluesky and Telegram, with a delivery receipt for each network.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "PostWharf",
+    "tags": [
+      "social-media",
+      "scheduling",
+      "publishing",
+      "remote",
+      "oauth"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth",
+      "api-key"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.postwharf.com/mcp"
+    }
   }
 ]
