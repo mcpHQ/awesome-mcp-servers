@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1464-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1467-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -49,7 +49,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (52)
 - [Communication and Productivity](#communication-and-productivity) (200)
 - [AI, Agents, and Memory](#ai-agents-and-memory) (145)
-- [Data, Analytics, and BI](#data-analytics-and-bi) (206)
+- [Data, Analytics, and BI](#data-analytics-and-bi) (209)
 - [Legal and Court Data](#legal-and-court-data) (16)
 - [Security and Identity](#security-and-identity) (68)
 - [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (315)
@@ -1832,6 +1832,10 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `bigquery` `gcp` `data`
 - **[Google Search Position Review](https://apify.com/apifmcpfactory/google-search-position-review)** `Other` — Compare domain positions and leading landing pages across two comparable Google Search samples.  
   `google-search` `serp` `remote`
+- **[Google Sheets Keyed Reconciliation](https://apify.com/apifmcpfactory/sheet-keyed-reconciliation)** `JavaScript` — Previews SKU-keyed changes to Google Sheets, checks approved writes against the destination, and exports the review.  
+  `google-sheets` `reconciliation` `remote`
+- **[Google Trends History Review](https://apify.com/apifmcpfactory/google-trends-history-review)** `JavaScript` — Compares supplied Google Trends CSVs or licensed archives for leading terms, missing periods, and source values.  
+  `google-trends` `analytics` `remote`
 - **[Gov Tenders MCP](https://github.com/GeminiGeorge22/gov-tenders-mcp)** `JavaScript` — Public-sector tenders, grants and awards (SAM.gov, Grants.gov, USAspending, UK Find a Tender, EU TED) plus Legistar city council agendas and minutes, each with its official source link.  
   `government` `tenders` `procurement` `grants`
 - **[Grafana MCP Server](https://github.com/grafana/mcp-grafana)** `Official` `Go` — Explore Grafana dashboards, alerts, and observability data.  
@@ -2002,6 +2006,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `seo` `analytics` `ai-visibility` `remote`
 - **[Serpier](https://serpier.com/mcp)** `Official` `TypeScript` — Hosted SEO server: track rankings, search traffic and AI visibility, monitor published links, browse vetted publishers and place link-building orders; OAuth sign-in.  
   `seo` `link-building` `ai-visibility` `remote` `oauth`
+- **[Sheet Transfer Review](https://apify.com/apifmcpfactory/sheet-transfer-review)** `JavaScript` — Previews a bounded Google Sheets transfer and verifies the values and types copied into a new tab.  
+  `google-sheets` `data-transfer` `remote`
 - **[Skald](https://github.com/spcaeo/skald)** `Official` `Python` — Self-hosted web analytics from your server access log, with a mostly read-only MCP server so an agent can ask which pages AI assistants fetched, how periods compare, and which days were withheld.  
   `web-analytics` `access-logs` `self-hosted` `ai-crawlers`
 - **[SlashYear](https://github.com/ctrl-maud/slashyear)** `Official` `JavaScript` — Look up history by year, date and country, plus world leaders, historical prices and No. 1 songs, each line cited to a Wikipedia revision.  

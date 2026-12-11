@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1464 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1467 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -896,6 +896,8 @@ Links under each category point at the upstream project, docs, or registry page.
 - [GoAnyAPI MCP](https://goanyapi.com): Public SEO, website and ads data for agents: traffic, domain rating and history, backlinks, keywords, Google and Bing SERP, autocomplete, Google Trends, AdSense and Google Ads Transparency. (Other, official)
 - [Google GenAI Toolbox](https://github.com/googleapis/genai-toolbox): Connect agents to BigQuery, Cloud SQL, Spanner, and other Google data sources. (Go, official)
 - [Google Search Position Review](https://apify.com/apifmcpfactory/google-search-position-review): Compare domain positions and leading landing pages across two comparable Google Search samples. (Other)
+- [Google Sheets Keyed Reconciliation](https://apify.com/apifmcpfactory/sheet-keyed-reconciliation): Previews SKU-keyed changes to Google Sheets, checks approved writes against the destination, and exports the review. (JavaScript)
+- [Google Trends History Review](https://apify.com/apifmcpfactory/google-trends-history-review): Compares supplied Google Trends CSVs or licensed archives for leading terms, missing periods, and source values. (JavaScript)
 - [Gov Tenders MCP](https://github.com/GeminiGeorge22/gov-tenders-mcp): Public-sector tenders, grants and awards (SAM.gov, Grants.gov, USAspending, UK Find a Tender, EU TED) plus Legistar city council agendas and minutes, each with its official source link. (JavaScript)
 - [Grafana MCP Server](https://github.com/grafana/mcp-grafana): Explore Grafana dashboards, alerts, and observability data. (Go, official)
 - [Growo child growth](https://usegrowo.com/mcp): Child growth reference tools for AI assistants: WHO and CDC percentiles, BMI-for-age, birth size for gestational age, corrected age and mid-parental height. Read-only and no auth; results carry no interpretation. (TypeScript, official)
@@ -981,6 +983,7 @@ Links under each category point at the upstream project, docs, or registry page.
 - [Sequential](https://www.usesequential.com/docs/agent-tools.md): Hosted MCP server for Sequential session replay and product analytics: query sessions, AI-judge findings, events, funnels, flows and retention, with OAuth sign-in. (TypeScript, official)
 - [Serpel](https://serpel.app/developers/mcp): Hosted SEO and AI-visibility MCP server for Google rankings, site audits, keyword research, Search Console opportunities, and AI citation monitoring. (TypeScript, official)
 - [Serpier](https://serpier.com/mcp): Hosted SEO server: track rankings, search traffic and AI visibility, monitor published links, browse vetted publishers and place link-building orders; OAuth sign-in. (TypeScript, official)
+- [Sheet Transfer Review](https://apify.com/apifmcpfactory/sheet-transfer-review): Previews a bounded Google Sheets transfer and verifies the values and types copied into a new tab. (JavaScript)
 - [Skald](https://github.com/spcaeo/skald): Self-hosted web analytics from your server access log, with a mostly read-only MCP server so an agent can ask which pages AI assistants fetched, how periods compare, and which days were withheld. (Python, official)
 - [SlashYear](https://github.com/ctrl-maud/slashyear): Look up history by year, date and country, plus world leaders, historical prices and No. 1 songs, each line cited to a Wikipedia revision. (JavaScript, official)
 - [Smarter.Poker MCP Server](https://github.com/Smarter-Poker/smarter-poker-mcp): Keyless stdio and streamable-HTTP server with 26 tools for poker hand and range equity, ICM, Nash push/fold charts, bankroll risk of ruin and US poker venue discovery. (JavaScript, official)
