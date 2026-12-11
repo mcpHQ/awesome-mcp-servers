@@ -32122,5 +32122,33 @@
     "endpoints": {
       "streamableHttp": "https://pay.followop.com.br/followop/mcp"
     }
+  },
+  {
+    "name": "supacrm",
+    "url": "https://github.com/alexandre-sarfati/supacrm",
+    "description": "Open-source CRM an AI assistant reads and writes: one row per person, everything said with them and the reminders you set, through two tools (ask and log); it never sends a message.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "supacrm",
+    "tags": [
+      "crm",
+      "contacts",
+      "sales",
+      "memory",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/alexandre-sarfati/supacrm",
+    "license": "AGPL-3.0",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.supacrm.ai/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
   }
 ]

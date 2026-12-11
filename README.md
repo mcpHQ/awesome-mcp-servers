@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1349-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1350-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -52,7 +52,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Data, Analytics, and BI](#data-analytics-and-bi) (169)
 - [Legal and Court Data](#legal-and-court-data) (15)
 - [Security and Identity](#security-and-identity) (62)
-- [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (297)
+- [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (298)
 - [Utilities and Examples](#utilities-and-examples) (74)
 - [Logistics and Shipping](#logistics-and-shipping) (5)
 
@@ -2605,6 +2605,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `wigs` `hair-loss` `shopping` `aliexpress` `multilingual`
 - **[Subnano](https://subnano.ai/mcp)** `Official` `JavaScript` — Search free and paid digital work, datasets, templates, and open Requests on Subnano via keyless Streamable HTTP MCP or local stdio with Nano (XNO) and Base USDC (x402). ([source](https://github.com/subnano-ai/hermes-plugin))  
   `marketplace` `x402` `nano` `datasets` `remote`
+- **[supacrm](https://github.com/alexandre-sarfati/supacrm)** `Official` `TypeScript` — Open-source CRM an AI assistant reads and writes: one row per person, everything said with them and the reminders you set, through two tools (ask and log); it never sends a message.  
+  `crm` `contacts` `sales` `memory` `remote`
 - **[SwapWallet](https://github.com/SwapWallet/swapwallet-mcp)** `Official` `Kotlin` — Crypto exchange account: balances, P&L, history and deposit addresses, plus swaps, transfers and withdrawals the user approves in Telegram.  
   `crypto` `wallet` `finance` `oauth` `remote`
 - **[Synci](https://github.com/synciio/synci-mcp)** `Official` `Other` — Read-only bank, brokerage, and crypto accounts: balances, transactions, holdings, and connection health.  
