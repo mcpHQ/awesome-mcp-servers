@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1387 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1388 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -19153,6 +19153,22 @@ Geocoding, directions, and place search via Google Maps.
 - Tags: maps, location, geo
 - Category: Utilities and Examples
 - Repository: https://github.com/modelcontextprotocol/servers-archived
+
+### GrooveSheet
+
+Search GrooveSheet's library of AI transcriptions for songs and get sheet music, MIDI, isolated stems, PDF and Guitar Pro links.
+
+- URL: https://www.groovesheet.net/developers/docs
+- Language: Other
+- Provider: GrooveSheet (Kelin Studio Pte. Ltd.)
+- Official: yes
+- Tags: music, sheet-music, midi, stems, remote
+- Category: Utilities and Examples
+- Repository: https://github.com/groovesheet/groovesheet-mcp
+- License: MIT
+- Transport: streamable-http
+- Auth: none, oauth
+- Streamable HTTP endpoint: https://api.groovesheet.net/mcp/public
 
 ### Hàbil
 
