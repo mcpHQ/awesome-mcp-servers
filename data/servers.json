@@ -31715,5 +31715,34 @@
     "auth": [
       "none"
     ]
+  },
+  {
+    "name": "Hàbil",
+    "url": "https://github.com/bartomeuagusti-prog/habil-api",
+    "description": "Remote MCP server for public holidays, business-day maths and business-hours SLA deadlines in 250 countries and 70+ market calendars, plus Spanish legal deadlines.",
+    "category": "utilities-and-examples",
+    "language": "JavaScript",
+    "provider": "CHEFANDVIP SL",
+    "tags": [
+      "holidays",
+      "business-days",
+      "calendar",
+      "sla",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/bartomeuagusti-prog/habil-api",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://habil-api.mute-bush-e248.workers.dev/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ]
   }
 ]
