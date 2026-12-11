@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1377 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1378 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -6088,6 +6088,21 @@ Makes vertical UGC videos for mobile apps with an AI influencer who keeps the sa
 - Auth: api-key, oauth
 - Install: npx clipugc
 - Streamable HTTP endpoint: https://clipugc.com/mcp
+
+### cloudmail Email MCP Server
+
+Official cloudmail email server: read, search, draft, send, reply, forward and schedule email on your own domain, and manage labels, rules and agent inboxes, with every send held for approval.
+
+- URL: https://github.com/cloudmail-hq/email-mcp-server
+- Language: TypeScript
+- Provider: cloudmail
+- Official: yes
+- Tags: email, inbox, smtp, agents
+- Category: Communication and Productivity
+- License: MIT
+- Transport: stdio, streamable-http
+- Auth: api-key, oauth
+- Install: npx @cloudmail/email-mcp-server
 
 ### CodeDesign
 
