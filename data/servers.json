@@ -31526,5 +31526,30 @@
     "auth": [
       "oauth"
     ]
+  },
+  {
+    "name": "Ultra",
+    "url": "https://www.ultramcp.com",
+    "repository": "https://github.com/ultramcp/ultra-plugins",
+    "description": "Connects assistants to a team's Ultra workspace so they can search and update team knowledge, use shared skills, and create or find work cards.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "Ultra",
+    "tags": [
+      "knowledge-base",
+      "skills",
+      "remote",
+      "oauth"
+    ],
+    "official": true,
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://www.ultramcp.com/mcp"
+    }
   }
 ]
