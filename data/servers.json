@@ -30524,5 +30524,34 @@
     "endpoints": {
       "streamableHttp": "https://mcp.postwharf.com/mcp"
     }
+  },
+  {
+    "name": "A7s.ai",
+    "url": "https://a7s.ai/docs/mcp",
+    "description": "Web and AI traffic analytics MCP server with 41 tools for real-time visitors, AI crawler tracking (25+ bots), Stripe/Creem/Waffo/Dodo revenue attribution, and Search Console SEO data.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "A7s.ai",
+    "tags": [
+      "analytics",
+      "seo",
+      "ai-crawlers",
+      "revenue",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/A7s-AI/a7s",
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://a7s.ai/mcp"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
   }
 ]
