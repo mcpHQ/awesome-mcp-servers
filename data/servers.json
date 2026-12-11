@@ -32409,5 +32409,33 @@
       "oauth"
     ],
     "verified": "2026-12-08"
+  },
+  {
+    "name": "Itsha",
+    "url": "https://itsha.com/mcp/docs",
+    "description": "Hosted MCP server for the Itsha life workspace: read, add and update to-do lists, reminders, notes, planners and trackers.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "Itsha",
+    "tags": [
+      "tasks",
+      "notes",
+      "reminders",
+      "productivity",
+      "oauth"
+    ],
+    "official": true,
+    "repository": "https://github.com/vishnuc/itsha-claude-plugin",
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://itsha.com/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
   }
 ]

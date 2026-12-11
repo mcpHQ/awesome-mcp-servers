@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1359-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1360-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -47,7 +47,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (131)
 - [Filesystems and Documents](#filesystems-and-documents) (47)
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (51)
-- [Communication and Productivity](#communication-and-productivity) (185)
+- [Communication and Productivity](#communication-and-productivity) (186)
 - [AI, Agents, and Memory](#ai-agents-and-memory) (141)
 - [Data, Analytics, and BI](#data-analytics-and-bi) (170)
 - [Legal and Court Data](#legal-and-court-data) (15)
@@ -1052,6 +1052,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `events` `registration` `email` `guests` `check-in`
 - **[InsertChat](https://insertchat.com)** `Official` `TypeScript` — AI receptionist and AI chatbot: triage calls and chats that need you, draft replies, look up leads, review reports, and train your assistant on web pages.  
   `customer-support` `receptionist` `crm` `remote` `oauth`
+- **[Itsha](https://itsha.com/mcp/docs)** `Official` `TypeScript` — Hosted MCP server for the Itsha life workspace: read, add and update to-do lists, reminders, notes, planners and trackers. ([source](https://github.com/vishnuc/itsha-claude-plugin))  
+  `tasks` `notes` `reminders` `productivity` `oauth`
 - **[iTutorOnline](https://itutoronline.com/book-a-tutor-with-ai)** `Official` `TypeScript` — Hosted MCP server to search ID-checked human tutors by subject, language and price and prepare a booking the user confirms. ([source](https://github.com/LouisVanh/itutoronline-mcp))  
   `education` `tutoring` `booking` `remote`
 - **[Juncts](https://juncts.com/docs/mcp-cloud-connectors?utm_source=mcphq&utm_medium=directory&utm_campaign=authority)** `Official` `TypeScript` — Hosted MCP server for a LinkedIn, X, Instagram, WhatsApp and Telegram inbox: read, search and label conversations and save reply drafts. Needs the Juncts inbox open in a desktop browser.  
