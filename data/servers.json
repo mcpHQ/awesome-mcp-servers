@@ -35766,8 +35766,8 @@
     "transport": [
       "stdio"
     ],
-    "auth": "none",
-    "endpoints": []
+    "auth": [],
+    "endpoints": {}
   },
   {
     "name": "Kopachelli x402 API Fleet MCP",
@@ -35788,7 +35788,7 @@
     "transport": [
       "stdio"
     ],
-    "auth": "none",
-    "endpoints": []
+    "auth": [],
+    "endpoints": {}
   }
 ]
