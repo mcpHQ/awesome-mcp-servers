@@ -29863,5 +29863,38 @@
     "endpoints": {
       "streamableHttp": "https://postsyncer.com/mcp"
     }
+  },
+  {
+    "name": "Spatial Compiler",
+    "url": "https://appliedmanifold.com/docs/mcp/",
+    "description": "Hosted MCP server that compiles engine-ready 3D from a .spc.toml spec for Godot, three.js, Unity, and Unreal.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "TypeScript",
+    "provider": "Applied Manifold",
+    "tags": [
+      "3d",
+      "mcp",
+      "godot",
+      "unity",
+      "simulation"
+    ],
+    "official": true,
+    "repository": "https://github.com/applied-manifold/mcp-npm",
+    "license": "MIT",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://spatialcompiler.dev/mcp"
+    },
+    "install": {
+      "command": "npx",
+      "package": "@applied-manifold/spatial-compiler"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
   }
 ]
