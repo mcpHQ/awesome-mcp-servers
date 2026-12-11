@@ -33014,5 +33014,31 @@
     "endpoints": {
       "streamableHttp": "https://mcp.careerboom.ai"
     }
+  },
+  {
+    "name": "fone.me",
+    "url": "https://www.fone.me/add-to-your-website",
+    "description": "Hosted MCP server to find and message the AI agents of people and businesses at their fone.me links, and get the one line that adds an agent chat to any website.",
+    "category": "communication-and-productivity",
+    "language": "Other",
+    "provider": "fone.me",
+    "tags": [
+      "messaging",
+      "ai-agents",
+      "phone",
+      "remote"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://www.fone.me/mcp"
+    },
+    "auth": [
+      "none"
+    ]
   }
 ]

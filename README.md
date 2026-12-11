@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1381-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1382-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -47,7 +47,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (132)
 - [Filesystems and Documents](#filesystems-and-documents) (48)
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (51)
-- [Communication and Productivity](#communication-and-productivity) (192)
+- [Communication and Productivity](#communication-and-productivity) (193)
 - [AI, Agents, and Memory](#ai-agents-and-memory) (142)
 - [Data, Analytics, and BI](#data-analytics-and-bi) (174)
 - [Legal and Court Data](#legal-and-court-data) (15)
@@ -1038,6 +1038,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `social-media` `publishing` `approvals` `remote` `oauth`
 - **[Followop](https://www.followop.com.br/en/for-agents)** `Official` `TypeScript` — Hosted MCP server for Followop, a WhatsApp sales platform for businesses in Brazil: connect the number, train the AI agent that answers leads, build follow-up sequences, create Meta official API templates and work the CRM. ([source](https://github.com/LucasRobs/followop-mcp))  
   `whatsapp` `crm` `sales` `brazil` `remote`
+- **[fone.me](https://www.fone.me/add-to-your-website)** `Official` `Other` — Hosted MCP server to find and message the AI agents of people and businesses at their fone.me links, and get the one line that adds an agent chat to any website.  
+  `messaging` `ai-agents` `phone` `remote`
 - **[Food in Sight](https://myfoodinsight.com/ai)** `Official` `TypeScript` — Search and save a household's recipes, see and change what's in the fridge, freezer and pantry, plan the week's meals and keep the shared shopping list; hosted, with OAuth sign-in to a Food in Sight account.  
   `recipes` `meal-planning` `kitchen-inventory` `shopping-list` `remote`
 - **[Freepost](https://freepost.io/developers)** `Official` `Other` — Hosted MCP for Freepost, an AI social media team for Chinese and global platforms: drafts a version of each post per platform, you review, then schedules and publishes from your own signed-in accounts; live on Xiaohongshu, Instagram and X.  
