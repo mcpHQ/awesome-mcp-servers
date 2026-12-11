@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1408 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1409 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -10699,6 +10699,24 @@ AI website builder, 3D model generator, and Roblox Studio asset pipeline MCP ser
 - Category: AI, Agents, and Memory
 - Transport: streamable-http
 - Streamable HTTP endpoint: https://waspes.com/api/mcp
+
+### WikiDrive MCP
+
+Cross-AI plain-text working rules and procedural memory synced across ChatGPT, Claude Code, Cursor, Codex, and Gemini CLI with automatic [SECRET] masking and one-step undo.
+
+- URL: https://github.com/wikidrive-app/wikidrive-mcp
+- Language: JavaScript
+- Provider: WikiDrive
+- Official: yes
+- Tags: memory, rules, procedural-memory, oauth, remote
+- Category: AI, Agents, and Memory
+- License: MIT
+- Pricing: freemium
+- Transport: stdio, streamable-http
+- Auth: oauth
+- Install: npx wikidrive-mcp
+- Verified: 2026-12-06
+- Streamable HTTP endpoint: https://wikidrive.app/mcp
 
 ### Wiro AI
 

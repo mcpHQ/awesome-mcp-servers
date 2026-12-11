@@ -33715,5 +33715,39 @@
       "oauth",
       "api-key"
     ]
+  },
+  {
+    "name": "WikiDrive MCP",
+    "url": "https://github.com/wikidrive-app/wikidrive-mcp",
+    "description": "Cross-AI plain-text working rules and procedural memory synced across ChatGPT, Claude Code, Cursor, Codex, and Gemini CLI with automatic [SECRET] masking and one-step undo.",
+    "category": "ai-agents-and-memory",
+    "language": "JavaScript",
+    "provider": "WikiDrive",
+    "tags": [
+      "memory",
+      "rules",
+      "procedural-memory",
+      "oauth",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/wikidrive-app/wikidrive-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://wikidrive.app/mcp"
+    },
+    "install": {
+      "command": "npx",
+      "package": "wikidrive-mcp"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "verified": "2026-12-06"
   }
 ]
