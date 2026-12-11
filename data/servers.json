@@ -33584,5 +33584,30 @@
     "auth": [
       "none"
     ]
+  },
+  {
+    "name": "Keiki",
+    "url": "https://onkeiki.com/content/imessage-api-for-ai-products",
+    "description": "Hosted MCP server that lets an agent text people over iMessage: share an sms: link, wait for the next message, read and reply to messages, and send tapbacks, stickers and files natively.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "Keiki",
+    "tags": [
+      "imessage",
+      "messaging",
+      "sms",
+      "remote"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://onkeiki.com/api/v1/harness/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
   }
 ]
