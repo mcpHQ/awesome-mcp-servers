@@ -32937,5 +32937,29 @@
       "api-key",
       "oauth"
     ]
+  },
+  {
+    "name": "Clinko",
+    "url": "https://github.com/billxfan/clinko-plugin",
+    "description": "Hosted Streamable HTTP MCP server with OAuth 2.1 for finding people and messaging mutual connections from an AI agent.",
+    "category": "communication-and-productivity",
+    "language": "Other",
+    "provider": "Clinko",
+    "tags": [
+      "networking",
+      "messaging",
+      "remote",
+      "oauth"
+    ],
+    "official": true,
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://clinko.ai/mcp"
+    }
   }
 ]

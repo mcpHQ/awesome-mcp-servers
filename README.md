@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1378-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1379-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -47,7 +47,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (131)
 - [Filesystems and Documents](#filesystems-and-documents) (48)
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (51)
-- [Communication and Productivity](#communication-and-productivity) (190)
+- [Communication and Productivity](#communication-and-productivity) (191)
 - [AI, Agents, and Memory](#ai-agents-and-memory) (142)
 - [Data, Analytics, and BI](#data-analytics-and-bi) (174)
 - [Legal and Court Data](#legal-and-court-data) (15)
@@ -974,6 +974,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `marketing` `seo` `outreach` `email` `oauth`
 - **[ClearProse](https://clearprose.ai/developers)** `Official` `JavaScript` — Paragraph-level AI and synonym-spinner detector plus 5-pass fact-locked prose rewriter with zero-signup MCP onboarding. ([source](https://github.com/crazyleg/clearprose-mcp))  
   `writing` `ai-detector` `prose` `editing`
+- **[Clinko](https://github.com/billxfan/clinko-plugin)** `Official` `Other` — Hosted Streamable HTTP MCP server with OAuth 2.1 for finding people and messaging mutual connections from an AI agent.  
+  `networking` `messaging` `remote` `oauth`
 - **[ClipUGC](https://github.com/clipugc/ClipUGC-CLI)** `Official` `TypeScript` — Makes vertical UGC videos for mobile apps with an AI influencer who keeps the same face, then merges the app screen recording and a hook into the video.  
   `video` `ai-influencer` `ugc` `social-media` `remote`
 - **[cloudmail Email MCP Server](https://github.com/cloudmail-hq/email-mcp-server)** `Official` `TypeScript` — Official cloudmail email server: read, search, draft, send, reply, forward and schedule email on your own domain, and manage labels, rules and agent inboxes, with every send held for approval.  
