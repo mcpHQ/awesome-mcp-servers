@@ -33293,5 +33293,31 @@
     "repository": "https://github.com/little7-qaq/geofix-llmstxt-toolkit",
     "license": "MIT",
     "pricing": "free"
+  },
+  {
+    "name": "Thred MCP",
+    "url": "https://www.npmjs.com/package/thred-mcp",
+    "description": "Lets Claude, ChatGPT and other MCP clients read and work with a Thred Ledger: invoices, bills, payments, bank transactions, journal entries and reports.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "Thred",
+    "tags": [
+      "accounting",
+      "bookkeeping",
+      "invoices",
+      "finance"
+    ],
+    "official": true,
+    "license": "MIT",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "thred-mcp"
+    },
+    "auth": [
+      "api-key"
+    ]
   }
 ]
