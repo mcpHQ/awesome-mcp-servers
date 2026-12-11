@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1344-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1345-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -43,7 +43,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 
 - [Official and Reference Servers](#official-and-reference) (11)
 - [Databases and Storage](#databases-and-storage) (20)
-- [Developer Tools and Code Intelligence](#developer-tools-and-code-intelligence) (143)
+- [Developer Tools and Code Intelligence](#developer-tools-and-code-intelligence) (144)
 - [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (130)
 - [Filesystems and Documents](#filesystems-and-documents) (46)
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (51)
@@ -302,6 +302,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `mcp` `proxy` `pool` `api-keys` `rate-limiting`
 - **[mcp-probe-kit](https://github.com/mybolide/mcp-probe-kit)** `TypeScript` — Spec-driven dev workflow MCP server: start_feature/start_bugfix orchestration, resumable plans, a converge gate requiring requirements, spec, test and review evidence, and cross-session history. Install with npx -y mcp-probe-kit@latest.  
   `spec-driven-development` `workflow` `coding-agents` `npm`
+- **[MCPfinder](https://mcpfinder.dev/)** `JavaScript` — MCP server that finds MCP servers: searches the Official MCP Registry and Glama, shows trust signals for each candidate, and writes the client install config. Local stdio via npx, or hosted Streamable HTTP. ([source](https://github.com/mcpfinder/mcpfinder))  
+  `discovery` `registry` `search` `install-config` `devtools`
 - **[mcpserverlist-mcp](https://github.com/sudomichael/mcpserverlist-mcp)** `Official` `TypeScript` — Check if your MCP server is ready for MCP directories, then get it submitted and keep every listing up to date.  
   `developer-tools` `directory-submission` `remote`
 - **[minecraftkit](https://github.com/SalyyS1/minecraftkit)** `Python` — Offline Minecraft Paper, Folia, Gradle build, pack overlay, and RPG plugin API catalog MCP server with Folia migration and server log diagnostics.  

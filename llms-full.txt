@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1344 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1345 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -1486,6 +1486,24 @@ Spec-driven dev workflow MCP server: start_feature/start_bugfix orchestration, r
 - Tags: spec-driven-development, workflow, coding-agents, npm
 - Category: Developer Tools and Code Intelligence
 - Install: npx mcp-probe-kit
+
+### MCPfinder
+
+MCP server that finds MCP servers: searches the Official MCP Registry and Glama, shows trust signals for each candidate, and writes the client install config. Local stdio via npx, or hosted Streamable HTTP.
+
+- URL: https://mcpfinder.dev/
+- Language: JavaScript
+- Provider: MCPfinder
+- Official: no
+- Tags: discovery, registry, search, install-config, devtools
+- Category: Developer Tools and Code Intelligence
+- Repository: https://github.com/mcpfinder/mcpfinder
+- License: AGPL-3.0
+- Pricing: free
+- Transport: stdio, streamable-http
+- Auth: none
+- Install: npx @mcpfinder/server
+- Streamable HTTP endpoint: https://mcpfinder.dev/mcp
 
 ### mcpserverlist-mcp
 
