@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1332-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1333-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -53,7 +53,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Legal and Court Data](#legal-and-court-data) (14)
 - [Security and Identity](#security-and-identity) (62)
 - [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (295)
-- [Utilities and Examples](#utilities-and-examples) (70)
+- [Utilities and Examples](#utilities-and-examples) (71)
 - [Logistics and Shipping](#logistics-and-shipping) (4)
 
 <a id="official-and-reference"></a>
@@ -2746,6 +2746,8 @@ Helpful utilities, templates, and starter servers for learning MCP.
   `creative` `randomness` `remote`
 - **[Movoa](https://movoa.ai/)** `Official` `TypeScript` — Unlimited AI video generator with sound: hosted Remote MCP server for text-to-video and image-to-video with native audio via MiniMax H3, Seedance 2.5, and Veo 3.1 Fast. ([source](https://github.com/abirhasan7636/movoa-video-skill))  
   `ai-video` `text-to-video` `image-to-video` `remote`
+- **[Music Tutor](https://musictutor.app)** `Official` `TypeScript` — Free hosted remote MCP server for interactive Verovio sheet music notation, piano and guitar audio playback, chord and scale diagrams, classical harmony examples, graded sight-reading, part-writing checks, and ear-training quizzes.  
+  `music` `music-theory` `sheet-music` `education` `remote`
 - **[NENE Video](https://github.com/tengbot/nene-video-mcp)** `Official` `TypeScript` — Zero-auth remote MCP server for generating AI videos (Kling 4.0, Seedance 2.5, MiniMax H3, Gemini Omni 1.2), free preview images, and 60fps motion graphics storyboards.  
   `ai-video` `motion-graphics` `image-generation` `remote`
 - **[Nestbolt](https://github.com/skulitom/Nestbolt)** `Rust` — Nests 2D SVG/DXF parts on fixed sheets for laser, CNC, plasma and waterjet cutting, with validated layouts and per-sheet SVG/DXF export.  
