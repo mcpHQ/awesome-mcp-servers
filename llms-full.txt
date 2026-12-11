@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1296 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1298 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -499,6 +499,19 @@ Official hosted MCP server for Animate4Me: turn your picture into a ready Spine 
 - Transport: streamable-http
 - Auth: oauth, api-key
 - Streamable HTTP endpoint: https://animate4me.com/mcp
+
+### Antigravity Codex Monitor
+
+Dispatch and steer local Codex CLI and DeepSeek Harness tasks from the Antigravity side panel, with live progress.
+
+- URL: https://github.com/Lyl101010/antigravity-codex-monitor
+- Language: Python
+- Provider: Community
+- Official: no
+- Tags: antigravity, codex, mcp-app
+- Category: Developer Tools and Code Intelligence
+- License: MIT
+- Transport: stdio
 
 ### anylocale
 
@@ -5617,6 +5630,22 @@ Remote MCP server that lets an agent phone US and Canadian businesses: it works 
 - Category: Communication and Productivity
 - Transport: streamable-http
 - Streamable HTTP endpoint: https://callforme.tel/mcp
+
+### Calorie Cub
+
+Log meals, calories, and macros in a private food diary backed by USDA data and menus from 70+ US restaurant chains.
+
+- URL: https://caloriecub.com/calorie-tracker-mcp-server
+- Language: TypeScript
+- Provider: Intuico Digital
+- Official: yes
+- Tags: nutrition, calories, food-diary, health
+- Category: Communication and Productivity
+- Repository: https://github.com/intuico/calorie-cub-mcp
+- License: MIT
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: oauth
 
 ### Campfire SMS
 
