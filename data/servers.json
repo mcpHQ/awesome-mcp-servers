@@ -30854,5 +30854,31 @@
       "oauth",
       "api-key"
     ]
+  },
+  {
+    "name": "G Maps Crawl",
+    "url": "https://gmapscrawl.com/google-maps-scraper-mcp",
+    "description": "Search public Google Maps business listings by keyword and location and return structured addresses, websites, phone numbers, ratings, and other available listing details.",
+    "category": "browsers-search-and-web-automation",
+    "language": "TypeScript",
+    "provider": "G Maps Crawl",
+    "tags": [
+      "google-maps",
+      "local-business",
+      "search",
+      "lead-generation",
+      "remote"
+    ],
+    "official": true,
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://gmapscrawl.com/api/mcp"
+    },
+    "auth": [
+      "api-key"
+    ]
   }
 ]
