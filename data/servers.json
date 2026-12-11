@@ -32578,5 +32578,34 @@
     "auth": [
       "oauth"
     ]
+  },
+  {
+    "name": "AxiVault Security & DeFi x402 MCP",
+    "url": "https://x402.yyfhub.space/docs",
+    "description": "Remote and local MCP server for EVM bytecode audits, GHSA/EPSS supply-chain gates, Rollup EIP-4844/Celestia DA quotes, CoW Swap MEV, and DeFi risk feeds with free samples and x402 Base USDC calls.",
+    "category": "security-and-identity",
+    "language": "Python",
+    "provider": "Axi Security & Alpha Labs",
+    "tags": [
+      "evm-security",
+      "supply-chain",
+      "defi",
+      "x402",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit",
+    "license": "MIT",
+    "pricing": "freemium",
+    "endpoints": {
+      "streamableHttp": "https://x402.yyfhub.space/mcp"
+    },
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "auth": [
+      "none"
+    ]
   }
 ]
