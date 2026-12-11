@@ -35713,5 +35713,38 @@
       "command": "npx",
       "package": "@cancelyoursaas/x-mcp"
     }
+  },
+  {
+    "name": "500Toolbox",
+    "url": "https://www.npmjs.com/package/@500toolbox/mcp",
+    "description": "Hosted MCP server exposing 30 tools for PDF and image processing, file and data conversion, web and SEO checks, text and developer utilities, and calculators.",
+    "category": "utilities-and-examples",
+    "language": "JavaScript",
+    "provider": "500Toolbox",
+    "tags": [
+      "pdf",
+      "image-processing",
+      "file-conversion",
+      "seo",
+      "calculators"
+    ],
+    "official": true,
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "auth": [
+      "api-key",
+      "oauth"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@500toolbox/mcp"
+    },
+    "endpoints": {
+      "streamableHttp": "https://api.500toolbox.com/api/v1/mcp"
+    }
   }
 ]

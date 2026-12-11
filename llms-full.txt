@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1487 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1488 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -20261,6 +20261,23 @@ Validates and creates German ZUGFeRD 2.4 PDF/A-3 and XRechnung 3.0.2 e-invoices 
 ## Utilities and Examples
 
 Helpful utilities, templates, and starter servers for learning MCP.
+
+### 500Toolbox
+
+Hosted MCP server exposing 30 tools for PDF and image processing, file and data conversion, web and SEO checks, text and developer utilities, and calculators.
+
+- URL: https://www.npmjs.com/package/@500toolbox/mcp
+- Language: JavaScript
+- Provider: 500Toolbox
+- Official: yes
+- Tags: pdf, image-processing, file-conversion, seo, calculators
+- Category: Utilities and Examples
+- License: MIT
+- Pricing: freemium
+- Transport: stdio, streamable-http
+- Auth: api-key, oauth
+- Install: npx @500toolbox/mcp
+- Streamable HTTP endpoint: https://api.500toolbox.com/api/v1/mcp
 
 ### A2ASearch MCP
 
