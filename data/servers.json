@@ -13507,6 +13507,32 @@
     ]
   },
   {
+    "name": "RunningCompass",
+    "url": "https://www.runningcompass.com/",
+    "description": "Find running events by location, date or distance and look up public race and registration details in English or German.",
+    "category": "utilities-and-examples",
+    "language": "TypeScript",
+    "provider": "RunningCompass",
+    "tags": [
+      "running",
+      "races",
+      "sports",
+      "events"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.runningcompass.com/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Present of AI",
     "url": "https://presentofai.com/mcp",
     "description": "Read-only remote MCP server exposing an open CC BY 4.0 AI timeline dataset (5,200+ events from 1,360+ publishers), a daily 16,700+ AI jobs tracker, and AI industry news.",
