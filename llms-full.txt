@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1404 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1405 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -16119,6 +16119,22 @@ Read-only bilingual finance news server covering China and global markets with h
 - Auth: none
 - Verified: 2026-12-02
 - Streamable HTTP endpoint: https://finhot.wangdada8208.xyz/api/mcp
+
+### Firmkit
+
+Hosted MCP server where your AI starts and runs a company with you: website and app hosting, own domain, company email, Stripe payments, analytics and Git repos.
+
+- URL: https://firmkit.cc/docs
+- Language: TypeScript
+- Provider: Firmkit
+- Official: yes
+- Tags: business, hosting, email, payments, remote
+- Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/janwilmake/openpolsia
+- License: AGPL-3.0
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://firmkit.cc/mcp?ref=mcphq
 
 ### FirstSales MCP
 
