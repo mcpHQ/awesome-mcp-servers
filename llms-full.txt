@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1301 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1303 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -3029,6 +3029,21 @@ Fast, affordable access to Google search, YouTube data, and YouTube video/audio 
 - Transport: stdio
 - Auth: api-key
 - Install: npx @flashdata-dev/mcp
+
+### G Maps Crawl
+
+Search public Google Maps business listings by keyword and location and return structured addresses, websites, phone numbers, ratings, and other available listing details.
+
+- URL: https://gmapscrawl.com/google-maps-scraper-mcp
+- Language: TypeScript
+- Provider: G Maps Crawl
+- Official: yes
+- Tags: google-maps, local-business, search, lead-generation, remote
+- Category: Browsers, Search, and Web Automation
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: api-key
+- Streamable HTTP endpoint: https://gmapscrawl.com/api/mcp
 
 ### Geekflare MCP Server
 
@@ -7955,6 +7970,24 @@ Hosted MCP gateway that connects Claude, ChatGPT, Codex and Cursor to tools from
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://ai.agentik.cc/mcp
+
+### AgentScout
+
+Free, read-only remote MCP for searching a curated directory of 6,300+ AI agent tools and 3,200+ MCP servers.
+
+- URL: https://agentscouthq.com/mcp/connect.html
+- Language: JavaScript
+- Provider: AgentScout
+- Official: yes
+- Tags: directory, search, agents, mcp, remote
+- Category: AI, Agents, and Memory
+- Repository: https://github.com/Clampdown-web/agentscout-mcp
+- License: MIT
+- Pricing: free
+- Transport: streamable-http
+- Auth: none
+- Verified: 2026-12-10
+- Streamable HTTP endpoint: https://mcp.agentscouthq.com/mcp
 
 ### agentsvc.io
 

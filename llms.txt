@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1301 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1303 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -248,6 +248,7 @@ Links under each category point at the upstream project, docs, or registry page.
 - [FindAIforWork](https://findaiforwork.com/llms.txt): Read-only MCP server for a human-reviewed AI tools directory organized by work scenario: search tools, list categories, read listing details and compare tools; no account or API key. (TypeScript, official)
 - [Firecrawl MCP Server](https://github.com/mendableai/firecrawl-mcp-server): Scrape, crawl, and extract structured web data with Firecrawl. (TypeScript, official)
 - [FlashData Google Search, YouTube Data & Download](https://github.com/rocosen/flashdata-mcp): Fast, affordable access to Google search, YouTube data, and YouTube video/audio downloads via MCP, with a free trial. (TypeScript, official)
+- [G Maps Crawl](https://gmapscrawl.com/google-maps-scraper-mcp): Search public Google Maps business listings by keyword and location and return structured addresses, websites, phone numbers, ratings, and other available listing details. (TypeScript, official)
 - [Geekflare MCP Server](https://github.com/geekflare/geekflare-api-mcp): Web scraping, web and Google SERP search, site crawling, screenshots and website checks through the Geekflare API. (TypeScript, official)
 - [GetYouTubeTranscript](https://github.com/tubeagentkit/youtube-mcp): YouTube transcripts and data over MCP: fetch a video's captions (language choice, optional timestamps), search YouTube, and browse channels, playlists and related videos. (JavaScript, official)
 - [ghost-qa](https://github.com/avivgerz-hue/ghost-qa): Headless Playwright QA for web apps that checks console errors, network failures, layout, accessibility and Core Web Vitals across desktop, tablet and mobile in light and dark themes, with a QA health score and regression diffing. (TypeScript)
@@ -606,6 +607,7 @@ Links under each category point at the upstream project, docs, or registry page.
 - [Agentage Memory](https://agentage.io/blog/mcp-endpoint-is-live): Remote MCP memory server - one markdown memory every AI reads and writes via OAuth 2.1 Streamable HTTP at https://memory.agentage.io/mcp. (TypeScript, official)
 - [AgentDrives](https://agentdrives.com/data#mcp): Looks up whether an AI agent can really use a software product (sign-up, API key, the core tasks, paying, leaving), with levels 0 to 5 from real agent test drives. (TypeScript, official)
 - [Agentik](https://www.agentik.cc): Hosted MCP gateway that connects Claude, ChatGPT, Codex and Cursor to tools from 165 providers through one connection, with the price shown before each call, billed at the provider's price from one prepaid balance. (Other, official)
+- [AgentScout](https://agentscouthq.com/mcp/connect.html): Free, read-only remote MCP for searching a curated directory of 6,300+ AI agent tools and 3,200+ MCP servers. (JavaScript, official)
 - [agentsvc.io](https://agentsvc.io): Pay-per-call API marketplace for AI agents with 133 services, including web to Markdown, screenshots, OCR, sanctions and EU VAT checks, email verification and speech to text; paid in USDC over x402, no account or API key. (TypeScript, official)
 - [AgentX](https://www.agentxhq.com/docs/mcp): Check on, message and hand work to a fleet of AI coding agents running on your own machines through AgentX, with OAuth sign-in. (Other, official)
 - [AI Agents Listing](https://github.com/nyyhao/aiagentslisting-mcp): Search, browse and compare a directory of AI agents, MCP servers and agent skills; find alternatives and see what is trending. (JavaScript, official)

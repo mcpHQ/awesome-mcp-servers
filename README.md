@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1301-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1303-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -44,11 +44,11 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Official and Reference Servers](#official-and-reference) (11)
 - [Databases and Storage](#databases-and-storage) (19)
 - [Developer Tools and Code Intelligence](#developer-tools-and-code-intelligence) (138)
-- [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (126)
+- [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (127)
 - [Filesystems and Documents](#filesystems-and-documents) (46)
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (48)
 - [Communication and Productivity](#communication-and-productivity) (174)
-- [AI, Agents, and Memory](#ai-agents-and-memory) (137)
+- [AI, Agents, and Memory](#ai-agents-and-memory) (138)
 - [Data, Analytics, and BI](#data-analytics-and-bi) (164)
 - [Legal and Court Data](#legal-and-court-data) (14)
 - [Security and Identity](#security-and-identity) (60)
@@ -531,6 +531,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `scraping` `crawl` `web`
 - **[FlashData Google Search, YouTube Data & Download](https://github.com/rocosen/flashdata-mcp)** `Official` `TypeScript` — Fast, affordable access to Google search, YouTube data, and YouTube video/audio downloads via MCP, with a free trial.  
   `google-search` `youtube` `transcripts` `research` `data-api`
+- **[G Maps Crawl](https://gmapscrawl.com/google-maps-scraper-mcp)** `Official` `TypeScript` — Search public Google Maps business listings by keyword and location and return structured addresses, websites, phone numbers, ratings, and other available listing details.  
+  `google-maps` `local-business` `search` `lead-generation` `remote`
 - **[Geekflare MCP Server](https://github.com/geekflare/geekflare-api-mcp)** `Official` `TypeScript` — Web scraping, web and Google SERP search, site crawling, screenshots and website checks through the Geekflare API.  
   `scraping` `search` `crawl` `screenshot` `web`
 - **[GetYouTubeTranscript](https://github.com/tubeagentkit/youtube-mcp)** `Official` `JavaScript` — YouTube transcripts and data over MCP: fetch a video's captions (language choice, optional timestamps), search YouTube, and browse channels, playlists and related videos.  
@@ -1251,6 +1253,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `agents` `directory` `saas` `remote`
 - **[Agentik](https://www.agentik.cc)** `Official` `Other` — Hosted MCP gateway that connects Claude, ChatGPT, Codex and Cursor to tools from 165 providers through one connection, with the price shown before each call, billed at the provider's price from one prepaid balance.  
   `gateway` `hosted` `remote` `oauth` `pay-per-call`
+- **[AgentScout](https://agentscouthq.com/mcp/connect.html)** `Official` `JavaScript` — Free, read-only remote MCP for searching a curated directory of 6,300+ AI agent tools and 3,200+ MCP servers. ([source](https://github.com/Clampdown-web/agentscout-mcp))  
+  `directory` `search` `agents` `mcp` `remote`
 - **[agentsvc.io](https://agentsvc.io)** `Official` `TypeScript` — Pay-per-call API marketplace for AI agents with 133 services, including web to Markdown, screenshots, OCR, sanctions and EU VAT checks, email verification and speech to text; paid in USDC over x402, no account or API key.  
   `x402` `marketplace` `web-scraping` `ocr` `remote`
 - **[AgentX](https://www.agentxhq.com/docs/mcp)** `Official` `Other` — Check on, message and hand work to a fleet of AI coding agents running on your own machines through AgentX, with OAuth sign-in.  
