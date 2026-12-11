@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1370-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1371-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -49,7 +49,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (51)
 - [Communication and Productivity](#communication-and-productivity) (188)
 - [AI, Agents, and Memory](#ai-agents-and-memory) (142)
-- [Data, Analytics, and BI](#data-analytics-and-bi) (172)
+- [Data, Analytics, and BI](#data-analytics-and-bi) (173)
 - [Legal and Court Data](#legal-and-court-data) (15)
 - [Security and Identity](#security-and-identity) (64)
 - [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (299)
@@ -1800,6 +1800,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `ai-visibility` `brand-monitoring` `geo` `remote` `oauth`
 - **[Metabase MCP Server](https://www.metabase.com/docs/latest/ai/mcp)** `Official` `TypeScript` — Query dashboards and explore data in Metabase BI.  
   `bi` `dashboards` `sql`
+- **[mireforma.net](https://mireforma.net/desarrolladores#mcp)** `Official` `TypeScript` — Home renovation in Spain: permits, ICIO tax, renovation subsidies, official manufacturer prices and room-by-room budgets for all 8,132 municipalities, with official sources and dates.  
+  `renovation` `spain` `permits` `open-data` `remote`
 - **[Mixpanel MCP Server](https://docs.mixpanel.com/docs/mcp)** `Official` `TypeScript` — Query Mixpanel funnels, retention, and event analytics.  
   `analytics` `funnels` `product`
 - **[Mobile App Store Intel](https://apify.com/salmon_chaparral/mobile-app-store-intel)** `Official` `TypeScript` — Search Apple App Store and Google Play, fetch app profiles, extract filtered user reviews, and pull top country charts via MCP. ([source](https://github.com/CraftCamp1/apify-mcp-servers))  
