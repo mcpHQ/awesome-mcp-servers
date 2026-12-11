@@ -14462,6 +14462,31 @@
     }
   },
   {
+    "name": "Archcore",
+    "url": "https://github.com/archcore-ai/archcore",
+    "description": "Git-native context engineering CLI and MCP server for AI coding agents. Keep specs, ADRs, rules, plans, and project knowledge in Git.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Go",
+    "provider": "Archcore",
+    "tags": [
+      "context-engineering",
+      "spec-driven-development",
+      "adr",
+      "coding-agents",
+      "git"
+    ],
+    "official": true,
+    "repository": "https://github.com/archcore-ai/archcore",
+    "license": "Apache-2.0",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "EverythingConnect Deconstructor",
     "url": "https://github.com/jiangxingfan1-coder/EverythingConnect",
     "description": "Local MCP server for inspecting application metadata and drafting ConnectIR definitions; requires local setup and approved read roots.",
