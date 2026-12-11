@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1316-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1318-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -47,12 +47,12 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (130)
 - [Filesystems and Documents](#filesystems-and-documents) (46)
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (49)
-- [Communication and Productivity](#communication-and-productivity) (176)
+- [Communication and Productivity](#communication-and-productivity) (177)
 - [AI, Agents, and Memory](#ai-agents-and-memory) (139)
 - [Data, Analytics, and BI](#data-analytics-and-bi) (165)
 - [Legal and Court Data](#legal-and-court-data) (14)
 - [Security and Identity](#security-and-identity) (61)
-- [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (293)
+- [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (294)
 - [Utilities and Examples](#utilities-and-examples) (68)
 - [Logistics and Shipping](#logistics-and-shipping) (4)
 
@@ -942,6 +942,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `hiring` `talent` `data` `remote` `oauth`
 - **[CiteWing](https://citewing.com/docs)** `Official` `TypeScript` — Find AI-cited publisher prospects, review outreach and publisher replies, and draft emails requesting brand mentions.  
   `marketing` `seo` `outreach` `email` `oauth`
+- **[ClearProse](https://clearprose.ai/developers)** `Official` `JavaScript` — Paragraph-level AI and synonym-spinner detector plus 5-pass fact-locked prose rewriter with zero-signup MCP onboarding. ([source](https://github.com/crazyleg/clearprose-mcp))  
+  `writing` `ai-detector` `prose` `editing`
 - **[ClipUGC](https://github.com/clipugc/ClipUGC-CLI)** `Official` `TypeScript` — Makes vertical UGC videos for mobile apps with an AI influencer who keeps the same face, then merges the app screen recording and a hook into the video.  
   `video` `ai-influencer` `ugc` `social-media` `remote`
 - **[CodeDesign](https://github.com/codedesignapp/mcp)** `Official` `Other` — AI website builder: design a site from a short description, edit pages and text, check SEO issues, read form leads and analytics, and publish to your own domain.  
@@ -2465,6 +2467,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `accounting` `finance` `bookkeeping`
 - **[QuoteBuild](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.joea836%2Fquotebuild/versions/latest)** `Official` `TypeScript` — UK building calculators, estimate comparisons and account-scoped quoting and job costs.  
   `construction` `estimating` `quoting`
+- **[reccd](https://app.getreccd.app/developers)** `Official` `TypeScript` — Check whether ChatGPT, Gemini, Perplexity and Claude recommend an app or website, who they name instead and which pages they cite, then rank and write the fixes you approve.  
+  `marketing` `seo` `aeo` `ai-visibility` `remote`
 - **[Referralmeter](https://referralmeter.com)** `Official` `TypeScript` — Runs a SaaS's affiliate program from an agent: install tracking in the codebase, verify it fires, read affiliate clicks/signups/commissions/payouts, approve or reject affiliates, and create Stripe promo codes.  
   `affiliate` `referral` `commissions` `stripe` `saas`
 - **[Relaticle](https://github.com/relaticle/relaticle)** `Official` `PHP` — Open-source CRM your AI agents can read and update: companies, people, opportunities, tasks, notes and custom fields.  
