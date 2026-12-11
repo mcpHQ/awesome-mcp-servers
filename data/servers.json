@@ -30067,5 +30067,32 @@
     "auth": [
       "api-key"
     ]
+  },
+  {
+    "name": "App Store Tools by Volution Technology",
+    "url": "https://volutiontechnology.com/apps/guides/app-store-mcp-in-claude-cursor-vs-code/",
+    "description": "Hosted MCP tools for App Store keyword ranks, review insights, top charts and competitor app changes, pay per result on Apify.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "Volution Technology",
+    "tags": [
+      "app-store",
+      "aso",
+      "reviews",
+      "keyword-rank"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com/?tools=volutiontech/app-store-keyword-rank-tracker,volutiontech/app-store-review-insights,volutiontech/app-store-top-charts-tracker,volutiontech/app-store-app-monitor"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
   }
 ]
