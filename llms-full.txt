@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1374 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1376 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -16790,6 +16790,36 @@ Official MCP server for the Neblex integration platform: build, test and run int
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://if.neblex.com/mcp
+
+### NeurLead AI CRM
+
+Hosted MCP server for a home-service business CRM: see who is waiting for a reply, draft replies and estimates from your price list, check the schedule, technicians and unpaid invoices.
+
+- URL: https://neurlead.com/connect
+- Language: JavaScript
+- Provider: NeurLead
+- Official: yes
+- Tags: crm, home-services, scheduling, remote
+- Category: Finance, Commerce, and Business Apps
+- License: proprietary
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://mcp.neurlead.com/connect/mcp
+
+### Neuro Home
+
+Hosted MCP server for booking home repair and handyman visits: describe or photograph the problem, see the matching service, pick an arrival window, then track, move or cancel the visit.
+
+- URL: https://neurohome.us/ai/
+- Language: JavaScript
+- Provider: Neuro Home
+- Official: yes
+- Tags: home-services, booking, handyman, remote
+- Category: Finance, Commerce, and Business Apps
+- License: proprietary
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://mcp.neurohome.us/neuro-home/mcp
 
 ### Nexscope
 
