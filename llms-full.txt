@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1272 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1273 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -9748,6 +9748,22 @@ Searches the Apple App Store and Google Play, pulls recent reviews, and returns 
 - Category: Data, Analytics, and BI
 - Transport: streamable-http
 - Streamable HTTP endpoint: https://parallelstudio--app-store-review-intelligence-mcp.apify.actor/mcp
+
+### App Store Tools by Volution Technology
+
+Hosted MCP tools for App Store keyword ranks, review insights, top charts and competitor app changes, pay per result on Apify.
+
+- URL: https://volutiontechnology.com/apps/guides/app-store-mcp-in-claude-cursor-vs-code/
+- Language: Other
+- Provider: Volution Technology
+- Official: yes
+- Tags: app-store, aso, reviews, keyword-rank
+- Category: Data, Analytics, and BI
+- License: proprietary
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://mcp.apify.com/?tools=volutiontech/app-store-keyword-rank-tracker,volutiontech/app-store-review-insights,volutiontech/app-store-top-charts-tracker,volutiontech/app-store-app-monitor
 
 ### Apparent
 
