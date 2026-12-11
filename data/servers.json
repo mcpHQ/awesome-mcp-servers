@@ -31551,5 +31551,38 @@
     "endpoints": {
       "streamableHttp": "https://www.ultramcp.com/mcp"
     }
+  },
+  {
+    "name": "CardMove BaZi, Qi Men, I Ching & Almanac",
+    "url": "https://nextmove.im/docs/en/features/open-api",
+    "description": "Deterministic True Solar Time BaZi (Four Pillars), hourly Qi Men Dun Jia Nine Palaces, 64 I Ching hexagrams, and Chinese Lunar Almanac server verified against 22 astronomical test vectors.",
+    "category": "utilities-and-examples",
+    "language": "JavaScript",
+    "provider": "CardMove",
+    "tags": [
+      "bazi",
+      "i-ching",
+      "qimen-dunjia",
+      "chinese-calendar",
+      "astronomy"
+    ],
+    "official": true,
+    "repository": "https://github.com/lkj1998/cardmove-bazi-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "cardmove-bazi-mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://nextmove.im/mcp"
+    }
   }
 ]
