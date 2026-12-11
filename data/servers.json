@@ -35385,5 +35385,34 @@
     "auth": [
       "none"
     ]
+  },
+  {
+    "name": "Inbox Switchboard",
+    "url": "https://github.com/kowalcg/inbox-switchboard",
+    "description": "Connect Gmail, Outlook, Microsoft 365, iCloud, Yahoo and any IMAP mailbox through one local MCP server: search one inbox or all of them, read, file, attach and save files, draft, unsubscribe and send, with an optional drafts-only mode.",
+    "category": "communication-and-productivity",
+    "language": "JavaScript",
+    "provider": "Greg Kowalczyk",
+    "tags": [
+      "gmail",
+      "outlook",
+      "imap",
+      "icloud",
+      "yahoo-mail"
+    ],
+    "official": false,
+    "repository": "https://github.com/kowalcg/inbox-switchboard",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "inbox-switchboard"
+    },
+    "auth": [
+      "oauth"
+    ]
   }
 ]
