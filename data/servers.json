@@ -33095,5 +33095,34 @@
     "auth": [
       "none"
     ]
+  },
+  {
+    "name": "BotVow",
+    "url": "https://github.com/Santiago1971/botvow",
+    "description": "Create and verify Ed25519 co-signed, hash-chained receipts between agents over a local stdio MCP server.",
+    "category": "security-and-identity",
+    "language": "Python",
+    "provider": "Community",
+    "tags": [
+      "receipts",
+      "signatures",
+      "ed25519",
+      "agents",
+      "stdio"
+    ],
+    "official": false,
+    "repository": "https://github.com/Santiago1971/botvow",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "uvx",
+      "package": "botvow"
+    },
+    "auth": [
+      "none"
+    ]
   }
 ]
