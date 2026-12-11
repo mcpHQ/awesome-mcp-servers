@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1372-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1373-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -47,7 +47,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (131)
 - [Filesystems and Documents](#filesystems-and-documents) (48)
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (51)
-- [Communication and Productivity](#communication-and-productivity) (188)
+- [Communication and Productivity](#communication-and-productivity) (189)
 - [AI, Agents, and Memory](#ai-agents-and-memory) (142)
 - [Data, Analytics, and BI](#data-analytics-and-bi) (174)
 - [Legal and Court Data](#legal-and-court-data) (15)
@@ -992,6 +992,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `customer-support` `bug-reports` `coding-agents` `remote` `oauth`
 - **[depot.fitness](https://depot.fitness/connect)** `Official` `TypeScript` — Hosted MCP server for strength training: search 101 written-out programs and 539 exercises, read training guides, and save programs or read recent workouts for signed-in users.  
   `fitness` `strength-training` `workouts` `remote` `oauth`
+- **[Devplan (devplan.com)](https://docs.devplan.com/mcp-integration/)** `Official` `Other` — Product memory for AI agents: what customers asked for, what the team decided and what actually shipped, with every answer traced to its source.  
+  `product-management` `product-memory` `remote` `oauth`
 - **[Discord MCP Server](https://github.com/SaseQ/discord-mcp)** `Python` — Read and send messages in Discord servers and channels.  
   `discord` `chat` `community`
 - **[DropSlop](https://github.com/DropSlop/dropslop-mcp)** `Official` `Python` — Hosted AI-writing checker that marks the sentences and phrases in a text that read as AI-written, so a person can fix them; the repo adds a stdio bridge that forwards to the hosted server; no key needed for a few calls a day.  
