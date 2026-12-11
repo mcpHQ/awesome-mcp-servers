@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1354 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1355 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -248,6 +248,7 @@ Links under each category point at the upstream project, docs, or registry page.
 - [crawlbrulee mcp server](https://github.com/crawlbrulee/crawlbrulee-mcp): Scrape any page into clean markdown, screenshots, metadata and links, or map a site's urls, with an EU-hosted web scraping api. (TypeScript, official)
 - [crawlerpeek](https://github.com/crawlerpeek/crawlerpeek): Check whether AI crawlers such as GPTBot, ClaudeBot and PerplexityBot can access a URL: robots.txt rules per bot (RFC 9309) plus the live HTTP status fetched with each bot's user agent. (TypeScript)
 - [CurlShot](https://curlshot.com/docs): Hosted screenshot API over remote MCP: renders any public URL as PNG, JPEG, WebP, PDF or a scrolling video, full page or at a device preset. API key as Bearer token; free plan 100 screenshots/month, no card. (TypeScript, official)
+- [DataXAPI MCP](https://dataxapi.com/mcp/?ref=gh-list-awesome-mcp-servers-mcphq): Hosted MCP server for public posts, comments, creators, ads and search trends from Douyin, Xiaohongshu (RedNote), WeChat, Weibo, Bilibili, Zhihu, TikTok, X and YouTube, paid per call. (JavaScript, official)
 - [Desearch](https://github.com/Desearch-ai/mcp-desearch): AI search across the web, X (Twitter), Reddit, Hacker News, arXiv and Wikipedia, plus web search, page extraction and X data tools for agents. (JavaScript, official)
 - [easi.run](https://docs.easi.run): Self-hosted Chrome sessions for AI agents via MCP or REST, with live viewing and human takeover for sign-in, 2FA and approvals. (Rust)
 - [editin-record](https://editin.app/tools/ai-screen-recorder): Open-source AI screen recorder MCP. Agents record 60 fps web demos with auto-zoom and 16:9, 9:16 or 1:1 exports. Runs locally over stdio (`npx -y editin-record mcp`) with no account or watermark. (TypeScript, official)
