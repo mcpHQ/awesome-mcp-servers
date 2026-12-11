@@ -31553,6 +31553,62 @@
     }
   },
   {
+    "name": "CardMove BaZi, Qi Men, I Ching & Almanac",
+    "url": "https://nextmove.im/docs/en/features/open-api",
+    "description": "Deterministic True Solar Time BaZi (Four Pillars), hourly Qi Men Dun Jia Nine Palaces, 64 I Ching hexagrams, and Chinese Lunar Almanac server verified against 22 astronomical test vectors.",
+    "category": "utilities-and-examples",
+    "language": "JavaScript",
+    "provider": "CardMove",
+    "tags": [
+      "bazi",
+      "i-ching",
+      "qimen-dunjia",
+      "chinese-calendar",
+      "astronomy"
+    ],
+    "official": true,
+    "repository": "https://github.com/lkj1998/cardmove-bazi-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "cardmove-bazi-mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://nextmove.im/mcp"
+    }
+  },
+  {
+    "name": "traceroot",
+    "url": "https://traceroot.ai/docs/mcp/get-started",
+    "description": "Read AI agent traces, sessions, findings, alerts, datasets and evaluation runs from a traceroot project, with read-only SQL.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "TypeScript",
+    "provider": "traceroot",
+    "tags": [
+      "observability",
+      "tracing",
+      "evaluation",
+      "ai-agents"
+    ],
+    "official": true,
+    "repository": "https://github.com/traceroot-ai/traceroot",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "Scavenger Security Labs",
     "url": "https://api.leanupjs.org/docs",
     "description": "Pay-per-call x402 v2 Base USDC security audit MCP server exposing 8 live checks ($0.01-$0.05): EVM/Solana rug & hook audits, wallet risk, URL safety, npm/PyPI supply-chain, MCP server, and domain DNS/RDAP/TLS audits.",
