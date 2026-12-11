@@ -10049,6 +10049,31 @@
     ]
   },
   {
+    "name": "Quarry — Fiction Writing & Worldbuilding",
+    "url": "https://thestoryshack.com/writer-mcp/",
+    "description": "Review saved manuscripts and research, create and link worldbuilding entries, and build branching interactive stories in Quarry.",
+    "category": "communication-and-productivity",
+    "language": "JavaScript",
+    "provider": "The Story Shack",
+    "tags": [
+      "writing",
+      "worldbuilding",
+      "interactive-fiction",
+      "remote"
+    ],
+    "official": true,
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.quarry.thestoryshack.com/mcp"
+    }
+  },
+  {
     "name": "Social Post Flow",
     "url": "https://www.socialpostflow.com/documentation/mcp/",
     "description": "Schedule and publish social media posts to Facebook, X, LinkedIn, Instagram, Threads, Pinterest, TikTok, Bluesky, Mastodon and more.",

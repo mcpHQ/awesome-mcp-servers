@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1281-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1282-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -47,7 +47,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (125)
 - [Filesystems and Documents](#filesystems-and-documents) (46)
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (48)
-- [Communication and Productivity](#communication-and-productivity) (168)
+- [Communication and Productivity](#communication-and-productivity) (169)
 - [AI, Agents, and Memory](#ai-agents-and-memory) (134)
 - [Data, Analytics, and BI](#data-analytics-and-bi) (161)
 - [Legal and Court Data](#legal-and-court-data) (14)
@@ -1096,6 +1096,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `notifications` `push-notifications` `email` `web-push` `remote`
 - **[QRSteward](https://qrsteward.com/docs)** `Official` `TypeScript` — Hosted MCP server for printed dynamic QR codes: bulk creation, editable destinations, replaceable hosted PDFs, campaigns and scan reports. ([source](https://github.com/qrsteward/qr-code-mcp-server))  
   `qr-code` `dynamic-qr-codes` `marketing` `remote`
+- **[Quarry — Fiction Writing & Worldbuilding](https://thestoryshack.com/writer-mcp/)** `Official` `JavaScript` — Review saved manuscripts and research, create and link worldbuilding entries, and build branching interactive stories in Quarry.  
+  `writing` `worldbuilding` `interactive-fiction` `remote`
 - **[Quibbly LinkedIn MCP](https://github.com/Scriptify-Inc/linkedin-mcp)** `Official` `TypeScript` — Reads your LinkedIn inbox as synced by the Quibbly Chrome extension, shows who watched your videos, sets follow-ups and notes, and drafts replies you send yourself.  
   `linkedin` `sales` `crm` `oauth` `remote`
 - **[Reddit MCP Publisher](https://github.com/Bl0ck154/reddit-mcp-publisher)** `TypeScript` — Self-hosted Reddit MCP server that reads account context and prepares browser-previewed, owner-approved posts, comments and direct messages.  
