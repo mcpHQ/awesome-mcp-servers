@@ -854,7 +854,7 @@ Describe a circuit to your AI, then review, simulate and export KiCad and fab fi
 - Official: yes
 - Tags: pcb, kicad, electronics, simulation, remote
 - Category: Developer Tools and Code Intelligence
-- Repository: https://github.com/solderwright/solderwright-mcp
+- Repository: https://github.com/circuitrecall/circuitrecall-mcp
 - License: MIT
 - Pricing: free
 - Transport: streamable-http

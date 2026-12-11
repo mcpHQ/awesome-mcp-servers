@@ -30096,7 +30096,7 @@
       "remote"
     ],
     "official": true,
-    "repository": "https://github.com/solderwright/solderwright-mcp",
+    "repository": "https://github.com/circuitrecall/circuitrecall-mcp",
     "license": "MIT",
     "pricing": "free",
     "transport": [

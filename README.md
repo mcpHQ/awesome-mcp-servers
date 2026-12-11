@@ -204,7 +204,7 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `web3` `infrastructure` `discovery` `remote`
 - **[Chattee](https://chattee.ai/docs/mcp)** `Official` `JavaScript` — Lets AI assistants create, change, deploy and publish full web apps on Chattee. ([source](https://github.com/chattee-ai/plugins))  
   `app-builder` `web-apps` `deploy` `hosting`
-- **[CircuitRecall](https://circuitrecall.com/connect/)** `Official` `TypeScript` — Describe a circuit to your AI, then review, simulate and export KiCad and fab files. You remain responsible. ([source](https://github.com/solderwright/solderwright-mcp))  
+- **[CircuitRecall](https://circuitrecall.com/connect/)** `Official` `TypeScript` — Describe a circuit to your AI, then review, simulate and export KiCad and fab files. You remain responsible. ([source](https://github.com/circuitrecall/circuitrecall-mcp))  
   `pcb` `kicad` `electronics` `simulation` `remote`
 - **[cocoindex-code](https://github.com/cocoindex-io/cocoindex-code)** `Official` `Python` — AST-based semantic code search for coding agents: tree-sitter chunks, embeddings in sqlite-vec from a local model or a cloud provider, incremental re-indexing; ccc CLI, agent skill and stdio MCP server.  
   `code-search` `semantic-search` `tree-sitter` `embeddings` `coding-agents`
