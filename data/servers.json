@@ -30676,5 +30676,31 @@
     "auth": [
       "oauth"
     ]
+  },
+  {
+    "name": "Zebracat",
+    "url": "https://www.zebracat.ai/mcp",
+    "description": "Create, automate and publish AI videos: text, scripts, photos or blogs to finished videos with voiceover and captions.",
+    "category": "communication-and-productivity",
+    "language": "Other",
+    "provider": "Zebracat",
+    "tags": [
+      "video",
+      "video-generation",
+      "social-media",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/zebracatai/skills",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.zebracat.ai/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
   }
 ]
