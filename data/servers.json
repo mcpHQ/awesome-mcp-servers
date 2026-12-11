@@ -35761,7 +35761,13 @@
       "soql",
       "public-datasets"
     ],
-    "official": false
+    "official": false,
+    "repository": "https://github.com/Kopachelli/socrata-mcp",
+    "transport": [
+      "stdio"
+    ],
+    "auth": "none",
+    "endpoints": []
   },
   {
     "name": "Kopachelli x402 API Fleet MCP",
@@ -35777,6 +35783,12 @@
       "pay-per-call",
       "data-api"
     ],
-    "official": false
+    "official": false,
+    "repository": "https://github.com/Kopachelli/x402-mcp",
+    "transport": [
+      "stdio"
+    ],
+    "auth": "none",
+    "endpoints": []
   }
 ]
