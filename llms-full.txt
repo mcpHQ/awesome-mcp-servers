@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1405 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1406 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -9068,6 +9068,22 @@ Local full-text search over Claude Code, Codex, Gemini CLI, opencode and Cursor 
 - Pricing: free
 - Transport: stdio
 - Auth: none
+
+### ColdMemory
+
+Local-first, zero-dependency Python MCP memory server for plain Markdown notes and Obsidian vaults with live file:line citations, keyed decision overrides, secret redaction, and instant rm forget.
+
+- URL: https://github.com/ColdStack-dev/coldstack
+- Language: Python
+- Provider: ColdStack
+- Official: yes
+- Tags: memory, markdown, obsidian, local, knowledge-base
+- Category: AI, Agents, and Memory
+- License: Apache-2.0
+- Pricing: free
+- Transport: stdio
+- Auth: none
+- Install: uvx coldmemory
 
 ### ContextStream
 
