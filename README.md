@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1318-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1319-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -49,7 +49,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (49)
 - [Communication and Productivity](#communication-and-productivity) (177)
 - [AI, Agents, and Memory](#ai-agents-and-memory) (139)
-- [Data, Analytics, and BI](#data-analytics-and-bi) (165)
+- [Data, Analytics, and BI](#data-analytics-and-bi) (166)
 - [Legal and Court Data](#legal-and-court-data) (14)
 - [Security and Identity](#security-and-identity) (61)
 - [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (294)
@@ -1856,6 +1856,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `tiktok` `social-media` `analytics` `trends` `remote`
 - **[West Kite](https://westkite.com/mcp)** `Official` `Other` — The data API for the physical world: US land, buildings, ownership, energy, transport, environmental risk and economic activity from 13,000+ sources, every fact sourced. ([source](https://github.com/west-kite-org/west-kite-mcp))  
   `geospatial` `real-estate` `property-data` `location-intelligence` `remote`
+- **[WHOOP MCP](https://github.com/workblock100/whoop-mcp)** `Python` — Read-only MCP server for your own WHOOP recovery, HRV, sleep, strain and workouts, with 90-day trends and weekly summaries.  
+  `whoop` `wearables` `health` `fitness` `hrv`
 - **[Wikipedia Search, ECB FX & Treasury Yields MCP](https://apify.com/publicrecords/wikipedia-search)** `JavaScript` — Search Wikipedia for article extracts, or fetch official ECB euro foreign-exchange reference rates and U.S. Treasury par yields. ([source](https://github.com/GeminiGeorge22/publicrecords-mcp))  
   `wikipedia` `exchange-rates` `treasury` `remote`
 - **[World Monitor](https://github.com/koala73/worldmonitor)** `Official` `TypeScript` — Real-time global intelligence on conflict, markets, energy, trade, shipping and cyber, with about 100 read-only tools over a remote OAuth server.  
