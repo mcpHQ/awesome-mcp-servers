@@ -11406,6 +11406,31 @@
     ]
   },
   {
+    "name": "cocomem",
+    "url": "https://github.com/cocoindex-io/cocomem",
+    "description": "Local full-text search over Claude Code, Codex, Gemini CLI, opencode and Cursor session logs: SQLite FTS5 over the logs already on disk, nothing uploaded; CLI and stdio MCP server.",
+    "category": "ai-agents-and-memory",
+    "language": "Python",
+    "provider": "CocoIndex",
+    "tags": [
+      "memory",
+      "session-history",
+      "coding-agents",
+      "sqlite",
+      "local-first"
+    ],
+    "official": true,
+    "repository": "https://github.com/cocoindex-io/cocomem",
+    "license": "Apache-2.0",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Launchry MCP",
     "url": "https://launchry.dev/install/agent.md",
     "description": "Official local MCP server for connecting Launchry accounts and browsing, checking access to, and installing versioned video production Skills.",
