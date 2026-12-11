@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1376-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1377-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -51,7 +51,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [AI, Agents, and Memory](#ai-agents-and-memory) (142)
 - [Data, Analytics, and BI](#data-analytics-and-bi) (174)
 - [Legal and Court Data](#legal-and-court-data) (15)
-- [Security and Identity](#security-and-identity) (64)
+- [Security and Identity](#security-and-identity) (65)
 - [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (301)
 - [Utilities and Examples](#utilities-and-examples) (75)
 - [Logistics and Shipping](#logistics-and-shipping) (5)
@@ -2092,6 +2092,8 @@ Secrets, vulnerability scanning, authentication, and security operations.
   `auth` `identity` `oauth` `mcp`
 - **[ScanMalware](https://mcp.scanmalware.com/)** `Official` `Python` — Submits URLs for analysis in isolated environments and searches the public scan archive by domain, IP, ASN, JARM or favicon hash, with AI classification of suspicious pages by scam type. ([source](https://github.com/scanmalware/mcp-server))  
   `phishing` `url-scanning` `threat-intelligence` `osint` `remote`
+- **[Scavenger Security Labs](https://api.leanupjs.org/docs)** `Official` `Python` — Pay-per-call x402 v2 Base USDC security audit MCP server exposing 8 live checks ($0.01-$0.05): EVM/Solana rug & hook audits, wallet risk, URL safety, npm/PyPI supply-chain, MCP server, and domain DNS/RDAP/TLS audits.  
+  `security` `web3` `solana` `evm` `x402`
 - **[secuveri](https://app.secuveri.com/docs/mcp)** `Official` `Other` — Official hosted MCP server for secuveri identity and age verification: create verification links, read verification outcomes, build verification workflows, manage block and allow lists and run sanctions/PEP screenings.  
   `identity-verification` `kyc` `age-verification` `aml` `remote`
 - **[Snyk MCP Server](https://github.com/snyk/studio-mcp)** `Official` `TypeScript` — Scan dependencies and code for vulnerabilities with Snyk.  
