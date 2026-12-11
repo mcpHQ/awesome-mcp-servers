@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1369-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1370-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -45,7 +45,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Databases and Storage](#databases-and-storage) (20)
 - [Developer Tools and Code Intelligence](#developer-tools-and-code-intelligence) (150)
 - [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (131)
-- [Filesystems and Documents](#filesystems-and-documents) (47)
+- [Filesystems and Documents](#filesystems-and-documents) (48)
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (51)
 - [Communication and Productivity](#communication-and-productivity) (188)
 - [AI, Agents, and Memory](#ai-agents-and-memory) (142)
@@ -802,6 +802,8 @@ Read and write files, convert documents, and connect to knowledge bases.
   `documents` `esignature` `contracts` `legal` `pdf`
 - **[SmartDrugs](https://smartdrugs.com.br/desenvolvedores/)** `Other` — Independent evidence-based information platform on nootropics in Brazilian Portuguese, with public read-only access and optional community tools after Google sign-in, always with confirmation in the chat. ([source](https://github.com/smartdrugs-org/mcp))  
   `knowledge-base` `nootropics` `remote` `research`
+- **[StructMint Automation MCP](https://github.com/stqnbapxao-source/structmint-b2b-automation-kit)** `Official` `TypeScript` — MCP server for PDF table extraction and diffing, OCR, Whisper podcast transcription, bulk media WebP/R2/S3 downloads, CSV/Excel deduplication, and Google Sheets sync via Apify.  
+  `pdf` `ocr` `audio` `csv` `remote`
 - **[Tools That Don't Upload](https://toolsthatdontupload.com/docs/mcp/)** `Official` `JavaScript` — Hosted MCP server that runs saved PDF and office file flows, converts Korean HWP/HWPX documents to Markdown, text or DOCX, and calls data and text APIs; files are processed in memory and not stored. ([source](https://github.com/etacbae6768-a11y/tools-that-dont-upload))  
   `pdf` `hwp` `documents` `korean` `remote`
 - **[VectoSolve](https://vectosolve.com/integrations/mcp)** `Official` `TypeScript` — Converts a PNG, JPG or WebP image into a clean SVG, DXF or EPS file for design tools, Cricut, laser cutters and CNC routers. ([source](https://github.com/Vectosolve/vectosolve-mcp))  
