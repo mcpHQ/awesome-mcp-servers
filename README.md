@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1279-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1280-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -49,7 +49,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (48)
 - [Communication and Productivity](#communication-and-productivity) (168)
 - [AI, Agents, and Memory](#ai-agents-and-memory) (134)
-- [Data, Analytics, and BI](#data-analytics-and-bi) (160)
+- [Data, Analytics, and BI](#data-analytics-and-bi) (161)
 - [Legal and Court Data](#legal-and-court-data) (14)
 - [Security and Identity](#security-and-identity) (59)
 - [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (287)
@@ -1580,6 +1580,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `real-estate` `berlin` `market-data` `remote`
 - **[EndzoneAPI](https://endzoneapi.com)** `Official` `JavaScript` — NFL and college football since 1999: play-by-play with EPA, stats, injuries, depth charts, snap counts and sportsbook odds history. ([source](https://github.com/noahowsh/endzoneapi-mcp))  
   `nfl` `football` `sports` `epa` `remote`
+- **[EU C&I BESS Grid MCP](https://github.com/Linker-Technology-GmbH/eu-bess-grid-mcp)** `Official` `JavaScript` — Read-only MCP server for European C&I battery storage (30 kW-5 MWh) grid compliance (VDE-AR-N 4105/4110, DE/AT/CH/DK), EU CN 2026/ADR codes, and inverter-battery compatibility.  
+  `energy-storage` `grid-compliance` `europe` `read-only` `remote`
 - **[EventSend](https://eventsend.io/docs/mcp)** `Official` `Other` — Ask your AI about your product's events, delivery health and usage: search events, follow a customer's timeline, and see why a Slack, Discord or webhook notification failed. Read-only, over OAuth.  
   `events` `observability` `notifications` `oauth` `remote`
 - **[Evidence](https://evidence.so)** `Official` `Other` — Official public and licensed data on companies, health, jobs and the economy, with cost-guarded SQL. ([source](https://github.com/evidencehq/evidence-mcp))  

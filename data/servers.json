@@ -30238,5 +30238,34 @@
     "auth": [
       "none"
     ]
+  },
+  {
+    "name": "EU C&I BESS Grid MCP",
+    "url": "https://github.com/Linker-Technology-GmbH/eu-bess-grid-mcp",
+    "description": "Read-only MCP server for European C&I battery storage (30 kW-5 MWh) grid compliance (VDE-AR-N 4105/4110, DE/AT/CH/DK), EU CN 2026/ADR codes, and inverter-battery compatibility.",
+    "category": "data-analytics-and-bi",
+    "language": "JavaScript",
+    "provider": "Linker Technology GmbH",
+    "tags": [
+      "energy-storage",
+      "grid-compliance",
+      "europe",
+      "read-only",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/Linker-Technology-GmbH/eu-bess-grid-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://eu-bess-grid-mcp.srchesterjohn.workers.dev/mcp"
+    },
+    "auth": [
+      "none"
+    ]
   }
 ]
