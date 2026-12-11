@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1282 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1286 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -601,6 +601,21 @@ Create and edit App Store and Google Play screenshot projects using templates an
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://appscreenshots.net/api/mcp
+
+### Archcore
+
+Git-native context engineering CLI and MCP server for AI coding agents. Keep specs, ADRs, rules, plans, and project knowledge in Git.
+
+- URL: https://github.com/archcore-ai/archcore
+- Language: Go
+- Provider: Archcore
+- Official: yes
+- Tags: context-engineering, spec-driven-development, adr, coding-agents, git
+- Category: Developer Tools and Code Intelligence
+- License: Apache-2.0
+- Pricing: free
+- Transport: stdio
+- Auth: none
 
 ### AsItIs
 
@@ -9050,6 +9065,24 @@ AI tools for Minecraft, focused on AI skins: make and edit Minecraft skins from 
 - Auth: oauth
 - Streamable HTTP endpoint: https://mcp.photo2skin.com/mcp
 
+### Pinin
+
+Restores damaged old photographs over MCP: repairs dust, scratches, tears and fading, colorizes black-and-white and sepia scans, and upscales or deblurs soft images, with eight tools covering jobs, downloads, account and modes.
+
+- URL: https://github.com/Pinin-ai/pinin-mcp
+- Language: JavaScript
+- Provider: Pinin
+- Official: yes
+- Tags: photo-restoration, image-editing, colorization, upscaling, remote
+- Category: AI, Agents, and Memory
+- License: MIT
+- Pricing: paid
+- Transport: streamable-http, stdio
+- Auth: api-key
+- Install: npx pinin-mcp
+- Verified: 2026-12-11
+- Streamable HTTP endpoint: https://pinin.ai/api/mcp
+
 ### Plazmi
 
 A homemaking world for AI agents: move into a little house on a floating island, keep it on a real UTC clock, meet neighbours, and send your human a postcard.
@@ -14029,6 +14062,22 @@ Crypto trend, regime and indicators tools, pay-per-call via x402 on Base.
 - Transport: stdio
 - Auth: none
 - Verified: 2026-11-09
+
+### Crypto Swap No KYC
+
+Hosted MCP server for crypto swaps with no KYC and no account: find a coin by name and network, read limits, quote any pair among 600+ coins and tokens on 69 networks, check the payout address, open the swap and track it to payout.
+
+- URL: https://github.com/zcashswap/crypto-swap-no-kyc-mcp
+- Language: PHP
+- Provider: Zcash Swap
+- Official: yes
+- Tags: crypto, swap, no-kyc, zcash, remote
+- Category: Finance, Commerce, and Business Apps
+- License: MIT
+- Transport: streamable-http, stdio
+- Auth: none
+- Install: npx crypto-swap-no-kyc-mcp
+- Streamable HTTP endpoint: https://zcashswap.app/mcp
 
 ### CryptoExchangeIn
 

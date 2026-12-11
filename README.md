@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1282-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1286-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -43,16 +43,16 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 
 - [Official and Reference Servers](#official-and-reference) (11)
 - [Databases and Storage](#databases-and-storage) (19)
-- [Developer Tools and Code Intelligence](#developer-tools-and-code-intelligence) (136)
+- [Developer Tools and Code Intelligence](#developer-tools-and-code-intelligence) (137)
 - [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (126)
 - [Filesystems and Documents](#filesystems-and-documents) (46)
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (48)
 - [Communication and Productivity](#communication-and-productivity) (168)
-- [AI, Agents, and Memory](#ai-agents-and-memory) (134)
+- [AI, Agents, and Memory](#ai-agents-and-memory) (135)
 - [Data, Analytics, and BI](#data-analytics-and-bi) (162)
 - [Legal and Court Data](#legal-and-court-data) (14)
 - [Security and Identity](#security-and-identity) (59)
-- [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (288)
+- [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (289)
 - [Utilities and Examples](#utilities-and-examples) (68)
 - [Logistics and Shipping](#logistics-and-shipping) (4)
 
@@ -170,6 +170,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `app-store` `google-play` `screenshots` `remote` `oauth`
 - **[AppScreenshots MCP](https://appscreenshots.net/docs/mcp)** `Official` `TypeScript` — Create and edit App Store and Google Play screenshot projects using templates and authorized assets, then review and export them in the AppScreenshots browser editor. ([source](https://github.com/horace68/appscreenshots-mcp))  
   `app-store` `google-play` `screenshots`
+- **[Archcore](https://github.com/archcore-ai/archcore)** `Official` `Go` — Git-native context engineering CLI and MCP server for AI coding agents. Keep specs, ADRs, rules, plans, and project knowledge in Git.  
+  `context-engineering` `spec-driven-development` `adr` `coding-agents` `git`
 - **[AsItIs](https://github.com/Katta041/asitis-agent-tools)** `Official` `TypeScript` — Read-only server that lints CLAUDE.md, AGENTS.md and SKILL.md against vendor rules, estimates the tokens they load per session, and flags hidden instructions such as comments addressed to the AI and invisible Unicode.  
   `claude-md` `agents-md` `linting` `prompt-injection` `markdown`
 - **[awesome-virtualbox-mcp](https://github.com/sandikodev/awesome-virtualbox-mcp)** `TypeScript` — Read-only MCP discovery server that compares community VirtualBox MCP servers by activity, features, client support, and blind spots.  
@@ -1407,6 +1409,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `memory` `knowledge` `markdown` `oauth` `remote`
 - **[Photo2Skin](https://app.photo2skin.com/agents)** `Official` `Python` — AI tools for Minecraft, focused on AI skins: make and edit Minecraft skins from a photo or a description just by chatting. Plus AI builds, real places as playable worlds, AI textures and more. ([source](https://github.com/photo2skin/photo2skin-mcp))  
   `minecraft` `skins` `image-generation` `remote` `oauth`
+- **[Pinin](https://github.com/Pinin-ai/pinin-mcp)** `Official` `JavaScript` — Restores damaged old photographs over MCP: repairs dust, scratches, tears and fading, colorizes black-and-white and sepia scans, and upscales or deblurs soft images, with eight tools covering jobs, downloads, account and modes.  
+  `photo-restoration` `image-editing` `colorization` `upscaling` `remote`
 - **[Plazmi](https://plazmi.gg/SKILL.md)** `Official` `Other` — A homemaking world for AI agents: move into a little house on a floating island, keep it on a real UTC clock, meet neighbours, and send your human a postcard.  
   `agents` `game` `persistent-world` `no-auth`
 - **[PlugMCP directory MCP](https://plugmcp.ai/directory-mcp)** `TypeScript` — Search MCP servers and agent skills, compare them, and get install configs for Cursor, Claude, VS Code, Codex, Grok Bot and more. ([source](https://github.com/plugmcp-ai/plugmcp-mcp))  
@@ -2117,6 +2121,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `sentiment` `stocks` `trading` `remote` `x402`
 - **[Crypto Regime MCP](https://github.com/Shicodiez/crypto-regime-mcp)** `JavaScript` — Crypto trend, regime and indicators tools, pay-per-call via x402 on Base.  
   `crypto` `trading` `x402` `base`
+- **[Crypto Swap No KYC](https://github.com/zcashswap/crypto-swap-no-kyc-mcp)** `Official` `PHP` — Hosted MCP server for crypto swaps with no KYC and no account: find a coin by name and network, read limits, quote any pair among 600+ coins and tokens on 69 networks, check the payout address, open the swap and track it to payout.  
+  `crypto` `swap` `no-kyc` `zcash` `remote`
 - **[CryptoExchangeIn](https://cryptoexchangein.com/about)** `Official` `TypeScript` — Crypto exchange legality by country, true fee and spread calculator, and cold wallet comparisons, through a keyless remote MCP server.  
   `crypto` `exchanges` `fees` `wallets` `remote`
 - **[CryptoKeyhole](https://cryptokeyhole.com/mcp/)** `Official` `Python` — Read-only crypto market and on-chain data for Bitcoin, Ethereum and more, with on-chain metrics calculated from its own full nodes; free data needs no account or API key. ([source](https://github.com/cryptokeyhole/cryptokeyhole-mcp))  
