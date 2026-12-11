@@ -35746,5 +35746,49 @@
     "endpoints": {
       "streamableHttp": "https://api.500toolbox.com/api/v1/mcp"
     }
+  },
+  {
+    "name": "socrata-mcp",
+    "url": "https://github.com/Kopachelli/socrata-mcp",
+    "description": "Query 88 Socrata government open-data portals (data.gov, NYC, Chicago, Seattle, CDC and more) through one server: discover datasets, inspect schemas, and run SoQL queries across 250k+ public datasets. Free upstream APIs — no keys, no accounts.",
+    "category": "databases-and-storage",
+    "language": "TypeScript",
+    "provider": "Kopachelli",
+    "tags": [
+      "open-data",
+      "government",
+      "socrata",
+      "soql",
+      "public-datasets"
+    ],
+    "official": false,
+    "repository": "https://github.com/Kopachelli/socrata-mcp",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [],
+    "endpoints": {}
+  },
+  {
+    "name": "Kopachelli x402 API Fleet MCP",
+    "url": "https://github.com/Kopachelli/x402-mcp",
+    "description": "480+ pay-per-call data and AI endpoints (weather, finance, crypto, news, geo, satellite, LLM media) settled in USDC via the x402 protocol — catalog mode or auto-pay with X402_PRIVATE_KEY. No accounts; payment is the authentication.",
+    "category": "cloud-and-infrastructure",
+    "language": "TypeScript",
+    "provider": "Kopachelli",
+    "tags": [
+      "x402",
+      "payments",
+      "usdc",
+      "pay-per-call",
+      "data-api"
+    ],
+    "official": false,
+    "repository": "https://github.com/Kopachelli/x402-mcp",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [],
+    "endpoints": {}
   }
 ]
