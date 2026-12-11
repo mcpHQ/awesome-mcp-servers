@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1281 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1282 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -9032,6 +9032,24 @@ AI tools for Minecraft, focused on AI skins: make and edit Minecraft skins from 
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://mcp.photo2skin.com/mcp
+
+### Pinin
+
+Restores damaged old photographs over MCP: repairs dust, scratches, tears and fading, colorizes black-and-white and sepia scans, and upscales or deblurs soft images, with eight tools covering jobs, downloads, account and modes.
+
+- URL: https://github.com/Pinin-ai/pinin-mcp
+- Language: JavaScript
+- Provider: Pinin
+- Official: yes
+- Tags: photo-restoration, image-editing, colorization, upscaling, remote
+- Category: AI, Agents, and Memory
+- License: MIT
+- Pricing: paid
+- Transport: streamable-http, stdio
+- Auth: api-key
+- Install: npx pinin-mcp
+- Verified: 2026-12-11
+- Streamable HTTP endpoint: https://pinin.ai/api/mcp
 
 ### Plazmi
 
