@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1306 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1308 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -218,6 +218,22 @@ Run analytical SQL queries against local DuckDB files and MotherDuck cloud datab
 - Official: yes
 - Tags: analytics, sql, olap
 - Category: Databases and Storage
+
+### myjoyu
+
+Japanese adult video database (18+): performers, works, price history. Remote MCP server, no authentication, free.
+
+- URL: https://myjoyu.com
+- Language: Python
+- Provider: myjoyu
+- Official: yes
+- Tags: japan, database, search, video, remote
+- Category: Databases and Storage
+- Repository: https://github.com/hamaguti0000/myjoyu-mcp
+- Pricing: free
+- Transport: stdio, streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://myjoyu.com/mcp
 
 ### Neon MCP Server
 
@@ -10279,6 +10295,22 @@ Remote MCP server for US healthcare jobs: search 170,000+ open jobs read daily f
 - Transport: streamable-http
 - Auth: none
 - Streamable HTTP endpoint: https://carejobs.now/api/mcp
+
+### Casa x Truth
+
+Official data for any address in Spain: flood zones, radon, seismic acceleration, noise, sun and cadastre, each with its source. Remote, read-only, no key.
+
+- URL: https://github.com/Kyryl-ph/casaxtruth-mcp
+- Language: Other
+- Provider: Casa x Truth
+- Official: yes
+- Tags: spain, real-estate, geospatial, open-data, remote
+- Category: Data, Analytics, and BI
+- License: MIT
+- Pricing: free
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://casaxtruth.eu/mcp
 
 ### Check Engine SEO
 

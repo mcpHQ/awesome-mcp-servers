@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1306 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1308 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -36,6 +36,7 @@ Links under each category point at the upstream project, docs, or registry page.
 - [HutchDB MCP Server](https://github.com/ExpeditedProjects/hutchdb): Shared database for teams and AI agents: store, query, and update structured records over MCP. (TypeScript, official)
 - [MongoDB MCP Server](https://github.com/mongodb-js/mongodb-mcp-server): Query and manage MongoDB databases and collections from AI clients. (TypeScript, official)
 - [MotherDuck MCP Server](https://github.com/motherduckdb/mcp-server-motherduck): Run analytical SQL queries against local DuckDB files and MotherDuck cloud databases. (Python, official)
+- [myjoyu](https://myjoyu.com): Japanese adult video database (18+): performers, works, price history. Remote MCP server, no authentication, free. (Python, official)
 - [Neon MCP Server](https://github.com/neondatabase/mcp-server-neon): Manage Neon Postgres databases, branches, and SQL queries via MCP. (TypeScript, official)
 - [Nhost MCP Server](https://github.com/nhost/nhost/tree/main/cli): Official Nhost MCP server, bundled with the Nhost CLI, that lets AI agents read your GraphQL schema, run the queries you allow, and manage permissions and migrations. (Go, official)
 - [pgwarden](https://github.com/B0yko/pgwarden): Self-hosted PostgreSQL MCP gateway with OIDC login, per-user database roles, read-only queries, human-approved writes, and audit logging. (Python)
@@ -771,6 +772,7 @@ Links under each category point at the upstream project, docs, or registry page.
 - [Bruin Cloud MCP](https://getbruin.com/docs/bruin/cloud/mcp-setup.html): Hosted MCP server for Bruin Cloud to list data pipelines, inspect runs, and trigger actions from Claude, Cursor, Claude Code, or Codex via OAuth or an access token. (Other, official)
 - [Bruin MCP](https://getbruin.com/docs/bruin/getting-started/bruin-mcp.html): Local MCP server in the open-source Bruin CLI that lets agents query databases, ingest data, compare tables, and build SQL and Python data pipelines. (Go, official)
 - [CareJobs.Now Healthcare Jobs](https://github.com/yumaheymans/carejobs-mcp): Remote MCP server for US healthcare jobs: search 170,000+ open jobs read daily from 270 hospitals' and health systems' career sites, with the posted pay. Free, read-only, no API key. (Other, official)
+- [Casa x Truth](https://github.com/Kyryl-ph/casaxtruth-mcp): Official data for any address in Spain: flood zones, radon, seismic acceleration, noise, sun and cadastre, each with its source. Remote, read-only, no key. (Other, official)
 - [Check Engine SEO](https://checkengineseo.com/ai-assistants/?ref=mcphq): Whole-site SEO audits from the Check Engine desktop app for Mac and Windows, 99 checks ranked into one fix plan, plus a hosted server with five read-only one-page checks. (Other, official)
 - [China Snapshot](https://china-snapshot.com/docs/mcp/overview): Hosted read-only MCP server for China government publications, official indicator prints and platform attention, bilingual, each record with a first-party source URL. (Other, official)
 - [Clema](https://clema.ai/docs/mcp): Hosted MCP server for higher-ed institutional research teams to manage IR data request tickets and run read-only SQL on public IPEDS and College Scorecard data. (Other, official)

@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1306-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1308-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -42,14 +42,14 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 ## Catalog
 
 - [Official and Reference Servers](#official-and-reference) (11)
-- [Databases and Storage](#databases-and-storage) (19)
+- [Databases and Storage](#databases-and-storage) (20)
 - [Developer Tools and Code Intelligence](#developer-tools-and-code-intelligence) (139)
 - [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (127)
 - [Filesystems and Documents](#filesystems-and-documents) (46)
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (49)
 - [Communication and Productivity](#communication-and-productivity) (174)
 - [AI, Agents, and Memory](#ai-agents-and-memory) (139)
-- [Data, Analytics, and BI](#data-analytics-and-bi) (164)
+- [Data, Analytics, and BI](#data-analytics-and-bi) (165)
 - [Legal and Court Data](#legal-and-court-data) (14)
 - [Security and Identity](#security-and-identity) (60)
 - [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (292)
@@ -105,6 +105,8 @@ Query, manage, and explore databases, vector stores, and data warehouses.
   `mongodb` `nosql` `documents`
 - **[MotherDuck MCP Server](https://github.com/motherduckdb/mcp-server-motherduck)** `Official` `Python` — Run analytical SQL queries against local DuckDB files and MotherDuck cloud databases.  
   `analytics` `sql` `olap`
+- **[myjoyu](https://myjoyu.com)** `Official` `Python` — Japanese adult video database (18+): performers, works, price history. Remote MCP server, no authentication, free. ([source](https://github.com/hamaguti0000/myjoyu-mcp))  
+  `japan` `database` `search` `video` `remote`
 - **[Neon MCP Server](https://github.com/neondatabase/mcp-server-neon)** `Official` `TypeScript` — Manage Neon Postgres databases, branches, and SQL queries via MCP.  
   `postgres` `serverless` `sql`
 - **[Nhost MCP Server](https://github.com/nhost/nhost/tree/main/cli)** `Official` `Go` — Official Nhost MCP server, bundled with the Nhost CLI, that lets AI agents read your GraphQL schema, run the queries you allow, and manage permissions and migrations. ([source](https://github.com/nhost/nhost))  
@@ -1582,6 +1584,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `data-pipelines` `etl` `sql` `data-quality`
 - **[CareJobs.Now Healthcare Jobs](https://github.com/yumaheymans/carejobs-mcp)** `Official` `Other` — Remote MCP server for US healthcare jobs: search 170,000+ open jobs read daily from 270 hospitals' and health systems' career sites, with the posted pay. Free, read-only, no API key.  
   `healthcare` `jobs` `job-search` `remote`
+- **[Casa x Truth](https://github.com/Kyryl-ph/casaxtruth-mcp)** `Official` `Other` — Official data for any address in Spain: flood zones, radon, seismic acceleration, noise, sun and cadastre, each with its source. Remote, read-only, no key.  
+  `spain` `real-estate` `geospatial` `open-data` `remote`
 - **[Check Engine SEO](https://checkengineseo.com/ai-assistants/?ref=mcphq)** `Official` `Other` — Whole-site SEO audits from the Check Engine desktop app for Mac and Windows, 99 checks ranked into one fix plan, plus a hosted server with five read-only one-page checks. ([source](https://github.com/mattkerr09/docket-mcp))  
   `seo` `site-audit` `ai-crawlers` `desktop`
 - **[China Snapshot](https://china-snapshot.com/docs/mcp/overview)** `Official` `Other` — Hosted read-only MCP server for China government publications, official indicator prints and platform attention, bilingual, each record with a first-party source URL. ([source](https://github.com/tristan-mcinnis/china-snapshot-mcp))  

@@ -57,13 +57,26 @@
     "category": "databases-and-storage",
     "language": "Python",
     "provider": "myjoyu",
-    "tags": ["japan", "database", "search", "video", "remote"],
+    "tags": [
+      "japan",
+      "database",
+      "search",
+      "video",
+      "remote"
+    ],
     "official": true,
     "pricing": "free",
     "repository": "https://github.com/hamaguti0000/myjoyu-mcp",
-    "transport": ["stdio", "streamable-http"],
-    "endpoints": { "streamableHttp": "https://myjoyu.com/mcp" },
-    "auth": ["none"]
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://myjoyu.com/mcp"
+    },
+    "auth": [
+      "none"
+    ]
   },
   {
     "name": "Silicon Teahouse",
@@ -30972,6 +30985,34 @@
     ],
     "auth": [
       "oauth"
+    ]
+  },
+  {
+    "name": "Casa x Truth",
+    "url": "https://github.com/Kyryl-ph/casaxtruth-mcp",
+    "description": "Official data for any address in Spain: flood zones, radon, seismic acceleration, noise, sun and cadastre, each with its source. Remote, read-only, no key.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "Casa x Truth",
+    "tags": [
+      "spain",
+      "real-estate",
+      "geospatial",
+      "open-data",
+      "remote"
+    ],
+    "official": true,
+    "endpoints": {
+      "streamableHttp": "https://casaxtruth.eu/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "repository": "https://github.com/Kyryl-ph/casaxtruth-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "auth": [
+      "none"
     ]
   }
 ]
