@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1296 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1298 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -61,6 +61,7 @@ Links under each category point at the upstream project, docs, or registry page.
 - [AI Review](https://github.com/purge-unlimited/ai-review): Zero-dependency MCP server that asks a second cloud or local OpenAI-compatible model for independent code review, architectural scrutiny, and second opinions. (JavaScript)
 - [AiSCent](https://aiscentmcp.com): App Store release assistant for AI clients: App Store Connect metadata, localization, screenshots, StoreKit and readiness checks. (TypeScript, official)
 - [Animate4Me](https://animate4me.com/api.html#mcp): Official hosted MCP server for Animate4Me: turn your picture into a ready Spine 2D animation, edit it in plain words, split a one-piece picture into moving parts, and save the Spine files into your project. (Python, official)
+- [Antigravity Codex Monitor](https://github.com/Lyl101010/antigravity-codex-monitor): Dispatch and steer local Codex CLI and DeepSeek Harness tasks from the Antigravity side panel, with live progress. (Python)
 - [anylocale](https://anylocale.com/mcp): Hosted OAuth MCP server for iOS and Android app localization: per-locale coverage, missing strings, glossary-aware AI drafts, placeholder and length checks, and .xcstrings, .strings and strings.xml push and pull. (TypeScript, official)
 - [API.market MCP Gateway](https://api.market/mcp): Proprietary hosted OAuth gateway with five tools for API discovery, schemas, execution, usage and subscriptions; free tiers and paid plans vary by API. (TypeScript, official)
 - [app-console-mcp](https://github.com/Alekla0126/app-console-mcp): Manage Google Play Console, App Store Connect and AdMob through their official APIs: listings, reviews, releases, rollouts, vitals and ad reports, with every change a dry run by default. (Python)
@@ -439,6 +440,7 @@ Links under each category point at the upstream project, docs, or registry page.
 - [BeingSo MCP](https://github.com/beingso/beingso-mcp): Search animated greeting card designs, personalize messages, review previews, and publish shareable card links or request email delivery. (PHP, official)
 - [BulkPublish MCP Server](https://github.com/azeemkafridi/bulkpublish-api): MCP server for AI agents to plan, review, schedule, publish, and analyze social media content through BulkPublish. (TypeScript)
 - [CallForMe](https://github.com/callforme-tel/callforme): Remote MCP server that lets an agent phone US and Canadian businesses: it works phone menus, waits on hold, asks the agent mid-call when needed, and returns a transcript plus structured answers. (TypeScript, official)
+- [Calorie Cub](https://caloriecub.com/calorie-tracker-mcp-server): Log meals, calories, and macros in a private food diary backed by USDA data and menus from 70+ US restaurant chains. (TypeScript, official)
 - [Campfire SMS](https://github.com/campfiresms/campfire-mcp): Two-way SMS bridge for coding agents: the agent texts you when it finishes or is blocked and reads your SMS replies. (Python, official)
 - [Carbon](https://github.com/CarbonDataSolutions/carbon-mcp): Hire skills-assessed data professionals from any MCP host. Post your role free. Hosted Streamable HTTP server with OAuth. (Other, official)
 - [CiteWing](https://citewing.com/docs): Find AI-cited publisher prospects, review outreach and publisher replies, and draft emails requesting brand mentions. (TypeScript, official)

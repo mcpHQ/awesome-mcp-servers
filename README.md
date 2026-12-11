@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1296-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1298-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -43,11 +43,11 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 
 - [Official and Reference Servers](#official-and-reference) (11)
 - [Databases and Storage](#databases-and-storage) (19)
-- [Developer Tools and Code Intelligence](#developer-tools-and-code-intelligence) (137)
+- [Developer Tools and Code Intelligence](#developer-tools-and-code-intelligence) (138)
 - [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (126)
 - [Filesystems and Documents](#filesystems-and-documents) (46)
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (48)
-- [Communication and Productivity](#communication-and-productivity) (172)
+- [Communication and Productivity](#communication-and-productivity) (173)
 - [AI, Agents, and Memory](#ai-agents-and-memory) (137)
 - [Data, Analytics, and BI](#data-analytics-and-bi) (164)
 - [Legal and Court Data](#legal-and-court-data) (14)
@@ -156,6 +156,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `app-store` `ios` `localization` `screenshots`
 - **[Animate4Me](https://animate4me.com/api.html#mcp)** `Official` `Python` — Official hosted MCP server for Animate4Me: turn your picture into a ready Spine 2D animation, edit it in plain words, split a one-piece picture into moving parts, and save the Spine files into your project.  
   `spine` `animation` `2d` `game-dev` `remote`
+- **[Antigravity Codex Monitor](https://github.com/Lyl101010/antigravity-codex-monitor)** `Python` — Dispatch and steer local Codex CLI and DeepSeek Harness tasks from the Antigravity side panel, with live progress.  
+  `antigravity` `codex` `mcp-app`
 - **[anylocale](https://anylocale.com/mcp)** `Official` `TypeScript` — Hosted OAuth MCP server for iOS and Android app localization: per-locale coverage, missing strings, glossary-aware AI drafts, placeholder and length checks, and .xcstrings, .strings and strings.xml push and pull.  
   `localization` `translation` `ios` `android` `remote`
 - **[API.market MCP Gateway](https://api.market/mcp)** `Official` `TypeScript` — Proprietary hosted OAuth gateway with five tools for API discovery, schemas, execution, usage and subscriptions; free tiers and paid plans vary by API.  
@@ -916,6 +918,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `mcp` `social-media` `publishing` `bulkpublish`
 - **[CallForMe](https://github.com/callforme-tel/callforme)** `Official` `TypeScript` — Remote MCP server that lets an agent phone US and Canadian businesses: it works phone menus, waits on hold, asks the agent mid-call when needed, and returns a transcript plus structured answers.  
   `phone-calls` `voice` `telephony` `remote`
+- **[Calorie Cub](https://caloriecub.com/calorie-tracker-mcp-server)** `Official` `TypeScript` — Log meals, calories, and macros in a private food diary backed by USDA data and menus from 70+ US restaurant chains. ([source](https://github.com/intuico/calorie-cub-mcp))  
+  `nutrition` `calories` `food-diary` `health`
 - **[Campfire SMS](https://github.com/campfiresms/campfire-mcp)** `Official` `Python` — Two-way SMS bridge for coding agents: the agent texts you when it finishes or is blocked and reads your SMS replies.  
   `sms` `notifications` `human-in-the-loop` `coding-agents`
 - **[Carbon](https://github.com/CarbonDataSolutions/carbon-mcp)** `Official` `Other` — Hire skills-assessed data professionals from any MCP host. Post your role free. Hosted Streamable HTTP server with OAuth.  
