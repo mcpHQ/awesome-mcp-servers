@@ -32987,5 +32987,32 @@
       "oauth",
       "api-key"
     ]
+  },
+  {
+    "name": "CareerBoom",
+    "url": "https://careerboom.ai/en/us/features/mcp-connect",
+    "description": "Job search workspace exposing 93 tools for job search, ATS resume and cover letter tailoring, application tracking, interview calendars, job-search mailbox, and Auto Apply.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "CareerBoom",
+    "tags": [
+      "career",
+      "job-search",
+      "resume",
+      "productivity",
+      "oauth"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.careerboom.ai"
+    }
   }
 ]
