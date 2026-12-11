@@ -19246,6 +19246,30 @@
     "repository": "https://github.com/hashicorp/terraform-mcp-server"
   },
   {
+    "name": "Zabbix MCP Server (initMAX)",
+    "url": "https://github.com/initMAX/zabbix-mcp-server",
+    "description": "Self-hosted server for the complete Zabbix API: hosts, triggers, problems, graphs, forecasts and PDF reports.",
+    "category": "cloud-and-infrastructure",
+    "language": "Python",
+    "provider": "initMAX",
+    "tags": [
+      "monitoring",
+      "zabbix",
+      "observability",
+      "self-hosted"
+    ],
+    "official": false,
+    "repository": "https://github.com/initMAX/zabbix-mcp-server",
+    "license": "AGPL-3.0",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "There There",
     "url": "https://there-there.app/docs/integrations/mcp-server",
     "description": "Read, search and triage There There helpdesk tickets, save private reply drafts, send replies and manage knowledge base articles, limited to the abilities granted over OAuth.",
