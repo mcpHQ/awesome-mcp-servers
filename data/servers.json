@@ -10091,6 +10091,34 @@
     ]
   },
   {
+    "name": "Followop",
+    "url": "https://www.followop.com.br/en/for-agents",
+    "description": "Hosted MCP server for Followop, a WhatsApp sales platform for businesses in Brazil: connect the number, train the AI agent that answers leads, build follow-up sequences, create Meta official API templates and work the CRM.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "Followop",
+    "tags": [
+      "whatsapp",
+      "crm",
+      "sales",
+      "brazil",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/LucasRobs/followop-mcp",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth",
+      "api-key"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://pay.followop.com.br/followop/mcp"
+    }
+  },
+  {
     "name": "installed-api",
     "url": "https://github.com/ajwann/installed-api",
     "description": "Answers API questions from the packages installed in the project: Python signatures, docstrings and source from the project's interpreter, TypeScript declarations from node_modules, and installed versions.",
