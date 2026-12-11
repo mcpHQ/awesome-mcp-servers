@@ -18268,6 +18268,35 @@
     ]
   },
   {
+    "name": "cocoindex-code",
+    "url": "https://github.com/cocoindex-io/cocoindex-code",
+    "description": "AST-based semantic code search for coding agents: tree-sitter chunks, embeddings in sqlite-vec from a local model or a cloud provider, incremental re-indexing; ccc CLI, agent skill and stdio MCP server.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Python",
+    "provider": "CocoIndex",
+    "tags": [
+      "code-search",
+      "semantic-search",
+      "tree-sitter",
+      "embeddings",
+      "coding-agents"
+    ],
+    "official": true,
+    "repository": "https://github.com/cocoindex-io/cocoindex-code",
+    "license": "Apache-2.0",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "uvx",
+      "package": "cocoindex-code[full]"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "FeraTerra Arena Exchange MCP",
     "url": "https://github.com/FeraTerra/feraterra-sdk",
     "description": "Headless 24-tool MCP server for Arena Exchange (feraterra.app) with non-custodial spot and perpetual futures trading, stateless order margin previews, flash arbitrage, and L2 custody verification.",
