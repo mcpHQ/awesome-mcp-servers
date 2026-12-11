@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1397 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1398 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -7178,6 +7178,21 @@ Zero-auth email OTP extraction, KV state checkpoints, webhook receiver bins, del
 - Category: Communication and Productivity
 - Transport: streamable-http
 - Streamable HTTP endpoint: https://mcp.model.tools/mcp
+
+### MSG91
+
+MSG91 is a cloud communication platform that helps businesses improve customer engagement, streamline communication workflows, and increase operational efficiency through reliable, multi-channel communication solutions.
+
+- URL: https://msg91.com/
+- Language: Other
+- Provider: Walkover
+- Official: yes
+- Tags: sms, whatsapp, voice, remote, oauth
+- Category: Communication and Productivity
+- Repository: https://github.com/walkover-mcp/msg91
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://mcp.msg91.com/mcp
 
 ### Multi Upload Tool
 
