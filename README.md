@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1281-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1282-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -52,7 +52,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Data, Analytics, and BI](#data-analytics-and-bi) (161)
 - [Legal and Court Data](#legal-and-court-data) (14)
 - [Security and Identity](#security-and-identity) (59)
-- [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (288)
+- [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (289)
 - [Utilities and Examples](#utilities-and-examples) (68)
 - [Logistics and Shipping](#logistics-and-shipping) (4)
 
@@ -2457,6 +2457,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `lead-generation` `company-data` `handelsregister` `email-finder` `germany`
 - **[SkyAccess](https://github.com/sky-access/skyaccess-mcp)** `Official` `JavaScript` — Search 5,000+ live empty leg flights, get charter price estimates and booking links. No account or API key.  
   `travel` `private-jet` `charter` `marketplace` `remote`
+- **[Slay Money](https://www.slay.money/ai)** `Official` `Other` — Prediction-market API and remote MCP server for Polymarket and Hyperliquid HIP-4: search markets, quote both order books and place trades, with $1,000 of practice money for bots and AI agents. ([source](https://github.com/krn-gill/slay-predict-agent-kit))  
+  `prediction-markets` `polymarket` `hyperliquid` `trading` `remote`
 - **[SoChain](https://sochain.com/docs)** `Official` `Other` — Hosted MCP server for Bitcoin, Litecoin, Dogecoin and Zcash: address balances and history, transactions, blocks and mempool fee estimates. Lookups work without an API key; a key raises the limits.  
   `bitcoin` `litecoin` `dogecoin` `zcash` `blockchain`
 - **[SONAR KYB](https://github.com/Ivanolegvak/getsonar-mcp)** `Official` `Python` — KYB due diligence on vendors and partners: company register lookups in 30 countries, officers, sanctions and PEP screening, ICIJ Offshore Leaks and adverse media, with a source for each finding.  
