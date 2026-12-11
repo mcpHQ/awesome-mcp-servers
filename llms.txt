@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1273 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1275 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -293,6 +293,7 @@ Links under each category point at the upstream project, docs, or registry page.
 - [Skool Community Scraper](https://github.com/GeminiGeorge22/publicrecords-mcp): Search Skool communities by keyword. Members, price, rating and estimated monthly revenue for each, plus daily growth tracking. (JavaScript)
 - [Social Fetch](https://www.socialfetch.dev/docs/integrations/mcp): Hosted MCP server for public social posts, profiles, comments, transcripts and search. (Other, official)
 - [SocialMediaScraper MCP](https://socialmediascraper.org/docs/): Offline public social-data operation discovery, schema inspection and request previews, with optional prepaid retrieval disabled by default. (Python, official)
+- [Solo Lemon MCP for Ukrainian Founder News](https://sololemonx.com/en/mcp-guide): Searches Ukrainian solo-founder news, guides, and archived Telegram posts and returns published Markdown with source links. (TypeScript, official)
 - [Solvecha](https://solvecha.com/mcp-captcha-solver): Solves reCAPTCHA v2 image grids, text captchas, GeeTest sliders and FunCAPTCHA for AI agents over a hosted MCP endpoint; free tier included. (Go, official)
 - [SovSales Radar](https://sovereignsalesswarm.de/verbinden/): Read German public tenders and available evidence for your SovSales Radar profile. (Other, official)
 - [SpecStream](https://specstream.ai/docs/mcp): Hosted MCP server that returns structured records from the live web for requests in plain words, with the price shown before each run and billing per delivered row. (Python, official)
@@ -306,6 +307,7 @@ Links under each category point at the upstream project, docs, or registry page.
 - [TubeText TikTok Transcripts & Video Breakdown](https://github.com/LMSlay/tubetext-mcp/tree/main/registry/tiktok-transcripts): TikTok video transcripts (captions or Whisper AI) plus AI hook, shot list and script breakdown. Hosted on Apify (OAuth), pay per result. (Other, official)
 - [TubeText YouTube Transcripts & Channel Analytics](https://github.com/LMSlay/tubetext-mcp/tree/main/registry/youtube-transcripts): YouTube transcripts from videos, Shorts, playlists or channels, plus channel and Social Blade stats. Hosted on Apify (OAuth), pay per result. (Other, official)
 - [Visdenda Free](https://github.com/Visdenda/mcp-free-bridge): anonymous SEO MCP (remote Streamable HTTP, no auth) + stdio bridge via npx @visdenda/mcp-free-bridge (TypeScript, official)
+- [Wall MCP for Independent Products](https://wall.sololemonx.com/en/mcp-guide): Searches live independent projects by name, description, website, or category and returns their public links. (TypeScript, official)
 - [Web2MD MCP](https://web2md.org): Converts webpages to Markdown for MCP clients, and can route conversion through the user's browser session for pages that block server-side fetches. (TypeScript)
 - [WebExtract](https://github.com/nyx464664816-stack/webextract): Turns a public URL into structured JSON (product, tables, metadata) plus clean Markdown. 20 free calls a day per caller IP, then x402 USDC or credits. Sandbox benchmark, 10 pages: markdown 38/40, extract 40/40 (webextract.dev/benchmark). (Other, official)
 - [Weir](https://github.com/tarun-khatri/weir-mcp): Search and read public X (Twitter) and Reddit data: posts, replies, threads, profiles, followers, subreddits and comments, plus monitors for new matches. (TypeScript, official)
