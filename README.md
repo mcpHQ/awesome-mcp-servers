@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1305-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1306-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -46,7 +46,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Developer Tools and Code Intelligence](#developer-tools-and-code-intelligence) (139)
 - [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (127)
 - [Filesystems and Documents](#filesystems-and-documents) (46)
-- [Cloud and Infrastructure](#cloud-and-infrastructure) (48)
+- [Cloud and Infrastructure](#cloud-and-infrastructure) (49)
 - [Communication and Productivity](#communication-and-productivity) (174)
 - [AI, Agents, and Memory](#ai-agents-and-memory) (139)
 - [Data, Analytics, and BI](#data-analytics-and-bi) (164)
@@ -877,6 +877,8 @@ Manage cloud resources, deploy services, and operate infrastructure.
   `hosting` `static-sites` `deploy` `domains` `remote`
 - **[while.sh](https://while.sh/en/docs/get-started/connect-your-agent/)** `Official` `TypeScript` — Deploy and share tools built with Claude or ChatGPT: your team, a client or everyone. Your AI agent deploys each tool with its PostgreSQL database, file storage and scheduled jobs, then reads its logs. Hosted in France, no sign-up. ([source](https://github.com/while-sh/while))  
   `paas` `deployment` `hosting` `postgres` `remote`
+- **[Zabbix MCP Server (initMAX)](https://github.com/initMAX/zabbix-mcp-server)** `Python` — Self-hosted server for the complete Zabbix API: hosts, triggers, problems, graphs, forecasts and PDF reports.  
+  `monitoring` `zabbix` `observability` `self-hosted`
 
 <a id="communication-and-productivity"></a>
 
