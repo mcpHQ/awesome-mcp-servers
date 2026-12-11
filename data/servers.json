@@ -32067,5 +32067,32 @@
     "auth": [
       "oauth"
     ]
+  },
+  {
+    "name": "RouteMarket",
+    "url": "https://routemarket.io/en/polaczenia",
+    "description": "Hosted MCP server that saves a trip plan from an AI chat to a map notebook, adds places, records Definitely/Maybe/No decisions and sets trip dates; the assistant cannot delete data.",
+    "category": "utilities-and-examples",
+    "language": "TypeScript",
+    "provider": "RouteMarket",
+    "tags": [
+      "travel",
+      "itinerary",
+      "trip-planning",
+      "maps",
+      "remote"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://routemarket.io/route-builder-api/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
   }
 ]
