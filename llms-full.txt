@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1338 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1339 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -6497,6 +6497,22 @@ Gives an AI agent a screen in any browser to show tables, dashboards and diagram
 - Pricing: free
 - Transport: streamable-http
 - Auth: oauth
+
+### Kreatix
+
+Hosted MCP server to schedule a video or text post on many Instagram, TikTok, YouTube, Facebook, X, LinkedIn and Pinterest accounts or page groups, move or cancel planned posts, and read view and follower stats.
+
+- URL: https://kreatix.cc/ai-agents/
+- Language: JavaScript
+- Provider: Kreatix
+- Official: yes
+- Tags: social-media, scheduling, publishing, remote
+- Category: Communication and Productivity
+- Repository: https://github.com/abrahimceylan/kreatix-mcp
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://api.kreatix.cc/mcp
 
 ### lemlist
 
