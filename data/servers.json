@@ -35512,5 +35512,27 @@
     "auth": [
       "oauth"
     ]
+  },
+  {
+    "name": "Laravel Logs MCP",
+    "url": "https://github.com/prajwal89/laravel-logs-mcp",
+    "description": "Read-only MCP server for Laravel log files with paginated, level-filtered reads and secret redaction over stdio or authenticated HTTP.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "PHP",
+    "provider": "Community",
+    "tags": [
+      "laravel",
+      "logs",
+      "observability",
+      "read-only"
+    ],
+    "repository": "https://github.com/prajwal89/laravel-logs-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "verified": "2026-12-03",
+    "official": false
   }
 ]

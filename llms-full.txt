@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1479 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1480 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -1443,6 +1443,21 @@ Operate Kubernetes clusters with kubectl-style MCP tools.
 - Official: no
 - Tags: kubernetes, devops, cloud
 - Category: Developer Tools and Code Intelligence
+
+### Laravel Logs MCP
+
+Read-only MCP server for Laravel log files with paginated, level-filtered reads and secret redaction over stdio or authenticated HTTP.
+
+- URL: https://github.com/prajwal89/laravel-logs-mcp
+- Language: PHP
+- Provider: Community
+- Official: no
+- Tags: laravel, logs, observability, read-only
+- Category: Developer Tools and Code Intelligence
+- License: MIT
+- Pricing: free
+- Transport: stdio
+- Verified: 2026-12-03
 
 ### Latchkey
 
