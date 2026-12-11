@@ -32150,5 +32150,33 @@
     "auth": [
       "oauth"
     ]
+  },
+  {
+    "name": "Dotslug",
+    "url": "https://dotslug.com/mcp-server",
+    "description": "Hosted MCP server for domain availability across 30+ TLDs, 30 developer and social handles with 3-state verdicts, and neutral 7-registrar renewal and 3-year pricing (zero affiliates).",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "TypeScript",
+    "provider": "Dotslug",
+    "tags": [
+      "domains",
+      "usernames",
+      "rdap",
+      "remote",
+      "api-key"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://dotslug.com/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ]
   }
 ]
