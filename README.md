@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1330-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1331-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -49,7 +49,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (49)
 - [Communication and Productivity](#communication-and-productivity) (179)
 - [AI, Agents, and Memory](#ai-agents-and-memory) (140)
-- [Data, Analytics, and BI](#data-analytics-and-bi) (167)
+- [Data, Analytics, and BI](#data-analytics-and-bi) (168)
 - [Legal and Court Data](#legal-and-court-data) (14)
 - [Security and Identity](#security-and-identity) (62)
 - [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (295)
@@ -1868,6 +1868,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `public-tenders` `procurement` `germany` `contract-awards` `remote`
 - **[Viewlify](https://viewlify.app/tiktok-data-api)** `Official` `TypeScript` — TikTok videos that beat their creator's usual views, plus the videos, hashtags and sounds rising by niche, from public TikTok data (read only). ([source](https://github.com/benjaminb10/viewlify-mcp))  
   `tiktok` `social-media` `analytics` `trends` `remote`
+- **[Wattlas](https://wattlas.io/mcp/)** `Official` `Other` — Remote MCP server for US data center projects, local moratoriums, power markets and cited government filings. ([source](https://github.com/WattlasIO/wattlas-mcp))  
+  `data-centers` `power-markets` `government-filings` `remote`
 - **[West Kite](https://westkite.com/mcp)** `Official` `Other` — The data API for the physical world: US land, buildings, ownership, energy, transport, environmental risk and economic activity from 13,000+ sources, every fact sourced. ([source](https://github.com/west-kite-org/west-kite-mcp))  
   `geospatial` `real-estate` `property-data` `location-intelligence` `remote`
 - **[WHOOP MCP](https://github.com/workblock100/whoop-mcp)** `Python` — Read-only MCP server for your own WHOOP recovery, HRV, sleep, strain and workouts, with 90-day trends and weekly summaries.  
