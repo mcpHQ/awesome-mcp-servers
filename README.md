@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1345-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1346-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -47,7 +47,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (130)
 - [Filesystems and Documents](#filesystems-and-documents) (46)
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (51)
-- [Communication and Productivity](#communication-and-productivity) (181)
+- [Communication and Productivity](#communication-and-productivity) (182)
 - [AI, Agents, and Memory](#ai-agents-and-memory) (141)
 - [Data, Analytics, and BI](#data-analytics-and-bi) (169)
 - [Legal and Court Data](#legal-and-court-data) (15)
@@ -1056,6 +1056,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `linkedin` `sales` `remote` `oauth`
 - **[Mailcoach](https://www.mailcoach.app/resources/learn-mailcoach/integrations/mcp-server/)** `Official` `PHP` — Read Mailcoach email lists, subscribers, campaigns, statistics and transactional mail logs, and create draft campaigns, templates and test sends; it cannot send a campaign to a full list.  
   `email-marketing` `newsletters` `campaigns` `oauth`
+- **[Mailtrap MCP](https://github.com/mailtrap/mailtrap-mcp)** `Official` `TypeScript` — Official Mailtrap server to send transactional and bulk email, manage templates, contacts, domains, webhooks and suppressions, and read email logs and sending stats.  
+  `email` `transactional-email` `bulk-email` `email-logs`
 - **[MailVeri MCP](https://github.com/mailveri/mailveri-mcp)** `Python` — Verify single emails or bulk lists (valid, invalid, disposable, catch-all, role) from an AI agent through the MailVeri API.  
   `email` `verification` `validation` `mcp`
 - **[MakeAIVideo](https://github.com/makeaivideo-ai/mcp)** `Official` `TypeScript` — Official MakeAIVideo server for creating short-form AI videos with voiceover, scenes, captions and music, then posting them to connected social accounts.  
