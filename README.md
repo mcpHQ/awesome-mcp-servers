@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1320-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1325-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -43,16 +43,16 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 
 - [Official and Reference Servers](#official-and-reference) (11)
 - [Databases and Storage](#databases-and-storage) (20)
-- [Developer Tools and Code Intelligence](#developer-tools-and-code-intelligence) (140)
+- [Developer Tools and Code Intelligence](#developer-tools-and-code-intelligence) (142)
 - [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (130)
 - [Filesystems and Documents](#filesystems-and-documents) (46)
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (49)
 - [Communication and Productivity](#communication-and-productivity) (178)
 - [AI, Agents, and Memory](#ai-agents-and-memory) (139)
-- [Data, Analytics, and BI](#data-analytics-and-bi) (166)
+- [Data, Analytics, and BI](#data-analytics-and-bi) (167)
 - [Legal and Court Data](#legal-and-court-data) (14)
-- [Security and Identity](#security-and-identity) (61)
-- [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (294)
+- [Security and Identity](#security-and-identity) (62)
+- [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (295)
 - [Utilities and Examples](#utilities-and-examples) (68)
 - [Logistics and Shipping](#logistics-and-shipping) (4)
 
@@ -394,6 +394,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `tech-stack` `cms` `websites` `remote`
 - **[Tekyous](https://tekyous.dev/mcp)** `Official` `Python` — Read-only search and comparison over a scored developer tools catalogue and curated tech stacks, with stack recommendations and tech stack diagrams that open editable in the Tekyous builder. ([source](https://github.com/tekyous/agent-skills))  
   `tech-stack` `diagrams` `developer-tools` `remote`
+- **[TokenMargin Radar](https://tokenmargin.psyverse.fun)** `JavaScript` — LLM unit-economics calculator and model routing advisor comparing prompt caching and batch discounts across frontier models. ([source](https://github.com/gewenbo01-debug/tokenmargin-radar))  
+  `llm` `pricing` `finops` `routing` `remote`
 - **[TreeHarbor MCP](https://github.com/ArtAndrew/TreeHarbor/blob/v0.1.19-alpha.1/docs/mcp.md)** `Official` `Rust` — Read files at a pinned Git revision and submit changes that survive workspace cleanup through a local TreeHarbor service. ([source](https://github.com/ArtAndrew/TreeHarbor))  
   `git` `source-control` `coding-agents`
 - **[UI Verify MCP Server](https://uiverify.ai/docs/triage-with-your-agent)** `Official` `TypeScript` — Review a pull request's visual diffs, read the AI judge's verdict on each change, and accept new baselines in UI Verify from a coding agent.  
@@ -414,6 +416,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `wordpress` `woocommerce` `cms` `remote`
 - **[Wunderlust](https://wunderlust.xyz/connect)** `Official` `JavaScript` — Search hand-picked sites, skills, UI components and AI tools, with the idea worth exploring and its caveats. ([source](https://github.com/wunderlustxyz/wunderlust))  
   `design` `inspiration` `remote` `cursor` `claude`
+- **[x402 LaunchKit](https://x402-kit.psyverse.fun)** `JavaScript` — 10-point readiness auditor for x402 and MCP endpoints verifying discovery manifests, 402-first headers, and payment schemas. ([source](https://github.com/gewenbo01-debug/x402-launch-kit))  
+  `x402` `mcp` `validation` `devtools` `remote`
 - **[xbox-codemode](https://github.com/0xBreadguy/xbox-codemode)** `TypeScript` — Local-first Code Mode MCP server that exposes Xbox GDK, the xbox CLI, Xbox docs, and 763 PlayFab APIs to agents through two tools (search and execute).  
   `xbox` `gdk` `playfab` `gamedev` `code-mode`
 - **[xmcp](https://xmcp.dev)** `Official` `TypeScript` — Search the xmcp TypeScript MCP framework documentation through a public read-only MCP server.  
@@ -1754,6 +1758,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `monitoring` `infra` `metrics`
 - **[New Job Postings MCP (Ashby, Greenhouse, Lever, SmartRecruiters)](https://github.com/GeminiGeorge22/ats-jobs-mcp)** `JavaScript` — New job postings since any date or window (24h, 7d, 30d) from Ashby, Greenhouse, Lever and SmartRecruiters job boards.  
   `jobs` `recruiting` `ats` `greenhouse`
+- **[NichePulse x402](https://nichepulse.psyverse.fun)** `JavaScript` — Zero-key market demand and saturation validator scanning App Store ratings, Hacker News discussions, and npm supply for micro-SaaS opportunities. ([source](https://github.com/gewenbo01-debug/nichepulse-x402))  
+  `market-research` `demand` `saas` `analytics` `remote`
 - **[Nimbus BCI](https://www.nimbusbci.com/mcp)** `Official` `Python` — Lets AI agents build, validate, train and analyze BCI/EEG pipelines on public MOABB/BNCI datasets, with plots, BIDS export and a leaderboard. ([source](https://github.com/nimbusbci/nimbus-mcp))  
   `bci` `eeg` `datasets`
 - **[Nursing Home Ratings Care Compare MCP](https://github.com/theluckystrike/nursing-home-ratings-medicare-care-compare-mcp)** `TypeScript` — Medicare Care Compare star ratings, nurse staffing hours, turnover, inspection deficiencies, fines and abuse flags for every US nursing home.  
@@ -1982,6 +1988,8 @@ Secrets, vulnerability scanning, authentication, and security operations.
   `sandbox` `microvm` `code-execution` `zero-trust` `agents`
 - **[Lodestar Stamp](https://lodestarstamp.com)** `Official` `TypeScript` — Agent trust layer: a dated receipt on a named entity. REST lookup plus MCP discovery card. We attest; we do not approve the booking.  
   `trust` `receipts` `agents` `security`
+- **[MCP Shield x402](https://mcp-shield.psyverse.fun)** `JavaScript` — Security scanner for Streamable HTTP MCP servers and tool manifests detecting prompt-injection, hidden Unicode, SSRF risks, and missing annotations. ([source](https://github.com/gewenbo01-debug/mcp-shield-x402))  
+  `mcp` `security` `audit` `prompt-injection` `remote`
 - **[mcp-gatehouse](https://github.com/nickgeorgeseo/mcp-gatehouse)** `Python` — Python library that adds permission tiers, fail-closed human approval gates and a secret-redacting JSONL audit log to MCP servers built on the official SDK.  
   `security` `audit-log` `permissions` `human-in-the-loop` `python`
 - **[mcp-slim](https://github.com/SalyyS1/mcp-slim)** `Python` — Token optimizer and real-time secret firewall for Model Context Protocol traffic with pre-flight schema validation, Unicode smuggling shield, and SARIF audit export.  
@@ -2407,6 +2415,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `seo` `google-ads` `meta-ads` `marketing`
 - **[Nyria](https://github.com/Nyria-LLC/nyria-mcp)** `Official` `Other` — Hosted server that sends trade alerts from an MCP client to Nyria Paper or a connected broker, with alert preview, order status and positions.  
   `trading` `alerts` `paper-trading` `tradingview` `remote`
+- **[OddsPulse x402](https://oddspulse.psyverse.fun)** `JavaScript` — Zero-key prediction market quantitative oracle for Polymarket L2 orderbook slippage, cross-venue arbitrage, and Kelly sizing. ([source](https://github.com/gewenbo01-debug/oddspulse-x402))  
+  `prediction-markets` `polymarket` `arbitrage` `quant` `remote`
 - **[OMX for Hyperliquid](https://github.com/Lumen-Founder/omx)** `Official` `Python` — Non-custodial Hyperliquid perps execution for AI agents: pre-trade limits, human approval, kill switch, audit log; keyless demo via `uvx omx-hyperliquid`; optional disclosed 1 bp builder fee.  
   `hyperliquid` `trading` `execution` `ai-agents` `non-custodial`
 - **[OneFindMe](https://onefindme.com/mcp)** `JavaScript` — Remote read-only server for searching AliExpress in 21 languages, returning listings with local-currency prices, ratings, order counts and links, plus a budget-fitting basket builder. ([source](https://github.com/skazi1976/onefindme-plugin))  
