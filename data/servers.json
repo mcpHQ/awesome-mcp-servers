@@ -14315,6 +14315,35 @@
     "repository": "https://github.com/cisco-open/network-sketcher"
   },
   {
+    "name": "AgentScout",
+    "url": "https://agentscouthq.com/mcp/connect.html",
+    "description": "Free, read-only remote MCP for searching a curated directory of 6,300+ AI agent tools and 3,200+ MCP servers.",
+    "category": "ai-agents-and-memory",
+    "language": "JavaScript",
+    "provider": "AgentScout",
+    "tags": [
+      "directory",
+      "search",
+      "agents",
+      "mcp",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/Clampdown-web/agentscout-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.agentscouthq.com/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "verified": "2026-12-10"
+  },
+  {
     "name": "Lizard MCP",
     "url": "https://github.com/lizard-build/lizard-mcp",
     "description": "Deploy and manage apps and databases, read logs and run code in Lizard Sandboxes (Firecracker microVMs) on Lizard (lizard.build); hosted at https://lizard.build/mcp with OAuth or an API key.",
