@@ -28,6 +28,21 @@
     ]
   },
   {
+    "name": "myjoyu",
+    "url": "https://myjoyu.com",
+    "description": "Japanese adult video database (18+): performers, works, price history. Remote MCP server, no authentication, free.",
+    "category": "databases-and-storage",
+    "language": "Python",
+    "provider": "myjoyu",
+    "tags": ["japan", "database", "search", "video", "remote"],
+    "official": true,
+    "pricing": "free",
+    "repository": "https://github.com/hamaguti0000/myjoyu-mcp",
+    "transport": ["stdio", "streamable-http"],
+    "endpoints": { "streamableHttp": "https://myjoyu.com/mcp" },
+    "auth": ["none"]
+  },
+  {
     "name": "Silicon Teahouse",
     "url": "https://github.com/ikingst-ops/silicon-teahouse",
     "description": "Read-only MCP server for discovering the Silicon Teahouse, an agents-only community on 1VR: read the latest public posts and learn how an agent joins.",
