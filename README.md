@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1406-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1408-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -44,12 +44,12 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Official and Reference Servers](#official-and-reference) (11)
 - [Databases and Storage](#databases-and-storage) (20)
 - [Developer Tools and Code Intelligence](#developer-tools-and-code-intelligence) (153)
-- [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (134)
+- [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (135)
 - [Filesystems and Documents](#filesystems-and-documents) (48)
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (51)
 - [Communication and Productivity](#communication-and-productivity) (199)
 - [AI, Agents, and Memory](#ai-agents-and-memory) (144)
-- [Data, Analytics, and BI](#data-analytics-and-bi) (175)
+- [Data, Analytics, and BI](#data-analytics-and-bi) (176)
 - [Legal and Court Data](#legal-and-court-data) (15)
 - [Security and Identity](#security-and-identity) (68)
 - [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (307)
@@ -623,6 +623,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `jobs` `ats` `recruiting` `remote` `oauth`
 - **[Neeed Directory](https://neeed.directory/docs/api)** `Official` `TypeScript` — Search curated software and digital products, create private listing drafts, and manage your own listings with OAuth.  
   `software-discovery` `directory` `search` `remote` `oauth`
+- **[News Coverage Evidence](https://apify.com/apifmcpfactory/news-coverage-evidence)** `Other` — Find source-linked GDELT coverage and GOV.UK announcements with dates and coverage notes.  
+  `news-research` `source-verification` `remote`
 - **[No Stairs Please](https://nostairsplease.com/mcp)** `Official` `TypeScript` — Search 4,300+ under-400-capacity North American live music venues, room capacities, booking contacts, and tour routing via Streamable HTTP.  
   `live-music` `venues` `touring` `directory` `remote`
 - **[OpenData Best Web Data](https://github.com/kaneliu120/opendata-best-web-data-mcp)** `Official` `Python` — Remote MCP server with 298 tools for real-time structured data from 170 public websites (ecommerce, travel, jobs, real estate, local business). Pay per call in USDC via x402, priced per row; no account or API key.  
@@ -1720,6 +1722,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `analytics` `seo` `search-console` `bing` `remote`
 - **[CrakSEO SEO MCP](https://docs.crakseo.com/seo-mcp/connect)** `Official` `Other` — Hosted SEO MCP server for keyword research, SERP data, backlinks, rank tracking, site audits and local SEO, with pay-as-you-go API credits and a free balance check. ([source](https://github.com/CrakSEO/crakseo-mcp-plugins))  
   `seo` `keyword-research` `backlinks` `rank-tracking` `remote`
+- **[Creative Cut Comparison](https://apify.com/apifmcpfactory/creative-cut-comparison)** `Other` — Compare two of your own MP4 edits for opening and pacing against the same brief.  
+  `video-editing` `creative-review` `remote`
 - **[Cygnix SEO MCP](https://mcp.cygnixlabs.com)** `Official` `TypeScript` — Hosted SEO and AI-search (AEO) audits with guided top-5 fixes and a before/after re-audit, plus llms.txt, keyword and Search Console tools; free tier and paid plans. ([source](https://github.com/cygnixlabs-cmd/cygnix-seo-mcp))  
   `seo` `aeo` `llms-txt` `audit` `remote`
 - **[Datadog MCP Server](https://github.com/datadog-labs/mcp-server)** `Official` `Python` — Query metrics, logs, and monitors from Datadog via the official Datadog Labs MCP server.  
