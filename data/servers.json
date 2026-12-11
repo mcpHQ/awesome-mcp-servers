@@ -14886,6 +14886,35 @@
     "repository": "https://github.com/jaspertvdm/mcp-server-openai-bridge"
   },
   {
+    "name": "Postgale",
+    "url": "https://github.com/postgale/postgale-mcp",
+    "description": "Hosted MCP server and REST API for AI agents to publish and schedule posts to Instagram, Facebook Pages, Threads, TikTok, LinkedIn, Bluesky, Mastodon, Telegram, Discord and WhatsApp Business, with optional human approval.",
+    "category": "communication-and-productivity",
+    "language": "Other",
+    "provider": "Logic Minds LLC",
+    "tags": [
+      "social-media",
+      "publishing",
+      "scheduling",
+      "human-approval",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/postgale/postgale-mcp",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://postgale.com/mcp"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "threenative-asset-mcp",
     "url": "https://github.com/ThreeNativeHQ/threenative-asset-mcp",
     "description": "Search, inspect and download game-ready 3D models, textures, HDRIs, animations and audio from many sources; converts owned Unreal/Fab and Unity packs to GLB. Experimental.",
