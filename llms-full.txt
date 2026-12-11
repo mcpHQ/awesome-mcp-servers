@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1312 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1313 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -5824,6 +5824,22 @@ AI website builder: design a site from a short description, edit pages and text,
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://mcp.codedesign.ai/mcp
+
+### Constructable
+
+Hosted MCP server for Constructable construction management: read and update a general contractor's projects, RFIs, submittals, drawings, and daily logs.
+
+- URL: https://constructable.ai/api-docs/mcp
+- Language: Ruby
+- Provider: Constructable
+- Official: yes
+- Tags: construction, project-management, graphql, remote
+- Category: Communication and Productivity
+- License: proprietary
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://api.constructable.ai/mcp
 
 ### Cooper Email
 
