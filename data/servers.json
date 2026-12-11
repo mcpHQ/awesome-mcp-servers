@@ -31637,5 +31637,30 @@
       "api-key"
     ],
     "verified": "2026-12-10"
+  },
+  {
+    "name": "ShotGuard",
+    "url": "https://287523023qq-hue.github.io/ai-cinematic-skills/",
+    "description": "Local zero-dependency stdio MCP server that lints AI video camera prompts against 10 physics rules (C01-C10) in 5ms, rewrites broken prompts, searches cinema movements, and generates character lock sheets for Kling, Runway, Sora & Veo.",
+    "category": "ai-agents-and-memory",
+    "language": "Python",
+    "provider": "Guopeng",
+    "tags": [
+      "ai-video",
+      "prompt-engineering",
+      "kling",
+      "runway",
+      "local"
+    ],
+    "official": false,
+    "repository": "https://github.com/287523023qq-hue/camera-prompt-quickcheck",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "none"
+    ]
   }
 ]

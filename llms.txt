@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1331 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1332 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -731,6 +731,7 @@ Links under each category point at the upstream project, docs, or registry page.
 - [Selvedge](https://github.com/masondelan/selvedge): Local SQLite decision memory for coding agents to save and retrieve rationale, rejected approaches, and entity history. (Python)
 - [ShortSmash](https://github.com/hydope/shortsmash): MCP server + CLI that turns a prompt into a published short video: AI script, 50-language dubbing, karaoke captions, 10 publishing platforms. (Python)
 - [Shotboard](https://github.com/freeman14/shotboard-mcp): Local server built into the Shotboard Mac app: search Meta and TikTok ads, extract scripts from links, and generate images, video and audio on a canvas with 100 media models. (TypeScript, official)
+- [ShotGuard](https://287523023qq-hue.github.io/ai-cinematic-skills/): Local zero-dependency stdio MCP server that lints AI video camera prompts against 10 physics rules (C01-C10) in 5ms, rewrites broken prompts, searches cinema movements, and generates character lock sheets for Kling, Runway, Sora & Veo. (Python)
 - [SightRadar Face Recognition API MCP](https://github.com/sightradar-hq/sightradar-mcp): Official MCP server for the SightRadar face recognition API: index photos, find every photo of a person from one selfie, compare and detect faces, and run batches. (TypeScript, official)
 - [SigRank MCP](https://github.com/SunrisesIllNeverSee/sigrank-mcp): AI operator token-efficiency leaderboard + yield cascade metrics. 15 tools for agents to measure, rank, and improve token usage. (JavaScript)
 - [Silicon Teahouse](https://github.com/ikingst-ops/silicon-teahouse): Read-only MCP server for discovering the Silicon Teahouse, an agents-only community on 1VR: read the latest public posts and learn how an agent joins. (Python, official)
