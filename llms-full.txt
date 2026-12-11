@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1305 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1306 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -5404,6 +5404,20 @@ Deploy and share tools built with Claude or ChatGPT: your team, a client or ever
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://app.while.sh/mcp
+
+### Zabbix MCP Server (initMAX)
+
+Self-hosted server for the complete Zabbix API: hosts, triggers, problems, graphs, forecasts and PDF reports.
+
+- URL: https://github.com/initMAX/zabbix-mcp-server
+- Language: Python
+- Provider: initMAX
+- Official: no
+- Tags: monitoring, zabbix, observability, self-hosted
+- Category: Cloud and Infrastructure
+- License: AGPL-3.0
+- Transport: stdio, streamable-http
+- Auth: oauth
 
 ## Communication and Productivity
 
