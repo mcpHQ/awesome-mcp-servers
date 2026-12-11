@@ -32258,5 +32258,39 @@
     "auth": [
       "none"
     ]
+  },
+  {
+    "name": "DataXAPI MCP",
+    "url": "https://dataxapi.com/mcp/?ref=gh-list-awesome-mcp-servers-mcphq",
+    "description": "Hosted MCP server for public posts, comments, creators, ads and search trends from Douyin, Xiaohongshu (RedNote), WeChat, Weibo, Bilibili, Zhihu, TikTok, X and YouTube, paid per call.",
+    "category": "browsers-search-and-web-automation",
+    "language": "JavaScript",
+    "provider": "DataXAPI",
+    "tags": [
+      "social-media",
+      "china",
+      "douyin",
+      "xiaohongshu",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/data-x-api/dataxapi-mcp",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.dataxapi.com/mcp?ch=mcphq"
+    },
+    "install": {
+      "command": "npx",
+      "package": "@dataxapi/mcp"
+    },
+    "auth": [
+      "api-key",
+      "oauth"
+    ]
   }
 ]
