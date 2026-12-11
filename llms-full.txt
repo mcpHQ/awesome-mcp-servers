@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1299 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1301 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -6850,6 +6850,22 @@ Open-source agent-native form backend that receives contact-form POSTs, stores s
 - Tags: forms, email, webhooks, self-hosted
 - Category: Communication and Productivity
 
+### Postgale
+
+Hosted MCP server and REST API for AI agents to publish and schedule posts to Instagram, Facebook Pages, Threads, TikTok, LinkedIn, Bluesky, Mastodon, Telegram, Discord and WhatsApp Business, with optional human approval.
+
+- URL: https://github.com/postgale/postgale-mcp
+- Language: Other
+- Provider: Logic Minds LLC
+- Official: yes
+- Tags: social-media, publishing, scheduling, human-approval, remote
+- Category: Communication and Productivity
+- License: MIT
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://postgale.com/mcp
+
 ### Postmately
 
 Make carousels and short videos, schedule and publish social posts to TikTok, YouTube, Instagram, Telegram, VK and other networks, and read post metrics.
@@ -12489,6 +12505,22 @@ Manage Auth0 tenants, applications, and user identity settings.
 - Tags: auth, identity, oauth
 - Category: Security and Identity
 - Auth: oauth
+
+### AutoCat Scan
+
+Read-only Solana token risk checks over stdio: mint and freeze authority, holder concentration, liquidity and the RugCheck score, with no API key or wallet connection.
+
+- URL: https://autocatsol.com/mcp
+- Language: JavaScript
+- Provider: Community
+- Official: no
+- Tags: solana, security, token-risk, read-only
+- Category: Security and Identity
+- Repository: https://github.com/ij8055563-wq/Autocat-mec
+- License: MIT
+- Pricing: free
+- Transport: stdio
+- Auth: none
 
 ### Automaton Onchain Tools
 
