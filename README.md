@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1329-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1330-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -43,7 +43,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 
 - [Official and Reference Servers](#official-and-reference) (11)
 - [Databases and Storage](#databases-and-storage) (20)
-- [Developer Tools and Code Intelligence](#developer-tools-and-code-intelligence) (142)
+- [Developer Tools and Code Intelligence](#developer-tools-and-code-intelligence) (143)
 - [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (130)
 - [Filesystems and Documents](#filesystems-and-documents) (46)
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (49)
@@ -396,6 +396,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `tech-stack` `diagrams` `developer-tools` `remote`
 - **[TokenMargin Radar](https://tokenmargin.psyverse.fun)** `JavaScript` — LLM unit-economics calculator and model routing advisor comparing prompt caching and batch discounts across frontier models. ([source](https://github.com/gewenbo01-debug/tokenmargin-radar))  
   `llm` `pricing` `finops` `routing` `remote`
+- **[traceroot](https://traceroot.ai/docs/mcp/get-started)** `Official` `TypeScript` — Read AI agent traces, sessions, findings, alerts, datasets and evaluation runs from a traceroot project, with read-only SQL. ([source](https://github.com/traceroot-ai/traceroot))  
+  `observability` `tracing` `evaluation` `ai-agents`
 - **[TreeHarbor MCP](https://github.com/ArtAndrew/TreeHarbor/blob/v0.1.19-alpha.1/docs/mcp.md)** `Official` `Rust` — Read files at a pinned Git revision and submit changes that survive workspace cleanup through a local TreeHarbor service. ([source](https://github.com/ArtAndrew/TreeHarbor))  
   `git` `source-control` `coding-agents`
 - **[UI Verify MCP Server](https://uiverify.ai/docs/triage-with-your-agent)** `Official` `TypeScript` — Review a pull request's visual diffs, read the AI judge's verdict on each change, and accept new baselines in UI Verify from a coding agent.  

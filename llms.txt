@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1329 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1330 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -181,6 +181,7 @@ Links under each category point at the upstream project, docs, or registry page.
 - [Tech Stack Detector MCP](https://apify.com/publicrecords/tech-stack-detector): Find what any website is built with: CMS, frameworks, analytics, CDN, hosting and more, with evidence for each match. (JavaScript)
 - [Tekyous](https://tekyous.dev/mcp): Read-only search and comparison over a scored developer tools catalogue and curated tech stacks, with stack recommendations and tech stack diagrams that open editable in the Tekyous builder. (Python, official)
 - [TokenMargin Radar](https://tokenmargin.psyverse.fun): LLM unit-economics calculator and model routing advisor comparing prompt caching and batch discounts across frontier models. (JavaScript)
+- [traceroot](https://traceroot.ai/docs/mcp/get-started): Read AI agent traces, sessions, findings, alerts, datasets and evaluation runs from a traceroot project, with read-only SQL. (TypeScript, official)
 - [TreeHarbor MCP](https://github.com/ArtAndrew/TreeHarbor/blob/v0.1.19-alpha.1/docs/mcp.md): Read files at a pinned Git revision and submit changes that survive workspace cleanup through a local TreeHarbor service. (Rust, official)
 - [UI Verify MCP Server](https://uiverify.ai/docs/triage-with-your-agent): Review a pull request's visual diffs, read the AI judge's verdict on each change, and accept new baselines in UI Verify from a coding agent. (TypeScript, official)
 - [Unloopr](https://unloopr.com): Code coach for AI-generated code: history-backed incident research, static checks on unified diffs, coaching cycles and fix verification. (Python, official)
