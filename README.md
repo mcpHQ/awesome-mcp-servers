@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1385-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1386-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -51,7 +51,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [AI, Agents, and Memory](#ai-agents-and-memory) (142)
 - [Data, Analytics, and BI](#data-analytics-and-bi) (174)
 - [Legal and Court Data](#legal-and-court-data) (15)
-- [Security and Identity](#security-and-identity) (66)
+- [Security and Identity](#security-and-identity) (67)
 - [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (302)
 - [Utilities and Examples](#utilities-and-examples) (75)
 - [Logistics and Shipping](#logistics-and-shipping) (5)
@@ -2104,6 +2104,8 @@ Secrets, vulnerability scanning, authentication, and security operations.
   `crypto` `security` `honeypot` `rug-pull` `remote`
 - **[Scalekit MCP Server](https://github.com/scalekit-inc/scalekit-mcp-server)** `Official` `TypeScript` — Manage Scalekit organizations, users, SSO connections, and MCP OAuth from an official hosted server.  
   `auth` `identity` `oauth` `mcp`
+- **[Scanify](https://scanify.to/developers/agents)** `Official` `JavaScript` — Checks a link before an AI agent opens it, and a sign-in or payment page before it types a password or pays, answering allow, review or block with the reasons. ([source](https://github.com/techkar1m/scanify-mcp))  
+  `phishing` `url-scanner` `link-safety` `agent-safety` `remote`
 - **[ScanMalware](https://mcp.scanmalware.com/)** `Official` `Python` — Submits URLs for analysis in isolated environments and searches the public scan archive by domain, IP, ASN, JARM or favicon hash, with AI classification of suspicious pages by scam type. ([source](https://github.com/scanmalware/mcp-server))  
   `phishing` `url-scanning` `threat-intelligence` `osint` `remote`
 - **[Scavenger Security Labs](https://api.leanupjs.org/docs)** `Official` `Python` — Pay-per-call x402 v2 Base USDC security audit MCP server exposing 8 live checks ($0.01-$0.05): EVM/Solana rug & hook audits, wallet risk, URL safety, npm/PyPI supply-chain, MCP server, and domain DNS/RDAP/TLS audits.  
