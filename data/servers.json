@@ -16548,6 +16548,34 @@
     "repository": "https://github.com/process-street/process-street-mcp"
   },
   {
+    "name": "RepoForAI",
+    "url": "https://repoforai.com/developers",
+    "description": "Zero-API-key read-only remote MCP server for 6-hour open-source AI GitHub star velocity, deterministic 0-100 Engineering Health Scores, SPDX commercial license verdicts, head-to-head repo comparisons, and .md architecture briefings.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "TypeScript",
+    "provider": "RepoForAI",
+    "tags": [
+      "github",
+      "ai-repos",
+      "open-source",
+      "spdx",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/repoforai/repoforai-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://repoforai.com/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Proofsource",
     "url": "https://proofsource.co/docs/chatgpt-and-claude",
     "description": "Hosted AI visibility server: which buyer questions name your brand in ChatGPT, Perplexity, Claude and Google AI Overviews, competitors named instead, cited sources, and fix tracking. OAuth.",
