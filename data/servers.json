@@ -31795,5 +31795,30 @@
     "auth": [
       "oauth"
     ]
+  },
+  {
+    "name": "CarrierShield MCP",
+    "url": "https://carriershield.velagridlabs.com",
+    "description": "Verify U.S. DOT / FMCSA motor carriers, search by name or state, and batch-screen double-brokering risk signals from live FMCSA census, insurance, revocation, and crash data.",
+    "category": "logistics-and-shipping",
+    "language": "TypeScript",
+    "provider": "VelaGrid Labs",
+    "tags": [
+      "logistics",
+      "freight",
+      "fmcsa",
+      "usdot",
+      "compliance"
+    ],
+    "official": true,
+    "repository": "https://github.com/velagridlabs/carriershield-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "none"
+    ]
   }
 ]
