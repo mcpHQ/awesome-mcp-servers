@@ -31202,5 +31202,32 @@
     "auth": [
       "none"
     ]
+  },
+  {
+    "name": "greenai.guide",
+    "url": "https://greenai.guide/for-ai-agents/",
+    "description": "Hosted, read-only MCP server for greenai.guide: plain-English green AI guides, how-to answers and free directories of courses, PhDs, research and funding for cutting AI's energy, carbon and water footprint.",
+    "category": "browsers-search-and-web-automation",
+    "language": "Other",
+    "provider": "Digital Tactics Ltd",
+    "tags": [
+      "sustainability",
+      "green-ai",
+      "education",
+      "research",
+      "remote"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "free",
+    "endpoints": {
+      "streamableHttp": "https://greenai.guide/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ]
   }
 ]
