@@ -17018,6 +17018,32 @@
     ]
   },
   {
+    "name": "money-web-tools-mcp",
+    "url": "https://github.com/mheci/money-web-tools-mcp",
+    "description": "Zero-dependency stdio MCP server for HTML table and key-value extraction, semantic page diffing, and structure-aware RAG chunking powered by money-web-tools-api.",
+    "category": "browsers-search-and-web-automation",
+    "language": "JavaScript",
+    "provider": "mheci",
+    "tags": [
+      "html-tables",
+      "page-diff",
+      "rag-chunking",
+      "x402",
+      "cloudflare-workers"
+    ],
+    "official": false,
+    "repository": "https://github.com/mheci/money-web-tools-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "none",
+      "api-key"
+    ]
+  },
+  {
     "name": "Railway MCP Server",
     "url": "https://docs.railway.com/cli/mcp",
     "description": "Deploy services and manage Railway projects through the MCP server built into the Railway CLI.",
