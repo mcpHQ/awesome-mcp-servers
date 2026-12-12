@@ -25654,7 +25654,35 @@
     "auth": [
       "none"
     ]
+  },  {
+    "name": "FindMyBedding",
+    "url": "https://findmybedding.com/mcp",
+    "description": "Remote read-only server for finding bedding on AliExpress by exact bed size in any language, with prices for the delivery country and honest labels, plus a mattress size converter between countries and the site's guides.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "FindMyBedding",
+    "tags": [
+      "bedding",
+      "size-converter",
+      "shopping",
+      "aliexpress",
+      "remote"
+    ],
+    "official": false,
+    "repository": "https://github.com/skazi1976/findmybedding",
+    "license": "MIT",
+    "pricing": "free",
+    "endpoints": {
+      "streamableHttp": "https://findmybedding.com/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ]
   },
+
   {
     "name": "OneFindMe",
     "url": "https://onefindme.com/mcp",
