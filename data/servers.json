@@ -16749,6 +16749,39 @@
     ]
   },
   {
+    "name": "Taskade MCP Server",
+    "url": "https://github.com/taskade/mcp",
+    "description": "Official Taskade MCP server for projects, tasks, AI agents, automations and Taskade Genesis apps. Hosted server with OAuth sign-in, or a local stdio package. Works on every Taskade plan, Free included.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "Taskade",
+    "tags": [
+      "tasks",
+      "project-management",
+      "ai-agents",
+      "remote",
+      "oauth"
+    ],
+    "official": true,
+    "repository": "https://github.com/taskade/mcp",
+    "license": "MIT",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://www.taskade.com/mcp"
+    },
+    "install": {
+      "command": "npx",
+      "package": "@taskade/mcp-server"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "Process Street MCP Server",
     "url": "https://github.com/process-street/process-street-mcp",
     "description": "Connect AI clients to Process Street workflows, workflow runs, tasks, users, data sets, and operational records.",
