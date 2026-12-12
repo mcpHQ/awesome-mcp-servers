@@ -14304,6 +14304,31 @@
     "repository": "https://github.com/crawlbrulee/crawlbrulee-mcp"
   },
   {
+    "name": "ZeroLabel GEO MCP",
+    "url": "https://github.com/BACOI-Server/zerolabel-geo-mcp",
+    "description": "Scores a local business's AI-search readiness out of 100, generates Schema.org JSON-LD and llms.txt, and builds a blind rubric for comparing AI answers.",
+    "category": "browsers-search-and-web-automation",
+    "language": "Python",
+    "provider": "BACOI-Server",
+    "tags": [
+      "geo",
+      "seo",
+      "ai-search",
+      "schema-org",
+      "llms-txt"
+    ],
+    "official": false,
+    "repository": "https://github.com/BACOI-Server/zerolabel-geo-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Rixl",
     "url": "https://developers.rixl.com",
     "description": "Official read-only MCP server and AI agent skills for Rixl media infrastructure — search API endpoints and query videos, images, feeds, analytics, and project resources.",
