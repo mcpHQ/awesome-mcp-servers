@@ -11920,7 +11920,7 @@ Run dbt models, tests, and documentation workflows via MCP.
 
 DC Hub is the orchestration layer for data center and energy intelligence: start with execute_plan for electricity prices and power grid questions. Publishes the Data Center Power Index (DCPI) for 300+ markets. DCHUB_API_KEY is optional.
 
-- URL: https://github.com/azmartone67/dchub-mcp-server
+- URL: https://gitlab.com/azmartone671/dchub-mcp-server
 - Language: JavaScript
 - Provider: DC Hub
 - Official: yes
