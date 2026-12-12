@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1488-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1489-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -47,7 +47,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (145)
 - [Filesystems and Documents](#filesystems-and-documents) (49)
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (52)
-- [Communication and Productivity](#communication-and-productivity) (209)
+- [Communication and Productivity](#communication-and-productivity) (210)
 - [AI, Agents, and Memory](#ai-agents-and-memory) (145)
 - [Data, Analytics, and BI](#data-analytics-and-bi) (212)
 - [Legal and Court Data](#legal-and-court-data) (16)
@@ -1254,6 +1254,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `chat` `team` `ai-agents` `collaboration` `remote`
 - **[Process Street MCP Server](https://github.com/process-street/process-street-mcp)** `Official` `Other` — Connect AI clients to Process Street workflows, workflow runs, tasks, users, data sets, and operational records.  
   `workflows` `tasks` `process-management` `operations`
+- **[Prosode](https://prosode.dev/docs)** `Official` `Python` — Open-source writing-voice LoRA engine and MCP server that trains private pre-RLHF adapters on 20-200 real samples and renders drafts in your voice with NLI fact verification. ([source](https://github.com/jordan-gibbs/prosode))  
+  `writing` `voice` `lora` `fine-tuning` `oauth`
 - **[publishr-mcp](https://github.com/CancelYourSaas/publishr-mcp)** `Python` — Write, score and publish SEO articles: on-page SEO scoring and an AI-copy check, then saves drafts to WordPress, Ghost, Notion, Shopify, HubSpot or a webhook. No LLM API key needed.  
   `seo` `content` `wordpress` `ghost` `cms`
 - **[Publora](https://github.com/publora/mcp-server)** `Official` `JavaScript` — Hosted MCP server to draft, schedule and publish posts to LinkedIn, X, Instagram, Threads, TikTok, YouTube, Facebook, Bluesky, Mastodon and Telegram, with media uploads, post and profile stats, and agency workspaces with approvals.  
