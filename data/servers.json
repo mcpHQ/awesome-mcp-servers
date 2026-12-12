@@ -16886,6 +16886,33 @@
     "pricing": "paid"
   },
   {
+    "name": "Rush",
+    "url": "https://getrush.ai/docs/concepts/mcp-server/",
+    "description": "Hand a task to a Rush agent that runs in its own cloud sandbox, then wait for it, reply to it, stop it and read its result (a pull request with checks, a report or files) through a hosted MCP server with OAuth sign-in.",
+    "category": "ai-agents-and-memory",
+    "language": "TypeScript",
+    "provider": "Phoenix",
+    "tags": [
+      "agents",
+      "cloud",
+      "pull-requests",
+      "remote",
+      "oauth"
+    ],
+    "official": true,
+    "repository": "https://github.com/phnx-labs/rush-mcp",
+    "license": "MIT",
+    "endpoints": {
+      "streamableHttp": "https://api.phoenix.so/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "IndieAPIs",
     "url": "https://indieapis.com/docs",
     "description": "Discover and call REST APIs from the IndieAPIs marketplace with one API key and hard spending caps.",
