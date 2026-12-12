@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1488-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1489-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -47,7 +47,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (145)
 - [Filesystems and Documents](#filesystems-and-documents) (49)
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (52)
-- [Communication and Productivity](#communication-and-productivity) (209)
+- [Communication and Productivity](#communication-and-productivity) (210)
 - [AI, Agents, and Memory](#ai-agents-and-memory) (145)
 - [Data, Analytics, and BI](#data-analytics-and-bi) (212)
 - [Legal and Court Data](#legal-and-court-data) (16)
@@ -1024,6 +1024,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `hiring` `talent` `data` `remote` `oauth`
 - **[CareerBoom](https://careerboom.ai/en/us/features/mcp-connect)** `Official` `TypeScript` — Job search workspace exposing 93 tools for job search, ATS resume and cover letter tailoring, application tracking, interview calendars, job-search mailbox, and Auto Apply.  
   `career` `job-search` `resume` `productivity` `oauth`
+- **[chat-export-mcp](https://github.com/martincrescenzo-dotcom/chat-export-mcp)** `Python` — Reads local WhatsApp, Telegram and Discord chat export files offline, with search, per-sender stats and printable HTML transcripts.  
+  `whatsapp` `telegram` `discord` `chat-export`
 - **[Chime Scheduler](https://schedule.getchime.co/?utm_source=github_mcpHQ&utm_medium=directory&utm_campaign=scheduler_listings)** `Official` `Other` — Hosted MCP server that schedules and publishes social posts to 15 networks, including LinkedIn, X, YouTube, Pinterest and Bluesky. Free with no channel limit, except X at 5 cents a post (75 cents with a link).  
   `social-media` `scheduling` `linkedin` `remote` `oauth`
 - **[CiteWing](https://citewing.com/docs)** `Official` `TypeScript` — Find AI-cited publisher prospects, review outreach and publisher replies, and draft emails requesting brand mentions.  
