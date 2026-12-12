@@ -21121,6 +21121,35 @@
     ]
   },
   {
+    "name": "HailBytes Security MCP",
+    "url": "https://github.com/HailBytes/security-mcp",
+    "description": "Read-only security tools for CVSS scoring, CVE lookup with CISA KEV and EPSS, SBOM scanning and diffing, security header and CSP grading, SPF/DKIM/DMARC checks, pentest scope checks and MCP config scanning.",
+    "category": "security-and-identity",
+    "language": "TypeScript",
+    "provider": "HailBytes",
+    "tags": [
+      "security",
+      "vulnerability-management",
+      "sbom",
+      "email-security",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/HailBytes/security-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://hailbytes-security-mcp.hailbytes.workers.dev/mcp"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
     "name": "HutchDB MCP Server",
     "url": "https://github.com/ExpeditedProjects/hutchdb",
     "description": "Shared database for teams and AI agents: store, query, and update structured records over MCP.",
