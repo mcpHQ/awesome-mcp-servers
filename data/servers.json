@@ -16886,6 +16886,32 @@
     "pricing": "paid"
   },
   {
+    "name": "LEGION EPOCH",
+    "url": "https://github.com/zerogemo/legion-epoch",
+    "description": "Evidence-led meta-agent control plane for AI-agent fleet inventory, capabilities, lifecycle governance and audit verification.",
+    "category": "ai-agents-and-memory",
+    "language": "Python",
+    "provider": "Community",
+    "tags": [
+      "agent-governance",
+      "fleet",
+      "observability",
+      "evidence",
+      "audit"
+    ],
+    "official": false,
+    "repository": "https://github.com/zerogemo/legion-epoch",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "IndieAPIs",
     "url": "https://indieapis.com/docs",
     "description": "Discover and call REST APIs from the IndieAPIs marketplace with one API key and hard spending caps.",
