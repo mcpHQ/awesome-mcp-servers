@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1488 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1489 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -14945,6 +14945,22 @@ Two paid tools, Grounded Extract at 0.005 USDC per call and Grounded Screen at 0
 - Pricing: paid
 - Transport: stdio
 - Install: pip grounded-screen[mcp]
+
+### HailBytes Security MCP
+
+Read-only security tools for CVSS scoring, CVE lookup with CISA KEV and EPSS, SBOM scanning and diffing, security header and CSP grading, SPF/DKIM/DMARC checks, pentest scope checks and MCP config scanning.
+
+- URL: https://github.com/HailBytes/security-mcp
+- Language: TypeScript
+- Provider: HailBytes
+- Official: yes
+- Tags: security, vulnerability-management, sbom, email-security, remote
+- Category: Security and Identity
+- License: MIT
+- Pricing: freemium
+- Transport: streamable-http, stdio
+- Auth: api-key
+- Streamable HTTP endpoint: https://hailbytes-security-mcp.hailbytes.workers.dev/mcp
 
 ### HANRIA Mandate Check
 
