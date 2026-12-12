@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1488 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1489 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -21401,6 +21401,21 @@ Local stdio server bundled with XShots on macOS 14+ to list templates and device
 - Category: Utilities and Examples
 - Pricing: paid
 - Transport: stdio
+
+### Zhiming (知命)
+
+Hosted Streamable HTTP MCP server for deterministic BaZi, Liu Yao, Zi Wei Dou Shu, and Qi Men charts, Chinese almanac dates, and classical text retrieval with citations.
+
+- URL: https://mcp.zhiming.life
+- Language: TypeScript
+- Provider: Zhiming
+- Official: yes
+- Tags: bazi, chinese-almanac, classical-texts, remote, divination
+- Category: Utilities and Examples
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: api-key
+- Streamable HTTP endpoint: https://mcp.zhiming.life/mcp
 
 ## Logistics and Shipping
 
