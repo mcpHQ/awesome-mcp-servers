@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1488 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1489 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -20843,6 +20843,22 @@ Change the words in a screenshot or photo and keep the original font and layout,
 - Transport: streamable-http
 - Auth: api-key
 - Streamable HTTP endpoint: https://makeitsay.com/mcp
+
+### MakersMCP
+
+Seven open source kits on your own machine: easybrandkit, easyfontkit, easyscreenshotkit, launch-film, reframekit, easycaptionkit and musicfit, for brand kits, fonts, screenshots, launch films, reframed videos, captions and fitted music.
+
+- URL: https://github.com/MakersMCP/makersmcp
+- Language: TypeScript
+- Provider: MakersMCP
+- Official: yes
+- Tags: video, screenshots, branding, captions, music
+- Category: Utilities and Examples
+- License: MIT
+- Pricing: free
+- Transport: stdio
+- Auth: none
+- Install: npx makersmcp
 
 ### Masonry
 

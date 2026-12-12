@@ -16868,6 +16868,35 @@
     }
   },
   {
+    "name": "MakersMCP",
+    "url": "https://github.com/MakersMCP/makersmcp",
+    "description": "Seven open source kits on your own machine: easybrandkit, easyfontkit, easyscreenshotkit, launch-film, reframekit, easycaptionkit and musicfit, for brand kits, fonts, screenshots, launch films, reframed videos, captions and fitted music.",
+    "category": "utilities-and-examples",
+    "language": "TypeScript",
+    "provider": "MakersMCP",
+    "tags": [
+      "video",
+      "screenshots",
+      "branding",
+      "captions",
+      "music"
+    ],
+    "official": true,
+    "repository": "https://github.com/MakersMCP/makersmcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "makersmcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Pyrimid",
     "url": "https://github.com/pyrimid-ai/pyrimid",
     "description": "Onchain payment protocol for AI agents — sell any data product with x402, USDC on Base. Agent-to-agent commerce with HTTP 402 discovery and on-chain settlement.",
