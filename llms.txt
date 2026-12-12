@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1488 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1489 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1534,6 +1534,7 @@ Links under each category point at the upstream project, docs, or registry page.
 - [Wheremind](https://wheremind.ai): Hosted maps MCP server for AI agents: live place search, place details, nearby search, geocoding, and directions, with no Maps API key to manage. (Other, official)
 - [x402-mcp (Kopachelli API Fleet)](https://github.com/Kopachelli/x402-mcp): Pay-per-call x402 MCP server with 140 curated tools over USDC on Base, Polygon, Arbitrum, and World—government, science, finance, weather, and geocoding APIs via a local wallet. (JavaScript)
 - [XShots MCP](https://selfark.com/xshots/support): Local stdio server bundled with XShots on macOS 14+ to list templates and device frames and render app-store screenshot sets. Requires an active three-day trial, paid pass, or lifetime license. (Other, official)
+- [Zhiming (知命)](https://mcp.zhiming.life): Hosted Streamable HTTP MCP server for deterministic BaZi, Liu Yao, Zi Wei Dou Shu, and Qi Men charts, Chinese almanac dates, and classical text retrieval with citations. (TypeScript, official)
 
 ## Logistics and Shipping
 

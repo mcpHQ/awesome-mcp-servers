@@ -16886,6 +16886,32 @@
     "pricing": "paid"
   },
   {
+    "name": "Zhiming (知命)",
+    "url": "https://mcp.zhiming.life",
+    "description": "Hosted Streamable HTTP MCP server for deterministic BaZi, Liu Yao, Zi Wei Dou Shu, and Qi Men charts, Chinese almanac dates, and classical text retrieval with citations.",
+    "category": "utilities-and-examples",
+    "language": "TypeScript",
+    "provider": "Zhiming",
+    "tags": [
+      "bazi",
+      "chinese-almanac",
+      "classical-texts",
+      "remote",
+      "divination"
+    ],
+    "official": true,
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.zhiming.life/mcp"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
     "name": "IndieAPIs",
     "url": "https://indieapis.com/docs",
     "description": "Discover and call REST APIs from the IndieAPIs marketplace with one API key and hard spending caps.",
