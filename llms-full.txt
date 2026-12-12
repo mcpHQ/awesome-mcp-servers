@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1488 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1489 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -8130,6 +8130,22 @@ Connect AI clients to Process Street workflows, workflow runs, tasks, users, dat
 - Official: yes
 - Tags: workflows, tasks, process-management, operations
 - Category: Communication and Productivity
+
+### Prosode
+
+Open-source writing-voice LoRA engine and MCP server that trains private pre-RLHF adapters on 20-200 real samples and renders drafts in your voice with NLI fact verification.
+
+- URL: https://prosode.dev/docs
+- Language: Python
+- Provider: Thalient Labs Inc.
+- Official: yes
+- Tags: writing, voice, lora, fine-tuning, oauth
+- Category: Communication and Productivity
+- Repository: https://github.com/jordan-gibbs/prosode
+- License: MIT
+- Pricing: freemium
+- Transport: streamable-http, stdio
+- Auth: oauth
 
 ### publishr-mcp
 
