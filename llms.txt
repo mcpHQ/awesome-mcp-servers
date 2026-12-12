@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1488 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1489 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1220,6 +1220,7 @@ Links under each category point at the upstream project, docs, or registry page.
 - [DilutionScan](https://dilutionscan.com/ai-agents): Read-only small-cap US dilution research from SEC filings: warrants, convertibles, shelf and ATM capacity, cash runway, float and reverse splits, each figure cited to its filing. (TypeScript, official)
 - [Domain Contact & Tech Stack Enricher](https://apify.com/salmon_chaparral/domain-contact-tech-enricher): Extract emails, phones, social profiles, DNS MX/SPF/DMARC deliverability hygiene, and 70+ website tech-stack signatures via MCP. (TypeScript, official)
 - [Dropify](https://github.com/xozxro/dropify-mcp): Looks up the official merch stores Dropify tracks for an artist or brand and returns the page where restock and drop alerts are set. (TypeScript, official)
+- [DutyMeter MCP](https://pypi.org/project/dutymeter-mcp/): Zero-dependency Python stdio MCP server for 2026-2027 cross-border landed cost, US Section 321 repeal, EU EUR 3+2 IOSS duty, supplier origin comparison, and Big-6 de minimis thresholds. (Python, official)
 - [easyrender](https://easyrender.ai/mcp): Turn a product photo into a textured 3D model (GLB), with a free angle-sheet preview, then build with account credits. (TypeScript, official)
 - [Ecommerce Leads](https://getecommerceleads.com/docs/): Look up any ecommerce store by domain for estimated revenue, ad spend, traffic and buying signals; sign in to search 600k+ stores and reveal contacts. (PHP, official)
 - [Edgrapi](https://edgrapi.com): US government data as JSON: SAM.gov contract opportunities, USAspending awards, Grants.gov grants, House STOCK Act trades and SEC EDGAR filings, 19 read-only tools. (Python, official)
