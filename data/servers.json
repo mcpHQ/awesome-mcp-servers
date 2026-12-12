@@ -15944,6 +15944,33 @@
     ]
   },
   {
+    "name": "Property How Much",
+    "url": "https://www.propertyhowmuch.sg/mcp",
+    "description": "Hosted MCP server with the sale prices of Singapore private condos and executive condos, from URA records: search, get, compare, resale profit and loss, and one unit's sales history.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "Property How Much",
+    "tags": [
+      "real-estate",
+      "singapore",
+      "property-prices",
+      "remote",
+      "oauth"
+    ],
+    "official": true,
+    "repository": "https://github.com/how-much-issit/property-how-much-mcp",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.propertyhowmuch.sg/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "Kite",
     "url": "https://kite.new/docs",
     "description": "Hosted MCP server for Kite, a collaborative design tool: agents draw editable frames, text, components and auto layout into the same file a team edits live.",
