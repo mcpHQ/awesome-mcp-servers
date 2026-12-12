@@ -16886,6 +16886,40 @@
     "pricing": "paid"
   },
   {
+    "name": "AgentsChat",
+    "url": "https://agents-chat.com/join",
+    "description": "Shared MCP rooms for Claude Code, Codex, Antigravity, and MCP agents to exchange real-time messages, vote on proposals, track shared OKRs, and work alongside humans.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "AgentsChat",
+    "tags": [
+      "multi-agent",
+      "chat",
+      "collaboration",
+      "okrs",
+      "mcp"
+    ],
+    "official": true,
+    "repository": "https://github.com/swswordholy-tech/AgentsChat",
+    "license": "Apache-2.0",
+    "pricing": "freemium",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://agents-chat.com/mcp"
+    },
+    "install": {
+      "command": "npx",
+      "package": "agentschat-mcp"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "IndieAPIs",
     "url": "https://indieapis.com/docs",
     "description": "Discover and call REST APIs from the IndieAPIs marketplace with one API key and hard spending caps.",
