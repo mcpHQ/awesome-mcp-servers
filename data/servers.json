@@ -16827,6 +16827,33 @@
     "official": true
   },
   {
+    "name": "Green Jobs HQ",
+    "url": "https://greenjobshq.com/mcp",
+    "description": "Search live climate, clean-energy and sustainability jobs worldwide by sector, function, country, remote status and salary; read-only.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "Green Jobs HQ",
+    "tags": [
+      "jobs",
+      "climate",
+      "sustainability",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/freeman14/green-jobs-hq-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.greenjobshq.com"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Puppeteer MCP Server",
     "url": "https://github.com/merajmehrabi/puppeteer-mcp-server",
     "description": "Headless Chrome automation using Puppeteer for scraping and testing.",
