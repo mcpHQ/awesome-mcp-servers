@@ -16674,6 +16674,35 @@
     }
   },
   {
+    "name": "EuroInvoice Shield MCP",
+    "url": "https://github.com/velagridlabs/eu-einvoice-mcp",
+    "description": "Validate EU e-invoice XML against EN 16931 and national rules (XRechnung, KSeF FA(2)/FA(3), Facturae, Veri*factu; Factur-X/ZUGFeRD at EN 16931 core level) with rule IDs, fix guidance and offline format detection.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "VelaGrid Labs",
+    "tags": [
+      "e-invoicing",
+      "en16931",
+      "xrechnung",
+      "ksef",
+      "compliance"
+    ],
+    "official": true,
+    "repository": "https://github.com/velagridlabs/eu-einvoice-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "github:velagridlabs/eu-einvoice-mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Knovum MCP Server",
     "url": "https://github.com/madebyzan/knovum",
     "description": "Loopback MCP server built into the Knovum desktop app that lets AI clients search and read a local knowledge base of notes, PDFs and audio transcripts.",
