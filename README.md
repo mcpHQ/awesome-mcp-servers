@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1488-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1489-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -48,7 +48,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Filesystems and Documents](#filesystems-and-documents) (49)
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (52)
 - [Communication and Productivity](#communication-and-productivity) (209)
-- [AI, Agents, and Memory](#ai-agents-and-memory) (145)
+- [AI, Agents, and Memory](#ai-agents-and-memory) (146)
 - [Data, Analytics, and BI](#data-analytics-and-bi) (212)
 - [Legal and Court Data](#legal-and-court-data) (16)
 - [Security and Identity](#security-and-identity) (69)
@@ -1679,6 +1679,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `video` `images` `audio` `marketing`
 - **[ViralForge](https://github.com/fendouai/ViralForge)** `Official` `JavaScript` — Stdio MCP tools for local video structure analysis, demo inspection, and editable VFML project exports.  
   `video` `analysis` `stdio`
+- **[Voicefinder](https://voicefinder.io/en/mcp)** `Official` `Other` — Text to speech from an MCP client: pick from 800+ voices in 55+ languages, add emotion tags and sound effects, see a quote, then generate studio audio. ([source](https://github.com/voicefinder-io/voicefinder-mcp))  
+  `text-to-speech` `voice` `audio` `remote`
 - **[Waspes](https://waspes.com/api)** `Official` `Other` — AI website builder, 3D model generator, and Roblox Studio asset pipeline MCP server.  
   `website-builder` `3d-generation` `roblox` `image-to-3d` `remote`
 - **[WikiDrive MCP](https://github.com/wikidrive-app/wikidrive-mcp)** `Official` `JavaScript` — Cross-AI plain-text working rules and procedural memory synced across ChatGPT, Claude Code, Cursor, Codex, and Gemini CLI with automatic [SECRET] masking and one-step undo.  
