@@ -23004,6 +23004,34 @@
     "verified": "2026-11-09"
   },
   {
+    "name": "MyDramaDB",
+    "url": "https://mydramadb.com/connect",
+    "description": "Look up a Korean drama, match a character to an actor, or look up an episode with a spoiler limit.",
+    "category": "utilities-and-examples",
+    "language": "TypeScript",
+    "provider": "MyDramaDB",
+    "tags": [
+      "kdrama",
+      "television",
+      "cast",
+      "episodes",
+      "read-only"
+    ],
+    "official": true,
+    "repository": "https://github.com/MyDramaDB/mydramadb-mcp",
+    "license": "proprietary",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mydramadb.com/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "gizmoanalytics-mcp",
     "url": "https://github.com/sudomichael/gizmoanalytics-mcp",
     "description": "Cookieless web analytics for AI coding agents.",
