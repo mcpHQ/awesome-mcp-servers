@@ -10995,6 +10995,30 @@
     "repository": "https://github.com/modelcontextprotocol/registry"
   },
   {
+    "name": "money-price-diff-actor",
+    "url": "https://github.com/mheci/money-price-diff-actor",
+    "description": "Zero-dependency Node.js 22 Apify Actor and native stdio MCP server for SaaS pricing extraction, SHA-256 web page diffing, and Slack/Discord alerts.",
+    "category": "data-analytics-and-bi",
+    "language": "JavaScript",
+    "provider": "mheci",
+    "tags": [
+      "price-monitoring",
+      "web-diff",
+      "saas-pricing",
+      "apify-actor"
+    ],
+    "official": false,
+    "repository": "https://github.com/mheci/money-price-diff-actor",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "MCP Sequential Thinking",
     "url": "https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking",
     "description": "Structured step-by-step reasoning tool for complex problem solving.",
