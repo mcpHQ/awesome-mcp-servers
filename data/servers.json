@@ -1,5 +1,31 @@
 [
   {
+    "name": "Protext",
+    "url": "https://github.com/FlicLabs/protext",
+    "description": "Zero-auth remote Streamable HTTP MCP server (protext.org/api/mcp) for the Protext OpenID Connect portable AI memory & identity protocol: read protocol specs, OIDC discovery documents, and public pages.",
+    "category": "ai-agents-and-memory",
+    "language": "TypeScript",
+    "provider": "Protext",
+    "tags": [
+      "memory",
+      "oidc",
+      "identity",
+      "protocol",
+      "remote"
+    ],
+    "official": true,
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://protext.org/api/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Yirla",
     "url": "https://github.com/sschnaars/yirla-mcp",
     "description": "AI paid media analyst: competitor ad intelligence across over 20 million advertisers plus read-only analysis of your LinkedIn, Google, Meta, Reddit, TikTok, and OpenAI ad accounts.",
