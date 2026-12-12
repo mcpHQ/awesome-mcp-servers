@@ -17437,6 +17437,37 @@
     ]
   },
   {
+    "name": "KovaTools Studio",
+    "url": "https://kovatoolsstudio.com/developers",
+    "repo": "https://github.com/hugo12358/kovatools-mcp-server",
+    "description": "Zero-retention remote MCP server (12 tools, 11 keyless) for B2B invoice/VAT audits, EU VIES lookup, EN 16931 / German XRechnung XML validation, Japan T-number check, ECB FX, and contract redlining.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "KovaTools Studio",
+    "tags": [
+      "invoicing",
+      "accounting",
+      "vat",
+      "xrechnung",
+      "compliance",
+      "finance",
+      "remote"
+    ],
+    "official": true,
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://kovatoolsstudio.com/api/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ]
+  },
+  {
     "name": "Ledgorithm",
     "url": "https://ledgorithm.com/resources/docs/mcp",
     "description": "Remote MCP server for small business and rental accounting: ask about your books, categorize bank lines, and draft invoices and bills for owner approval.",
