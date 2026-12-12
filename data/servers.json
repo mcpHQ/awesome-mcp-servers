@@ -19861,6 +19861,30 @@
     ]
   },
   {
+    "name": "chat-export-mcp",
+    "url": "https://github.com/martincrescenzo-dotcom/chat-export-mcp",
+    "description": "Reads local WhatsApp, Telegram and Discord chat export files offline, with search, per-sender stats and printable HTML transcripts.",
+    "category": "communication-and-productivity",
+    "language": "Python",
+    "provider": "Community",
+    "tags": [
+      "whatsapp",
+      "telegram",
+      "discord",
+      "chat-export"
+    ],
+    "official": false,
+    "repository": "https://github.com/martincrescenzo-dotcom/chat-export-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "UI Verify MCP Server",
     "url": "https://uiverify.ai/docs/triage-with-your-agent",
     "description": "Review a pull request's visual diffs, read the AI judge's verdict on each change, and accept new baselines in UI Verify from a coding agent.",
