@@ -19861,6 +19861,34 @@
     ]
   },
   {
+    "name": "Voicefinder",
+    "url": "https://voicefinder.io/en/mcp",
+    "description": "Text to speech from an MCP client: pick from 800+ voices in 55+ languages, add emotion tags and sound effects, see a quote, then generate studio audio.",
+    "category": "ai-agents-and-memory",
+    "language": "Other",
+    "provider": "Voicefinder",
+    "tags": [
+      "text-to-speech",
+      "voice",
+      "audio",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/voicefinder-io/voicefinder-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.voicefinder.io/mcp"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "UI Verify MCP Server",
     "url": "https://uiverify.ai/docs/triage-with-your-agent",
     "description": "Review a pull request's visual diffs, read the AI judge's verdict on each change, and accept new baselines in UI Verify from a coding agent.",
