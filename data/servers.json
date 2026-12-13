@@ -35770,6 +35770,9 @@
     ],
     "auth": [
       "none"
-    ]
+    ],
+    "endpoints": {
+      "streamableHttp": "https://holosol.xyz/mcp"
+    }
   }
 ]
