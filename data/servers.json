@@ -35746,5 +35746,33 @@
     "endpoints": {
       "streamableHttp": "https://api.500toolbox.com/api/v1/mcp"
     }
+  },
+  {
+    "name": "AwardClaw Points Data",
+    "url": "https://www.awardclaw.com/mcp",
+    "description": "Free, read-only US credit card welcome offer history, live transfer bonuses, every transfer bonus since 2016, and transfer partners with ratios for Chase, Amex, Citi, Capital One, Bilt and Wells Fargo.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "AwardClaw",
+    "tags": [
+      "credit-cards",
+      "points",
+      "travel",
+      "transfer-bonuses",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/williamhsu/awardclaw-points-data-mcp",
+    "license": "proprietary",
+    "pricing": "free",
+    "endpoints": {
+      "streamableHttp": "https://www.awardclaw.com/api/mcp/free"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ]
   }
 ]

@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1488 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1489 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -16036,6 +16036,23 @@ Search award flight availability and points pricing across 27 airlines and 23 lo
 - Category: Finance, Commerce, and Business Apps
 - Transport: streamable-http
 - Streamable HTTP endpoint: https://mcp.awardtravelfinder.com/mcp
+
+### AwardClaw Points Data
+
+Free, read-only US credit card welcome offer history, live transfer bonuses, every transfer bonus since 2016, and transfer partners with ratios for Chase, Amex, Citi, Capital One, Bilt and Wells Fargo.
+
+- URL: https://www.awardclaw.com/mcp
+- Language: TypeScript
+- Provider: AwardClaw
+- Official: yes
+- Tags: credit-cards, points, travel, transfer-bonuses, remote
+- Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/williamhsu/awardclaw-points-data-mcp
+- License: proprietary
+- Pricing: free
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://www.awardclaw.com/api/mcp/free
 
 ### AY Listicle
 
