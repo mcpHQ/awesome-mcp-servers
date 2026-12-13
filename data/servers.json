@@ -18240,6 +18240,32 @@
     "repository": "https://github.com/GeLi2001/shopify-mcp"
   },
   {
+    "name": "OffMedian",
+    "url": "https://offmedian.com/agent",
+    "description": "Find English and Chinese posts on X that outperform each creator’s usual reach and compare when topics trend in each language.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "OffMedian",
+    "tags": [
+      "analytics",
+      "social-media",
+      "trends",
+      "twitter"
+    ],
+    "official": true,
+    "repository": "https://github.com/offmedian/offmedian-mcp",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://offmedian.com/mcp"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
     "name": "SigRank MCP",
     "url": "https://github.com/SunrisesIllNeverSee/sigrank-mcp",
     "description": "AI operator token-efficiency leaderboard + yield cascade metrics. 15 tools for agents to measure, rank, and improve token usage.",
