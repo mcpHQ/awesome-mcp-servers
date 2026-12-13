@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1488 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1489 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -20056,6 +20056,23 @@ Compare Dutch household energy contracts, calculate all-in costs, and retrieve p
 - Transport: streamable-http
 - Auth: none
 - Streamable HTTP endpoint: https://www.wattyenergie.nl/mcp
+
+### WearableEvents
+
+Remote MCP server that turns a guest count into an order quantity, price per band and total for custom engraved NFC event wristbands, and matches up to three brand colors to the closest bead materials.
+
+- URL: https://wearableevents.com/apps
+- Language: Other
+- Provider: WearableEvents
+- Official: yes
+- Tags: wristbands, events, pricing, nfc, remote
+- Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/wearableevents/skills
+- License: MIT
+- Transport: streamable-http
+- Auth: none
+- Verified: 2026-12-13
+- Streamable HTTP endpoint: https://wearableevents.com/api/mcp
 
 ### Website Business Contact Review
 

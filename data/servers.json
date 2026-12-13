@@ -1,5 +1,33 @@
 [
   {
+    "name": "WearableEvents",
+    "url": "https://wearableevents.com/apps",
+    "description": "Remote MCP server that turns a guest count into an order quantity, price per band and total for custom engraved NFC event wristbands, and matches up to three brand colors to the closest bead materials.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "WearableEvents",
+    "tags": [
+      "wristbands",
+      "events",
+      "pricing",
+      "nfc",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/wearableevents/skills",
+    "license": "MIT",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://wearableevents.com/api/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "verified": "2026-12-13"
+  },
+  {
     "name": "Yirla",
     "url": "https://github.com/sschnaars/yirla-mcp",
     "description": "AI paid media analyst: competitor ad intelligence across over 20 million advertisers plus read-only analysis of your LinkedIn, Google, Meta, Reddit, TikTok, and OpenAI ad accounts.",
