@@ -17032,6 +17032,34 @@
     "official": true
   },
   {
+    "name": "Lansary Company Intelligence",
+    "url": "https://lansary.com/agents/",
+    "description": "Hosted company intelligence on 328,886 companies across 29 sectors: dossiers, events, contracts, grants and subsidies, patents and IP, officers, filings and screening.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "Lansary",
+    "tags": [
+      "company-intelligence",
+      "company-data",
+      "due-diligence",
+      "patents",
+      "remote"
+    ],
+    "official": true,
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.lansary.com/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key",
+      "oauth"
+    ]
+  },
+  {
     "name": "SocialTap",
     "url": "https://socialtap.dev/docs/mcp/?ref=oss-mcphq",
     "description": "Hosted MCP server for public social media data: profiles, posts, comments, video transcripts, search and ad libraries from TikTok, Instagram, YouTube, X, LinkedIn, Reddit and more.",
