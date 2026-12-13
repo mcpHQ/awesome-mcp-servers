@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1488 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1489 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -137,6 +137,7 @@ Links under each category point at the upstream project, docs, or registry page.
 - [llms.txt Checker](https://apify.com/apifmcpfactory/llms-txt-checker): Audit llms.txt, AI crawler rules and sitemap presence; get a score and concrete fixes. (Other)
 - [llms.txt Generator](https://apify.com/apifmcpfactory/llms-txt-generator): Generate llms.txt from a website's public pages and metadata. (Other)
 - [llms.txt Suite](https://apify.com/apifmcpfactory/llms-txt-suite): Generate, audit and monitor llms.txt, with an AI-readiness score and a publishable file. (Other)
+- [llmtap](https://github.com/AshishAgrawal101/llmtap): Inspect recorded LLM requests, compare prompt cache reads and check spending from a local MCP client. (Python)
 - [LogBrew](https://docs.logbrew.co/guides/mcp): Read LogBrew error tracking and application monitoring data in your coding agent, including issues, logs, traces, metrics, and releases, and with the write scope resolve, assign, and prioritize issues. Hosted remote server with OAuth. (Rust, official)
 - [Louis Studios](https://studios.lou15.com/agents?ref=mcp): Hosted designer for coding agents that plans React pages and installs animated components fitted to a brand. (TypeScript, official)
 - [LynxPrompt MCP Server](https://github.com/GeiserX/lynxprompt-mcp): Browse, search, create and update LynxPrompt AI configuration blueprints (AGENTS.md, CLAUDE.md) on lynxprompt.com or a self-hosted instance. (Go, official)
