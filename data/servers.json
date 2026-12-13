@@ -16749,6 +16749,33 @@
     ]
   },
   {
+    "name": "proxy.monster",
+    "url": "https://proxy.monster/mcp",
+    "description": "Buy and manage residential, ISP, datacenter and IPv6 proxies with no KYC: check the balance, list products and prices, get quotes, generate proxy lines and connection code, and buy or renew only when the user allows spending.",
+    "category": "browsers-search-and-web-automation",
+    "language": "Other",
+    "provider": "proxy.monster",
+    "tags": [
+      "proxies",
+      "web-scraping",
+      "data-collection",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/proxy-monster/mcp",
+    "license": "MIT",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.proxy.monster/mcp"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "Process Street MCP Server",
     "url": "https://github.com/process-street/process-street-mcp",
     "description": "Connect AI clients to Process Street workflows, workflow runs, tasks, users, data sets, and operational records.",
