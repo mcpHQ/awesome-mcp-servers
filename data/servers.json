@@ -13878,6 +13878,32 @@
     ]
   },
   {
+    "name": "Creditable",
+    "url": "https://creditable.vc/agents",
+    "description": "Find pre-seed and seed pitch routes, check startup credit programs and submit founder-approved projects to Creditable.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "Creditable",
+    "tags": [
+      "startups",
+      "fundraising",
+      "investors",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/FlicLabs/creditable-mcp",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://creditable.vc/mcp"
+    }
+  },
+  {
     "name": "xbox-codemode",
     "url": "https://github.com/0xBreadguy/xbox-codemode",
     "description": "Local-first Code Mode MCP server that exposes Xbox GDK, the xbox CLI, Xbox docs, and 763 PlayFab APIs to agents through two tools (search and execute).",
