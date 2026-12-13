@@ -17140,21 +17140,21 @@ Remote server for an Amsterdam chauffeur service with a female driver option: li
 - Transport: streamable-http
 - Streamable HTTP endpoint: https://www.feminiqrides.nl/mcp
 
-### FeraTerra Arena Exchange MCP
+### FeraTerra MCP
 
-Headless 24-tool MCP server for Arena Exchange (feraterra.app) with non-custodial spot and perpetual futures trading, stateless order margin previews, flash arbitrage, and L2 custody verification.
+19-tool MCP server for Polymarket and Hyperliquid whale copy-alpha rankings, @username wallet execution audits, L2 dislocation scans, and C++23 L3 FIFO order-book simulations.
 
-- URL: https://github.com/FeraTerra/feraterra-sdk
+- URL: https://github.com/FeraTerra/mcp-server-feraterra
 - Language: Python
 - Provider: FeraTerra
 - Official: yes
-- Tags: crypto, trading, perpetuals, defi, ai-agents
+- Tags: polymarket, hyperliquid, crypto, trading, quant
 - Category: Finance, Commerce, and Business Apps
 - License: MIT
 - Pricing: free
 - Transport: stdio, streamable-http
 - Auth: none
-- Install: npx feraterra-mcp
+- Install: npx mcp-server-feraterra
 - Streamable HTTP endpoint: https://mcp.feraterra.app/mcp
 
 ### Fin Codes API

@@ -18541,24 +18541,24 @@
     ]
   },
   {
-    "name": "FeraTerra Arena Exchange MCP",
-    "url": "https://github.com/FeraTerra/feraterra-sdk",
-    "description": "Headless 24-tool MCP server for Arena Exchange (feraterra.app) with non-custodial spot and perpetual futures trading, stateless order margin previews, flash arbitrage, and L2 custody verification.",
+    "name": "FeraTerra MCP",
+    "url": "https://github.com/FeraTerra/mcp-server-feraterra",
+    "description": "19-tool MCP server for Polymarket and Hyperliquid whale copy-alpha rankings, @username wallet execution audits, L2 dislocation scans, and C++23 L3 FIFO order-book simulations.",
     "category": "finance-commerce-and-business-apps",
     "language": "Python",
     "provider": "FeraTerra",
     "tags": [
+      "polymarket",
+      "hyperliquid",
       "crypto",
       "trading",
-      "perpetuals",
-      "defi",
-      "ai-agents"
+      "quant"
     ],
     "official": true,
     "endpoints": {
       "streamableHttp": "https://mcp.feraterra.app/mcp"
     },
-    "repository": "https://github.com/FeraTerra/feraterra-sdk",
+    "repository": "https://github.com/FeraTerra/mcp-server-feraterra",
     "license": "MIT",
     "pricing": "free",
     "transport": [
@@ -18567,7 +18567,7 @@
     ],
     "install": {
       "command": "npx",
-      "package": "feraterra-mcp"
+      "package": "mcp-server-feraterra"
     },
     "auth": [
       "none"
