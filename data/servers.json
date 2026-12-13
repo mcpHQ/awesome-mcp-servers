@@ -1,5 +1,31 @@
 [
   {
+    "name": "Coherta",
+    "url": "https://www.coherta.com/uk",
+    "description": "Review sales campaigns, inspect lead lists and compare LinkedIn post performance in an authorized Coherta Extended workspace.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Python",
+    "provider": "Coherta",
+    "tags": [
+      "sales",
+      "marketing",
+      "linkedin",
+      "analytics"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.coherta.com/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "Yirla",
     "url": "https://github.com/sschnaars/yirla-mcp",
     "description": "AI paid media analyst: competitor ad intelligence across over 20 million advertisers plus read-only analysis of your LinkedIn, Google, Meta, Reddit, TikTok, and OpenAI ad accounts.",
