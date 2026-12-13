@@ -24348,7 +24348,7 @@
   {
     "name": "NKS Rybbit MCP",
     "url": "https://github.com/nks-hub/rybbit-mcp",
-    "description": "Query Rybbit analytics stats, sessions, events, errors, funnels and goals, and create or configure sites. Authenticates with a Rybbit API key or with email and password.",
+    "description": "Query Rybbit analytics stats, sessions, events, errors, funnels and goals, and create or configure sites, authenticating with an API key or with email and password.",
     "category": "data-analytics-and-bi",
     "language": "TypeScript",
     "provider": "NKS Hub",
@@ -24374,7 +24374,7 @@
   {
     "name": "NKS Zabbix MCP",
     "url": "https://github.com/nks-hub/zabbix-mcp",
-    "description": "Query Zabbix host groups, hosts, problems, triggers and metric history, and acknowledge, suppress or close events. Authenticates with an API token or a username and password.",
+    "description": "Query Zabbix host groups, hosts, problems, triggers and metric history, and acknowledge, suppress or close events, authenticating with an API token or a username and password.",
     "category": "cloud-and-infrastructure",
     "language": "TypeScript",
     "provider": "NKS Hub",
@@ -24426,7 +24426,7 @@
   {
     "name": "RemoteCmd",
     "url": "https://github.com/nks-hub/remote-cmd",
-    "description": "Run PowerShell or bash commands, move files and capture screenshots on paired Windows, Linux and macOS machines through a self-hosted relay. Agents connect over Streamable HTTP after OAuth approval on the dashboard.",
+    "description": "Run PowerShell or bash commands, move files and capture screenshots on paired Windows, Linux and macOS machines through a self-hosted relay that agents reach over Streamable HTTP after OAuth approval.",
     "category": "cloud-and-infrastructure",
     "language": "C#",
     "provider": "NKS Hub",
