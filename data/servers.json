@@ -16886,6 +16886,33 @@
     "pricing": "paid"
   },
   {
+    "name": "BabyShowerDress Storefront MCP",
+    "url": "https://babyshowerdress.com/.well-known/mcp/server-card.json",
+    "description": "Public zero-auth Shopify UCP Streamable HTTP MCP server for searching 210+ maternity and baby shower dresses, checking live sizing and pricing, inspecting store policies, and querying cart details.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "BabyShowerDress",
+    "tags": [
+      "ecommerce",
+      "shopify",
+      "ucp",
+      "shopping",
+      "catalog",
+      "remote"
+    ],
+    "official": true,
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://babyshowerdress.com/api/ucp/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "IndieAPIs",
     "url": "https://indieapis.com/docs",
     "description": "Discover and call REST APIs from the IndieAPIs marketplace with one API key and hard spending caps.",
