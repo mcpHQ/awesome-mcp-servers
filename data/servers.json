@@ -10612,6 +10612,34 @@
     ]
   },
   {
+    "name": "TiHub",
+    "url": "https://mcp.tihub.space/",
+    "description": "Monthly cost estimates for Databricks, Snowflake, Redshift, AWS Glue and common AWS waste on 245 dated public list prices, plus small-business AI tools; read-only except one tool that sends a request to the team after the user confirms.",
+    "category": "cloud-and-infrastructure",
+    "language": "JavaScript",
+    "provider": "TiHub",
+    "tags": [
+      "finops",
+      "cloud-costs",
+      "databricks",
+      "snowflake",
+      "aws"
+    ],
+    "official": true,
+    "repository": "https://github.com/ximmit/tihub-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "endpoints": {
+      "streamableHttp": "https://mcp.tihub.space/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "minecraftkit",
     "url": "https://github.com/SalyyS1/minecraftkit",
     "description": "Offline Minecraft Paper, Folia, Gradle build, pack overlay, and RPG plugin API catalog MCP server with Folia migration and server log diagnostics.",
