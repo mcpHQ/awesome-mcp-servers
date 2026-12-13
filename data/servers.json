@@ -5996,6 +5996,31 @@
     "repository": "https://github.com/854Labs/toads"
   },
   {
+    "name": "RuleForge MCP",
+    "url": "https://github.com/Dreamt-Deer-Waking-Fish/ruleforge-mcp",
+    "description": "Local stdio MCP server and CI CLI that audits .cursor/rules, CLAUDE.md, AGENTS.md, and mcp.json for rule conflicts, token bloat, missing guardrails, and leaked secrets.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "TypeScript",
+    "provider": "NovaDev Studio",
+    "tags": [
+      "mcp",
+      "linter",
+      "cursor-rules",
+      "agents-md",
+      "security"
+    ],
+    "official": false,
+    "repository": "https://github.com/Dreamt-Deer-Waking-Fish/ruleforge-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Tavero",
     "url": "https://github.com/baccaraaa/tavero",
     "description": "Scans a running React 19 app (Vite or Next.js) for UI drift in buttons, cards, colors, and spacing, and returns fixes with file and line references to the coding agent.",
