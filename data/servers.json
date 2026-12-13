@@ -35746,5 +35746,32 @@
     "endpoints": {
       "streamableHttp": "https://api.500toolbox.com/api/v1/mcp"
     }
+  },
+  {
+    "name": "Nuzzle Baby Tracker",
+    "url": "https://nuzzle.mom/en/mcp",
+    "description": "Official remote MCP server for Nuzzle Baby Tracker to read and log feeds, sleep, diapers, growth, and milestones over OAuth 2.1, plus a local CSV/ZIP export inspector.",
+    "category": "utilities-and-examples",
+    "language": "TypeScript",
+    "provider": "Zekby LLC",
+    "tags": [
+      "baby-tracker",
+      "parenting",
+      "health",
+      "remote",
+      "oauth"
+    ],
+    "official": true,
+    "repository": "https://github.com/zekby/nuzzle-mcp",
+    "license": "MIT",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.nuzzle.mom/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
   }
 ]
