@@ -16886,6 +16886,35 @@
     "pricing": "paid"
   },
   {
+    "name": "CollegeSportsAPI",
+    "url": "https://collegesportsapi.com",
+    "description": "Division I football, men's and women's basketball and baseball: games, play-by-play, ratings and odds history.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "SportsDataHQ",
+    "tags": [
+      "college",
+      "football",
+      "basketball",
+      "baseball",
+      "sports"
+    ],
+    "official": true,
+    "repository": "https://github.com/sports-data-hq/college-sports-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.collegesportsapi.com/mcp"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "IndieAPIs",
     "url": "https://indieapis.com/docs",
     "description": "Discover and call REST APIs from the IndieAPIs marketplace with one API key and hard spending caps.",
