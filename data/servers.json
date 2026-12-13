@@ -17230,6 +17230,35 @@
     ]
   },
   {
+    "name": "Webin Studio x402 Intelligence Gateway",
+    "url": "https://webinstudio-x402-mcp-gateway.thenthenthen.workers.dev/",
+    "description": "Zero-auth Streamable HTTP MCP gateway with 17 tools and 29 Base USDC x402 endpoints (with free previews) for prompt-injection firewall, SSRF/DNS/header/OSV security audits, token/OFAC checks, and KRX/SaaS intel.",
+    "category": "security-and-identity",
+    "language": "JavaScript",
+    "provider": "Webin Studio",
+    "tags": [
+      "security",
+      "x402",
+      "osv",
+      "dns-audit",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/webinstudio-plugins/webin-x402-mcp-gateway",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://webinstudio-x402-mcp-gateway.thenthenthen.workers.dev/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "RowSafe",
     "url": "https://github.com/rowsafe/rowsafe",
     "description": "Database health, backups, recovery and provisioning via local stdio or remote Streamable HTTP; requires a RowSafe account for the separate hosted service, with an Apache-2.0 agent, CLI and MCP server.",
