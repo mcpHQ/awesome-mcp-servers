@@ -19861,6 +19861,34 @@
     ]
   },
   {
+    "name": "Quantus Cloud",
+    "url": "https://www.quantus.kr/mcp",
+    "description": "Remote MCP server with 18 tools for Korean and US stock backtesting, financials, factors, data coverage checks, and human-confirmed order cards.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "Quantus",
+    "tags": [
+      "finance",
+      "stocks",
+      "backtesting",
+      "korean-stocks",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/STOA-company/quantus-plugins",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://vibe-api.quantus.kr/mcp/cloud"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "UI Verify MCP Server",
     "url": "https://uiverify.ai/docs/triage-with-your-agent",
     "description": "Review a pull request's visual diffs, read the AI judge's verdict on each change, and accept new baselines in UI Verify from a coding agent.",
