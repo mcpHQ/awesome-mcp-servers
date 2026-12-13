@@ -16886,6 +16886,30 @@
     "pricing": "paid"
   },
   {
+    "name": "RAG Eval MCP Server",
+    "url": "https://github.com/rxlee123/rag-eval-mcp-server",
+    "description": "Offline MCP tools for evaluating RAG retrieval metrics, chunk quality, groundedness, and run-to-run changes.",
+    "category": "data-analytics-and-bi",
+    "language": "Python",
+    "provider": "RannyX",
+    "tags": [
+      "rag",
+      "evaluation",
+      "retrieval",
+      "offline"
+    ],
+    "official": false,
+    "repository": "https://github.com/rxlee123/rag-eval-mcp-server",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "IndieAPIs",
     "url": "https://indieapis.com/docs",
     "description": "Discover and call REST APIs from the IndieAPIs marketplace with one API key and hard spending caps.",
