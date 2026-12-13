@@ -19861,6 +19861,36 @@
     ]
   },
   {
+    "name": "Revyl",
+    "url": "https://docs.revyl.com/agents/mcp",
+    "description": "Hosted server that gives coding agents cloud iOS simulators, Android emulators, web browsers and macOS computers: start a device session, carry out and check plain-language steps with screenshots, and run or create end-to-end tests.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Go",
+    "provider": "Revyl",
+    "tags": [
+      "mobile",
+      "ios",
+      "android",
+      "testing",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/RevylAI/revyl-cli",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "auth": [
+      "oauth",
+      "api-key"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://backend.revyl.ai/api/v1/mcp"
+    }
+  },
+  {
     "name": "UI Verify MCP Server",
     "url": "https://uiverify.ai/docs/triage-with-your-agent",
     "description": "Review a pull request's visual diffs, read the AI judge's verdict on each change, and accept new baselines in UI Verify from a coding agent.",
