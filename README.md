@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1488-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1494-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -47,14 +47,14 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (145)
 - [Filesystems and Documents](#filesystems-and-documents) (49)
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (52)
-- [Communication and Productivity](#communication-and-productivity) (209)
+- [Communication and Productivity](#communication-and-productivity) (211)
 - [AI, Agents, and Memory](#ai-agents-and-memory) (145)
 - [Data, Analytics, and BI](#data-analytics-and-bi) (212)
 - [Legal and Court Data](#legal-and-court-data) (16)
 - [Security and Identity](#security-and-identity) (69)
-- [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (317)
+- [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (320)
 - [Utilities and Examples](#utilities-and-examples) (79)
-- [Logistics and Shipping](#logistics-and-shipping) (5)
+- [Logistics and Shipping](#logistics-and-shipping) (6)
 
 <a id="official-and-reference"></a>
 
@@ -1276,10 +1276,14 @@ Integrate chat, email, calendars, and team collaboration tools.
   `social-media` `scheduling` `publishing` `drafts` `cross-posting`
 - **[Revid](https://www.revid.ai/mcp)** `Official` `TypeScript` — Official Revid server to research viral TikTok, YouTube, Instagram and X videos, make finished short-form videos with voice, captions and music, and publish or schedule them.  
   `video` `video-generation` `social-media` `remote`
+- **[Ringback](https://ringback.0xpi.com/)** `Official` `JavaScript` — Estimates what missed calls cost a local service business from its own numbers and explains Ringback's missed-call text-back; customers can list their missed calls and sent texts with a personal token.  
+  `missed-calls` `sms` `small-business`
 - **[Rinhelp](https://docs.rinhelp.com/articles/98a0def1-a07d-4c34-9f19-4d168626b40c-connect-your-ai-agent)** `Official` `TypeScript` — Answer, note, assign, triage and close Rinhelp help desk conversations, search knowledge, publish help center articles, and find Shopify orders and Stripe customers; refunds and cancellations wait for a teammate's approval.  
   `helpdesk` `customer-support` `shared-inbox` `help-center` `oauth`
 - **[RoboWrite](https://www.robowrite.ai/guides/robowrite-mcp)** `Official` `TypeScript` — Use keyword research, competitor insights, brand voice, and context from your workspace knowledge base for editorial briefs and SEO/GEO content generation, or find and revise saved Markdown drafts. ([source](https://github.com/RoboAdApp/robowrite-plugin))  
   `seo` `geo` `keyword-research` `competitor-research` `rag`
+- **[Scholarize](https://scholar.0xpi.com/)** `Official` `JavaScript` — Study tools for students over MCP: study plans, thesis statements, citations and an AI tutor from Scholarize.  
+  `education` `study` `citations` `students`
 - **[ScrapeAtlas](https://scrapeatlas.com/mcp/)** `Official` `Other` — Hosted MCP server for public social media and marketplace data from 60 platforms, returned as JSON, with 435 documented endpoints. ([source](https://github.com/ScrapeAtlas/social-media-agent-skills))  
   `social-media` `data` `research` `remote`
 - **[Script.it](https://script.it/MCP/)** `Official` `Python` — Remote MCP server that turns agent tasks into cloud automations: every step is code with its input and output saved, run on a schedule, webhook or app event. ([source](https://github.com/script-it/cli))  
@@ -2321,6 +2325,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `jobs` `sales` `recruiting` `oauth` `remote`
 - **[AccountsOS](https://github.com/thriveventurelabs/accountsos-mcp-server)** `Official` `TypeScript` — AI accounting MCP server: query your live AccountsOS books (balances, transactions, VAT, deadlines, invoices, documents) from any MCP client.  
   `accounting` `vat` `bookkeeping` `invoices`
+- **[AdCreator AI](https://adcreator-ai.com/)** `Official` `JavaScript` — Makes a finished 1080x1080 product ad image from a public product photo, or up to 10 ad headlines labelled by persuasion technique, for Shopify and online store owners.  
+  `advertising` `shopify` `ecommerce` `ad-creative`
 - **[Add to CRM](https://github.com/crm-inputs/mcp)** `Official` `Other` — Find work contact details and add people and companies to your own CRM from Claude, ChatGPT and other assistants. Checks for duplicates first and uses your field mapping and tags. Works with 29+ CRMs.  
   `crm` `sales` `contact-enrichment` `remote` `oauth`
 - **[ADEXTO](https://github.com/0xcuy/adexto)** `Official` `TypeScript` — Bonding-curve token markets on Monad, Arbitrum One, Base, Robinhood Chain and 0G: list and price markets, buy with USDC on Base over x402, and prepare launch, stake and claim transactions for your own key.  
@@ -2339,6 +2345,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `payments` `x402` `stablecoins` `remote`
 - **[Ahel](https://github.com/ahel-technologies/ahel)** `Official` `TypeScript` — Hosted MCP server with one catalog of data tasks: company and people enrichment, work email finding, SEO and SERP data, social media data and EU business registers, priced per call.  
   `enrichment` `seo` `social-media` `remote` `oauth`
+- **[AI Site Builder](https://sitebuilder.adcreator-ai.com/)** `Official` `JavaScript` — Turns a one-sentence description of a small local business into a link to a complete website preview that can be claimed and published on a paid plan.  
+  `website-builder` `small-business` `local-business`
 - **[AI Training Pay](https://www.aitrainingpay.com/developers)** `Official` `TypeScript` — Search open AI training jobs and the hourly pay each listing states, read from the public job boards of 16 platforms, with pay medians by field and platform; no key needed.  
   `jobs` `pay` `ai-training` `open-data` `remote`
 - **[All AI Data API](https://github.com/aifusionone/allai-mcp)** `JavaScript` — Hosted MCP for invoice PDFs, e-invoices, SEPA/NACHA/Bacs payment files, bank parsing, and IBAN/VAT checks; 30 tools on /mcp with freemium trial credits.  
@@ -2797,6 +2805,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `fragrance` `perfume` `shopping` `read-only` `remote`
 - **[Screwtape.ai](https://screwtape.ai)** `Official` `TypeScript` — Spend guardrails for AI agents: check payments, track budgets, catch duplicates, and issue signed receipts.  
   `spend` `budget` `receipts` `agents` `guardrails`
+- **[SDSentry](https://sdsentry.0xpi.com/)** `Official` `JavaScript` — Searches manufacturer safety data sheets (SDS) with each sheet's printed revision date, explains GHS pictograms, and gives OSHA HazCom 2024 compliance dates; customers can read their own SDS binder with a personal token.  
+  `sds` `osha` `hazcom` `safety` `compliance`
 - **[SecureLend Underwriting](https://github.com/SecureLend/mcp-underwriting)** `Official` `TypeScript` — Remote MCP for credit desks: open a credit file, chase gaps, screen sanctions, draft a cited memo. Person decides.  
   `underwriting` `lending` `credit` `finance` `remote`
 - **[send21](https://github.com/send21io/mcp)** `Official` `Other` — Create non-custodial crypto pay links and payment drafts in BTC, USDC, USDT, EURC, SOL or ETH; the payer signs in their own wallet.  
@@ -3125,6 +3135,8 @@ Freight and parcel shipping, carrier rates, shipment tracking, and supply chain 
   `logistics` `freight` `fmcsa` `usdot` `compliance`
 - **[Mothership](https://github.com/mothership/agent-plugins)** `Official` `TypeScript` — Mothership LTL, FTL & Local Freight: get quotes and track shipments.  
   `freight` `logistics` `shipping` `oauth` `remote`
+- **[tariffmonitor-mcp](https://github.com/daleweaver1981/tariffmonitor-mcp)** `Official` `JavaScript` — Looks up US HTS codes and estimates stacked US import duty (MFN, Section 301 and Section 232) by country of origin.  
+  `tariffs` `hts` `customs` `trade` `import`
 - **[TruckerFetch](https://truckerfetch.com/mcp)** `Official` `JavaScript` — Research U.S. motor carriers, published operating authority, and observed insurance filings with source dates. ([source](https://github.com/truckerfetch/truckerfetch-mcp))  
   `logistics` `fmcsa` `carrier-research` `insurance`
 - **[Weeple Logistics Tools](https://www.weeple.in/tools/mcp-server)** `Official` `JavaScript` — Free hosted MCP server with 217 logistics calculators (CFT, CBM, freight, customs duty), India pincode search, and transport quote links. ([source](https://github.com/peeyushx/weeple-mcp))  
