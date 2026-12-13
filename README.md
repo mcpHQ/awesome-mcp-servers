@@ -2521,8 +2521,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `sec` `edgar` `xbrl` `finance`
 - **[Feminiq Rides](https://www.feminiqrides.nl/llms.txt)** `Official` `JavaScript` — Remote server for an Amsterdam chauffeur service with a female driver option: list routes, tours and cars, get a price quote and send a ride request.  
   `travel` `taxi` `booking` `remote`
-- **[FeraTerra Arena Exchange MCP](https://github.com/FeraTerra/feraterra-sdk)** `Official` `Python` — Headless 24-tool MCP server for Arena Exchange (feraterra.app) with non-custodial spot and perpetual futures trading, stateless order margin previews, flash arbitrage, and L2 custody verification.  
-  `crypto` `trading` `perpetuals` `defi` `ai-agents`
+- **[FeraTerra MCP](https://github.com/FeraTerra/mcp-server-feraterra)** `Official` `Python` — 19-tool MCP server for Polymarket and Hyperliquid whale copy-alpha rankings, @username wallet execution audits, L2 dislocation scans, and C++23 L3 FIFO order-book simulations.  
+  `polymarket` `hyperliquid` `crypto` `trading` `quant`
 - **[Fin Codes API](https://fincodesapi.com/mcp-server)** `Official` `PHP` — Validate IBANs and bank codes, verify payee names, and screen names against sanctions lists through an authenticated hosted MCP server.  
   `banking` `iban` `payee-verification` `sanctions` `remote`
 - **[Fincept MCP](https://github.com/Fincept-Corporation/fincept-mcp-docs)** `Official` `Other` — Hosted MCP server for Fincept Terminal: quotes, candles, option chains, fundamentals, economic data, SEC filings, news, backtests, paper trading and 15 quant engines, with OAuth sign-in.  
