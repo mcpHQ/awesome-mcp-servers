@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1488 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1489 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -60,6 +60,7 @@ Links under each category point at the upstream project, docs, or registry page.
 - [AgentSandboxes](https://agentsandboxes.fyi): Search an index of cloud sandbox providers for AI agents: isolation, cold start, persistence, GPU support and pricing, each fact linked to its source. (TypeScript)
 - [AgentTask Atlas](https://agenttaskatlas.com/mcp): Read-only, no-auth search over a curated catalog of MCP servers and Agent Skills organized by dev task, each with a one-line verdict, install command and source link. (TypeScript, official)
 - [AI Review](https://github.com/purge-unlimited/ai-review): Zero-dependency MCP server that asks a second cloud or local OpenAI-compatible model for independent code review, architectural scrutiny, and second opinions. (JavaScript)
+- [AI Slop UI Auditor](https://287523023qq-hue.github.io/ai-slop-ui-auditor/): Local zero-dependency Python stdio MCP server auditing HTML, React, TSX, and Tailwind UI code against 12 anti-AI-slop design rules (U01-U12) and exact W3C WCAG 2.2 AA contrast ratios in 15ms. (Python)
 - [ai-detector](https://github.com/CancelYourSaas/ai-detector): Flag AI-sounding copy in drafts, repos and live sites with explainable tell rules plus a local open-weights classifier. Also ships as a CLI and a git-push gate. (TypeScript)
 - [AiSCent](https://aiscentmcp.com): App Store release assistant for AI clients: App Store Connect metadata, localization, screenshots, StoreKit and readiness checks. (TypeScript, official)
 - [Animate4Me](https://animate4me.com/api.html#mcp): Official hosted MCP server for Animate4Me: turn your picture into a ready Spine 2D animation, edit it in plain words, split a one-piece picture into moving parts, and save the Spine files into your project. (Python, official)

@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1488-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1489-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -43,7 +43,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 
 - [Official and Reference Servers](#official-and-reference) (11)
 - [Databases and Storage](#databases-and-storage) (20)
-- [Developer Tools and Code Intelligence](#developer-tools-and-code-intelligence) (159)
+- [Developer Tools and Code Intelligence](#developer-tools-and-code-intelligence) (160)
 - [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (145)
 - [Filesystems and Documents](#filesystems-and-documents) (49)
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (52)
@@ -154,6 +154,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `directory` `discovery` `devtools` `remote`
 - **[AI Review](https://github.com/purge-unlimited/ai-review)** `JavaScript` — Zero-dependency MCP server that asks a second cloud or local OpenAI-compatible model for independent code review, architectural scrutiny, and second opinions.  
   `mcp` `code-review` `second-opinion` `llm` `stdio`
+- **[AI Slop UI Auditor](https://287523023qq-hue.github.io/ai-slop-ui-auditor/)** `Python` — Local zero-dependency Python stdio MCP server auditing HTML, React, TSX, and Tailwind UI code against 12 anti-AI-slop design rules (U01-U12) and exact W3C WCAG 2.2 AA contrast ratios in 15ms. ([source](https://github.com/287523023qq-hue/ai-slop-ui-auditor))  
+  `frontend` `tailwind` `wcag` `accessibility` `local`
 - **[ai-detector](https://github.com/CancelYourSaas/ai-detector)** `TypeScript` — Flag AI-sounding copy in drafts, repos and live sites with explainable tell rules plus a local open-weights classifier. Also ships as a CLI and a git-push gate.  
   `ai-detection` `writing` `linting` `cli`
 - **[AiSCent](https://aiscentmcp.com)** `Official` `TypeScript` — App Store release assistant for AI clients: App Store Connect metadata, localization, screenshots, StoreKit and readiness checks.  

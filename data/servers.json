@@ -35746,5 +35746,30 @@
     "endpoints": {
       "streamableHttp": "https://api.500toolbox.com/api/v1/mcp"
     }
+  },
+  {
+    "name": "AI Slop UI Auditor",
+    "url": "https://287523023qq-hue.github.io/ai-slop-ui-auditor/",
+    "description": "Local zero-dependency Python stdio MCP server auditing HTML, React, TSX, and Tailwind UI code against 12 anti-AI-slop design rules (U01-U12) and exact W3C WCAG 2.2 AA contrast ratios in 15ms.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Python",
+    "provider": "Guopeng",
+    "tags": [
+      "frontend",
+      "tailwind",
+      "wcag",
+      "accessibility",
+      "local"
+    ],
+    "official": false,
+    "repository": "https://github.com/287523023qq-hue/ai-slop-ui-auditor",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "none"
+    ]
   }
 ]
