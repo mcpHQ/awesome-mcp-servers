@@ -12113,6 +12113,34 @@
     "repository": "https://github.com/mongodb-js/mongodb-mcp-server"
   },
   {
+    "name": "FoxAPIs",
+    "url": "https://foxapis.com/mcp",
+    "description": "Public records and data-source lookups with cited answers: vendor risk, SEC Form D raises, WARN layoffs, nonprofit and federal contractor checks, PubMed, ClinicalTrials.gov, Stack Overflow and more.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "FoxAPIs",
+    "tags": [
+      "public-records",
+      "sec",
+      "due-diligence",
+      "remote"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://foxapis.com/mcp/data"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ],
+    "verified": "2026-12-13"
+  },
+  {
     "name": "MotherDuck MCP Server",
     "url": "https://github.com/motherduckdb/mcp-server-motherduck",
     "description": "Run analytical SQL queries against local DuckDB files and MotherDuck cloud databases.",
@@ -24263,6 +24291,33 @@
     "auth": [
       "oauth"
     ]
+  },
+  {
+    "name": "MentionFox",
+    "url": "https://mentionfox.com/help/mcp",
+    "description": "Cited research on people and companies: snapshots, full reports, dossiers, register-based credential checks, person enrichment and mention scans.",
+    "category": "browsers-search-and-web-automation",
+    "language": "TypeScript",
+    "provider": "MentionFox",
+    "tags": [
+      "research",
+      "due-diligence",
+      "people",
+      "remote"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mentionfox.com/mcp"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "verified": "2026-12-13"
   },
   {
     "name": "Wavegrain",
