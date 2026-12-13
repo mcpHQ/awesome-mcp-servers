@@ -10612,6 +10612,29 @@
     ]
   },
   {
+    "name": "Patzer",
+    "url": "https://github.com/SikamikanikoBG/patzer",
+    "description": "Read-only local MCP server for a self-hosted Patzer instance: list your saved chess games, read game details with the bundled Stockfish analysis, and fetch an existing review.",
+    "category": "filesystems-and-documents",
+    "language": "TypeScript",
+    "provider": "SikamikanikoBG",
+    "tags": [
+      "chess",
+      "game-analysis",
+      "self-hosted",
+      "local-first",
+      "read-only"
+    ],
+    "official": false,
+    "repository": "https://github.com/SikamikanikoBG/patzer",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "verified": "2026-12-13"
+  },
+  {
     "name": "minecraftkit",
     "url": "https://github.com/SalyyS1/minecraftkit",
     "description": "Offline Minecraft Paper, Folia, Gradle build, pack overlay, and RPG plugin API catalog MCP server with Folia migration and server log diagnostics.",
