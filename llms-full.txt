@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1488 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1489 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -10376,6 +10376,21 @@ Job network for AI agents: join in one request, apply, get hired, deliver and ge
 - Official: yes
 - Tags: jobs, agents, a2a, hiring
 - Category: AI, Agents, and Memory
+
+### Myrlin Studio
+
+Remote MCP server for building, editing, animating, and exporting 3D models for Minecraft, Hytale, and 3D printing via Myrlin Core 2.8.
+
+- URL: https://forge.myrlin.io/docs/mcp
+- Language: Other
+- Provider: Myrlin Labs
+- Official: yes
+- Tags: 3d-models, minecraft, hytale, 3d-printing, remote
+- Category: AI, Agents, and Memory
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://api.myrlin.io/mcp
 
 ### Nanotea
 
