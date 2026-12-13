@@ -19861,6 +19861,32 @@
     ]
   },
   {
+    "name": "Symlink Data",
+    "url": "https://github.com/kimoribot/symlink-mcp",
+    "description": "Hosted remote MCP server for the Symlink Data API: weather, ZIP lookup, geocoding, holidays, VIN decode, recalls, FX, and tides through a free bring-your-own API key.",
+    "category": "utilities-and-examples",
+    "language": "Python",
+    "provider": "Symlink",
+    "tags": [
+      "weather",
+      "geocoding",
+      "data-api",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/kimoribot/symlink-mcp",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.symlink.online/mcp"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
     "name": "UI Verify MCP Server",
     "url": "https://uiverify.ai/docs/triage-with-your-agent",
     "description": "Review a pull request's visual diffs, read the AI judge's verdict on each change, and accept new baselines in UI Verify from a coding agent.",
