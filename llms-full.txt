@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1488 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1490 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -19044,6 +19044,22 @@ Find and review public buying conversations and work with selected leads in a Re
 - Auth: oauth, api-key
 - Streamable HTTP endpoint: https://revenuescout.ai/api/mcp
 
+### ReviewPromo
+
+Hosted, read-only referral codes and links (ClassPass, Eight Sleep, Rakuten, Lovesac and more) with a plain answer on who the reward actually pays and the terms behind it.
+
+- URL: https://www.reviewpromo.com/mcp/
+- Language: TypeScript
+- Provider: ReviewPromo
+- Official: yes
+- Tags: referrals, promo-codes, shopping, rewards, remote
+- Category: Finance, Commerce, and Business Apps
+- License: proprietary
+- Pricing: free
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://www.reviewpromo.com/mcp
+
 ### RipSeek
 
 Live odds, expected value and chase cards for Collector Crypt graded trading-card packs on Solana, plus recent pulls and budget estimates; read-only.
@@ -19760,6 +19776,22 @@ Meta Ads from Claude, ChatGPT, Cursor or Claude Code with approval before change
 - Category: Finance, Commerce, and Business Apps
 - Transport: streamable-http
 - Streamable HTTP endpoint: https://teraads.co/mcp
+
+### TestedPromos
+
+Hosted, read-only promo codes and referral links (Quince, ClassPass, Eight Sleep, Rakuten and more), with each fact checked daily against the brand's own site and returned with its source URL.
+
+- URL: https://testedpromos.com/mcp/
+- Language: TypeScript
+- Provider: TestedPromos
+- Official: yes
+- Tags: promo-codes, referrals, shopping, coupons, remote
+- Category: Finance, Commerce, and Business Apps
+- License: proprietary
+- Pricing: free
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://testedpromos.com/mcp
 
 ### Thred MCP
 
