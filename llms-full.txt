@@ -11948,7 +11948,7 @@ Collect Dropbox job listings as JSON or CSV, with change detection and hiring re
 
 Hosted MCP server and JSON API for US drug and biologic patent and exclusivity expiry dates, Paragraph IV certifications and a computed cliff date per FDA application, with source file dates and hashes.
 
-- URL: https://github.com/ghostreports/drug-patent-cliffs
+- URL: https://cliffs.ghostreports.com/?utm_source=awesome-mcp-mcphq-cliffs
 - Language: Other
 - Provider: Ghost Reports
 - Official: yes

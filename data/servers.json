@@ -14973,7 +14973,7 @@
   },
   {
     "name": "Drug Patent Cliffs by Ghost Reports",
-    "url": "https://github.com/ghostreports/drug-patent-cliffs",
+    "url": "https://cliffs.ghostreports.com/?utm_source=awesome-mcp-mcphq-cliffs",
     "description": "Hosted MCP server and JSON API for US drug and biologic patent and exclusivity expiry dates, Paragraph IV certifications and a computed cliff date per FDA application, with source file dates and hashes.",
     "category": "data-analytics-and-bi",
     "language": "Other",

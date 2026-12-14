@@ -1798,7 +1798,7 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `data-centers` `electricity-prices` `power-grid` `site-selection` `remote`
 - **[Dropbox Jobs API](https://apify.com/apifmcpfactory/dropbox-jobs-api)** `Other` — Collect Dropbox job listings as JSON or CSV, with change detection and hiring reports.  
   `job-listings` `change-detection` `remote`
-- **[Drug Patent Cliffs by Ghost Reports](https://github.com/ghostreports/drug-patent-cliffs)** `Official` `Other` — Hosted MCP server and JSON API for US drug and biologic patent and exclusivity expiry dates, Paragraph IV certifications and a computed cliff date per FDA application, with source file dates and hashes.  
+- **[Drug Patent Cliffs by Ghost Reports](https://cliffs.ghostreports.com/?utm_source=awesome-mcp-mcphq-cliffs)** `Official` `Other` — Hosted MCP server and JSON API for US drug and biologic patent and exclusivity expiry dates, Paragraph IV certifications and a computed cliff date per FDA application, with source file dates and hashes.  
   `drug-patents` `fda` `patent-data` `healthcare` `remote`
 - **[DunkAPI](https://dunkapi.com)** `Official` `JavaScript` — NBA, WNBA and college basketball: play-by-play with shot locations, box scores, ratings and sportsbook odds and player prop history. ([source](https://github.com/noahowsh/dunkapi-mcp))  
   `nba` `basketball` `sports` `shot-charts` `remote`
