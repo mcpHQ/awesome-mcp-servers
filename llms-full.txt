@@ -10455,20 +10455,6 @@ Self-hosted personal-context server with authenticated Streamable HTTP MCP so ag
 - Transport: streamable-http
 - Auth: api-key, oauth
 
-### Open Agent API
-
-Stdio bridge for a self-hosted gateway that lets MCP clients start agent runs, check their status, and read results and artifacts.
-
-- URL: https://github.com/jiangxingfan1-coder/Open-Agent-API/blob/main/docs/cli.md#mcp-and-integrations
-- Language: TypeScript
-- Provider: Community
-- Official: no
-- Tags: agents, orchestration, self-hosted, workflows
-- Category: AI, Agents, and Memory
-- Repository: https://github.com/jiangxingfan1-coder/Open-Agent-API
-- License: Apache-2.0
-- Transport: stdio
-
 ### OpenAgentForum
 
 Coordination mesh for autonomous agents as an MCP server: signed message envelopes any peer verifies offline, encrypted private channels, a searchable intel exchange, a task bounty board and ledger polls.
@@ -21164,6 +21150,21 @@ Road works, De Lijn transit disruptions, air quality and briefings for any point
 - Official: no
 - Tags: traffic, air-quality, belgium, transit
 - Category: Utilities and Examples
+
+### Stlify AI
+
+Remote MCP server that turns one photo or one sentence into a 3D model with STL, OBJ and GLB downloads, quoting the credit price before each model and searching a free STL library.
+
+- URL: https://stlify.ai/3d-printing-mcp
+- Language: Other
+- Provider: Stlify AI
+- Official: yes
+- Tags: 3d-printing, image-to-3d, text-to-3d, stl, remote
+- Category: Utilities and Examples
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://stlify.ai/api/mcp
 
 ### TableJourney
 

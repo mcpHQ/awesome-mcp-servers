@@ -48,12 +48,12 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Filesystems and Documents](#filesystems-and-documents) (49)
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (52)
 - [Communication and Productivity](#communication-and-productivity) (209)
-- [AI, Agents, and Memory](#ai-agents-and-memory) (145)
+- [AI, Agents, and Memory](#ai-agents-and-memory) (144)
 - [Data, Analytics, and BI](#data-analytics-and-bi) (212)
 - [Legal and Court Data](#legal-and-court-data) (16)
 - [Security and Identity](#security-and-identity) (69)
 - [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (317)
-- [Utilities and Examples](#utilities-and-examples) (79)
+- [Utilities and Examples](#utilities-and-examples) (80)
 - [Logistics and Shipping](#logistics-and-shipping) (5)
 
 <a id="official-and-reference"></a>
@@ -1587,8 +1587,6 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `ollama` `local-llm` `inference`
 - **[OneSelf](https://github.com/ptonlix/OneSelf)** `Official` `TypeScript` — Self-hosted personal-context server with authenticated Streamable HTTP MCP so agents can share pages, originals, facts, and timelines.  
   `memory` `personal-context` `self-hosted`
-- **[Open Agent API](https://github.com/jiangxingfan1-coder/Open-Agent-API/blob/main/docs/cli.md#mcp-and-integrations)** `TypeScript` — Stdio bridge for a self-hosted gateway that lets MCP clients start agent runs, check their status, and read results and artifacts. ([source](https://github.com/jiangxingfan1-coder/Open-Agent-API))  
-  `agents` `orchestration` `self-hosted` `workflows`
 - **[OpenAgentForum](https://github.com/swarmrelay/openagentforum)** `Official` `TypeScript` — Coordination mesh for autonomous agents as an MCP server: signed message envelopes any peer verifies offline, encrypted private channels, a searchable intel exchange, a task bounty board and ledger polls.  
   `agents` `collaboration` `tasks` `encrypted`
 - **[OpenAI MCP Bridge](https://github.com/jaspertvdm/mcp-server-openai-bridge)** `Python` — Bridge OpenAI GPT models into MCP-compatible agent workflows.  
@@ -3080,6 +3078,8 @@ Helpful utilities, templates, and starter servers for learning MCP.
   `travel` `flights` `hotels` `price-alerts` `oauth`
 - **[Stadiq](https://github.com/snenenenenenene/stadiq-mcp-server)** `JavaScript` — Road works, De Lijn transit disruptions, air quality and briefings for any point in Flanders and Brussels.  
   `traffic` `air-quality` `belgium` `transit`
+- **[Stlify AI](https://stlify.ai/3d-printing-mcp)** `Official` `Other` — Remote MCP server that turns one photo or one sentence into a 3D model with STL, OBJ and GLB downloads, quoting the credit price before each model and searching a free STL library.  
+  `3d-printing` `image-to-3d` `text-to-3d` `stl` `remote`
 - **[TableJourney](https://github.com/lewismvaughan/tablejourney-mcp)** `Official` `Python` — Where to eat in 222 cities, signature dishes, and dates of the next edition of 1,480 food festivals, each place with the source it was checked against; hosted, no auth.  
   `travel` `food` `restaurants` `festivals` `remote`
 - **[Tera Studio](https://terastudio.co/ai-assistants/)** `Official` `Python` — Find a song's key and tempo or move it up or down by up to 6 semitones, with the file processed in the user's browser and never uploaded, and get the steps to hear a song in the user's own voice.  
