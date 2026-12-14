@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1488 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1489 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1510,6 +1510,7 @@ Links under each category point at the upstream project, docs, or registry page.
 - [NukeBG](https://nukebg.com/mcp-server): Official hosted server: remove image backgrounds, erase objects by description and upscale images 2x/4x; transparent PNG/WebP or marketplace-ready white. (Other, official)
 - [obd2-mcp](https://github.com/shoka-jp/obd2-mcp): Read OBD-II trouble codes, live data, and freeze frames through an ELM327 adapter, with a mock vehicle for testing. (TypeScript)
 - [OneSimpleAPI](https://registry.modelcontextprotocol.io/v0.1/servers/com.onesimpleapi%2Fonesimpleapi/versions/1.0.0): Generate PDFs, screenshots, images, QR codes and short links, and validate emails through an official hosted MCP endpoint. (PHP, official)
+- [OpenClips MCP](https://openclips.ai/mcp/): Official hosted MCP server for OpenClips that generates AI videos, images and ads, with the exact credit cost shown before each render. (Other, official)
 - [Phone Number Validator MCP](https://apify.com/publicrecords/phone-number-validator): Validate and format phone numbers to E.164 with country and line type from the numbering plan. Not a live carrier lookup. (JavaScript)
 - [Pic2SVG MCP](https://pic2svg.com/mcp/): Source-installed local stdio server that uploads raster images to Pic2SVG's hosted tracing API and writes SVG filled paths. (JavaScript, official)
 - [QRX](https://qrx.codes/developers/mcp): Creates artistic, print-ready QR codes from a prompt and a link, checks that each one decodes before returning it, and serves it through a hosted qrx.to short link. (TypeScript, official)
