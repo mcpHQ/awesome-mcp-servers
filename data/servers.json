@@ -15893,6 +15893,32 @@
     ]
   },
   {
+    "name": "ShipReady Metrics",
+    "url": "https://shipreadymetrics.com/mcp-docs",
+    "description": "Scans AI-built and vibe-coded apps for security and vulnerability gaps and turns the results into one fix-first queue. Reads public repositories only.",
+    "category": "security-and-identity",
+    "language": "Other",
+    "provider": "Persoon.ai Inc",
+    "tags": [
+      "security",
+      "vulnerability",
+      "code-scanning",
+      "vibe-coding",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/persooninc/shipreadymetrics-mcp",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://shipreadymetrics.com/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "OpenData Best Web Data",
     "url": "https://github.com/kaneliu120/opendata-best-web-data-mcp",
     "description": "Remote MCP server with 298 tools for real-time structured data from 170 public websites (ecommerce, travel, jobs, real estate, local business). Pay per call in USDC via x402, priced per row; no account or API key.",
