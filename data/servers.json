@@ -15944,6 +15944,30 @@
     ]
   },
   {
+    "name": "Universal Computer Use (UCU)",
+    "url": "https://github.com/betoxf/universal-computer-use",
+    "description": "Local macOS MCP server that lets Claude Code, Codex, opencode and other agents read, click and type in Mac apps in the background, without moving the pointer or taking focus.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Rust",
+    "provider": "Community",
+    "tags": [
+      "computer-use",
+      "macos",
+      "desktop-automation",
+      "accessibility"
+    ],
+    "official": false,
+    "repository": "https://github.com/betoxf/universal-computer-use",
+    "license": "Apache-2.0",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Kite",
     "url": "https://kite.new/docs",
     "description": "Hosted MCP server for Kite, a collaborative design tool: agents draw editable frames, text, components and auto layout into the same file a team edits live.",
