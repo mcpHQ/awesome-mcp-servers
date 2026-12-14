@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1488 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1489 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -1218,6 +1218,21 @@ Read-only search of 35,000+ active MCP servers from getmcpindex.com with install
 - Transport: stdio
 - Auth: none
 - Install: npx getmcpindex-mcp
+
+### Ghost Reports
+
+Hosted MCP server that checks npm/PyPI packages, known vulnerabilities, research papers and DOIs, US case citations, U.S. Code and CFR citations, companies, and OFAC-listed crypto addresses, with a re-fetchable receipt for every answer.
+
+- URL: https://ghostreports.com
+- Language: Other
+- Provider: Ghost Reports
+- Official: yes
+- Tags: verification, citations, vulnerabilities, x402, remote
+- Category: Developer Tools and Code Intelligence
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://ghostreports.com/mcp
 
 ### GitHub MCP Server
 

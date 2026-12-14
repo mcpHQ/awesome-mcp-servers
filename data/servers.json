@@ -11010,6 +11010,32 @@
     "repository": "https://github.com/modelcontextprotocol/servers"
   },
   {
+    "name": "Ghost Reports",
+    "url": "https://ghostreports.com",
+    "description": "Hosted MCP server that checks npm/PyPI packages, known vulnerabilities, research papers and DOIs, US case citations, U.S. Code and CFR citations, companies, and OFAC-listed crypto addresses, with a re-fetchable receipt for every answer.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Other",
+    "provider": "Ghost Reports",
+    "tags": [
+      "verification",
+      "citations",
+      "vulnerabilities",
+      "x402",
+      "remote"
+    ],
+    "official": true,
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://ghostreports.com/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "MCP Server Starter",
     "url": "https://github.com/modelcontextprotocol/create-typescript-server",
     "description": "Official TypeScript scaffold for creating new MCP servers.",
