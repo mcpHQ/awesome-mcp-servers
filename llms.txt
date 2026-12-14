@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1488 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1489 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -919,6 +919,7 @@ Links under each category point at the upstream project, docs, or registry page.
 - [GSCmate](https://gscmate.com): Read-only access to Google Search Console properties, Search Analytics, sitemaps, and URL inspection through user-authorized OAuth 2.1. (JavaScript, official)
 - [GWIX](https://gwix.ai/mcp): Hosted MCP server for curated market intelligence with citations: pay, hiring, workforce and government economic data for over 240 countries and major territories. (Other, official)
 - [HarborRank](https://harborrank.com/docs/mcp): Hosted SEO MCP server with OAuth: keyword research, live Google SERPs and Maps rank grids, competitor and backlink data, rank tracking, site audits, AI visibility, and read-only Search Console and Google Analytics. (TypeScript, official)
+- [Health Vietnam](https://healthvietnam.com/en/ai-agent): Zero-auth Remote Streamable HTTP MCP server providing 8-language medical search, a 2-level medical knowledge graph across 28 specialties, and 13 WHO Asia-Pacific clinical calculators. (Other, official)
 - [HEY Research Lab](https://github.com/hey-research-lab/hey-research-open): Read-only research on Robinhood Chain projects and tokens: whether a team is still shipping, what it shipped and what changed, each claim with its public source. (TypeScript, official)
 - [HirePulse Agent Gateway](https://hirepulse-gateway.hirepulse-commerce-sandbox.workers.dev/): Remote MCP tools for website technologies and company job listings; paid HTTP API calls use x402 on Base. (Other, official)
 - [Home Depot Jobs API](https://apify.com/apifmcpfactory/homedepot-jobs-api): Collect Home Depot job listings as JSON or CSV, with change detection and hiring reports. (Other)

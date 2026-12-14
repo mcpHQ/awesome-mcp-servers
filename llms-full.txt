@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1488 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1489 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -12551,6 +12551,22 @@ Hosted SEO MCP server with OAuth: keyword research, live Google SERPs and Maps r
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://app.harborrank.com/mcp
+
+### Health Vietnam
+
+Zero-auth Remote Streamable HTTP MCP server providing 8-language medical search, a 2-level medical knowledge graph across 28 specialties, and 13 WHO Asia-Pacific clinical calculators.
+
+- URL: https://healthvietnam.com/en/ai-agent
+- Language: Other
+- Provider: Health Vietnam
+- Official: yes
+- Tags: healthcare, medical, clinical-calculators, remote
+- Category: Data, Analytics, and BI
+- Repository: https://github.com/healthvietnam/healthvietnam.com
+- Pricing: free
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://healthvietnam.com/mcp
 
 ### HEY Research Lab
 
