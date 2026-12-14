@@ -10814,26 +10814,6 @@
     ]
   },
   {
-    "name": "Open Agent API",
-    "url": "https://github.com/jiangxingfan1-coder/Open-Agent-API/blob/main/docs/cli.md#mcp-and-integrations",
-    "description": "Stdio bridge for a self-hosted gateway that lets MCP clients start agent runs, check their status, and read results and artifacts.",
-    "category": "ai-agents-and-memory",
-    "language": "TypeScript",
-    "provider": "Community",
-    "tags": [
-      "agents",
-      "orchestration",
-      "self-hosted",
-      "workflows"
-    ],
-    "official": false,
-    "repository": "https://github.com/jiangxingfan1-coder/Open-Agent-API",
-    "license": "Apache-2.0",
-    "transport": [
-      "stdio"
-    ]
-  },
-  {
     "name": "Wikipedia Search, ECB FX & Treasury Yields MCP",
     "url": "https://apify.com/publicrecords/wikipedia-search",
     "description": "Search Wikipedia for article extracts, or fetch official ECB euro foreign-exchange reference rates and U.S. Treasury par yields.",
@@ -23929,6 +23909,32 @@
       "command": "npx",
       "package": "meshmend-mcp"
     }
+  },
+  {
+    "name": "Stlify AI",
+    "url": "https://stlify.ai/3d-printing-mcp",
+    "description": "Remote MCP server that turns one photo or one sentence into a 3D model with STL, OBJ and GLB downloads, quoting the credit price before each model and searching a free STL library.",
+    "category": "utilities-and-examples",
+    "language": "Other",
+    "provider": "Stlify AI",
+    "tags": [
+      "3d-printing",
+      "image-to-3d",
+      "text-to-3d",
+      "stl",
+      "remote"
+    ],
+    "official": true,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://stlify.ai/api/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
   },
   {
     "name": "Agency Check",
