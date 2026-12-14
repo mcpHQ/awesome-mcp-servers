@@ -17032,6 +17032,33 @@
     "official": true
   },
   {
+    "name": "DepositRefundKit",
+    "url": "https://depositrefundkit.com/developers",
+    "description": "Free remote MCP and REST API for US security-deposit return rules, deadlines, tenant repair rights, and judgment-collection info across 50 states and DC.",
+    "category": "legal-and-court-data",
+    "language": "JavaScript",
+    "provider": "DepositRefundKit",
+    "tags": [
+      "security-deposit",
+      "tenant-rights",
+      "legal-data",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/dominiclifuchun-cell/security-deposit-rules",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://depositrefundkit.com/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "SocialTap",
     "url": "https://socialtap.dev/docs/mcp/?ref=oss-mcphq",
     "description": "Hosted MCP server for public social media data: profiles, posts, comments, video transcripts, search and ad libraries from TikTok, Instagram, YouTube, X, LinkedIn, Reddit and more.",
