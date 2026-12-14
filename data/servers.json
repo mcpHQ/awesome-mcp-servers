@@ -18949,6 +18949,54 @@
     "repository": "https://github.com/sunglasses-dev/sunglasses"
   },
   {
+    "name": "Tanqory Partners",
+    "url": "https://docs.tanqory.com/connectors/tools/",
+    "description": "List development stores, inspect theme versions and review validation results before submitting a theme to Tanqory.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "Tanqory",
+    "tags": [
+      "ecommerce",
+      "development-stores",
+      "themes"
+    ],
+    "official": true,
+    "repository": "https://github.com/tanqory/mcp-connectors",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.tanqory.com/partners"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
+    "name": "Tanqory Store",
+    "url": "https://docs.tanqory.com/connectors/",
+    "description": "Search products, check inventory and preview updates for one store selected by the merchant during OAuth.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "Tanqory",
+    "tags": [
+      "ecommerce",
+      "products",
+      "inventory"
+    ],
+    "official": true,
+    "repository": "https://github.com/tanqory/mcp-connectors",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.tanqory.com"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "ReMCP",
     "url": "https://github.com/getremcp/remcp",
     "description": "Securely access computers explicitly paired to your account through a hosted OAuth MCP connection, including state-changing file, terminal, browser, and desktop tools.",
