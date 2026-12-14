@@ -16886,6 +16886,36 @@
     "pricing": "paid"
   },
   {
+    "name": "mcp-code-mode",
+    "url": "https://github.com/sontoriyama/mcp-code-mode",
+    "description": "Zero-dependency MCP Code Mode bridge (stdio + Streamable HTTP/SSE, Node.js >=20 & Bun) that collapses upstream MCP servers into run_code + read_spill and batches MCP or CLI calls in one turn.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "JavaScript",
+    "provider": "sontoriyama",
+    "tags": [
+      "code-mode",
+      "aggregator",
+      "batching",
+      "sandbox",
+      "context-optimization"
+    ],
+    "official": false,
+    "repository": "https://github.com/sontoriyama/mcp-code-mode",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@sontoriyama/mcp-code-mode"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "IndieAPIs",
     "url": "https://indieapis.com/docs",
     "description": "Discover and call REST APIs from the IndieAPIs marketplace with one API key and hard spending caps.",
