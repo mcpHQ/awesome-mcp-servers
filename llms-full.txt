@@ -1229,6 +1229,7 @@ Hosted MCP server that checks npm/PyPI packages, known vulnerabilities, research
 - Official: yes
 - Tags: verification, citations, vulnerabilities, x402, remote
 - Category: Developer Tools and Code Intelligence
+- Repository: https://github.com/ghostreports/ghost-reports
 - Pricing: freemium
 - Transport: streamable-http
 - Auth: none
