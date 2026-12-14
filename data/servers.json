@@ -11844,6 +11844,31 @@
     ]
   },
   {
+    "name": "IndieCRM",
+    "url": "https://indiecrm.app/plugin",
+    "description": "Review CRM pipelines, find contacts and companies, update deals, and log activities via hosted OAuth (USD 9/month after trial), with MIT connector configuration available separately from the proprietary server.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "IndieCRM",
+    "tags": [
+      "crm",
+      "sales",
+      "pipeline"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://indiecrm.app/mcp"
+    }
+  },
+  {
     "name": "mem0 MCP Server",
     "url": "https://docs.mem0.ai/platform/mem0-mcp",
     "description": "Hosted persistent memory layer for personalized agent interactions.",
