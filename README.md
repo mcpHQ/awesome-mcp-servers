@@ -2595,6 +2595,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `iban` `banking` `remote`
 - **[Inbox eSIM](https://inboxesim.com/mcp-docs)** `Official` `TypeScript` — Find travel eSIM plans for about 200 places, compare brands' prices, check a phone for eSIM support and get a checkout link the traveller pays on.  
   `travel` `esim` `commerce` `remote`
+- **[IncoDesk](https://incodesk.com/)** `Official` `TypeScript` — Local-first trade compliance workstation and remote MCP server (`https://incodesk.com/api/mcp`) for WCO HS6 tariff lookup, 18-digit China USCC supplier entity verification, and DDP/CIF/FOB landed-cost modeling.
+  `supply-chain` `trade` `hs-code` `customs` `remote`
 - **[inReels](https://github.com/inreels-ai/inreels-mcp)** `Official` `JavaScript` — Generate video ads, UGC ads, static image ads, voiceover and faceless videos from an agent, with exact credit quotes before spending.  
   `video-generation` `ads` `ugc` `marketing` `remote`
 - **[InStockFetch](https://instockfetch.com/target-mcp-server)** `Official` `TypeScript` — Read-only Target US product search, store inventory by ZIP code, prices, reviews, and store lookup using an InStockFetch API key. ([source](https://github.com/ecom-crawl/instockfetch-mcp))  
