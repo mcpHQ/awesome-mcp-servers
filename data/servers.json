@@ -16886,6 +16886,34 @@
     "pricing": "paid"
   },
   {
+    "name": "QuorumProof",
+    "url": "https://quorumproof.com/docs/",
+    "description": "Free read-only Streamable HTTP MCP server with zero-LLM verification tools for live domain DNS/DMARC/SPF/CAA/DNSSEC audits, C# vs SQL Server rounding drift checks, and AWS RDS Extended Support calculators.",
+    "category": "security-and-identity",
+    "language": "Other",
+    "provider": "QuorumProof",
+    "tags": [
+      "security",
+      "dns",
+      "dmarc",
+      "verification",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/Quorum-Proof/quorumproof-verify",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://quorumproof.com/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "IndieAPIs",
     "url": "https://indieapis.com/docs",
     "description": "Discover and call REST APIs from the IndieAPIs marketplace with one API key and hard spending caps.",
