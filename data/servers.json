@@ -16842,6 +16842,31 @@
     "repository": "https://github.com/merajmehrabi/puppeteer-mcp-server"
   },
   {
+    "name": "Cazimi",
+    "url": "https://cazimi.live/methodology#api",
+    "description": "Remote read-only MCP server for planetary retrograde timing: station times for Mercury through Pluto to the minute (UTC), plus pre-shadow, post-shadow and cazimi dates, computed from NASA JPL's DE421 ephemeris.",
+    "category": "utilities-and-examples",
+    "language": "Other",
+    "provider": "Cazimi",
+    "tags": [
+      "astronomy",
+      "ephemeris",
+      "planets",
+      "remote"
+    ],
+    "official": true,
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://cazimi.live/api/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "TypeMatchup",
     "url": "https://www.typematchup.org/about",
     "description": "Looks up Pokémon and calculates attack multipliers and defensive profiles for single or dual types.",
