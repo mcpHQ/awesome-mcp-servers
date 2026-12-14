@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1488-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1489-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -52,7 +52,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Data, Analytics, and BI](#data-analytics-and-bi) (212)
 - [Legal and Court Data](#legal-and-court-data) (16)
 - [Security and Identity](#security-and-identity) (69)
-- [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (317)
+- [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (318)
 - [Utilities and Examples](#utilities-and-examples) (79)
 - [Logistics and Shipping](#logistics-and-shipping) (5)
 
@@ -2895,6 +2895,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `trading` `market-data` `x402` `finance`
 - **[TradingAIHub directory](https://tradingaihub.com/developers/)** `Official` `JavaScript` — Read-only, no-auth remote MCP server for searching TradingAIHub's directory of finance and trading MCP servers, agent skills and APIs. ([source](https://github.com/tradingaihub/tradingaihub))  
   `finance` `trading` `directory` `market-data`
+- **[TreatmentsWise MCP Server](https://treatmentswise.com/)** `Official` `TypeScript` — Read-only comparison of US telehealth providers (weight loss/GLP-1, ED, TRT/HRT, hair loss) from TreatmentsWise's independent reviews: prices, billing cycles, cancellation and refund terms, methodology. ([source](https://github.com/madrank8/treatmentswise-mcp))  
+  `telehealth` `comparison` `reviews` `remote`
 - **[Truo](https://truo.com.au/docs)** `Official` `TypeScript` — Remote MCP that lets Australian households ask Claude or ChatGPT about their own bank accounts under the Consumer Data Right, read-only at the bank.  
   `australia` `banking` `cdr` `remote` `oauth`
 - **[TubeText E-commerce Prices: Amazon, Taobao, AliExpress, Idealo](https://github.com/LMSlay/tubetext-mcp/tree/main/registry/ecommerce-prices)** `Official` `Other` — Products, prices and sellers from Amazon, Taobao/Tmall, AliExpress, TikTok Shop and Idealo (EU). Hosted on Apify (OAuth), pay per result. ([source](https://github.com/LMSlay/tubetext-mcp))  

@@ -17032,6 +17032,33 @@
     "official": true
   },
   {
+    "name": "TreatmentsWise MCP Server",
+    "url": "https://treatmentswise.com/",
+    "description": "Read-only comparison of US telehealth providers (weight loss/GLP-1, ED, TRT/HRT, hair loss) from TreatmentsWise's independent reviews: prices, billing cycles, cancellation and refund terms, methodology.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "TreatmentsWise",
+    "tags": [
+      "telehealth",
+      "comparison",
+      "reviews",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/madrank8/treatmentswise-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.treatmentswise.com/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "SocialTap",
     "url": "https://socialtap.dev/docs/mcp/?ref=oss-mcphq",
     "description": "Hosted MCP server for public social media data: profiles, posts, comments, video transcripts, search and ad libraries from TikTok, Instagram, YouTube, X, LinkedIn, Reddit and more.",

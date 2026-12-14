@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1488 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1489 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -19867,6 +19867,23 @@ Read-only, no-auth remote MCP server for searching TradingAIHub's directory of f
 - Auth: none
 - Verified: 2026-12-03
 - Streamable HTTP endpoint: https://tradingaihub.com/mcp
+
+### TreatmentsWise MCP Server
+
+Read-only comparison of US telehealth providers (weight loss/GLP-1, ED, TRT/HRT, hair loss) from TreatmentsWise's independent reviews: prices, billing cycles, cancellation and refund terms, methodology.
+
+- URL: https://treatmentswise.com/
+- Language: TypeScript
+- Provider: TreatmentsWise
+- Official: yes
+- Tags: telehealth, comparison, reviews, remote
+- Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/madrank8/treatmentswise-mcp
+- License: MIT
+- Pricing: free
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://mcp.treatmentswise.com/mcp
 
 ### Truo
 
