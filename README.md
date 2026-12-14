@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1488-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1489-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -44,7 +44,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Official and Reference Servers](#official-and-reference) (11)
 - [Databases and Storage](#databases-and-storage) (20)
 - [Developer Tools and Code Intelligence](#developer-tools-and-code-intelligence) (159)
-- [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (145)
+- [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (146)
 - [Filesystems and Documents](#filesystems-and-documents) (49)
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (52)
 - [Communication and Productivity](#communication-and-productivity) (209)
@@ -669,6 +669,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `video` `screen-recording` `html5-ads` `remote` `oauth`
 - **[Reddit Thread Evidence Review](https://apify.com/apifmcpfactory/reddit-thread-evidence-review)** `Other` — Find Reddit threads cited by Wikipedia or compare metrics in authorised dated datasets.  
   `reddit` `source-evidence` `remote`
+- **[RequestProduct](https://www.requestproduct.com/agents)** `Official` `TypeScript` — Find software that fits a need from a community directory of product requests, ranked by how many real requests each product solved, and browse what people are asking for. ([source](https://github.com/williamhsu/requestproduct-mcp))  
+  `software` `product-discovery` `saas` `recommendations` `remote`
 - **[Rolês em SP](https://rolesemsp.com.br/connect.md)** `Official` `JavaScript` — Curated São Paulo cultural outing discovery through a hosted MCP endpoint requiring OAuth.  
   `travel` `events` `sao-paulo` `remote` `streamable-http`
 - **[Ruin Everything](https://github.com/yuki4266/ruin-everything)** `Python` — Inspects application verification prompts in local Chrome and retrieves saved Ashby submission receipts by job URL.  

@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1488 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1489 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -317,6 +317,7 @@ Links under each category point at the upstream project, docs, or registry page.
 - [rea-captcha](https://github.com/masakaai/rea-captcha): MCP server that completes authorized test or owned verification flows in an agent's existing Playwright or CDP session, then resumes after fresh server validation. (TypeScript, official)
 - [RecordHTML](https://recordhtml.com/mcp): Record public web pages or HTML5 creatives (banners, ads, animations) to MP4, WebM or GIF in a real browser and get a signed video link; remote Streamable HTTP with OAuth 2.1 or an API key. (TypeScript, official)
 - [Reddit Thread Evidence Review](https://apify.com/apifmcpfactory/reddit-thread-evidence-review): Find Reddit threads cited by Wikipedia or compare metrics in authorised dated datasets. (Other)
+- [RequestProduct](https://www.requestproduct.com/agents): Find software that fits a need from a community directory of product requests, ranked by how many real requests each product solved, and browse what people are asking for. (TypeScript, official)
 - [Rolês em SP](https://rolesemsp.com.br/connect.md): Curated São Paulo cultural outing discovery through a hosted MCP endpoint requiring OAuth. (JavaScript, official)
 - [Ruin Everything](https://github.com/yuki4266/ruin-everything): Inspects application verification prompts in local Chrome and retrieves saved Ashby submission receipts by job URL. (Python)
 - [Scrape.ly](https://scrape.ly/docs/mcp): Search 500+ ready-made web scrapers, run them in the cloud and read their structured results, logs and datasets. (Python, official)
