@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1488-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1489-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -53,7 +53,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Legal and Court Data](#legal-and-court-data) (16)
 - [Security and Identity](#security-and-identity) (69)
 - [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (317)
-- [Utilities and Examples](#utilities-and-examples) (79)
+- [Utilities and Examples](#utilities-and-examples) (80)
 - [Logistics and Shipping](#logistics-and-shipping) (5)
 
 <a id="official-and-reference"></a>
@@ -3002,6 +3002,8 @@ Helpful utilities, templates, and starter servers for learning MCP.
   `floor-plans` `architecture` `cad` `remote` `oauth`
 - **[fotosize](https://fotosize.com/docs/mcp)** `Official` `TypeScript` — Read-only lookup of passport, visa and ID photo specs (photo size, head height, background color) checked against official sources.  
   `photo-specs` `passport` `visa` `remote`
+- **[Gaja Map](https://gajamap.com/developers/)** `Official` `Other` — Korea place search, geocoding, and transit, walking, and driving directions in Korean and English, from open data licensed for AI use. ([source](https://github.com/silver-flight-group/gajamap-mcp))  
+  `maps` `korea` `transit` `geocoding`
 - **[genealogy-mcp](https://github.com/igormel81/genealogy-mcp)** `Python` — Family history research with 79 archives and databases, name variants, historical calendars, evidence checks, GEDCOM audit, and archive-request drafts. Runs locally without API keys or network requests.  
   `genealogy` `family-history` `archives` `gedcom` `evidence`
 - **[GenesisCore Astrology](https://github.com/AETHER-CORE1219/genesis-astro-mcp)** `Other` — Remote MCP server for Western (tropical) and Vedic (sidereal, Lahiri) astrology calculations: signs, nakshatra, ascendant, retrogrades and ingresses.  

@@ -4088,6 +4088,33 @@
     "repository": "https://github.com/modelcontextprotocol/servers-archived"
   },
   {
+    "name": "Gaja Map",
+    "url": "https://gajamap.com/developers/",
+    "description": "Korea place search, geocoding, and transit, walking, and driving directions in Korean and English, from open data licensed for AI use.",
+    "category": "utilities-and-examples",
+    "language": "Other",
+    "provider": "Silver Flight Group",
+    "tags": [
+      "maps",
+      "korea",
+      "transit",
+      "geocoding"
+    ],
+    "official": true,
+    "repository": "https://github.com/silver-flight-group/gajamap-mcp",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.gajamap.com/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ]
+  },
+  {
     "name": "Grafana MCP Server",
     "url": "https://github.com/grafana/mcp-grafana",
     "description": "Explore Grafana dashboards, alerts, and observability data.",
