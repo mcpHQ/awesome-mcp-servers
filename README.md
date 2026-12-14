@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1488-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1489-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -51,7 +51,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [AI, Agents, and Memory](#ai-agents-and-memory) (145)
 - [Data, Analytics, and BI](#data-analytics-and-bi) (212)
 - [Legal and Court Data](#legal-and-court-data) (16)
-- [Security and Identity](#security-and-identity) (69)
+- [Security and Identity](#security-and-identity) (70)
 - [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (317)
 - [Utilities and Examples](#utilities-and-examples) (79)
 - [Logistics and Shipping](#logistics-and-shipping) (5)
@@ -2258,6 +2258,8 @@ Secrets, vulnerability scanning, authentication, and security operations.
   `penetration-testing` `security-headers` `security-audit` `remote`
 - **[PentestCompare MCP](https://pentestcompare.com/developers/)** `Official` `JavaScript` — Search and read PentestCompare, filter penetration testing providers, and read provider profiles. ([source](https://github.com/Excession-Labs/mcp-servers))  
   `penetration-testing` `security-providers` `directory` `remote`
+- **[PQBlocks MCP](https://github.com/PQBlocks/pqblocks-mcp)** `Python` — Read-only MCP server that recommends a PQBlocks post-quantum cryptography package for a task and returns its install line and quickstart.  
+  `post-quantum` `cryptography` `pqc`
 - **[priorart](https://github.com/KhomDev/priorart)** `Rust` — Local stdio MCP and CLI that searches audit reports and public write-ups for prior art and duplicate findings. Search and the MCP server read saved files only; priorart fetch is the one command that uses the network.  
   `security` `audit` `smart-contracts` `stdio`
 - **[qURL](https://github.com/layervai/qurl-mcp)** `Official` `TypeScript` — Mint, resolve, audit, and rotate scope-limited expiring access links (qURLs) for AI agents.  

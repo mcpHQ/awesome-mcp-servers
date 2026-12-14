@@ -17032,6 +17032,29 @@
     "official": true
   },
   {
+    "name": "PQBlocks MCP",
+    "url": "https://github.com/PQBlocks/pqblocks-mcp",
+    "description": "Read-only MCP server that recommends a PQBlocks post-quantum cryptography package for a task and returns its install line and quickstart.",
+    "category": "security-and-identity",
+    "language": "Python",
+    "provider": "PQBlocks",
+    "tags": [
+      "post-quantum",
+      "cryptography",
+      "pqc"
+    ],
+    "official": false,
+    "repository": "https://github.com/PQBlocks/pqblocks-mcp",
+    "license": "Apache-2.0",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "SocialTap",
     "url": "https://socialtap.dev/docs/mcp/?ref=oss-mcphq",
     "description": "Hosted MCP server for public social media data: profiles, posts, comments, video transcripts, search and ad libraries from TikTok, Instagram, YouTube, X, LinkedIn, Reddit and more.",
