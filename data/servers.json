@@ -14431,6 +14431,37 @@
     ]
   },
   {
+    "name": "Kugu",
+    "url": "https://kugu.ai/developers/mcp/",
+    "description": "Generate coordinated 1320x2868 iPhone App Store screenshots from an App Store URL or three captures.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "JavaScript",
+    "provider": "Kugu",
+    "tags": [
+      "app-store",
+      "screenshots",
+      "ios",
+      "design",
+      "images"
+    ],
+    "official": true,
+    "repository": "https://github.com/kugu-ai/kugu-cli",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@kuguai/cli"
+    },
+    "auth": [
+      "oauth2",
+      "api-key"
+    ]
+  },
+  {
     "name": "Genviral",
     "url": "https://www.genviral.io/mcp",
     "repository": "https://github.com/Genviral/genviral-mcp",
