@@ -18074,6 +18074,30 @@
     ]
   },
   {
+    "name": "next-vibe MCP Server",
+    "url": "https://github.com/techfreaque/next-vibe",
+    "description": "Exposes next-vibe TypeScript framework endpoints as MCP tools over STDIO with role-based permissions, Zod validation, and self-hostable multi-model AI agent workflows.",
+    "category": "ai-agents-and-memory",
+    "language": "TypeScript",
+    "provider": "techfreaque",
+    "tags": [
+      "mcp",
+      "ai-agents",
+      "typescript",
+      "framework",
+      "self-hosted"
+    ],
+    "official": false,
+    "repository": "https://github.com/techfreaque/next-vibe",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Klar",
     "url": "https://klar.run/mcp",
     "description": "Search a catalogue of 125 React charts drawn in plain SVG and 12 example dashboards, return a chart's props and usage, and copy its source into the local project.",
