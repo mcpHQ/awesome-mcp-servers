@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1488 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1489 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -13807,6 +13807,24 @@ Hosted OAuth MCP server from Sociality.io for social media analytics, post insig
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://api.sociality.io/mcp
+
+### Soho Houses Map
+
+Remote and local server over open data on every Soho House worldwide, open and announced: coordinates, nearest Houses to a point, where to stay nearby, 2027 city plans and multi-House trips. Read-only, no key.
+
+- URL: https://sohomap.cc/open-data
+- Language: JavaScript
+- Provider: Soho Houses Map
+- Official: yes
+- Tags: travel, maps, geojson, open-data, remote
+- Category: Data, Analytics, and BI
+- Repository: https://github.com/founden-bot/soho-houses-locations
+- License: MIT
+- Pricing: free
+- Transport: streamable-http, stdio
+- Auth: none
+- Install: npx soho-houses
+- Streamable HTTP endpoint: https://sohomap.cc/api/mcp
 
 ### Sourcey
 
