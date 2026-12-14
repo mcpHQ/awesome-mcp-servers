@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1556-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1557-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -52,7 +52,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Data, Analytics, and BI](#data-analytics-and-bi) (215)
 - [Legal and Court Data](#legal-and-court-data) (16)
 - [Security and Identity](#security-and-identity) (73)
-- [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (332)
+- [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (333)
 - [Utilities and Examples](#utilities-and-examples) (83)
 - [Logistics and Shipping](#logistics-and-shipping) (6)
 
@@ -2515,6 +2515,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `shopping` `preferences` `remote` `oauth`
 - **[BuyWhere MCP](https://github.com/BuyWhere/buywhere-mcp)** `Official` `TypeScript` — Hosted product-search MCP server for multi-merchant price comparison across Singapore, SEA, and US catalogs.  
   `ecommerce` `shopping` `search` `remote`
+- **[CalculatorLib](https://calculatorlib.com/mcp/docs)** `Official` `Java` — Hosted MCP server to search and run 8,000+ calculators (finance, tax, payroll, health, math), 67 unit-conversion categories and a step-by-step math solver; results include the formula and inputs used.  
+  `calculators` `math` `finance` `unit-conversion` `remote`
 - **[canli-validation-mcp](https://github.com/arhancanli/canli-validation-mcp)** `Official` `JavaScript` — Checks whether a backtest result is real or just the luckiest of the variants tried: deflated Sharpe ratio, CSCV overfitting probability, data-snooping tests, lookahead checks and pipeline placebos.  
   `finance` `backtesting` `statistics` `quant` `remote`
 - **[Car Listing Check](https://aicarvideo.com/mcp/)** `Official` `TypeScript` — Checks a vehicle listing you supply and returns a 0-100 completeness score, missing fields and prioritised fixes, plus listing checklists for Germany, the US, the UK or a generic market. ([source](https://github.com/TRW123123/car-listing-check-mcp))  

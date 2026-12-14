@@ -14457,6 +14457,34 @@
     }
   },
   {
+    "name": "CalculatorLib",
+    "url": "https://calculatorlib.com/mcp/docs",
+    "description": "Hosted MCP server to search and run 8,000+ calculators (finance, tax, payroll, health, math), 67 unit-conversion categories and a step-by-step math solver; results include the formula and inputs used.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Java",
+    "provider": "CalculatorLib",
+    "tags": [
+      "calculators",
+      "math",
+      "finance",
+      "unit-conversion",
+      "remote"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://calculatorlib.com/mcp"
+    },
+    "auth": [
+      "none",
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "Nitrosend",
     "url": "https://docs.nitrosend.com/mcp",
     "description": "Manage email campaigns, flows, contacts, audiences, and transactional email or SMS in Nitrosend through its hosted MCP server.",
