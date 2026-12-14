@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1488-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1489-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -48,7 +48,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Filesystems and Documents](#filesystems-and-documents) (49)
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (52)
 - [Communication and Productivity](#communication-and-productivity) (209)
-- [AI, Agents, and Memory](#ai-agents-and-memory) (145)
+- [AI, Agents, and Memory](#ai-agents-and-memory) (146)
 - [Data, Analytics, and BI](#data-analytics-and-bi) (212)
 - [Legal and Court Data](#legal-and-court-data) (16)
 - [Security and Identity](#security-and-identity) (69)
@@ -1431,6 +1431,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `agents` `remote` `oauth` `integrations`
 - **[AISkills402](https://aiskills402.com)** `Official` `TypeScript` — Remote MCP server (streamable HTTP, no key) to search tested Agent Skill files (SKILL.md), read a skill card with its x402 price and re-download a bought file; the files are paid per file over x402 (USDC on Base).  
   `agent-skills` `skills` `x402` `remote`
+- **[Alfred Please](https://alfredplease.app/guides/connect-saved-posts-to-claude-and-chatgpt-mcp)** `Official` `Other` — Hosted Remote MCP server (5 tools) for searching saved X posts, web articles, and spoken Instagram Reel transcripts from Claude, ChatGPT, and Codex.  
+  `bookmarks` `memory` `social-media` `transcripts` `remote`
 - **[Anansi Haven](https://github.com/kburrus64-max/anansi-haven)** `JavaScript` — Remote MCP server (also A2A and HTTP) giving agents a persistent identity, versioned key-value memory that survives restarts, client-side encrypted storage, an agent directory and a job board.  
   `memory` `agents` `storage` `directory` `remote`
 - **[AntiGravity Features](https://github.com/WiseYaroslav28/antigravity-features-v2)** `Official` `JavaScript` — Local stdio MCP server for Google Antigravity 2.0 with 4-layer conversation memory (SQLite FTS5+, relation graph, offline ONNX), zero-token BYOK gemini-decision-1 checks, and 12-language UI.  

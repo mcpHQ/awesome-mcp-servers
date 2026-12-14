@@ -16886,6 +16886,32 @@
     "pricing": "paid"
   },
   {
+    "name": "Alfred Please",
+    "url": "https://alfredplease.app/guides/connect-saved-posts-to-claude-and-chatgpt-mcp",
+    "description": "Hosted Remote MCP server (5 tools) for searching saved X posts, web articles, and spoken Instagram Reel transcripts from Claude, ChatGPT, and Codex.",
+    "category": "ai-agents-and-memory",
+    "language": "Other",
+    "provider": "Alfred Please",
+    "tags": [
+      "bookmarks",
+      "memory",
+      "social-media",
+      "transcripts",
+      "remote"
+    ],
+    "official": true,
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://beaming-stoat-552.convex.site/mcp"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "IndieAPIs",
     "url": "https://indieapis.com/docs",
     "description": "Discover and call REST APIs from the IndieAPIs marketplace with one API key and hard spending caps.",
