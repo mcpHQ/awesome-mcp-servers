@@ -16886,6 +16886,38 @@
     "pricing": "paid"
   },
   {
+    "name": "Fulcra Context",
+    "url": "https://github.com/fulcradynamics/fulcra-context-mcp",
+    "description": "Query your personal health, sleep, workout, location, calendar and annotation data stored in Fulcra, with OAuth-scoped access.",
+    "category": "ai-agents-and-memory",
+    "language": "Python",
+    "provider": "Fulcra Dynamics",
+    "tags": [
+      "health",
+      "personal-data",
+      "wearables",
+      "calendar",
+      "location"
+    ],
+    "official": true,
+    "repository": "https://github.com/fulcradynamics/fulcra-context-mcp",
+    "license": "Apache-2.0",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.fulcradynamics.com/mcp"
+    },
+    "install": {
+      "command": "uvx",
+      "package": "fulcra-context-mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "IndieAPIs",
     "url": "https://indieapis.com/docs",
     "description": "Discover and call REST APIs from the IndieAPIs marketplace with one API key and hard spending caps.",
