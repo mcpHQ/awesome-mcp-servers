@@ -14972,6 +14972,34 @@
     ]
   },
   {
+    "name": "Drug Patent Cliffs by Ghost Reports",
+    "url": "https://github.com/ghostreports/drug-patent-cliffs",
+    "description": "Hosted MCP server and JSON API for US drug and biologic patent and exclusivity expiry dates, Paragraph IV certifications and a computed cliff date per FDA application, with source file dates and hashes.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "Ghost Reports",
+    "tags": [
+      "drug-patents",
+      "fda",
+      "patent-data",
+      "healthcare",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/ghostreports/drug-patent-cliffs",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://cliffs.ghostreports.com/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ]
+  },
+  {
     "name": "Browz",
     "url": "https://gobrowz.com/docs/ai-agents?ref=gh-mcphq-awesome-mcp-servers",
     "description": "Gives each agent a separate, persistent browser profile in the Browz desktop app, with its own proxy, cookies and logins; open, navigate, snapshot, click and type, then close or keep the profile.",
