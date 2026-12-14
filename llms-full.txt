@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1488 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1489 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -2863,6 +2863,21 @@ Run Apify Actors and extract web datasets at scale.
 - Official: yes
 - Tags: scraping, actors, data
 - Category: Browsers, Search, and Web Automation
+
+### Apify MCP Servers (19 Data & Intelligence Actors)
+
+19 hosted Streamable HTTP MCP servers and n8n workflows on Apify Store for Travel, Real Estate, ATS Jobs, SEO, Events, CVE Audit, Biopharma, KYB, Wellfound, Substack, Craigslist, and Google News.
+
+- URL: https://github.com/bigidulka/apify-mcp-servers
+- Language: Python
+- Provider: Community
+- Official: no
+- Tags: apify, web-data, streamable-http, jobs, travel
+- Category: Browsers, Search, and Web Automation
+- Pricing: paid
+- Transport: streamable-http
+- Auth: api-key
+- Streamable HTTP endpoint: https://mcp.apify.com/?actors=bigidulka/cyber-cve-package-audit-mcp
 
 ### AppTierList
 
