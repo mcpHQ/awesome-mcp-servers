@@ -19861,6 +19861,34 @@
     ]
   },
   {
+    "name": "TherapyMatched",
+    "url": "https://therapymatched.com/ai",
+    "description": "Free, read-only search of about 193,000 US therapists and counselling practices by location, what the person wants help with, insurance or sliding-scale fees, with full profiles covering methods, telehealth states and licence.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "TherapyMatched",
+    "tags": [
+      "health",
+      "mental-health",
+      "therapy",
+      "directory",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/williamhsu/therapymatched-mcp",
+    "license": "proprietary",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://therapymatched.com/mcp"
+    }
+  },
+  {
     "name": "UI Verify MCP Server",
     "url": "https://uiverify.ai/docs/triage-with-your-agent",
     "description": "Review a pull request's visual diffs, read the AI judge's verdict on each change, and accept new baselines in UI Verify from a coding agent.",
