@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1488 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1489 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -7262,6 +7262,23 @@ Hosted MCP server for a LinkedIn, X, Instagram, WhatsApp and Telegram inbox: rea
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://juncts.com/api/connectors/mcp
+
+### JustBacked
+
+Search and track open roles at venture-backed startups that raised in the last six months, with the round, investors, pay, application questions and a job tracker.
+
+- URL: https://justbacked.com/developers
+- Language: TypeScript
+- Provider: JustBacked
+- Official: yes
+- Tags: jobs, startups, venture-capital, job-search, remote
+- Category: Communication and Productivity
+- Repository: https://github.com/williamhsu/justbacked-mcp
+- License: proprietary
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://justbacked.com/api/mcp
 
 ### KanbanMCP
 

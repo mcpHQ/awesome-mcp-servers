@@ -16620,6 +16620,35 @@
     "repository": "https://github.com/faahim/postbag"
   },
   {
+    "name": "JustBacked",
+    "url": "https://justbacked.com/developers",
+    "description": "Search and track open roles at venture-backed startups that raised in the last six months, with the round, investors, pay, application questions and a job tracker.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "JustBacked",
+    "tags": [
+      "jobs",
+      "startups",
+      "venture-capital",
+      "job-search",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/williamhsu/justbacked-mcp",
+    "license": "proprietary",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth",
+      "api-key"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://justbacked.com/api/mcp"
+    }
+  },
+  {
     "name": "Zambo",
     "url": "https://zambo.dev",
     "description": "The verifiable work layer for AI: 153 tools behind one remote MCP endpoint, continuity across AIs, and a verifiable AER-1 receipt for every job.",
