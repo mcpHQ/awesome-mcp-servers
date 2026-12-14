@@ -8397,6 +8397,21 @@
     ]
   },
   {
+    "name": "ContextNest MCP Server",
+    "url": "https://contextnest.ai",
+    "description": "Reads versioned, approved Markdown knowledge from a ContextNest nest, with approvals on changes.",
+    "category": "ai-agents-and-memory",
+    "language": "TypeScript",
+    "provider": "PromptOwl",
+    "tags": ["context", "memory", "knowledge-base", "governance"],
+    "official": true,
+    "repository": "https://github.com/PromptOwl/ContextNest",
+    "license": "AGPL-3.0",
+    "pricing": "freemium",
+    "transport": ["stdio", "streamable-http"],
+    "auth": ["none", "oauth"]
+  },
+  {
     "name": "W System EU Business Data",
     "url": "https://wsystem.dev/eu-business-data-mcp-server",
     "description": "Remote MCP server for EU business checks: VAT validation via VIES (national fallback when VIES is down), EORI, company registries, EU/UN/OFAC/UK sanctions, KYB and EN 16931 e-invoices.",
@@ -35748,3 +35763,4 @@
     }
   }
 ]
+17000
