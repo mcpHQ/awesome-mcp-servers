@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1488-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1489-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -52,7 +52,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Data, Analytics, and BI](#data-analytics-and-bi) (212)
 - [Legal and Court Data](#legal-and-court-data) (16)
 - [Security and Identity](#security-and-identity) (69)
-- [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (317)
+- [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (318)
 - [Utilities and Examples](#utilities-and-examples) (79)
 - [Logistics and Shipping](#logistics-and-shipping) (5)
 
@@ -2589,6 +2589,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `real-estate` `housing` `apartments` `remote` `oauth`
 - **[Hostemi: AI Short-Term Rental Manager](https://hostemi.com/docs/mcp)** `Official` `TypeScript` — Hosted MCP server for vacation rentals: one calendar, prices and minimum stays across Airbnb, Booking.com, Vrbo and more, plus bookings, guest messages, reviews and reports, with every change previewed for the host first. ([source](https://github.com/norbertlevente/hostemi-agent))  
   `vacation-rental` `property-management` `airbnb` `booking` `remote`
+- **[Hotels and Pets](https://www.hotelsandpets.com/mcp/)** `Official` `JavaScript` — Free, read-only search of pet friendly US hotels by pet fee, weight limit, pets per room and cat rule, with town summaries, side-by-side comparisons and how each hotel chain treats pets. ([source](https://github.com/williamhsu/hotelsandpets-mcp))  
+  `travel` `hotels` `pets` `dogs` `remote`
 - **[HubSpot MCP Server](https://developers.hubspot.com/docs/apps/developer-platform/build-apps/integrate-with-the-remote-hubspot-mcp-server)** `Official` `TypeScript` — Access HubSpot contacts, deals, and marketing automation data.  
   `crm` `marketing` `sales`
 - **[IBAN Validator](https://apify.com/apifmcpfactory/iban-validator)** `Other` — Bulk-check IBAN checksums and country structures for customer or supplier payment review.  

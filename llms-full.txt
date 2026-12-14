@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1488 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1489 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -17643,6 +17643,23 @@ Hosted MCP server for vacation rentals: one calendar, prices and minimum stays a
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://mcp.hostemi.com/mcp
+
+### Hotels and Pets
+
+Free, read-only search of pet friendly US hotels by pet fee, weight limit, pets per room and cat rule, with town summaries, side-by-side comparisons and how each hotel chain treats pets.
+
+- URL: https://www.hotelsandpets.com/mcp/
+- Language: JavaScript
+- Provider: Hotels and Pets
+- Official: yes
+- Tags: travel, hotels, pets, dogs, remote
+- Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/williamhsu/hotelsandpets-mcp
+- License: proprietary
+- Pricing: free
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://www.hotelsandpets.com/mcp
 
 ### HubSpot MCP Server
 
