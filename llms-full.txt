@@ -11944,7 +11944,7 @@ Collect Dropbox job listings as JSON or CSV, with change detection and hiring re
 - Auth: oauth, api-key
 - Streamable HTTP endpoint: https://mcp.apify.com?tools=apifmcpfactory/dropbox-jobs-api
 
-### Drug Patent Cliffs by Ghost Reports
+### Drug Patent Expiration Tracker by Ghost Reports
 
 Hosted MCP server and JSON API for US drug and biologic patent and exclusivity expiry dates, Paragraph IV certifications and a computed cliff date per FDA application, with source file dates and hashes.
 
