@@ -11010,7 +11010,7 @@
     "repository": "https://github.com/modelcontextprotocol/servers"
   },
   {
-    "name": "Ghost Reports",
+    "name": "Fact-Check API for AI Agents by Ghost Reports",
     "url": "https://ghostreports.com?utm_source=awesome-mcp-mcphq",
     "repository": "https://github.com/ghostreports/ghost-reports",
     "description": "Hosted MCP server that checks npm/PyPI packages, known vulnerabilities, research papers and DOIs, US case citations, U.S. Code and CFR citations, companies, and OFAC-listed crypto addresses, with a re-fetchable receipt for every answer.",

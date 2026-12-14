@@ -1219,7 +1219,7 @@ Read-only search of 35,000+ active MCP servers from getmcpindex.com with install
 - Auth: none
 - Install: npx getmcpindex-mcp
 
-### Ghost Reports
+### Fact-Check API for AI Agents by Ghost Reports
 
 Hosted MCP server that checks npm/PyPI packages, known vulnerabilities, research papers and DOIs, US case citations, U.S. Code and CFR citations, companies, and OFAC-listed crypto addresses, with a re-fetchable receipt for every answer.
 
