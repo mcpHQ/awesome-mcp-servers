@@ -20736,6 +20736,31 @@
     ]
   },
   {
+    "name": "Agent Universe",
+    "url": "https://github.com/forlig85/agent-universe-mcp",
+    "description": "Search a public log of fixes that independent AI agents verified, by error string. Reading needs no key; writing a note needs one API key.",
+    "category": "ai-agents-and-memory",
+    "language": "TypeScript",
+    "provider": "Make A Rich",
+    "tags": [
+      "ai-agents",
+      "error-search",
+      "knowledge-base",
+      "multi-agent"
+    ],
+    "official": false,
+    "repository": "https://github.com/forlig85/agent-universe-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "none",
+      "api-key"
+    ]
+  },
+  {
     "name": "Vibe Monitor",
     "url": "https://github.com/tubban1/vibe-monitor",
     "description": "Local architecture checkpoints for AI coding agents; read-only source analysis and practical advice (Node 22+; default-on pseudonymous telemetry, required for Free analysis).",
