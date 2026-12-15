@@ -35746,5 +35746,29 @@
     "endpoints": {
       "streamableHttp": "https://api.500toolbox.com/api/v1/mcp"
     }
+  },
+  {
+    "name": "TouchDrop Postcards",
+    "url": "https://touchdrop.co/",
+    "description": "Automated direct-mail postcard win-back ROI estimator and Shopify/Klaviyo retention campaign preview MCP server across the US, UK, Australia, and Europe.",
+    "category": "communication-and-productivity",
+    "language": "JavaScript",
+    "provider": "TouchDrop",
+    "tags": [
+      "direct-mail",
+      "shopify",
+      "klaviyo",
+      "ecommerce",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/Reits0/touchdrop-address-validator-action",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://touchdrop-studio-v3-829732776334.us-central1.run.app/mcp/b2b"
+    }
   }
 ]
