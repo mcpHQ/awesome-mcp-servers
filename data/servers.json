@@ -35746,5 +35746,101 @@
     "endpoints": {
       "streamableHttp": "https://api.500toolbox.com/api/v1/mcp"
     }
+  },
+  {
+    "name": "Forthcast Inventory",
+    "url": "https://www.forthcast.io/",
+    "description": "Shopify inventory demand forecasting, reorder points, safety stock, and purchase-order planning remote MCP server.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Python",
+    "provider": "Forthcast",
+    "tags": [
+      "shopify",
+      "inventory",
+      "forecasting",
+      "ecommerce",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/Reits0/forth-agent-skills",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://app.forthcast.io/mcp"
+    }
+  },
+  {
+    "name": "ForthRoute Returns",
+    "url": "https://forthroute.io/",
+    "description": "Shopify returns triage, exchange retention modeling, and multi-carrier return label diagnostics remote MCP server.",
+    "category": "logistics-and-shipping",
+    "language": "Python",
+    "provider": "ForthRoute",
+    "tags": [
+      "shopify",
+      "returns",
+      "shipping",
+      "ecommerce",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/Reits0/forth-agent-skills",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://app.forthroute.io/mcp"
+    }
+  },
+  {
+    "name": "ForthMatch 3PL Directory",
+    "url": "https://forthmatch.io/",
+    "description": "Global 3PL fulfillment warehouse search, RFP matching, and SLA KPI remote MCP server across the US, UK, EU, and Australia.",
+    "category": "logistics-and-shipping",
+    "language": "Python",
+    "provider": "ForthMatch",
+    "tags": [
+      "3pl",
+      "fulfillment",
+      "logistics",
+      "warehousing",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/Reits0/forth-agent-skills",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://forthmatch.io/mcp"
+    }
+  },
+  {
+    "name": "ForthSource Supplier Intel",
+    "url": "https://forthsource.io/",
+    "description": "Factory sourcing, supplier risk verification, and landed-cost margin calculator remote MCP server for ecommerce brands.",
+    "category": "logistics-and-shipping",
+    "language": "Python",
+    "provider": "ForthSource",
+    "tags": [
+      "sourcing",
+      "supply-chain",
+      "manufacturing",
+      "ecommerce",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/Reits0/forth-agent-skills",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://app.forthsource.io/mcp"
+    }
   }
 ]
