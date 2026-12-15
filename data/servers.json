@@ -15944,6 +15944,34 @@
     ]
   },
   {
+    "name": "Automata",
+    "url": "https://github.com/ju-li/automata-mcp",
+    "description": "Scoped, revocable access to WhatsApp, Telegram, PostgreSQL and email (IMAP) for AI clients, limited per chat, table, folder and tool. Hosted or self-hosted.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "Automata",
+    "tags": [
+      "whatsapp",
+      "telegram",
+      "postgresql",
+      "email",
+      "access-control"
+    ],
+    "official": true,
+    "repository": "https://github.com/ju-li/automata-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.getautomata.app/mcp"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
     "name": "Kite",
     "url": "https://kite.new/docs",
     "description": "Hosted MCP server for Kite, a collaborative design tool: agents draw editable frames, text, components and auto layout into the same file a team edits live.",
