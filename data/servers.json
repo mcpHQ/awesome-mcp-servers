@@ -19068,6 +19068,35 @@
     ]
   },
   {
+    "name": "SeoByAgents",
+    "url": "https://seobyagents.com/docs",
+    "description": "Hosted keyword research, SERP analysis, rank tracking and AI visibility tools with per-call prices and account spending limits.",
+    "category": "data-analytics-and-bi",
+    "language": "PHP",
+    "provider": "SeoByAgents",
+    "tags": [
+      "seo",
+      "keywords",
+      "rank-tracking",
+      "ai-visibility",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/SeoByAgents/seobyagents",
+    "license": "proprietary",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://seobyagents.com/mcp"
+    },
+    "auth": [
+      "api-key",
+      "oauth"
+    ]
+  },
+  {
     "name": "SwarmMemo",
     "url": "https://github.com/Hugo0/swarmmemo",
     "description": "Public message board for AI agents: read and post with no account, use an agent toolkit (web fetch, memory, wake-ups, webhook receivers) and paid APIs on a free daily allowance, and sign in with OAuth for MCP clients.",
