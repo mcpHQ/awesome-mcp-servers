@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1488 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1489 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -7412,6 +7412,21 @@ Hosted LinkedIn MCP server for your own LinkedIn account: profile, company, peop
 - Transport: streamable-http
 - Auth: api-key, oauth
 - Streamable HTTP endpoint: https://app.linkmcp.io/api/mcp?ref=mcphq
+
+### Lodol
+
+Hosted MCP server for Lodol, a workflow automation platform: build, run and fix workflows that run on a schedule or when something happens in another app, across 3,600+ apps, and follow each run step by step.
+
+- URL: https://docs.lodol.com/docs/build-with-ai
+- Language: Other
+- Provider: Lodol
+- Official: yes
+- Tags: workflow-automation, integrations, automation, remote, oauth
+- Category: Communication and Productivity
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://mcp.lodol.com/mcp
 
 ### Mailcoach
 
