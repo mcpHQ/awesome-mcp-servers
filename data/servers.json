@@ -35746,5 +35746,33 @@
     "endpoints": {
       "streamableHttp": "https://api.500toolbox.com/api/v1/mcp"
     }
+  },
+  {
+    "name": "Velopact MCP",
+    "url": "https://velopact.com/code-mode",
+    "description": "Zero-knowledge AES-256-GCM e-signatures, offline Ed25519 seals, 86 live MCP tools compressed into 916 tokens via 3-tool Verifiable Code Mode (97.2% context reduction), and 30 Ed25519 compliance and security packs.",
+    "category": "security-and-identity",
+    "language": "TypeScript",
+    "provider": "Velopact",
+    "tags": [
+      "e-signature",
+      "security",
+      "compliance",
+      "ed25519",
+      "code-mode",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/AliAdil55/velopact-mcp",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://velopact.com/mcp/code"
+    },
+    "auth": [
+      "none"
+    ]
   }
 ]
