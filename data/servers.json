@@ -16886,6 +16886,34 @@
     "pricing": "paid"
   },
   {
+    "name": "KiteTasks",
+    "url": "https://kitetasks.com/mcp",
+    "repository": "https://github.com/Kitetasks/kitetasks-mcp",
+    "description": "Hosted server for Google Tasks and read-only Google Calendar: plan a day around your events, and list, search, create, update, complete, move and delete tasks; Google OAuth sign-in, free.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "KiteTasks",
+    "tags": [
+      "google-tasks",
+      "google-calendar",
+      "tasks",
+      "remote",
+      "oauth"
+    ],
+    "official": true,
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.kitetasks.com/mcp"
+    }
+  },
+  {
     "name": "IndieAPIs",
     "url": "https://indieapis.com/docs",
     "description": "Discover and call REST APIs from the IndieAPIs marketplace with one API key and hard spending caps.",
