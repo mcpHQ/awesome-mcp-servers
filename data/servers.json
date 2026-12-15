@@ -16912,8 +16912,8 @@
       "streamableHttp": "https://searswilliam.com/mcp"
     },
     "auth": [
-      "none"
-    ]
+  {
+    "name": "IndieAPIs",
   },
 "name": "IndieAPIs",
     "url": "https://indieapis.com/docs",
