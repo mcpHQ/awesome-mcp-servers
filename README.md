@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1488-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1489-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -47,7 +47,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (145)
 - [Filesystems and Documents](#filesystems-and-documents) (49)
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (52)
-- [Communication and Productivity](#communication-and-productivity) (209)
+- [Communication and Productivity](#communication-and-productivity) (210)
 - [AI, Agents, and Memory](#ai-agents-and-memory) (145)
 - [Data, Analytics, and BI](#data-analytics-and-bi) (212)
 - [Legal and Court Data](#legal-and-court-data) (16)
@@ -1310,6 +1310,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `social-media` `scheduling` `marketing` `remote`
 - **[SocialFaktory](https://www.socialfaktory.com/docs/mcp)** `Official` `Other` — Social media MCP server: write posts in a brand's voice, generate short video, and schedule or publish on TikTok, Instagram, YouTube, X, LinkedIn, Facebook, Pinterest and Threads. ([source](https://github.com/socialfaktory/socialfaktory-mcp))  
   `social-media` `content-scheduling` `video-generation` `brand-voice` `remote`
+- **[Spaces](https://www.spacesos.com/mcp)** `Official` `Other` — Read and answer Instagram, WhatsApp, LinkedIn and Messenger chats, with pacing and recommended daily and hourly limits. ([source](https://github.com/spacesOS-com/spaces-mcp))  
+  `whatsapp` `instagram` `linkedin` `messenger` `remote`
 - **[SPclips](https://spclips.com/connector)** `Official` `TypeScript` — Turn Twitch and Kick clips into captioned 9:16 videos for TikTok, YouTube Shorts and Instagram Reels, find VOD moments from chat, edit clips in plain language, make covers and write captions.  
   `video` `twitch` `tiktok` `clips` `remote`
 - **[Spica Post](https://spicapost.com/reference/)** `Official` `Other` — Social media scheduler for small businesses and creators: your AI assistant drafts a post per network, checks it against each network's rules, and schedules or publishes it once you approve. ([source](https://github.com/unbowedgod/spica-post-mcp))  
