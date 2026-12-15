@@ -17032,6 +17032,39 @@
     "official": true
   },
   {
+    "name": "NoviCheck",
+    "url": "https://novicheck.com/api",
+    "description": "Remote MCP server with on-chain rug alarms for Pump.fun and Flap tokens (first-block bundles, linked wallet clusters, volume bots, dev sells), real versus fake volume, and evidence-backed labels for Solana wallets.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "NoviCheck",
+    "tags": [
+      "solana",
+      "crypto",
+      "pump-fun",
+      "security",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/b-turi/novicheck-api",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://novicheck.com/mcp"
+    },
+    "install": {
+      "command": "npx",
+      "package": "novicheck-mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ]
+  },
+  {
     "name": "SocialTap",
     "url": "https://socialtap.dev/docs/mcp/?ref=oss-mcphq",
     "description": "Hosted MCP server for public social media data: profiles, posts, comments, video transcripts, search and ad libraries from TikTok, Instagram, YouTube, X, LinkedIn, Reddit and more.",
