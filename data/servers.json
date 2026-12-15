@@ -15867,6 +15867,35 @@
     "verified": "2026-11-07"
   },
   {
+    "name": "Algorand Folks Router MCP",
+    "url": "https://github.com/cincinnatus-management/algorand-folks-router-mcp",
+    "description": "Non-custodial MCP server and Python SDK for atomic Algorand mainnet swaps via Folks Router V2 (ALGO, USDCa, goBTC, goETH, tokenised gold) that returns unsigned transaction groups with a disclosed 25 bps native-ALGO fee and dry-runs each group on a public node before signing.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Python",
+    "provider": "Cincinnatus Management LLC",
+    "tags": [
+      "algorand",
+      "defi",
+      "swap",
+      "non-custodial",
+      "stdio"
+    ],
+    "official": true,
+    "repository": "https://github.com/cincinnatus-management/algorand-folks-router-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "pip",
+      "package": "git+https://github.com/cincinnatus-management/algorand-folks-router-mcp.git"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "gptenv x402 Service Catalog",
     "url": "https://gptenv-x402-catalog.defcronyke.workers.dev/",
     "description": "Find deterministic data and release QA checks, inspect free worked examples, and get x402 purchase links for custom API results.",
