@@ -16886,6 +16886,32 @@
     "pricing": "paid"
   },
   {
+    "name": "Spaces",
+    "url": "https://www.spacesos.com/mcp",
+    "repository": "https://github.com/spacesOS-com/spaces-mcp",
+    "description": "Read and answer Instagram, WhatsApp, LinkedIn and Messenger chats, with pacing and recommended daily and hourly limits.",
+    "category": "communication-and-productivity",
+    "language": "Other",
+    "provider": "SpacesOS",
+    "tags": [
+      "whatsapp",
+      "instagram",
+      "linkedin",
+      "messenger",
+      "remote"
+    ],
+    "official": true,
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.spacesos.com/mcp"
+    }
+  },
+  {
     "name": "IndieAPIs",
     "url": "https://indieapis.com/docs",
     "description": "Discover and call REST APIs from the IndieAPIs marketplace with one API key and hard spending caps.",
