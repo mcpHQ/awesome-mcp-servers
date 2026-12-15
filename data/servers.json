@@ -16577,6 +16577,33 @@
     ]
   },
   {
+    "name": "Mobilebox",
+    "url": "https://mobilebox.dev/android-mcp-server",
+    "description": "Build iOS apps in the cloud and drive hosted iPhone and iPad simulators from coding agents.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "TypeScript",
+    "provider": "Mobilebox",
+    "tags": [
+      "ios",
+      "simulators",
+      "testing",
+      "mobile"
+    ],
+    "official": true,
+    "repository": "https://github.com/mobilebox-dev/mobilebox",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mobilebox.dev/mcp"
+    },
+    "auth": [
+      "api-key",
+      "oauth"
+    ]
+  },
+  {
     "name": "Kuotia",
     "url": "https://kuotia.com/servidor-mcp/",
     "description": "Spanish tax calendar checked against the AEAT, cuota de autónomos (RETA) and yearly IRPF and net income estimates, and guides with official sources for the self-employed in Spain; no account needed.",
