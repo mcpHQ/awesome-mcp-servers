@@ -601,7 +601,7 @@ Browse the web, scrape content, search, and automate browser interactions.
   `travel` `destinations` `places` `remote` `read-only`
 - **[greenai.guide](https://greenai.guide/for-ai-agents/)** `Official` `Other` — Hosted, read-only MCP server for greenai.guide: plain-English green AI guides, how-to answers and free directories of courses, PhDs, research and funding for cutting AI's energy, carbon and water footprint.  
   `sustainability` `green-ai` `education` `research` `remote`
-- **[gripui](https://gripui.com/go/gh-mcphq?to=pricing)** `Official` `Other` — Local CLI and stdio MCP server driving local Chrome (CDP) or Firefox (WebDriver BiDi) with numbered refs and mid-run human handoff for logins and 2FA. Paid ($79/yr Solo Dev, $499/yr Pro Runner; no free tier). ([source](https://github.com/DO-SAY-GO/gripui))  
+- **[gripui](https://gripui.com/go/gh-mcphq?to=pricing)** `Official` `Other` — Local CLI and stdio MCP server driving local Chrome (CDP) or Firefox (WebDriver BiDi) with numbered refs and mid-run human handoff for logins and 2FA. Paid ($129/yr Solo Dev, $499/yr Pro Runner; no free tier). ([source](https://github.com/DO-SAY-GO/gripui))  
   `browser-automation` `chrome` `firefox` `cdp` `cli`
 - **[Groundsocial](https://groundsocial.dev/docs/mcp)** `Official` `TypeScript` — Read public data from 77 platforms (Reddit, X, TikTok, Instagram, YouTube, LinkedIn, Google, Amazon) as each platform's own JSON. Remote Streamable HTTP at https://api.groundsocial.dev/mcp. ([source](https://github.com/shivanshmehendiratta/groundsocial-mcp))  
   `social-media` `scraping` `reddit` `search` `remote`
