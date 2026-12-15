@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1488-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1489-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -52,7 +52,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Data, Analytics, and BI](#data-analytics-and-bi) (212)
 - [Legal and Court Data](#legal-and-court-data) (16)
 - [Security and Identity](#security-and-identity) (69)
-- [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (317)
+- [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (318)
 - [Utilities and Examples](#utilities-and-examples) (79)
 - [Logistics and Shipping](#logistics-and-shipping) (5)
 
@@ -2937,6 +2937,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `jobs` `recruiting` `remote` `oauth`
 - **[Workspace369](https://workspace369.com/integrations/mcp/)** `Official` `TypeScript` — Official remote MCP server for Workspace369: manage CRM clients, proposals signed online, invoices, payments, projects, time tracking, and shared inbox with approval-gated client sends. ([source](https://github.com/Workspace369-LLC/workspace369-mcp))  
   `crm` `invoicing` `proposals` `remote` `oauth`
+- **[ZapToll](https://zaptoll.com)** `Official` `TypeScript` — Pay-per-call data for AI agents: web pages, crypto and stock prices, SEC filings, economic data and property risk, with $5 of free starter credit. ([source](https://github.com/agrandrey-sys/zaptoll))  
+  `sec-filings` `market-data` `web-reading` `pay-per-call` `remote`
 - **[ZeroAi MCP](https://github.com/shaodianzuo-code/zeroai-mcp)** `TypeScript` — Read-only stdio MCP server for the ZeroAi storefront: search AI membership and CDK products, check stock, get purchase links. No orders or payments, no API key. 质保订阅，不保封号.  
   `ecommerce` `storefront` `catalog` `read-only` `stdio`
 - **[ZeroLog Payment Monitor](https://payment-monitor.zerolog.ch/api-docs)** `Official` `Other` — Read-only MCP server for live status, incident timelines, and maintenance notices across Swiss and European payment rails including TWINT, SIC, PostFinance, SEPA, T2, and TIPS.  

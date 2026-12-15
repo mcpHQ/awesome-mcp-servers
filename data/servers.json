@@ -35746,5 +35746,33 @@
     "endpoints": {
       "streamableHttp": "https://api.500toolbox.com/api/v1/mcp"
     }
+  },
+  {
+    "name": "ZapToll",
+    "url": "https://zaptoll.com",
+    "description": "Pay-per-call data for AI agents: web pages, crypto and stock prices, SEC filings, economic data and property risk, with $5 of free starter credit.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "Selective Ventures LLC",
+    "tags": [
+      "sec-filings",
+      "market-data",
+      "web-reading",
+      "pay-per-call",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/agrandrey-sys/zaptoll",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://zaptoll.com/mcp"
+    },
+    "auth": [
+      "api-key"
+    ]
   }
 ]
