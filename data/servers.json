@@ -29966,6 +29966,30 @@
     "backing": "community"
   },
   {
+    "name": "StackTakt MCP",
+    "url": "https://stacktakt.com/docs/getting-started/connect-an-ai-agent/",
+    "description": "Inspect saved database diagrams and propose schema changes for human review in StackTakt.",
+    "category": "databases-and-storage",
+    "language": "Other",
+    "provider": "StackTakt",
+    "tags": [
+      "data-modeling",
+      "schema",
+      "diagrams"
+    ],
+    "backing": "vendor",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://app.stacktakt.com/api/v1/mcp"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "countrymanager",
     "url": "https://countrymanager.app/mcp",
     "description": "Hosted OAuth MCP server for App Store and Google Play reviews: filter reviews by app, country and rating, read translations, insights and per-country ratings, and draft replies in the reviewer's language that a person sends.",
