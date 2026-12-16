@@ -3113,6 +3113,8 @@ Helpful utilities, templates, and starter servers for learning MCP.
 - **[XShots MCP](https://selfark.com/xshots/support)** `Official` `Other` — Local stdio server bundled with XShots on macOS 14+ to list templates and device frames and render app-store screenshot sets. Requires an active three-day trial, paid pass, or lifetime license.  
   `macos` `design` `app-store` `screenshots`
 
+- **[Vodka GTA MCP](https://github.com/lpm-ai/vodkagta-mcp)** `JavaScript` — Local read-only MCP server for VODKA GTA 6 PC hardware compatibility checks, GPU guides, stutter troubleshooting, and frame-time analysis ([guide](https://vodkagta.com/tools/mcp-server)).
+  `gaming` `gpu` `benchmarks` `diagnostics` `local`
 <a id="logistics-and-shipping"></a>
 
 ## Logistics and Shipping
