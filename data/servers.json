@@ -35824,5 +35824,29 @@
     "endpoints": {
       "streamableHttp": "https://api.500toolbox.com/api/v1/mcp"
     }
+  },
+  {
+    "name": "x402-earnings-api",
+    "url": "https://github.com/femidaali537-afk/x402-earnings-api",
+    "description": "Pay-per-call AI API over x402 (HTTP 402):13 AI tools (chat/reason/long/SEO/articles/code) priced $0.01-$0.15 USDC on Base+Solana. tools/list free, tools/call returns x402 payment instructions. No API keys.",
+    "category": "ai-agents-and-memory",
+    "language": "Python",
+    "provider": "femidaali537-afk",
+    "tags": [
+      "ai",
+      "x402",
+      "payments",
+      "remote",
+      "llm"
+    ],
+    "official": true,
+    "repository": "https://github.com/femidaali537-afk/x402-earnings-api",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://x402-earnings-api-cx2o.onrender.com/mcp"
+    },
+    "auth": []
   }
 ]
