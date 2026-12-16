@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1489-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1493-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -47,11 +47,11 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (145)
 - [Filesystems and Documents](#filesystems-and-documents) (49)
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (52)
-- [Communication and Productivity](#communication-and-productivity) (209)
+- [Communication and Productivity](#communication-and-productivity) (210)
 - [AI, Agents, and Memory](#ai-agents-and-memory) (145)
-- [Data, Analytics, and BI](#data-analytics-and-bi) (213)
+- [Data, Analytics, and BI](#data-analytics-and-bi) (214)
 - [Legal and Court Data](#legal-and-court-data) (16)
-- [Security and Identity](#security-and-identity) (70)
+- [Security and Identity](#security-and-identity) (71)
 - [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (317)
 - [Utilities and Examples](#utilities-and-examples) (79)
 - [Logistics and Shipping](#logistics-and-shipping) (5)
@@ -487,14 +487,14 @@ Browse the web, scrape content, search, and automate browser interactions.
   `proxy` `residential-proxy` `x402` `remote`
 - **[AI Resources](https://github.com/Drix10/ai-resources/tree/main/mcp)** `Official` `JavaScript` — Search and read dated AI news briefings on model releases, dev tools, funding rounds and research, each linking to the original post; no API key. ([source](https://github.com/Drix10/ai-resources))  
   `ai-news` `search` `research` `citations`
-- **[AI观潮 News MCP](https://aiguanchao.com/en/agent)** `Official` `Go` — Curated AI news, daily briefs, trending stories and an LLM leaderboard; summaries in Chinese with source links. Needs a personal token (free daily quota).  
-  `news` `ai-news` `chinese` `remote`
 - **[AIDriveLab AI News](https://github.com/aidrivelab/ai-news-mcp)** `TypeScript` — Searches AI industry news and retrieves daily, weekly, and monthly briefings with trending topics.  
   `news` `search` `chinese` `remote`
 - **[AIHOT](https://aihot.news/agent?tab=mcp)** `Official` `TypeScript` — Searches Chinese-language AI industry news and retrieves daily, weekly, and monthly briefings. ([source](https://github.com/KKKKhazix/AIHOT))  
   `news` `search` `chinese` `remote`
 - **[AIPayGen](https://aipaygen.com/start)** `Official` `TypeScript` — Pay-per-call tools for agents: web and company intel, crypto, media. Free API key with no card, or pay per call in USDC with x402. ([source](https://github.com/Damien829/aipaygen))  
   `web-search` `company-intel` `x402` `remote`
+- **[AI观潮 News MCP](https://aiguanchao.com/en/agent)** `Official` `Go` — Curated AI news, daily briefs, trending stories and an LLM leaderboard; summaries in Chinese with source links. Needs a personal token (free daily quota).  
+  `news` `ai-news` `chinese` `remote`
 - **[Allscreenshots](https://github.com/allscreenshots/allscreenshots-plugin)** `Official` `Python` — Captures website screenshots, runs bulk captures, and manages screenshot schedules and history via the Allscreenshots API; available as a local Python server or a remote endpoint.  
   `screenshot` `web-capture` `remote`
 - **[Apify MCP Server](https://github.com/apify/apify-mcp-server)** `Official` `TypeScript` — Run Apify Actors and extract web datasets at scale.  
@@ -1288,6 +1288,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `news` `monitoring` `content` `oauth`
 - **[Send MCP](https://send-mcp.com)** `Official` `TypeScript` — Hosted cold email infrastructure for Claude: buy sending domains and mailboxes, then let an agent check capacity, send emails you approve, read and answer replies, and suppress opt-outs. ([source](https://github.com/SolventLife/send-mcp))  
   `email` `cold-email` `outreach` `mailboxes` `remote`
+- **[Sendaro](https://sendaro.email/agents)** `Official` `TypeScript` — Send transactional email and read message status through MCP, with a person approving every send; Pro plan required.  
+  `email` `transactional-email` `remote`
 - **[Sequenzy](https://github.com/Sequenzy/mcp)** `Official` `TypeScript` — Manage email contacts, campaigns, automation sequences, transactional email and analytics.  
   `email` `marketing` `automation`
 - **[Shager](https://shager.ai/agents)** `Official` `TypeScript` — Hosted MCP server that lets an assistant schedule one post to many social accounts, each network at its own hour, answer comments, run auto-replies and report views, likes and clicks per post. ([source](https://github.com/shagerai/shager-mcp))  
@@ -1968,6 +1970,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `market-research` `demand` `saas` `analytics` `remote`
 - **[Nimbus BCI](https://www.nimbusbci.com/mcp)** `Official` `Python` — Lets AI agents build, validate, train and analyze BCI/EEG pipelines on public MOABB/BNCI datasets, with plots, BIDS export and a leaderboard. ([source](https://github.com/nimbusbci/nimbus-mcp))  
   `bci` `eeg` `datasets`
+- **[Nordtally](https://nordtally.com/docs/mcp)** `Official` `TypeScript` — Read-only cookieless web analytics: list sites and read totals, time series and breakdowns. Available on all plans.  
+  `analytics` `web-analytics` `remote`
 - **[Nursing Home Ratings Care Compare MCP](https://github.com/theluckystrike/nursing-home-ratings-medicare-care-compare-mcp)** `TypeScript` — Medicare Care Compare star ratings, nurse staffing hours, turnover, inspection deficiencies, fines and abuse flags for every US nursing home.  
   `healthcare` `nursing-homes` `medicare` `cms`
 - **[Ojo de Fuego Radar](https://ojodefuego.com/ia)** `Official` `Python` — Read-only server for firefighter (bombero/SPEIS) public job calls in Spain: open calls, deadlines, official documents and approved posts not yet called; no account or API key.  

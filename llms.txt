@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1489 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1493 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -226,10 +226,10 @@ Links under each category point at the upstream project, docs, or registry page.
 - [AgentWeb](https://agentweb.us): Hosted remote MCP server that lets any agent act on real signed-in sites through typed, verified actions. (Other, official)
 - [agproxy](https://agproxy.shveik.dev): Pay-per-call residential proxy traffic and raw fetch for agents, with country targeting and sticky sessions; paid with x402 stablecoins, no API key. (Go, official)
 - [AI Resources](https://github.com/Drix10/ai-resources/tree/main/mcp): Search and read dated AI news briefings on model releases, dev tools, funding rounds and research, each linking to the original post; no API key. (JavaScript, official)
-- [AI观潮 News MCP](https://aiguanchao.com/en/agent): Curated AI news, daily briefs, trending stories and an LLM leaderboard; summaries in Chinese with source links. Needs a personal token (free daily quota). (Go, official)
 - [AIDriveLab AI News](https://github.com/aidrivelab/ai-news-mcp): Searches AI industry news and retrieves daily, weekly, and monthly briefings with trending topics. (TypeScript)
 - [AIHOT](https://aihot.news/agent?tab=mcp): Searches Chinese-language AI industry news and retrieves daily, weekly, and monthly briefings. (TypeScript, official)
 - [AIPayGen](https://aipaygen.com/start): Pay-per-call tools for agents: web and company intel, crypto, media. Free API key with no card, or pay per call in USDC with x402. (TypeScript, official)
+- [AI观潮 News MCP](https://aiguanchao.com/en/agent): Curated AI news, daily briefs, trending stories and an LLM leaderboard; summaries in Chinese with source links. Needs a personal token (free daily quota). (Go, official)
 - [Allscreenshots](https://github.com/allscreenshots/allscreenshots-plugin): Captures website screenshots, runs bulk captures, and manages screenshot schedules and history via the Allscreenshots API; available as a local Python server or a remote endpoint. (Python, official)
 - [Apify MCP Server](https://github.com/apify/apify-mcp-server): Run Apify Actors and extract web datasets at scale. (TypeScript, official)
 - [AppTierList](https://apptierlist.com/agents/): Ranked iPhone app lists by use case (S to F) from public App Store data: find the best app for a job, alternatives to an app, and comparisons; read-only, no key. (TypeScript, official)
@@ -625,6 +625,7 @@ Links under each category point at the upstream project, docs, or registry page.
 - [Script.it](https://script.it/MCP/): Remote MCP server that turns agent tasks into cloud automations: every step is code with its input and output saved, run on a schedule, webhook or app event. (Python, official)
 - [SemanticHub](https://semantichub.app/docs): Official remote server that monitors news sources, clusters articles by topic and generates texts from them; OAuth 2 or Bearer token, free plan. (Python, official)
 - [Send MCP](https://send-mcp.com): Hosted cold email infrastructure for Claude: buy sending domains and mailboxes, then let an agent check capacity, send emails you approve, read and answer replies, and suppress opt-outs. (TypeScript, official)
+- [Sendaro](https://sendaro.email/agents): Send transactional email and read message status through MCP, with a person approving every send; Pro plan required. (TypeScript, official)
 - [Sequenzy](https://github.com/Sequenzy/mcp): Manage email contacts, campaigns, automation sequences, transactional email and analytics. (TypeScript, official)
 - [Shager](https://shager.ai/agents): Hosted MCP server that lets an assistant schedule one post to many social accounts, each network at its own hour, answer comments, run auto-replies and report views, likes and clicks per post. (TypeScript, official)
 - [Shipmail](https://github.com/shipmail-to/shipmail-mcp): Business email on your own domain for people and AI agents: read, search, send and reply, and manage domains, mailboxes, inbox rules, calendars, newsletters and webhooks. (TypeScript, official)
@@ -964,6 +965,7 @@ Links under each category point at the upstream project, docs, or registry page.
 - [New Job Postings MCP (Ashby, Greenhouse, Lever, SmartRecruiters)](https://github.com/GeminiGeorge22/ats-jobs-mcp): New job postings since any date or window (24h, 7d, 30d) from Ashby, Greenhouse, Lever and SmartRecruiters job boards. (JavaScript)
 - [NichePulse x402](https://nichepulse.psyverse.fun): Zero-key market demand and saturation validator scanning App Store ratings, Hacker News discussions, and npm supply for micro-SaaS opportunities. (JavaScript)
 - [Nimbus BCI](https://www.nimbusbci.com/mcp): Lets AI agents build, validate, train and analyze BCI/EEG pipelines on public MOABB/BNCI datasets, with plots, BIDS export and a leaderboard. (Python, official)
+- [Nordtally](https://nordtally.com/docs/mcp): Read-only cookieless web analytics: list sites and read totals, time series and breakdowns. Available on all plans. (TypeScript, official)
 - [Nursing Home Ratings Care Compare MCP](https://github.com/theluckystrike/nursing-home-ratings-medicare-care-compare-mcp): Medicare Care Compare star ratings, nurse staffing hours, turnover, inspection deficiencies, fines and abuse flags for every US nursing home. (TypeScript)
 - [Ojo de Fuego Radar](https://ojodefuego.com/ia): Read-only server for firefighter (bombero/SPEIS) public job calls in Spain: open calls, deadlines, official documents and approved posts not yet called; no account or API key. (Python, official)
 - [OMOPHub](https://github.com/OMOPHub/omophub-mcp): Search, map and navigate the OHDSI OMOP standardized vocabularies (11M+ concepts, including SNOMED CT, ICD-10, LOINC and RxNorm) from AI agents, with concept hierarchies and cross-vocabulary mappings. (TypeScript, official)
