@@ -17700,6 +17700,34 @@
     ]
   },
   {
+    "name": "Exit Reality",
+    "url": "https://github.com/5xbb/exitreality-mcp",
+    "description": "Solana sell-side exit check: quotes the buy, then the sell of the exact tokens received, reads Token-2022 mint risks, and returns verdict, round-trip cost and a size sweep. Free tools and 10-call trial, then 0.005 USDC/call via x402.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Python",
+    "provider": "Exit Reality",
+    "tags": [
+      "solana",
+      "crypto",
+      "x402",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/5xbb/exitreality-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://exitreality.archlinuxonthinkpad.workers.dev/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ]
+  },
+  {
     "name": "ScentVerdict",
     "url": "https://scentverdict.com/connect",
     "description": "Look up fragrances with verdicts, similarity scores, scent profiles, drydowns and local prices; free hosted read-only server, no authentication.",
