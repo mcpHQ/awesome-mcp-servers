@@ -7413,6 +7413,21 @@ Hosted LinkedIn MCP server for your own LinkedIn account: profile, company, peop
 - Auth: api-key, oauth
 - Streamable HTTP endpoint: https://app.linkmcp.io/api/mcp?ref=mcphq
 
+### Lodol
+
+Hosted MCP server for Lodol, a workflow automation platform: build, run and fix workflows that run on a schedule or when something happens in another app, across 3,600+ apps, and follow each run step by step.
+
+- URL: https://docs.lodol.com/docs/build-with-ai
+- Language: Other
+- Provider: Lodol
+- Official: yes
+- Tags: workflow-automation, integrations, automation, remote, oauth
+- Category: Communication and Productivity
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://mcp.lodol.com/mcp
+
 ### Mailcoach
 
 Read Mailcoach email lists, subscribers, campaigns, statistics and transactional mail logs, and create draft campaigns, templates and test sends; it cannot send a campaign to a full list.
