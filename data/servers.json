@@ -17261,6 +17261,32 @@
     ]
   },
   {
+    "name": "SeedTopic MCP Server",
+    "url": "https://seedtopic.com/api-docs?lang=en#mcp",
+    "description": "Zero-dependency Python 3.10+ stdio MCP server with offline zero-key --demo mode for subreddit rule pre-checks, deletion-risk advisories, and compliant Reddit posts, comments, and OP replies.",
+    "category": "communication-and-productivity",
+    "language": "Python",
+    "provider": "SeedTopic",
+    "tags": [
+      "reddit",
+      "marketing",
+      "compliance",
+      "automation",
+      "stdio"
+    ],
+    "official": true,
+    "repository": "https://github.com/Pocketaigc/seedtopic-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "none",
+      "api-key"
+    ]
+  },
+  {
     "name": "Robot Speed",
     "url": "https://github.com/robot-speed/mcp",
     "description": "SEO tools for AI agents: audits, Core Web Vitals, keywords, AI visibility, traffic, backlinks, and CMS publishing.",
