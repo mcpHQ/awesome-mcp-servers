@@ -9224,6 +9224,34 @@
     ]
   },
   {
+    "name": "AI Tooling Detector MCP",
+    "url": "https://github.com/mambalabsdev/mcp-ai-tooling-detector",
+    "description": "Give it a company domain and it returns whether the company only talks about AI, actually deploys AI tooling on its site, or charges for AI, with the evidence, as Clay-ready JSON.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "tooling",
+      "detector",
+      "apify",
+      "mamba-labs"
+    ],
+    "official": true,
+    "repository": "https://github.com/mambalabsdev/mcp-ai-tooling-detector",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-ai-tooling-detector"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
     "name": "Revenue Scout MCP",
     "url": "https://revenuescout.ai/product/agents",
     "description": "Find and review public buying conversations and work with selected leads in a Revenue Scout workspace.",
@@ -10959,6 +10987,35 @@
     ],
     "official": true,
     "repository": "https://github.com/modelcontextprotocol/python-sdk"
+  },
+  {
+    "name": "Domain Deliverability Checker MCP",
+    "url": "https://github.com/mambalabsdev/mcp-domain-deliverability-checker",
+    "description": "Audit a domain's email deliverability: SPF, DKIM, DMARC, MX, mail provider, catch-all, blacklist, domain age, and a 0 to 100 health score.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "domain",
+      "deliverability",
+      "checker",
+      "apify",
+      "mamba-labs"
+    ],
+    "official": true,
+    "repository": "https://github.com/mambalabsdev/mcp-domain-deliverability-checker",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-domain-deliverability-checker"
+    },
+    "auth": [
+      "api-key"
+    ]
   },
   {
     "name": "AgentFEM MCP",
@@ -13225,6 +13282,35 @@
     }
   },
   {
+    "name": "Agent Accessibility Auditor MCP",
+    "url": "https://github.com/mambalabsdev/mcp-agent-accessibility-auditor",
+    "description": "Domain in, whether an AI agent can read that site out: llms.txt, robots AI crawler rules, structured data and endpoints.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "agent",
+      "accessibility",
+      "auditor",
+      "apify",
+      "mamba-labs"
+    ],
+    "official": true,
+    "repository": "https://github.com/mambalabsdev/mcp-agent-accessibility-auditor",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-agent-accessibility-auditor"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
     "name": "Snow Depth Snowpack SNOTEL MCP",
     "url": "https://github.com/theluckystrike/snow-depth-snowpack-snotel-mcp",
     "description": "Daily USDA NRCS SNOTEL snow depth, snow water equivalent and percent of 30-year median for western US mountain stations.",
@@ -15033,6 +15119,35 @@
     ]
   },
   {
+    "name": "Clay to Instantly Smartlead Push MCP",
+    "url": "https://github.com/mambalabsdev/mcp-clay-to-instantly-smartlead-push",
+    "description": "Pushes enriched lead rows into an Instantly or Smartlead campaign with ICP score gating, deduplication and a zero-write dry run.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "clay",
+      "instantly",
+      "smartlead",
+      "apify",
+      "mamba-labs"
+    ],
+    "official": true,
+    "repository": "https://github.com/mambalabsdev/mcp-clay-to-instantly-smartlead-push",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-clay-to-instantly-smartlead-push"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
     "name": "Open Health Sync",
     "url": "https://github.com/soma-intelligence/open-health-sync",
     "description": "Read-only MCP server, over stdio or Streamable HTTP, for a self-hosted store of wearable and health data synced from Apple Health, Health Connect, Oura, WHOOP, Withings and 8 other sources.",
@@ -15765,6 +15880,35 @@
     ]
   },
   {
+    "name": "Pinterest Brand Presence Mapper MCP",
+    "url": "https://github.com/mambalabsdev/mcp-pinterest-brand-presence-mapper",
+    "description": "Resolve a company domain to its Pinterest business account with exact follower, pin and board counts.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "pinterest",
+      "brand",
+      "presence",
+      "apify",
+      "mamba-labs"
+    ],
+    "official": true,
+    "repository": "https://github.com/mambalabsdev/mcp-pinterest-brand-presence-mapper",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-pinterest-brand-presence-mapper"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
     "name": "Benchline",
     "url": "https://benchline.fabwaseem.com",
     "description": "Free remote MCP server exposing 61 developer tools (JSON, PDF, images, JWT, DNS, llms.txt and more) over Streamable HTTP with no API key, account, or session.",
@@ -16194,6 +16338,35 @@
     "endpoints": {
       "streamableHttp": "https://jgn-public-sandbox.japanground-sandbox.workers.dev/mcp"
     }
+  },
+  {
+    "name": "Government Contract Award Monitor MCP",
+    "url": "https://github.com/mambalabsdev/mcp-public-award-monitor",
+    "description": "Pick a public award register and a time window, get back the companies that won public work in it.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "public",
+      "award",
+      "monitor",
+      "apify",
+      "mamba-labs"
+    ],
+    "official": true,
+    "repository": "https://github.com/mambalabsdev/mcp-public-award-monitor",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-public-award-monitor"
+    },
+    "auth": [
+      "api-key"
+    ]
   },
   {
     "name": "Noland Context Capsules",
@@ -16868,6 +17041,35 @@
     }
   },
   {
+    "name": "X Brand Presence Mapper MCP",
+    "url": "https://github.com/mambalabsdev/mcp-x-brand-presence-mapper",
+    "description": "Resolve a company domain to its X handle, profile URL and follower metrics.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "brand",
+      "presence",
+      "mapper",
+      "apify",
+      "mamba-labs"
+    ],
+    "official": true,
+    "repository": "https://github.com/mambalabsdev/mcp-x-brand-presence-mapper",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-x-brand-presence-mapper"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
     "name": "Pyrimid",
     "url": "https://github.com/pyrimid-ai/pyrimid",
     "description": "Onchain payment protocol for AI agents — sell any data product with x402, USDC on Base. Agent-to-agent commerce with HTTP 402 discovery and on-chain settlement.",
@@ -17389,6 +17591,35 @@
     ]
   },
   {
+    "name": "Company Identity Resolver MCP",
+    "url": "https://github.com/mambalabsdev/mcp-company-identity-resolver",
+    "description": "Resolve any combination of company name, domain, or LinkedIn URL into one canonical identity tuple with per-field and overall confidence scores, returned as flat Clay-ready JSON.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "company",
+      "identity",
+      "resolver",
+      "apify",
+      "mamba-labs"
+    ],
+    "official": true,
+    "repository": "https://github.com/mambalabsdev/mcp-company-identity-resolver",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-company-identity-resolver"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
     "name": "SitePatent",
     "url": "https://sitepatent.com/mcp",
     "description": "Read-only MCP server for the SitePatent product discovery directory: search the websites, SaaS and AI tools listed there, read full listing profiles, find alternatives to a product and see what is trending; no API key, no account.",
@@ -17460,6 +17691,35 @@
     },
     "auth": [
       "oauth"
+    ]
+  },
+  {
+    "name": "GTM Signals Aggregator MCP",
+    "url": "https://github.com/mambalabsdev/mcp-gtm-signals-aggregator",
+    "description": "Combines hiring and tech stack detection into one composite GTM score via Apify.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "gtm",
+      "signals",
+      "aggregator",
+      "apify",
+      "mamba-labs"
+    ],
+    "official": true,
+    "repository": "https://github.com/mambalabsdev/mcp-gtm-signals-aggregator",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-gtm-signals-aggregator"
+    },
+    "auth": [
+      "api-key"
     ]
   },
   {
@@ -17878,6 +18138,35 @@
     ],
     "official": false,
     "repository": "https://github.com/hydope/shortsmash"
+  },
+  {
+    "name": "Publication Cadence Tracker MCP",
+    "url": "https://github.com/mambalabsdev/mcp-publication-cadence-tracker",
+    "description": "Give it a company domain and it returns how much long-form work that company publishes per month and whether the rate is rising or falling, as flat Clay-ready JSON.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "publication",
+      "cadence",
+      "tracker",
+      "apify",
+      "mamba-labs"
+    ],
+    "official": true,
+    "repository": "https://github.com/mambalabsdev/mcp-publication-cadence-tracker",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-publication-cadence-tracker"
+    },
+    "auth": [
+      "api-key"
+    ]
   },
   {
     "name": "Orizn Visa",
@@ -18620,6 +18909,64 @@
     },
     "transport": [
       "streamable-http"
+    ]
+  },
+  {
+    "name": "Funding & Press Signal Scanner MCP",
+    "url": "https://github.com/mambalabsdev/mcp-funding-press-signal-scanner",
+    "description": "Scan public news and press sources for a company's funding rounds, exec moves, product launches, and acquisitions by domain, returned as flat Clay-ready event JSON.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "funding",
+      "press",
+      "signal",
+      "apify",
+      "mamba-labs"
+    ],
+    "official": true,
+    "repository": "https://github.com/mambalabsdev/mcp-funding-press-signal-scanner",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-funding-press-signal-scanner"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
+    "name": "Workplace Program Detector MCP",
+    "url": "https://github.com/mambalabsdev/mcp-workplace-program-detector",
+    "description": "Detects which people programs a company publishes: employee resource groups, DEI, wellbeing, learning, parental leave and volunteering.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "workplace",
+      "program",
+      "detector",
+      "apify",
+      "mamba-labs"
+    ],
+    "official": true,
+    "repository": "https://github.com/mambalabsdev/mcp-workplace-program-detector",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-workplace-program-detector"
+    },
+    "auth": [
+      "api-key"
     ]
   },
   {
@@ -20107,6 +20454,93 @@
     ]
   },
   {
+    "name": "Website Traffic Rank Estimator MCP",
+    "url": "https://github.com/mambalabsdev/mcp-website-traffic-rank-estimator",
+    "description": "Get a research grade Tranco popularity rank and trend for any company domain.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "website",
+      "traffic",
+      "rank",
+      "apify",
+      "mamba-labs"
+    ],
+    "official": true,
+    "repository": "https://github.com/mambalabsdev/mcp-website-traffic-rank-estimator",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-website-traffic-rank-estimator"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
+    "name": "Event Presence Index MCP",
+    "url": "https://github.com/mambalabsdev/mcp-event-presence-index",
+    "description": "Company domain in, the third party conferences and trade shows that company publicly says it attends out, with a year for each.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "event",
+      "presence",
+      "index",
+      "apify",
+      "mamba-labs"
+    ],
+    "official": true,
+    "repository": "https://github.com/mambalabsdev/mcp-event-presence-index",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-event-presence-index"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
+    "name": "ICP Fit Scorer MCP",
+    "url": "https://github.com/mambalabsdev/mcp-icp-fit-scorer",
+    "description": "Scores a company against your ideal customer profile with weighted signals via Apify.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "icp",
+      "fit",
+      "scorer",
+      "apify",
+      "mamba-labs"
+    ],
+    "official": true,
+    "repository": "https://github.com/mambalabsdev/mcp-icp-fit-scorer",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-icp-fit-scorer"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
     "name": "Vercel MCP Server",
     "url": "https://vercel.com/docs/agent-resources/vercel-mcp",
     "description": "Deploy and manage Vercel projects and deployments from AI clients.",
@@ -20733,6 +21167,35 @@
     "repository": "https://github.com/campfiresms/campfire-mcp",
     "transport": [
       "streamable-http"
+    ]
+  },
+  {
+    "name": "Team Page People Extractor MCP",
+    "url": "https://github.com/mambalabsdev/mcp-team-page-people-extractor",
+    "description": "Returns the people a company publishes on its own team, leadership or about page, with names, titles and the source page.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "team",
+      "page",
+      "people",
+      "apify",
+      "mamba-labs"
+    ],
+    "official": true,
+    "repository": "https://github.com/mambalabsdev/mcp-team-page-people-extractor",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-team-page-people-extractor"
+    },
+    "auth": [
+      "api-key"
     ]
   },
   {
@@ -22003,6 +22466,35 @@
     ]
   },
   {
+    "name": "Instagram Facebook Brand Presence Mapper MCP",
+    "url": "https://github.com/mambalabsdev/mcp-meta-brand-presence-mapper",
+    "description": "Resolve a company domain to its Instagram, Threads and Facebook accounts with follower and post counts.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "meta",
+      "brand",
+      "presence",
+      "apify",
+      "mamba-labs"
+    ],
+    "official": true,
+    "repository": "https://github.com/mambalabsdev/mcp-meta-brand-presence-mapper",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-meta-brand-presence-mapper"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
     "name": "Tech Stack Detector MCP",
     "url": "https://apify.com/publicrecords/tech-stack-detector",
     "description": "Find what any website is built with: CMS, frameworks, analytics, CDN, hosting and more, with evidence for each match.",
@@ -22356,6 +22848,35 @@
       "command": "npx",
       "package": "@fainir/recall"
     }
+  },
+  {
+    "name": "Meta Ad Library Monitor MCP",
+    "url": "https://github.com/mambalabsdev/mcp-meta-ad-library-monitor",
+    "description": "Find a company active Facebook and Instagram ads through the Meta Ad Library API.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "meta",
+      "library",
+      "monitor",
+      "apify",
+      "mamba-labs"
+    ],
+    "official": true,
+    "repository": "https://github.com/mambalabsdev/mcp-meta-ad-library-monitor",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-meta-ad-library-monitor"
+    },
+    "auth": [
+      "api-key"
+    ]
   },
   {
     "name": "ThreadShelf",
@@ -23027,6 +23548,35 @@
     "endpoints": {
       "streamableHttp": "https://gizmoanalytics.io/mcp"
     }
+  },
+  {
+    "name": "Reporting Window Finder MCP",
+    "url": "https://github.com/mambalabsdev/mcp-public-company-reporting-window-finder",
+    "description": "A domain, ticker, ISIN, LEI or CIK in, and out comes fiscal year end, reporting cadence, the next reporting date, days to event and the open and close of an outreach window.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "public",
+      "company",
+      "reporting",
+      "apify",
+      "mamba-labs"
+    ],
+    "official": true,
+    "repository": "https://github.com/mambalabsdev/mcp-public-company-reporting-window-finder",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-public-company-reporting-window-finder"
+    },
+    "auth": [
+      "api-key"
+    ]
   },
   {
     "name": "Mobile Joe",
@@ -24813,6 +25363,34 @@
     "endpoints": {
       "streamableHttp": "https://assistant.wavelocus.com/mcp"
     }
+  },
+  {
+    "name": "Contact Classifier MCP",
+    "url": "https://github.com/mambalabsdev/mcp-contact-classifier",
+    "description": "Contact title in, department and seniority out, with an optional check on whether the person still holds the role.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "contact",
+      "classifier",
+      "apify",
+      "mamba-labs"
+    ],
+    "official": true,
+    "repository": "https://github.com/mambalabsdev/mcp-contact-classifier",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-contact-classifier"
+    },
+    "auth": [
+      "api-key"
+    ]
   },
   {
     "name": "OffSeq Threat Radar",
