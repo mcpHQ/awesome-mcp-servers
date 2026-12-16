@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1488 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1489 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -18552,6 +18552,23 @@ Visa and entry requirements for 49,750 passport-destination pairs (199 passports
 - Transport: streamable-http
 - Auth: api-key
 - Streamable HTTP endpoint: https://visa.orizn.app/mcp
+
+### Orla
+
+Orla Finance is a back-office and payments automation platform. This MCP server gives an assistant the books, not the payments: bank statements booked after you check the rows, transactions, invoices, month close.
+
+- URL: https://www.orla.finance/en/mcp?utm_source=directory&utm_medium=listing&utm_campaign=mcphq
+- Language: JavaScript
+- Provider: Orla Finance
+- Official: yes
+- Tags: finance, accounting, invoices, bookkeeping, remote
+- Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/cheetah-trade/orla-cli
+- License: MIT
+- Transport: stdio, streamable-http
+- Auth: oauth
+- Install: npx orla-cli
+- Streamable HTTP endpoint: https://app.orla.finance/api/mcp/personal
 
 ### OsmO Travel eSIM
 

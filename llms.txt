@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1488 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1489 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1335,6 +1335,7 @@ Links under each category point at the upstream project, docs, or registry page.
 - [OpenCart Greece](https://eshop.opencartgreece.gr/mcp): Searches the OpenCart Greece catalog of OpenCart extensions, themes and services and returns prices, options, categories and store details. Read-only, no sign-in. (PHP, official)
 - [OpenSMM Protocol](https://opensmm.dev): Open protocol and reference MCP gateway for ordering social media growth services: catalog search, quotes, idempotent orders, provider-node registration and x402 payments in one local node. (TypeScript, official)
 - [Orizn Visa](https://github.com/MattJeff/orizn-mcp-server): Visa and entry requirements for 49,750 passport-destination pairs (199 passports, 250 destinations) in 15 languages; two tools work without a key, a free API key unlocks transit rules, comparisons and source URLs. (TypeScript, official)
+- [Orla](https://www.orla.finance/en/mcp?utm_source=directory&utm_medium=listing&utm_campaign=mcphq): Orla Finance is a back-office and payments automation platform. This MCP server gives an assistant the books, not the payments: bank statements booked after you check the rows, transactions, invoices, month close. (JavaScript, official)
 - [OsmO Travel eSIM](https://esim.getosmo.app): OsmO's hosted MCP server compares travel eSIM data plans for a trip (including multi-country), checks phone eSIM support, estimates trip data, compares a carrier's roaming pass, and gives setup help, with no sign-in. (Other, official)
 - [OttoQuest](https://ottoquest.com/mcp): Search US dealer listings with estimated market values, look up VINs and recalls, browse dealer inventory, and manage deal alerts with an OttoQuest account. (TypeScript, official)
 - [OursMeme MCP](https://ours.meme): Non-custodial BNB Chain perpetual DEX and launchpad MCP with 48 tools for 0-fee or low-fee BTC, ETH, and gold markets, calldata quotes, and on-chain vaults. (JavaScript, official)
