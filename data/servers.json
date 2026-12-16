@@ -12532,6 +12532,32 @@
     ]
   },
   {
+    "name": "Askfirst",
+    "url": "https://getaskfirst.com/docs",
+    "description": "Hosted MCP server that lets an agent ask opted-in people by email to approve or deny an action, and returns their decision and note to the agent.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "TypeScript",
+    "provider": "Askfirst",
+    "tags": [
+      "human-in-the-loop",
+      "approvals",
+      "agents",
+      "remote"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://getaskfirst.com/mcp"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
     "name": "Nimbus BCI",
     "url": "https://www.nimbusbci.com/mcp",
     "description": "Lets AI agents build, validate, train and analyze BCI/EEG pipelines on public MOABB/BNCI datasets, with plots, BIDS export and a leaderboard.",
