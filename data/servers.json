@@ -32284,6 +32284,35 @@
     ]
   },
   {
+    "name": "Moordeck",
+    "url": "https://moordeck.com/ai",
+    "description": "Local-first isolated Chromium browser workspaces for AI agents, QA, and teams with Zero-CDP Native IPC, 12-tool Local MCP, and a 5-tool stateless remote MCP server.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Rust",
+    "provider": "Moordeck",
+    "tags": [
+      "browser",
+      "automation",
+      "devtools",
+      "remote",
+      "mcp"
+    ],
+    "official": true,
+    "repository": "https://github.com/moordeck/docs",
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://moordeck.com/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "ScrapeAtlas",
     "url": "https://scrapeatlas.com/mcp/",
     "description": "Hosted MCP server for public social media and marketplace data from 60 platforms, returned as JSON, with 435 documented endpoints.",
