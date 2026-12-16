@@ -20820,6 +20820,33 @@
     ]
   },
   {
+    "name": "Polycool Polymarket MCP",
+    "url": "https://polycoolapp.com/polymarket-mcp",
+    "description": "Free read-only Polymarket data server run by Polycool: live market odds, top traders by category, trader profiles, smart money moves, whale trades and the profit leaderboard. It places no orders.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "Polycool",
+    "tags": [
+      "prediction-markets",
+      "polymarket",
+      "smart-money",
+      "finance",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/polycoolapp-mcp/polymarket-mcp",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://polycoolapp.com/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Grey Ridge x402 Market & DeFi Data",
     "url": "https://github.com/rezearcher/x402-data-api",
     "description": "Keyless Base market data for agents: live DeFi yields, perp funding rates, crypto spot prices, Polymarket odds and a pre-trade token-safety gate. Free preview tools; paid calls settle per request in USDC via x402, no key or account.",
