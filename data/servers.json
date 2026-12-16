@@ -15893,6 +15893,32 @@
     ]
   },
   {
+    "name": "WIMM.my",
+    "url": "https://wimm.my/docs/mcp/",
+    "description": "Hosted MCP server for multi-currency personal finance: import bank statements, search and categorize transactions, set budgets and break down spending.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "WIMM.my",
+    "tags": [
+      "personal-finance",
+      "budgeting",
+      "multi-currency",
+      "remote",
+      "oauth"
+    ],
+    "official": true,
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://wimm.my/api/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "OpenData Best Web Data",
     "url": "https://github.com/kaneliu120/opendata-best-web-data-mcp",
     "description": "Remote MCP server with 298 tools for real-time structured data from 170 public websites (ecommerce, travel, jobs, real estate, local business). Pay per call in USDC via x402, priced per row; no account or API key.",
