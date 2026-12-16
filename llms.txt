@@ -48,6 +48,7 @@ Links under each category point at the upstream project, docs, or registry page.
 - [RowSafe](https://github.com/rowsafe/rowsafe): Database health, backups, recovery and provisioning via local stdio or remote Streamable HTTP; requires a RowSafe account for the separate hosted service, with an Apache-2.0 agent, CLI and MCP server. (Go, official)
 - [Snowflake MCP Server](https://github.com/Snowflake-Labs/mcp): Query Snowflake warehouses and manage data platform resources. (Python, official)
 - [SQLite MCP Server](https://github.com/ktanaka101/mcp-server-duckdb): Lightweight SQLite database access for local development workflows. (Python)
+- [StackTakt MCP](https://stacktakt.com/docs/getting-started/connect-an-ai-agent/): Inspect saved database diagrams and propose schema changes for human review in StackTakt. (Python, official)
 - [Supabase MCP Server](https://github.com/supabase-community/supabase-mcp): Community-maintained integration for Supabase projects, tables, and auth through MCP tools. (TypeScript)
 
 ## Developer Tools and Code Intelligence

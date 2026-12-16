@@ -362,6 +362,20 @@ Lightweight SQLite database access for local development workflows.
 - Tags: sqlite, local, sql
 - Category: Databases and Storage
 
+### StackTakt MCP
+
+Inspect saved database diagrams and propose schema changes for human review in StackTakt.
+
+- URL: https://stacktakt.com/docs/getting-started/connect-an-ai-agent/
+- Language: Python
+- Provider: StackTakt
+- Official: yes
+- Tags: data-modeling, schema, diagrams
+- Category: Databases and Storage
+- Transport: streamable-http
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://app.stacktakt.com/api/v1/mcp
+
 ### Supabase MCP Server
 
 Community-maintained integration for Supabase projects, tables, and auth through MCP tools.
