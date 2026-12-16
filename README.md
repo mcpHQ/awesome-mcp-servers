@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1488-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1489-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -43,7 +43,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 
 - [Official and Reference Servers](#official-and-reference) (11)
 - [Databases and Storage](#databases-and-storage) (20)
-- [Developer Tools and Code Intelligence](#developer-tools-and-code-intelligence) (159)
+- [Developer Tools and Code Intelligence](#developer-tools-and-code-intelligence) (160)
 - [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (145)
 - [Filesystems and Documents](#filesystems-and-documents) (49)
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (52)
@@ -148,6 +148,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `scheduled-agents` `diagnostics` `launchd` `cron` `claude-code`
 - **[Agent360 Computer MCP](https://github.com/Agent360dk/computerMCP)** `JavaScript` — macOS computer-use MCP server that works through the accessibility API in windows behind yours, blacks out password fields before screenshots and asks before deleting or sending.  
   `macos` `desktop-automation` `computer-use` `accessibility` `security`
+- **[agentest](https://srpadmanabhuni.github.io/agentest/mcp.html)** `Python` — Lets a coding agent run offline, deterministic tests on recorded AI agent traces, with no LLM judge. ([source](https://github.com/srpadmanabhuni/agentest))  
+  `testing` `evals` `agents` `opentelemetry` `traces`
 - **[AgentSandboxes](https://agentsandboxes.fyi)** `TypeScript` — Search an index of cloud sandbox providers for AI agents: isolation, cold start, persistence, GPU support and pricing, each fact linked to its source.  
   `sandboxes` `agents` `developer-tools` `directory`
 - **[AgentTask Atlas](https://agenttaskatlas.com/mcp)** `Official` `TypeScript` — Read-only, no-auth search over a curated catalog of MCP servers and Agent Skills organized by dev task, each with a one-line verdict, install command and source link.  

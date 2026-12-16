@@ -16842,6 +16842,35 @@
     "repository": "https://github.com/merajmehrabi/puppeteer-mcp-server"
   },
   {
+    "name": "agentest",
+    "url": "https://srpadmanabhuni.github.io/agentest/mcp.html",
+    "description": "Lets a coding agent run offline, deterministic tests on recorded AI agent traces, with no LLM judge.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Python",
+    "provider": "AiEnsured",
+    "tags": [
+      "testing",
+      "evals",
+      "agents",
+      "opentelemetry",
+      "traces"
+    ],
+    "official": false,
+    "repository": "https://github.com/srpadmanabhuni/agentest",
+    "license": "Apache-2.0",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "pip",
+      "package": "agentest-ai[mcp]"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "TypeMatchup",
     "url": "https://www.typematchup.org/about",
     "description": "Looks up Pokémon and calculates attack multipliers and defensive profiles for single or dual types.",
