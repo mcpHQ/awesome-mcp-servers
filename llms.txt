@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1489 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1492 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -73,6 +73,7 @@ Links under each category point at the upstream project, docs, or registry page.
 - [AppScreenshots MCP](https://appscreenshots.net/docs/mcp): Create and edit App Store and Google Play screenshot projects using templates and authorized assets, then review and export them in the AppScreenshots browser editor. (TypeScript, official)
 - [Archcore](https://github.com/archcore-ai/archcore): Git-native context engineering CLI and MCP server for AI coding agents. Keep specs, ADRs, rules, plans, and project knowledge in Git. (Go, official)
 - [AsItIs](https://github.com/Katta041/asitis-agent-tools): Read-only server that lints CLAUDE.md, AGENTS.md and SKILL.md against vendor rules, estimates the tokens they load per session, and flags hidden instructions such as comments addressed to the AI and invisible Unicode. (TypeScript, official)
+- [Askfirst](https://getaskfirst.com/docs): Hosted MCP server that lets an agent ask opted-in people by email to approve or deny an action, and returns their decision and note to the agent. (TypeScript, official)
 - [auttickn](https://github.com/diego-alexsander/auttickn-skill): Hosted MCP server that records a narrated tutorial video and a help article with one screenshot per step of a feature, on your published app, from steps your coding agent declares. (TypeScript, official)
 - [awesome-virtualbox-mcp](https://github.com/sandikodev/awesome-virtualbox-mcp): Read-only MCP discovery server that compares community VirtualBox MCP servers by activity, features, client support, and blind spots. (TypeScript)
 - [ax](https://github.com/Necmttn/ax): Local-first MCP server for querying coding-agent sessions, tool calls, skills, and costs. (TypeScript)
@@ -226,10 +227,10 @@ Links under each category point at the upstream project, docs, or registry page.
 - [AgentWeb](https://agentweb.us): Hosted remote MCP server that lets any agent act on real signed-in sites through typed, verified actions. (Other, official)
 - [agproxy](https://agproxy.shveik.dev): Pay-per-call residential proxy traffic and raw fetch for agents, with country targeting and sticky sessions; paid with x402 stablecoins, no API key. (Go, official)
 - [AI Resources](https://github.com/Drix10/ai-resources/tree/main/mcp): Search and read dated AI news briefings on model releases, dev tools, funding rounds and research, each linking to the original post; no API key. (JavaScript, official)
-- [AI观潮 News MCP](https://aiguanchao.com/en/agent): Curated AI news, daily briefs, trending stories and an LLM leaderboard; summaries in Chinese with source links. Needs a personal token (free daily quota). (Go, official)
 - [AIDriveLab AI News](https://github.com/aidrivelab/ai-news-mcp): Searches AI industry news and retrieves daily, weekly, and monthly briefings with trending topics. (TypeScript)
 - [AIHOT](https://aihot.news/agent?tab=mcp): Searches Chinese-language AI industry news and retrieves daily, weekly, and monthly briefings. (TypeScript, official)
 - [AIPayGen](https://aipaygen.com/start): Pay-per-call tools for agents: web and company intel, crypto, media. Free API key with no card, or pay per call in USDC with x402. (TypeScript, official)
+- [AI观潮 News MCP](https://aiguanchao.com/en/agent): Curated AI news, daily briefs, trending stories and an LLM leaderboard; summaries in Chinese with source links. Needs a personal token (free daily quota). (Go, official)
 - [Allscreenshots](https://github.com/allscreenshots/allscreenshots-plugin): Captures website screenshots, runs bulk captures, and manages screenshot schedules and history via the Allscreenshots API; available as a local Python server or a remote endpoint. (Python, official)
 - [Apify MCP Server](https://github.com/apify/apify-mcp-server): Run Apify Actors and extract web datasets at scale. (TypeScript, official)
 - [AppTierList](https://apptierlist.com/agents/): Ranked iPhone app lists by use case (S to F) from public App Store data: find the best app for a job, alternatives to an app, and comparisons; read-only, no key. (TypeScript, official)
