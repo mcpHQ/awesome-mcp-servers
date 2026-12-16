@@ -17261,6 +17261,35 @@
     ]
   },
   {
+    "name": "RadarBG Agent Tools",
+    "url": "https://radarbg.com/static/reports/radar-mcp/index.html",
+    "description": "Hosted MCP server with 1,100+ deterministic finance, EU VAT/VIES, KYB/sanctions, SEPA/IBAN and crypto data tools; free trial then x402 pay-per-call.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "RadarBG",
+    "tags": [
+      "finance",
+      "compliance",
+      "eu-vat",
+      "crypto",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/Radarbg/radar-mcp-server",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://radarbg.com/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ]
+  },
+  {
     "name": "Robot Speed",
     "url": "https://github.com/robot-speed/mcp",
     "description": "SEO tools for AI agents: audits, Core Web Vitals, keywords, AI visibility, traffic, backlinks, and CMS publishing.",
