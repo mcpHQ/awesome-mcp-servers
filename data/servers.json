@@ -12333,6 +12333,30 @@
     ]
   },
   {
+    "name": "Celery Agent",
+    "url": "https://app.celery.trade/agents/",
+    "description": "Local server for the Celery pixel card game on BNB Chain that checks draw costs and Agent ID tasks, simulates moves and prepares unsigned transactions for a player’s wallet.",
+    "category": "ai-agents-and-memory",
+    "language": "JavaScript",
+    "provider": "Celery",
+    "tags": [
+      "card-game",
+      "bnb-chain",
+      "agent-id",
+      "agents",
+      "simulation"
+    ],
+    "official": true,
+    "repository": "https://github.com/celery-pub/celery-agent",
+    "license": "MIT",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "AppStruct Docs MCP",
     "url": "https://blog.appstruct.ai/blog/docs-mcp-meeting-notes-to-project-brief?utm_source=mcphq&utm_medium=referral&utm_campaign=docs_claude_code_20261120&utm_content=docs_listing_01",
     "description": "Read, search and edit documents you own in AppStruct Docs using hosted MCP and a scoped Bearer key; requires an AppStruct account with Docs access.",
