@@ -16886,6 +16886,39 @@
     "pricing": "paid"
   },
   {
+    "name": "Apps66 Tools MCP",
+    "url": "https://apps66.com/mcp",
+    "description": "Stateless remote MCP server and stdio bridge for binary game audio header inspection (FSB5/WEM/BNK/BFSTM/HCA), Netflix/BBC/YouTube subtitle QC, LUFS loudness targets, and Amazon flat-file checks.",
+    "category": "filesystems-and-documents",
+    "language": "JavaScript",
+    "provider": "Apps66",
+    "tags": [
+      "audio",
+      "subtitles",
+      "game-dev",
+      "amazon",
+      "file-tools"
+    ],
+    "official": true,
+    "repository": "https://github.com/PeakProductivity/apps66-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "apps66-mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://apps66.com/api/mcp"
+    }
+  },
+  {
     "name": "IndieAPIs",
     "url": "https://indieapis.com/docs",
     "description": "Discover and call REST APIs from the IndieAPIs marketplace with one API key and hard spending caps.",
