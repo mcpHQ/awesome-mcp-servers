@@ -4460,6 +4460,33 @@
     ]
   },
   {
+    "name": "FullEnrich",
+    "url": "https://github.com/FullEnrich/fullenrich-mcp",
+    "description": "Official FullEnrich remote server: search B2B people and companies and enrich verified emails and phone numbers from 20+ data providers.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "FullEnrich",
+    "tags": [
+      "sales",
+      "enrichment",
+      "b2b",
+      "contacts",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/FullEnrich/fullenrich-mcp",
+    "license": "MIT",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.fullenrich.com/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "HubSpot MCP Server",
     "url": "https://developers.hubspot.com/docs/apps/developer-platform/build-apps/integrate-with-the-remote-hubspot-mcp-server",
     "description": "Access HubSpot contacts, deals, and marketing automation data.",
