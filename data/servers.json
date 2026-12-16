@@ -16886,6 +16886,30 @@
     "pricing": "paid"
   },
   {
+    "name": "AdsCrawl",
+    "url": "https://app.adscrawl.net/install/mcp.md",
+    "description": "Hosted MCP server for web scraping, screenshots, and cloud browser management through Streamable HTTP.",
+    "category": "browsers-search-and-web-automation",
+    "language": "Other",
+    "provider": "AdsCrawl",
+    "tags": [
+      "browser",
+      "web-scraping",
+      "extraction",
+      "remote"
+    ],
+    "official": true,
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.adscrawl.net/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "IndieAPIs",
     "url": "https://indieapis.com/docs",
     "description": "Discover and call REST APIs from the IndieAPIs marketplace with one API key and hard spending caps.",
