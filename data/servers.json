@@ -16911,6 +16911,35 @@
     "pricing": "paid"
   },
   {
+    "name": "XFeedAPI",
+    "url": "https://xfeedapi.com/docs/hosted-mcp",
+    "description": "Public X (Twitter) data REST API and hosted Streamable HTTP MCP server for profiles, timelines, advanced search, batch tweets, replies, followers, trends, and lists.",
+    "category": "browsers-search-and-web-automation",
+    "language": "TypeScript",
+    "provider": "XFeedAPI",
+    "tags": [
+      "twitter",
+      "x",
+      "social-media",
+      "search",
+      "mcp"
+    ],
+    "official": true,
+    "repository": "https://github.com/xfeedapi/xfeedapi-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "auth": [
+      "api-key"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.xfeedapi.com/mcp"
+    }
+  },
+  {
     "name": "mcp-guard",
     "url": "https://github.com/aidless/mcp-guard",
     "description": "Offline scanner and sha256 pinner for poisoned MCP tool descriptions, plus MCP config audit and a stdio MCP proxy.",
