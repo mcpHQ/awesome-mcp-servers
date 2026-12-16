@@ -258,7 +258,7 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `debugging` `devtools` `python` `typescript` `testing`
 - **[getmcpindex-mcp](https://github.com/tekvisions/getmcpindex-mcp)** `TypeScript` — Read-only search of 35,000+ active MCP servers from getmcpindex.com with install commands for Claude Code, Cursor, Codex and Gemini CLI.  
   `mcp-directory` `search` `install` `read-only` `registry`
-- **[Fact-Check API for AI Agents by Ghost Reports](https://ghostreports.com?utm_source=awesome-mcp-mcphq)** `Official` `Other` — Hosted MCP server that checks npm/PyPI packages, known vulnerabilities, research papers and DOIs, US case citations, U.S. Code and CFR citations, companies, and OFAC-listed crypto addresses, with a re-fetchable receipt for every answer. ([source](https://github.com/ghostreports/ghost-reports))  
+- **[Fact-Check API for AI Agents by Ghost Reports](https://ghostreports.com?utm_source=awesome-mcp-mcphq)** `Official` `Other` — Hosted MCP server that checks npm/PyPI packages, known vulnerabilities, research papers and DOIs, US case citations, U.S. Code and CFR citations, companies, and OFAC-listed crypto addresses, with a re-fetchable SHA-256 receipt for every successful check. ([source](https://github.com/ghostreports/ghost-reports))  
   `verification` `citations` `vulnerabilities` `x402` `remote`
 - **[GitHub MCP Server](https://github.com/github/github-mcp-server)** `Official` `Go` — Official GitHub integration for repos, issues, pull requests, and code search.  
   `github` `git` `ci-cd`
