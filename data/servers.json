@@ -20686,6 +20686,33 @@
     ]
   },
   {
+    "name": "EazyReader",
+    "url": "https://eazyreader.ai/agents/setup",
+    "description": "Hosted MCP server that lets an agent show long Markdown in a reading view, make an Open in EazyReader link, or publish an unlisted link that expires. Streamable HTTP, no sign-in.",
+    "category": "communication-and-productivity",
+    "language": "Other",
+    "provider": "EazyReader",
+    "tags": [
+      "markdown",
+      "reading",
+      "documents",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/Chiadok/eazyreader",
+    "license": "proprietary",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://eazyreader.ai/mcp"
+    }
+  },
+  {
     "name": "Zovo Time Tracker",
     "url": "https://github.com/theluckystrike/mcp-servers/tree/main/servers/time-tracker",
     "description": "Track billable time from chat: start and stop timers, log entries against jobs, and produce timesheets and billable summaries; hosted endpoint uses a free anonymous token from https://mcp.zovo.one/mcp/token.",
