@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1489 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1493 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -2776,19 +2776,6 @@ Search and read dated AI news briefings on model releases, dev tools, funding ro
 - Repository: https://github.com/Drix10/ai-resources
 - Auth: none
 
-### AI观潮 News MCP
-
-Curated AI news, daily briefs, trending stories and an LLM leaderboard; summaries in Chinese with source links. Needs a personal token (free daily quota).
-
-- URL: https://aiguanchao.com/en/agent
-- Language: Go
-- Provider: AI观潮
-- Official: yes
-- Tags: news, ai-news, chinese, remote
-- Category: Browsers, Search, and Web Automation
-- Transport: streamable-http
-- Streamable HTTP endpoint: https://aiguanchao.com/mcp
-
 ### AIDriveLab AI News
 
 Searches AI industry news and retrieves daily, weekly, and monthly briefings with trending topics.
@@ -2839,6 +2826,19 @@ Pay-per-call tools for agents: web and company intel, crypto, media. Free API ke
 - Auth: none, api-key
 - Install: npx aipaygen-mcp
 - Streamable HTTP endpoint: https://mcp.aipaygen.com/mcp
+
+### AI观潮 News MCP
+
+Curated AI news, daily briefs, trending stories and an LLM leaderboard; summaries in Chinese with source links. Needs a personal token (free daily quota).
+
+- URL: https://aiguanchao.com/en/agent
+- Language: Go
+- Provider: AI观潮
+- Official: yes
+- Tags: news, ai-news, chinese, remote
+- Category: Browsers, Search, and Web Automation
+- Transport: streamable-http
+- Streamable HTTP endpoint: https://aiguanchao.com/mcp
 
 ### Allscreenshots
 
@@ -20977,6 +20977,38 @@ Middleware MCP server that aggregates and manages multiple connections.
 - Official: yes
 - Tags: aggregator, gateway, middleware
 - Category: Utilities and Examples
+
+### Milk & Minutes Family Log
+
+Privacy-minimized OAuth 2.1 MCP server for read-only Milk & Minutes baby feeding logs, daily summaries, Freezer inventory with Pro, and private PDF/CSV pediatrician exports.
+
+- URL: https://milkandminutes.com/ai-assistant
+- Language: TypeScript
+- Provider: Cardin LLC
+- Official: yes
+- Tags: parenting, baby-tracker, mcp-apps, remote
+- Category: Utilities and Examples
+- Repository: https://github.com/RyanCardin15/milk-and-minutes-mcp
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://parentingsuite-cardin.web.app/mcp
+
+### Milk & Minutes Public Calculators
+
+Free zero-auth MCP server for CDC breast milk storage windows, AAP baby feeding amounts, freezer stash runway, illustrative pumping timetables, and wake-window planning estimates.
+
+- URL: https://github.com/RyanCardin15/milk-and-minutes-mcp
+- Language: TypeScript
+- Provider: Cardin LLC
+- Official: yes
+- Tags: parenting, baby-feeding, calculators, remote
+- Category: Utilities and Examples
+- License: MIT
+- Pricing: free
+- Transport: streamable-http, stdio
+- Auth: none
+- Streamable HTTP endpoint: https://milkandminutes.com/api/mcp
 
 ### Model Salt
 
