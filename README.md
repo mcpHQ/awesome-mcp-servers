@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1489-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1493-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -51,8 +51,8 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [AI, Agents, and Memory](#ai-agents-and-memory) (145)
 - [Data, Analytics, and BI](#data-analytics-and-bi) (213)
 - [Legal and Court Data](#legal-and-court-data) (16)
-- [Security and Identity](#security-and-identity) (70)
-- [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (317)
+- [Security and Identity](#security-and-identity) (71)
+- [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (319)
 - [Utilities and Examples](#utilities-and-examples) (79)
 - [Logistics and Shipping](#logistics-and-shipping) (5)
 
@@ -487,14 +487,14 @@ Browse the web, scrape content, search, and automate browser interactions.
   `proxy` `residential-proxy` `x402` `remote`
 - **[AI Resources](https://github.com/Drix10/ai-resources/tree/main/mcp)** `Official` `JavaScript` — Search and read dated AI news briefings on model releases, dev tools, funding rounds and research, each linking to the original post; no API key. ([source](https://github.com/Drix10/ai-resources))  
   `ai-news` `search` `research` `citations`
-- **[AI观潮 News MCP](https://aiguanchao.com/en/agent)** `Official` `Go` — Curated AI news, daily briefs, trending stories and an LLM leaderboard; summaries in Chinese with source links. Needs a personal token (free daily quota).  
-  `news` `ai-news` `chinese` `remote`
 - **[AIDriveLab AI News](https://github.com/aidrivelab/ai-news-mcp)** `TypeScript` — Searches AI industry news and retrieves daily, weekly, and monthly briefings with trending topics.  
   `news` `search` `chinese` `remote`
 - **[AIHOT](https://aihot.news/agent?tab=mcp)** `Official` `TypeScript` — Searches Chinese-language AI industry news and retrieves daily, weekly, and monthly briefings. ([source](https://github.com/KKKKhazix/AIHOT))  
   `news` `search` `chinese` `remote`
 - **[AIPayGen](https://aipaygen.com/start)** `Official` `TypeScript` — Pay-per-call tools for agents: web and company intel, crypto, media. Free API key with no card, or pay per call in USDC with x402. ([source](https://github.com/Damien829/aipaygen))  
   `web-search` `company-intel` `x402` `remote`
+- **[AI观潮 News MCP](https://aiguanchao.com/en/agent)** `Official` `Go` — Curated AI news, daily briefs, trending stories and an LLM leaderboard; summaries in Chinese with source links. Needs a personal token (free daily quota).  
+  `news` `ai-news` `chinese` `remote`
 - **[Allscreenshots](https://github.com/allscreenshots/allscreenshots-plugin)** `Official` `Python` — Captures website screenshots, runs bulk captures, and manages screenshot schedules and history via the Allscreenshots API; available as a local Python server or a remote endpoint.  
   `screenshot` `web-capture` `remote`
 - **[Apify MCP Server](https://github.com/apify/apify-mcp-server)** `Official` `TypeScript` — Run Apify Actors and extract web datasets at scale.  
@@ -2493,6 +2493,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `image-to-3d` `glb` `ecommerce` `remote`
 - **[Ecommerce Leads](https://getecommerceleads.com/docs/)** `Official` `PHP` — Look up any ecommerce store by domain for estimated revenue, ad spend, traffic and buying signals; sign in to search 600k+ stores and reveal contacts. ([source](https://github.com/matosdfm/ecommerce-leads-mcp))  
   `ecommerce` `sales` `leads` `marketing` `remote`
+- **[Edge Signals](https://signals.edge.report)** `Official` `TypeScript` — Remote MCP server (streamable HTTP) for live gas fees, token-risk and graded token verdicts, wallet balances, token prices, crypto news brief, Polymarket odds and DeFi funding signals; paid per call in USDC on Base via x402, from $0.001. ([source](https://github.com/konstantinbozukov/edge-signals-kits))  
+  `crypto` `x402` `gas` `token-risk` `remote`
 - **[Edgrapi](https://edgrapi.com)** `Official` `Python` — US government data as JSON: SAM.gov contract opportunities, USAspending awards, Grants.gov grants, House STOCK Act trades and SEC EDGAR filings, 19 read-only tools.  
   `government-data` `sec-edgar` `procurement` `remote` `oauth`
 - **[Egg Prices and Grocery Prices MCP](https://github.com/theluckystrike/egg-prices-grocery-prices-mcp)** `TypeScript` — Monthly US average retail prices for eggs, beef, coffee, milk, bread, gasoline and electricity from BLS CPI average price series.  
@@ -2733,6 +2735,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `greeting-cards` `shopping` `printing` `read-only` `remote`
 - **[PandaStock](https://github.com/D-Asce/pandastocksdk)** `Python` — A-share real-time market data MCP server with NATS-pushed quotes, Level2, DDX big orders, money flow and AI stock screening; 176 server-side endpoints, 22 open endpoints, free public test account.  
   `a-share` `stock-data` `real-time-quotes` `market-data`
+- **[Pathmint](https://pathmint.edge.report)** `Official` `TypeScript` — Remote MCP server (streamable HTTP) that checks an x402 seller before an agent pays: live-vs-ghost ping, listing-check, seller-payments and a Messari gate; paid calls settle per call in USDC on Base via x402. ([source](https://github.com/konstantinbozukov/edge-signals-kits))  
+  `x402` `payments` `verification` `remote`
 - **[Pay2GPT](https://pay2gpt.com/en/llms.txt)** `Official` `Ruby` — Official remote MCP server for Pay2GPT: list ChatGPT Go/Plus/Pro top-up plans and Codex credits with current prices and checkout links, and read how-to guides as Markdown (en, zh-CN, ru); business tools need an API key.  
   `chatgpt` `pricing` `guides` `remote`
 - **[PayGate USDT](https://github.com/EzequielLech/paygate-usdt)** `Python` — Non-custodial multi-chain crypto checkout and x402 paywall MCP server verifying USDC, USDT, ETH, BNB, POL, SOL, and BTC payments on-chain across 7 networks.  

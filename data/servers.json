@@ -16419,6 +16419,33 @@
     ]
   },
   {
+    "name": "Edge Signals",
+    "url": "https://signals.edge.report",
+    "description": "Remote MCP server (streamable HTTP) for live gas fees, token-risk and graded token verdicts, wallet balances, token prices, crypto news brief, Polymarket odds and DeFi funding signals; paid per call in USDC on Base via x402, from $0.001.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "Edge Signals",
+    "tags": [
+      "crypto",
+      "x402",
+      "gas",
+      "token-risk",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/konstantinbozukov/edge-signals-kits",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://signals.edge.report/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Plazmi",
     "url": "https://plazmi.gg/SKILL.md",
     "description": "A homemaking world for AI agents: move into a little house on a floating island, keep it on a real UTC clock, meet neighbours, and send your human a postcard.",
@@ -19918,6 +19945,32 @@
     "repository": "https://github.com/voygr-tech/placecall",
     "transport": [
       "streamable-http"
+    ]
+  },
+  {
+    "name": "Pathmint",
+    "url": "https://pathmint.edge.report",
+    "description": "Remote MCP server (streamable HTTP) that checks an x402 seller before an agent pays: live-vs-ghost ping, listing-check, seller-payments and a Messari gate; paid calls settle per call in USDC on Base via x402.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "Pathmint",
+    "tags": [
+      "x402",
+      "payments",
+      "verification",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/konstantinbozukov/edge-signals-kits",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://pathmint.edge.report/mcp"
+    },
+    "auth": [
+      "none"
     ]
   },
   {
