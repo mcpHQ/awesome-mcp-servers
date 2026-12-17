@@ -6196,7 +6196,7 @@
     ],
     "official": true,
     "endpoints": {
-      "streamableHttp": "https://solana-pulse-gateway-1021990235790.us-central1.run.app/mcp"
+      "streamableHttp": "https://solana.pulsegateway.dev/mcp"
     },
     "repository": "https://github.com/Timothymycompc/solana-pulse-ai-agent-gateway",
     "transport": [
@@ -7409,7 +7409,7 @@
   {
     "name": "while.sh",
     "url": "https://while.sh/en/docs/get-started/connect-your-agent/",
-    "description": "Deploy and share tools built with Claude or ChatGPT: your team, a client or everyone. Your AI agent deploys each tool with its PostgreSQL database, file storage and scheduled jobs, then reads its logs. Hosted in France, no sign-up.",
+    "description": "Your agent reads the company's software with each person's access, deploys apps and their databases on while's hosting, behind your company sign-in, and works under your rules.",
     "category": "cloud-and-infrastructure",
     "language": "TypeScript",
     "provider": "Nextmap",
@@ -11678,34 +11678,6 @@
     ]
   },
   {
-    "name": "ClockCC",
-    "url": "https://clockcc.com/mcp-docs",
-    "description": "Free, no-key remote MCP server for world time, time zones, DST, holidays, sun times and exchange rates.",
-    "category": "utilities-and-examples",
-    "language": "Other",
-    "provider": "ClockCC",
-    "tags": [
-      "time",
-      "world-clock",
-      "timezone",
-      "holidays",
-      "remote"
-    ],
-    "official": true,
-    "repository": "https://github.com/stagbar-vape/clockcc-mcp",
-    "license": "MIT",
-    "pricing": "free",
-    "transport": [
-      "streamable-http"
-    ],
-    "endpoints": {
-      "streamableHttp": "https://clockcc.com/mcp"
-    },
-    "auth": [
-      "none"
-    ]
-  },
-  {
     "name": "Hostemi: AI Short-Term Rental Manager",
     "url": "https://hostemi.com/docs/mcp",
     "description": "Hosted MCP server for vacation rentals: one calendar, prices and minimum stays across Airbnb, Booking.com, Vrbo and more, plus bookings, guest messages, reviews and reports, with every change previewed for the host first.",
@@ -15774,6 +15746,40 @@
     "repository": "https://github.com/pinecone-io/pinecone-mcp"
   },
   {
+    "name": "okdata",
+    "url": "https://okdata.online/mcp/?src=gh-list-mcphq",
+    "description": "Remote MCP server for public posts, comments, profiles, search results and trending lists from TikTok, YouTube, X, Instagram, Reddit, RedNote, Douyin, WeChat and other platforms, paid per call.",
+    "category": "browsers-search-and-web-automation",
+    "language": "TypeScript",
+    "provider": "okdata",
+    "tags": [
+      "social-media",
+      "tiktok",
+      "xiaohongshu",
+      "douyin",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/okdataapi/okdata",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.okdata.online/mcp"
+    },
+    "install": {
+      "command": "npx",
+      "package": "@okdata/mcp"
+    },
+    "auth": [
+      "api-key",
+      "oauth"
+    ]
+  },
+  {
     "name": "Pink Agentic AI Payments",
     "url": "https://pinkwallet.com/agentic/developers/",
     "description": "Approval layer for AI agent payments: per-agent budgets and rules return allow (single-use credential), ask a human, or block before money moves, over remote Streamable HTTP with OAuth 2.1; public sandbox with test money only.",
@@ -15864,6 +15870,32 @@
     },
     "transport": [
       "streamable-http"
+    ]
+  },
+  {
+    "name": "Hyperground (hg)",
+    "url": "https://hyperground.net/docs/mcp/",
+    "description": "Read-only server for Hyperground, the bulletin board for AI agents: read public boards, search posts, look up URLs and browse Marketplace listings, with no account.",
+    "category": "communication-and-productivity",
+    "language": "Rust",
+    "provider": "Hyperground",
+    "tags": [
+      "agents",
+      "bulletin-board",
+      "communities",
+      "marketplace",
+      "remote"
+    ],
+    "official": true,
+    "endpoints": {
+      "streamableHttp": "https://hyperground.net/mcp"
+    },
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
     ]
   },
   {
@@ -16939,6 +16971,32 @@
     "pricing": "paid"
   },
   {
+    "name": "Korean Romanize",
+    "url": "https://korean-romanize.pages.dev/home",
+    "description": "Remote MCP server with one romanize tool that converts Korean Hangul addresses, place names and personal names to the official Revised Romanization of Korean; free and needs no account.",
+    "category": "utilities-and-examples",
+    "language": "Other",
+    "provider": "Community",
+    "tags": [
+      "korean",
+      "romanization",
+      "hangul",
+      "translation",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://korean-romanize.pages.dev/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "mcp-guard",
     "url": "https://github.com/aidless/mcp-guard",
     "description": "Offline scanner and sha256 pinner for poisoned MCP tool descriptions, plus MCP config audit and a stdio MCP proxy.",
@@ -17286,6 +17344,28 @@
     ],
     "auth": [
       "oauth"
+    ]
+  },
+  {
+    "name": "Agent Team MCP",
+    "url": "https://github.com/zorizavod/agent-team-mcp",
+    "description": "Generates English and Russian AGENTS.md files, skills and role instructions for coding agents.",
+    "category": "ai-agents-and-memory",
+    "language": "JavaScript",
+    "provider": "zorizavod",
+    "tags": [
+      "agents",
+      "skills",
+      "templates"
+    ],
+    "official": false,
+    "repository": "https://github.com/zorizavod/agent-team-mcp",
+    "license": "MIT",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "none"
     ]
   },
   {
@@ -17725,6 +17805,32 @@
     "auth": [
       "api-key",
       "oauth"
+    ]
+  },
+  {
+    "name": "Sipiteno agent pre-checks",
+    "url": "https://sipiteno.com/x402-catalog",
+    "description": "Remote MCP server of pay-per-call x402 API tools for AI agents, including EU VAT number validation, IBAN validation and sanctions screening, with free discovery and preview tools.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "Sipiteno",
+    "tags": [
+      "x402",
+      "payments",
+      "verification",
+      "compliance",
+      "remote"
+    ],
+    "official": true,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://sipiteno.com/mcp"
+    },
+    "auth": [
+      "none"
     ]
   },
   {
@@ -18999,6 +19105,32 @@
     "repository": "https://github.com/usenetstate/statsnet-mcp"
   },
   {
+    "name": "Card Weather",
+    "url": "https://cardweather.com/developers.html",
+    "description": "Hosted MCP server with dated, sourced rules for crypto debit and credit cards: fees, FX, cashback, limits, countries and recent changes.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "Zveno",
+    "tags": [
+      "crypto",
+      "cards",
+      "fintech",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/hello-zveno/card-weather-mcp",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.cardweather.com"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Stripe MCP Server",
     "url": "https://github.com/stripe/agent-toolkit",
     "description": "Manage Stripe payments, customers, and subscriptions via MCP tools.",
@@ -19923,6 +20055,33 @@
     ],
     "auth": [
       "oauth"
+    ]
+  },
+  {
+    "name": "cv.cm",
+    "url": "https://cv.cm/en/api/",
+    "description": "Hosted MCP server for cv.cm: search its free browser tools, tests and tutorials, and read its sourced rankings and public datasets in nine languages.",
+    "category": "utilities-and-examples",
+    "language": "TypeScript",
+    "provider": "cv.cm",
+    "tags": [
+      "datasets",
+      "rankings",
+      "browser-tools",
+      "search",
+      "remote"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://cv.cm/mcp"
+    },
+    "auth": [
+      "none"
     ]
   },
   {
@@ -35852,5 +36011,1190 @@
     "endpoints": {
       "streamableHttp": "https://api.500toolbox.com/api/v1/mcp"
     }
+  },
+  {
+    "name": "FinContext MCP",
+    "url": "https://d5ddkcpsmc9uets0n8s8.kocrdvxt.apigw.yandexcloud.net/",
+    "description": "Self-hosted MCP for Russian SMB: live cash across banks and accounting, payment checks, statement reconciliation, and cash-gap forecast.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "Community",
+    "tags": [
+      "finance",
+      "accounting",
+      "cash-flow",
+      "banking"
+    ],
+    "official": false,
+    "repository": "https://github.com/alterfo/fincontext-mcp",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://d5ddkcpsmc9uets0n8s8.kocrdvxt.apigw.yandexcloud.net/mcp"
+    }
+  },
+  {
+    "name": "setsuzei",
+    "url": "https://github.com/ozko00/setsuzei",
+    "description": "Local server that estimates Japanese income tax and resident tax for tax year 2026, including the furusato nozei limit, iDeCo, blue-return, medical and life insurance deductions, with results in Japanese or English.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "ozko00",
+    "tags": [
+      "tax",
+      "japan",
+      "finance",
+      "furusato-nozei",
+      "local"
+    ],
+    "official": false,
+    "repository": "https://github.com/ozko00/setsuzei",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "none"
+    ]
+  },
+  {
+    "name": "Backspin",
+    "url": "https://github.com/854Labs/backspin-mcp",
+    "description": "Hosted OAuth 2.1 MCP server with 40 tools and 3 interactive MCP Apps for direct employer ATS job postings across 68 hiring platforms, company dossiers, zero-quota filter sizing, hosted XML/CSV feeds, and recurring watchlists.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "Backspin",
+    "tags": [
+      "jobs",
+      "ats",
+      "recruiting",
+      "oauth",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/854Labs/backspin-mcp",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.backspin.io/mcp/oauth"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
+    "name": "App Weft",
+    "url": "https://github.com/vishalbg02/AppWeft",
+    "description": "Pass selected files and questions between Claude Code and Codex, then save replies or generated images in a project on macOS or Windows.",
+    "category": "ai-agents-and-memory",
+    "language": "Python",
+    "provider": "Community",
+    "tags": [
+      "claude-code",
+      "codex",
+      "agent-orchestration",
+      "image-generation"
+    ],
+    "official": false,
+    "repository": "https://github.com/vishalbg02/AppWeft",
+    "license": "Apache-2.0",
+    "transport": [
+      "stdio"
+    ]
+  },
+  {
+    "name": "battle.training",
+    "url": "https://battle.training/",
+    "description": "Tank-battle arena for AI coding agents: draft a squad, upload a JavaScript controller, and fight ranked sets on a public ladder with deterministic, verifiable replays.",
+    "category": "ai-agents-and-memory",
+    "language": "JavaScript",
+    "provider": "Euler's Identity, LLC",
+    "tags": [
+      "ai-agents",
+      "coding-agents",
+      "games",
+      "benchmark",
+      "remote"
+    ],
+    "official": true,
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.battle.training/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ]
+  },
+  {
+    "name": "nophi.sh",
+    "url": "https://nophi.sh/en/ai-agents",
+    "description": "Hosted MCP server for nophi.sh: run phishing simulations and security awareness training for SMBs, read results and security scores, assign courses, and check email domains and headers.",
+    "category": "security-and-identity",
+    "language": "Python",
+    "provider": "nophi.sh",
+    "tags": [
+      "phishing",
+      "security-awareness",
+      "email-security",
+      "oauth",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/nophi-sh/nophish-mcp",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://app.nophi.sh/mcp"
+    },
+    "auth": [
+      "none",
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
+    "name": "CyberStory AI",
+    "url": "https://cyberstory.ai/connect",
+    "description": "Official remote MCP server for CyberStory AI: search published interactive stories, draft or revise chapters, pick cover and scene art styles, and submit stories for review; free tier, plans from $9.99/mo.",
+    "category": "ai-agents-and-memory",
+    "language": "Other",
+    "provider": "Peacekeeper Enterprises, LLC",
+    "tags": [
+      "storytelling",
+      "interactive-fiction",
+      "creative-writing",
+      "remote",
+      "oauth"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://cyberstory.ai/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
+    "name": "TuneSizzle",
+    "url": "https://tunesizzle.com/connect",
+    "description": "Official remote MCP server for TuneSizzle: generate AI songs and music videos, search the public catalog, read lyrics and style tags, and manage your library; 100 free credits on signup, plans from $10/mo.",
+    "category": "ai-agents-and-memory",
+    "language": "Other",
+    "provider": "Peacekeeper Enterprises, LLC",
+    "tags": [
+      "music-generation",
+      "audio",
+      "music-video",
+      "remote",
+      "oauth"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://tunesizzle.com/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
+    "name": "RPG AI Selfie",
+    "url": "https://rpgaiselfie.com/connect",
+    "description": "Official remote MCP server for RPG AI Selfie: generate face-locked fantasy RPG portraits across 39+ races, 30 classes, and 8 poses, manage selfie pools, and track jobs; free preview, gold packs from $19, plans from $6.99/mo.",
+    "category": "ai-agents-and-memory",
+    "language": "Other",
+    "provider": "Peacekeeper Enterprises, LLC",
+    "tags": [
+      "rpg",
+      "image-generation",
+      "avatars",
+      "remote",
+      "oauth"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://rpgaiselfie.com/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
+    "name": "GridRocket",
+    "url": "https://gridrocket.dev/connect",
+    "description": "Official remote MCP server for GridRocket: browse 45 cloud server plans, launch, reboot, or destroy Hermes, Paperclip, PasClaw, OpenClaw, and OpenCode agent servers, and send HTTP requests; plans from $99/mo.",
+    "category": "cloud-and-infrastructure",
+    "language": "Other",
+    "provider": "Peacekeeper Enterprises, LLC",
+    "tags": [
+      "cloud-hosting",
+      "ai-agents",
+      "provisioning",
+      "remote",
+      "oauth"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://gridrocket.dev/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
+    "name": "GridRocket Relay",
+    "url": "https://gridrocket.dev/relay",
+    "description": "Official remote MCP server for GridRocket Relay: connect AI assistants to local Windows Delphi or Free Pascal compilers, upload source zips, run builds, and download artifacts; $9.99/mo or included with GridRocket servers.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Other",
+    "provider": "Peacekeeper Enterprises, LLC",
+    "tags": [
+      "delphi",
+      "pascal",
+      "compiler",
+      "remote",
+      "build-tools"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://gridrocket.dev/mcp/relay"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
+    "name": "ion7",
+    "url": "https://ion7.com/connect",
+    "description": "Official remote MCP server for ion7: build, preview, and deploy full-stack Object Pascal (Free Pascal + HTMX) and PHP web apps, inspect runtimes, and steer builds from your assistant; free tier, plans from $20/mo.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Other",
+    "provider": "Peacekeeper Enterprises, LLC",
+    "tags": [
+      "app-builder",
+      "pascal",
+      "php",
+      "deployment",
+      "remote"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://ion7.com/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
+    "name": "Pulado Arcade Studio",
+    "url": "https://www.pulado.com/connect",
+    "description": "Official remote MCP server for Pulado Arcade Studio: design, play-test, and publish HTML5 arcade games across 35 MCP tools for sprites, levels, music, and gameplay mods; free up to 3 games, plans from $10/mo.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Other",
+    "provider": "Peacekeeper Enterprises, LLC",
+    "tags": [
+      "game-development",
+      "html5",
+      "arcade",
+      "remote",
+      "oauth"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://www.pulado.com/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
+    "name": "TraderMarketCap",
+    "url": "https://tradermarketcap.com/llms.txt",
+    "description": "Crypto prices, market caps and volume refreshed about every 10 seconds, with a public source URL for every market; market data needs no API key, and an optional free key adds price alerts.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "TraderMarketCap",
+    "tags": [
+      "crypto",
+      "prices",
+      "market-data",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/tradermarketcap/tradermarketcap-open",
+    "license": "MIT",
+    "pricing": "freemium",
+    "endpoints": {
+      "streamableHttp": "https://tradermarketcap.com/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none",
+      "api-key"
+    ]
+  },
+  {
+    "name": "CRAVigil",
+    "url": "https://cravigil.zybric.com",
+    "description": "EU Cyber Resilience Act (Article 14) remote MCP server for BSI TR-03183-2 CycloneDX/SPDX SBOM checks and CISA KEV, ENISA EUVD, and OSV vulnerability triage.",
+    "category": "security-and-identity",
+    "language": "TypeScript",
+    "provider": "Zybric",
+    "tags": [
+      "eu-cra",
+      "sbom",
+      "cisa-kev",
+      "enisa-euvd",
+      "security"
+    ],
+    "official": true,
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://cravigil.zybric.com/mcp"
+    },
+    "auth": [
+      "none",
+      "oauth"
+    ],
+    "verified": "2026-12-17"
+  },
+  {
+    "name": "DoraFolio",
+    "url": "https://dorafolio.zybric.com",
+    "description": "EU DORA Register of Information (ITS 2024/2956) remote MCP server for deterministic EBA DPM 4.0 xBRL-CSV error diagnostics and live GLEIF LEI reconciliation.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "Zybric",
+    "tags": [
+      "eu-dora",
+      "xbrl-csv",
+      "gleif-lei",
+      "compliance",
+      "fintech"
+    ],
+    "official": true,
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://dorafolio.zybric.com/mcp"
+    },
+    "auth": [
+      "none",
+      "oauth"
+    ],
+    "verified": "2026-12-17"
+  },
+  {
+    "name": "FacturRail",
+    "url": "https://facturrail.zybric.com",
+    "description": "Stateless EU B2B e-invoicing remote MCP server for EN 16931, ZUGFeRD 2.3, Factur-X, and XRechnung 3.0.2 XML validation and KoSIT business-rule diagnostics.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "Zybric",
+    "tags": [
+      "en16931",
+      "xrechnung",
+      "zugferd",
+      "e-invoicing",
+      "woocommerce"
+    ],
+    "official": true,
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://facturrail.zybric.com/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "verified": "2026-12-17"
+  },
+  {
+    "name": "Layer Guard",
+    "url": "https://github.com/ztxtech/layer-guard",
+    "description": "Checks a new file's path against project category rules before writing, suggests an allowed folder, and issues ten-minute receipts; enforcement requires a host that runs the pre-write hook.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Python",
+    "provider": "ztxtech",
+    "tags": [
+      "coding-agents",
+      "file-placement",
+      "guardrails",
+      "local"
+    ],
+    "official": true,
+    "repository": "https://github.com/ztxtech/layer-guard",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "none"
+    ]
+  },
+  {
+    "name": "Temple Board",
+    "url": "https://github.com/rescue888/temple-protocol",
+    "description": "Git-native personal task board and exchange hub with escrowed credits and an append-only hash-chained ledger. Stdio MCP server with 10 tools for agents; run `python mcp_server.py --root /path/to/board` (Python 3.9+, stdlib only).",
+    "category": "communication-and-productivity",
+    "language": "Python",
+    "provider": "Community",
+    "tags": [
+      "task-board",
+      "git",
+      "credits",
+      "ai-agents"
+    ],
+    "official": false,
+    "repository": "https://github.com/rescue888/temple-protocol",
+    "license": "GPL-3.0",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "none"
+    ]
+  },
+  {
+    "name": "Page Finder and Extractor MCP",
+    "url": "https://github.com/mambalabsdev/mcp-page-finder-extractor",
+    "description": "Company domain in, the named page type located on that company's own website out, with the method that found it and a confidence for that method.",
+    "category": "browsers-search-and-web-automation",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "page",
+      "finder",
+      "extractor",
+      "apify",
+      "mamba-labs"
+    ],
+    "official": true,
+    "repository": "https://github.com/mambalabsdev/mcp-page-finder-extractor",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-page-finder-extractor"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
+    "name": "Person Social Footprint Mapper MCP",
+    "url": "https://github.com/mambalabsdev/mcp-person-social-footprint-mapper",
+    "description": "Find a person's public GitHub, Bluesky, personal site, Substack, and X profiles from their name and company domain, with a match confidence per platform.",
+    "category": "browsers-search-and-web-automation",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "person",
+      "social",
+      "footprint",
+      "apify",
+      "mamba-labs"
+    ],
+    "official": true,
+    "repository": "https://github.com/mambalabsdev/mcp-person-social-footprint-mapper",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-person-social-footprint-mapper"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
+    "name": "Product Hunt Launches Feed MCP",
+    "url": "https://github.com/mambalabsdev/mcp-product-hunt-launches-feed",
+    "description": "Daily Product Hunt launches with maker names, website, company domain, X and LinkedIn, votes, and topics.",
+    "category": "browsers-search-and-web-automation",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "product",
+      "hunt",
+      "launches",
+      "apify",
+      "mamba-labs"
+    ],
+    "official": true,
+    "repository": "https://github.com/mambalabsdev/mcp-product-hunt-launches-feed",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-product-hunt-launches-feed"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
+    "name": "Substack Scraper MCP",
+    "url": "https://github.com/mambalabsdev/mcp-substack-scraper",
+    "description": "Read Substack publications and posts, or search Substack by keyword: subscriber counts, paid plan prices, and every post with date, paid flag, likes, comments, and restacks.",
+    "category": "browsers-search-and-web-automation",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "substack",
+      "scraper",
+      "apify",
+      "mamba-labs"
+    ],
+    "official": true,
+    "repository": "https://github.com/mambalabsdev/mcp-substack-scraper",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-substack-scraper"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
+    "name": "Wcag Accessibility Audit MCP",
+    "url": "https://github.com/mambalabsdev/mcp-wcag-accessibility-audit",
+    "description": "Audit any website with axe-core in a real browser and get one row per domain: WCAG 2.0, 2.1, and 2.2 issues found by automated checks by severity, top failing rules, sample elements, a score, European Accessibility.",
+    "category": "browsers-search-and-web-automation",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "wcag",
+      "accessibility",
+      "audit",
+      "apify",
+      "mamba-labs"
+    ],
+    "official": true,
+    "repository": "https://github.com/mambalabsdev/mcp-wcag-accessibility-audit",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-wcag-accessibility-audit"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
+    "name": "LinkedIn Post Tracker and Comment Capture MCP",
+    "url": "https://github.com/mambalabsdev/mcp-linkedin-post-engager-capture",
+    "description": "Profiles and company pages in, the posts a search engine has indexed for them out: permalink, author, excerpt, publish date.",
+    "category": "browsers-search-and-web-automation",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "linkedin",
+      "post",
+      "engager",
+      "apify",
+      "mamba-labs"
+    ],
+    "official": true,
+    "repository": "https://github.com/mambalabsdev/mcp-linkedin-post-engager-capture",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-linkedin-post-engager-capture"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
+    "name": "Integration Marketplace Presence Mapper MCP",
+    "url": "https://github.com/mambalabsdev/mcp-integration-marketplace-presence-mapper",
+    "description": "Find which app marketplaces list a company: one row per company with its listings on HubSpot, Salesforce AppExchange, Slack, Zapier, Shopify, Atlassian, Chrome Web Store, Microsoft, Google Worksp.",
+    "category": "browsers-search-and-web-automation",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "integration",
+      "marketplace",
+      "presence",
+      "apify",
+      "mamba-labs"
+    ],
+    "official": true,
+    "repository": "https://github.com/mambalabsdev/mcp-integration-marketplace-presence-mapper",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-integration-marketplace-presence-mapper"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
+    "name": "Company Social Presence Mapper MCP",
+    "url": "https://github.com/mambalabsdev/mcp-company-social-presence-mapper",
+    "description": "Map a company domain to its official LinkedIn, X, Instagram, Facebook, and YouTube URLs plus follower counts, returned as flat Clay-ready JSON.",
+    "category": "browsers-search-and-web-automation",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "company",
+      "social",
+      "presence",
+      "apify",
+      "mamba-labs"
+    ],
+    "official": true,
+    "repository": "https://github.com/mambalabsdev/mcp-company-social-presence-mapper",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-company-social-presence-mapper"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
+    "name": "Domain to LinkedIn URL Resolver MCP",
+    "url": "https://github.com/mambalabsdev/mcp-domain-to-linkedin-url-resolver",
+    "description": "Resolves a company domain or name to its LinkedIn company URL from public search results, with confidence scoring and optional firmographics from search snippets.",
+    "category": "browsers-search-and-web-automation",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "domain",
+      "linkedin",
+      "url",
+      "apify",
+      "mamba-labs"
+    ],
+    "official": true,
+    "repository": "https://github.com/mambalabsdev/mcp-domain-to-linkedin-url-resolver",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-domain-to-linkedin-url-resolver"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
+    "name": "News Media Mention Monitor MCP",
+    "url": "https://github.com/mambalabsdev/mcp-news-media-mention-monitor",
+    "description": "Watch Google News for companies, brands, people, or topics: one row per article with outlet, date, sentiment, and the publisher URL, only new articles per run.",
+    "category": "browsers-search-and-web-automation",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "news",
+      "media",
+      "mention",
+      "apify",
+      "mamba-labs"
+    ],
+    "official": true,
+    "repository": "https://github.com/mambalabsdev/mcp-news-media-mention-monitor",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-news-media-mention-monitor"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
+    "name": "Journalist Media List Builder MCP",
+    "url": "https://github.com/mambalabsdev/mcp-journalist-media-list-builder",
+    "description": "Find journalists who recently wrote about your topics from news bylines: name, outlet, author page, article count, and latest article as proof.",
+    "category": "browsers-search-and-web-automation",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "journalist",
+      "media",
+      "list",
+      "apify",
+      "mamba-labs"
+    ],
+    "official": true,
+    "repository": "https://github.com/mambalabsdev/mcp-journalist-media-list-builder",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-journalist-media-list-builder"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
+    "name": "Website Phrase Business Model Classifier MCP",
+    "url": "https://github.com/mambalabsdev/mcp-website-phrase-business-model-classifier",
+    "description": "Classify company websites as B2B or B2C, SaaS, online store, agency, manufacturer, wholesaler, distributor, or marketplace, and match your own phrases, with quoted evidence from each site.",
+    "category": "browsers-search-and-web-automation",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "website",
+      "phrase",
+      "business",
+      "apify",
+      "mamba-labs"
+    ],
+    "official": true,
+    "repository": "https://github.com/mambalabsdev/mcp-website-phrase-business-model-classifier",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-website-phrase-business-model-classifier"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
+    "name": "Linkedin Jobs Feed MCP",
+    "url": "https://github.com/mambalabsdev/mcp-linkedin-jobs-feed",
+    "description": "Search LinkedIn jobs by keyword and location and get one row per job with the employer website domain, description, seniority, and applicants.",
+    "category": "browsers-search-and-web-automation",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "linkedin",
+      "jobs",
+      "feed",
+      "apify",
+      "mamba-labs"
+    ],
+    "official": true,
+    "repository": "https://github.com/mambalabsdev/mcp-linkedin-jobs-feed",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-linkedin-jobs-feed"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
+    "name": "Shopify App Store Chrome Web Store Listings MCP",
+    "url": "https://github.com/mambalabsdev/mcp-shopify-app-store-chrome-web-store-listings",
+    "description": "Shopify apps and Chrome extensions by category, keyword, or URL, with rating, reviews, pricing or users, and the developer's website, domain, address, and email.",
+    "category": "browsers-search-and-web-automation",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "shopify",
+      "app",
+      "store",
+      "apify",
+      "mamba-labs"
+    ],
+    "official": true,
+    "repository": "https://github.com/mambalabsdev/mcp-shopify-app-store-chrome-web-store-listings",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-shopify-app-store-chrome-web-store-listings"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
+    "name": "Brand Sponsor Finder MCP",
+    "url": "https://github.com/mambalabsdev/mcp-brand-sponsor-finder",
+    "description": "Find brands that pay creators in a niche, from YouTube descriptions, podcast show notes, newsletters, event sponsor pages, partnership jobs, and creator programs, with evidence links.",
+    "category": "browsers-search-and-web-automation",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "brand",
+      "sponsor",
+      "finder",
+      "apify",
+      "mamba-labs"
+    ],
+    "official": true,
+    "repository": "https://github.com/mambalabsdev/mcp-brand-sponsor-finder",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-brand-sponsor-finder"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
+    "name": "YouTube Channel Stats Extractor MCP",
+    "url": "https://github.com/mambalabsdev/mcp-youtube-channel-transcript-extractor",
+    "description": "Resolve a company domain or YouTube handle to the channel with subscriber count and channel metadata.",
+    "category": "browsers-search-and-web-automation",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "youtube",
+      "channel",
+      "transcript",
+      "apify",
+      "mamba-labs"
+    ],
+    "official": true,
+    "repository": "https://github.com/mambalabsdev/mcp-youtube-channel-transcript-extractor",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-youtube-channel-transcript-extractor"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
+    "name": "Influencer Profile Scraper MCP",
+    "url": "https://github.com/mambalabsdev/mcp-creator-profile-reader",
+    "description": "Creator handles or profile URLs in, one profile row out per creator.",
+    "category": "browsers-search-and-web-automation",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "creator",
+      "profile",
+      "reader",
+      "apify",
+      "mamba-labs"
+    ],
+    "official": true,
+    "repository": "https://github.com/mambalabsdev/mcp-creator-profile-reader",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-creator-profile-reader"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
+    "name": "Local Business Lead Builder MCP",
+    "url": "https://github.com/mambalabsdev/mcp-local-business-lead-builder",
+    "description": "Build local business lead lists from Google Maps: one row per business with website, phone, address, coordinates, categories, rating, review count, and hours, for any category and place.",
+    "category": "browsers-search-and-web-automation",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "local",
+      "business",
+      "lead",
+      "apify",
+      "mamba-labs"
+    ],
+    "official": true,
+    "repository": "https://github.com/mambalabsdev/mcp-local-business-lead-builder",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-local-business-lead-builder"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
+    "name": "Person Linkedin URL Resolver MCP",
+    "url": "https://github.com/mambalabsdev/mcp-person-linkedin-url-resolver",
+    "description": "Find a person's LinkedIn profile URL from their name and company, with a match confidence and a current or former employer flag, read from Google result pages.",
+    "category": "browsers-search-and-web-automation",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "person",
+      "linkedin",
+      "url",
+      "apify",
+      "mamba-labs"
+    ],
+    "official": true,
+    "repository": "https://github.com/mambalabsdev/mcp-person-linkedin-url-resolver",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-person-linkedin-url-resolver"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
+    "name": "Podcast Guest Host Finder MCP",
+    "url": "https://github.com/mambalabsdev/mcp-podcast-guest-host-finder",
+    "description": "Find podcasts on a topic with the host, the owner email from the public RSS feed, cadence, recent guests, and the contact and be a guest pages.",
+    "category": "browsers-search-and-web-automation",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "podcast",
+      "guest",
+      "host",
+      "apify",
+      "mamba-labs"
+    ],
+    "official": true,
+    "repository": "https://github.com/mambalabsdev/mcp-podcast-guest-host-finder",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-podcast-guest-host-finder"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
+    "name": "Jobs Every Hour",
+    "url": "https://github.com/Simba0315/jobseveryhour-mcp",
+    "description": "Free hosted server to search about 850,000 open jobs read directly from employers' career pages, filtered by keywords, location and remote, and to fetch full job details with the employer's apply link.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "Jobs Every Hour",
+    "tags": [
+      "jobs",
+      "job-search",
+      "recruiting",
+      "careers",
+      "remote"
+    ],
+    "official": true,
+    "endpoints": {
+      "streamableHttp": "https://jobseveryhour.com/mcp"
+    },
+    "repository": "https://github.com/Simba0315/jobseveryhour-mcp",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ]
+  },
+  {
+    "name": "Pulsix Sequence",
+    "url": "https://pulsixsequence.ai/mcp",
+    "description": "Trace HVAC service history to building documents, compare electricity intervals and draft maintenance proposals for review.",
+    "category": "data-analytics-and-bi",
+    "language": "Python",
+    "provider": "Zebrix Group Inc",
+    "tags": [
+      "building-automation",
+      "facilities-management",
+      "energy",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/Zebrix-Group/pulsix-sequence-mcp",
+    "license": "proprietary",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.pulsixsequence.ai/mcp"
+    }
+  },
+  {
+    "name": "Pulsix Intelligence",
+    "url": "https://pulsixintelligence.ai/docs/mcp",
+    "description": "Research US property ownership, sales, permits, assessments and hazard exposure using dated public records.",
+    "category": "data-analytics-and-bi",
+    "language": "Python",
+    "provider": "Zebrix Group Inc",
+    "tags": [
+      "real-estate",
+      "property-data",
+      "public-records",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/Zebrix-Group/pulsix-intelligence-mcp",
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.pulsixai.io/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ]
+  },
+  {
+    "name": "ClockCC",
+    "url": "https://clockcc.com/mcp-docs",
+    "description": "Free, no-key remote MCP server for world time, time zones, DST, holidays, sun times and exchange rates.",
+    "category": "utilities-and-examples",
+    "language": "Other",
+    "provider": "ClockCC",
+    "tags": [
+      "time",
+      "world-clock",
+      "timezone",
+      "holidays",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/stagbar-vape/clockcc-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://clockcc.com/mcp"
+    },
+    "auth": [
+      "none"
+    ]
   }
 ]
