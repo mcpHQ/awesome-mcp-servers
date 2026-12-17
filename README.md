@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1489-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1511-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -44,14 +44,14 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Official and Reference Servers](#official-and-reference) (11)
 - [Databases and Storage](#databases-and-storage) (20)
 - [Developer Tools and Code Intelligence](#developer-tools-and-code-intelligence) (159)
-- [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (145)
+- [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (165)
 - [Filesystems and Documents](#filesystems-and-documents) (49)
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (52)
 - [Communication and Productivity](#communication-and-productivity) (209)
 - [AI, Agents, and Memory](#ai-agents-and-memory) (145)
 - [Data, Analytics, and BI](#data-analytics-and-bi) (213)
 - [Legal and Court Data](#legal-and-court-data) (16)
-- [Security and Identity](#security-and-identity) (70)
+- [Security and Identity](#security-and-identity) (71)
 - [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (317)
 - [Utilities and Examples](#utilities-and-examples) (79)
 - [Logistics and Shipping](#logistics-and-shipping) (5)
@@ -487,14 +487,14 @@ Browse the web, scrape content, search, and automate browser interactions.
   `proxy` `residential-proxy` `x402` `remote`
 - **[AI Resources](https://github.com/Drix10/ai-resources/tree/main/mcp)** `Official` `JavaScript` — Search and read dated AI news briefings on model releases, dev tools, funding rounds and research, each linking to the original post; no API key. ([source](https://github.com/Drix10/ai-resources))  
   `ai-news` `search` `research` `citations`
-- **[AI观潮 News MCP](https://aiguanchao.com/en/agent)** `Official` `Go` — Curated AI news, daily briefs, trending stories and an LLM leaderboard; summaries in Chinese with source links. Needs a personal token (free daily quota).  
-  `news` `ai-news` `chinese` `remote`
 - **[AIDriveLab AI News](https://github.com/aidrivelab/ai-news-mcp)** `TypeScript` — Searches AI industry news and retrieves daily, weekly, and monthly briefings with trending topics.  
   `news` `search` `chinese` `remote`
 - **[AIHOT](https://aihot.news/agent?tab=mcp)** `Official` `TypeScript` — Searches Chinese-language AI industry news and retrieves daily, weekly, and monthly briefings. ([source](https://github.com/KKKKhazix/AIHOT))  
   `news` `search` `chinese` `remote`
 - **[AIPayGen](https://aipaygen.com/start)** `Official` `TypeScript` — Pay-per-call tools for agents: web and company intel, crypto, media. Free API key with no card, or pay per call in USDC with x402. ([source](https://github.com/Damien829/aipaygen))  
   `web-search` `company-intel` `x402` `remote`
+- **[AI观潮 News MCP](https://aiguanchao.com/en/agent)** `Official` `Go` — Curated AI news, daily briefs, trending stories and an LLM leaderboard; summaries in Chinese with source links. Needs a personal token (free daily quota).  
+  `news` `ai-news` `chinese` `remote`
 - **[Allscreenshots](https://github.com/allscreenshots/allscreenshots-plugin)** `Official` `Python` — Captures website screenshots, runs bulk captures, and manages screenshot schedules and history via the Allscreenshots API; available as a local Python server or a remote endpoint.  
   `screenshot` `web-capture` `remote`
 - **[Apify MCP Server](https://github.com/apify/apify-mcp-server)** `Official` `TypeScript` — Run Apify Actors and extract web datasets at scale.  
@@ -513,6 +513,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `search` `research` `science` `literature`
 - **[Bowmark](https://github.com/bowmark-ai/mcp)** `Official` `Python` — Remote MCP server that gives agents typed, tested functions for live websites such as LinkedIn, YouTube, Amazon and flight search.  
   `web-data` `websites` `remote` `agents`
+- **[Brand Sponsor Finder MCP](https://github.com/mambalabsdev/mcp-brand-sponsor-finder)** `Official` `TypeScript` — Find brands that pay creators in a niche, from YouTube descriptions, podcast show notes, newsletters, event sponsor pages, partnership jobs, and creator programs, with evidence links.  
+  `brand` `sponsor` `finder` `apify` `mamba-labs`
 - **[Brave Search MCP Server](https://github.com/brave/brave-search-mcp-server)** `Official` `TypeScript` — Privacy-focused web and local search through the Brave Search API.  
   `search` `privacy` `web`
 - **[Browser MCP](https://github.com/browsermcp/mcp)** `Official` `TypeScript` — Automate a local Chrome browser from MCP-compatible AI clients.  
@@ -549,6 +551,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `deep-research` `web-search` `research` `ai-agents` `local-first`
 - **[CodeTrendy](https://codetrendy.com/mcp)** `Official` `TypeScript` — Read-only MCP server for the CodeTrendy startup discovery directory: search 682 listed websites, SaaS and AI tools, read full listing profiles, find alternatives to a product and see what is trending; no API key, no account.  
   `search` `directory` `startups` `remote`
+- **[Company Social Presence Mapper MCP](https://github.com/mambalabsdev/mcp-company-social-presence-mapper)** `Official` `TypeScript` — Map a company domain to its official LinkedIn, X, Instagram, Facebook, and YouTube URLs plus follower counts, returned as flat Clay-ready JSON.  
+  `company` `social` `presence` `apify` `mamba-labs`
 - **[Compare the Cloud](https://mcp.comparethecloud.net)** `Official` `TypeScript` — Read-only UK B2B technology provider directory (20,000+ cloud, MSP, cybersecurity and AI vendors) with Compare the Cloud articles, news and expert opinion, through 10 search and lookup tools. ([source](https://github.com/danielctc/comparethecloud-mcp))  
   `directory` `b2b` `uk` `cloud` `remote`
 - **[ContHunt](https://github.com/Synthenova/conthunt-mcp)** `Official` `Other` — Discover and research viral social content on TikTok, Instagram Reels, and YouTube Shorts.  
@@ -565,6 +569,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `social-media` `china` `douyin` `xiaohongshu` `remote`
 - **[Desearch](https://github.com/Desearch-ai/mcp-desearch)** `Official` `JavaScript` — AI search across the web, X (Twitter), Reddit, Hacker News, arXiv and Wikipedia, plus web search, page extraction and X data tools for agents.  
   `search` `web-search` `x` `remote`
+- **[Domain to LinkedIn URL Resolver MCP](https://github.com/mambalabsdev/mcp-domain-to-linkedin-url-resolver)** `Official` `TypeScript` — Resolves a company domain or name to its LinkedIn company URL from public search results, with confidence scoring and optional firmographics from search snippets.  
+  `domain` `linkedin` `url` `apify` `mamba-labs`
 - **[easi.run](https://docs.easi.run)** `Rust` — Self-hosted Chrome sessions for AI agents via MCP or REST, with live viewing and human takeover for sign-in, 2FA and approvals. ([source](https://github.com/julianosig/easi.run))  
   `browser-automation` `chrome` `self-hosted` `human-in-the-loop`
 - **[editin-record](https://editin.app/tools/ai-screen-recorder)** `Official` `TypeScript` — Open-source AI screen recorder MCP. Agents record 60 fps web demos with auto-zoom and 16:9, 9:16 or 1:1 exports. Runs locally over stdio (`npx -y editin-record mcp`) with no account or watermark. ([source](https://github.com/editin-labs/editin-record))  
@@ -611,6 +617,12 @@ Browse the web, scrape content, search, and automate browser interactions.
   `research` `citations` `remote` `oauth`
 - **[Impact Relay](https://impact-relay.com/docs/mcp)** `Official` `Other` — Hosted MCP servers on one Impact Relay API key: Search (web search, X search, and a multi-agent research tool that returns a cited report) and Creative Studio (image and video generation), each served over Streamable HTTP.  
   `web-search` `research` `image-generation` `video-generation` `remote`
+- **[Influencer Profile Scraper MCP](https://github.com/mambalabsdev/mcp-creator-profile-reader)** `Official` `TypeScript` — Creator handles or profile URLs in, one profile row out per creator.  
+  `creator` `profile` `reader` `apify` `mamba-labs`
+- **[Integration Marketplace Presence Mapper MCP](https://github.com/mambalabsdev/mcp-integration-marketplace-presence-mapper)** `Official` `TypeScript` — Find which app marketplaces list a company: one row per company with its listings on HubSpot, Salesforce AppExchange, Slack, Zapier, Shopify, Atlassian, Chrome Web Store, Microsoft, Google Worksp.  
+  `integration` `marketplace` `presence` `apify` `mamba-labs`
+- **[Journalist Media List Builder MCP](https://github.com/mambalabsdev/mcp-journalist-media-list-builder)** `Official` `TypeScript` — Find journalists who recently wrote about your topics from news bylines: name, outlet, author page, article count, and latest article as proof.  
+  `journalist` `media` `list` `apify` `mamba-labs`
 - **[Karma.Domains Expired Domains](https://karma.domains/en/expired-domains-mcp/)** `Official` `Other` — Hosted server to search expired, auction and backorder domains with SEO metrics, Wayback history and live WHOIS/DNS checks; OAuth or API key, Pro plan required.  
   `domains` `seo` `expired-domains` `whois`
 - **[Keenable MCP Server](https://github.com/keenableai/keenable-mcp)** `Official` `JavaScript` — Web search over Keenable's own index and page fetch as clean Markdown, with site and date filters; hosted remote server.  
@@ -623,8 +635,14 @@ Browse the web, scrape content, search, and automate browser interactions.
   `product-discovery` `recommendations` `read-only` `remote`
 - **[LinkBunny Placement Checker](https://getlinkbunny.com/tools/backlink-placement-checker)** `Official` `TypeScript` — Free hosted MCP that fetches one public page and checks it for one expected backlink: anchor text, rel values including nofollow, and the declared canonical. No account or API key.  
   `seo` `backlinks` `link-checker` `nofollow` `remote`
+- **[Linkedin Jobs Feed MCP](https://github.com/mambalabsdev/mcp-linkedin-jobs-feed)** `Official` `TypeScript` — Search LinkedIn jobs by keyword and location and get one row per job with the employer website domain, description, seniority, and applicants.  
+  `linkedin` `jobs` `feed` `apify` `mamba-labs`
 - **[LinkedIn Post Topic Review](https://apify.com/apifmcpfactory/linkedin-post-topic-review)** `Other` — Review LinkedIn post leads with matching topics, original rank and direct source links.  
   `linkedin` `topic-research` `remote`
+- **[LinkedIn Post Tracker and Comment Capture MCP](https://github.com/mambalabsdev/mcp-linkedin-post-engager-capture)** `Official` `TypeScript` — Profiles and company pages in, the posts a search engine has indexed for them out: permalink, author, excerpt, publish date.  
+  `linkedin` `post` `engager` `apify` `mamba-labs`
+- **[Local Business Lead Builder MCP](https://github.com/mambalabsdev/mcp-local-business-lead-builder)** `Official` `TypeScript` — Build local business lead lists from Google Maps: one row per business with website, phone, address, coordinates, categories, rating, review count, and hours, for any category and place.  
+  `local` `business` `lead` `apify` `mamba-labs`
 - **[looot](https://github.com/loootai/looot-mcp)** `Official` `TypeScript` — Hosted remote MCP server to search, price and run 2,500+ data API endpoints from 90+ providers with one key and a prepaid balance.  
   `data` `enrichment` `search` `api-gateway`
 - **[Lordevo Shop](https://shop.lordevo.com)** `Official` `Other` — Hosted pay-per-call MCP server with 64 tools for website, DNS, SEO and data checks, paid in USDC on Base via x402; no account or API key. ([source](https://github.com/forbot26/lordevo-shop-mcp))  
@@ -647,16 +665,28 @@ Browse the web, scrape content, search, and automate browser interactions.
   `software-discovery` `directory` `search` `remote` `oauth`
 - **[News Coverage Evidence](https://apify.com/apifmcpfactory/news-coverage-evidence)** `Other` — Find source-linked GDELT coverage and GOV.UK announcements with dates and coverage notes.  
   `news-research` `source-verification` `remote`
+- **[News Media Mention Monitor MCP](https://github.com/mambalabsdev/mcp-news-media-mention-monitor)** `Official` `TypeScript` — Watch Google News for companies, brands, people, or topics: one row per article with outlet, date, sentiment, and the publisher URL, only new articles per run.  
+  `news` `media` `mention` `apify` `mamba-labs`
 - **[No Stairs Please](https://nostairsplease.com/mcp)** `Official` `TypeScript` — Search 4,300+ under-400-capacity North American live music venues, room capacities, booking contacts, and tour routing via Streamable HTTP.  
   `live-music` `venues` `touring` `directory` `remote`
 - **[OpenData Best Web Data](https://github.com/kaneliu120/opendata-best-web-data-mcp)** `Official` `Python` — Remote MCP server with 298 tools for real-time structured data from 170 public websites (ecommerce, travel, jobs, real estate, local business). Pay per call in USDC via x402, priced per row; no account or API key.  
   `web-data` `structured-data` `x402` `ecommerce` `real-estate`
 - **[Outscraper MCP](https://mcp.outscraper.com/)** `Official` `TypeScript` — Business catalog search, Google Maps scraping, reviews, and enrichment through a local Node bridge using an API key or the hosted OAuth MCP endpoint. ([source](https://github.com/outscraper/outscraper-mcp-server))  
   `business-data` `google-maps` `reviews` `enrichment` `web-scraping`
+- **[Page Finder and Extractor MCP](https://github.com/mambalabsdev/mcp-page-finder-extractor)** `Official` `TypeScript` — Company domain in, the named page type located on that company's own website out, with the method that found it and a confidence for that method.  
+  `page` `finder` `extractor` `apify` `mamba-labs`
 - **[Perceptlayer](https://docs.perceptlayer.com/ai-agents)** `Official` `JavaScript` — Searches and calls 1,659 data endpoints across 248 websites (maps, real estate, jobs, travel, search) over a hosted MCP endpoint and returns structured JSON; free tier included.  
   `web-data` `web-scraping` `structured-data` `search` `remote`
+- **[Person Linkedin URL Resolver MCP](https://github.com/mambalabsdev/mcp-person-linkedin-url-resolver)** `Official` `TypeScript` — Find a person's LinkedIn profile URL from their name and company, with a match confidence and a current or former employer flag, read from Google result pages.  
+  `person` `linkedin` `url` `apify` `mamba-labs`
+- **[Person Social Footprint Mapper MCP](https://github.com/mambalabsdev/mcp-person-social-footprint-mapper)** `Official` `TypeScript` — Find a person's public GitHub, Bluesky, personal site, Substack, and X profiles from their name and company domain, with a match confidence per platform.  
+  `person` `social` `footprint` `apify` `mamba-labs`
 - **[Playwright MCP](https://github.com/microsoft/playwright-mcp)** `Official` `TypeScript` — Official Microsoft Playwright server for browser automation via accessibility snapshots.  
   `browser` `playwright` `automation`
+- **[Podcast Guest Host Finder MCP](https://github.com/mambalabsdev/mcp-podcast-guest-host-finder)** `Official` `TypeScript` — Find podcasts on a topic with the host, the owner email from the public RSS feed, cadence, recent guests, and the contact and be a guest pages.  
+  `podcast` `guest` `host` `apify` `mamba-labs`
+- **[Product Hunt Launches Feed MCP](https://github.com/mambalabsdev/mcp-product-hunt-launches-feed)** `Official` `TypeScript` — Daily Product Hunt launches with maker names, website, company domain, X and LinkedIn, votes, and topics.  
+  `product` `hunt` `launches` `apify` `mamba-labs`
 - **[Professional People Evidence Search](https://apify.com/apifmcpfactory/professional-people-evidence-search)** `Other` — Find a bounded list of people with public employer evidence and a source link for each match.  
   `company-research` `source-evidence` `remote`
 - **[Proxies.sx](https://agents.proxies.sx/mcp/)** `Official` `TypeScript` — Mobile and residential proxies for agents, metered per GB: check live stock by country, build rotating or sticky HTTP and SOCKS5 proxy URLs, rotate IPs, read usage and gateway errors, and rent a dedicated 4G/5G modem by day, week or month. ([source](https://github.com/bolivian-peru/proxies-sx-mcp-server))  
@@ -687,6 +717,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `claude` `cursor` `google-search-console` `seo`
 - **[Selan MCP Extension](https://selan.ai/browser?utm_source=mcphq&utm_medium=directory&utm_campaign=extension-mcp)** `Official` `Other` — Chrome extension plus hosted MCP server that lets MCP clients open and use tabs in your own signed-in Chrome, only in its own tab group and only on sites you allow; free, no account.  
   `chrome` `browser` `automation` `hosted`
+- **[Shopify App Store Chrome Web Store Listings MCP](https://github.com/mambalabsdev/mcp-shopify-app-store-chrome-web-store-listings)** `Official` `TypeScript` — Shopify apps and Chrome extensions by category, keyword, or URL, with rating, reviews, pricing or users, and the developer's website, domain, address, and email.  
+  `shopify` `app` `store` `apify` `mamba-labs`
 - **[Shortlist SaaS](https://shortlistsaas.com/mcp-server?ref=mcphq)** `Official` `TypeScript` — Search SaaS listings, rank products against a stated need, retrieve listing details, and list categories through a free remote MCP server. ([source](https://github.com/ByteFinch-Technologies/shortlist-mcp))  
   `saas` `software-discovery` `search` `remote`
 - **[SitePatent](https://sitepatent.com/mcp)** `Official` `TypeScript` — Read-only MCP server for the SitePatent product discovery directory: search the websites, SaaS and AI tools listed there, read full listing profiles, find alternatives to a product and see what is trending; no API key, no account.  
@@ -709,6 +741,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `web-data` `structured-data` `enrichment` `remote`
 - **[StaticBox Staging Checks](https://staticbox.co/staging?ref=mcphq_staging)** `Official` `JavaScript` — Check verified staging pages in hosted Chrome for page errors, failed requests, and layout issues, with a report and screenshot. ([source](https://github.com/staticbox-co/staticbox-staging-checks))  
   `browser` `testing` `staging` `ci-cd`
+- **[Substack Scraper MCP](https://github.com/mambalabsdev/mcp-substack-scraper)** `Official` `TypeScript` — Read Substack publications and posts, or search Substack by keyword: subscriber counts, paid plan prices, and every post with date, paid flag, likes, comments, and restacks.  
+  `substack` `scraper` `apify` `mamba-labs`
 - **[Tapline](https://tapline.sh/docs/mcp)** `Official` `Other` — Structured JSON from YouTube, Airbnb, TikTok, Instagram, Facebook, LinkedIn, Zillow and Google Maps. ([source](https://github.com/TaplineData/tapline-mcp))  
   `web-scraping` `data-extraction` `hosted` `oauth`
 - **[Tavily MCP Server](https://github.com/tavily-ai/tavily-mcp)** `Official` `Python` — AI-native search and content extraction for research agents.  
@@ -735,12 +769,16 @@ Browse the web, scrape content, search, and automate browser interactions.
   `seo` `ai-crawlers` `remote` `stdio`
 - **[Wall MCP for Independent Products](https://wall.sololemonx.com/en/mcp-guide)** `Official` `TypeScript` — Searches live independent projects by name, description, website, or category and returns their public links.  
   `product-discovery` `micro-saas` `directory`
+- **[Wcag Accessibility Audit MCP](https://github.com/mambalabsdev/mcp-wcag-accessibility-audit)** `Official` `TypeScript` — Audit any website with axe-core in a real browser and get one row per domain: WCAG 2.0, 2.1, and 2.2 issues found by automated checks by severity, top failing rules, sample elements, a score, European Accessibility.  
+  `wcag` `accessibility` `audit` `apify` `mamba-labs`
 - **[Web2MD MCP](https://web2md.org)** `TypeScript` — Converts webpages to Markdown for MCP clients, and can route conversion through the user's browser session for pages that block server-side fetches. ([source](https://github.com/io-oi-ai/web2md-mcp))  
   `markdown` `web-scraping` `browser`
 - **[WebExtract](https://github.com/nyx464664816-stack/webextract)** `Official` `Other` — Turns a public URL into structured JSON (product, tables, metadata) plus clean Markdown. 20 free calls a day per caller IP, then x402 USDC or credits. Sandbox benchmark, 10 pages: markdown 38/40, extract 40/40 (webextract.dev/benchmark).  
   `web-scraping` `markdown` `structured-data` `x402` `remote`
 - **[webfetch](https://registry.modelcontextprotocol.io/v0.1/servers/run.webfetch%2Fwebfetch/versions/latest)** `Official` `Other` — Hosted MCP server and API that fetch a public URL as markdown, HTML, text or a screenshot, rendering JavaScript in a real browser. A failed or blocked fetch is not charged.  
   `web-scraping` `markdown` `browser-rendering` `remote` `fetch`
+- **[Website Phrase Business Model Classifier MCP](https://github.com/mambalabsdev/mcp-website-phrase-business-model-classifier)** `Official` `TypeScript` — Classify company websites as B2B or B2C, SaaS, online store, agency, manufacturer, wholesaler, distributor, or marketplace, and match your own phrases, with quoted evidence from each site.  
+  `website` `phrase` `business` `apify` `mamba-labs`
 - **[Weir](https://github.com/tarun-khatri/weir-mcp)** `Official` `TypeScript` — Search and read public X (Twitter) and Reddit data: posts, replies, threads, profiles, followers, subreddits and comments, plus monitors for new matches.  
   `twitter` `reddit` `social-media` `remote` `oauth`
 - **[X Post Evidence Review](https://apify.com/apifmcpfactory/x-post-evidence-review)** `Other` — Find cited links to X posts and check whether selected posts are available as embeds.  
@@ -749,6 +787,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `twitter` `scraping` `social-data` `automation`
 - **[Xquik MCP Server](https://github.com/Xquik-dev/x-twitter-scraper)** `Official` `TypeScript` — Search, monitor, and extract X/Twitter data from Xquik through MCP.  
   `twitter` `social-data` `search`
+- **[YouTube Channel Stats Extractor MCP](https://github.com/mambalabsdev/mcp-youtube-channel-transcript-extractor)** `Official` `TypeScript` — Resolve a company domain or YouTube handle to the channel with subscriber count and channel metadata.  
+  `youtube` `channel` `transcript` `apify` `mamba-labs`
 - **[YouTube Transcripts MCP](https://github.com/gunnargray-dev/youtube-transcripts-mcp)** `TypeScript` — Fetches YouTube transcripts with video metadata as text, timestamped segments, or SRT, plus filtered YouTube search, chapters, and timestamped extractive summaries, with no YouTube API key.  
   `youtube` `transcripts` `search` `summaries` `remote`
 - **[YouTube Video Review Queue](https://apify.com/apifmcpfactory/youtube-video-review)** `Other` — Create a dated watch, cite or skip queue from eligible YouTube results, with source links.  
