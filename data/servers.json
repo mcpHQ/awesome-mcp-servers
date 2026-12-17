@@ -1917,6 +1917,31 @@
     ]
   },
   {
+    "name": "FoxAway",
+    "url": "https://getfoxaway.com/developers/",
+    "description": "Hosted MCP server for cheap flights worldwide: fares by date or month, price calendars, deals below usual prices and price alerts.",
+    "category": "utilities-and-examples",
+    "language": "Other",
+    "provider": "FoxAway Ltd",
+    "tags": [
+      "travel",
+      "flights",
+      "price-calendar",
+      "remote"
+    ],
+    "official": true,
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://getfoxaway.com/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Ignav Flights",
     "url": "https://github.com/gusgordon/ignav-skill",
     "description": "Search live flight prices, compare departure dates, resolve airports, and get booking links.",
