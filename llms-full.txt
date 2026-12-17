@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1489 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1494 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -1736,6 +1736,24 @@ Hosted server to manage a mobile app's FAQs, translations, feature plans and in-
 - Transport: streamable-http
 - Streamable HTTP endpoint: https://mcp.moltlinestudio.com/catalog
 
+### Moni Watch Cloud
+
+Keyless DevOps MCP server with 24h webhook catcher, instant JSON mock APIs, HTTP/TLS security-header probe, MCP endpoint probe, DNS audit, and page diff.
+
+- URL: https://monitor.monis.dpdns.org
+- Language: JavaScript
+- Provider: Moni Suite
+- Official: no
+- Tags: devops, webhooks, monitoring, http, dns
+- Category: Developer Tools and Code Intelligence
+- Repository: https://github.com/adityawirawan002/moni-watch-action
+- License: MIT
+- Pricing: freemium
+- Transport: stdio, streamable-http
+- Auth: none
+- Install: npx moni-watch-cli
+- Streamable HTTP endpoint: https://monitor.monis.dpdns.org/mcp
+
 ### n8n Preflight
 
 Offline, read-only lint for exported n8n workflow JSON files: run-time failure patterns, secrets and credential IDs left in before sharing, and n8n Creator Hub template checks.
@@ -2776,19 +2794,6 @@ Search and read dated AI news briefings on model releases, dev tools, funding ro
 - Repository: https://github.com/Drix10/ai-resources
 - Auth: none
 
-### AI观潮 News MCP
-
-Curated AI news, daily briefs, trending stories and an LLM leaderboard; summaries in Chinese with source links. Needs a personal token (free daily quota).
-
-- URL: https://aiguanchao.com/en/agent
-- Language: Go
-- Provider: AI观潮
-- Official: yes
-- Tags: news, ai-news, chinese, remote
-- Category: Browsers, Search, and Web Automation
-- Transport: streamable-http
-- Streamable HTTP endpoint: https://aiguanchao.com/mcp
-
 ### AIDriveLab AI News
 
 Searches AI industry news and retrieves daily, weekly, and monthly briefings with trending topics.
@@ -2839,6 +2844,19 @@ Pay-per-call tools for agents: web and company intel, crypto, media. Free API ke
 - Auth: none, api-key
 - Install: npx aipaygen-mcp
 - Streamable HTTP endpoint: https://mcp.aipaygen.com/mcp
+
+### AI观潮 News MCP
+
+Curated AI news, daily briefs, trending stories and an LLM leaderboard; summaries in Chinese with source links. Needs a personal token (free daily quota).
+
+- URL: https://aiguanchao.com/en/agent
+- Language: Go
+- Provider: AI观潮
+- Official: yes
+- Tags: news, ai-news, chinese, remote
+- Category: Browsers, Search, and Web Automation
+- Transport: streamable-http
+- Streamable HTTP endpoint: https://aiguanchao.com/mcp
 
 ### Allscreenshots
 
@@ -15774,6 +15792,24 @@ Local CLI and stdio MCP payment tools for AI agents on macOS Apple Silicon, with
 - Category: Finance, Commerce, and Business Apps
 - Transport: stdio
 
+### AgentRoute
+
+Non-custodial multi-chain DEX swap and cross-chain bridge routing MCP server across Base, Arbitrum, Ethereum, Optimism, Polygon, BSC, and Solana.
+
+- URL: https://route.monis.dpdns.org
+- Language: JavaScript
+- Provider: Moni Suite
+- Official: no
+- Tags: defi, swaps, bridges, solana, evm
+- Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/adityawirawan002/agentroute
+- License: MIT
+- Pricing: free
+- Transport: stdio, streamable-http
+- Auth: none
+- Install: npx moni-agentroute-mcp
+- Streamable HTTP endpoint: https://route.monis.dpdns.org/mcp
+
 ### AgentServices
 
 Paid API platform for AI agents — crypto prices, DeFi yields, market indicators, dispute resolution, and on-chain analytics via x402 micropayments.
@@ -19478,6 +19514,24 @@ Hosted MCP server for Bitcoin, Litecoin, Dogecoin and Zcash: address balances an
 - Category: Finance, Commerce, and Business Apps
 - Transport: streamable-http
 - Streamable HTTP endpoint: https://sochain.com/mcp
+
+### SOLQUANT-402
+
+Dual-chain Base and Solana USDC x402 quantitative intelligence MCP server for token safety verdicts, smart-money flow, perps hedging, and PM-AMM pricing.
+
+- URL: https://x402.monis.dpdns.org
+- Language: JavaScript
+- Provider: Moni Suite
+- Official: no
+- Tags: x402, solana, base, defi, quant
+- Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/adityawirawan002/solquant-402
+- License: MIT
+- Pricing: freemium
+- Transport: stdio, streamable-http
+- Auth: none
+- Install: npx solquant-402-mcp
+- Streamable HTTP endpoint: https://x402.monis.dpdns.org/mcp
 
 ### SONAR KYB
 
