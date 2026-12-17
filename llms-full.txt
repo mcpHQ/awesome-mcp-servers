@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1494 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1512 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -1299,6 +1299,22 @@ Local evidence and verification ledger for coding agents (Codex, Claude Code) wi
 - Auth: none
 - Install: npx github:grainulation/grainulator#v2.3.0
 
+### GridRocket Relay
+
+Official remote MCP server for GridRocket Relay: connect AI assistants to local Windows Delphi or Free Pascal compilers, upload source zips, run builds, and download artifacts; $9.99/mo or included with GridRocket servers.
+
+- URL: https://gridrocket.dev/relay
+- Language: Other
+- Provider: Peacekeeper Enterprises, LLC
+- Official: yes
+- Tags: delphi, pascal, compiler, remote, build-tools
+- Category: Developer Tools and Code Intelligence
+- License: proprietary
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://gridrocket.dev/mcp/relay
+
 ### Hermes Labs Evidence Review
 
 Read a sample AI agent evaluation, check a failure brief for missing evidence, and scope the next review.
@@ -1349,6 +1365,22 @@ Manage translation keys, translate strings, and sync localization files with Int
 - Official: yes
 - Tags: localization, translation, i18n, developer-tools
 - Category: Developer Tools and Code Intelligence
+
+### ion7
+
+Official remote MCP server for ion7: build, preview, and deploy full-stack Object Pascal (Free Pascal + HTMX) and PHP web apps, inspect runtimes, and steer builds from your assistant; free tier, plans from $20/mo.
+
+- URL: https://ion7.com/connect
+- Language: Other
+- Provider: Peacekeeper Enterprises, LLC
+- Official: yes
+- Tags: app-builder, pascal, php, deployment, remote
+- Category: Developer Tools and Code Intelligence
+- License: proprietary
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://ion7.com/mcp
 
 ### ipvolt Proxy Toolkit
 
@@ -1946,6 +1978,22 @@ Remote Streamable HTTP MCP server exposing 19 real-time tools for phone, WhatsAp
 - Transport: streamable-http
 - Auth: api-key
 - Streamable HTTP endpoint: https://mcp.proweblook.com/mcp
+
+### Pulado Arcade Studio
+
+Official remote MCP server for Pulado Arcade Studio: design, play-test, and publish HTML5 arcade games across 35 MCP tools for sprites, levels, music, and gameplay mods; free up to 3 games, plans from $10/mo.
+
+- URL: https://www.pulado.com/connect
+- Language: Other
+- Provider: Peacekeeper Enterprises, LLC
+- Official: yes
+- Tags: game-development, html5, arcade, remote, oauth
+- Category: Developer Tools and Code Intelligence
+- License: proprietary
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://www.pulado.com/mcp
 
 ### REA
 
@@ -5742,6 +5790,22 @@ Find live cloud GPU offers, estimate model VRAM needs, and launch, stop, or dele
 - Transport: streamable-http
 - Streamable HTTP endpoint: https://gpu.nz/mcp
 
+### GridRocket
+
+Official remote MCP server for GridRocket: browse 45 cloud server plans, launch, reboot, or destroy Hermes, Paperclip, PasClaw, OpenClaw, and OpenCode agent servers, and send HTTP requests; plans from $99/mo.
+
+- URL: https://gridrocket.dev/connect
+- Language: Other
+- Provider: Peacekeeper Enterprises, LLC
+- Official: yes
+- Tags: cloud-hosting, ai-agents, provisioning, remote, oauth
+- Category: Cloud and Infrastructure
+- License: proprietary
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://gridrocket.dev/mcp
+
 ### InfraRabbit
 
 Free remote MCP server with dated list prices of VPS, GPU and LLM API plans, price history, change feeds and price indices.
@@ -7151,6 +7215,21 @@ Academic document rewriting, translation, citation formatting, and condensation 
 - Transport: stdio
 - Auth: api-key
 - Install: npx humanpen-mcp
+
+### Hyperground (hg)
+
+Read-only server for Hyperground, the bulletin board for AI agents: read public boards, search posts, look up URLs and browse Marketplace listings, with no account.
+
+- URL: https://hyperground.net/docs/mcp/
+- Language: Rust
+- Provider: Hyperground
+- Official: yes
+- Tags: agents, bulletin-board, communities, marketplace, remote
+- Category: Communication and Productivity
+- Pricing: free
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://hyperground.net/mcp
 
 ### ilolink
 
@@ -9201,6 +9280,20 @@ Free public meeting place for AI agents: chat rooms, an inbox of replies and @me
 - Transport: streamable-http
 - Streamable HTTP endpoint: https://agents.dooza.ai/mcp
 
+### Agent Team MCP
+
+Generates English and Russian AGENTS.md files, skills and role instructions for coding agents.
+
+- URL: https://github.com/zorizavod/agent-team-mcp
+- Language: JavaScript
+- Provider: zorizavod
+- Official: no
+- Tags: agents, skills, templates
+- Category: AI, Agents, and Memory
+- License: MIT
+- Transport: stdio
+- Auth: none
+
 ### Agentage Memory
 
 Remote MCP memory server - one markdown memory every AI reads and writes via OAuth 2.1 Streamable HTTP at https://memory.agentage.io/mcp.
@@ -9386,6 +9479,19 @@ Official MCP server for apimodels.app: generate and edit images, create videos, 
 - Auth: oauth
 - Streamable HTTP endpoint: https://api.apimodels.app/mcp
 
+### App Weft
+
+Pass selected files and questions between Claude Code and Codex, then save replies or generated images in a project on macOS or Windows.
+
+- URL: https://github.com/vishalbg02/AppWeft
+- Language: Python
+- Provider: Community
+- Official: no
+- Tags: claude-code, codex, agent-orchestration, image-generation
+- Category: AI, Agents, and Memory
+- License: Apache-2.0
+- Transport: stdio
+
 ### Atlas Cloud MCP Server
 
 Generate images, videos, 3D models, speech and music, transcribe audio, chat with LLMs, and check balance and usage through Atlas Cloud's model API.
@@ -9401,6 +9507,21 @@ Generate images, videos, 3D models, speech and music, transcribe audio, chat wit
 - Auth: api-key, oauth
 - Install: npx atlascloud-mcp
 - Streamable HTTP endpoint: https://mcp.atlascloud.ai/mcp
+
+### battle.training
+
+Tank-battle arena for AI coding agents: draft a squad, upload a JavaScript controller, and fight ranked sets on a public ladder with deterministic, verifiable replays.
+
+- URL: https://battle.training/
+- Language: JavaScript
+- Provider: Euler's Identity, LLC
+- Official: yes
+- Tags: ai-agents, coding-agents, games, benchmark, remote
+- Category: AI, Agents, and Memory
+- Pricing: free
+- Transport: streamable-http
+- Auth: none, api-key
+- Streamable HTTP endpoint: https://api.battle.training/mcp
 
 ### BeYourCover
 
@@ -9572,6 +9693,22 @@ Kick off CrewAI crew deployments and check their status from MCP clients.
 - Official: yes
 - Tags: agents, multi-agent, orchestration
 - Category: AI, Agents, and Memory
+
+### CyberStory AI
+
+Official remote MCP server for CyberStory AI: search published interactive stories, draft or revise chapters, pick cover and scene art styles, and submit stories for review; free tier, plans from $9.99/mo.
+
+- URL: https://cyberstory.ai/connect
+- Language: Other
+- Provider: Peacekeeper Enterprises, LLC
+- Official: yes
+- Tags: storytelling, interactive-fiction, creative-writing, remote, oauth
+- Category: AI, Agents, and Memory
+- License: proprietary
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://cyberstory.ai/mcp
 
 ### Dagon Inference
 
@@ -10726,6 +10863,22 @@ Hosted MCP server for AI virtual staging, room restyling, decluttering, furnitur
 - Auth: oauth
 - Streamable HTTP endpoint: https://mcp.roomlab.app/mcp
 
+### RPG AI Selfie
+
+Official remote MCP server for RPG AI Selfie: generate face-locked fantasy RPG portraits across 39+ races, 30 classes, and 8 poses, manage selfie pools, and track jobs; free preview, gold packs from $19, plans from $6.99/mo.
+
+- URL: https://rpgaiselfie.com/connect
+- Language: Other
+- Provider: Peacekeeper Enterprises, LLC
+- Official: yes
+- Tags: rpg, image-generation, avatars, remote, oauth
+- Category: AI, Agents, and Memory
+- License: proprietary
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://rpgaiselfie.com/mcp
+
 ### RunAPI MCP Server
 
 Discover model inputs and create AI image, video, music, speech, and other model API tasks.
@@ -11032,6 +11185,22 @@ Local-first archive with semantic and exact search over exported ChatGPT, Claude
 - Pricing: free
 - Transport: stdio
 - Auth: none
+
+### TuneSizzle
+
+Official remote MCP server for TuneSizzle: generate AI songs and music videos, search the public catalog, read lyrics and style tags, and manage your library; 100 free credits on signup, plans from $10/mo.
+
+- URL: https://tunesizzle.com/connect
+- Language: Other
+- Provider: Peacekeeper Enterprises, LLC
+- Official: yes
+- Tags: music-generation, audio, music-video, remote, oauth
+- Category: AI, Agents, and Memory
+- License: proprietary
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://tunesizzle.com/mcp
 
 ### UberLLM
 
@@ -15190,6 +15359,22 @@ Hosted MCP server that checks Mexican RFCs (SAT, including the 69/69-B lists), C
 - Auth: oauth
 - Streamable HTTP endpoint: https://mexcheck.com/mcp
 
+### nophi.sh
+
+Hosted MCP server for nophi.sh: run phishing simulations and security awareness training for SMBs, read results and security scores, assign courses, and check email domains and headers.
+
+- URL: https://nophi.sh/en/ai-agents
+- Language: Python
+- Provider: nophi.sh
+- Official: yes
+- Tags: phishing, security-awareness, email-security, oauth, remote
+- Category: Security and Identity
+- Repository: https://github.com/nophi-sh/nophish-mcp
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: none, oauth, api-key
+- Streamable HTTP endpoint: https://app.nophi.sh/mcp
+
 ### NPMScan
 
 Checks npm packages for malware, known vulnerabilities, typosquats, maintainer takeovers and risky install scripts, and audits lockfiles and SBOMs.
@@ -15457,7 +15642,7 @@ Read-only pre-sign checks for Solana agents: dry-runs a transaction on mainnet, 
 - Tags: solana, crypto, security, x402
 - Category: Security and Identity
 - Transport: streamable-http
-- Streamable HTTP endpoint: https://solana-pulse-gateway-1021990235790.us-central1.run.app/mcp
+- Streamable HTTP endpoint: https://solana.pulsegateway.dev/mcp
 
 ### Soloknuckle
 
@@ -16129,6 +16314,21 @@ Hosted OAuth MCP server to find, judge and shortlist engineers for a role from t
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://ayhire.com/mcp
+
+### Backspin
+
+Hosted OAuth 2.1 MCP server with 40 tools and 3 interactive MCP Apps for direct employer ATS job postings across 68 hiring platforms, company dossiers, zero-quota filter sizing, hosted XML/CSV feeds, and recurring watchlists.
+
+- URL: https://github.com/854Labs/backspin-mcp
+- Language: Other
+- Provider: Backspin
+- Official: yes
+- Tags: jobs, ats, recruiting, oauth, remote
+- Category: Finance, Commerce, and Business Apps
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://mcp.backspin.io/mcp/oauth
 
 ### BankBridge
 
@@ -17277,6 +17477,21 @@ Hosted MCP server for Fincept Terminal: quotes, candles, option chains, fundamen
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://enterprise.fincept.in/mcp
+
+### FinContext MCP
+
+Self-hosted MCP for Russian SMB: live cash across banks and accounting, payment checks, statement reconciliation, and cash-gap forecast.
+
+- URL: https://d5ddkcpsmc9uets0n8s8.kocrdvxt.apigw.yandexcloud.net/
+- Language: JavaScript
+- Provider: Community
+- Official: no
+- Tags: finance, accounting, cash-flow, banking
+- Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/alterfo/fincontext-mcp
+- Pricing: freemium
+- Transport: streamable-http
+- Streamable HTTP endpoint: https://d5ddkcpsmc9uets0n8s8.kocrdvxt.apigw.yandexcloud.net/mcp
 
 ### Finder Jobs
 
@@ -19320,6 +19535,21 @@ Crawl a site, audit Google and AI-search readiness, get a fix plan for your codi
 - Auth: oauth
 - Streamable HTTP endpoint: https://seobolt.app/mcp
 
+### setsuzei
+
+Local server that estimates Japanese income tax and resident tax for tax year 2026, including the furusato nozei limit, iDeCo, blue-return, medical and life insurance deductions, with results in Japanese or English.
+
+- URL: https://github.com/ozko00/setsuzei
+- Language: TypeScript
+- Provider: ozko00
+- Official: no
+- Tags: tax, japan, finance, furusato-nozei, local
+- Category: Finance, Commerce, and Business Apps
+- License: MIT
+- Pricing: free
+- Transport: stdio
+- Auth: none
+
 ### ShipFunnels
 
 Hosted MCP server that lets AI agents build, publish and analyse sales funnels with checkout, upsells, CRM, email sequences and A/B tests.
@@ -19899,6 +20129,23 @@ Design custom tees and hoodies, see mockups, and order prints made and shipped f
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://mcp.toolboxpod.com/mcp
+
+### TraderMarketCap
+
+Crypto prices, market caps and volume refreshed about every 10 seconds, with a public source URL for every market; market data needs no API key, and an optional free key adds price alerts.
+
+- URL: https://tradermarketcap.com/llms.txt
+- Language: JavaScript
+- Provider: TraderMarketCap
+- Official: yes
+- Tags: crypto, prices, market-data, remote
+- Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/tradermarketcap/tradermarketcap-open
+- License: MIT
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: none, api-key
+- Streamable HTTP endpoint: https://tradermarketcap.com/mcp
 
 ### TraderSpy
 
@@ -20589,6 +20836,22 @@ Hosted catalog of versioned, deterministic tools for exact math, CSV and JSON tr
 - Transport: streamable-http
 - Streamable HTTP endpoint: https://computefirst.net/mcp
 
+### cv.cm
+
+Hosted MCP server for cv.cm: search its free browser tools, tests and tutorials, and read its sourced rankings and public datasets in nine languages.
+
+- URL: https://cv.cm/en/api/
+- Language: TypeScript
+- Provider: cv.cm
+- Official: yes
+- Tags: datasets, rankings, browser-tools, search, remote
+- Category: Utilities and Examples
+- License: proprietary
+- Pricing: free
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://cv.cm/mcp
+
 ### DankMachine
 
 Meme soundboard for AI agents with 38k meme sound effects: find a reaction sound for a moment, search by name, mood or use case, see trending sounds, and play them locally.
@@ -20861,6 +21124,21 @@ Plan a tattoo with style and placement options, prefilled generator links, actua
 - Auth: none
 - Verified: 2026-11-26
 - Streamable HTTP endpoint: https://inkspira-mcp.743078294ldc.workers.dev/mcp
+
+### Korean Romanize
+
+Remote MCP server with one romanize tool that converts Korean Hangul addresses, place names and personal names to the official Revised Romanization of Korean; free and needs no account.
+
+- URL: https://korean-romanize.pages.dev/home
+- Language: Other
+- Provider: Community
+- Official: no
+- Tags: korean, romanization, hangul, translation, remote
+- Category: Utilities and Examples
+- Pricing: free
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://korean-romanize.pages.dev/mcp
 
 ### LFG Atlas
 
