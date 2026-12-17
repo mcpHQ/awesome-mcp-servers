@@ -11678,6 +11678,34 @@
     ]
   },
   {
+    "name": "ClockCC",
+    "url": "https://clockcc.com/mcp-docs",
+    "description": "Free, no-key remote MCP server for world time, time zones, DST, holidays, sun times and exchange rates.",
+    "category": "utilities-and-examples",
+    "language": "Other",
+    "provider": "ClockCC",
+    "tags": [
+      "time",
+      "world-clock",
+      "timezone",
+      "holidays",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/stagbar-vape/clockcc-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://clockcc.com/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Hostemi: AI Short-Term Rental Manager",
     "url": "https://hostemi.com/docs/mcp",
     "description": "Hosted MCP server for vacation rentals: one calendar, prices and minimum stays across Airbnb, Booking.com, Vrbo and more, plus bookings, guest messages, reviews and reports, with every change previewed for the host first.",
