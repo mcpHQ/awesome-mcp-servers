@@ -11589,6 +11589,33 @@
     ]
   },
   {
+    "name": "PDF Agent by Nova (CIVAI)",
+    "url": "https://nova.civai.co/agent/pdf-agent",
+    "description": "Hosted MCP server that turns markdown into a PDF: preview the document first, then generate a downloadable file.",
+    "category": "filesystems-and-documents",
+    "language": "Python",
+    "provider": "CIVAI Technologies",
+    "tags": [
+      "pdf",
+      "markdown",
+      "documents",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/civai-technologies/pdf-agent-mcp-by-nova-civai",
+    "license": "proprietary",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://nova.civai.co/mcp/agents/pdf-agent"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "Fax for Agents",
     "url": "https://github.com/faxforagents/mcp",
     "description": "Send and receive faxes from AI agents through the Fax for Agents API, hosted or local, with quotes, human review, delegated policies and delivery evidence.",
@@ -15944,6 +15971,33 @@
     ]
   },
   {
+    "name": "Research Agent by Nova (CIVAI)",
+    "url": "https://nova.civai.co/agent/research-agent",
+    "description": "Hosted MCP server that runs multi-step web research on a question and turns the findings into a written report with sources.",
+    "category": "browsers-search-and-web-automation",
+    "language": "Python",
+    "provider": "CIVAI Technologies",
+    "tags": [
+      "research",
+      "web-search",
+      "reports",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/civai-technologies/research-agent-mcp-by-nova-civai",
+    "license": "proprietary",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://nova.civai.co/mcp/agents/research-agent"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "Kite",
     "url": "https://kite.new/docs",
     "description": "Hosted MCP server for Kite, a collaborative design tool: agents draw editable frames, text, components and auto layout into the same file a team edits live.",
@@ -17566,6 +17620,33 @@
     ],
     "auth": [
       "oauth"
+    ]
+  },
+  {
+    "name": "Slidegen Agent by Nova (CIVAI)",
+    "url": "https://nova.civai.co/agent/slidegen-agent",
+    "description": "Hosted MCP server that generates single images, slide graphics and sets of matching graphics from a text prompt.",
+    "category": "utilities-and-examples",
+    "language": "Python",
+    "provider": "CIVAI Technologies",
+    "tags": [
+      "images",
+      "slides",
+      "graphics",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/civai-technologies/slidegen-agent-mcp-by-nova-civai",
+    "license": "proprietary",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://nova.civai.co/mcp/agents/slidegen-agent"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
     ]
   },
   {
