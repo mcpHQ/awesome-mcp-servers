@@ -16911,6 +16911,32 @@
     "pricing": "paid"
   },
   {
+    "name": "Korean Romanize",
+    "url": "https://korean-romanize.pages.dev/home",
+    "description": "Remote MCP server with one romanize tool that converts Korean Hangul addresses, place names and personal names to the official Revised Romanization of Korean; free and needs no account.",
+    "category": "utilities-and-examples",
+    "language": "Other",
+    "provider": "Community",
+    "tags": [
+      "korean",
+      "romanization",
+      "hangul",
+      "translation",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://korean-romanize.pages.dev/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "mcp-guard",
     "url": "https://github.com/aidless/mcp-guard",
     "description": "Offline scanner and sha256 pinner for poisoned MCP tool descriptions, plus MCP config audit and a stdio MCP proxy.",
@@ -17258,6 +17284,28 @@
     ],
     "auth": [
       "oauth"
+    ]
+  },
+  {
+    "name": "Agent Team MCP",
+    "url": "https://github.com/zorizavod/agent-team-mcp",
+    "description": "Generates English and Russian AGENTS.md files, skills and role instructions for coding agents.",
+    "category": "ai-agents-and-memory",
+    "language": "JavaScript",
+    "provider": "zorizavod",
+    "tags": [
+      "agents",
+      "skills",
+      "templates"
+    ],
+    "official": false,
+    "repository": "https://github.com/zorizavod/agent-team-mcp",
+    "license": "MIT",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "none"
     ]
   },
   {
@@ -19895,6 +19943,33 @@
     ],
     "auth": [
       "oauth"
+    ]
+  },
+  {
+    "name": "cv.cm",
+    "url": "https://cv.cm/en/api/",
+    "description": "Hosted MCP server for cv.cm: search its free browser tools, tests and tutorials, and read its sourced rankings and public datasets in nine languages.",
+    "category": "utilities-and-examples",
+    "language": "TypeScript",
+    "provider": "cv.cm",
+    "tags": [
+      "datasets",
+      "rankings",
+      "browser-tools",
+      "search",
+      "remote"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://cv.cm/mcp"
+    },
+    "auth": [
+      "none"
     ]
   },
   {
@@ -35824,5 +35899,80 @@
     "endpoints": {
       "streamableHttp": "https://api.500toolbox.com/api/v1/mcp"
     }
+  },
+  {
+    "name": "FinContext MCP",
+    "url": "https://d5ddkcpsmc9uets0n8s8.kocrdvxt.apigw.yandexcloud.net/",
+    "description": "Self-hosted MCP for Russian SMB: live cash across banks and accounting, payment checks, statement reconciliation, and cash-gap forecast.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "Community",
+    "tags": [
+      "finance",
+      "accounting",
+      "cash-flow",
+      "banking"
+    ],
+    "official": false,
+    "repository": "https://github.com/alterfo/fincontext-mcp",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://d5ddkcpsmc9uets0n8s8.kocrdvxt.apigw.yandexcloud.net/mcp"
+    }
+  },
+  {
+    "name": "setsuzei",
+    "url": "https://github.com/ozko00/setsuzei",
+    "description": "Local server that estimates Japanese income tax and resident tax for tax year 2026, including the furusato nozei limit, iDeCo, blue-return, medical and life insurance deductions, with results in Japanese or English.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "ozko00",
+    "tags": [
+      "tax",
+      "japan",
+      "finance",
+      "furusato-nozei",
+      "local"
+    ],
+    "official": false,
+    "repository": "https://github.com/ozko00/setsuzei",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "none"
+    ]
+  },
+  {
+    "name": "Backspin",
+    "url": "https://github.com/854Labs/backspin-mcp",
+    "description": "Hosted OAuth 2.1 MCP server with 40 tools and 3 interactive MCP Apps for direct employer ATS job postings across 68 hiring platforms, company dossiers, zero-quota filter sizing, hosted XML/CSV feeds, and recurring watchlists.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "Backspin",
+    "tags": [
+      "jobs",
+      "ats",
+      "recruiting",
+      "oauth",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/854Labs/backspin-mcp",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.backspin.io/mcp/oauth"
+    },
+    "auth": [
+      "oauth"
+    ]
   }
 ]
