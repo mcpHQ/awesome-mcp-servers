@@ -16911,6 +16911,35 @@
     "pricing": "paid"
   },
   {
+    "name": "PackOpt",
+    "url": "https://packopt.xyz/mcp",
+    "description": "Pure-Rust 3D cartonization, 2027 UPS/FedEx 50-lb DIM-weight rating, EU PPWR Art. 24 empty-space compliance, mixed-SKU pallet Ti-Hi, and Zebra ZPL pack-slip MCP server (8 tools).",
+    "category": "logistics-and-shipping",
+    "language": "Rust",
+    "provider": "PackOpt",
+    "tags": [
+      "logistics",
+      "shipping",
+      "3d-bin-packing",
+      "ecommerce",
+      "eu-ppwr"
+    ],
+    "official": true,
+    "repository": "https://github.com/bittee/packopt-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none",
+      "api-key"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://packopt.xyz/mcp"
+    }
+  },
+  {
     "name": "mcp-guard",
     "url": "https://github.com/aidless/mcp-guard",
     "description": "Offline scanner and sha256 pinner for poisoned MCP tool descriptions, plus MCP config audit and a stdio MCP proxy.",
