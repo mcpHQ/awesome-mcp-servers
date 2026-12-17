@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1489 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1494 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -226,10 +226,10 @@ Links under each category point at the upstream project, docs, or registry page.
 - [AgentWeb](https://agentweb.us): Hosted remote MCP server that lets any agent act on real signed-in sites through typed, verified actions. (Other, official)
 - [agproxy](https://agproxy.shveik.dev): Pay-per-call residential proxy traffic and raw fetch for agents, with country targeting and sticky sessions; paid with x402 stablecoins, no API key. (Go, official)
 - [AI Resources](https://github.com/Drix10/ai-resources/tree/main/mcp): Search and read dated AI news briefings on model releases, dev tools, funding rounds and research, each linking to the original post; no API key. (JavaScript, official)
-- [AI观潮 News MCP](https://aiguanchao.com/en/agent): Curated AI news, daily briefs, trending stories and an LLM leaderboard; summaries in Chinese with source links. Needs a personal token (free daily quota). (Go, official)
 - [AIDriveLab AI News](https://github.com/aidrivelab/ai-news-mcp): Searches AI industry news and retrieves daily, weekly, and monthly briefings with trending topics. (TypeScript)
 - [AIHOT](https://aihot.news/agent?tab=mcp): Searches Chinese-language AI industry news and retrieves daily, weekly, and monthly briefings. (TypeScript, official)
 - [AIPayGen](https://aipaygen.com/start): Pay-per-call tools for agents: web and company intel, crypto, media. Free API key with no card, or pay per call in USDC with x402. (TypeScript, official)
+- [AI观潮 News MCP](https://aiguanchao.com/en/agent): Curated AI news, daily briefs, trending stories and an LLM leaderboard; summaries in Chinese with source links. Needs a personal token (free daily quota). (Go, official)
 - [Allscreenshots](https://github.com/allscreenshots/allscreenshots-plugin): Captures website screenshots, runs bulk captures, and manages screenshot schedules and history via the Allscreenshots API; available as a local Python server or a remote endpoint. (Python, official)
 - [Apify MCP Server](https://github.com/apify/apify-mcp-server): Run Apify Actors and extract web datasets at scale. (TypeScript, official)
 - [AppTierList](https://apptierlist.com/agents/): Ranked iPhone app lists by use case (S to F) from public App Store data: find the best app for a job, alternatives to an app, and comparisons; read-only, no key. (TypeScript, official)
@@ -317,6 +317,7 @@ Links under each category point at the upstream project, docs, or registry page.
 - [rea-captcha](https://github.com/masakaai/rea-captcha): MCP server that completes authorized test or owned verification flows in an agent's existing Playwright or CDP session, then resumes after fresh server validation. (TypeScript, official)
 - [RecordHTML](https://recordhtml.com/mcp): Record public web pages or HTML5 creatives (banners, ads, animations) to MP4, WebM or GIF in a real browser and get a signed video link; remote Streamable HTTP with OAuth 2.1 or an API key. (TypeScript, official)
 - [Reddit Thread Evidence Review](https://apify.com/apifmcpfactory/reddit-thread-evidence-review): Find Reddit threads cited by Wikipedia or compare metrics in authorised dated datasets. (Other)
+- [Research Agent by Nova (CIVAI)](https://nova.civai.co/agent/research-agent): Hosted MCP server that runs multi-step web research on a question and turns the findings into a written report with sources. (Python, official)
 - [Rolês em SP](https://rolesemsp.com.br/connect.md): Curated São Paulo cultural outing discovery through a hosted MCP endpoint requiring OAuth. (JavaScript, official)
 - [Ruin Everything](https://github.com/yuki4266/ruin-everything): Inspects application verification prompts in local Chrome and retrieves saved Ashby submission receipts by job URL. (Python)
 - [Scrape.ly](https://scrape.ly/docs/mcp): Search 500+ ready-made web scrapers, run them in the cloud and read their structured results, logs and datasets. (Python, official)
@@ -397,6 +398,7 @@ Links under each category point at the upstream project, docs, or registry page.
 - [officegrep](https://github.com/Asgoresmilelong/officegrep): Full-text search inside Word, PowerPoint, Excel and PDF files, with paragraph, slide, cell and page locators, backed by a local SQLite FTS5 index. (Python)
 - [Pagelive MCP Server](https://pagelive.io/mcp): Publish HTML that Claude builds as a private, view-tracked link, then update it, read views and answer comments. (TypeScript, official)
 - [PDF & Image to Markdown/Text (Apify Actors)](https://github.com/Skaarking/pdf-to-markdown-api): Converts public text-layer PDF URLs to Markdown with page markers and detected tables, and extracts text from images with English/Spanish OCR, via two hosted Apify Actors billed per document. (JavaScript)
+- [PDF Agent by Nova (CIVAI)](https://nova.civai.co/agent/pdf-agent): Hosted MCP server that turns markdown into a PDF: preview the document first, then generate a downloadable file. (Python, official)
 - [PDF MCP Server](https://github.com/jztan/pdf-mcp): Extract text and metadata from PDF documents for analysis. (Python)
 - [PDF Toolkit](https://apify.com/apifmcpfactory/pdf-toolkit): Merge, split, compress, convert, rotate and watermark PDFs, including batch jobs. (Other)
 - [pdf-table-pull-lite](https://github.com/tidybytetools/pdf-table-pull-lite): Pulls tables out of local text PDFs as CSV text or CSV files, with no OCR and no API key. (Python)
@@ -1520,6 +1522,7 @@ Links under each category point at the upstream project, docs, or registry page.
 - [RouteMarket](https://routemarket.io/en/polaczenia): Hosted MCP server that saves a trip plan from an AI chat to a map notebook, adds places, records Definitely/Maybe/No decisions and sets trip dates; the assistant cannot delete data. (TypeScript, official)
 - [Seat Viewpoint MCP](https://seatvp.com/): Offline read-only MCP server to search 269+ global stadiums, arenas, and domes in 12 languages and build direct 3D seat-view and side-by-side comparison links. (TypeScript)
 - [SlickTrip](https://github.com/sliktrip/slicktrip-mcp): Live flight, hotel and seat prices, cheapest-day calendars, and price-drop and seat alerts by email or text; hosted, with OAuth sign-in. (Python, official)
+- [Slidegen Agent by Nova (CIVAI)](https://nova.civai.co/agent/slidegen-agent): Hosted MCP server that generates single images, slide graphics and sets of matching graphics from a text prompt. (Python, official)
 - [Stadiq](https://github.com/snenenenenenene/stadiq-mcp-server): Road works, De Lijn transit disruptions, air quality and briefings for any point in Flanders and Brussels. (JavaScript)
 - [TableJourney](https://github.com/lewismvaughan/tablejourney-mcp): Where to eat in 222 cities, signature dishes, and dates of the next edition of 1,480 food festivals, each place with the source it was checked against; hosted, no auth. (Python, official)
 - [Tera Studio](https://terastudio.co/ai-assistants/): Find a song's key and tempo or move it up or down by up to 6 semitones, with the file processed in the user's browser and never uploaded, and get the steps to hear a song in the user's own voice. (Python, official)
