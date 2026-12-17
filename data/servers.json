@@ -16911,6 +16911,32 @@
     "pricing": "paid"
   },
   {
+    "name": "Kusi Travel — Peru Guides",
+    "url": "https://kusi.travel/developers/",
+    "description": "Read-only Peru travel guides (Machu Picchu tickets, circuits and rules, Inca Trail permits, itineraries, 37 places) with update dates and official sources; hosted Streamable HTTP, no key or sign-up.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "Kusi",
+    "tags": [
+      "travel",
+      "peru",
+      "machu-picchu",
+      "guides",
+      "remote"
+    ],
+    "official": true,
+    "pricing": "free",
+    "endpoints": {
+      "streamableHttp": "https://kusi.travel/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "mcp-guard",
     "url": "https://github.com/aidless/mcp-guard",
     "description": "Offline scanner and sha256 pinner for poisoned MCP tool descriptions, plus MCP config audit and a stdio MCP proxy.",
