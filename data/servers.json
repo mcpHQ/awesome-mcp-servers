@@ -13878,6 +13878,35 @@
     ]
   },
   {
+    "name": "GiftAnalyzer",
+    "url": "https://giftanalyzer.com/mcp-server",
+    "description": "Remote AI gift finder MCP and HTTP x402 server that analyzes public social profiles and curates real shoppable gifts across eBay, Etsy, Amazon, and Open Library within budget and delivery deadlines.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "GiftAnalyzer",
+    "tags": [
+      "shopping",
+      "ecommerce",
+      "gifting",
+      "x402",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/theguysaccount/giftanalyzer-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://giftanalyzer.com/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ]
+  },
+  {
     "name": "xbox-codemode",
     "url": "https://github.com/0xBreadguy/xbox-codemode",
     "description": "Local-first Code Mode MCP server that exposes Xbox GDK, the xbox CLI, Xbox docs, and 763 PlayFab APIs to agents through two tools (search and execute).",
