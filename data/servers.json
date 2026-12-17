@@ -17598,6 +17598,33 @@
     ]
   },
   {
+    "name": "Mini Glass Bottle — Cosmetic & Perfume Packaging MCP",
+    "url": "https://miniglassbottle.com/developers/",
+    "description": "Search mini perfume sample bottles, glass vials, sprays, droppers, jars and skincare packaging, check MOQ and customization options, and prepare RFQ drafts.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "Guangzhou Mini Glass Bottle Co., Ltd.",
+    "tags": [
+      "packaging",
+      "cosmetic-packaging",
+      "perfume-bottles",
+      "ecommerce",
+      "remote"
+    ],
+    "official": true,
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://miniglassbottle.com/api/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "verified": "2026-12-17"
+  },
+  {
     "name": "Ledgorithm",
     "url": "https://ledgorithm.com/resources/docs/mcp",
     "description": "Remote MCP server for small business and rental accounting: ask about your books, categorize bank lines, and draft invoices and bills for owner approval.",
