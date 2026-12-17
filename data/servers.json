@@ -12072,6 +12072,32 @@
     ]
   },
   {
+    "name": "Agnost AI",
+    "url": "https://docs.agnost.ai/agnost-mcp-server",
+    "description": "Ask about an Agnost AI project's agent conversations, user intents, tool-call failures, patterns, alerts and eval experiments, and create and test a live evaluator on recent logs. Hosted remote server with OAuth.",
+    "category": "ai-agents-and-memory",
+    "language": "Other",
+    "provider": "Agnost AI",
+    "tags": [
+      "observability",
+      "evals",
+      "ai-agents",
+      "oauth",
+      "remote"
+    ],
+    "official": true,
+    "pricing": "freemium",
+    "endpoints": {
+      "streamableHttp": "https://mcp.agnost.ai/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "MoltNode by Chord",
     "url": "https://github.com/tuantqse90/moltnode-mcp",
     "description": "Hosted MCP server with no API key: read 31 blockchains over JSON-RPC (Ethereum, Base, Arbitrum, Solana, Monad, Sui and more) and get DEX swap quotes with unsigned transactions via Chord. Non-custodial: the agent signs with its own key.",
