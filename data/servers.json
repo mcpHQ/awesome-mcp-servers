@@ -35828,7 +35828,7 @@
   {
     "name": "AU Compliance MCP",
     "url": "https://theaiconsultancy.com.au/mcp-server/",
-    "description": "Deterministic read-only MCP server for Australian ATO Mod-89 ABN and 10% GST invoice checks, Privacy Act APP 1.7-1.9 ADM disclosure scope, 8-state call-recording consent laws, and 14 Australian empirical AI studies.",
+    "description": "Deterministic read-only MCP server for Australian ATO Mod-89 ABN and GST checks, Privacy Act APP 1.7-1.9 ADM scope, 8-state call-recording consent laws, and 14 Australian AI studies.",
     "category": "finance-commerce-and-business-apps",
     "language": "JavaScript",
     "provider": "The AI Consultancy Australia",
@@ -35837,8 +35837,7 @@
       "compliance",
       "abn",
       "gst",
-      "privacy-act",
-      "benchmarks"
+      "privacy-act"
     ],
     "official": true,
     "license": "MIT",
@@ -35856,6 +35855,7 @@
     },
     "endpoints": {
       "streamableHttp": "https://theaiconsultancy.com.au/api/mcp"
-    }
+    },
+    "repository": "https://github.com/jeremy665/au-compliance-mcp"
   }
 ]
