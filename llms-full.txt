@@ -6327,6 +6327,22 @@ Manage Jira issues and Confluence pages across Atlassian Cloud.
 - Tags: jira, confluence, atlassian
 - Category: Communication and Productivity
 
+### Automata
+
+Scoped, revocable access to WhatsApp, Telegram, PostgreSQL and email (IMAP) for AI clients, limited per chat, table, folder and tool. Hosted or self-hosted.
+
+- URL: https://github.com/ju-li/automata-mcp
+- Language: TypeScript
+- Provider: Automata
+- Official: yes
+- Tags: whatsapp, telegram, postgresql, email, access-control
+- Category: Communication and Productivity
+- License: MIT
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: api-key
+- Streamable HTTP endpoint: https://mcp.getautomata.app/mcp
+
 ### BacklinkGenie
 
 Hosted link-building outreach agent: find posts where your product fits, approve pitches, read editor replies and track earned backlinks; OAuth or API key.
