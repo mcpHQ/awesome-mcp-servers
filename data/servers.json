@@ -35824,5 +35824,30 @@
     "endpoints": {
       "streamableHttp": "https://api.500toolbox.com/api/v1/mcp"
     }
+  },
+  {
+    "name": "ClawGuard",
+    "url": "https://github.com/ApatheticMioz/clawguard",
+    "description": "Zero-dependency security scanner that audits AI agent infrastructure on disk: harness configs, MCP server definitions, and SKILL.md skills against 26 rules mapped to 2026 incidents.",
+    "category": "security-and-identity",
+    "language": "TypeScript",
+    "provider": "ApatheticMioz",
+    "tags": [
+      "security",
+      "audit",
+      "mcp",
+      "skills",
+      "ci",
+      "local"
+    ],
+    "official": false,
+    "repository": "https://github.com/ApatheticMioz/clawguard",
+    "transport": [
+      "stdio"
+    ],
+    "endpoints": {},
+    "auth": [
+      "none"
+    ]
   }
 ]
