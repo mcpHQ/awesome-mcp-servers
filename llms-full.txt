@@ -6031,6 +6031,20 @@ Generate and validate Terraform configurations with HashiCorp tooling.
 - Tags: terraform, iac, infra
 - Category: Cloud and Infrastructure
 
+### TovaHub VPS
+
+Check Linux VPS prices and supported USDC and USDT deposit networks without a token, or use a team member token with the required permissions to order and manage servers.
+
+- URL: https://registry.modelcontextprotocol.io/v0.1/servers/com.tovahub%2Ftovahub-vps/versions/latest
+- Language: TypeScript
+- Provider: TovaHub
+- Official: yes
+- Tags: vps, hosting, usdc, usdt, remote
+- Category: Cloud and Infrastructure
+- Transport: streamable-http
+- Auth: none, api-key
+- Streamable HTTP endpoint: https://tovahub.com/mcp
+
 ### Vercel MCP Server
 
 Deploy and manage Vercel projects and deployments from AI clients.

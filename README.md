@@ -46,7 +46,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Developer Tools and Code Intelligence](#developer-tools-and-code-intelligence) (159)
 - [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (145)
 - [Filesystems and Documents](#filesystems-and-documents) (49)
-- [Cloud and Infrastructure](#cloud-and-infrastructure) (52)
+- [Cloud and Infrastructure](#cloud-and-infrastructure) (53)
 - [Communication and Productivity](#communication-and-productivity) (209)
 - [AI, Agents, and Memory](#ai-agents-and-memory) (145)
 - [Data, Analytics, and BI](#data-analytics-and-bi) (213)
@@ -957,6 +957,8 @@ Manage cloud resources, deploy services, and operate infrastructure.
   `ssh` `sftp` `servers` `devops` `remote`
 - **[Terraform MCP Server](https://github.com/hashicorp/terraform-mcp-server)** `Official` `Go` — Generate and validate Terraform configurations with HashiCorp tooling.  
   `terraform` `iac` `infra`
+- **[TovaHub VPS](https://registry.modelcontextprotocol.io/v0.1/servers/com.tovahub%2Ftovahub-vps/versions/latest)** `Official` `TypeScript` — Check Linux VPS prices and supported USDC and USDT deposit networks without a token, or use a team member token with the required permissions to order and manage servers.  
+  `vps` `hosting` `usdc` `usdt` `remote`
 - **[Vercel MCP Server](https://vercel.com/docs/agent-resources/vercel-mcp)** `Official` `Other` — Deploy and manage Vercel projects and deployments from AI clients.  
   `vercel` `deploy` `frontend`
 - **[Webprompter.ai MCP](https://webprompter.ai)** `Official` `TypeScript` — Deploy static sites and connect custom domains from coding agents over hosted MCP.  

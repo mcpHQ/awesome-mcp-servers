@@ -11348,6 +11348,32 @@
     ]
   },
   {
+    "name": "TovaHub VPS",
+    "url": "https://registry.modelcontextprotocol.io/v0.1/servers/com.tovahub%2Ftovahub-vps/versions/latest",
+    "description": "Check Linux VPS prices and supported USDC and USDT deposit networks without a token, or use a team member token with the required permissions to order and manage servers.",
+    "category": "cloud-and-infrastructure",
+    "language": "TypeScript",
+    "provider": "TovaHub",
+    "tags": [
+      "vps",
+      "hosting",
+      "usdc",
+      "usdt",
+      "remote"
+    ],
+    "official": true,
+    "endpoints": {
+      "streamableHttp": "https://tovahub.com/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none",
+      "api-key"
+    ]
+  },
+  {
     "name": "Relaticle",
     "url": "https://github.com/relaticle/relaticle",
     "description": "Open-source CRM your AI agents can read and update: companies, people, opportunities, tasks, notes and custom fields.",
