@@ -1760,6 +1760,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `data-pipelines` `orchestration` `remote` `oauth`
 - **[Bruin MCP](https://getbruin.com/docs/bruin/getting-started/bruin-mcp.html)** `Official` `Go` — Local MCP server in the open-source Bruin CLI that lets agents query databases, ingest data, compare tables, and build SQL and Python data pipelines.  
   `data-pipelines` `etl` `sql` `data-quality`
+- **[CaffeineIQ](https://getcaffeineiq.com/mcp/)** `Official` `JavaScript` — Free, read-only caffeine lookup for about 10,000 drinks, foods and supplements from brand, USDA and DailyMed sources, with side-by-side comparisons and the latest time to have caffeine before bed. ([source](https://github.com/williamhsu/caffeineiq-mcp))  
+  `health` `caffeine` `nutrition` `sleep` `remote`
 - **[Career Board Feed](https://apify.com/apifmcpfactory/career-board-feed)** `Other` — Combine named Greenhouse, Lever and Ashby boards into one feed with per-board coverage.  
   `job-boards` `job-feed` `remote`
 - **[CareJobs.Now Healthcare Jobs](https://github.com/yumaheymans/carejobs-mcp)** `Official` `Other` — Remote MCP server for US healthcare jobs: search 170,000+ open jobs read daily from 270 hospitals' and health systems' career sites, with the posted pay. Free, read-only, no API key.  

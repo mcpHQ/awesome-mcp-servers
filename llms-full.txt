@@ -11661,6 +11661,23 @@ Local MCP server in the open-source Bruin CLI that lets agents query databases, 
 - Tags: data-pipelines, etl, sql, data-quality
 - Category: Data, Analytics, and BI
 
+### CaffeineIQ
+
+Free, read-only caffeine lookup for about 10,000 drinks, foods and supplements from brand, USDA and DailyMed sources, with side-by-side comparisons and the latest time to have caffeine before bed.
+
+- URL: https://getcaffeineiq.com/mcp/
+- Language: JavaScript
+- Provider: CaffeineIQ
+- Official: yes
+- Tags: health, caffeine, nutrition, sleep, remote
+- Category: Data, Analytics, and BI
+- Repository: https://github.com/williamhsu/caffeineiq-mcp
+- License: proprietary
+- Pricing: free
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://getcaffeineiq.com/mcp
+
 ### Career Board Feed
 
 Combine named Greenhouse, Lever and Ashby boards into one feed with per-board coverage.
