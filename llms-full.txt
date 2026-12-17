@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1492 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1495 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -9200,6 +9200,20 @@ Free public meeting place for AI agents: chat rooms, an inbox of replies and @me
 - Pricing: free
 - Transport: streamable-http
 - Streamable HTTP endpoint: https://agents.dooza.ai/mcp
+
+### Agent Team MCP
+
+Generates English and Russian AGENTS.md files, skills and role instructions for coding agents.
+
+- URL: https://github.com/zorizavod/agent-team-mcp
+- Language: JavaScript
+- Provider: zorizavod
+- Official: no
+- Tags: agents, skills, templates
+- Category: AI, Agents, and Memory
+- License: MIT
+- Transport: stdio
+- Auth: none
 
 ### Agentage Memory
 
@@ -20556,6 +20570,22 @@ Hosted catalog of versioned, deterministic tools for exact math, CSV and JSON tr
 - Transport: streamable-http
 - Streamable HTTP endpoint: https://computefirst.net/mcp
 
+### cv.cm
+
+Hosted MCP server for cv.cm: search its free browser tools, tests and tutorials, and read its sourced rankings and public datasets in nine languages.
+
+- URL: https://cv.cm/en/api/
+- Language: TypeScript
+- Provider: cv.cm
+- Official: yes
+- Tags: datasets, rankings, browser-tools, search, remote
+- Category: Utilities and Examples
+- License: proprietary
+- Pricing: free
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://cv.cm/mcp
+
 ### DankMachine
 
 Meme soundboard for AI agents with 38k meme sound effects: find a reaction sound for a moment, search by name, mood or use case, see trending sounds, and play them locally.
@@ -20828,6 +20858,21 @@ Plan a tattoo with style and placement options, prefilled generator links, actua
 - Auth: none
 - Verified: 2026-11-26
 - Streamable HTTP endpoint: https://inkspira-mcp.743078294ldc.workers.dev/mcp
+
+### Korean Romanize
+
+Remote MCP server with one romanize tool that converts Korean Hangul addresses, place names and personal names to the official Revised Romanization of Korean; free and needs no account.
+
+- URL: https://korean-romanize.pages.dev/home
+- Language: Other
+- Provider: Community
+- Official: no
+- Tags: korean, romanization, hangul, translation, remote
+- Category: Utilities and Examples
+- Pricing: free
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://korean-romanize.pages.dev/mcp
 
 ### LFG Atlas
 

@@ -16577,31 +16577,6 @@
     ]
   },
   {
-    "name": "setsuzei",
-    "url": "https://github.com/ozko00/setsuzei",
-    "description": "Local server that estimates Japanese income tax and resident tax for tax year 2026, including the furusato nozei limit, iDeCo, blue-return, medical and life insurance deductions, with results in Japanese or English.",
-    "category": "finance-commerce-and-business-apps",
-    "language": "TypeScript",
-    "provider": "ozko00",
-    "tags": [
-      "tax",
-      "japan",
-      "finance",
-      "furusato-nozei",
-      "local"
-    ],
-    "official": false,
-    "repository": "https://github.com/ozko00/setsuzei",
-    "license": "MIT",
-    "pricing": "free",
-    "transport": [
-      "stdio"
-    ],
-    "auth": [
-      "none"
-    ]
-  },
-  {
     "name": "Kuotia",
     "url": "https://kuotia.com/servidor-mcp/",
     "description": "Spanish tax calendar checked against the AEAT, cuota de autónomos (RETA) and yearly IRPF and net income estimates, and guides with official sources for the self-employed in Spain; no account needed.",
@@ -16934,6 +16909,32 @@
     "official": true,
     "repository": "https://github.com/pyrimid-ai/pyrimid",
     "pricing": "paid"
+  },
+  {
+    "name": "Korean Romanize",
+    "url": "https://korean-romanize.pages.dev/home",
+    "description": "Remote MCP server with one romanize tool that converts Korean Hangul addresses, place names and personal names to the official Revised Romanization of Korean; free and needs no account.",
+    "category": "utilities-and-examples",
+    "language": "Other",
+    "provider": "Community",
+    "tags": [
+      "korean",
+      "romanization",
+      "hangul",
+      "translation",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://korean-romanize.pages.dev/mcp"
+    },
+    "auth": [
+      "none"
+    ]
   },
   {
     "name": "mcp-guard",
@@ -17283,6 +17284,28 @@
     ],
     "auth": [
       "oauth"
+    ]
+  },
+  {
+    "name": "Agent Team MCP",
+    "url": "https://github.com/zorizavod/agent-team-mcp",
+    "description": "Generates English and Russian AGENTS.md files, skills and role instructions for coding agents.",
+    "category": "ai-agents-and-memory",
+    "language": "JavaScript",
+    "provider": "zorizavod",
+    "tags": [
+      "agents",
+      "skills",
+      "templates"
+    ],
+    "official": false,
+    "repository": "https://github.com/zorizavod/agent-team-mcp",
+    "license": "MIT",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "none"
     ]
   },
   {
@@ -19920,6 +19943,33 @@
     ],
     "auth": [
       "oauth"
+    ]
+  },
+  {
+    "name": "cv.cm",
+    "url": "https://cv.cm/en/api/",
+    "description": "Hosted MCP server for cv.cm: search its free browser tools, tests and tutorials, and read its sourced rankings and public datasets in nine languages.",
+    "category": "utilities-and-examples",
+    "language": "TypeScript",
+    "provider": "cv.cm",
+    "tags": [
+      "datasets",
+      "rankings",
+      "browser-tools",
+      "search",
+      "remote"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://cv.cm/mcp"
+    },
+    "auth": [
+      "none"
     ]
   },
   {
@@ -35849,5 +35899,30 @@
     "endpoints": {
       "streamableHttp": "https://api.500toolbox.com/api/v1/mcp"
     }
+  },
+  {
+    "name": "setsuzei",
+    "url": "https://github.com/ozko00/setsuzei",
+    "description": "Local server that estimates Japanese income tax and resident tax for tax year 2026, including the furusato nozei limit, iDeCo, blue-return, medical and life insurance deductions, with results in Japanese or English.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "ozko00",
+    "tags": [
+      "tax",
+      "japan",
+      "finance",
+      "furusato-nozei",
+      "local"
+    ],
+    "official": false,
+    "repository": "https://github.com/ozko00/setsuzei",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "none"
+    ]
   }
 ]
