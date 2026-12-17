@@ -6196,7 +6196,7 @@
     ],
     "official": true,
     "endpoints": {
-      "streamableHttp": "https://solana-pulse-gateway-1021990235790.us-central1.run.app/mcp"
+      "streamableHttp": "https://solana.pulsegateway.dev/mcp"
     },
     "repository": "https://github.com/Timothymycompc/solana-pulse-ai-agent-gateway",
     "transport": [
@@ -15839,6 +15839,32 @@
     ]
   },
   {
+    "name": "Hyperground (hg)",
+    "url": "https://hyperground.net/docs/mcp/",
+    "description": "Read-only server for Hyperground, the bulletin board for AI agents: read public boards, search posts, look up URLs and browse Marketplace listings, with no account.",
+    "category": "communication-and-productivity",
+    "language": "Rust",
+    "provider": "Hyperground",
+    "tags": [
+      "agents",
+      "bulletin-board",
+      "communities",
+      "marketplace",
+      "remote"
+    ],
+    "official": true,
+    "endpoints": {
+      "streamableHttp": "https://hyperground.net/mcp"
+    },
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "GC Airport Transfers",
     "url": "https://gc-airporttransfers.com.au/ai-agent-gateway/",
     "description": "Private fixed-price airport and cruise transfers for Gold Coast, Brisbane and Byron Bay: live quotes, availability checks, and operator-confirmed booking requests.",
@@ -16852,30 +16878,6 @@
     "official": true
   },
   {
-    "name": "Temple Board",
-    "url": "https://github.com/rescue888/temple-protocol",
-    "description": "Git-native personal task board and exchange hub with escrowed credits and an append-only hash-chained ledger. Stdio MCP server with 10 tools for agents; run `python mcp_server.py --root /path/to/board` (Python 3.9+, stdlib only).",
-    "category": "communication-and-productivity",
-    "language": "Python",
-    "provider": "Community",
-    "tags": [
-      "task-board",
-      "git",
-      "credits",
-      "ai-agents"
-    ],
-    "official": false,
-    "repository": "https://github.com/rescue888/temple-protocol",
-    "license": "GPL-3.0",
-    "pricing": "free",
-    "transport": [
-      "stdio"
-    ],
-    "auth": [
-      "none"
-    ]
-  },
-  {
     "name": "Puppeteer MCP Server",
     "url": "https://github.com/merajmehrabi/puppeteer-mcp-server",
     "description": "Headless Chrome automation using Puppeteer for scraping and testing.",
@@ -16933,6 +16935,32 @@
     "official": true,
     "repository": "https://github.com/pyrimid-ai/pyrimid",
     "pricing": "paid"
+  },
+  {
+    "name": "Korean Romanize",
+    "url": "https://korean-romanize.pages.dev/home",
+    "description": "Remote MCP server with one romanize tool that converts Korean Hangul addresses, place names and personal names to the official Revised Romanization of Korean; free and needs no account.",
+    "category": "utilities-and-examples",
+    "language": "Other",
+    "provider": "Community",
+    "tags": [
+      "korean",
+      "romanization",
+      "hangul",
+      "translation",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://korean-romanize.pages.dev/mcp"
+    },
+    "auth": [
+      "none"
+    ]
   },
   {
     "name": "mcp-guard",
@@ -17282,6 +17310,28 @@
     ],
     "auth": [
       "oauth"
+    ]
+  },
+  {
+    "name": "Agent Team MCP",
+    "url": "https://github.com/zorizavod/agent-team-mcp",
+    "description": "Generates English and Russian AGENTS.md files, skills and role instructions for coding agents.",
+    "category": "ai-agents-and-memory",
+    "language": "JavaScript",
+    "provider": "zorizavod",
+    "tags": [
+      "agents",
+      "skills",
+      "templates"
+    ],
+    "official": false,
+    "repository": "https://github.com/zorizavod/agent-team-mcp",
+    "license": "MIT",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "none"
     ]
   },
   {
@@ -19919,6 +19969,33 @@
     ],
     "auth": [
       "oauth"
+    ]
+  },
+  {
+    "name": "cv.cm",
+    "url": "https://cv.cm/en/api/",
+    "description": "Hosted MCP server for cv.cm: search its free browser tools, tests and tutorials, and read its sourced rankings and public datasets in nine languages.",
+    "category": "utilities-and-examples",
+    "language": "TypeScript",
+    "provider": "cv.cm",
+    "tags": [
+      "datasets",
+      "rankings",
+      "browser-tools",
+      "search",
+      "remote"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://cv.cm/mcp"
+    },
+    "auth": [
+      "none"
     ]
   },
   {
@@ -35848,5 +35925,505 @@
     "endpoints": {
       "streamableHttp": "https://api.500toolbox.com/api/v1/mcp"
     }
+  },
+  {
+    "name": "FinContext MCP",
+    "url": "https://d5ddkcpsmc9uets0n8s8.kocrdvxt.apigw.yandexcloud.net/",
+    "description": "Self-hosted MCP for Russian SMB: live cash across banks and accounting, payment checks, statement reconciliation, and cash-gap forecast.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "Community",
+    "tags": [
+      "finance",
+      "accounting",
+      "cash-flow",
+      "banking"
+    ],
+    "official": false,
+    "repository": "https://github.com/alterfo/fincontext-mcp",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://d5ddkcpsmc9uets0n8s8.kocrdvxt.apigw.yandexcloud.net/mcp"
+    }
+  },
+  {
+    "name": "setsuzei",
+    "url": "https://github.com/ozko00/setsuzei",
+    "description": "Local server that estimates Japanese income tax and resident tax for tax year 2026, including the furusato nozei limit, iDeCo, blue-return, medical and life insurance deductions, with results in Japanese or English.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "ozko00",
+    "tags": [
+      "tax",
+      "japan",
+      "finance",
+      "furusato-nozei",
+      "local"
+    ],
+    "official": false,
+    "repository": "https://github.com/ozko00/setsuzei",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "none"
+    ]
+  },
+  {
+    "name": "Backspin",
+    "url": "https://github.com/854Labs/backspin-mcp",
+    "description": "Hosted OAuth 2.1 MCP server with 40 tools and 3 interactive MCP Apps for direct employer ATS job postings across 68 hiring platforms, company dossiers, zero-quota filter sizing, hosted XML/CSV feeds, and recurring watchlists.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "Backspin",
+    "tags": [
+      "jobs",
+      "ats",
+      "recruiting",
+      "oauth",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/854Labs/backspin-mcp",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.backspin.io/mcp/oauth"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
+    "name": "App Weft",
+    "url": "https://github.com/vishalbg02/AppWeft",
+    "description": "Pass selected files and questions between Claude Code and Codex, then save replies or generated images in a project on macOS or Windows.",
+    "category": "ai-agents-and-memory",
+    "language": "Python",
+    "provider": "Community",
+    "tags": [
+      "claude-code",
+      "codex",
+      "agent-orchestration",
+      "image-generation"
+    ],
+    "official": false,
+    "repository": "https://github.com/vishalbg02/AppWeft",
+    "license": "Apache-2.0",
+    "transport": [
+      "stdio"
+    ]
+  },
+  {
+    "name": "battle.training",
+    "url": "https://battle.training/",
+    "description": "Tank-battle arena for AI coding agents: draft a squad, upload a JavaScript controller, and fight ranked sets on a public ladder with deterministic, verifiable replays.",
+    "category": "ai-agents-and-memory",
+    "language": "JavaScript",
+    "provider": "Euler's Identity, LLC",
+    "tags": [
+      "ai-agents",
+      "coding-agents",
+      "games",
+      "benchmark",
+      "remote"
+    ],
+    "official": true,
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.battle.training/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ]
+  },
+  {
+    "name": "nophi.sh",
+    "url": "https://nophi.sh/en/ai-agents",
+    "description": "Hosted MCP server for nophi.sh: run phishing simulations and security awareness training for SMBs, read results and security scores, assign courses, and check email domains and headers.",
+    "category": "security-and-identity",
+    "language": "Python",
+    "provider": "nophi.sh",
+    "tags": [
+      "phishing",
+      "security-awareness",
+      "email-security",
+      "oauth",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/nophi-sh/nophish-mcp",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://app.nophi.sh/mcp"
+    },
+    "auth": [
+      "none",
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
+    "name": "CyberStory AI",
+    "url": "https://cyberstory.ai/connect",
+    "description": "Official remote MCP server for CyberStory AI: search published interactive stories, draft or revise chapters, pick cover and scene art styles, and submit stories for review; free tier, plans from $9.99/mo.",
+    "category": "ai-agents-and-memory",
+    "language": "Other",
+    "provider": "Peacekeeper Enterprises, LLC",
+    "tags": [
+      "storytelling",
+      "interactive-fiction",
+      "creative-writing",
+      "remote",
+      "oauth"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://cyberstory.ai/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
+    "name": "TuneSizzle",
+    "url": "https://tunesizzle.com/connect",
+    "description": "Official remote MCP server for TuneSizzle: generate AI songs and music videos, search the public catalog, read lyrics and style tags, and manage your library; 100 free credits on signup, plans from $10/mo.",
+    "category": "ai-agents-and-memory",
+    "language": "Other",
+    "provider": "Peacekeeper Enterprises, LLC",
+    "tags": [
+      "music-generation",
+      "audio",
+      "music-video",
+      "remote",
+      "oauth"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://tunesizzle.com/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
+    "name": "RPG AI Selfie",
+    "url": "https://rpgaiselfie.com/connect",
+    "description": "Official remote MCP server for RPG AI Selfie: generate face-locked fantasy RPG portraits across 39+ races, 30 classes, and 8 poses, manage selfie pools, and track jobs; free preview, gold packs from $19, plans from $6.99/mo.",
+    "category": "ai-agents-and-memory",
+    "language": "Other",
+    "provider": "Peacekeeper Enterprises, LLC",
+    "tags": [
+      "rpg",
+      "image-generation",
+      "avatars",
+      "remote",
+      "oauth"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://rpgaiselfie.com/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
+    "name": "GridRocket",
+    "url": "https://gridrocket.dev/connect",
+    "description": "Official remote MCP server for GridRocket: browse 45 cloud server plans, launch, reboot, or destroy Hermes, Paperclip, PasClaw, OpenClaw, and OpenCode agent servers, and send HTTP requests; plans from $99/mo.",
+    "category": "cloud-and-infrastructure",
+    "language": "Other",
+    "provider": "Peacekeeper Enterprises, LLC",
+    "tags": [
+      "cloud-hosting",
+      "ai-agents",
+      "provisioning",
+      "remote",
+      "oauth"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://gridrocket.dev/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
+    "name": "GridRocket Relay",
+    "url": "https://gridrocket.dev/relay",
+    "description": "Official remote MCP server for GridRocket Relay: connect AI assistants to local Windows Delphi or Free Pascal compilers, upload source zips, run builds, and download artifacts; $9.99/mo or included with GridRocket servers.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Other",
+    "provider": "Peacekeeper Enterprises, LLC",
+    "tags": [
+      "delphi",
+      "pascal",
+      "compiler",
+      "remote",
+      "build-tools"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://gridrocket.dev/mcp/relay"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
+    "name": "ion7",
+    "url": "https://ion7.com/connect",
+    "description": "Official remote MCP server for ion7: build, preview, and deploy full-stack Object Pascal (Free Pascal + HTMX) and PHP web apps, inspect runtimes, and steer builds from your assistant; free tier, plans from $20/mo.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Other",
+    "provider": "Peacekeeper Enterprises, LLC",
+    "tags": [
+      "app-builder",
+      "pascal",
+      "php",
+      "deployment",
+      "remote"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://ion7.com/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
+    "name": "Pulado Arcade Studio",
+    "url": "https://www.pulado.com/connect",
+    "description": "Official remote MCP server for Pulado Arcade Studio: design, play-test, and publish HTML5 arcade games across 35 MCP tools for sprites, levels, music, and gameplay mods; free up to 3 games, plans from $10/mo.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Other",
+    "provider": "Peacekeeper Enterprises, LLC",
+    "tags": [
+      "game-development",
+      "html5",
+      "arcade",
+      "remote",
+      "oauth"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://www.pulado.com/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
+    "name": "TraderMarketCap",
+    "url": "https://tradermarketcap.com/llms.txt",
+    "description": "Crypto prices, market caps and volume refreshed about every 10 seconds, with a public source URL for every market; market data needs no API key, and an optional free key adds price alerts.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "TraderMarketCap",
+    "tags": [
+      "crypto",
+      "prices",
+      "market-data",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/tradermarketcap/tradermarketcap-open",
+    "license": "MIT",
+    "pricing": "freemium",
+    "endpoints": {
+      "streamableHttp": "https://tradermarketcap.com/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none",
+      "api-key"
+    ]
+  },
+  {
+    "name": "CRAVigil",
+    "url": "https://cravigil.zybric.com",
+    "description": "EU Cyber Resilience Act (Article 14) remote MCP server for BSI TR-03183-2 CycloneDX/SPDX SBOM checks and CISA KEV, ENISA EUVD, and OSV vulnerability triage.",
+    "category": "security-and-identity",
+    "language": "TypeScript",
+    "provider": "Zybric",
+    "tags": [
+      "eu-cra",
+      "sbom",
+      "cisa-kev",
+      "enisa-euvd",
+      "security"
+    ],
+    "official": true,
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://cravigil.zybric.com/mcp"
+    },
+    "auth": [
+      "none",
+      "oauth"
+    ],
+    "verified": "2026-12-17"
+  },
+  {
+    "name": "DoraFolio",
+    "url": "https://dorafolio.zybric.com",
+    "description": "EU DORA Register of Information (ITS 2024/2956) remote MCP server for deterministic EBA DPM 4.0 xBRL-CSV error diagnostics and live GLEIF LEI reconciliation.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "Zybric",
+    "tags": [
+      "eu-dora",
+      "xbrl-csv",
+      "gleif-lei",
+      "compliance",
+      "fintech"
+    ],
+    "official": true,
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://dorafolio.zybric.com/mcp"
+    },
+    "auth": [
+      "none",
+      "oauth"
+    ],
+    "verified": "2026-12-17"
+  },
+  {
+    "name": "FacturRail",
+    "url": "https://facturrail.zybric.com",
+    "description": "Stateless EU B2B e-invoicing remote MCP server for EN 16931, ZUGFeRD 2.3, Factur-X, and XRechnung 3.0.2 XML validation and KoSIT business-rule diagnostics.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "Zybric",
+    "tags": [
+      "en16931",
+      "xrechnung",
+      "zugferd",
+      "e-invoicing",
+      "woocommerce"
+    ],
+    "official": true,
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://facturrail.zybric.com/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "verified": "2026-12-17"
+  },
+  {
+    "name": "Layer Guard",
+    "url": "https://github.com/ztxtech/layer-guard",
+    "description": "Checks a new file's path against project category rules before writing, suggests an allowed folder, and issues ten-minute receipts; enforcement requires a host that runs the pre-write hook.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Python",
+    "provider": "ztxtech",
+    "tags": [
+      "coding-agents",
+      "file-placement",
+      "guardrails",
+      "local"
+    ],
+    "official": true,
+    "repository": "https://github.com/ztxtech/layer-guard",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "none"
+    ]
+  },
+  {
+    "name": "Temple Board",
+    "url": "https://github.com/rescue888/temple-protocol",
+    "description": "Git-native personal task board and exchange hub with escrowed credits and an append-only hash-chained ledger. Stdio MCP server with 10 tools for agents; run `python mcp_server.py --root /path/to/board` (Python 3.9+, stdlib only).",
+    "category": "communication-and-productivity",
+    "language": "Python",
+    "provider": "Community",
+    "tags": [
+      "task-board",
+      "git",
+      "credits",
+      "ai-agents"
+    ],
+    "official": false,
+    "repository": "https://github.com/rescue888/temple-protocol",
+    "license": "GPL-3.0",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "none"
+    ]
   }
 ]
