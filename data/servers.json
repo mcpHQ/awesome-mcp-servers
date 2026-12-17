@@ -35901,6 +35901,29 @@
     }
   },
   {
+    "name": "FinContext MCP",
+    "url": "https://d5ddkcpsmc9uets0n8s8.kocrdvxt.apigw.yandexcloud.net/",
+    "description": "Self-hosted MCP for Russian SMB: live cash across banks and accounting, payment checks, statement reconciliation, and cash-gap forecast.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "Community",
+    "tags": [
+      "finance",
+      "accounting",
+      "cash-flow",
+      "banking"
+    ],
+    "official": false,
+    "repository": "https://github.com/alterfo/fincontext-mcp",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://d5ddkcpsmc9uets0n8s8.kocrdvxt.apigw.yandexcloud.net/mcp"
+    }
+  },
+  {
     "name": "setsuzei",
     "url": "https://github.com/ozko00/setsuzei",
     "description": "Local server that estimates Japanese income tax and resident tax for tax year 2026, including the furusato nozei limit, iDeCo, blue-return, medical and life insurance deductions, with results in Japanese or English.",
