@@ -4077,6 +4077,23 @@ Find Reddit threads cited by Wikipedia or compare metrics in authorised dated da
 - Auth: oauth, api-key
 - Streamable HTTP endpoint: https://mcp.apify.com?tools=apifmcpfactory/reddit-thread-evidence-review
 
+### RequestProduct
+
+Find software that fits a need from a community directory of product requests, ranked by how many real requests each product solved, and browse what people are asking for.
+
+- URL: https://www.requestproduct.com/agents
+- Language: TypeScript
+- Provider: RequestProduct
+- Official: yes
+- Tags: software, product-discovery, saas, recommendations, remote
+- Category: Browsers, Search, and Web Automation
+- Repository: https://github.com/williamhsu/requestproduct-mcp
+- License: proprietary
+- Pricing: free
+- Transport: streamable-http
+- Auth: none, api-key
+- Streamable HTTP endpoint: https://www.requestproduct.com/mcp
+
 ### Rolês em SP
 
 Curated São Paulo cultural outing discovery through a hosted MCP endpoint requiring OAuth.

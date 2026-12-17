@@ -11373,6 +11373,35 @@
     ]
   },
   {
+    "name": "RequestProduct",
+    "url": "https://www.requestproduct.com/agents",
+    "description": "Find software that fits a need from a community directory of product requests, ranked by how many real requests each product solved, and browse what people are asking for.",
+    "category": "browsers-search-and-web-automation",
+    "language": "TypeScript",
+    "provider": "RequestProduct",
+    "tags": [
+      "software",
+      "product-discovery",
+      "saas",
+      "recommendations",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/williamhsu/requestproduct-mcp",
+    "license": "proprietary",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none",
+      "api-key"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://www.requestproduct.com/mcp"
+    }
+  },
+  {
     "name": "DexPaprika",
     "url": "https://github.com/coinpaprika/dexpaprika-mcp",
     "description": "On-chain DEX data across 30+ chains: networks, DEXes, pool and token search, token prices, pool OHLCV and swaps.",
