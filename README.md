@@ -53,7 +53,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Legal and Court Data](#legal-and-court-data) (16)
 - [Security and Identity](#security-and-identity) (70)
 - [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (317)
-- [Utilities and Examples](#utilities-and-examples) (79)
+- [Utilities and Examples](#utilities-and-examples) (80)
 - [Logistics and Shipping](#logistics-and-shipping) (5)
 
 <a id="official-and-reference"></a>
@@ -3070,6 +3070,8 @@ Helpful utilities, templates, and starter servers for learning MCP.
   `automotive` `obd2` `diagnostics`
 - **[OneSimpleAPI](https://registry.modelcontextprotocol.io/v0.1/servers/com.onesimpleapi%2Fonesimpleapi/versions/1.0.0)** `Official` `PHP` — Generate PDFs, screenshots, images, QR codes and short links, and validate emails through an official hosted MCP endpoint.  
   `pdf` `images` `screenshots` `qr-codes` `url-shortener`
+- **[OpenClips MCP](https://openclips.ai/mcp/)** `Official` `Other` — Official hosted MCP server for OpenClips that generates AI videos, images and ads, with the exact credit cost shown before each render. ([source](https://github.com/openclips/skills))  
+  `ai-video` `image-generation` `marketing` `remote`
 - **[Phone Number Validator MCP](https://apify.com/publicrecords/phone-number-validator)** `JavaScript` — Validate and format phone numbers to E.164 with country and line type from the numbering plan. Not a live carrier lookup. ([source](https://github.com/GeminiGeorge22/publicrecords-mcp))  
   `phone` `validation` `e164` `remote`
 - **[Pic2SVG MCP](https://pic2svg.com/mcp/)** `Official` `JavaScript` — Source-installed local stdio server that uploads raster images to Pic2SVG's hosted tracing API and writes SVG filled paths.  

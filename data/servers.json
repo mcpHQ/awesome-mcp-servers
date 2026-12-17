@@ -11475,6 +11475,33 @@
     "repository": "https://github.com/yuzu-octopus/mcp-pool"
   },
   {
+    "name": "OpenClips MCP",
+    "url": "https://openclips.ai/mcp/",
+    "description": "Official hosted MCP server for OpenClips that generates AI videos, images and ads, with the exact credit cost shown before each render.",
+    "category": "utilities-and-examples",
+    "language": "Other",
+    "provider": "OpenClips (Coinis)",
+    "tags": [
+      "ai-video",
+      "image-generation",
+      "marketing",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/openclips/skills",
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.openclips.ai"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "mcp-trellis",
     "url": "https://github.com/amir1824/mcp-trellis",
     "description": "Zero-dependency TypeScript library that ships an MCP handler and OAuth 2.1 authorization server in one package for Claude, Gemini, and Codex connectors.",
