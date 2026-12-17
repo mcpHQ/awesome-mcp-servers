@@ -13649,6 +13649,23 @@ SEO and AI-search ranking server: Google Search Console, GA4, Bing Webmaster and
 - Transport: stdio
 - Install: npx @cancelyoursaas/seo-mcp
 
+### SeoByAgents
+
+Hosted keyword research, SERP analysis, rank tracking and AI visibility tools with per-call prices and account spending limits.
+
+- URL: https://seobyagents.com/docs
+- Language: PHP
+- Provider: SeoByAgents
+- Official: yes
+- Tags: seo, keywords, rank-tracking, ai-visibility, remote
+- Category: Data, Analytics, and BI
+- Repository: https://github.com/SeoByAgents/seobyagents
+- License: proprietary
+- Pricing: paid
+- Transport: streamable-http
+- Auth: api-key, oauth
+- Streamable HTTP endpoint: https://seobyagents.com/mcp
+
 ### SEOclar
 
 Provides keyword research, live SERPs, backlink analysis, site audits, and AI visibility data through a remote MCP server.

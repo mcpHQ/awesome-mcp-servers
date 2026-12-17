@@ -2026,6 +2026,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `google-search-console` `seo` `search-analytics` `stdio`
 - **[seo-mcp](https://github.com/CancelYourSaas/seo-mcp)** `TypeScript` — SEO and AI-search ranking server: Google Search Console, GA4, Bing Webmaster and IndexNow, plus site crawling, page speed, and AI-visibility checks for ChatGPT, Claude and Perplexity.  
   `seo` `search-console` `ga4` `bing` `indexnow`
+- **[SeoByAgents](https://seobyagents.com/docs)** `Official` `PHP` — Hosted keyword research, SERP analysis, rank tracking and AI visibility tools with per-call prices and account spending limits. ([source](https://github.com/SeoByAgents/seobyagents))  
+  `seo` `keywords` `rank-tracking` `ai-visibility` `remote`
 - **[SEOclar](https://seoclar.com/mcp-tools)** `Official` `TypeScript` — Provides keyword research, live SERPs, backlink analysis, site audits, and AI visibility data through a remote MCP server.  
   `seo` `keyword-research` `serp` `backlinks` `site-audit`
 - **[SEOcrawl AI](https://seocrawl.ai/mcp)** `Official` `JavaScript` — Hosted MCP server for Google Search Console, GA4, site audits, keyword and page analysis, SEO tasks and AI visibility tracking across AI search engines. ([source](https://github.com/SEOcrawl/seocrawl-mcp))  
