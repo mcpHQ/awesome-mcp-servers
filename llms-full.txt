@@ -3847,6 +3847,20 @@ Read-only MCP server for the MEDIAPRONET directory: search 249 listed websites, 
 - Auth: none
 - Streamable HTTP endpoint: https://mediapronet.com/api/mcp
 
+### Moltskin Browser
+
+Control persistent local Chromium profiles to test forms and compare pages across separate user sessions.
+
+- URL: https://github.com/yushui2022/Moltskin-Browser
+- Language: Python
+- Provider: Moltskin
+- Official: yes
+- Tags: browser, chromium, automation, testing
+- Category: Browsers, Search, and Web Automation
+- License: MIT
+- Pricing: free
+- Transport: stdio
+
 ### Monito
 
 Checks a deployed URL against a plain-English expectation in a cloud browser and returns passed, failed or cannot verify with screenshots, network and console logs.
