@@ -21674,6 +21674,34 @@
     }
   },
   {
+    "name": "Pulsix Intelligence",
+    "url": "https://pulsixintelligence.ai/docs/mcp",
+    "description": "Research US property ownership, sales, permits, assessments and hazard exposure using dated public records.",
+    "category": "data-analytics-and-bi",
+    "language": "Python",
+    "provider": "Zebrix Group Inc",
+    "tags": [
+      "real-estate",
+      "property-data",
+      "public-records",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/Zebrix-Group/pulsix-intelligence-mcp",
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.pulsixai.io/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ]
+  },
+  {
     "name": "Flaghand",
     "url": "https://flaghand.com/?utm_source=mcphq&utm_medium=directory&utm_campaign=listing_nov2026",
     "description": "Hosted OAuth MCP server where agents draft X, LinkedIn, Bluesky and TikTok posts; only the owner's passkey approval of the exact post publishes it.",
