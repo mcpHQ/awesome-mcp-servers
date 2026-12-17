@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1551-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1552-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -48,7 +48,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Filesystems and Documents](#filesystems-and-documents) (50)
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (53)
 - [Communication and Productivity](#communication-and-productivity) (214)
-- [AI, Agents, and Memory](#ai-agents-and-memory) (151)
+- [AI, Agents, and Memory](#ai-agents-and-memory) (152)
 - [Data, Analytics, and BI](#data-analytics-and-bi) (215)
 - [Legal and Court Data](#legal-and-court-data) (16)
 - [Security and Identity](#security-and-identity) (73)
@@ -1521,6 +1521,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `interactive-fiction` `story-engine` `benchmark` `stdio` `state-machine`
 - **[Buildary](https://registry.modelcontextprotocol.io/v0.1/servers/dev.buildary%2Fmcp/versions/latest)** `Official` `TypeScript` — Make images, videos, voice and music from your AI app with your Buildary account.  
   `image-generation` `video-generation` `voiceover` `music`
+- **[Claude Codex MCP](https://github.com/x0doit/claude-codex-mcp)** `Official` `JavaScript` — Local bridge from Claude Code and Claude Desktop to the OpenAI Codex desktop app for image generation and edits with verified transparency, GIF/APNG animations, second opinions, and delegated tasks through a ChatGPT account (no API key).  
+  `codex` `image-generation` `animation` `claude-code` `second-opinion`
 - **[ClickHouse Loom](https://github.com/ClickHouse/loom)** `Official` `Python` — Self-hosted MCP server that gives AI agents shared long-term memory, document search with citations and a code index (definitions, callers, change impact), stored in ClickHouse.  
   `memory` `rag` `code-search` `self-hosted` `clickhouse`
 - **[Cloud Alter Ego](https://cloudalterego.cafeboon.com)** `Official` `Other` — Remote MCP connector that gives every AI chat your rules, profile, contexts and journals, stored as plain Markdown files in your own OneDrive, Google Drive, Dropbox, GitHub or Azure DevOps. ([source](https://github.com/SebastiaanBoon/cloud-alter-ego))  

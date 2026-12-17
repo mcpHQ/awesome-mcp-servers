@@ -16680,6 +16680,30 @@
     "repository": "https://github.com/faahim/postbag"
   },
   {
+    "name": "Claude Codex MCP",
+    "url": "https://github.com/x0doit/claude-codex-mcp",
+    "description": "Local bridge from Claude Code and Claude Desktop to the OpenAI Codex desktop app for image generation and edits with verified transparency, GIF/APNG animations, second opinions, and delegated tasks through a ChatGPT account (no API key).",
+    "category": "ai-agents-and-memory",
+    "language": "JavaScript",
+    "provider": "x0doit",
+    "tags": [
+      "codex",
+      "image-generation",
+      "animation",
+      "claude-code",
+      "second-opinion"
+    ],
+    "official": true,
+    "repository": "https://github.com/x0doit/claude-codex-mcp",
+    "license": "Apache-2.0",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "b2b-intel-mcp",
     "url": "https://github.com/tuonili/b2b-intel",
     "description": "Zero-dependency Python MCP server for daily SEC Form D funded startups, UK/EU/US government tenders, and Chrome Web Store market signals with free public previews.",
