@@ -442,6 +442,23 @@ macOS computer-use MCP server that works through the accessibility API in window
 - Auth: none
 - Install: npx @agent360/computer-mcp
 
+### agentest
+
+Lets a coding agent run offline, deterministic tests on recorded AI agent traces, with no LLM judge.
+
+- URL: https://srpadmanabhuni.github.io/agentest/mcp.html
+- Language: Python
+- Provider: AiEnsured
+- Official: no
+- Tags: testing, evals, agents, opentelemetry, traces
+- Category: Developer Tools and Code Intelligence
+- Repository: https://github.com/srpadmanabhuni/agentest
+- License: Apache-2.0
+- Pricing: free
+- Transport: stdio
+- Auth: none
+- Install: pip agentest-ai[mcp]
+
 ### AgentSandboxes
 
 Search an index of cloud sandbox providers for AI agents: isolation, cold start, persistence, GPU support and pricing, each fact linked to its source.
