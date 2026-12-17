@@ -16577,6 +16577,31 @@
     ]
   },
   {
+    "name": "setsuzei",
+    "url": "https://github.com/ozko00/setsuzei",
+    "description": "Local server that estimates Japanese income tax and resident tax for tax year 2026, including the furusato nozei limit, iDeCo, blue-return, medical and life insurance deductions, with results in Japanese or English.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "ozko00",
+    "tags": [
+      "tax",
+      "japan",
+      "finance",
+      "furusato-nozei",
+      "local"
+    ],
+    "official": false,
+    "repository": "https://github.com/ozko00/setsuzei",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Kuotia",
     "url": "https://kuotia.com/servidor-mcp/",
     "description": "Spanish tax calendar checked against the AEAT, cuota de autónomos (RETA) and yearly IRPF and net income estimates, and guides with official sources for the self-employed in Spain; no account needed.",
