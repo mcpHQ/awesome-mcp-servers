@@ -22215,12 +22215,12 @@
     ]
   },
   {
-    "name": "UberLLM",
-    "url": "https://uberllm.dev/docs/mcp",
-    "description": "Generate and edit images, start and follow video and music jobs, list models with their current price, quote a request before running it, and check balance through one prepaid UberLLM API key.",
+    "name": "MartLLM",
+    "url": "https://martllm.com/docs/mcp?ref=agent:mcphq",
+    "description": "Make and edit pictures, and make videos, music and speech from any agent with one prepaid MartLLM account: sign in or use an API key, list models with today's price, quote a request first, then start and follow jobs.",
     "category": "ai-agents-and-memory",
     "language": "Go",
-    "provider": "UberLLM",
+    "provider": "MartLLM",
     "tags": [
       "image-generation",
       "video-generation",
@@ -22228,16 +22228,17 @@
       "remote"
     ],
     "official": true,
-    "repository": "https://github.com/PSA-Team-source/uberllm",
+    "repository": "https://github.com/AL-Global-Org/martllm",
     "license": "proprietary",
     "pricing": "paid",
     "endpoints": {
-      "streamableHttp": "https://api.uberllm.dev/mcp"
+      "streamableHttp": "https://api.martllm.com/mcp/connect"
     },
     "transport": [
       "streamable-http"
     ],
     "auth": [
+      "oauth",
       "api-key"
     ]
   },
