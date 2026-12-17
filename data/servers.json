@@ -14372,6 +14372,27 @@
     "repository": "https://github.com/cisco-open/network-sketcher"
   },
   {
+    "name": "WebResume",
+    "url": "https://webresume.live/connect?ref=mcphq",
+    "description": "Resume builder and job tracker: write resumes and cover letters, publish an online CV and track job applications (https://mcp.webresume.live/mcp).",
+    "category": "communication-and-productivity",
+    "language": "Other",
+    "provider": "WebResume",
+    "tags": [
+      "resume",
+      "cover-letter",
+      "job-search"
+    ],
+    "official": true,
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "AgentScout",
     "url": "https://agentscouthq.com/mcp/connect.html",
     "description": "Free, read-only remote MCP for searching a curated directory of 6,300+ AI agent tools and 3,200+ MCP servers.",
