@@ -22052,6 +22052,29 @@
     ]
   },
   {
+    "name": "Pulsix Sequence",
+    "url": "https://pulsixsequence.ai/mcp",
+    "description": "Trace HVAC service history to building documents, compare electricity intervals and draft maintenance proposals for review.",
+    "category": "data-analytics-and-bi",
+    "language": "Python",
+    "provider": "Zebrix Group Inc",
+    "tags": [
+      "building-automation",
+      "facilities-management",
+      "energy",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/Zebrix-Group/pulsix-sequence-mcp",
+    "license": "proprietary",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.pulsixsequence.ai/mcp"
+    }
+  },
+  {
     "name": "knowsme",
     "url": "https://knowsme.dev",
     "description": "One memory of who you are and how you work (notes, rules and projects) that any AI model or agent can read and update over MCP, across apps and machines.",
