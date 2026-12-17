@@ -1723,6 +1723,22 @@ Hosted server to manage a mobile app's FAQs, translations, feature plans and in-
 - Auth: oauth
 - Streamable HTTP endpoint: https://app.mobilejoe.dev/mcp
 
+### Mobilebox
+
+Build iOS apps in the cloud and drive hosted iPhone and iPad simulators from coding agents.
+
+- URL: https://mobilebox.dev/android-mcp-server
+- Language: TypeScript
+- Provider: Mobilebox
+- Official: yes
+- Tags: ios, simulators, testing, mobile
+- Category: Developer Tools and Code Intelligence
+- Repository: https://github.com/mobilebox-dev/mobilebox
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: api-key, oauth
+- Streamable HTTP endpoint: https://mobilebox.dev/mcp
+
 ### Moltline Studio
 
 22 hosted MCP servers: code review, MCP config audits, SKILL.md linting and OR-Tools solvers; 110 tools need no API key.
