@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1490-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1493-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -49,9 +49,9 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (52)
 - [Communication and Productivity](#communication-and-productivity) (209)
 - [AI, Agents, and Memory](#ai-agents-and-memory) (145)
-- [Data, Analytics, and BI](#data-analytics-and-bi) (212)
+- [Data, Analytics, and BI](#data-analytics-and-bi) (213)
 - [Legal and Court Data](#legal-and-court-data) (16)
-- [Security and Identity](#security-and-identity) (69)
+- [Security and Identity](#security-and-identity) (71)
 - [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (319)
 - [Utilities and Examples](#utilities-and-examples) (79)
 - [Logistics and Shipping](#logistics-and-shipping) (5)
@@ -1740,6 +1740,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `attribution` `mobile-apps` `advertising` `marketing-analytics` `api-key`
 - **[Avalanche Forecast Danger Rating MCP](https://github.com/theluckystrike/avalanche-forecast-danger-rating-mcp)** `TypeScript` — Today avalanche danger ratings by zone and elevation, avalanche problems and bottom line summaries from US avalanche centers.  
   `weather` `avalanche` `backcountry` `safety`
+- **[b2b-intel-mcp](https://github.com/tuonili/b2b-intel)** `Official` `Python` — Zero-dependency Python MCP server for daily SEC Form D funded startups, UK/EU/US government tenders, and Chrome Web Store market signals with free public previews.  
+  `b2b-intel` `sec-edgar` `gov-tenders` `market-intelligence` `stdio`
 - **[Bank of America Jobs API](https://apify.com/apifmcpfactory/bankofamerica-jobs-api)** `Other` — Collect Bank of America job listings as JSON or CSV, with change detection and hiring reports.  
   `job-listings` `change-detection` `remote`
 - **[Basedash MCP Server](https://github.com/Basedash/mcp)** `Official` `Other` — Governed BI MCP. Ask questions of live company data and list workspace sources via OAuth.  
@@ -2240,6 +2242,8 @@ Secrets, vulnerability scanning, authentication, and security operations.
   `mcp` `security` `audit` `prompt-injection` `remote`
 - **[mcp-gatehouse](https://github.com/nickgeorgeseo/mcp-gatehouse)** `Python` — Python library that adds permission tiers, fail-closed human approval gates and a secret-redacting JSONL audit log to MCP servers built on the official SDK.  
   `security` `audit-log` `permissions` `human-in-the-loop` `python`
+- **[mcp-guard](https://github.com/aidless/mcp-guard)** `Python` — Offline scanner and sha256 pinner for poisoned MCP tool descriptions, plus MCP config audit and a stdio MCP proxy.  
+  `security` `mcp` `scanner` `prompt-injection`
 - **[mcp-slim](https://github.com/SalyyS1/mcp-slim)** `Python` — Token optimizer and real-time secret firewall for Model Context Protocol traffic with pre-flight schema validation, Unicode smuggling shield, and SARIF audit export.  
   `security` `proxy` `firewall` `optimization`
 - **[MexCheck](https://mexcheck.com/docs/mcp)** `Official` `Elixir` — Hosted MCP server that checks Mexican RFCs (SAT, including the 69/69-B lists), CFDI invoices, CURPs (RENAPO) and INE voter IDs against the official registries.  
@@ -2302,6 +2306,8 @@ Secrets, vulnerability scanning, authentication, and security operations.
   `vulnerabilities` `cve` `threat-intelligence` `osint` `nvd`
 - **[Vulnify](https://docs.vulnify.io/mcp/)** `Official` `TypeScript` — MCP server that checks an agent action and returns ALLOW, REVIEW or BLOCK before it runs; hosted with OAuth or local stdio. ([source](https://github.com/vulnify/vulnify-mcp))  
   `authorization` `guardrails` `audit` `oauth`
+- **[web-intel-cli](https://github.com/tuonili/web-intel-cli)** `Official` `Python` — Zero-dependency pure-Python MCP server and CLI for website tech stack, security headers, DoH DNS (SPF/DMARC), RDAP/WHOIS, sitemaps, RSS feeds, and llms.txt audits.  
+  `web-intel` `security-headers` `dns` `rdap` `llms-txt`
 - **[Wiz MCP Server](https://www.wiz.io/blog/introducing-mcp-server-for-wiz)** `Official` `TypeScript` — Cloud security posture management and risk insights from Wiz.  
   `cloud-security` `cspm` `risk`
 - **[Xainvault](https://xainvault.com/docs/connect-agents)** `Official` `TypeScript` — Serves AI agent skills that were scanned, checked against company policy and approved by a person, so Claude, ChatGPT, Cursor and VS Code only load approved versions. ([source](https://github.com/xainvault/xainvault-mcp))  

@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1490 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1493 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -11517,6 +11517,21 @@ Today avalanche danger ratings by zone and elevation, avalanche problems and bot
 - Auth: none
 - Streamable HTTP endpoint: https://avalanche-forecast-danger-rating-mcp.lipmichal.workers.dev/mcp
 
+### b2b-intel-mcp
+
+Zero-dependency Python MCP server for daily SEC Form D funded startups, UK/EU/US government tenders, and Chrome Web Store market signals with free public previews.
+
+- URL: https://github.com/tuonili/b2b-intel
+- Language: Python
+- Provider: tuonili
+- Official: yes
+- Tags: b2b-intel, sec-edgar, gov-tenders, market-intelligence, stdio
+- Category: Data, Analytics, and BI
+- License: MIT
+- Pricing: freemium
+- Transport: stdio
+- Auth: none
+
 ### Bank of America Jobs API
 
 Collect Bank of America job listings as JSON or CSV, with change detection and hiring reports.
@@ -15111,6 +15126,22 @@ Python library that adds permission tiers, fail-closed human approval gates and 
 - Tags: security, audit-log, permissions, human-in-the-loop, python
 - Category: Security and Identity
 
+### mcp-guard
+
+Offline scanner and sha256 pinner for poisoned MCP tool descriptions, plus MCP config audit and a stdio MCP proxy.
+
+- URL: https://github.com/aidless/mcp-guard
+- Language: Python
+- Provider: Community
+- Official: no
+- Tags: security, mcp, scanner, prompt-injection
+- Category: Security and Identity
+- License: MIT
+- Pricing: free
+- Transport: stdio
+- Auth: none
+- Install: pip mcp-guard-scan
+
 ### mcp-slim
 
 Token optimizer and real-time secret firewall for Model Context Protocol traffic with pre-flight schema validation, Unicode smuggling shield, and SARIF audit export.
@@ -15573,6 +15604,21 @@ MCP server that checks an agent action and returns ALLOW, REVIEW or BLOCK before
 - Auth: oauth, api-key
 - Install: npx @vulnify/mcp
 - Streamable HTTP endpoint: https://mcp.vulnify.io/mcp
+
+### web-intel-cli
+
+Zero-dependency pure-Python MCP server and CLI for website tech stack, security headers, DoH DNS (SPF/DMARC), RDAP/WHOIS, sitemaps, RSS feeds, and llms.txt audits.
+
+- URL: https://github.com/tuonili/web-intel-cli
+- Language: Python
+- Provider: tuonili
+- Official: yes
+- Tags: web-intel, security-headers, dns, rdap, llms-txt
+- Category: Security and Identity
+- License: MIT
+- Pricing: free
+- Transport: stdio
+- Auth: none
 
 ### Wiz MCP Server
 
