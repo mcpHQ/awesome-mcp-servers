@@ -20646,6 +20646,22 @@ Read-only lookup of passport, visa and ID photo specs (photo size, head height, 
 - Transport: streamable-http
 - Streamable HTTP endpoint: https://fotosize.com/mcp
 
+### Gaja Map
+
+Korea place search, geocoding, and transit, walking, and driving directions in Korean and English, from open data licensed for AI use.
+
+- URL: https://gajamap.com/developers/
+- Language: Other
+- Provider: Silver Flight Group
+- Official: yes
+- Tags: maps, korea, transit, geocoding
+- Category: Utilities and Examples
+- Repository: https://github.com/silver-flight-group/gajamap-mcp
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: none, api-key
+- Streamable HTTP endpoint: https://api.gajamap.com/mcp
+
 ### genealogy-mcp
 
 Family history research with 79 archives and databases, name variants, historical calendars, evidence checks, GEDCOM audit, and archive-request drafts. Runs locally without API keys or network requests.
