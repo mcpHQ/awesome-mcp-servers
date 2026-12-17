@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1556-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1557-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -47,7 +47,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (168)
 - [Filesystems and Documents](#filesystems-and-documents) (50)
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (53)
-- [Communication and Productivity](#communication-and-productivity) (214)
+- [Communication and Productivity](#communication-and-productivity) (215)
 - [AI, Agents, and Memory](#ai-agents-and-memory) (151)
 - [Data, Analytics, and BI](#data-analytics-and-bi) (215)
 - [Legal and Court Data](#legal-and-court-data) (16)
@@ -1258,6 +1258,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `email-marketing` `campaigns` `automation` `transactional-email` `oauth`
 - **[NoLimit MCP](https://github.com/sharpmagazine/nolimit-mcp)** `PHP` — Self-hosted WordPress plugin exposing 60 MCP tools over Streamable HTTP with OAuth 2.1, letting AI clients manage posts, pages, media, users, comments and SEO.  
   `wordpress` `cms` `websites` `oauth` `remote`
+- **[Notifly](https://notifly.io/docs/connecting-ai-assistants)** `Official` `Other` — Remote MCP server for Notifly's hosted notification service: list workflows, look up subscribers, read notification history and trigger workflows, behind OAuth 2.1 sign-in.  
+  `notifications` `workflows` `email` `sms` `remote`
 - **[NumRadar](https://numradar.app/mcp-server)** `Official` `TypeScript` — Check WhatsApp registration for individual phone numbers, submit bulk validation jobs, and read validation allowances through a hosted Streamable HTTP server or the local npm package.  
   `whatsapp` `phone-validation` `bulk-validation`
 - **[NXTL eSIM](https://nxtlsim.com/mcp/)** `Official` `PHP` — Official hosted server of NXTL travel eSIM: data rates and partner networks for 180+ countries, trip data estimates, eSIM device checks, and (after sign-in) your NXTL balance, eSIMs and usage. ([source](https://github.com/nxtlsim/nxtl-esim-mcp))  
