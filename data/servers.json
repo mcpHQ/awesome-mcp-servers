@@ -17198,6 +17198,33 @@
     "official": true
   },
   {
+    "name": "RocketRide",
+    "url": "https://docs.rocketride.ai",
+    "description": "Build, test and run AI agents and MCP tools in production, with any model and no vendor lock-in, from Python, TypeScript, a CLI or an MCP server.",
+    "category": "ai-agents-and-memory",
+    "language": "C++",
+    "provider": "RocketRide",
+    "tags": [
+      "agents",
+      "pipelines",
+      "runtime",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/rocketride-org/rocketride-server",
+    "license": "MIT",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.rocketride.ai/mcp"
+    },
+    "auth": [
+      "api-key",
+      "oauth"
+    ]
+  },
+  {
     "name": "SocialTap",
     "url": "https://socialtap.dev/docs/mcp/?ref=oss-mcphq",
     "description": "Hosted MCP server for public social media data: profiles, posts, comments, video transcripts, search and ad libraries from TikTok, Instagram, YouTube, X, LinkedIn, Reddit and more.",
