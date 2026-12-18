@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1556-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1557-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -49,7 +49,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (53)
 - [Communication and Productivity](#communication-and-productivity) (214)
 - [AI, Agents, and Memory](#ai-agents-and-memory) (151)
-- [Data, Analytics, and BI](#data-analytics-and-bi) (215)
+- [Data, Analytics, and BI](#data-analytics-and-bi) (216)
 - [Legal and Court Data](#legal-and-court-data) (16)
 - [Security and Identity](#security-and-identity) (73)
 - [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (332)
@@ -2004,6 +2004,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `linkedin` `change-detection` `remote`
 - **[LLM Pulse MCP Server](https://github.com/LLM-Pulse/llmpulse-mcp)** `Official` `JavaScript` — Analyze AI search visibility, citations, sentiment, share of voice, and AI traffic.  
   `ai-visibility` `analytics` `marketing`
+- **[llms-txt-seo-auditor (vn-seller-nd117-xml-mcp)](https://github.com/thanvantuan/llms-txt-seo-auditor)** `JavaScript` — Zero-dependency Technical SEO and AI-search readiness auditor (llms.txt, JSON-LD, AI crawler robots.txt, sitemap.xml) with CI/CD GitHub Action and stateless Remote MCP tools for ND 117/2025 e-commerce compliance.  
+  `seo` `llms-txt` `audit` `remote` `github-actions`
 - **[Local SEO Data](https://localseodata.com/docs/mcp-server)** `Official` `TypeScript` — Local SEO data for agents: local pack and Maps rankings, Business Profile and reviews, citation audits, geogrid scans and AI visibility. ([source](https://github.com/localseodata/mcp-server))  
   `local-seo` `seo` `google-maps` `reviews` `geogrid`
 - **[LogNorm](https://github.com/lognorm/lognorm-mcp)** `Official` `Other` — Hosted MCP server that hands a site's SEO/GEO growth backlog (audits, fixes, content, AI-visibility tracking) to Claude Code, Codex and Cursor via OAuth.  

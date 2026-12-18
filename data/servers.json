@@ -770,6 +770,34 @@
     ]
   },
   {
+    "name": "llms-txt-seo-auditor (vn-seller-nd117-xml-mcp)",
+    "url": "https://github.com/thanvantuan/llms-txt-seo-auditor",
+    "description": "Zero-dependency Technical SEO and AI-search readiness auditor (llms.txt, JSON-LD, AI crawler robots.txt, sitemap.xml) with CI/CD GitHub Action and stateless Remote MCP tools for ND 117/2025 e-commerce compliance.",
+    "category": "data-analytics-and-bi",
+    "language": "JavaScript",
+    "provider": "Community",
+    "tags": [
+      "seo",
+      "llms-txt",
+      "audit",
+      "remote",
+      "github-actions"
+    ],
+    "official": false,
+    "repository": "https://github.com/thanvantuan/llms-txt-seo-auditor",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://radar-day-gia.radardaygia.workers.dev/mcp"
+    }
+  },
+  {
     "name": "Babelize MCP",
     "url": "https://docs.babelize.co/integrations/mcp-server",
     "description": "Analyzes a codebase for i18n readiness, wires hardcoded strings to next-intl or react-i18next, translates locale files and QA-checks translations, running locally from the coding agent.",
