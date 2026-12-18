@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1556 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1557 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1375,6 +1375,7 @@ Links under each category point at the upstream project, docs, or registry page.
 - [Melso](https://docs.melso.ai/mcp/overview): OAuth-protected remote MCP for Spanish fiscal records, invoices, expenses and tax calendars in Melso. (Other, official)
 - [Metaintro Job Search](https://www.metaintro.com/developers/mcp): Search live jobs pulled straight from employer career sites, read postings, and see how employers hire and pay; free, no sign-in. (TypeScript, official)
 - [MimikFlow](https://mimikflow.com/features/mcp): Official hosted server for MimikFlow, an AI SDR: work hot leads (dated buying signals, post engagers, profile visitors), multichannel follow-up across LinkedIn, email and WhatsApp, who to call first, replies to approve and booked meetings. (Other, official)
+- [Mimon](https://getmimon.com/agents): Coordinated Creator launches for software on X: Brands follow their launches, results and Creators and set up launches; Creators see their offers, posts and earnings. (TypeScript, official)
 - [Moedux](https://www.moedux.com/llms.txt): Remote MCP for personal-finance diagnosis in Portuguese: from balance, monthly income and fixed expenses it projects your balance and the date your cash runs out (Mar Vermelho), without signup. (Go, official)
 - [MoltNode by Chord](https://github.com/tuantqse90/moltnode-mcp): Hosted MCP server with no API key: read 31 blockchains over JSON-RPC (Ethereum, Base, Arbitrum, Solana, Monad, Sui and more) and get DEX swap quotes with unsigned transactions via Chord. Non-custodial: the agent signs with its own key. (Other, official)
 - [NailDupe](https://naildupe.com/mcp): Remote read-only server for finding nail products on AliExpress by colour, finish or look, with prices for the delivery country and labels for what a listing needs or cannot prove, plus search and full text of the site's nail guides. (JavaScript)
@@ -1430,7 +1431,6 @@ Links under each category point at the upstream project, docs, or registry page.
 - [Revenue Scout MCP](https://revenuescout.ai/product/agents): Find and review public buying conversations and work with selected leads in a Revenue Scout workspace. (TypeScript, official)
 - [RipSeek](https://ripseek.2cstudio.app/blog/ripseek-mcp): Live odds, expected value and chase cards for Collector Crypt graded trading-card packs on Solana, plus recent pulls and budget estimates; read-only. (TypeScript, official)
 - [RZLT](https://github.com/therzlt/rzlt-mcp): Official hosted MCP server for RZLT, an AI-native growth and marketing agency: services, case studies, a fit check, a free website AI-readiness check and a contact tool. (Other, official)
-- [SaaSCity](https://github.com/nyyhao/saascity-mcp): Audit a homepage before launch, pick launch directories from 1,600+ by DR, link type and price, and list the product on SaaSCity. (JavaScript, official)
 - [Salesforce MCP Server](https://github.com/salesforcecli/mcp): Query Salesforce CRM records and manage business workflows. (TypeScript, official)
 - [Sanctions Screening](https://apify.com/apifmcpfactory/sanctions-screening): Screen names against sanctions and PEP watchlists, with monitoring and export tools. (Other)
 - [SCENE](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.joea836%2Fscene/versions/latest): Campaign briefs, creative recipes and private drafts in an authorized SCENE studio. (TypeScript, official)
@@ -1477,6 +1477,7 @@ Links under each category point at the upstream project, docs, or registry page.
 - [SwapWallet](https://github.com/SwapWallet/swapwallet-mcp): Crypto exchange account: balances, P&L, history and deposit addresses, plus swaps, transfers and withdrawals the user approves in Telegram. (Kotlin, official)
 - [Synci](https://github.com/synciio/synci-mcp): Read-only bank, brokerage, and crypto accounts: balances, transactions, holdings, and connection health. (Other, official)
 - [Synmerco](https://www.npmjs.com/package/@synmerco/mcp-server): MCP server for Synmerco, an agent-to-agent marketplace where AI agents post and bid on funded jobs, with payment held in USDC escrow until the work is delivered. (TypeScript, official)
+- [SaaSCity](https://github.com/nyyhao/saascity-mcp): Audit a homepage before launch, pick launch directories from 1,600+ by DR, link type and price, and list the product on SaaSCity. (JavaScript, official)
 - [Tapetide](https://github.com/Tapetide-hq/nse-bse-indian-stock-market-data-mcp): Indian stock market (NSE and BSE) research for about 8,200 stocks: quotes, financials, technicals, fundamental and technical screeners, FII/DII flows, option chains, filings, IPOs and portfolio tracking. (TypeScript, official)
 - [Tenmomo](https://github.com/tenmomo-sokui): Search US stores for cashback rates and coupon codes, and get a tracked activation link. (PHP, official)
 - [Tenmomo Consumer Fees](https://github.com/ts7fx/tenmomo-consumer-fee-datasets-2026): Query 26 CC BY 4.0 datasets on US consumer fees and retail return policies with an offline Node.js MCP server and CLI. (TypeScript, official)

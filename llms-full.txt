@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1556 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1557 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -19197,6 +19197,21 @@ Official hosted server for MimikFlow, an AI SDR: work hot leads (dated buying si
 - Auth: oauth
 - Streamable HTTP endpoint: https://mimikflow.com/api/mcp
 
+### Mimon
+
+Coordinated Creator launches for software on X: Brands follow their launches, results and Creators and set up launches; Creators see their offers, posts and earnings.
+
+- URL: https://getmimon.com/agents
+- Language: TypeScript
+- Provider: Mimon
+- Official: yes
+- Tags: creators, marketing, launches, x, remote
+- Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/Codehagen/mimon-agent
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://getmimon.com/api/mcp
+
 ### Moedux
 
 Remote MCP for personal-finance diagnosis in Portuguese: from balance, monthly income and fixed expenses it projects your balance and the date your cash runs out (Mar Vermelho), without signup.
@@ -20006,19 +20021,6 @@ Official hosted MCP server for RZLT, an AI-native growth and marketing agency: s
 - Auth: none
 - Streamable HTTP endpoint: https://mcp.rzlt.io/mcp
 
-### SaaSCity
-
-Audit a homepage before launch, pick launch directories from 1,600+ by DR, link type and price, and list the product on SaaSCity.
-
-- URL: https://github.com/nyyhao/saascity-mcp
-- Language: JavaScript
-- Provider: SaaSCity
-- Official: yes
-- Tags: launch, directories, seo, marketing, remote
-- Category: Finance, Commerce, and Business Apps
-- Transport: streamable-http
-- Streamable HTTP endpoint: https://saascity.io/api/mcp
-
 ### Salesforce MCP Server
 
 Query Salesforce CRM records and manage business workflows.
@@ -20686,6 +20688,19 @@ MCP server for Synmerco, an agent-to-agent marketplace where AI agents post and 
 - Tags: agents, marketplace, escrow, payments, usdc
 - Category: Finance, Commerce, and Business Apps
 - Install: npx @synmerco/mcp-server
+
+### SaaSCity
+
+Audit a homepage before launch, pick launch directories from 1,600+ by DR, link type and price, and list the product on SaaSCity.
+
+- URL: https://github.com/nyyhao/saascity-mcp
+- Language: JavaScript
+- Provider: SaaSCity
+- Official: yes
+- Tags: launch, directories, seo, marketing, remote
+- Category: Finance, Commerce, and Business Apps
+- Transport: streamable-http
+- Streamable HTTP endpoint: https://saascity.io/api/mcp
 
 ### Tapetide
 
