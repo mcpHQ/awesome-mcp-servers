@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1556-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1557-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -52,7 +52,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Data, Analytics, and BI](#data-analytics-and-bi) (215)
 - [Legal and Court Data](#legal-and-court-data) (16)
 - [Security and Identity](#security-and-identity) (73)
-- [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (332)
+- [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (333)
 - [Utilities and Examples](#utilities-and-examples) (83)
 - [Logistics and Shipping](#logistics-and-shipping) (6)
 
@@ -2489,6 +2489,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `sales` `lead-generation` `outreach` `linkedin` `remote`
 - **[Best Electrician Jobs](https://github.com/854Labs/best-electrician-jobs)** `Official` `Other` — Hosted OAuth MCP server for employers to manage electrician job posts and applicants on BestElectricianJobs.com: draft and publish jobs, read résumés and move candidates through hiring.  
   `jobs` `recruiting` `electrician` `oauth` `remote`
+- **[BestEOR.co](https://besteor.co/mcp-server)** `Official` `TypeScript` — Hosted read-only MCP server comparing 95 employer of record providers, statutory employer costs, leave rules, and entity-vs-EOR break-even across 139 countries with primary-source citations.  
+  `eor` `global-payroll` `international-hiring` `hr-compliance` `remote`
 - **[BestPrice Shopping](https://github.com/TheBestCo/bestprice-mcp)** `Official` `JavaScript` — Official read-only shopping MCP for Greece from BestPrice.gr: shopping recommendations, product search, store offers with delivered totals, and price history; no API key.  
   `ecommerce` `price-comparison` `shopping` `greece` `remote`
 - **[Bilbop x402](https://github.com/bilbop1/bilbop-x402-mcp)** `Official` `JavaScript` — Pay-per-call agent tools paid in USDC on Solana over x402, no account or API key: text summarize, Solana token brief and mint info, text-to-speech, and human brand feedback.  
