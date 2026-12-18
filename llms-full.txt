@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1556 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1557 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -14811,6 +14811,21 @@ Hosted read-only MCP server for German public tenders and contract awards, with 
 - Transport: streamable-http
 - Auth: none
 - Streamable HTTP endpoint: https://vergabeweiser.de/mcp
+
+### VerifyLayer PPC
+
+Checks reported paid search figures against campaign CSV totals and recalculates CPA, ROAS and other weighted metrics locally.
+
+- URL: https://github.com/alkoohejim-hub/verifylayer-ppc
+- Language: JavaScript
+- Provider: Community
+- Official: no
+- Tags: ppc, advertising, reporting, csv
+- Category: Data, Analytics, and BI
+- License: source-available
+- Pricing: free
+- Transport: stdio
+- Auth: none
 
 ### Viewlify
 
