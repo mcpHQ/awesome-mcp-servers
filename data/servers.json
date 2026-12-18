@@ -17671,7 +17671,7 @@
   {
     "name": "Lodol",
     "url": "https://docs.lodol.com/docs/build-with-ai",
-    "description": "Hosted MCP server for Lodol, a workflow automation platform: build, run and fix workflows that run on a schedule or when something happens in another app, across 3,600+ apps, and follow each run step by step.",
+    "description": "Hosted MCP server for Lodol, a workflow automation platform: build, run and fix workflows that run on a schedule or when something happens in another app, across 4,000+ apps, and follow each run step by step.",
     "category": "communication-and-productivity",
     "language": "Other",
     "provider": "Lodol",
