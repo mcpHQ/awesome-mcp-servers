@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1556-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1557-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -49,7 +49,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (53)
 - [Communication and Productivity](#communication-and-productivity) (214)
 - [AI, Agents, and Memory](#ai-agents-and-memory) (151)
-- [Data, Analytics, and BI](#data-analytics-and-bi) (215)
+- [Data, Analytics, and BI](#data-analytics-and-bi) (216)
 - [Legal and Court Data](#legal-and-court-data) (16)
 - [Security and Identity](#security-and-identity) (73)
 - [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (332)
@@ -2180,6 +2180,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `public-tenders` `procurement` `germany` `contract-awards` `remote`
 - **[Viewlify](https://viewlify.app/tiktok-data-api)** `Official` `TypeScript` — TikTok videos that beat their creator's usual views, plus the videos, hashtags and sounds rising by niche, from public TikTok data (read only). ([source](https://github.com/benjaminb10/viewlify-mcp))  
   `tiktok` `social-media` `analytics` `trends` `remote`
+- **[vimplement Data & GovCon MCP Toolkit](https://github.com/bergvictor/vimplement-mcp-toolkit)** `Official` `Python` — Hosted remote MCP toolkit (v1.22.0) exposing 22 zero-proxy official-API Apify tools for CISA KEV/NVD CVE, SEC EDGAR (8-K, 13F, 4, D), OpenFDA, Federal Register, SAM.gov, USASpending, EU TED tenders, and Norway Brreg.  
+  `sec-edgar` `govcon` `public-data` `openfda` `apify`
 - **[Walmart Jobs API](https://apify.com/apifmcpfactory/walmart-jobs-api)** `Other` — Collect Walmart job listings as JSON or CSV, with change detection and hiring reports.  
   `job-listings` `change-detection` `remote`
 - **[Wattlas](https://wattlas.io/mcp/)** `Official` `Other` — Remote MCP server for US data center projects, local moratoriums, power markets and cited government filings. ([source](https://github.com/WattlasIO/wattlas-mcp))  
