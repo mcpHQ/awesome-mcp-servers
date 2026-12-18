@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1552-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1553-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -43,7 +43,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 
 - [Official and Reference Servers](#official-and-reference) (11)
 - [Databases and Storage](#databases-and-storage) (20)
-- [Developer Tools and Code Intelligence](#developer-tools-and-code-intelligence) (164)
+- [Developer Tools and Code Intelligence](#developer-tools-and-code-intelligence) (165)
 - [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (168)
 - [Filesystems and Documents](#filesystems-and-documents) (50)
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (53)
@@ -452,6 +452,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `architecture` `code-quality` `ai-coding` `local`
 - **[vibe-testing](https://github.com/AishwaryShrivastav/vibe-testing)** `TypeScript` — Scan web app routes and forms, run Playwright browser checks, and produce HTML QA reports through a local MCP server.  
   `testing` `browser` `playwright` `qa` `mcp`
+- **[VoltPass](https://voltpass.techrelis.com/?utm_source=github&utm_campaign=exp7-gh-repo)** `Official` `TypeScript` — Validate EU Battery Passports (Reg 2023/1542 & DIN DKE SPEC 99100), audit Annex XIII access tiers, and verify GS1 Digital Link QR codes via 6 deterministic MCP tools. ([source](https://github.com/MikolajGolowski/voltpass))  
+  `battery-passport` `eu-compliance` `gs1` `json-ld` `validation`
 - **[Website Technology Detector](https://apify.com/apifmcpfactory/tech-stack-detector)** `Other` — Identify website technologies for lead qualification and competitor research.  
   `technology-detection` `web-research` `remote`
 - **[WhatsDownNow](https://whatsdownnow.com/developers)** `Official` `TypeScript` — Live outage status, incident history, AI API fallback suggestions, and free alert stacks for 250 services. ([source](https://github.com/jacobpmiller/whatsdownnow-mcp))  

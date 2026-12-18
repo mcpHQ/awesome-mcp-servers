@@ -18409,6 +18409,39 @@
     ]
   },
   {
+    "name": "VoltPass",
+    "url": "https://voltpass.techrelis.com/?utm_source=github&utm_campaign=exp7-gh-repo",
+    "description": "Validate EU Battery Passports (Reg 2023/1542 & DIN DKE SPEC 99100), audit Annex XIII access tiers, and verify GS1 Digital Link QR codes via 6 deterministic MCP tools.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "TypeScript",
+    "provider": "techrelis Sp. z o.o.",
+    "tags": [
+      "battery-passport",
+      "eu-compliance",
+      "gs1",
+      "json-ld",
+      "validation"
+    ],
+    "official": true,
+    "repository": "https://github.com/MikolajGolowski/voltpass",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://voltpass.techrelis.com/mcp"
+    },
+    "install": {
+      "command": "npx",
+      "package": "voltpass-cli"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ]
+  },
+  {
     "name": "x402-mcp (Kopachelli API Fleet)",
     "url": "https://github.com/Kopachelli/x402-mcp",
     "description": "Pay-per-call x402 MCP server with 140 curated tools over USDC on Base, Polygon, Arbitrum, and World—government, science, finance, weather, and geocoding APIs via a local wallet.",

@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1552 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1553 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -2570,6 +2570,24 @@ Scan web app routes and forms, run Playwright browser checks, and produce HTML Q
 - Official: no
 - Tags: testing, browser, playwright, qa, mcp
 - Category: Developer Tools and Code Intelligence
+
+### VoltPass
+
+Validate EU Battery Passports (Reg 2023/1542 & DIN DKE SPEC 99100), audit Annex XIII access tiers, and verify GS1 Digital Link QR codes via 6 deterministic MCP tools.
+
+- URL: https://voltpass.techrelis.com/?utm_source=github&utm_campaign=exp7-gh-repo
+- Language: TypeScript
+- Provider: techrelis Sp. z o.o.
+- Official: yes
+- Tags: battery-passport, eu-compliance, gs1, json-ld, validation
+- Category: Developer Tools and Code Intelligence
+- Repository: https://github.com/MikolajGolowski/voltpass
+- License: MIT
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: none, api-key
+- Install: npx voltpass-cli
+- Streamable HTTP endpoint: https://voltpass.techrelis.com/mcp
 
 ### Website Technology Detector
 
