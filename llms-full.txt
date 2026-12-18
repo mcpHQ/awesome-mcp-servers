@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1725 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1726 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -16346,6 +16346,22 @@ TikTok videos that beat their creator's usual views, plus the videos, hashtags a
 - Transport: streamable-http
 - Auth: none, api-key
 - Streamable HTTP endpoint: https://viewlify.app/api/mcp
+
+### vimplement Data & GovCon MCP Toolkit
+
+Hosted remote MCP toolkit (v1.22.0) exposing 22 zero-proxy official-API Apify tools for CISA KEV/NVD CVE, SEC EDGAR (8-K, 13F, 4, D), OpenFDA, Federal Register, SAM.gov, USASpending, EU TED tenders, and Norway Brreg.
+
+- URL: https://github.com/bergvictor/vimplement-mcp-toolkit
+- Language: Python
+- Provider: vimplement
+- Official: yes
+- Tags: sec-edgar, govcon, public-data, openfda, apify
+- Category: Data, Analytics, and BI
+- License: MIT
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: api-key
+- Streamable HTTP endpoint: https://mcp.apify.com/?actors=vimplement/cisa-kev-nvd-cve-vulnerabilities-api,vimplement/sec-form-8k-material-events-api,vimplement/openfda-drug-shortages-ndc-approvals-api,vimplement/federal-register-rules-executive-orders-api,vimplement/sec-form-13f-hedge-fund-holdings-api,vimplement/sec-form-4-insider-trading-api,vimplement/usaspending-federal-contract-awards-api,vimplement/eu-ted-public-procurement-tenders-api,vimplement/openfda-medical-devices-recalls-api,vimplement/clinicaltrials-gov-studies-contacts-api,vimplement/sec-form-d-startup-funding-leads-api,vimplement/sam-gov-federal-contracts-api,vimplement/kalshi-polymarket-prediction-markets-api,vimplement/podcast-rss-host-email-episode-scraper,vimplement/website-contact-pixel-tech-enricher,vimplement/b2b-email-mx-smtp-deliverability-verifier,vimplement/ai-search-geo-llms-txt-readiness-auditor,vimplement/website-to-llm-markdown-rag-crawler,vimplement/shopify-store-product-catalog-monitor,vimplement/norway-brreg-company-lead-registry-scraper,vimplement/document-to-markdown,vimplement/career-site-jobs
 
 ### Walmart Jobs API
 
