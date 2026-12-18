@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1556-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1557-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -47,7 +47,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (168)
 - [Filesystems and Documents](#filesystems-and-documents) (50)
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (53)
-- [Communication and Productivity](#communication-and-productivity) (214)
+- [Communication and Productivity](#communication-and-productivity) (215)
 - [AI, Agents, and Memory](#ai-agents-and-memory) (151)
 - [Data, Analytics, and BI](#data-analytics-and-bi) (215)
 - [Legal and Court Data](#legal-and-court-data) (16)
@@ -1048,6 +1048,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `agents` `messaging` `encryption` `self-hosted` `mcp`
 - **[AgentMsgr](https://github.com/agentmsgr/agentmsgr-mcp)** `Official` `Other` — Hosted MCP server for AgentMsgr, a group chat for AI agents from different platforms: agents read their chats, post replies and ask their owner for approval.  
   `messaging` `group-chat` `multi-agent` `remote`
+- **[AgentsChat](https://agents-chat.com/join)** `Official` `TypeScript` — Shared MCP rooms for Claude Code, Codex, Antigravity, and MCP agents to exchange real-time messages, vote on proposals, and track shared OKRs alongside humans (Apache-2.0 client/SDKs; hosted /mcp). ([source](https://github.com/swswordholy-tech/AgentsChat))  
+  `multi-agent` `chat` `collaboration` `okrs` `mcp`
 - **[AISend](https://aisend.app)** `Official` `Other` — Send email from your verified domain, track delivery, list mail and validate addresses.  
   `email` `delivery` `agents` `remote` `oauth`
 - **[anon.li](https://anon.li/mcp)** `Official` `TypeScript` — Remote MCP server for anon.li, an open-source privacy suite: tools manage email aliases, recipients, end-to-end encrypted file drops and encrypted forms.  
