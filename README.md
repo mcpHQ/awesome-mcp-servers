@@ -198,7 +198,7 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `sandbox` `pipelines` `deployments` `git` `remote`
 - **[Bugsly](https://bugsly.dev)** `Official` `Other` — List, read and resolve Bugsly error-tracking issues and check monitors.  
   `error-tracking` `monitoring` `debugging` `remote` `oauth`
-- **[Capgo](https://capgo.app/docs/ai/mcp/)** `Official` `TypeScript` — Capgo: push fixes to your Capacitor users in minutes, build signed iOS and Android apps without a Mac, and roll back in one click. ([source](https://github.com/Cap-go/capgo.app))  
+- **[Capgo](https://capgo.app/docs/ai/mcp/)** `Official` `TypeScript` — Capgo: push fixes to your Capacitor users in minutes, build signed iOS and Android apps without a Mac, and roll back in one click. ([source](https://github.com/Cap-go/mcp))  
   `capacitor` `mobile` `live-updates` `ota`
 - **[Chain.Love MCP](https://github.com/Chain-Love/chain.love-mcp)** `Official` `Other` — Hosted MCP gateway for searching and comparing Web3 infrastructure services, such as RPC, indexing, and oracle providers, by blockchain network.  
   `web3` `infrastructure` `discovery` `remote`
