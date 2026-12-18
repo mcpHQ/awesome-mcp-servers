@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1554 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1556 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -17734,6 +17734,22 @@ Look up any ecommerce store by domain for estimated revenue, ad spend, traffic a
 - Auth: none, oauth
 - Streamable HTTP endpoint: https://getecommerceleads.com/api/mcp
 
+### Edge Signals
+
+Remote MCP server (streamable HTTP) for live gas fees, token-risk and graded token verdicts, wallet balances, token prices, crypto news brief, Polymarket odds and DeFi funding signals; paid per call in USDC on Base via x402, from $0.001.
+
+- URL: https://signals.edge.report
+- Language: TypeScript
+- Provider: Edge Signals
+- Official: yes
+- Tags: crypto, x402, gas, token-risk, remote
+- Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/konstantinbozukov/edge-signals-kits
+- Pricing: paid
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://signals.edge.report/mcp
+
 ### Edgrapi
 
 US government data as JSON: SAM.gov contract opportunities, USAspending awards, Grants.gov grants, House STOCK Act trades and SEC EDGAR filings, 19 read-only tools.
@@ -19554,6 +19570,22 @@ A-share real-time market data MCP server with NATS-pushed quotes, Level2, DDX bi
 - Official: no
 - Tags: a-share, stock-data, real-time-quotes, market-data
 - Category: Finance, Commerce, and Business Apps
+
+### Pathmint
+
+Remote MCP server (streamable HTTP) that checks an x402 seller before an agent pays: live-vs-ghost ping, listing-check, seller-payments and a Messari gate; paid calls settle per call in USDC on Base via x402.
+
+- URL: https://pathmint.edge.report
+- Language: TypeScript
+- Provider: Pathmint
+- Official: yes
+- Tags: x402, payments, verification, remote
+- Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/konstantinbozukov/edge-signals-kits
+- Pricing: paid
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://pathmint.edge.report/mcp
 
 ### Pay2GPT
 
