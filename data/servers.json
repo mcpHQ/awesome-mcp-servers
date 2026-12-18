@@ -20358,6 +20358,33 @@
     ]
   },
   {
+    "name": "SearchApi",
+    "url": "https://www.searchapi.io/integrations/mcp",
+    "description": "Official hosted MCP server with 300+ tools for real-time search results from Google (web, Maps, Shopping, Flights, Hotels, News, Scholar, Jobs, Trends), Bing, YouTube, Amazon and other sites.",
+    "category": "browsers-search-and-web-automation",
+    "language": "Other",
+    "provider": "SearchApi",
+    "tags": [
+      "search",
+      "serp",
+      "google",
+      "web",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/SearchApi/searchapi-mcp",
+    "endpoints": {
+      "streamableHttp": "https://www.searchapi.io/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "Vault MCP Server",
     "url": "https://github.com/hashicorp/vault-mcp-server",
     "description": "Read secrets and manage HashiCorp Vault policies via MCP.",
