@@ -15899,6 +15899,39 @@
     ]
   },
   {
+    "name": "textbee",
+    "url": "https://textbee.dev/docs/agents/mcp",
+    "description": "Send and read SMS through your own Android phone and number, check delivery status, answer conversations and use saved message templates.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "textbee",
+    "tags": [
+      "sms",
+      "android",
+      "messaging",
+      "remote",
+      "oauth"
+    ],
+    "official": true,
+    "repository": "https://github.com/textbee/textbee-mcp",
+    "license": "MIT",
+    "endpoints": {
+      "streamableHttp": "https://mcp.textbee.dev/mcp"
+    },
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@textbee/mcp"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "GC Airport Transfers",
     "url": "https://gc-airporttransfers.com.au/ai-agent-gateway/",
     "description": "Private fixed-price airport and cruise transfers for Gold Coast, Brisbane and Byron Bay: live quotes, availability checks, and operator-confirmed booking requests.",
