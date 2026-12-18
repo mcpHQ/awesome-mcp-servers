@@ -27049,6 +27049,33 @@
     }
   },
   {
+    "name": "Vlaander engine catalogue",
+    "url": "https://www.vlaander.com/llms.txt",
+    "description": "Read-only catalogue of Vlaander LTD's source-code engines: list engines, read prices, evidence and licence terms, and get a free 24-hour quote. No key needed.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "Vlaander LTD",
+    "tags": [
+      "catalogue",
+      "licensing",
+      "source-code",
+      "pricing",
+      "remote"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.vlaander.com/mcp/catalog"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Flood Zone Lookup FEMA Flood Map MCP",
     "url": "https://github.com/theluckystrike/flood-zone-lookup-fema-flood-map-mcp",
     "description": "FEMA flood zone, Special Flood Hazard Area status, base flood elevation, FIRM panel and nearby floodplain for any US address from the National Flood Hazard Layer.",
