@@ -17050,6 +17050,33 @@
     ]
   },
   {
+    "name": "Importly",
+    "url": "https://www.importly.io/docs/integrations/mcp",
+    "description": "Turn any video or audio link into files, transcripts and metadata for your app.",
+    "category": "browsers-search-and-web-automation",
+    "language": "Other",
+    "provider": "Importly",
+    "tags": [
+      "video",
+      "audio",
+      "transcription",
+      "remote"
+    ],
+    "official": true,
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.importly.io/mcp"
+    },
+    "auth": [
+      "api-key",
+      "oauth"
+    ],
+    "pricing": "freemium",
+    "verified": "2026-12-17"
+  },
+  {
     "name": "IndieAPIs",
     "url": "https://indieapis.com/docs",
     "description": "Discover and call REST APIs from the IndieAPIs marketplace with one API key and hard spending caps.",
@@ -37496,5 +37523,120 @@
     "endpoints": {
       "streamableHttp": "https://www.heyfonts.com/mcp"
     }
+  },
+  {
+    "name": "PackOpt",
+    "url": "https://packopt.xyz/mcp",
+    "description": "Pure-Rust 3D cartonization, 2027 UPS/FedEx 50-lb DIM-weight rating, EU PPWR Art. 24 empty-space compliance, mixed-SKU pallet Ti-Hi, and Zebra ZPL pack-slip MCP server (8 tools).",
+    "category": "logistics-and-shipping",
+    "language": "Rust",
+    "provider": "PackOpt",
+    "tags": [
+      "logistics",
+      "shipping",
+      "3d-bin-packing",
+      "ecommerce",
+      "eu-ppwr"
+    ],
+    "official": true,
+    "repository": "https://github.com/bittee/packopt-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none",
+      "api-key"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://packopt.xyz/mcp"
+    }
+  },
+  {
+    "name": "AU Compliance MCP",
+    "url": "https://theaiconsultancy.com.au/mcp-server/",
+    "description": "Deterministic read-only MCP server for Australian ATO Mod-89 ABN and GST checks, Privacy Act APP 1.7-1.9 ADM scope, 8-state call-recording consent laws, and 14 Australian AI studies.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "The AI Consultancy Australia",
+    "tags": [
+      "australia",
+      "compliance",
+      "abn",
+      "gst",
+      "privacy-act"
+    ],
+    "official": true,
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "au-compliance-mcp"
+    },
+    "endpoints": {
+      "streamableHttp": "https://theaiconsultancy.com.au/api/mcp"
+    },
+    "repository": "https://github.com/jeremy665/au-compliance-mcp"
+  },
+  {
+    "name": "Edge Signals",
+    "url": "https://signals.edge.report",
+    "description": "Remote MCP server (streamable HTTP) for live gas fees, token-risk and graded token verdicts, wallet balances, token prices, crypto news brief, Polymarket odds and DeFi funding signals; paid per call in USDC on Base via x402, from $0.001.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "Edge Signals",
+    "tags": [
+      "crypto",
+      "x402",
+      "gas",
+      "token-risk",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/konstantinbozukov/edge-signals-kits",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://signals.edge.report/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
+    "name": "Pathmint",
+    "url": "https://pathmint.edge.report",
+    "description": "Remote MCP server (streamable HTTP) that checks an x402 seller before an agent pays: live-vs-ghost ping, listing-check, seller-payments and a Messari gate; paid calls settle per call in USDC on Base via x402.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "Pathmint",
+    "tags": [
+      "x402",
+      "payments",
+      "verification",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/konstantinbozukov/edge-signals-kits",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://pathmint.edge.report/mcp"
+    },
+    "auth": [
+      "none"
+    ]
   }
 ]

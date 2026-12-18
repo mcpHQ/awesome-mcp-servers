@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1552 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1557 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -3797,6 +3797,22 @@ Hosted MCP servers on one Impact Relay API key: Search (web search, X search, an
 - Pricing: paid
 - Transport: streamable-http
 - Auth: api-key
+
+### Importly
+
+Turn any video or audio link into files, transcripts and metadata for your app.
+
+- URL: https://www.importly.io/docs/integrations/mcp
+- Language: Other
+- Provider: Importly
+- Official: yes
+- Tags: video, audio, transcription, remote
+- Category: Browsers, Search, and Web Automation
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: api-key, oauth
+- Verified: 2026-12-17
+- Streamable HTTP endpoint: https://mcp.importly.io/mcp
 
 ### Influencer Profile Scraper MCP
 
@@ -16767,6 +16783,24 @@ Protocol scraper and MCP server for Workday, Greenhouse, Lever, Ashby, and Smart
 - Tags: ats, recruiting, job-scraping, delta-tracking, apify
 - Category: Finance, Commerce, and Business Apps
 
+### AU Compliance MCP
+
+Deterministic read-only MCP server for Australian ATO Mod-89 ABN and GST checks, Privacy Act APP 1.7-1.9 ADM scope, 8-state call-recording consent laws, and 14 Australian AI studies.
+
+- URL: https://theaiconsultancy.com.au/mcp-server/
+- Language: JavaScript
+- Provider: The AI Consultancy Australia
+- Official: yes
+- Tags: australia, compliance, abn, gst, privacy-act
+- Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/jeremy665/au-compliance-mcp
+- License: MIT
+- Pricing: free
+- Transport: stdio, streamable-http
+- Auth: none
+- Install: npx au-compliance-mcp
+- Streamable HTTP endpoint: https://theaiconsultancy.com.au/api/mcp
+
 ### Autotouch AI
 
 Outbound harness for sales teams: find your best accounts and prospects showing intent, research and enrich them, and run sequences and tasks from any MCP client.
@@ -17714,6 +17748,22 @@ Look up any ecommerce store by domain for estimated revenue, ad spend, traffic a
 - Transport: streamable-http
 - Auth: none, oauth
 - Streamable HTTP endpoint: https://getecommerceleads.com/api/mcp
+
+### Edge Signals
+
+Remote MCP server (streamable HTTP) for live gas fees, token-risk and graded token verdicts, wallet balances, token prices, crypto news brief, Polymarket odds and DeFi funding signals; paid per call in USDC on Base via x402, from $0.001.
+
+- URL: https://signals.edge.report
+- Language: TypeScript
+- Provider: Edge Signals
+- Official: yes
+- Tags: crypto, x402, gas, token-risk, remote
+- Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/konstantinbozukov/edge-signals-kits
+- Pricing: paid
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://signals.edge.report/mcp
 
 ### Edgrapi
 
@@ -19535,6 +19585,22 @@ A-share real-time market data MCP server with NATS-pushed quotes, Level2, DDX bi
 - Official: no
 - Tags: a-share, stock-data, real-time-quotes, market-data
 - Category: Finance, Commerce, and Business Apps
+
+### Pathmint
+
+Remote MCP server (streamable HTTP) that checks an x402 seller before an agent pays: live-vs-ghost ping, listing-check, seller-payments and a Messari gate; paid calls settle per call in USDC on Base via x402.
+
+- URL: https://pathmint.edge.report
+- Language: TypeScript
+- Provider: Pathmint
+- Official: yes
+- Tags: x402, payments, verification, remote
+- Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/konstantinbozukov/edge-signals-kits
+- Pricing: paid
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://pathmint.edge.report/mcp
 
 ### Pay2GPT
 
@@ -22460,6 +22526,23 @@ Mothership LTL, FTL & Local Freight: get quotes and track shipments.
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://mcp.mothership.com
+
+### PackOpt
+
+Pure-Rust 3D cartonization, 2027 UPS/FedEx 50-lb DIM-weight rating, EU PPWR Art. 24 empty-space compliance, mixed-SKU pallet Ti-Hi, and Zebra ZPL pack-slip MCP server (8 tools).
+
+- URL: https://packopt.xyz/mcp
+- Language: Rust
+- Provider: PackOpt
+- Official: yes
+- Tags: logistics, shipping, 3d-bin-packing, ecommerce, eu-ppwr
+- Category: Logistics and Shipping
+- Repository: https://github.com/bittee/packopt-mcp
+- License: MIT
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: none, api-key
+- Streamable HTTP endpoint: https://packopt.xyz/mcp
 
 ### TruckerFetch
 
