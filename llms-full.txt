@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1556 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1576 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -12448,6 +12448,22 @@ Hosted MCP (Apify) returning competitor ad creatives from Google Ads Transparenc
 - Auth: oauth, api-key
 - Streamable HTTP endpoint: https://mcp.apify.com/?tools=dheerajitbhu/google-ads-transparency,dheerajitbhu/linkedin-ad-library
 
+### Cookie Consent Audit MCP
+
+Check a website's cookie consent behavior from an EU address: consent platform, reject on the first layer, cookies and trackers before consent and after reject, and Global Privacy Control response.
+
+- URL: https://github.com/mambalabsdev/mcp-cookie-consent-audit
+- Language: TypeScript
+- Provider: Mamba Labs
+- Official: yes
+- Tags: cookie, consent, audit, apify, mamba-labs
+- Category: Data, Analytics, and BI
+- License: MIT
+- Pricing: paid
+- Transport: stdio
+- Auth: api-key
+- Install: npx @mambalabsdev/mcp-cookie-consent-audit
+
 ### countrymanager
 
 Hosted OAuth MCP server for App Store and Google Play reviews: filter reviews by app, country and rating, read translations, insights and per-country ratings, and draft replies in the reviewer's language that a person sends.
@@ -12621,6 +12637,22 @@ NBA, WNBA and college basketball: play-by-play with shot locations, box scores, 
 - Transport: streamable-http
 - Auth: oauth, api-key
 - Streamable HTTP endpoint: https://mcp.dunkapi.com/mcp
+
+### Dutch Rental Listings MCP
+
+Kamernet, HousingAnywhere, and anti-squat agency listings in one list.
+
+- URL: https://github.com/mambalabsdev/mcp-dutch-rental-listings
+- Language: TypeScript
+- Provider: Mamba Labs
+- Official: yes
+- Tags: dutch, rental, listings, apify, mamba-labs
+- Category: Data, Analytics, and BI
+- License: MIT
+- Pricing: paid
+- Transport: stdio
+- Auth: api-key
+- Install: npx @mambalabsdev/mcp-dutch-rental-listings
 
 ### Eigenheim Berlin Market Data
 
@@ -13055,6 +13087,22 @@ Public SEO, website and ads data for agents: traffic, domain rating and history,
 - Verified: 2026-11-03
 - Streamable HTTP endpoint: https://mcp.goanyapi.com/mcp
 
+### Google Ads Transparency Monitor MCP
+
+See every Google ad a company runs: one row per ad from the Ads Transparency Center with format, first and last shown dates, creative link, and permalink, plus a company summary row with the total ad count b.
+
+- URL: https://github.com/mambalabsdev/mcp-google-ads-transparency-monitor
+- Language: TypeScript
+- Provider: Mamba Labs
+- Official: yes
+- Tags: google, ads, transparency, apify, mamba-labs
+- Category: Data, Analytics, and BI
+- License: MIT
+- Pricing: paid
+- Transport: stdio
+- Auth: api-key
+- Install: npx @mambalabsdev/mcp-google-ads-transparency-monitor
+
 ### Google GenAI Toolbox
 
 Connect agents to BigQuery, Cloud SQL, Spanner, and other Google data sources.
@@ -13110,6 +13158,22 @@ Compares supplied Google Trends CSVs or licensed archives for leading terms, mis
 - Transport: streamable-http
 - Auth: oauth, api-key
 - Streamable HTTP endpoint: https://mcp.apify.com?tools=apifmcpfactory/google-trends-history-review
+
+### Google Trends Scraper MCP
+
+Interest over time, regions, metros, and related queries per search term, with up to 5 terms compared.
+
+- URL: https://github.com/mambalabsdev/mcp-google-trends-scraper
+- Language: TypeScript
+- Provider: Mamba Labs
+- Official: yes
+- Tags: google, trends, scraper, apify, mamba-labs
+- Category: Data, Analytics, and BI
+- License: MIT
+- Pricing: paid
+- Transport: stdio
+- Auth: api-key
+- Install: npx @mambalabsdev/mcp-google-trends-scraper
 
 ### Gov Tenders MCP
 
@@ -13314,6 +13378,54 @@ Free, read-only lookup of US hospital charity care policies and health center sl
 - Auth: none
 - Streamable HTTP endpoint: https://hospitalaid.org/mcp
 
+### Influencer Change Monitor MCP
+
+A named list of creator handles in, one row per change since the previous run out.
+
+- URL: https://github.com/mambalabsdev/mcp-creator-change-monitor
+- Language: TypeScript
+- Provider: Mamba Labs
+- Official: yes
+- Tags: creator, change, monitor, apify, mamba-labs
+- Category: Data, Analytics, and BI
+- License: MIT
+- Pricing: paid
+- Transport: stdio
+- Auth: api-key
+- Install: npx @mambalabsdev/mcp-creator-change-monitor
+
+### Influencer Finder MCP
+
+Keywords or a curated niche in, influencer handles out, one flat row per creator per platform.
+
+- URL: https://github.com/mambalabsdev/mcp-creator-finder
+- Language: TypeScript
+- Provider: Mamba Labs
+- Official: yes
+- Tags: creator, finder, apify, mamba-labs
+- Category: Data, Analytics, and BI
+- License: MIT
+- Pricing: paid
+- Transport: stdio
+- Auth: api-key
+- Install: npx @mambalabsdev/mcp-creator-finder
+
+### Influencer Talent Agency Lookup MCP
+
+Creator handles in, the talent agency behind each one out, or an agency in, its public roster out.
+
+- URL: https://github.com/mambalabsdev/mcp-talent-agency-lookup
+- Language: TypeScript
+- Provider: Mamba Labs
+- Official: yes
+- Tags: talent, agency, lookup, apify, mamba-labs
+- Category: Data, Analytics, and BI
+- License: MIT
+- Pricing: paid
+- Transport: stdio
+- Auth: api-key
+- Install: npx @mambalabsdev/mcp-talent-agency-lookup
+
 ### Instagram Content Test Planner
 
 Compare two public Instagram feeds, plan format tests and review three post pairs after publishing.
@@ -13450,6 +13562,22 @@ USDA hardiness zone by ZIP code, median last spring and first fall frost dates f
 - Auth: none
 - Streamable HTTP endpoint: https://last-frost-date-hardiness-zone-mcp.lipmichal.workers.dev/mcp
 
+### Launch Directory List Builder MCP
+
+Ranked, live checked list of startup directories, launch sites, newsletters, and communities to submit a product to.
+
+- URL: https://github.com/mambalabsdev/mcp-launch-directory-list-builder
+- Language: TypeScript
+- Provider: Mamba Labs
+- Official: yes
+- Tags: launch, directory, list, apify, mamba-labs
+- Category: Data, Analytics, and BI
+- License: MIT
+- Pricing: paid
+- Transport: stdio
+- Auth: api-key
+- Install: npx @mambalabsdev/mcp-launch-directory-list-builder
+
 ### leadli.me
 
 Connects AI assistants to subscriber reports and Meta/TikTok ad attribution for Telegram channels and bots, with an organization API key.
@@ -13522,6 +13650,22 @@ Analyze AI search visibility, citations, sentiment, share of voice, and AI traff
 - Tags: ai-visibility, analytics, marketing
 - Category: Data, Analytics, and BI
 
+### Local Rank Map Pack Tracker MCP
+
+Google organic position, map pack position, and local finder position of a business for each keyword and location, searched from the location itself, with ratings, competitors, and rank change.
+
+- URL: https://github.com/mambalabsdev/mcp-local-rank-map-pack-tracker
+- Language: TypeScript
+- Provider: Mamba Labs
+- Official: yes
+- Tags: local, rank, map, apify, mamba-labs
+- Category: Data, Analytics, and BI
+- License: MIT
+- Pricing: paid
+- Transport: stdio
+- Auth: api-key
+- Install: npx @mambalabsdev/mcp-local-rank-map-pack-tracker
+
 ### Local SEO Data
 
 Local SEO data for agents: local pack and Maps rankings, Business Profile and reviews, citation audits, geogrid scans and AI visibility.
@@ -13566,6 +13710,22 @@ Read-only remote MCP server for Lomen, a cookie-free website analytics service i
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://lomenanalytics.com/mcp
+
+### Lookalike Company Finder MCP
+
+Find companies similar to your best customers or a competitor, ranked by a 0 to 100 similarity score with the evidence behind it.
+
+- URL: https://github.com/mambalabsdev/mcp-lookalike-company-finder
+- Language: TypeScript
+- Provider: Mamba Labs
+- Official: yes
+- Tags: lookalike, company, finder, apify, mamba-labs
+- Category: Data, Analytics, and BI
+- License: MIT
+- Pricing: paid
+- Transport: stdio
+- Auth: api-key
+- Install: npx @mambalabsdev/mcp-lookalike-company-finder
 
 ### Lowe's Jobs API
 
@@ -13623,6 +13783,22 @@ An MCP for marketers that gives agents tools for SEO, AEO, socials and ads data,
 - Category: Data, Analytics, and BI
 - Transport: streamable-http
 - Streamable HTTP endpoint: https://mcp.manifoldmcp.com/mcp
+
+### Manufacturer Supplier Finder MCP
+
+Find manufacturers, wholesalers, and distributors for any product in 20 countries, each checked on its own website, with quoted evidence, domain, and a confidence score.
+
+- URL: https://github.com/mambalabsdev/mcp-manufacturer-supplier-finder
+- Language: TypeScript
+- Provider: Mamba Labs
+- Official: yes
+- Tags: manufacturer, supplier, finder, apify, mamba-labs
+- Category: Data, Analytics, and BI
+- License: MIT
+- Pricing: paid
+- Transport: stdio
+- Auth: api-key
+- Install: npx @mambalabsdev/mcp-manufacturer-supplier-finder
 
 ### Marchés du Maroc
 
@@ -13816,6 +13992,38 @@ Real-time infrastructure monitoring and health metrics via MCP.
 - Tags: monitoring, infra, metrics
 - Category: Data, Analytics, and BI
 
+### New Company Registrations Feed MCP
+
+Find companies newly registered in UK Companies House, Norway Brreg, Finland PRH, and France BODACC, filtered by date, industry code, activity, name, and place: one row per company with number, type, address,.
+
+- URL: https://github.com/mambalabsdev/mcp-new-company-registrations-feed
+- Language: TypeScript
+- Provider: Mamba Labs
+- Official: yes
+- Tags: new, company, registrations, apify, mamba-labs
+- Category: Data, Analytics, and BI
+- License: MIT
+- Pricing: paid
+- Transport: stdio
+- Auth: api-key
+- Install: npx @mambalabsdev/mcp-new-company-registrations-feed
+
+### New Hire Finder MCP
+
+Find the people who started a role at a company in the last few months.
+
+- URL: https://github.com/mambalabsdev/mcp-new-hire-finder
+- Language: TypeScript
+- Provider: Mamba Labs
+- Official: yes
+- Tags: new, hire, finder, apify, mamba-labs
+- Category: Data, Analytics, and BI
+- License: MIT
+- Pricing: paid
+- Transport: stdio
+- Auth: api-key
+- Install: npx @mambalabsdev/mcp-new-hire-finder
+
 ### New Job Postings MCP (Ashby, Greenhouse, Lever, SmartRecruiters)
 
 New job postings since any date or window (24h, 7d, 30d) from Ashby, Greenhouse, Lever and SmartRecruiters job boards.
@@ -13829,6 +14037,22 @@ New job postings since any date or window (24h, 7d, 30d) from Ashby, Greenhouse,
 - License: MIT
 - Transport: stdio
 - Install: npx github:GeminiGeorge22/ats-jobs-mcp
+
+### Newsletter Sponsor Tracker MCP
+
+Find who sponsors a newsletter, or which newsletters a brand sponsors, from public Substack, beehiiv, and RSS archives: sponsor, domain, placements, and issue links.
+
+- URL: https://github.com/mambalabsdev/mcp-newsletter-sponsor-tracker
+- Language: TypeScript
+- Provider: Mamba Labs
+- Official: yes
+- Tags: newsletter, sponsor, tracker, apify, mamba-labs
+- Category: Data, Analytics, and BI
+- License: MIT
+- Pricing: paid
+- Transport: stdio
+- Auth: api-key
+- Install: npx @mambalabsdev/mcp-newsletter-sponsor-tracker
 
 ### NichePulse x402
 
@@ -14176,6 +14400,54 @@ Hosted MCP server that searches government product recall notices from CPSC, FDA
 - Auth: api-key
 - Streamable HTTP endpoint: https://app.recallkitchen.com/mcp
 
+### Recent Funding Rounds Feed MCP
+
+Find US companies that just raised private funding, from SEC Form D filings: company, domain, amount raised and offered, securities, investors count, executives and directors, address, and phone, filtered by date.
+
+- URL: https://github.com/mambalabsdev/mcp-recent-funding-rounds-feed
+- Language: TypeScript
+- Provider: Mamba Labs
+- Official: yes
+- Tags: recent, funding, rounds, apify, mamba-labs
+- Category: Data, Analytics, and BI
+- License: MIT
+- Pricing: paid
+- Transport: stdio
+- Auth: api-key
+- Install: npx @mambalabsdev/mcp-recent-funding-rounds-feed
+
+### Reddit Brand Presence Mapper MCP
+
+Resolve a company domain to its subreddit and sample public mentions of the brand.
+
+- URL: https://github.com/mambalabsdev/mcp-reddit-brand-presence-mapper
+- Language: TypeScript
+- Provider: Mamba Labs
+- Official: yes
+- Tags: reddit, brand, presence, apify, mamba-labs
+- Category: Data, Analytics, and BI
+- License: MIT
+- Pricing: paid
+- Transport: stdio
+- Auth: api-key
+- Install: npx @mambalabsdev/mcp-reddit-brand-presence-mapper
+
+### Research Topic Institutions Authors MCP
+
+Turn a research topic into ranked institutions and authors from OpenAlex, with newest papers.
+
+- URL: https://github.com/mambalabsdev/mcp-research-topic-institutions-authors
+- Language: TypeScript
+- Provider: Mamba Labs
+- Official: yes
+- Tags: research, topic, institutions, apify, mamba-labs
+- Category: Data, Analytics, and BI
+- License: MIT
+- Pricing: paid
+- Transport: stdio
+- Auth: api-key
+- Install: npx @mambalabsdev/mcp-research-topic-institutions-authors
+
 ### Restaurant Health Inspection Scores MCP
 
 Latest restaurant health inspection grades, scores, violations and closures in NYC, Chicago, Austin and Boston from city open data portals.
@@ -14191,6 +14463,22 @@ Latest restaurant health inspection grades, scores, violations and closures in N
 - Transport: streamable-http, stdio
 - Auth: none
 - Streamable HTTP endpoint: https://restaurant-health-inspection-scores-mcp.lipmichal.workers.dev/mcp
+
+### Review Platform Reputation Enricher MCP
+
+Resolve a company domain to its Trustpilot rating, review count and claimed status.
+
+- URL: https://github.com/mambalabsdev/mcp-review-platform-reputation-enricher
+- Language: TypeScript
+- Provider: Mamba Labs
+- Official: yes
+- Tags: review, platform, reputation, apify, mamba-labs
+- Category: Data, Analytics, and BI
+- License: MIT
+- Pricing: paid
+- Transport: stdio
+- Auth: api-key
+- Install: npx @mambalabsdev/mcp-review-platform-reputation-enricher
 
 ### Rivalead
 
@@ -14293,6 +14581,22 @@ Hosted SEO MCP for project-scoped crawl, rank tracking, stored AI visibility, Co
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://mcp.screpy.com
+
+### Semrush Domain Metrics MCP
+
+Semrush Domain Metrics.
+
+- URL: https://github.com/mambalabsdev/mcp-semrush-domain-metrics
+- Language: TypeScript
+- Provider: Mamba Labs
+- Official: yes
+- Tags: semrush, domain, metrics, apify, mamba-labs
+- Category: Data, Analytics, and BI
+- License: MIT
+- Pricing: paid
+- Transport: stdio
+- Auth: api-key
+- Install: npx @mambalabsdev/mcp-semrush-domain-metrics
 
 ### SensAI GSC
 
@@ -14629,6 +14933,22 @@ Collect Teleperformance roles across Benelux and Suriname, with change detection
 - Transport: streamable-http
 - Auth: oauth, api-key
 - Streamable HTTP endpoint: https://mcp.apify.com?tools=apifmcpfactory/teleperformancebenelux-jobs-api
+
+### Tennis Match Data MCP
+
+ATP and WTA results, schedules, and rankings by date as flat rows.
+
+- URL: https://github.com/mambalabsdev/mcp-tennis-match-data
+- Language: TypeScript
+- Provider: Mamba Labs
+- Official: yes
+- Tags: tennis, match, data, apify, mamba-labs
+- Category: Data, Analytics, and BI
+- License: MIT
+- Pricing: paid
+- Transport: stdio
+- Auth: api-key
+- Install: npx @mambalabsdev/mcp-tennis-match-data
 
 ### TikTok Comment Question Review
 
