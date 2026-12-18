@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1556-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1557-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -52,7 +52,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Data, Analytics, and BI](#data-analytics-and-bi) (215)
 - [Legal and Court Data](#legal-and-court-data) (16)
 - [Security and Identity](#security-and-identity) (73)
-- [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (332)
+- [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (333)
 - [Utilities and Examples](#utilities-and-examples) (83)
 - [Logistics and Shipping](#logistics-and-shipping) (6)
 
@@ -2439,6 +2439,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `enrichment` `seo` `social-media` `remote` `oauth`
 - **[AI Training Pay](https://www.aitrainingpay.com/developers)** `Official` `TypeScript` — Search open AI training jobs and the hourly pay each listing states, read from the public job boards of 16 platforms, with pay medians by field and platform; no key needed.  
   `jobs` `pay` `ai-training` `open-data` `remote`
+- **[AIreceptionists.cc](https://aireceptionists.cc)** `Official` `TypeScript` — Compare 154 small-business AI phone receptionists and answering services by trade, monthly call-volume cost, 2am emergency transfers, HIPAA BAA status, free trials, and CRM/calendar booking. ([source](https://github.com/founden-bot/ai-receptionist-pricing))  
+  `ai-receptionist` `smb` `pricing` `voice-ai` `remote`
 - **[All AI Data API](https://github.com/aifusionone/allai-mcp)** `JavaScript` — Hosted MCP for invoice PDFs, e-invoices, SEPA/NACHA/Bacs payment files, bank parsing, and IBAN/VAT checks; 30 tools on /mcp with freemium trial credits.  
   `finance` `payments` `pdf` `e-invoicing` `banking`
 - **[AllRatesToday Central Bank Rates](https://github.com/AllRates-Today/central-bank-mcp)** `Official` `TypeScript` — Official exchange rates from 141 central banks and 68 tax and customs authorities, each with the institution's own rate date; dated tables and rate history need a paid plan.  
