@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1551-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1552-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -47,7 +47,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (167)
 - [Filesystems and Documents](#filesystems-and-documents) (50)
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (53)
-- [Communication and Productivity](#communication-and-productivity) (214)
+- [Communication and Productivity](#communication-and-productivity) (215)
 - [AI, Agents, and Memory](#ai-agents-and-memory) (151)
 - [Data, Analytics, and BI](#data-analytics-and-bi) (215)
 - [Legal and Court Data](#legal-and-court-data) (16)
@@ -1332,6 +1332,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `writing` `worldbuilding` `interactive-fiction` `remote`
 - **[Quibbly LinkedIn MCP](https://github.com/Scriptify-Inc/linkedin-mcp)** `Official` `TypeScript` — Reads your LinkedIn inbox as synced by the Quibbly Chrome extension, shows who watched your videos, sets follow-ups and notes, and drafts replies you send yourself.  
   `linkedin` `sales` `crm` `oauth` `remote`
+- **[ReBrandOS](https://www.rebrandos.com/docs/mcp)** `Official` `Other` — Hosted MCP server for agencies to read a client's brand book, save and check post drafts, create client approval links, and schedule posts to social networks after the user approves the plan.  
+  `social-media` `scheduling` `brand-voice` `agencies` `remote`
 - **[Reddit MCP Publisher](https://github.com/Bl0ck154/reddit-mcp-publisher)** `TypeScript` — Self-hosted Reddit MCP server that reads account context and prepares browser-previewed, owner-approved posts, comments and direct messages.  
   `reddit` `publishing` `browser-automation` `approval`
 - **[ReleasePad](https://www.releasepad.io/features/mcp-server/)** `Official` `Other` — Draft, publish, schedule and analyze ReleasePad changelog posts from any MCP client. Hosted Streamable HTTP with OAuth 2.1; requires a ReleasePad Pro plan. ([source](https://github.com/felixmacx/releasepad-mcp-server))  

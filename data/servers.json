@@ -23144,6 +23144,32 @@
     ]
   },
   {
+    "name": "ReBrandOS",
+    "url": "https://www.rebrandos.com/docs/mcp",
+    "description": "Hosted MCP server for agencies to read a client's brand book, save and check post drafts, create client approval links, and schedule posts to social networks after the user approves the plan.",
+    "category": "communication-and-productivity",
+    "language": "Other",
+    "provider": "Fessburn, LLC",
+    "tags": [
+      "social-media",
+      "scheduling",
+      "brand-voice",
+      "agencies",
+      "remote"
+    ],
+    "official": true,
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://ops.rebrandos.com/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "MCPKit — Yandex Direct MCP",
     "url": "https://mcpkit.ru/mcp-yandex-direct?utm_source=mcphq&utm_medium=mcp_directory&utm_campaign=yandex_direct",
     "description": "Retrieve Yandex Direct campaign reports and manage supported advertising settings in ChatGPT.",
