@@ -17052,6 +17052,32 @@
     "verified": "2026-12-17"
   },
   {
+    "name": "Screenery",
+    "url": "https://screeneryui.com/docs#agents",
+    "description": "Search UI templates, components and animations, then fetch their HTML, CSS and JavaScript source code.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "JavaScript",
+    "provider": "Screenery",
+    "tags": [
+      "frontend",
+      "ui-design",
+      "templates",
+      "components",
+      "animations"
+    ],
+    "official": true,
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://screeneryui.com/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "IndieAPIs",
     "url": "https://indieapis.com/docs",
     "description": "Discover and call REST APIs from the IndieAPIs marketplace with one API key and hard spending caps.",
