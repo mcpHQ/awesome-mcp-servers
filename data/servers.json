@@ -16664,6 +16664,32 @@
     ]
   },
   {
+    "name": "Mimon",
+    "url": "https://getmimon.com/agents",
+    "description": "Coordinated Creator launches for software on X: Brands follow their launches, results and Creators and set up launches; Creators see their offers, posts and earnings.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "Mimon",
+    "tags": [
+      "creators",
+      "marketing",
+      "launches",
+      "x",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/Codehagen/mimon-agent",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://getmimon.com/api/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "Postbag MCP Server",
     "url": "https://github.com/faahim/postbag",
     "description": "Open-source agent-native form backend that receives contact-form POSTs, stores submissions with status, and delivers to email, Telegram, or webhooks.",
