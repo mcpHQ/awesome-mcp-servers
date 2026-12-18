@@ -18001,6 +18001,35 @@
     "repository": "https://github.com/masondelan/selvedge"
   },
   {
+    "name": "AgentMemory",
+    "url": "https://github.com/emirhannavdar/AgentMemory",
+    "description": "Local-first SQLite/FTS5 project memory and Git Intelligence stdio MCP server for coding agents, offering SHA-256-verified decisions, Error Memory, session checkpoints, Decision Guardrails, historical file risk, and diff preflight checks.",
+    "category": "ai-agents-and-memory",
+    "language": "Python",
+    "provider": "emirhannavdar",
+    "tags": [
+      "memory",
+      "sqlite",
+      "git",
+      "preflight",
+      "guardrails"
+    ],
+    "official": true,
+    "repository": "https://github.com/emirhannavdar/AgentMemory",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "uvx",
+      "package": "agentmemory-local"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "LFG Atlas",
     "url": "https://lfgatlas.pages.dev/developers/",
     "description": "Find LFG groups for 110 games, official game news, live player counts and what's hot.",
