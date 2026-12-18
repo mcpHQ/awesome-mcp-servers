@@ -14536,6 +14536,34 @@
     ]
   },
   {
+    "name": "QRdx",
+    "url": "https://qrdx.dev/docs/developers/mcp",
+    "description": "Designs styled QR codes and barcodes, scores how well each design scans, and returns SVG and PNG. Most tools need no account or key.",
+    "category": "utilities-and-examples",
+    "language": "TypeScript",
+    "provider": "QRdx",
+    "tags": [
+      "qr-code",
+      "barcode",
+      "design",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/qrdxinc/qrdx",
+    "license": "AGPL-3.0",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.qrdx.dev/mcp"
+    },
+    "auth": [
+      "none",
+      "oauth"
+    ]
+  },
+  {
     "name": "GWIX",
     "url": "https://gwix.ai/mcp",
     "description": "Hosted MCP server for curated market intelligence with citations: pay, hiring, workforce and government economic data for over 240 countries and major territories.",
