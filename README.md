@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1556-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1557-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -52,7 +52,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Data, Analytics, and BI](#data-analytics-and-bi) (215)
 - [Legal and Court Data](#legal-and-court-data) (16)
 - [Security and Identity](#security-and-identity) (73)
-- [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (332)
+- [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (333)
 - [Utilities and Examples](#utilities-and-examples) (83)
 - [Logistics and Shipping](#logistics-and-shipping) (6)
 
@@ -2497,6 +2497,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `invoicing` `finance` `e-invoicing` `oauth` `remote`
 - **[BirkinBagStock](https://birkinbagstock.com/llms.txt)** `Official` `Other` — Independent Hermès resale listings, price comparisons, and price alerts.  
   `ecommerce` `resale` `price-comparison` `remote`
+- **[Bitpont](https://registry.modelcontextprotocol.io/v0.1/servers/com.bitpont%2Fmcp/versions/latest)** `Official` `JavaScript` — Look up token contracts, compare swap and bridge quotes, and prepare transactions for the wallet owner to review and sign.  
+  `crypto` `defi` `swaps` `bridges`
 - **[BKK Staff](https://app.bkkstaff.com/mcp)** `Official` `Other` — Automated resume screening for small businesses: create and manage job posts, rank applicants (strong/possible/weak), search candidates and email applicants via a hosted OAuth MCP server.  
   `recruiting` `hiring` `resume-screening` `remote` `oauth`
 - **[Black Flag Alert](https://blackflagalert.com/api/mcp)** `Official` `Python` — Remote and Python MCP server for UK company credit-risk checks across 5.1M England & Wales companies: R-Score credit ratings, 5 years of Companies House accounts, CCJs, winding-up petitions and director checks. ([source](https://github.com/lorquaid/black-flag-alert-mcp))  

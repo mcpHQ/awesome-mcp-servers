@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1556 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1557 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1227,6 +1227,7 @@ Links under each category point at the upstream project, docs, or registry page.
 - [Bilbop x402](https://github.com/bilbop1/bilbop-x402-mcp): Pay-per-call agent tools paid in USDC on Solana over x402, no account or API key: text summarize, Solana token brief and mint info, text-to-speech, and human brand feedback. (JavaScript, official)
 - [Billstride](https://billstride.com/mcp): Hosted OAuth MCP server to create, send and track invoices from a conversation, chase overdue payments, see revenue, and export e-invoices (ZUGFeRD, XRechnung) and DATEV; open sign-up, first invoice free. (TypeScript, official)
 - [BirkinBagStock](https://birkinbagstock.com/llms.txt): Independent Hermès resale listings, price comparisons, and price alerts. (Other, official)
+- [Bitpont](https://registry.modelcontextprotocol.io/v0.1/servers/com.bitpont%2Fmcp/versions/latest): Look up token contracts, compare swap and bridge quotes, and prepare transactions for the wallet owner to review and sign. (JavaScript, official)
 - [BKK Staff](https://app.bkkstaff.com/mcp): Automated resume screening for small businesses: create and manage job posts, rank applicants (strong/possible/weak), search candidates and email applicants via a hosted OAuth MCP server. (Other, official)
 - [Black Flag Alert](https://blackflagalert.com/api/mcp): Remote and Python MCP server for UK company credit-risk checks across 5.1M England & Wales companies: R-Score credit ratings, 5 years of Companies House accounts, CCJs, winding-up petitions and director checks. (Python, official)
 - [BlazePhoenix](https://github.com/blazephoenixxyz-crypto/blazephoenix-mcp): Official remote MCP server for the BlazePhoenix DEX aggregator on Base, Optimism, Arbitrum and Robinhood Chain: prepare a quote to run on your own RPC, decode it, and get verified calldata. No API key. (JavaScript, official)

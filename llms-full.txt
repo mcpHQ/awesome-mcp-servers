@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1556 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1557 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -17004,6 +17004,21 @@ Independent Hermès resale listings, price comparisons, and price alerts.
 - Category: Finance, Commerce, and Business Apps
 - Transport: streamable-http
 - Streamable HTTP endpoint: https://birkinbagstock.com/mcp
+
+### Bitpont
+
+Look up token contracts, compare swap and bridge quotes, and prepare transactions for the wallet owner to review and sign.
+
+- URL: https://registry.modelcontextprotocol.io/v0.1/servers/com.bitpont%2Fmcp/versions/latest
+- Language: JavaScript
+- Provider: Bitpont
+- Official: yes
+- Tags: crypto, defi, swaps, bridges
+- Category: Finance, Commerce, and Business Apps
+- Transport: streamable-http
+- Auth: none
+- Verified: 2026-12-18
+- Streamable HTTP endpoint: https://www.bitpont.com/api/v1/mcp
 
 ### BKK Staff
 
