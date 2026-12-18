@@ -1945,15 +1945,14 @@
   {
     "name": "BOIM (보임)",
     "url": "https://github.com/kikiyop1101/boim-mcp",
-    "description": "Hosted read-only MCP server for finding Korean businesses (2.7M, all industries), public-procurement vendors (75,000+) and open public bids; no auth, free tier returns 5 results per tool.",
+    "description": "Hosted read-only MCP server for finding Korean businesses (2.7M+, all industries), self-registered vendor cards and traditional markets; no auth, free tier returns 5 results per tool.",
     "category": "data-analytics-and-bi",
     "language": "Other",
     "provider": "Public identity Co., Ltd.",
     "tags": [
       "korea",
       "business-directory",
-      "public-procurement",
-      "public-bids",
+      "traditional-markets",
       "read-only"
     ],
     "official": true,

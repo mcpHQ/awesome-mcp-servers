@@ -12254,13 +12254,13 @@ Hosted SEO blog server that researches keywords, manages the content plan, write
 
 ### BOIM (보임)
 
-Hosted read-only MCP server for finding Korean businesses (2.7M, all industries), public-procurement vendors (75,000+) and open public bids; no auth, free tier returns 5 results per tool.
+Hosted read-only MCP server for finding Korean businesses (2.7M+, all industries), self-registered vendor cards and traditional markets; no auth, free tier returns 5 results per tool.
 
 - URL: https://github.com/kikiyop1101/boim-mcp
 - Language: Other
 - Provider: Public identity Co., Ltd.
 - Official: yes
-- Tags: korea, business-directory, public-procurement, public-bids, read-only
+- Tags: korea, business-directory, traditional-markets, read-only
 - Category: Data, Analytics, and BI
 - Transport: streamable-http
 - Auth: none
