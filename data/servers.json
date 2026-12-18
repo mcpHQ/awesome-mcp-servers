@@ -17113,6 +17113,35 @@
     ]
   },
   {
+    "name": "Heleket Invoice MCP",
+    "url": "https://github.com/turnazeynep081/heleket-invoice-mcp",
+    "description": "Create a USDT TRC-20 invoice link on the legacy Heleket invoice archive gateway without KYC or an account, and verify webhook signatures offline.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "Community",
+    "tags": [
+      "payments",
+      "crypto",
+      "usdt",
+      "invoices",
+      "webhooks"
+    ],
+    "official": false,
+    "repository": "https://github.com/turnazeynep081/heleket-invoice-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "mcp-heleket-invoice-archive"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "QuickBooks MCP Server",
     "url": "https://github.com/intuit/quickbooks-online-mcp-server",
     "description": "Manage QuickBooks accounting records and financial reports.",
