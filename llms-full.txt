@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1556 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1557 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -12982,6 +12982,21 @@ Steam game data: live player counts, reviews, regional prices with historical lo
 - Transport: streamable-http
 - Auth: none
 - Streamable HTTP endpoint: https://gaugedb.com/integrations/public-games/mcp
+
+### getByte
+
+Official hosted MCP server for getByte's Brazilian data lookups: vehicle plates (registration, FIPE, liens, theft/robbery), CPF, CNPJ and credit data, plus account usage, invoices and team management. Lookups are billed per query.
+
+- URL: https://getbyte.co/mcp
+- Language: Other
+- Provider: getByte
+- Official: yes
+- Tags: brazil, cpf, cnpj, vehicle-data, remote
+- Category: Data, Analytics, and BI
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://gateway.getbyte.co/mcp
 
 ### gizmoanalytics-mcp
 

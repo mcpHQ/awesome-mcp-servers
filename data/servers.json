@@ -16389,6 +16389,33 @@
     ]
   },
   {
+    "name": "getByte",
+    "url": "https://getbyte.co/mcp",
+    "description": "Official hosted MCP server for getByte's Brazilian data lookups: vehicle plates (registration, FIPE, liens, theft/robbery), CPF, CNPJ and credit data, plus account usage, invoices and team management. Lookups are billed per query.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "getByte",
+    "tags": [
+      "brazil",
+      "cpf",
+      "cnpj",
+      "vehicle-data",
+      "remote"
+    ],
+    "official": true,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://gateway.getbyte.co/mcp"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "Landed MCP",
     "url": "https://github.com/landedjobs/landed-mcp",
     "description": "Search AI and tech jobs ranked against a role brief, read a job's application form fields, and fetch free interview prep through a hosted MCP endpoint.",
