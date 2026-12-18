@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1552-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1553-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -54,7 +54,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Security and Identity](#security-and-identity) (73)
 - [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (329)
 - [Utilities and Examples](#utilities-and-examples) (83)
-- [Logistics and Shipping](#logistics-and-shipping) (5)
+- [Logistics and Shipping](#logistics-and-shipping) (6)
 
 <a id="official-and-reference"></a>
 
@@ -3253,6 +3253,8 @@ Freight and parcel shipping, carrier rates, shipment tracking, and supply chain 
   `logistics` `freight` `fmcsa` `usdot` `compliance`
 - **[Mothership](https://github.com/mothership/agent-plugins)** `Official` `TypeScript` — Mothership LTL, FTL & Local Freight: get quotes and track shipments.  
   `freight` `logistics` `shipping` `oauth` `remote`
+- **[PackOpt](https://packopt.xyz/mcp)** `Official` `Rust` — Pure-Rust 3D cartonization, 2027 UPS/FedEx 50-lb DIM-weight rating, EU PPWR Art. 24 empty-space compliance, mixed-SKU pallet Ti-Hi, and Zebra ZPL pack-slip MCP server (8 tools). ([source](https://github.com/bittee/packopt-mcp))  
+  `logistics` `shipping` `3d-bin-packing` `ecommerce` `eu-ppwr`
 - **[TruckerFetch](https://truckerfetch.com/mcp)** `Official` `JavaScript` — Research U.S. motor carriers, published operating authority, and observed insurance filings with source dates. ([source](https://github.com/truckerfetch/truckerfetch-mcp))  
   `logistics` `fmcsa` `carrier-research` `insurance`
 - **[Weeple Logistics Tools](https://www.weeple.in/tools/mcp-server)** `Official` `JavaScript` — Free hosted MCP server with 217 logistics calculators (CFT, CBM, freight, customs duty), India pincode search, and transport quote links. ([source](https://github.com/peeyushx/weeple-mcp))  
