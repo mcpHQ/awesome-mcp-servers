@@ -14745,6 +14745,33 @@
     "repository": "https://github.com/ateymoori/oh-my-android"
   },
   {
+    "name": "Angel Mail",
+    "url": "https://angelmail.io/agent",
+    "description": "Search Gmail, prepare replies for owner review and set follow-up reminders through a self-hosted server or paid hosted service.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "Angel Mail",
+    "tags": [
+      "email",
+      "gmail",
+      "drafts",
+      "reminders"
+    ],
+    "official": true,
+    "repository": "https://github.com/PirateKing44/Angel-Mail",
+    "license": "AGPL-3.0",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://app.angelmail.io/mcp"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "iTutorOnline",
     "url": "https://itutoronline.com/book-a-tutor-with-ai",
     "description": "Hosted MCP server to search ID-checked human tutors by subject, language and price and prepare a booking the user confirms.",
