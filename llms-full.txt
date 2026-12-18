@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1556 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1557 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -21009,6 +21009,21 @@ Find services and storefronts on Voidly's hosted marketplace for AI-agent servic
 - Category: Finance, Commerce, and Business Apps
 - Transport: streamable-http
 - Streamable HTTP endpoint: https://api.voidly.ai/mcp/voidpay
+
+### VOYGR: Local Business Leads
+
+Finds US local businesses by type and city and returns the owner's name, business email and phone number, plus open/closed status and hours. Builds lead lists and fills in a CSV you bring.
+
+- URL: https://github.com/voygr-tech/local-business-leads
+- Language: Python
+- Provider: VOYGR
+- Official: yes
+- Tags: leads, local-business, sales, places, remote
+- Category: Finance, Commerce, and Business Apps
+- License: MIT
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://api.voygr.tech/places/mcp
 
 ### W System EU Business Data
 

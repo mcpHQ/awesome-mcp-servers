@@ -17601,6 +17601,33 @@
     ]
   },
   {
+    "name": "VOYGR: Local Business Leads",
+    "url": "https://github.com/voygr-tech/local-business-leads",
+    "description": "Finds US local businesses by type and city and returns the owner's name, business email and phone number, plus open/closed status and hours. Builds lead lists and fills in a CSV you bring.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Python",
+    "provider": "VOYGR",
+    "tags": [
+      "leads",
+      "local-business",
+      "sales",
+      "places",
+      "remote"
+    ],
+    "official": true,
+    "endpoints": {
+      "streamableHttp": "https://api.voygr.tech/places/mcp"
+    },
+    "repository": "https://github.com/voygr-tech/local-business-leads",
+    "license": "MIT",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "FindAIforWork",
     "url": "https://findaiforwork.com/llms.txt",
     "description": "Read-only MCP server for a human-reviewed AI tools directory organized by work scenario: search tools, list categories, read listing details and compare tools; no account or API key.",
