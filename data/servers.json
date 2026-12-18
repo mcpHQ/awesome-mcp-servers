@@ -18143,6 +18143,31 @@
     ]
   },
   {
+    "name": "Indian Opinion",
+    "url": "https://github.com/IndianOpinion/mcp",
+    "description": "Search news briefs from 600+ Indian outlets, compare coverage and retrieve links to original reporting.",
+    "category": "browsers-search-and-web-automation",
+    "language": "JavaScript",
+    "provider": "Indian Opinion",
+    "tags": [
+      "news",
+      "india",
+      "search"
+    ],
+    "official": true,
+    "repository": "https://github.com/IndianOpinion/mcp",
+    "license": "MIT",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://indianopinion.org/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Semgrep MCP Server",
     "url": "https://github.com/semgrep/semgrep/tree/develop/cli/src/semgrep/mcp",
     "description": "Run static analysis and security scans on codebases via Semgrep.",
