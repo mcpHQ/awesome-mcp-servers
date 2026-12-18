@@ -37498,5 +37498,29 @@
     "endpoints": {
       "streamableHttp": "https://www.heyfonts.com/mcp"
     }
+  },
+  {
+    "name": "AI K-Stock Data (aikstockdata)",
+    "url": "https://aikstockdata.com/en/api",
+    "description": "Free hosted MCP server for 2,773 Korean listed companies (KOSPI, KOSDAQ, KONEX): Financial Services Commission settled closing prices, DART regulatory filings with receipt timestamps, periodic earnings, and daily price history across 12 tools. No sign-up, zero API key.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "Official",
+    "tags": [
+      "finance",
+      "korea",
+      "stock-market",
+      "dart",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/na77tech-creator/aikstockdata",
+    "license": "Non-commercial with attribution",
+    "pricing": "Free",
+    "transport": "streamable-http",
+    "auth": "none",
+    "endpoints": {
+      "streamableHttp": "https://mcp.aikstockdata.com/mcp"
+    }
   }
 ]
