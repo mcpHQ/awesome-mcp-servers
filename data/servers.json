@@ -15076,6 +15076,31 @@
     ]
   },
   {
+    "name": "Dryvn Pro",
+    "url": "https://github.com/brentmelsom1005-max/dryvn-pro-mcp",
+    "description": "Check jobs, estimates, tasks and invoices for trades contractors and prepare quotes and follow-ups in Dryvn Pro.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "Dryvn AI Inc.",
+    "tags": [
+      "construction",
+      "contractors",
+      "estimates",
+      "invoices"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.dryvn.ca/mcp"
+    }
+  },
+  {
     "name": "search-console-mcp",
     "url": "https://github.com/sudomichael/search-console-mcp",
     "description": "Google Search Console for any MCP client - 30-second login, no Google Cloud project. Read-only.",
