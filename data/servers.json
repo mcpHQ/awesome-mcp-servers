@@ -17625,6 +17625,33 @@
     ]
   },
   {
+    "name": "AIreceptionists.cc",
+    "url": "https://aireceptionists.cc",
+    "description": "Compare 154 small-business AI phone receptionists and answering services by trade, monthly call-volume cost, 2am emergency transfers, HIPAA BAA status, free trials, and CRM/calendar booking.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "AIreceptionists.cc",
+    "tags": [
+      "ai-receptionist",
+      "smb",
+      "pricing",
+      "voice-ai",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/founden-bot/ai-receptionist-pricing",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://aireceptionists.cc/api/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Ledgorithm",
     "url": "https://ledgorithm.com/resources/docs/mcp",
     "description": "Remote MCP server for small business and rental accounting: ask about your books, categorize bank lines, and draft invoices and bills for owner approval.",
