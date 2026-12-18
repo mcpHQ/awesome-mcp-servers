@@ -18734,6 +18734,32 @@
     "official": true
   },
   {
+    "name": "Notifly",
+    "url": "https://notifly.io/docs/connecting-ai-assistants",
+    "description": "Remote MCP server for Notifly's hosted notification service: list workflows, look up subscribers, read notification history and trigger workflows, behind OAuth 2.1 sign-in.",
+    "category": "communication-and-productivity",
+    "language": "Other",
+    "provider": "Devino Solutions",
+    "tags": [
+      "notifications",
+      "workflows",
+      "email",
+      "sms",
+      "remote"
+    ],
+    "official": true,
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.notifly.io/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "Sourcey",
     "url": "https://sourcey.com/mcp",
     "description": "Search startup credits and offers, and inspect evidence-backed Agent Readiness report cards in Sourcey's public record.",
