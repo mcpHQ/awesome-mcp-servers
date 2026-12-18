@@ -15139,6 +15139,33 @@
     }
   },
   {
+    "name": "BestEOR.co",
+    "url": "https://besteor.co/mcp-server",
+    "description": "Hosted read-only MCP server comparing 95 employer of record providers, statutory employer costs, leave rules, and entity-vs-EOR break-even across 139 countries with primary-source citations.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "BestEOR.co (O-mega Enterprise, Inc.)",
+    "tags": [
+      "eor",
+      "global-payroll",
+      "international-hiring",
+      "hr-compliance",
+      "remote"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://besteor.co/api/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Openhook",
     "url": "https://github.com/openhook-dev/openhook-inbox",
     "description": "Open-source webhook inbox for AI agents to capture callbacks, inspect payloads, and wait for events over MCP; hosted or self-hosted, with private per-inbox access tokens.",
