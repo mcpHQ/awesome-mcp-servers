@@ -18001,6 +18001,30 @@
     "repository": "https://github.com/masondelan/selvedge"
   },
   {
+    "name": "EORMath MCP",
+    "url": "https://github.com/usoftglobal/eormath-mcp",
+    "description": "Zero-dependency local MCP server and CLI for 42-country statutory employer tax math, 13th-month bonuses, and 8-provider EOR vs. local entity break-even modeling.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "EORMath",
+    "tags": [
+      "eor",
+      "payroll",
+      "global-hiring",
+      "finance"
+    ],
+    "official": true,
+    "repository": "https://github.com/usoftglobal/eormath-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "LFG Atlas",
     "url": "https://lfgatlas.pages.dev/developers/",
     "description": "Find LFG groups for 110 games, official game news, live player counts and what's hot.",
