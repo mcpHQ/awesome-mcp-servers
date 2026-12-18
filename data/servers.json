@@ -19070,6 +19070,30 @@
     ]
   },
   {
+    "name": "VerifyLayer PPC",
+    "url": "https://github.com/alkoohejim-hub/verifylayer-ppc",
+    "description": "Checks reported paid search figures against campaign CSV totals and recalculates CPA, ROAS and other weighted metrics locally.",
+    "category": "data-analytics-and-bi",
+    "language": "JavaScript",
+    "provider": "Community",
+    "tags": [
+      "ppc",
+      "advertising",
+      "reporting",
+      "csv"
+    ],
+    "official": false,
+    "repository": "https://github.com/alkoohejim-hub/verifylayer-ppc",
+    "license": "source-available",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "StatOrigin",
     "url": "https://statorigin.org/docs/mcp",
     "description": "Read-only remote server for searching sourced industry statistics, each with its publisher, source document and source sentence.",

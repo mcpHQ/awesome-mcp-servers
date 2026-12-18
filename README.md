@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1556-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1557-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -49,7 +49,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (53)
 - [Communication and Productivity](#communication-and-productivity) (214)
 - [AI, Agents, and Memory](#ai-agents-and-memory) (151)
-- [Data, Analytics, and BI](#data-analytics-and-bi) (215)
+- [Data, Analytics, and BI](#data-analytics-and-bi) (216)
 - [Legal and Court Data](#legal-and-court-data) (16)
 - [Security and Identity](#security-and-identity) (73)
 - [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (332)
@@ -2178,6 +2178,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `seo` `marketing` `ai-visibility` `compliance` `remote`
 - **[Vergabeweiser](https://vergabeweiser.de/api#mcp)** `PHP` — Hosted read-only MCP server for German public tenders and contract awards, with buyers, winners and award sums from open procurement data.  
   `public-tenders` `procurement` `germany` `contract-awards` `remote`
+- **[VerifyLayer PPC](https://github.com/alkoohejim-hub/verifylayer-ppc)** `JavaScript` — Checks reported paid search figures against campaign CSV totals and recalculates CPA, ROAS and other weighted metrics locally.  
+  `ppc` `advertising` `reporting` `csv`
 - **[Viewlify](https://viewlify.app/tiktok-data-api)** `Official` `TypeScript` — TikTok videos that beat their creator's usual views, plus the videos, hashtags and sounds rising by niche, from public TikTok data (read only). ([source](https://github.com/benjaminb10/viewlify-mcp))  
   `tiktok` `social-media` `analytics` `trends` `remote`
 - **[Walmart Jobs API](https://apify.com/apifmcpfactory/walmart-jobs-api)** `Other` — Collect Walmart job listings as JSON or CSV, with change detection and hiring reports.  
