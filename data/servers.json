@@ -19575,6 +19575,26 @@
     ]
   },
   {
+    "name": "Memory Cloud",
+    "url": "https://github.com/DomiAi2026/memory-cloud",
+    "description": "Cloud memory layer shared across AI Agents: memories saved in Claude Code, Codex, Cursor or another supported Agent can be recalled in a different Agent, on another computer, or in a new session or project, over a stdio MCP server.",
+    "category": "ai-agents-and-memory",
+    "language": "TypeScript",
+    "provider": "Memory Cloud",
+    "tags": [
+      "memory",
+      "agents",
+      "cloud",
+      "stdio"
+    ],
+    "official": true,
+    "repository": "https://github.com/DomiAi2026/memory-cloud",
+    "license": "Apache-2.0",
+    "transport": [
+      "stdio"
+    ]
+  },
+  {
     "name": "SURESOFT CT",
     "url": "https://apps.suresofttech.com/ct/",
     "description": "Read-only remote MCP server that answers questions about Suresoft CT, a C/C++ unit and integration testing tool, from its official product page, citing source URLs.",

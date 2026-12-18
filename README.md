@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1556-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1557-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -48,7 +48,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Filesystems and Documents](#filesystems-and-documents) (50)
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (53)
 - [Communication and Productivity](#communication-and-productivity) (214)
-- [AI, Agents, and Memory](#ai-agents-and-memory) (151)
+- [AI, Agents, and Memory](#ai-agents-and-memory) (152)
 - [Data, Analytics, and BI](#data-analytics-and-bi) (215)
 - [Legal and Court Data](#legal-and-court-data) (16)
 - [Security and Identity](#security-and-identity) (73)
@@ -1639,6 +1639,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `memory` `personalization` `agents`
 - **[Memoreal MCP](https://memoreal.kolivri.com/docs)** `Official` `JavaScript` — Deterministic long-term memory and polyglot code intelligence MCP server with 32 tools for cross-session recall, call trees, blast-radius impact, and multi-agent handoffs. ([source](https://github.com/kolivritech/memoreal-mcp))  
   `memory` `code-intelligence` `knowledge-graph` `multi-agent` `remote`
+- **[Memory Cloud](https://github.com/DomiAi2026/memory-cloud)** `Official` `TypeScript` — Cloud memory layer shared across AI Agents: memories saved in Claude Code, Codex, Cursor or another supported Agent can be recalled in a different Agent, on another computer, or in a new session or project, over a stdio MCP server.  
+  `memory` `agents` `cloud` `stdio`
 - **[MemoryRouter](https://memoryrouter.ai/mcp)** `Official` `TypeScript` — Hosted memory vault shared across the AI clients a person connects: search, save, consolidate and inspect memories over MCP, with per-user OAuth and a chosen vault. ([source](https://github.com/John-Rood/memoryrouter-sdk))  
   `memory` `remote` `persistent-context` `oauth`
 - **[MindPal](https://docs.mindpal.space/mcp)** `Official` `TypeScript` — Hosted MCP server for MindPal: build and run no-code agents, multi-step workflows, knowledge and published chatbots in your MindPal workspace from Claude, ChatGPT or other assistants.  
