@@ -20660,6 +20660,30 @@
     ]
   },
   {
+    "name": "Spacesheep",
+    "url": "https://spacesheep.dev/setup",
+    "description": "Publish pages your agent writes to a private, shareable URL, then read, comment on and update them.",
+    "category": "communication-and-productivity",
+    "language": "Other",
+    "provider": "Spacesheep",
+    "tags": [
+      "publishing",
+      "pages",
+      "sharing",
+      "remote"
+    ],
+    "official": true,
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.spacesheep.dev/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "XActions",
     "url": "https://github.com/nirholas/xactions",
     "description": "X/Twitter toolkit with an MCP server, CLI and browser scripts to scrape profiles, followers and tweets, monitor analytics and automate engagement without API fees.",
