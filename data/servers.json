@@ -12113,6 +12113,35 @@
     "repository": "https://github.com/mongodb-js/mongodb-mcp-server"
   },
   {
+    "name": "TestMu Embody",
+    "url": "https://www.testmuai.com/embody/",
+    "description": "Leases macOS, Linux, Android emulator, iOS Simulator and real phone machines to AI agents.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "JavaScript",
+    "provider": "TestMu AI",
+    "tags": [
+      "sandbox",
+      "mobile",
+      "testing",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/LambdaTest/embody",
+    "license": "Apache-2.0",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@testmuai/embody"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "MotherDuck MCP Server",
     "url": "https://github.com/motherduckdb/mcp-server-motherduck",
     "description": "Run analytical SQL queries against local DuckDB files and MotherDuck cloud databases.",
