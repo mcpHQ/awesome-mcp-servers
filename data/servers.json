@@ -37527,5 +37527,38 @@
     "endpoints": {
       "streamableHttp": "https://packopt.xyz/mcp"
     }
+  },
+  {
+    "name": "AU Compliance MCP",
+    "url": "https://theaiconsultancy.com.au/mcp-server/",
+    "description": "Deterministic read-only MCP server for Australian ATO Mod-89 ABN and GST checks, Privacy Act APP 1.7-1.9 ADM scope, 8-state call-recording consent laws, and 14 Australian AI studies.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "The AI Consultancy Australia",
+    "tags": [
+      "australia",
+      "compliance",
+      "abn",
+      "gst",
+      "privacy-act"
+    ],
+    "official": true,
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "au-compliance-mcp"
+    },
+    "endpoints": {
+      "streamableHttp": "https://theaiconsultancy.com.au/api/mcp"
+    },
+    "repository": "https://github.com/jeremy665/au-compliance-mcp"
   }
 ]
