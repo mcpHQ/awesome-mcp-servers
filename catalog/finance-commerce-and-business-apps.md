@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-393 servers.
+394 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -496,6 +496,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `hyperliquid` `trading` `execution` `ai-agents` `non-custodial`
 - **<a href="https://onefindme.com/mcp" target="_blank" rel="noopener noreferrer">OneFindMe</a>** `JavaScript` — Remote read-only server for searching AliExpress in 21 languages, returning listings with local-currency prices, ratings, order counts and links, plus a budget-fitting basket builder. (<a href="https://github.com/skazi1976/onefindme-plugin" target="_blank" rel="noopener noreferrer">source</a>)  
   `aliexpress` `shopping` `ecommerce` `multilingual` `remote`
+- **<a href="https://openapihub.dev/docs/mcp" target="_blank" rel="noopener noreferrer">OpenAPI Hub</a>** `Vendor` `Other` — Read-only remote MCP server and unified REST API for crypto market data, perpetual funding rates, prediction markets, DeFi protocols, multi-chain explorer, and archive JSON-RPC with a keyless sandbox. (<a href="https://github.com/openapihub-dev/openapihub-examples" target="_blank" rel="noopener noreferrer">source</a>)  
+  `crypto` `defi` `market-data` `prediction-markets` `json-rpc`
 - **<a href="https://eshop.opencartgreece.gr/mcp" target="_blank" rel="noopener noreferrer">OpenCart Greece</a>** `Vendor` `PHP` — Searches the OpenCart Greece catalog of OpenCart extensions, themes and services and returns prices, options, categories and store details. Read-only, no sign-in.  
   `opencart` `ecommerce` `extensions` `catalog` `remote`
 - **<a href="https://opensmm.dev" target="_blank" rel="noopener noreferrer">OpenSMM Protocol</a>** `Vendor` `TypeScript` — Open protocol and reference MCP gateway for ordering social media growth services: catalog search, quotes, idempotent orders, provider-node registration and x402 payments in one local node. (<a href="https://github.com/opensmm-protocol/mcp-server" target="_blank" rel="noopener noreferrer">source</a>)  

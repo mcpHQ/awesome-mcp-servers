@@ -21301,6 +21301,35 @@
     "backing": "vendor"
   },
   {
+    "name": "OpenAPI Hub",
+    "url": "https://openapihub.dev/docs/mcp",
+    "description": "Read-only remote MCP server and unified REST API for crypto market data, perpetual funding rates, prediction markets, DeFi protocols, multi-chain explorer, and archive JSON-RPC with a keyless sandbox.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "OpenAPI Hub",
+    "tags": [
+      "crypto",
+      "defi",
+      "market-data",
+      "prediction-markets",
+      "json-rpc"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/openapihub-dev/openapihub-examples",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none",
+      "api-key"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://openapihub.dev/mcp"
+    }
+  },
+  {
     "name": "MCP Security Token Auditor",
     "url": "https://github.com/xiaomo945/mcp-security-token-auditor",
     "description": "Zero-trust MIT Node.js stdio and Apify remote MCP server auditing mcp.json least-privilege scopes, leaked API tokens (masked SHA-256 digests), ANSI/base64 tool-poisoning signals, and prompt-cache waste.",
