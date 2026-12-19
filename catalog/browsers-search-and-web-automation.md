@@ -4,7 +4,7 @@
 
 Browse the web, scrape content, search, and automate browser interactions.
 
-173 servers.
+174 servers.
 
 - **<a href="https://github.com/2captcha/2captcha-mcp" target="_blank" rel="noopener noreferrer">2Captcha MCP</a>** `Official` `JavaScript` — Scrape pages past anti-bot protection, parse marketplaces into JSON, automate a browser, and solve CAPTCHAs.  
   `scraping` `web` `browser-automation` `captcha`
@@ -272,6 +272,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `web-scraping` `youtube-transcript` `tiktok` `seo` `api`
 - **<a href="https://github.com/sudomichael/search-console-mcp" target="_blank" rel="noopener noreferrer">search-console-mcp</a>** `Official` `TypeScript` — Google Search Console for any MCP client - 30-second login, no Google Cloud project. Read-only.  
   `claude` `cursor` `google-search-console` `seo`
+- **<a href="https://www.searchapi.io/integrations/mcp" target="_blank" rel="noopener noreferrer">SearchApi</a>** `Official` `Other` — Official hosted MCP server with 300+ tools for real-time search results from Google (web, Maps, Shopping, Flights, Hotels, News, Scholar, Jobs, Trends), Bing, YouTube, Amazon and other sites. (<a href="https://github.com/SearchApi/searchapi-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `search` `serp` `google` `web` `remote`
 - **<a href="https://selan.ai/browser?utm_source=mcphq&amp;utm_medium=directory&amp;utm_campaign=extension-mcp" target="_blank" rel="noopener noreferrer">Selan MCP Extension</a>** `Official` `Other` — Chrome extension plus hosted MCP server that lets MCP clients open and use tabs in your own signed-in Chrome, only in its own tab group and only on sites you allow; free, no account.  
   `chrome` `browser` `automation` `hosted`
 - **<a href="https://github.com/mambalabsdev/mcp-shopify-app-store-chrome-web-store-listings" target="_blank" rel="noopener noreferrer">Shopify App Store Chrome Web Store Listings MCP</a>** `Official` `TypeScript` — Shopify apps and Chrome extensions by category, keyword, or URL, with rating, reviews, pricing or users, and the developer's website, domain, address, and email.  

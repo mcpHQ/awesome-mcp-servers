@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-347 servers.
+352 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Official` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -172,6 +172,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `social-listening` `reddit` `lead-generation` `marketing`
 - **<a href="https://cueston.com/docs/mcp" target="_blank" rel="noopener noreferrer">Cueston</a>** `Official` `TypeScript` — Hosted MCP server to build, preview and publish in-app product tours, tooltips, banners, onboarding checklists, surveys and announcements on a SaaS app, and read their analytics. (<a href="https://github.com/andreycretsu/cueston-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `onboarding` `product-tours` `in-app-guidance` `saas` `remote`
+- **<a href="https://customermates.com/en/docs/mcp" target="_blank" rel="noopener noreferrer">Customermates</a>** `Official` `TypeScript` — Open-source CRM for following up on every client conversation: read and update records, deals and knowledge base pages, and save reply drafts for review from any MCP client. (<a href="https://github.com/customermates/customermates" target="_blank" rel="noopener noreferrer">source</a>)  
+  `crm` `sales` `remote` `oauth`
 - **<a href="https://www.darioa.nl/llms.txt" target="_blank" rel="noopener noreferrer">Darioa Web Developer</a>** `Official` `TypeScript` — Remote server for a one-person web developer in the Netherlands: list fixed-price websites, booking sites, webshops and web apps, get the price for a described need, see client work and ask for contact.  
   `web-development` `website` `ecommerce` `quote` `remote`
 - **<a href="https://datacircle.dev/docs/mcp" target="_blank" rel="noopener noreferrer">Datacircle</a>** `Official` `Python` — Datacircle lists all the GTM APIs. Our MCP server is open to anyone, with no key: add api.datacircle.dev/mcp to Claude, ChatGPT or Cursor.  
@@ -184,6 +186,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `crypto` `defi` `dex` `ohlcv` `remote`
 - **<a href="https://github.com/dexra-dev/mcp" target="_blank" rel="noopener noreferrer">Dexra</a>** `Official` `JavaScript` — Read-only Solana risk verdicts for launches, tokens, wallets, pools and swaps; analytical tools need a registered account and API key, while service_stats and score_performance are public.  
   `solana` `crypto` `risk` `x402`
+- **<a href="https://dextrading.com/mcp" target="_blank" rel="noopener noreferrer">DexTrading</a>** `Official` `Other` — Hosted read-only MCP server for on-chain copy-trading research: traders worth copying by realised profit, wallet report cards, wallet comparisons, copy squads and smart-money buys. No API key.  
+  `finance` `trading` `crypto` `remote`
 - **<a href="https://dilutionscan.com/ai-agents" target="_blank" rel="noopener noreferrer">DilutionScan</a>** `Official` `TypeScript` — Read-only small-cap US dilution research from SEC filings: warrants, convertibles, shelf and ATM capacity, cash runway, float and reverse splits, each figure cited to its filing.  
   `finance` `stocks` `sec-filings` `dilution` `remote`
 - **<a href="https://apify.com/salmon_chaparral/domain-contact-tech-enricher" target="_blank" rel="noopener noreferrer">Domain Contact &amp; Tech Stack Enricher</a>** `Official` `TypeScript` — Extract emails, phones, social profiles, DNS MX/SPF/DMARC deliverability hygiene, and 70+ website tech-stack signatures via MCP. (<a href="https://github.com/CraftCamp1/apify-mcp-servers" target="_blank" rel="noopener noreferrer">source</a>)  
@@ -428,6 +432,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `product-launch` `startups` `directory` `marketing` `remote`
 - **<a href="https://github.com/nowork-studio/NotFair" target="_blank" rel="noopener noreferrer">NotFair</a>** `TypeScript` — Open-source Claude Code agent skills for SEO, GEO, Google Ads, and Meta Ads, connecting to live data via Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP.  
   `seo` `google-ads` `meta-ads` `marketing`
+- **<a href="https://novicheck.com/api" target="_blank" rel="noopener noreferrer">NoviCheck</a>** `Official` `Other` — Remote MCP server with on-chain rug alarms for Pump.fun and Flap tokens (first-block bundles, linked wallet clusters, volume bots, dev sells), real versus fake volume, and evidence-backed labels for Solana wallets. (<a href="https://github.com/b-turi/novicheck-api" target="_blank" rel="noopener noreferrer">source</a>)  
+  `solana` `crypto` `pump-fun` `security` `remote`
 - **<a href="https://github.com/Nyria-LLC/nyria-mcp" target="_blank" rel="noopener noreferrer">Nyria</a>** `Official` `Other` — Hosted server that sends trade alerts from an MCP client to Nyria Paper or a connected broker, with alert preview, order status and positions.  
   `trading` `alerts` `paper-trading` `tradingview` `remote`
 - **<a href="https://oddspulse.psyverse.fun" target="_blank" rel="noopener noreferrer">OddsPulse x402</a>** `JavaScript` — Zero-key prediction market quantitative oracle for Polymarket L2 orderbook slippage, cross-venue arbitrage, and Kelly sizing. (<a href="https://github.com/gewenbo01-debug/oddspulse-x402" target="_blank" rel="noopener noreferrer">source</a>)  
@@ -606,6 +612,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `stocks` `valuation` `fundamentals` `remote`
 - **<a href="https://apify.com/apifmcpfactory/storefront-catalog-review" target="_blank" rel="noopener noreferrer">Storefront Catalog Review</a>** `Other` — Review public Shopify and WooCommerce prices and availability with source and currency.  
   `shopify` `woocommerce` `remote`
+- **<a href="https://storemundi.eu/api-docs/mcp/" target="_blank" rel="noopener noreferrer">StoreMundi MCP</a>** `Official` `Other` — Search European webshops by country, ecommerce platform and installed technologies, enrich company domains, find lookalikes and track technology changes and migrations through a hosted MCP server. (<a href="https://github.com/storemundi/storemundi-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `ecommerce` `market-research` `lead-generation` `technographics` `remote`
 - **<a href="https://strictscore.com/developers" target="_blank" rel="noopener noreferrer">StrictScore</a>** `Official` `TypeScript` — Hosted MCP server and REST API for STRICT scores, AI-rated 0-100 crypto fundamentals for 970 assets on six pillars; needs an Enterprise plan API key (Bearer).  
   `crypto` `fundamentals` `scoring` `api-key` `remote`
 - **<a href="https://github.com/stripe/agent-toolkit" target="_blank" rel="noopener noreferrer">Stripe MCP Server</a>** `Official` `TypeScript` — Manage Stripe payments, customers, and subscriptions via MCP tools.  
@@ -642,6 +650,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `crypto` `trading` `market-data` `oauth` `read-only`
 - **<a href="https://github.com/leonardo-mazzitelli/traderwai-mcp" target="_blank" rel="noopener noreferrer">TraderWAI</a>** `Official` `JavaScript` — Hosted MCP server that lets AI clients read live charts, backtest rule-based strategies and place risk-sized orders on the user's own MetaTrader, cTrader, TradeLocker, Match-Trader, Binance or Bybit account; free plan.  
   `trading` `forex` `crypto` `backtesting` `remote`
+- **<a href="https://github.com/AzielEliab/trades-runtime" target="_blank" rel="noopener noreferrer">Trades-Runtime</a>** `TypeScript` — Local-first BYO MCP runtime for HVAC, plumbing, electrical, sewer, and cross-trades shop operations, including field-service exports; local writes are gated by operator approval, and the public read-only demo endpoint holds no tenant data.  
+  `trades` `hvac` `plumbing` `field-service` `remote`
 - **<a href="https://github.com/gdietsch/trading-signals-mcp" target="_blank" rel="noopener noreferrer">Trading Signals MCP</a>** `TypeScript` — Pay-per-call market data for AI agents: ES futures event-risk gate, SEC insider buys, and AI trade briefs.  
   `trading` `market-data` `x402` `finance`
 - **<a href="https://tradingaihub.com/developers/" target="_blank" rel="noopener noreferrer">TradingAIHub directory</a>** `Official` `JavaScript` — Read-only, no-auth remote MCP server for searching TradingAIHub's directory of finance and trading MCP servers, agent skills and APIs. (<a href="https://github.com/tradingaihub/tradingaihub" target="_blank" rel="noopener noreferrer">source</a>)  

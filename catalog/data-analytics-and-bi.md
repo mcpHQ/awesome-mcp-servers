@@ -4,7 +4,7 @@
 
 Analytics platforms, monitoring, and business intelligence tooling.
 
-208 servers.
+209 servers.
 
 - **<a href="https://github.com/10ml-com/perfume-finder-mcp" target="_blank" rel="noopener noreferrer">10ML Perfume Finder</a>** `Official` `Other` — Free perfume knowledge for AI assistants: notes, accords and families for 6,000+ perfumes, similar scents and decant prices. Remote, read-only, no key.  
   `perfume` `fragrance` `reference-data` `remote`
@@ -356,6 +356,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `statistics` `open-data` `citations` `remote`
 - **<a href="https://strikerapi.com" target="_blank" rel="noopener noreferrer">StrikerAPI</a>** `Official` `JavaScript` — Soccer across 17 leagues: fixtures, lineups, match events with shot locations and xG, standings, Elo ratings and sportsbook odds history. (<a href="https://github.com/noahowsh/strikerapi-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `soccer` `football` `sports` `xg` `remote`
+- **<a href="https://strongtoweronline.com/mcp-server" target="_blank" rel="noopener noreferrer">Strong Tower Consulting Freight &amp; AI</a>** `Official` `JavaScript` — Zero-auth remote freight engineering MCP server by Strong Tower Consulting (since 2008): FMCSA carrier safety, 12-point fraud audit, Class 7/8 VIN recalls, weekly EIA diesel FSC, ANSI X12 EDI, and LTL density. (<a href="https://github.com/stjmelliott/strong-tower-freight-ai-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `freight` `logistics` `trucking` `edi` `remote`
 - **<a href="https://apify.com/apifmcpfactory/taketwo-jobs-api" target="_blank" rel="noopener noreferrer">Take-Two Jobs API</a>** `Other` — Collect Take-Two job listings as JSON or CSV, with change detection and hiring reports.  
   `job-listings` `change-detection` `remote`
 - **<a href="https://apify.com/apifmcpfactory/target-jobs-api" target="_blank" rel="noopener noreferrer">Target Jobs API</a>** `Other` — Collect Target job listings as JSON or CSV, with change detection and hiring reports.  
