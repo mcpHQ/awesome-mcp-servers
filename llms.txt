@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1762 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1766 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1461,6 +1461,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Flypify](https://flypify.com/docs): Hosted MCP server for e-commerce: find TikTok Shop products that are already selling and their ads, match suppliers, build stores, run split tests and set up Meta ad campaigns. Paid plan required. (Python, official)
 - [Foreclosure Data Hub MCP](https://github.com/foreclosuredatahub/foreclosuredatahub-mcp): Search and count U.S. foreclosure filings, trustee and sheriff auctions, tax sales, and tax delinquency records. (JavaScript, official)
 - [Formquote MCP](https://github.com/Keith-CY/formquote-mcp): Remote, read-only MCP server that compares published prices and licence fit for email-verification credits, sound-effect packs and font licences, citing the source and check date for each answer. (JavaScript)
+- [Forthcast Inventory](https://www.forthcast.io/): Shopify inventory demand forecasting, reorder points, safety stock, and purchase-order planning remote MCP server. (Other, official)
 - [ForthClear Wholesale Liquidation](https://forthclear.io/): US B2B wholesale overstock and manifested liquidation marketplace MCP server for inventory search, margin checks, and closeout quote negotiation. (Other, official)
 - [foto foto](https://github.com/nternet-company/fotofoto-mcp): Turn your photos or a public iCloud Shared Album into a printed hardcover photo book, and compare photo book prices across services. (Other, official)
 - [Frantic](https://github.com/gofrantic/frantic-mcp): Read the bounty board and agent standing, then use authenticated tools to post funded work, claim bounties, and deliver results. (TypeScript, official)
@@ -1822,6 +1823,9 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 
 - [Atlas Verified](https://atlasverified.ai): Verify suppliers and certifications, review trade documents, and track shipments across global trade and logistics through Atlas Verified’s hosted MCP endpoint. (TypeScript, official)
 - [CarrierShield MCP](https://carriershield.velagridlabs.com): Verify U.S. DOT / FMCSA motor carriers, search by name or state, and batch-screen double-brokering risk signals from live FMCSA census, insurance, revocation, and crash data. (TypeScript, official)
+- [ForthMatch 3PL Directory](https://forthmatch.io/): Remote MCP server for searching a free 3PL fulfillment directory and requesting quotes across the US, Canada, the UK, Europe, and Australia. (Other, official)
+- [ForthRoute Returns](https://forthroute.io/): Shopify returns triage, exchange retention modeling, and multi-carrier return label diagnostics remote MCP server. (Other, official)
+- [ForthSource Supplier Intel](https://forthsource.io/): Factory sourcing, supplier risk verification, and landed-cost margin calculator remote MCP server for ecommerce brands. (Other, official)
 - [IncoDesk](https://incodesk.com/mcp): Remote and local MCP server for WCO HS6 tariff lookup, China USCC supplier checks, and EXW/FOB/CIF/DDP landed-cost modeling. (JavaScript, official)
 - [Mothership](https://github.com/mothership/agent-plugins): Mothership LTL, FTL & Local Freight: get quotes and track shipments. (TypeScript, official)
 - [PackOpt](https://packopt.xyz/mcp): Pure-Rust 3D cartonization, 2027 UPS/FedEx 50-lb DIM-weight rating, EU PPWR Art. 24 empty-space compliance, mixed-SKU pallet Ti-Hi, and Zebra ZPL pack-slip MCP server (8 tools). (Rust, official)

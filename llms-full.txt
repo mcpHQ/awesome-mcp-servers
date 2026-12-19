@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1762 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1766 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -20574,6 +20574,21 @@ Remote, read-only MCP server that compares published prices and licence fit for 
 - Auth: none
 - Streamable HTTP endpoint: https://formquote-mcp.chen-yu-d1.workers.dev/mcp
 
+### Forthcast Inventory
+
+Shopify inventory demand forecasting, reorder points, safety stock, and purchase-order planning remote MCP server.
+
+- URL: https://www.forthcast.io/
+- Language: Other
+- Provider: Forthcast
+- Official: yes
+- Tags: shopify, inventory, forecasting, ecommerce, remote
+- Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/Reits0/forth-agent-skills
+- Transport: streamable-http
+- Verified: 2026-12-19
+- Streamable HTTP endpoint: https://app.forthcast.io/mcp
+
 ### ForthClear Wholesale Liquidation
 
 US B2B wholesale overstock and manifested liquidation marketplace MCP server for inventory search, margin checks, and closeout quote negotiation.
@@ -25898,6 +25913,52 @@ Verify U.S. DOT / FMCSA motor carriers, search by name or state, and batch-scree
 - Pricing: free
 - Transport: stdio
 - Auth: none
+
+### ForthMatch 3PL Directory
+
+Remote MCP server for searching a free 3PL fulfillment directory and requesting quotes across the US, Canada, the UK, Europe, and Australia.
+
+- URL: https://forthmatch.io/
+- Language: Other
+- Provider: ForthMatch
+- Official: yes
+- Tags: 3pl, fulfillment, logistics, warehousing, remote
+- Category: Logistics and Shipping
+- Repository: https://github.com/Reits0/forth-agent-skills
+- Pricing: free
+- Transport: streamable-http
+- Verified: 2026-12-19
+- Streamable HTTP endpoint: https://forthmatch.io/mcp
+
+### ForthRoute Returns
+
+Shopify returns triage, exchange retention modeling, and multi-carrier return label diagnostics remote MCP server.
+
+- URL: https://forthroute.io/
+- Language: Other
+- Provider: ForthRoute
+- Official: yes
+- Tags: shopify, returns, shipping, ecommerce, remote
+- Category: Logistics and Shipping
+- Repository: https://github.com/Reits0/forth-agent-skills
+- Transport: streamable-http
+- Verified: 2026-12-19
+- Streamable HTTP endpoint: https://app.forthroute.io/mcp
+
+### ForthSource Supplier Intel
+
+Factory sourcing, supplier risk verification, and landed-cost margin calculator remote MCP server for ecommerce brands.
+
+- URL: https://forthsource.io/
+- Language: Other
+- Provider: ForthSource
+- Official: yes
+- Tags: sourcing, supply-chain, manufacturing, ecommerce, remote
+- Category: Logistics and Shipping
+- Repository: https://github.com/Reits0/forth-agent-skills
+- Transport: streamable-http
+- Verified: 2026-12-19
+- Streamable HTTP endpoint: https://app.forthsource.io/mcp
 
 ### IncoDesk
 

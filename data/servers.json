@@ -20491,6 +20491,54 @@
     "verified": "2026-12-19"
   },
   {
+    "name": "Forthcast Inventory",
+    "url": "https://www.forthcast.io/",
+    "description": "Shopify inventory demand forecasting, reorder points, safety stock, and purchase-order planning remote MCP server.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "Forthcast",
+    "tags": [
+      "shopify",
+      "inventory",
+      "forecasting",
+      "ecommerce",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/Reits0/forth-agent-skills",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://app.forthcast.io/mcp"
+    },
+    "verified": "2026-12-19"
+  },
+  {
+    "name": "ForthRoute Returns",
+    "url": "https://forthroute.io/",
+    "description": "Shopify returns triage, exchange retention modeling, and multi-carrier return label diagnostics remote MCP server.",
+    "category": "logistics-and-shipping",
+    "language": "Other",
+    "provider": "ForthRoute",
+    "tags": [
+      "shopify",
+      "returns",
+      "shipping",
+      "ecommerce",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/Reits0/forth-agent-skills",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://app.forthroute.io/mcp"
+    },
+    "verified": "2026-12-19"
+  },
+  {
     "name": "TouchDrop Postcards",
     "url": "https://touchdrop.co/",
     "description": "Remote MCP server for Shopify direct-mail postcard previews, win-back ROI estimates, and Klaviyo campaign briefs in the US, UK, Australia, and the Netherlands.",
@@ -20511,6 +20559,55 @@
     ],
     "endpoints": {
       "streamableHttp": "https://touchdrop-studio-v3-829732776334.us-central1.run.app/mcp/b2b"
+    },
+    "verified": "2026-12-19"
+  },
+  {
+    "name": "ForthMatch 3PL Directory",
+    "url": "https://forthmatch.io/",
+    "description": "Remote MCP server for searching a free 3PL fulfillment directory and requesting quotes across the US, Canada, the UK, Europe, and Australia.",
+    "category": "logistics-and-shipping",
+    "language": "Other",
+    "provider": "ForthMatch",
+    "tags": [
+      "3pl",
+      "fulfillment",
+      "logistics",
+      "warehousing",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/Reits0/forth-agent-skills",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://forthmatch.io/mcp"
+    },
+    "verified": "2026-12-19"
+  },
+  {
+    "name": "ForthSource Supplier Intel",
+    "url": "https://forthsource.io/",
+    "description": "Factory sourcing, supplier risk verification, and landed-cost margin calculator remote MCP server for ecommerce brands.",
+    "category": "logistics-and-shipping",
+    "language": "Other",
+    "provider": "ForthSource",
+    "tags": [
+      "sourcing",
+      "supply-chain",
+      "manufacturing",
+      "ecommerce",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/Reits0/forth-agent-skills",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://app.forthsource.io/mcp"
     },
     "verified": "2026-12-19"
   },
