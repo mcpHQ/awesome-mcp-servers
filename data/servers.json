@@ -18757,6 +18757,32 @@
     ]
   },
   {
+    "name": "LEGION EPOCH",
+    "url": "https://github.com/zerogemo/legion-epoch",
+    "description": "Evidence-led meta-agent control plane for AI-agent fleet inventory, capabilities, lifecycle governance and audit verification.",
+    "category": "ai-agents-and-memory",
+    "language": "Python",
+    "provider": "Community",
+    "tags": [
+      "agent-governance",
+      "fleet",
+      "observability",
+      "evidence",
+      "audit"
+    ],
+    "official": false,
+    "repository": "https://github.com/zerogemo/legion-epoch",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "socrata-mcp",
     "url": "https://github.com/Kopachelli/socrata-mcp",
     "description": "Query 88 Socrata government open-data portals through one server: discover datasets, inspect schemas, and run SoQL queries. Free upstream APIs, no keys or accounts.",
