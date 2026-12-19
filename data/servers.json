@@ -20998,6 +20998,39 @@
     "backing": "vendor"
   },
   {
+    "name": "Orla",
+    "url": "https://www.orla.finance/en/mcp",
+    "description": "Orla Finance is a back-office and payments automation platform. This MCP server gives an assistant the books, not the payments: bank statements booked after you check the rows, transactions, invoices, month close.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "Orla Finance",
+    "tags": [
+      "finance",
+      "accounting",
+      "invoices",
+      "bookkeeping",
+      "remote"
+    ],
+    "repository": "https://github.com/cheetah-trade/orla-cli",
+    "license": "MIT",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "orla-cli"
+    },
+    "endpoints": {
+      "streamableHttp": "https://app.orla.finance/api/mcp/personal"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "verified": "2026-12-19",
+    "backing": "vendor"
+  },
+  {
     "name": "FullEnrich",
     "url": "https://github.com/FullEnrich/fullenrich-mcp",
     "description": "Official FullEnrich remote server: search B2B people and companies and enrich verified emails and phone numbers from 20+ data providers.",
