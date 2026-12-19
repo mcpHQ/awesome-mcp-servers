@@ -18454,6 +18454,30 @@
     "repository": "https://github.com/GeLi2001/shopify-mcp"
   },
   {
+    "name": "BIMproxy",
+    "url": "https://github.com/bimproxy/bimproxy-mcp",
+    "description": "Read, model and document the Autodesk Revit model open on Windows, with anonymization on by default and every write verified and undoable.",
+    "category": "utilities-and-examples",
+    "language": "C#",
+    "provider": "BIMproxy",
+    "tags": [
+      "revit",
+      "bim",
+      "aec",
+      "cad"
+    ],
+    "official": false,
+    "repository": "https://github.com/bimproxy/bimproxy-mcp",
+    "license": "Apache-2.0",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "SigRank MCP",
     "url": "https://github.com/SunrisesIllNeverSee/sigrank-mcp",
     "description": "AI operator token-efficiency leaderboard + yield cascade metrics. 15 tools for agents to measure, rank, and improve token usage.",
