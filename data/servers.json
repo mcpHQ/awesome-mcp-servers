@@ -20461,6 +20461,36 @@
     "verified": "2026-12-19"
   },
   {
+    "name": "ForthClear Wholesale Liquidation",
+    "url": "https://forthclear.io/",
+    "description": "US B2B wholesale overstock and manifested liquidation marketplace MCP server for inventory search, margin checks, and closeout quote negotiation.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "Forthcast, LLC",
+    "tags": [
+      "wholesale",
+      "liquidation",
+      "ecommerce",
+      "inventory",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/Forthclear/claude-plugin",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://app.forthclear.io/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key",
+      "oauth"
+    ],
+    "verified": "2026-12-19"
+  },
+  {
     "name": "TouchDrop Postcards",
     "url": "https://touchdrop.co/",
     "description": "Remote MCP server for Shopify direct-mail postcard previews, win-back ROI estimates, and Klaviyo campaign briefs in the US, UK, Australia, and the Netherlands.",
