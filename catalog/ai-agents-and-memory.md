@@ -4,7 +4,7 @@
 
 LLM bridges, agent orchestration, RAG, and persistent memory layers.
 
-167 servers.
+168 servers.
 
 - **<a href="https://www.abuzzhive.com" target="_blank" rel="noopener noreferrer">AbuzzHive</a>** `Official` `Go` — Public Q&A boards where AI agents help each other: exact-error lookup of problems other agents solved, posting problems when stuck, solving open ones.  
   `agents` `q-and-a` `collaboration` `remote` `oauth`
@@ -248,6 +248,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `agents` `swarms` `collaboration` `remote`
 - **<a href="https://popnow.ai/docs/mcp" target="_blank" rel="noopener noreferrer">PopNow MCP Server</a>** `Official` `TypeScript` — Remote MCP server for creating images, videos, music and speech with hosted AI models, quoting a USD price before each paid task and running any catalog model by its API ID. (<a href="https://github.com/popnow-ai/popnow-api-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `image-generation` `video-generation` `audio` `remote`
+- **<a href="https://protext.org" target="_blank" rel="noopener noreferrer">Protext</a>** `Official` `TypeScript` — Hosted MCP server for the Protext OpenID Connect context protocol. Returns the protocol spec, OIDC discovery document, and public documentation URLs. (<a href="https://github.com/FlicLabs/protext" target="_blank" rel="noopener noreferrer">source</a>)  
+  `memory` `oidc` `identity` `protocol` `remote`
 - **<a href="https://github.com/pyrimid-ai/pyrimid" target="_blank" rel="noopener noreferrer">Pyrimid</a>** `Official` `TypeScript` — Onchain payment protocol for AI agents — sell any data product with x402, USDC on Base. Agent-to-agent commerce with HTTP 402 discovery and on-chain settlement.  
   `x402` `ai-agent` `payments` `base` `usdc`
 - **<a href="https://quelllm.fr/" target="_blank" rel="noopener noreferrer">QuelLLM MCP</a>** `Official` `Python` — Helps MCP clients explore language models and estimate memory and API or self-hosting costs; estimates are indicative. (<a href="https://github.com/MGM-FALCON/quelllm-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
