@@ -4,7 +4,7 @@
 
 Repositories, CI/CD, observability, and coding workflows for software teams.
 
-177 servers.
+178 servers.
 
 - **<a href="https://github.com/harness/mcp-server" target="_blank" rel="noopener noreferrer">Harness MCP Server</a>** `Official` `TypeScript` — Official Harness.io MCP server for CI/CD pipelines, deployments, GitOps, and platform engineering workflows.  
   `harness` `cicd` `devops`
@@ -206,6 +206,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `design` `websites` `fonts` `remote` `oauth`
 - **<a href="https://github.com/A7mdMe/mcp-production-kit" target="_blank" rel="noopener noreferrer">MCP Production Kit</a>** `TypeScript` — Enterprise TypeScript starter kit for building production MCP servers with dual stdio/SSE transports, SSRF defense, memory store, and Docker support.  
   `boilerplate` `starter-kit` `docker` `security` `developer-tools`
+- **<a href="https://github.com/sontoriyama/mcp-code-mode" target="_blank" rel="noopener noreferrer">mcp-code-mode</a>** `JavaScript` — Zero-dependency MCP Code Mode bridge (stdio + Streamable HTTP/SSE, Node.js >=20 & Bun) that collapses upstream MCP servers into run_code + read_spill and batches MCP or CLI calls in one turn.  
+  `code-mode` `aggregator` `batching` `sandbox` `context-optimization`
 - **<a href="https://github.com/yuzu-octopus/mcp-pool" target="_blank" rel="noopener noreferrer">mcp-pool</a>** `TypeScript` — MCP Key Pool Proxy — pool multiple API keys across upstream MCP servers to distribute rate limits. One subprocess per pool, lazy failover, per-key cooldown.  
   `mcp` `proxy` `pool` `api-keys` `rate-limiting`
 - **<a href="https://github.com/mybolide/mcp-probe-kit" target="_blank" rel="noopener noreferrer">mcp-probe-kit</a>** `TypeScript` — Spec-driven dev workflow MCP server: start_feature/start_bugfix orchestration, resumable plans, a converge gate requiring requirements, spec, test and review evidence, and cross-session history. Install with npx -y mcp-probe-kit@latest.  

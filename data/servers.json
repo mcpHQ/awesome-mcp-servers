@@ -20118,6 +20118,37 @@
     "verified": "2026-12-19"
   },
   {
+    "name": "mcp-code-mode",
+    "url": "https://github.com/sontoriyama/mcp-code-mode",
+    "description": "Zero-dependency MCP Code Mode bridge (stdio + Streamable HTTP/SSE, Node.js >=20 & Bun) that collapses upstream MCP servers into run_code + read_spill and batches MCP or CLI calls in one turn.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "JavaScript",
+    "provider": "sontoriyama",
+    "tags": [
+      "code-mode",
+      "aggregator",
+      "batching",
+      "sandbox",
+      "context-optimization"
+    ],
+    "official": false,
+    "repository": "https://github.com/sontoriyama/mcp-code-mode",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@sontoriyama/mcp-code-mode"
+    },
+    "auth": [
+      "none"
+    ],
+    "verified": "2026-12-19"
+  },
+  {
     "name": "RequestProduct",
     "url": "https://www.requestproduct.com/agents",
     "description": "Find software that fits a need from a community directory of product requests, ranked by how many real requests each product solved, and browse what people are asking for.",
