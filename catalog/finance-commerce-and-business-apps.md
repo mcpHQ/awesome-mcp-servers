@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-363 servers.
+364 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Official` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -84,6 +84,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `listicles` `content-marketing` `editorial` `remote`
 - **<a href="https://ayhire.com/agents.md" target="_blank" rel="noopener noreferrer">AyHire</a>** `Official` `Other` — Hosted OAuth MCP server to find, judge and shortlist engineers for a role from their public GitHub work, with links to the evidence for each pick.  
   `recruiting` `hiring` `github` `oauth` `remote`
+- **<a href="https://babyshowerdress.com/.well-known/mcp/server-card.json" target="_blank" rel="noopener noreferrer">BabyShowerDress Storefront MCP</a>** `Official` `Other` — Public zero-auth Shopify UCP Streamable HTTP MCP server for searching 210+ maternity and baby shower dresses, checking live sizing and pricing, inspecting store policies, and querying cart details.  
+  `ecommerce` `shopify` `ucp` `shopping` `catalog`
 - **<a href="https://github.com/854Labs/backspin-mcp" target="_blank" rel="noopener noreferrer">Backspin</a>** `Official` `Other` — Hosted OAuth 2.1 MCP server with 40 tools and 3 interactive MCP Apps for direct employer ATS job postings across 68 hiring platforms, company dossiers, zero-quota filter sizing, hosted XML/CSV feeds, and recurring watchlists.  
   `jobs` `ats` `recruiting` `oauth` `remote`
 - **<a href="https://bankbridge.money" target="_blank" rel="noopener noreferrer">BankBridge</a>** `Official` `TypeScript` — Hosted MCP server that gives an agent read-only access to your own bank, credit card, and brokerage accounts: balances, transactions, spending summaries, recurring charges, cashflow, and investment holdings.  
