@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1758 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1759 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -19134,6 +19134,22 @@ Hosted OAuth MCP server to create, send and track invoices from a conversation, 
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://billstride.com/api/mcp
+
+### Binance Liquidation Price
+
+Exact Binance USD-M futures liquidation price from Binance's public maintenance-margin brackets, plus mark price and distance to liquidation. Public data only: no API key, no account access, no orders.
+
+- URL: https://github.com/axeautomate1-ui/binance-liquidation-price
+- Language: Python
+- Provider: Community
+- Official: no
+- Tags: crypto, binance, futures, liquidation, read-only
+- Category: Finance, Commerce, and Business Apps
+- License: MIT
+- Pricing: free
+- Transport: stdio
+- Auth: none
+- Verified: 2026-12-19
 
 ### BirkinBagStock
 
