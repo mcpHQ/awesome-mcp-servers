@@ -18957,6 +18957,32 @@
     ]
   },
   {
+    "name": "Zhiming (知命)",
+    "url": "https://zhiming.life",
+    "description": "Hosted Streamable HTTP MCP server for deterministic BaZi, Liu Yao, Zi Wei Dou Shu, and Qi Men charts, Chinese almanac dates, and classical text retrieval with citations.",
+    "category": "utilities-and-examples",
+    "language": "Other",
+    "provider": "Zhiming",
+    "tags": [
+      "bazi",
+      "chinese-almanac",
+      "classical-texts",
+      "remote",
+      "divination"
+    ],
+    "official": true,
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.zhiming.life/mcp"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
     "name": "FindMyBedding",
     "url": "https://findmybedding.com/mcp",
     "description": "Remote read-only server for finding bedding on AliExpress by exact bed size in any language, with prices for the delivery country and honest labels, plus a mattress size converter between countries and the site's guides.",

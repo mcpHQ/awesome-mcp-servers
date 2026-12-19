@@ -4,7 +4,7 @@
 
 Helpful utilities, templates, and starter servers for learning MCP.
 
-99 servers.
+100 servers.
 
 - **<a href="https://www.npmjs.com/package/@500toolbox/mcp" target="_blank" rel="noopener noreferrer">500Toolbox</a>** `Official` `JavaScript` — Hosted MCP server exposing 30 tools for PDF and image processing, file and data conversion, web and SEO checks, text and developer utilities, and calculators.  
   `pdf` `image-processing` `file-conversion` `seo` `calculators`
@@ -204,3 +204,5 @@ Helpful utilities, templates, and starter servers for learning MCP.
   `x402` `usdc` `micropayments` `api-aggregator` `data-apis`
 - **<a href="https://selfark.com/xshots/support" target="_blank" rel="noopener noreferrer">XShots MCP</a>** `Official` `Other` — Local stdio server bundled with XShots on macOS 14+ to list templates and device frames and render app-store screenshot sets. Requires an active three-day trial, paid pass, or lifetime license.  
   `macos` `design` `app-store` `screenshots`
+- **<a href="https://zhiming.life" target="_blank" rel="noopener noreferrer">Zhiming (知命)</a>** `Official` `Other` — Hosted Streamable HTTP MCP server for deterministic BaZi, Liu Yao, Zi Wei Dou Shu, and Qi Men charts, Chinese almanac dates, and classical text retrieval with citations.  
+  `bazi` `chinese-almanac` `classical-texts` `remote` `divination`
