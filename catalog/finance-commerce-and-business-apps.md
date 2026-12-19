@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-373 servers.
+374 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Official` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -128,6 +128,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `shopping` `preferences` `remote` `oauth`
 - **<a href="https://buywhere.ai" target="_blank" rel="noopener noreferrer">BuyWhere MCP</a>** `Official` `TypeScript` — Hosted product-search MCP server for multi-merchant price comparison across Singapore, SEA, and US catalogs.  
   `ecommerce` `shopping` `search` `remote`
+- **<a href="https://calculatorlib.com/mcp/docs" target="_blank" rel="noopener noreferrer">CalculatorLib</a>** `Official` `Other` — Hosted MCP server to search and run 8,000+ calculators (finance, tax, payroll, health, math), 67 unit-conversion categories and a step-by-step math solver; results include the formula and inputs used.  
+  `calculators` `math` `finance` `unit-conversion` `remote`
 - **<a href="https://github.com/arhancanli/canli-validation-mcp" target="_blank" rel="noopener noreferrer">canli-validation-mcp</a>** `Official` `JavaScript` — Checks whether a backtest result is real or just the luckiest of the variants tried: deflated Sharpe ratio, CSCV overfitting probability, data-snooping tests, lookahead checks and pipeline placebos.  
   `finance` `backtesting` `statistics` `quant` `remote`
 - **<a href="https://aicarvideo.com/mcp/" target="_blank" rel="noopener noreferrer">Car Listing Check</a>** `Official` `TypeScript` — Checks a vehicle listing you supply and returns a 0-100 completeness score, missing fields and prioritised fixes, plus listing checklists for Germany, the US, the UK or a generic market. (<a href="https://github.com/TRW123123/car-listing-check-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
