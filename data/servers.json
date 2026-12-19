@@ -20319,6 +20319,32 @@
     "verified": "2026-12-19"
   },
   {
+    "name": "DARWIN Income",
+    "url": "https://github.com/ryder777777/darwin-omega-wealth-swarm",
+    "description": "Pay-per-call MCP server for EVM risk digests, drainer signatures, scam screening, and intel packs, billed in USDC on Base over x402.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Python",
+    "provider": "Darwin",
+    "tags": [
+      "x402",
+      "usdc",
+      "payments",
+      "security",
+      "remote"
+    ],
+    "official": false,
+    "repository": "https://github.com/ryder777777/darwin-omega-wealth-swarm",
+    "license": "proprietary",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://darwin-omega-wealth-swarm-jfzg.onrender.com/income/mcp"
+    },
+    "verified": "2026-12-19"
+  },
+  {
     "name": "RocketRide",
     "url": "https://docs.rocketride.ai",
     "description": "Build, test, and run AI agents and MCP tools from Python, TypeScript, a CLI, or the hosted RocketRide MCP server.",
