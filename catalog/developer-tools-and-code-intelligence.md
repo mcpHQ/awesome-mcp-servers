@@ -4,7 +4,7 @@
 
 Repositories, CI/CD, observability, and coding workflows for software teams.
 
-169 servers.
+170 servers.
 
 - **<a href="https://github.com/harness/mcp-server" target="_blank" rel="noopener noreferrer">Harness MCP Server</a>** `Official` `TypeScript` — Official Harness.io MCP server for CI/CD pipelines, deployments, GitOps, and platform engineering workflows.  
   `harness` `cicd` `devops`
@@ -144,6 +144,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `delphi` `pascal` `compiler` `remote` `build-tools`
 - **<a href="https://hermes-labs.ai/services#evidence-review-mcp" target="_blank" rel="noopener noreferrer">Hermes Labs Evidence Review</a>** `Official` `TypeScript` — Read a sample AI agent evaluation, check a failure brief for missing evidence, and scope the next review.  
   `agent-evaluation` `developer-tools` `evidence-review`
+- **<a href="https://hyperglove.ai/en/agents/" target="_blank" rel="noopener noreferrer">Hyperglove MCP</a>** `Official` `JavaScript` — Deterministic pre-merge GitHub PR verification, anti-tamper test checks, and merge queue verdicts for parallel AI coding agents. (<a href="https://github.com/hyperglove/hyperglove-mcp-client" target="_blank" rel="noopener noreferrer">source</a>)  
+  `ci-cd` `github` `pr-verification` `testing` `coding-agents`
 - **<a href="https://indieapis.com/docs" target="_blank" rel="noopener noreferrer">IndieAPIs</a>** `Official` `JavaScript` — Discover and call REST APIs from the IndieAPIs marketplace with one API key and hard spending caps.  
   `api-marketplace` `rest` `remote`
 - **<a href="https://github.com/ajwann/installed-api" target="_blank" rel="noopener noreferrer">installed-api</a>** `Python` — Answers API questions from the packages installed in the project: Python signatures, docstrings and source from the project's interpreter, TypeScript declarations from node_modules, and installed versions.  
