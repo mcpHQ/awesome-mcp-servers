@@ -629,6 +629,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Nordtally",
+        "backing": "vendor"
+      },
+      {
         "name": "NoviCheck",
         "backing": "vendor"
       },
@@ -910,6 +914,10 @@
       },
       {
         "name": "Sears William U.S. Healthcare Costs",
+        "backing": "vendor"
+      },
+      {
+        "name": "Sendaro",
         "backing": "vendor"
       },
       {
