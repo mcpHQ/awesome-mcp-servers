@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1745 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1746 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -817,6 +817,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [AgentScout](https://agentscouthq.com/mcp/connect.html): Free, read-only remote MCP for searching a curated directory of 6,300+ AI agent tools and 3,200+ MCP servers. (JavaScript, official)
 - [agentsvc.io](https://agentsvc.io): Pay-per-call API marketplace for AI agents with 133 services, including web to Markdown, screenshots, OCR, sanctions and EU VAT checks, email verification and speech to text; paid in USDC over x402, no account or API key. (TypeScript, official)
 - [AgentX](https://www.agentxhq.com/docs/mcp): Check on, message and hand work to a fleet of AI coding agents running on your own machines through AgentX, with OAuth sign-in. (Other, official)
+- [Agnost AI](https://docs.agnost.ai/agnost-mcp-server): Ask about an Agnost AI project's agent conversations, user intents, tool-call failures, patterns, alerts and eval experiments, and create and test a live evaluator on recent logs. Hosted remote server with OAuth. (Other, official)
 - [AI Agents Listing](https://github.com/nyyhao/aiagentslisting-mcp): Search, browse and compare a directory of AI agents, MCP servers and agent skills; find alternatives and see what is trending. (JavaScript, official)
 - [AI Interview Questions MCP](https://github.com/Johnnnmai/ai-interview-questions-mcp): Offline stdio MCP with graded AI engineer and investment banking interview questions, model answers, topic search and mock rounds. Companion static JSON catalog on GitHub Pages. (TypeScript)
 - [AI VERIFY](https://github.com/norihisa5/ai-verify): Check selected quotations, numbers, and dates against supplied public or fictional source text without judging truth or authenticity. (JavaScript, official)
