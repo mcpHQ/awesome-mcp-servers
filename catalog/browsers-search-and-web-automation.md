@@ -4,7 +4,7 @@
 
 Browse the web, scrape content, search, and automate browser interactions.
 
-174 servers.
+175 servers.
 
 - **<a href="https://github.com/2captcha/2captcha-mcp" target="_blank" rel="noopener noreferrer">2Captcha MCP</a>** `Official` `JavaScript` — Scrape pages past anti-bot protection, parse marketplaces into JSON, automate a browser, and solve CAPTCHAs.  
   `scraping` `web` `browser-automation` `captcha`
@@ -354,3 +354,5 @@ Browse the web, scrape content, search, and automate browser interactions.
   `youtube` `transcripts` `search` `summaries` `remote`
 - **<a href="https://apify.com/apifmcpfactory/youtube-video-review" target="_blank" rel="noopener noreferrer">YouTube Video Review Queue</a>** `Other` — Create a dated watch, cite or skip queue from eligible YouTube results, with source links.  
   `youtube` `video-review` `remote`
+- **<a href="https://github.com/BACOI-Server/zerolabel-geo-mcp" target="_blank" rel="noopener noreferrer">ZeroLabel GEO MCP</a>** `Python` — Scores a local business's AI-search readiness out of 100, generates Schema.org JSON-LD and llms.txt, and builds a blind rubric for comparing AI answers.  
+  `geo` `seo` `ai-search` `schema-org` `llms-txt`
