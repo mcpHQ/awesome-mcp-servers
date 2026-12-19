@@ -40718,5 +40718,38 @@
     "auth": [
       "none"
     ]
+  },
+  {
+    "name": "Soho Houses Map",
+    "url": "https://sohomap.cc/open-data",
+    "description": "Remote and local server over open data on every Soho House worldwide, open and announced: coordinates, nearest Houses to a point, where to stay nearby, 2027 city plans and multi-House trips. Read-only, no key.",
+    "category": "data-analytics-and-bi",
+    "language": "JavaScript",
+    "provider": "Soho Houses Map",
+    "tags": [
+      "travel",
+      "maps",
+      "geojson",
+      "open-data",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/founden-bot/soho-houses-locations",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "soho-houses"
+    },
+    "auth": [
+      "none"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://sohomap.cc/api/mcp"
+    }
   }
 ]
