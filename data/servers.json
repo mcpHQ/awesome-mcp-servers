@@ -20642,6 +20642,40 @@
     "backing": "community"
   },
   {
+    "name": "Apps66 Tools MCP",
+    "url": "https://github.com/PeakProductivity/apps66-mcp",
+    "description": "Stateless remote MCP server and stdio bridge for binary game audio header inspection (FSB5/WEM/BNK/BFSTM/HCA), Netflix/BBC/YouTube subtitle QC, LUFS loudness targets, and Amazon flat-file checks.",
+    "category": "filesystems-and-documents",
+    "language": "JavaScript",
+    "provider": "Apps66",
+    "tags": [
+      "audio",
+      "subtitles",
+      "game-dev",
+      "amazon",
+      "file-tools"
+    ],
+    "repository": "https://github.com/PeakProductivity/apps66-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "apps66-mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://apps66.com/api/mcp"
+    },
+    "verified": "2026-12-19",
+    "backing": "vendor"
+  },
+  {
     "name": "TestMu Embody",
     "url": "https://www.testmuai.com/embody/",
     "description": "Leases macOS, Linux, Android emulator, iOS Simulator and real phone machines to AI agents.",
