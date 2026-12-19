@@ -19974,6 +19974,36 @@
     "verified": "2026-12-19"
   },
   {
+    "name": "CalculatorLib",
+    "url": "https://calculatorlib.com/mcp/docs",
+    "description": "Hosted MCP server to search and run 8,000+ calculators (finance, tax, payroll, health, math), 67 unit-conversion categories and a step-by-step math solver; results include the formula and inputs used.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "CalculatorLib",
+    "tags": [
+      "calculators",
+      "math",
+      "finance",
+      "unit-conversion",
+      "remote"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://calculatorlib.com/mcp"
+    },
+    "auth": [
+      "none",
+      "oauth",
+      "api-key"
+    ],
+    "pricing": "freemium",
+    "verified": "2026-12-19"
+  },
+  {
     "name": "vimplement Data & GovCon MCP Toolkit",
     "url": "https://github.com/bergvictor/vimplement-mcp-toolkit",
     "description": "Hosted Apify MCP toolkit for CISA KEV and NVD CVE data, SEC EDGAR filings, OpenFDA, the Federal Register, SAM.gov, USASpending, EU TED tenders, and Norway Brreg.",
