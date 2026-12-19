@@ -20262,6 +20262,35 @@
     "verified": "2026-12-19"
   },
   {
+    "name": "KiteTasks",
+    "url": "https://kitetasks.com/mcp",
+    "repository": "https://github.com/Kitetasks/kitetasks-mcp",
+    "description": "Hosted server for Google Tasks and read-only Google Calendar: plan a day around your events, and list, search, create, update, complete, move and delete tasks; Google OAuth sign-in, free.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "KiteTasks",
+    "tags": [
+      "google-tasks",
+      "google-calendar",
+      "tasks",
+      "remote",
+      "oauth"
+    ],
+    "official": true,
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.kitetasks.com/mcp"
+    },
+    "verified": "2026-12-19"
+  },
+  {
     "name": "Typeza",
     "url": "https://typeza.ai/ai-assistants",
     "description": "Runs the Typeza socionics personality test in chat and explains how two personality types get along.",

@@ -4,7 +4,7 @@
 
 Integrate chat, email, calendars, and team collaboration tools.
 
-246 servers.
+247 servers.
 
 - **<a href="https://github.com/radres/call-me" target="_blank" rel="noopener noreferrer">/call-me</a>** `Python` — Hosted MCP server that rings the user's iPhone, reads the agent's question aloud and returns the spoken answer as text; it can also text. Needs the /call-me iPhone app (paid subscription).  
   `phone-call` `voice` `notifications` `human-in-the-loop` `ios`
@@ -194,6 +194,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `visualization` `display` `dashboard` `remote`
 - **<a href="https://onkeiki.com/content/imessage-api-for-ai-products" target="_blank" rel="noopener noreferrer">Keiki</a>** `Official` `TypeScript` — Hosted MCP server that lets an agent text people over iMessage: share an sms: link, wait for the next message, read and reply to messages, and send tapbacks, stickers and files natively.  
   `imessage` `messaging` `sms` `remote`
+- **<a href="https://kitetasks.com/mcp" target="_blank" rel="noopener noreferrer">KiteTasks</a>** `Official` `TypeScript` — Hosted server for Google Tasks and read-only Google Calendar: plan a day around your events, and list, search, create, update, complete, move and delete tasks; Google OAuth sign-in, free. (<a href="https://github.com/Kitetasks/kitetasks-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `google-tasks` `google-calendar` `tasks` `remote` `oauth`
 - **<a href="https://kreatix.cc/ai-agents/" target="_blank" rel="noopener noreferrer">Kreatix</a>** `Official` `JavaScript` — Hosted MCP server to schedule a video or text post on many Instagram, TikTok, YouTube, Facebook, X, LinkedIn and Pinterest accounts or page groups, move or cancel planned posts, and read view and follower stats. (<a href="https://github.com/abrahimceylan/kreatix-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `social-media` `scheduling` `publishing` `remote`
 - **<a href="https://help.lemlist.com/en/articles/13728466-set-up-the-lemlist-mcp-server-in-your-llm-client-oauth-or-api-key" target="_blank" rel="noopener noreferrer">lemlist</a>** `Official` `TypeScript` — Official hosted lemlist server: run multichannel outreach campaigns, build email and LinkedIn sequences, add and search leads, read campaign stats and check sending-domain deliverability; OAuth or API key. (<a href="https://github.com/l3mpire/lemlist-plugin" target="_blank" rel="noopener noreferrer">source</a>)  
