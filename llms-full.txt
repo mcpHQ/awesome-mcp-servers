@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1761 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1762 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -20573,6 +20573,23 @@ Remote, read-only MCP server that compares published prices and licence fit for 
 - Transport: streamable-http
 - Auth: none
 - Streamable HTTP endpoint: https://formquote-mcp.chen-yu-d1.workers.dev/mcp
+
+### ForthClear Wholesale Liquidation
+
+US B2B wholesale overstock and manifested liquidation marketplace MCP server for inventory search, margin checks, and closeout quote negotiation.
+
+- URL: https://forthclear.io/
+- Language: Other
+- Provider: Forthcast, LLC
+- Official: yes
+- Tags: wholesale, liquidation, ecommerce, inventory, remote
+- Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/Forthclear/claude-plugin
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: none, api-key, oauth
+- Verified: 2026-12-19
+- Streamable HTTP endpoint: https://app.forthclear.io/mcp
 
 ### foto foto
 

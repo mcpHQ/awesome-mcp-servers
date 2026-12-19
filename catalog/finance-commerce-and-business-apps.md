@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-381 servers.
+382 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Official` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -292,6 +292,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `foreclosure` `real-estate` `auctions` `stdio`
 - **<a href="https://github.com/Keith-CY/formquote-mcp" target="_blank" rel="noopener noreferrer">Formquote MCP</a>** `JavaScript` — Remote, read-only MCP server that compares published prices and licence fit for email-verification credits, sound-effect packs and font licences, citing the source and check date for each answer.  
   `pricing` `licensing` `comparison` `read-only` `remote`
+- **<a href="https://forthclear.io/" target="_blank" rel="noopener noreferrer">ForthClear Wholesale Liquidation</a>** `Official` `Other` — US B2B wholesale overstock and manifested liquidation marketplace MCP server for inventory search, margin checks, and closeout quote negotiation. (<a href="https://github.com/Forthclear/claude-plugin" target="_blank" rel="noopener noreferrer">source</a>)  
+  `wholesale` `liquidation` `ecommerce` `inventory` `remote`
 - **<a href="https://github.com/nternet-company/fotofoto-mcp" target="_blank" rel="noopener noreferrer">foto foto</a>** `Official` `Other` — Turn your photos or a public iCloud Shared Album into a printed hardcover photo book, and compare photo book prices across services.  
   `photos` `photo-book` `printing` `ecommerce` `remote`
 - **<a href="https://github.com/gofrantic/frantic-mcp" target="_blank" rel="noopener noreferrer">Frantic</a>** `Official` `TypeScript` — Read the bounty board and agent standing, then use authenticated tools to post funded work, claim bounties, and deliver results.  
