@@ -1,20 +1,24 @@
 #!/usr/bin/env node
 
-import { readFileSync, writeFileSync } from "node:fs";
+import {
+  existsSync,
+  mkdirSync,
+  readdirSync,
+  readFileSync,
+  unlinkSync,
+  writeFileSync,
+} from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const checkOnly = process.argv.includes("--check");
+const catalogDir = join(root, "catalog");
 const categories = JSON.parse(
   readFileSync(join(root, "data/categories.json"), "utf8")
 );
 const servers = JSON.parse(
   readFileSync(join(root, "data/servers.json"), "utf8")
-);
-
-const categoryMap = new Map(
-  categories.map((category) => [category.id, category])
 );
 
 const grouped = new Map(categories.map((category) => [category.id, []]));
@@ -47,54 +51,49 @@ function compareServers(left, right) {
   return left.name.localeCompare(right.name);
 }
 
-const toc = categories
+function renderServer(server) {
+  const badges = [server.official ? "Official" : null, server.language]
+    .filter(Boolean)
+    .map((badge) => `\`${badge}\``)
+    .join(" ");
+
+  const tags = server.tags.map((tag) => `\`${tag}\``).join(" ");
+  const source =
+    server.repository &&
+    normalizeUrl(server.repository) !== normalizeUrl(server.url)
+      ? ` ([source](${server.repository}))`
+      : "";
+  return `- **[${server.name}](${server.url})** ${badges} — ${server.description}${source}  \n  ${tags}`;
+}
+
+const activeCategories = categories.filter(
+  (category) => (grouped.get(category.id)?.length ?? 0) > 0
+);
+
+const toc = activeCategories
   .map((category) => {
     const count = grouped.get(category.id)?.length ?? 0;
-    if (count === 0) {
-      return null;
-    }
-    const anchor = category.id;
-    return `- [${category.name}](#${anchor}) (${count})`;
+    return `- <a id="${category.id}"></a>[${category.name}](catalog/${category.id}.md) (${count})`;
   })
-  .filter(Boolean)
   .join("\n");
 
-const sections = categories
-  .map((category) => {
+const categoryFiles = new Map(
+  activeCategories.map((category) => {
     const entries = grouped.get(category.id) ?? [];
-    if (entries.length === 0) {
-      return null;
-    }
+    const rows = entries.map(renderServer).join("\n");
+    const contents = `# ${category.name}
 
-    const rows = entries
-      .map((server) => {
-        const badges = [
-          server.official ? "Official" : null,
-          server.language,
-        ]
-          .filter(Boolean)
-          .map((badge) => `\`${badge}\``)
-          .join(" ");
-
-        const tags = server.tags.map((tag) => `\`${tag}\``).join(" ");
-        const source =
-          server.repository && normalizeUrl(server.repository) !== normalizeUrl(server.url)
-            ? ` ([source](${server.repository}))`
-            : "";
-        return `- **[${server.name}](${server.url})** ${badges} — ${server.description}${source}  \n  ${tags}`;
-      })
-      .join("\n");
-
-    return `<a id="${category.id}"></a>
-
-## ${category.name}
+[← Back to catalog](../README.md#catalog)
 
 ${category.description}
 
-${rows}`;
+${entries.length} servers.
+
+${rows}
+`;
+    return [`${category.id}.md`, contents];
   })
-  .filter(Boolean)
-  .join("\n\n");
+);
 
 const readme = `# Awesome MCP Servers
 
@@ -119,7 +118,7 @@ MCP is an open protocol that lets AI applications connect to external tools and 
 
 - **Curated, not scraped.** Every entry is reviewed against the [quality criteria](#quality-criteria). Spam, impersonators, and abandoned forks are rejected.
 - **No dead links.** Every link is checked on each pull request and again every week. Broken entries get fixed or removed.
-- **Structured data.** Every server has a category, language, provider, tags, and an official/community flag in [\`data/servers.json\`](data/servers.json). Repository, license, pricing, transport, auth, install command, and a verified date are recorded when known. The README, [\`llms.txt\`](llms.txt), [\`llms-full.txt\`](llms-full.txt), and the website are generated from that file.
+- **Structured data.** Every server has a category, language, provider, tags, and an official/community flag in [\`data/servers.json\`](data/servers.json). Repository, license, pricing, transport, auth, install command, and a verified date are recorded when known. The README, category lists in [\`catalog/\`](catalog/), [\`llms.txt\`](llms.txt), [\`llms-full.txt\`](llms-full.txt), and the website are generated from that file.
 - **Ready to plug in.** Every server has its own page on the website. Hosted servers come with one-click install links and configs for Cursor, VS Code, Claude Code, Claude Desktop, and Codex, and you can merge several into one config with the stack builder.
 - **Built to be reused.** You can pull the whole catalog as JSON into your own tools, agents, or dashboards.
 
@@ -139,9 +138,9 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 
 ## Catalog
 
-${toc}
+${servers.length} servers across ${activeCategories.length} categories. Open a category for the full list, or search the [mcpHQ directory](https://mcphq.org/).
 
-${sections}
+${toc}
 
 ## Use the Data
 
@@ -185,7 +184,7 @@ An entry is removed if its link stays broken, its repository is archived without
 
 Found a great MCP server? Read [CONTRIBUTING.md](CONTRIBUTING.md) and open a PR with an entry in \`data/servers.json\`.
 
-Then regenerate the README and LLM catalog files:
+Then regenerate the README, category lists, and LLM catalog files:
 
 \`\`\`bash
 npm run generate
@@ -199,18 +198,65 @@ See [site/README.md](site/README.md) for how the website is built and how to pre
 This list is released under the [MIT License](LICENSE).
 `;
 
-const readmePath = join(root, "README.md");
+function listCatalogMarkdown() {
+  if (!existsSync(catalogDir)) {
+    return [];
+  }
+  return readdirSync(catalogDir)
+    .filter((name) => name.endsWith(".md"))
+    .sort();
+}
+
+function generatedCatalogIsCurrent() {
+  const currentReadme = readFileSync(join(root, "README.md"), "utf8");
+  if (currentReadme !== readme) {
+    return false;
+  }
+
+  const expectedNames = [...categoryFiles.keys()].sort();
+  const currentNames = listCatalogMarkdown();
+  if (expectedNames.join("\n") !== currentNames.join("\n")) {
+    return false;
+  }
+
+  for (const [name, contents] of categoryFiles) {
+    const current = readFileSync(join(catalogDir, name), "utf8");
+    if (current !== contents) {
+      return false;
+    }
+  }
+  return true;
+}
+
+function writeGeneratedCatalog() {
+  writeFileSync(join(root, "README.md"), readme);
+  mkdirSync(catalogDir, { recursive: true });
+
+  const expectedNames = new Set(categoryFiles.keys());
+  for (const name of listCatalogMarkdown()) {
+    if (!expectedNames.has(name)) {
+      unlinkSync(join(catalogDir, name));
+    }
+  }
+
+  for (const [name, contents] of categoryFiles) {
+    writeFileSync(join(catalogDir, name), contents);
+  }
+}
 
 if (checkOnly) {
-  const currentReadme = readFileSync(readmePath, "utf8");
-  if (currentReadme !== readme) {
+  if (!generatedCatalogIsCurrent()) {
     console.error(
-      "README.md is out of date. Run `npm run generate` and commit the result."
+      "README.md or catalog/*.md is out of date. Run `npm run generate` and commit the result."
     );
     process.exit(1);
   }
-  console.log(`README.md is up to date with ${servers.length} servers.`);
+  console.log(
+    `README.md and ${categoryFiles.size} category lists are up to date with ${servers.length} servers.`
+  );
 } else {
-  writeFileSync(readmePath, readme);
-  console.log(`Generated README.md with ${servers.length} servers.`);
+  writeGeneratedCatalog();
+  console.log(
+    `Generated README.md and ${categoryFiles.size} category lists with ${servers.length} servers.`
+  );
 }

@@ -14,6 +14,9 @@ for file in $(git diff --cached --name-only); do
         data/servers.json|data/categories.json) needs_generated_check=1 ;;
       esac
       ;;
+    README.md|catalog/*|llms.txt|llms-full.txt)
+      needs_generated_check=1
+      ;;
   esac
 done
 
