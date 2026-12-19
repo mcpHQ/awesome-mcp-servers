@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1556 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1559 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -1981,6 +1981,18 @@ Explore and run Postman collections and API workflows from AI clients.
 - Tags: api, testing, http
 - Category: Developer Tools and Code Intelligence
 
+### prod-code
+
+Navigate source code and run builds and tests on a remote development machine.
+
+- URL: https://github.com/alex09x/prod-code
+- Language: Rust
+- Provider: Alexander Panasenko
+- Official: yes
+- Tags: code-intelligence, remote-development, testing
+- Category: Developer Tools and Code Intelligence
+- Transport: stdio
+
 ### PromptBill
 
 Local-first AI coding cost attribution and client PDF/Xero/QuickBooks invoice generator for Claude Code, Codex CLI, Gemini CLI, Cline, and Roo Code logs.
@@ -2679,6 +2691,18 @@ Search the xmcp TypeScript MCP framework documentation through a public read-onl
 - Category: Developer Tools and Code Intelligence
 - Transport: streamable-http
 - Streamable HTTP endpoint: https://xmcp.dev/mcp
+
+### XRef
+
+Inspect a compiled binary and query cross-references through a local, read-only MCP server.
+
+- URL: https://github.com/alex09x/xref
+- Language: Rust
+- Provider: Alexander Panasenko
+- Official: yes
+- Tags: binary-analysis, cross-references, developer-tools
+- Category: Developer Tools and Code Intelligence
+- Transport: stdio
 
 ## Browsers, Search, and Web Automation
 
@@ -10705,6 +10729,19 @@ List model prices, generate text and media, poll tasks, and inspect API-key usag
 - Pricing: paid
 - Transport: stdio, streamable-http
 - Auth: api-key
+
+### KYB
+
+Search project decisions and record incident resolutions in a Git-backed knowledge base shared by coding agents.
+
+- URL: https://github.com/alex09x/kyb
+- Language: Rust
+- Provider: Alexander Panasenko
+- Official: yes
+- Tags: agent-memory, knowledge-base, git
+- Category: AI, Agents, and Memory
+- License: MIT
+- Transport: streamable-http
 
 ### LangGraph MCP Server
 

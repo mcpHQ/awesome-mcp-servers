@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1556-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1559-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -43,12 +43,12 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 
 - [Official and Reference Servers](#official-and-reference) (11)
 - [Databases and Storage](#databases-and-storage) (20)
-- [Developer Tools and Code Intelligence](#developer-tools-and-code-intelligence) (164)
+- [Developer Tools and Code Intelligence](#developer-tools-and-code-intelligence) (166)
 - [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (168)
 - [Filesystems and Documents](#filesystems-and-documents) (50)
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (53)
 - [Communication and Productivity](#communication-and-productivity) (214)
-- [AI, Agents, and Memory](#ai-agents-and-memory) (151)
+- [AI, Agents, and Memory](#ai-agents-and-memory) (152)
 - [Data, Analytics, and BI](#data-analytics-and-bi) (215)
 - [Legal and Court Data](#legal-and-court-data) (16)
 - [Security and Identity](#security-and-identity) (73)
@@ -368,6 +368,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `ruby` `rails` `documentation` `local` `stdio`
 - **[Postman MCP Server](https://github.com/postmanlabs/postman-mcp-server)** `Official` `TypeScript` — Explore and run Postman collections and API workflows from AI clients.  
   `api` `testing` `http`
+- **[prod-code](https://github.com/alex09x/prod-code)** `Official` `Rust` — Navigate source code and run builds and tests on a remote development machine.  
+  `code-intelligence` `remote-development` `testing`
 - **[PromptBill](https://github.com/danielneuron/promptbill)** `Official` `TypeScript` — Local-first AI coding cost attribution and client PDF/Xero/QuickBooks invoice generator for Claude Code, Codex CLI, Gemini CLI, Cline, and Roo Code logs.  
   `claude-code` `cost-tracking` `invoicing` `local-first` `pdf`
 - **[ProWebLook](https://proweblook.com/mcp)** `Official` `TypeScript` — Remote Streamable HTTP MCP server exposing 19 real-time tools for phone, WhatsApp, email, caller ID, sub-10ms edge IP geolocation, blacklist checks, social scraping, Google SERP, and AI visibility auditing.  
@@ -466,6 +468,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `xbox` `gdk` `playfab` `gamedev` `code-mode`
 - **[xmcp](https://xmcp.dev)** `Official` `TypeScript` — Search the xmcp TypeScript MCP framework documentation through a public read-only MCP server.  
   `documentation` `search` `typescript`
+- **[XRef](https://github.com/alex09x/xref)** `Official` `Rust` — Inspect a compiled binary and query cross-references through a local, read-only MCP server.  
+  `binary-analysis` `cross-references` `developer-tools`
 
 <a id="browsers-search-and-web-automation"></a>
 
@@ -1613,6 +1617,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `memory` `agents` `personalization` `remote` `oauth`
 - **[Kunavo MCP](https://github.com/cooldk/kunavo-mcp)** `Official` `TypeScript` — List model prices, generate text and media, poll tasks, and inspect API-key usage through Kunavo.  
   `llm` `media` `usage`
+- **[KYB](https://github.com/alex09x/kyb)** `Official` `Rust` — Search project decisions and record incident resolutions in a Git-backed knowledge base shared by coding agents.  
+  `agent-memory` `knowledge-base` `git`
 - **[LangGraph MCP Server](https://docs.langchain.com/langsmith/server-mcp)** `Official` `Other` — Expose deployed LangGraph agents as MCP tools through the Agent Server MCP endpoint.  
   `agents` `orchestration` `langgraph`
 - **[Launchry MCP](https://launchry.dev/install/agent.md)** `Official` `TypeScript` — Official local MCP server for connecting Launchry accounts and browsing, checking access to, and installing versioned video production Skills. ([source](https://github.com/SnapSnap-LLC/launchry-mcp))  
