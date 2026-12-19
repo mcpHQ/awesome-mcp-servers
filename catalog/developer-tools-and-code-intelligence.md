@@ -4,7 +4,7 @@
 
 Repositories, CI/CD, observability, and coding workflows for software teams.
 
-170 servers.
+173 servers.
 
 - **<a href="https://github.com/harness/mcp-server" target="_blank" rel="noopener noreferrer">Harness MCP Server</a>** `Official` `TypeScript` — Official Harness.io MCP server for CI/CD pipelines, deployments, GitOps, and platform engineering workflows.  
   `harness` `cicd` `devops`
@@ -22,6 +22,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `directory` `discovery` `devtools` `remote`
 - **<a href="https://github.com/purge-unlimited/ai-review" target="_blank" rel="noopener noreferrer">AI Review</a>** `JavaScript` — Zero-dependency MCP server that asks a second cloud or local OpenAI-compatible model for independent code review, architectural scrutiny, and second opinions.  
   `mcp` `code-review` `second-opinion` `llm` `stdio`
+- **<a href="https://287523023qq-hue.github.io/ai-slop-ui-auditor/" target="_blank" rel="noopener noreferrer">AI Slop UI Auditor</a>** `Python` — Local and hosted MCP server that audits HTML, React, TSX, and Tailwind UI code against 12 anti-AI-slop design rules and WCAG 2.2 AA contrast ratios. (<a href="https://github.com/287523023qq-hue/ai-slop-ui-auditor" target="_blank" rel="noopener noreferrer">source</a>)  
+  `frontend` `tailwind` `wcag` `accessibility` `local`
 - **<a href="https://github.com/CancelYourSaas/ai-detector" target="_blank" rel="noopener noreferrer">ai-detector</a>** `TypeScript` — Flag AI-sounding copy in drafts, repos and live sites with explainable tell rules plus a local open-weights classifier. Also ships as a CLI and a git-push gate.  
   `ai-detection` `writing` `linting` `cli`
 - **<a href="https://aiscentmcp.com" target="_blank" rel="noopener noreferrer">AiSCent</a>** `Official` `TypeScript` — App Store release assistant for AI clients: App Store Connect metadata, localization, screenshots, StoreKit and readiness checks.  
@@ -186,6 +188,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `llms-txt` `documentation` `remote`
 - **<a href="https://apify.com/apifmcpfactory/llms-txt-suite" target="_blank" rel="noopener noreferrer">llms.txt Suite</a>** `Other` — Generate, audit and monitor llms.txt, with an AI-readiness score and a publishable file.  
   `llms-txt` `monitoring` `remote`
+- **<a href="https://github.com/AshishAgrawal101/llmtap" target="_blank" rel="noopener noreferrer">llmtap</a>** `Python` — Inspect recorded LLM requests, compare prompt cache reads and check spending from a local MCP client.  
+  `observability` `prompt-caching` `llm` `cost-tracking`
 - **<a href="https://docs.logbrew.co/guides/mcp" target="_blank" rel="noopener noreferrer">LogBrew</a>** `Official` `Rust` — Read LogBrew error tracking and application monitoring data in your coding agent, including issues, logs, traces, metrics, and releases, and with the write scope resolve, assign, and prioritize issues. Hosted remote server with OAuth. (<a href="https://github.com/LogBrewCo/mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `error-tracking` `logs` `observability` `remote` `oauth`
 - **<a href="https://studios.lou15.com/agents?ref=mcp" target="_blank" rel="noopener noreferrer">Louis Studios</a>** `Official` `TypeScript` — Hosted designer for coding agents that plans React pages and installs animated components fitted to a brand.  
@@ -266,6 +270,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `robotics` `hardware` `compatibility` `industrial` `iso-9409-1`
 - **<a href="https://roopedia.com/mcp" target="_blank" rel="noopener noreferrer">Roopedia MCP</a>** `JavaScript` — Query 786+ verified AI tools, SaaS pricing freshness, and MCP server security records in English and French. (<a href="https://github.com/hajejbusiness/roopedia-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `ai-tools` `mcp-registry` `pricing` `security`
+- **<a href="https://github.com/Dreamt-Deer-Waking-Fish/ruleforge-mcp" target="_blank" rel="noopener noreferrer">RuleForge MCP</a>** `TypeScript` — Local stdio MCP server and CI CLI that audits .cursor/rules, CLAUDE.md, AGENTS.md, and mcp.json for rule conflicts, token bloat, missing guardrails, and leaked secrets.  
+  `mcp` `linter` `cursor-rules` `agents-md` `security`
 - **<a href="https://runheed.com/mcp-server?ref=mcphq" target="_blank" rel="noopener noreferrer">Runheed</a>** `Official` `TypeScript` — Error tracking your coding agent can read: search production errors, read stack traces and breadcrumbs, and resolve them with the fixing commit. Hosted remote server with OAuth 2.1. (<a href="https://github.com/getrunheed/runheed-plugin" target="_blank" rel="noopener noreferrer">source</a>)  
   `error-tracking` `debugging` `monitoring` `remote` `oauth`
 - **<a href="https://runlater.app" target="_blank" rel="noopener noreferrer">RunLater</a>** `Official` `TypeScript` — Hosted MCP server that schedules HTTP requests from an agent: once at an exact time or on a cron schedule, with retries and a log of every run. (<a href="https://github.com/runlater-app/runlater-plugin" target="_blank" rel="noopener noreferrer">source</a>)  

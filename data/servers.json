@@ -19337,6 +19337,247 @@
     "license": "MIT"
   },
   {
+    "name": "NKS Rybbit MCP",
+    "url": "https://github.com/nks-hub/rybbit-mcp",
+    "description": "Query Rybbit analytics stats, sessions, events, errors, funnels and goals, and create or configure sites, authenticating with an API key or with email and password.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "NKS Hub",
+    "tags": [
+      "rybbit",
+      "web-analytics",
+      "self-hosted"
+    ],
+    "official": false,
+    "repository": "https://github.com/nks-hub/rybbit-mcp",
+    "license": "MIT",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@nks-hub/rybbit-mcp"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
+    "name": "NKS Zabbix MCP",
+    "url": "https://github.com/nks-hub/zabbix-mcp",
+    "description": "Query Zabbix host groups, hosts, problems, triggers and metric history, and acknowledge, suppress or close events, authenticating with an API token or a username and password.",
+    "category": "cloud-and-infrastructure",
+    "language": "TypeScript",
+    "provider": "NKS Hub",
+    "tags": [
+      "zabbix",
+      "monitoring",
+      "observability"
+    ],
+    "official": false,
+    "repository": "https://github.com/nks-hub/zabbix-mcp",
+    "license": "MIT",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@nks-hub/zabbix-mcp"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
+    "name": "OpeningsFirst",
+    "url": "https://openingsfirst.com/ai",
+    "description": "Job search for AI assistants: new jobs read twice a day from 150,000+ company career pages in the US and India, with role market data, contacts and application tracking.",
+    "category": "communication-and-productivity",
+    "language": "Other",
+    "provider": "OpeningsFirst",
+    "tags": [
+      "jobs",
+      "job-search",
+      "careers",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/arpitpatel25/openingsfirst-mcp",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://openingsfirst.com/mcp"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ],
+    "license": "MIT"
+  },
+  {
+    "name": "AI Slop UI Auditor",
+    "url": "https://287523023qq-hue.github.io/ai-slop-ui-auditor/",
+    "description": "Local and hosted MCP server that audits HTML, React, TSX, and Tailwind UI code against 12 anti-AI-slop design rules and WCAG 2.2 AA contrast ratios.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Python",
+    "provider": "Guopeng",
+    "tags": [
+      "frontend",
+      "tailwind",
+      "wcag",
+      "accessibility",
+      "local"
+    ],
+    "official": false,
+    "repository": "https://github.com/287523023qq-hue/ai-slop-ui-auditor",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://gaoyaguo.eu.cc/mcp/ui-auditor"
+    }
+  },
+  {
+    "name": "BabyShowerDress Storefront MCP",
+    "url": "https://babyshowerdress.com/.well-known/mcp/server-card.json",
+    "description": "Public zero-auth Shopify UCP Streamable HTTP MCP server for searching 210+ maternity and baby shower dresses, checking live sizing and pricing, inspecting store policies, and querying cart details.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "BabyShowerDress",
+    "tags": [
+      "ecommerce",
+      "shopify",
+      "ucp",
+      "shopping",
+      "catalog"
+    ],
+    "official": true,
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://babyshowerdress.com/api/ucp/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
+    "name": "Creditable",
+    "url": "https://creditable.vc/agents",
+    "description": "Find pre-seed and seed pitch routes, check startup credit programs and submit founder-approved projects to Creditable.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "Creditable",
+    "tags": [
+      "startups",
+      "fundraising",
+      "investors",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/FlicLabs/creditable-mcp",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://creditable.vc/mcp"
+    },
+    "license": "MIT"
+  },
+  {
+    "name": "RuleForge MCP",
+    "url": "https://github.com/Dreamt-Deer-Waking-Fish/ruleforge-mcp",
+    "description": "Local stdio MCP server and CI CLI that audits .cursor/rules, CLAUDE.md, AGENTS.md, and mcp.json for rule conflicts, token bloat, missing guardrails, and leaked secrets.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "TypeScript",
+    "provider": "NovaDev Studio",
+    "tags": [
+      "mcp",
+      "linter",
+      "cursor-rules",
+      "agents-md",
+      "security"
+    ],
+    "official": false,
+    "repository": "https://github.com/Dreamt-Deer-Waking-Fish/ruleforge-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "none"
+    ]
+  },
+  {
+    "name": "OffMedian",
+    "url": "https://offmedian.com/agent",
+    "description": "Find English and Chinese posts on X that outperform each creator’s usual reach and compare when topics trend in each language.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "OffMedian",
+    "tags": [
+      "analytics",
+      "social-media",
+      "trends",
+      "twitter"
+    ],
+    "official": true,
+    "repository": "https://github.com/offmedian/offmedian-mcp",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://offmedian.com/mcp"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
+    "name": "llmtap",
+    "url": "https://github.com/AshishAgrawal101/llmtap",
+    "description": "Inspect recorded LLM requests, compare prompt cache reads and check spending from a local MCP client.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Python",
+    "provider": "Community",
+    "tags": [
+      "observability",
+      "prompt-caching",
+      "llm",
+      "cost-tracking"
+    ],
+    "official": false,
+    "repository": "https://github.com/AshishAgrawal101/llmtap",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "pip",
+      "package": "llmtap-proxy"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Quantus Cloud",
     "url": "https://www.quantus.kr/mcp",
     "description": "Remote MCP server with 18 tools for Korean and US stock backtesting, financials, factors, data coverage checks, and human-confirmed order cards.",
@@ -19360,6 +19601,55 @@
     "endpoints": {
       "streamableHttp": "https://vibe-api.quantus.kr/mcp/cloud"
     },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
+    "name": "NKS osTicket MCP",
+    "url": "https://github.com/nks-hub/nks-osticket-mcp",
+    "description": "Search and manage osTicket tickets, subtickets, replies, internal notes and attachments through the companion NKS osTicket API plugin, using an osTicket API key.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "NKS Hub",
+    "tags": [
+      "osticket",
+      "helpdesk",
+      "ticketing"
+    ],
+    "official": false,
+    "repository": "https://github.com/nks-hub/nks-osticket-mcp",
+    "license": "MIT",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@nks-hub/osticket-mcp"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
+    "name": "RemoteCmd",
+    "url": "https://github.com/nks-hub/remote-cmd",
+    "description": "Run PowerShell or bash commands, move files and capture screenshots on paired Windows, Linux and macOS machines through a self-hosted relay that agents reach over Streamable HTTP after OAuth approval.",
+    "category": "cloud-and-infrastructure",
+    "language": "C#",
+    "provider": "NKS Hub",
+    "tags": [
+      "remote-management",
+      "remote-shell",
+      "file-transfer",
+      "self-hosted"
+    ],
+    "official": true,
+    "repository": "https://github.com/nks-hub/remote-cmd",
+    "license": "MIT",
+    "transport": [
+      "streamable-http"
+    ],
     "auth": [
       "oauth"
     ]
@@ -19390,6 +19680,32 @@
     ],
     "auth": [
       "none"
+    ]
+  },
+  {
+    "name": "NKS-Web MCP",
+    "url": "https://github.com/nks-hub/nksweb-mcp",
+    "description": "Manage pages, articles, news, files, users, redirects and analytics of an NKS-Web CMS site, with tenant switching on multi-tenant installs, using an NKS-Web API key.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "NKS Hub",
+    "tags": [
+      "cms",
+      "content-management",
+      "multi-tenant"
+    ],
+    "official": true,
+    "repository": "https://github.com/nks-hub/nksweb-mcp",
+    "license": "MIT",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@nks-hub/nksweb-mcp"
+    },
+    "auth": [
+      "api-key"
     ]
   },
   {
@@ -41048,31 +41364,5 @@
     "auth": [
       "none"
     ]
-  },
-  {
-    "name": "Creditable",
-    "url": "https://creditable.vc/agents",
-    "description": "Find pre-seed and seed pitch routes, check startup credit programs and submit founder-approved projects to Creditable.",
-    "category": "finance-commerce-and-business-apps",
-    "language": "TypeScript",
-    "provider": "Creditable",
-    "tags": [
-      "startups",
-      "fundraising",
-      "investors",
-      "remote"
-    ],
-    "official": true,
-    "repository": "https://github.com/FlicLabs/creditable-mcp",
-    "pricing": "free",
-    "transport": [
-      "streamable-http"
-    ],
-    "auth": [
-      "none"
-    ],
-    "endpoints": {
-      "streamableHttp": "https://creditable.vc/mcp"
-    }
   }
 ]
