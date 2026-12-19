@@ -285,6 +285,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Exit Reality",
+        "backing": "vendor"
+      },
+      {
         "name": "Fact-Check API for AI Agents by Ghost Reports",
         "backing": "vendor"
       },

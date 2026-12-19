@@ -21160,6 +21160,35 @@
     "backing": "vendor"
   },
   {
+    "name": "Exit Reality",
+    "url": "https://github.com/5xbb/exitreality-mcp",
+    "description": "Solana sell-side exit check: quotes the buy, then the sell of the exact tokens received, reads Token-2022 mint risks, and returns verdict, round-trip cost and a size sweep. Free tools and 10-call trial, then 0.005 USDC/call via x402.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Python",
+    "provider": "Exit Reality",
+    "tags": [
+      "solana",
+      "crypto",
+      "x402",
+      "remote"
+    ],
+    "repository": "https://github.com/5xbb/exitreality-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://exitreality.archlinuxonthinkpad.workers.dev/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ],
+    "verified": "2026-12-19",
+    "backing": "vendor"
+  },
+  {
     "name": "Askfirst",
     "url": "https://getaskfirst.com/docs",
     "description": "Hosted MCP server that lets an agent ask opted-in people by email to approve or deny an action, and returns their decision and note to the agent.",
