@@ -18924,6 +18924,39 @@
     ]
   },
   {
+    "name": "Taskade MCP Server",
+    "url": "https://github.com/taskade/mcp",
+    "description": "Official Taskade MCP server for projects, tasks, AI agents, automations and Taskade Genesis apps. Hosted server with OAuth sign-in, or a local stdio package. Works on every Taskade plan, Free included.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "Taskade",
+    "tags": [
+      "tasks",
+      "project-management",
+      "ai-agents",
+      "remote",
+      "oauth"
+    ],
+    "official": true,
+    "repository": "https://github.com/taskade/mcp",
+    "license": "MIT",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://www.taskade.com/mcp"
+    },
+    "install": {
+      "command": "npx",
+      "package": "@taskade/mcp-server"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "EuroInvoice Shield MCP",
     "url": "https://github.com/velagridlabs/eu-einvoice-mcp",
     "description": "Validate EU e-invoice XML against EN 16931 and national rules (XRechnung, KSeF FA(2)/FA(3), Facturae, Veri*factu; Factur-X/ZUGFeRD at EN 16931 core level) with rule IDs, fix guidance and offline format detection.",
