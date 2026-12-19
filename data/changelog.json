@@ -1141,6 +1141,10 @@
         "backing": "vendor"
       },
       {
+        "name": "WIMM.my",
+        "backing": "vendor"
+      },
+      {
         "name": "WordSearchClub MCP",
         "backing": "vendor"
       },

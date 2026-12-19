@@ -21103,6 +21103,34 @@
     "backing": "vendor"
   },
   {
+    "name": "WIMM.my",
+    "url": "https://wimm.my/docs/mcp/",
+    "description": "Hosted MCP server for multi-currency personal finance: import bank statements, search and categorize transactions, set budgets and break down spending.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "WIMM.my",
+    "tags": [
+      "personal-finance",
+      "budgeting",
+      "multi-currency",
+      "remote",
+      "oauth"
+    ],
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://wimm.my/api/mcp"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ],
+    "verified": "2026-12-19",
+    "backing": "vendor"
+  },
+  {
     "name": "EazyReader",
     "url": "https://eazyreader.ai/agents/setup/",
     "description": "Hosted MCP server that lets an agent show long Markdown in a reading view, make an Open in EazyReader link, or publish an unlisted link that expires. Streamable HTTP, no sign-in.",
