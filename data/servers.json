@@ -43216,5 +43216,32 @@
     "auth": [
       "none"
     ]
+  },
+  {
+    "name": "ParcelPermit",
+    "url": "https://parcelpermit.com/docs",
+    "description": "Free hosted read-only MCP server for public US municipal building permit lookups, contractor filing histories, and zoning summaries across major US metros.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "ParcelPermit",
+    "tags": [
+      "building-permits",
+      "real-estate",
+      "open-data",
+      "zoning",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/StoicEnso/parcelpermit-mcp",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://parcelpermit.com/mcp"
+    },
+    "auth": [
+      "none"
+    ]
   }
 ]
