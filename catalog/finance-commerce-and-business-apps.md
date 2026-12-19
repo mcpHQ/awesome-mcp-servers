@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-377 servers.
+378 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Official` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -346,6 +346,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `iban` `banking` `remote`
 - **<a href="https://inboxesim.com/mcp-docs" target="_blank" rel="noopener noreferrer">Inbox eSIM</a>** `Official` `TypeScript` — Find travel eSIM plans for about 200 places, compare brands' prices, check a phone for eSIM support and get a checkout link the traveller pays on.  
   `travel` `esim` `commerce` `remote`
+- **<a href="https://indiecrm.app/plugin" target="_blank" rel="noopener noreferrer">IndieCRM</a>** `Official` `Other` — Hosted OAuth MCP server to review CRM pipelines, find contacts and companies, update deals, and log activities in IndieCRM. (<a href="https://github.com/danielsinewe/indiecrm-claude" target="_blank" rel="noopener noreferrer">source</a>)  
+  `crm` `sales` `pipeline` `remote`
 - **<a href="https://github.com/inreels-ai/inreels-mcp" target="_blank" rel="noopener noreferrer">inReels</a>** `Official` `JavaScript` — Generate video ads, UGC ads, static image ads, voiceover and faceless videos from an agent, with exact credit quotes before spending.  
   `video-generation` `ads` `ugc` `marketing` `remote`
 - **<a href="https://instockfetch.com/target-mcp-server" target="_blank" rel="noopener noreferrer">InStockFetch</a>** `Official` `TypeScript` — Read-only Target US product search, store inventory by ZIP code, prices, reviews, and store lookup using an InStockFetch API key. (<a href="https://github.com/ecom-crawl/instockfetch-mcp" target="_blank" rel="noopener noreferrer">source</a>)  

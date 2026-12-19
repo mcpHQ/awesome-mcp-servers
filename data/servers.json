@@ -20090,6 +20090,34 @@
     "verified": "2026-12-19"
   },
   {
+    "name": "IndieCRM",
+    "url": "https://indiecrm.app/plugin",
+    "description": "Hosted OAuth MCP server to review CRM pipelines, find contacts and companies, update deals, and log activities in IndieCRM.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "IndieCRM",
+    "tags": [
+      "crm",
+      "sales",
+      "pipeline",
+      "remote"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://indiecrm.app/mcp"
+    },
+    "repository": "https://github.com/danielsinewe/indiecrm-claude",
+    "verified": "2026-12-19"
+  },
+  {
     "name": "RequestProduct",
     "url": "https://www.requestproduct.com/agents",
     "description": "Find software that fits a need from a community directory of product requests, ranked by how many real requests each product solved, and browse what people are asking for.",
