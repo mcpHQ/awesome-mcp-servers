@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-386 servers.
+387 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -756,6 +756,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `business-contacts` `source-evidence` `remote`
 - **<a href="https://whimbrelresearch.com/" target="_blank" rel="noopener noreferrer">Whimbrel: Medtech Research</a>** `Vendor` `JavaScript` — Find US medical device clients and Contacts at each company, in ChatGPT, Claude or the web app. (<a href="https://github.com/WhimbrelResearch/whimbrel-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `medtech` `fda` `company-research` `oauth` `remote`
+- **<a href="https://wimm.my/docs/mcp/" target="_blank" rel="noopener noreferrer">WIMM.my</a>** `Vendor` `Other` — Hosted MCP server for multi-currency personal finance: import bank statements, search and categorize transactions, set budgets and break down spending.  
+  `personal-finance` `budgeting` `multi-currency` `remote` `oauth`
 - **<a href="https://windsock.ai/mcp" target="_blank" rel="noopener noreferrer">Windsock</a>** `Vendor` `Rust` — Hosted MCP server for general aviation aircraft data: market values, comparables, FAA registry and records, airworthiness directives, STCs, flight activity and cost of ownership, from a US tail number. (<a href="https://github.com/team-windsock/windsock-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `aviation` `aircraft` `valuation` `faa` `remote`
 - **<a href="https://github.com/imiraoui/winelabs-mcp" target="_blank" rel="noopener noreferrer">Wine Labs</a>** `Vendor` `Other` — Fine-wine matching, market prices, auctions, merchant offers, and portfolio intelligence through a hosted MCP server; browser OAuth and account plans or credits apply.  
