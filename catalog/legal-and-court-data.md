@@ -4,7 +4,7 @@
 
 Court records, legal research, case search, and judicial workflow data.
 
-19 servers.
+24 servers.
 
 - **<a href="https://yellowstake.com/tools/agent-desk" target="_blank" rel="noopener noreferrer">Agent Desk</a>** `Vendor` `JavaScript` — Checks whether a US insurance lead can be called, autodialed or texted now, citing TCPA, Do Not Call and state calling-hours rules. (<a href="https://github.com/yellowstake/agent-desk" target="_blank" rel="noopener noreferrer">source</a>)  
   `tcpa` `compliance` `insurance` `telemarketing` `remote`
@@ -14,6 +14,8 @@ Court records, legal research, case search, and judicial workflow data.
   `legal` `legislation` `government` `oauth` `remote`
 - **<a href="https://github.com/bormeapi/borme-mcp" target="_blank" rel="noopener noreferrer">BORME API</a>** `Vendor` `Other` — Spain's company registry gazette (BORME) as typed events: more than 9.6 million events since 2009, with company, officer and insolvency lookups, over a hosted Streamable HTTP server with an API key or OAuth.  
   `spain` `company-registry` `insolvency` `remote` `oauth`
+- **<a href="https://bruneilaws.com/legal-ai" target="_blank" rel="noopener noreferrer">BruneiLaws</a>** `Vendor` `TypeScript` — Hosted MCP server for Brunei Darussalam legislation (Constitution, Acts, Orders, subsidiary legislation) and Judiciary published judgments with official source links. (<a href="https://github.com/Aturio/aturio-readers" target="_blank" rel="noopener noreferrer">source</a>)  
+  `legal` `brunei` `legislation` `judgments` `remote`
 - **<a href="https://github.com/foklepoint/court-rules-mcp" target="_blank" rel="noopener noreferrer">Court Rules MCP</a>** `Other` — Read U.S. federal and state court filing rules, local rules, judge standing orders, and court holiday calendars, with a citation back to the source document.  
   `legal` `court-rules` `standing-orders` `citations` `remote`
 - **<a href="https://depositrefundkit.com/developers" target="_blank" rel="noopener noreferrer">DepositRefundKit</a>** `Vendor` `JavaScript` — Free remote MCP and REST API for US security-deposit return rules, deadlines, tenant repair rights, and judgment-collection info across 50 states and DC. (<a href="https://github.com/dominiclifuchun-cell/security-deposit-rules" target="_blank" rel="noopener noreferrer">source</a>)  
@@ -28,16 +30,24 @@ Court records, legal research, case search, and judicial workflow data.
   `ndpa` `data-protection` `compliance` `nigeria` `privacy`
 - **<a href="https://foreclosurelistings.fyi" target="_blank" rel="noopener noreferrer">ForeclosureListings</a>** `TypeScript` — Look up US foreclosure resources by city and state: county sale schedules, notice postings, HUD-approved counselors and legal aid, each fact citing its public source.  
   `foreclosure` `public-records` `legal-aid` `housing`
+- **<a href="https://laws.sg/legal-ai" target="_blank" rel="noopener noreferrer">Laws.sg</a>** `Vendor` `TypeScript` — Hosted MCP server for Singapore legislation (Constitution, Acts, subsidiary legislation) and court judgments with section-level reads, statutory definitions, and official source links. (<a href="https://github.com/Aturio/aturio-readers" target="_blank" rel="noopener noreferrer">source</a>)  
+  `legal` `singapore` `legislation` `judgments` `remote`
 - **<a href="https://apify.com/apifmcpfactory/legal-entity-identity-review" target="_blank" rel="noopener noreferrer">Legal Entity Identity Review</a>** `Other` — Review legal names and countries against LEI records, with ambiguity flags and dated evidence.  
   `legal-entity` `lei` `remote`
 - **<a href="https://github.com/NicksAdvisory/lintelly-hr-deutschland" target="_blank" rel="noopener noreferrer">Lintelly HR Deutschland</a>** `Vendor` `TypeScript` — German employment law for small companies: 38 read-only tools for notice periods, employer costs, sick pay, maternity protection and contract clauses, each answer with calculation and official source; remote server without sign-in.  
   `legal` `hr` `employment-law` `germany` `remote`
 - **<a href="https://myspainvisa.com/mcp/" target="_blank" rel="noopener noreferrer">My Spain Visa</a>** `Vendor` `PHP` — Spain visa rules for 2026, a Schengen 90/180 calculator and consulate processing times from a Barcelona immigration law firm's own cases. Free hosted server, no account.  
   `immigration` `visa` `spain` `schengen` `remote`
+- **<a href="https://mylaw.my/legal-ai" target="_blank" rel="noopener noreferrer">MyLaw.my</a>** `Vendor` `TypeScript` — Hosted MCP server for Malaysian federal and state legislation (English and Malay) and judgments with section-level reads, statutory definitions, and official source links. (<a href="https://github.com/Aturio/aturio-readers" target="_blank" rel="noopener noreferrer">source</a>)  
+  `legal` `malaysia` `legislation` `judgments` `remote`
 - **<a href="https://www.pandex.io/docs" target="_blank" rel="noopener noreferrer">Pandex</a>** `Vendor` `Python` — Official legislation and case law for AI agents (EU, UK, DE, FR, ES, NL, AT, CH and more): every past version with dates, citations linked to the passage. Remote MCP, free tier. (<a href="https://github.com/pandex-io/pandex-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `legal` `legislation` `case-law` `citations` `streamable-http`
+- **<a href="https://pasal.id/en/hubungkan" target="_blank" rel="noopener noreferrer">Pasal.id</a>** `Vendor` `Python` — Hosted MCP server for 200,000+ Indonesian national and regional regulations (4.2M+ articles) and Constitutional Court decisions with force status and official source links. (<a href="https://github.com/Aturio/pasal-id-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `legal` `indonesia` `legislation` `court-decisions` `remote`
 - **<a href="https://github.com/kamilkaczmareksolutions/polish-mcp-servers" target="_blank" rel="noopener noreferrer">Polish MCP Servers</a>** `TypeScript` — Stdio server with 12 read-only tools for Polish law and public registers (Sejm ELI acts, SAOS judgments, tenders, building permits, land parcels and zoning), each running a public Apify Actor billed to your Apify account.  
   `legal` `court-data` `poland` `public-registers` `apify`
+- **<a href="https://srilaws.com/legal-ai" target="_blank" rel="noopener noreferrer">SriLaws</a>** `Vendor` `TypeScript` — Hosted MCP server for Sri Lanka Acts of Parliament and Constitution in official English translation with section-level reads, definitions, and official source links. (<a href="https://github.com/Aturio/aturio-readers" target="_blank" rel="noopener noreferrer">source</a>)  
+  `legal` `sri-lanka` `legislation` `statutes` `remote`
 - **<a href="https://mcp.theoctopusfiles.com/" target="_blank" rel="noopener noreferrer">The Octopus Files Open Records</a>** `Vendor` `JavaScript` — Search declassified government records and return the source PDF and page for every hit.  
   `archives` `foia` `records` `remote`
 - **<a href="https://github.com/lrehmann/uscode-mcp" target="_blank" rel="noopener noreferrer">US Code MCP</a>** `TypeScript` — Read-only U.S. Code search, section retrieval, and title browsing with citations linked to uscode.ecfr.io and published OLRC release metadata; independent OLRC corpus mirror, not a government service.  

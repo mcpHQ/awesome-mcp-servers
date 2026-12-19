@@ -24873,6 +24873,142 @@
     "backing": "vendor"
   },
   {
+    "name": "Pasal.id",
+    "url": "https://pasal.id/en/hubungkan",
+    "description": "Hosted MCP server for 200,000+ Indonesian national and regional regulations (4.2M+ articles) and Constitutional Court decisions with force status and official source links.",
+    "category": "legal-and-court-data",
+    "language": "Python",
+    "provider": "Pasal.id",
+    "tags": [
+      "legal",
+      "indonesia",
+      "legislation",
+      "court-decisions",
+      "remote"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/Aturio/pasal-id-mcp",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.pasal.id/mcp"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
+    "name": "Laws.sg",
+    "url": "https://laws.sg/legal-ai",
+    "description": "Hosted MCP server for Singapore legislation (Constitution, Acts, subsidiary legislation) and court judgments with section-level reads, statutory definitions, and official source links.",
+    "category": "legal-and-court-data",
+    "language": "TypeScript",
+    "provider": "Aturio",
+    "tags": [
+      "legal",
+      "singapore",
+      "legislation",
+      "judgments",
+      "remote"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/Aturio/aturio-readers",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://laws.sg/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
+    "name": "MyLaw.my",
+    "url": "https://mylaw.my/legal-ai",
+    "description": "Hosted MCP server for Malaysian federal and state legislation (English and Malay) and judgments with section-level reads, statutory definitions, and official source links.",
+    "category": "legal-and-court-data",
+    "language": "TypeScript",
+    "provider": "Aturio",
+    "tags": [
+      "legal",
+      "malaysia",
+      "legislation",
+      "judgments",
+      "remote"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/Aturio/aturio-readers",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mylaw.my/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
+    "name": "BruneiLaws",
+    "url": "https://bruneilaws.com/legal-ai",
+    "description": "Hosted MCP server for Brunei Darussalam legislation (Constitution, Acts, Orders, subsidiary legislation) and Judiciary published judgments with official source links.",
+    "category": "legal-and-court-data",
+    "language": "TypeScript",
+    "provider": "Aturio",
+    "tags": [
+      "legal",
+      "brunei",
+      "legislation",
+      "judgments",
+      "remote"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/Aturio/aturio-readers",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://bruneilaws.com/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
+    "name": "SriLaws",
+    "url": "https://srilaws.com/legal-ai",
+    "description": "Hosted MCP server for Sri Lanka Acts of Parliament and Constitution in official English translation with section-level reads, definitions, and official source links.",
+    "category": "legal-and-court-data",
+    "language": "TypeScript",
+    "provider": "Aturio",
+    "tags": [
+      "legal",
+      "sri-lanka",
+      "legislation",
+      "statutes",
+      "remote"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/Aturio/aturio-readers",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://srilaws.com/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "Wine Labs",
     "url": "https://github.com/imiraoui/winelabs-mcp",
     "description": "Fine-wine matching, market prices, auctions, merchant offers, and portfolio intelligence through a hosted MCP server; browser OAuth and account plans or credits apply.",
