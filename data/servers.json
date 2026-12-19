@@ -20433,6 +20433,34 @@
     "verified": "2026-12-19"
   },
   {
+    "name": "Lodol",
+    "url": "https://docs.lodol.com/docs/build-with-ai",
+    "description": "Hosted MCP server for Lodol, a workflow automation platform: build, run and fix workflows that run on a schedule or when something happens in another app, across 4,000+ apps, and follow each run step by step.",
+    "category": "communication-and-productivity",
+    "language": "Other",
+    "provider": "Lodol",
+    "tags": [
+      "workflow-automation",
+      "integrations",
+      "automation",
+      "remote",
+      "oauth"
+    ],
+    "official": true,
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.lodol.com/mcp"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ],
+    "verified": "2026-12-19"
+  },
+  {
     "name": "Binance Liquidation Price",
     "url": "https://github.com/axeautomate1-ui/binance-liquidation-price",
     "description": "Exact Binance USD-M futures liquidation price from Binance's public maintenance-margin brackets, plus mark price and distance to liquidation. Public data only: no API key, no account access, no orders.",
