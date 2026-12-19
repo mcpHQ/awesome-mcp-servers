@@ -4,7 +4,7 @@
 
 Integrate chat, email, calendars, and team collaboration tools.
 
-237 servers.
+239 servers.
 
 - **<a href="https://github.com/radres/call-me" target="_blank" rel="noopener noreferrer">/call-me</a>** `Python` — Hosted MCP server that rings the user's iPhone, reads the agent's question aloud and returns the spoken answer as text; it can also text. Needs the /call-me iPhone app (paid subscription).  
   `phone-call` `voice` `notifications` `human-in-the-loop` `ios`
@@ -104,6 +104,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `education` `attendance` `documents` `oauth`
 - **<a href="https://apify.com/apifmcpfactory/email-domain-checker" target="_blank" rel="noopener noreferrer">Email &amp; Domain Auth Checker</a>** `Other` — Check MX, SPF, DKIM and DMARC records and email-domain signals without probing mailboxes.  
   `email` `dns` `remote`
+- **<a href="https://email-validation.org/docs/mcp/" target="_blank" rel="noopener noreferrer">email-validation.org</a>** `Official` `Other` — Official hosted MCP server for checking whether email addresses can receive mail without sending a message, one at a time or as bulk list jobs, with valid, invalid, catch-all, unknown or disposable results.  
+  `email` `email-verification` `remote`
 - **<a href="https://github.com/EmailFig/mcp" target="_blank" rel="noopener noreferrer">EmailFig</a>** `Official` `Ruby` — Check campaign and automation results, look up and update contacts, and draft email campaigns you review and send in EmailFig.  
   `email` `marketing` `newsletters`
 - **<a href="https://github.com/enhanciar/enhanciar-mcp" target="_blank" rel="noopener noreferrer">Enhanciar</a>** `Official` `Other` — A company brain that answers from your Slack, Gmail, Notion and Drive with the source, then drafts the reply or ticket for you to approve. Hosted; needs an Enhanciar API key (paid plans).  
@@ -322,6 +324,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `seo` `content` `wordpress` `ghost` `cms`
 - **<a href="https://github.com/publora/mcp-server" target="_blank" rel="noopener noreferrer">Publora</a>** `Official` `JavaScript` — Hosted MCP server to draft, schedule and publish posts to LinkedIn, X, Instagram, Threads, TikTok, YouTube, Facebook, Bluesky, Mastodon and Telegram, with media uploads, post and profile stats, and agency workspaces with approvals.  
   `social-media` `scheduling` `publishing` `remote` `oauth`
+- **<a href="https://nindzia.com/ai-agents" target="_blank" rel="noopener noreferrer">PulsePost</a>** `Official` `TypeScript` — Hosted MCP server for a social media scheduler: list channels, draft, schedule or publish posts and manage the queue from an AI assistant. (<a href="https://github.com/PulsePostApp/pulsepost" target="_blank" rel="noopener noreferrer">source</a>)  
+  `social-media` `scheduler` `marketing` `oauth` `remote`
 - **<a href="https://pulsixhome.ai/docs" target="_blank" rel="noopener noreferrer">Pulsix Home</a>** `Official` `Python` — Search homeowner-approved appliance records, warranties, maintenance history and electricity usage, and draft updates for owner review. (<a href="https://github.com/Zebrix-Group/pulsix-home-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `home-maintenance` `energy` `documents` `remote`
 - **<a href="https://github.com/AarsyDesign/pushnotif-mcp" target="_blank" rel="noopener noreferrer">PushNotif</a>** `Official` `JavaScript` — Hosted remote and stdio MCP server with 24 tools for Web Push (VAPID), Android (FCM), iOS (APNs), In-App Popups, Social Proof Toasts, and Transactional Email OTP.  

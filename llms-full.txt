@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1672 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1674 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -3342,6 +3342,20 @@ Checks Tinder, Bumble, Hinge and 9 more dating apps for a public profile matchin
 - Transport: streamable-http
 - Auth: none
 - Streamable HTTP endpoint: https://cheaterbusting.com/mcp
+
+### China Industry Intel
+
+Hosted server for independent intelligence on China's industrial economy (EVs, robotics, AI, semiconductors), with article search, summaries and company profiles. Public beta: Oct 2026 snapshot (3 articles, 2 companies), not a live feed.
+
+- URL: https://mcp.chinaindustryintel.com/developers/mcp/
+- Language: Other
+- Provider: China Industry Intel
+- Official: yes
+- Tags: china, industry, news, company-profiles, remote
+- Category: Browsers, Search, and Web Automation
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://mcp.chinaindustryintel.com/mcp
 
 ### Chrome DevTools MCP
 
@@ -9353,6 +9367,21 @@ Hosted MCP server to draft, schedule and publish posts to LinkedIn, X, Instagram
 - Transport: streamable-http
 - Auth: oauth, api-key
 - Streamable HTTP endpoint: https://mcp.publora.com/mcp
+
+### PulsePost
+
+Hosted MCP server for a social media scheduler: list channels, draft, schedule or publish posts and manage the queue from an AI assistant.
+
+- URL: https://nindzia.com/ai-agents
+- Language: TypeScript
+- Provider: PulsePost (Lil' Surprise)
+- Official: yes
+- Tags: social-media, scheduler, marketing, oauth, remote
+- Category: Communication and Productivity
+- Repository: https://github.com/PulsePostApp/pulsepost
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth, api-key
 
 ### Pulsix Home
 
