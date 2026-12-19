@@ -20461,6 +20461,30 @@
     "verified": "2026-12-19"
   },
   {
+    "name": "TouchDrop Postcards",
+    "url": "https://touchdrop.co/",
+    "description": "Remote MCP server for Shopify direct-mail postcard previews, win-back ROI estimates, and Klaviyo campaign briefs in the US, UK, Australia, and the Netherlands.",
+    "category": "communication-and-productivity",
+    "language": "Other",
+    "provider": "TouchDrop",
+    "tags": [
+      "direct-mail",
+      "shopify",
+      "klaviyo",
+      "ecommerce",
+      "remote"
+    ],
+    "official": true,
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://touchdrop-studio-v3-829732776334.us-central1.run.app/mcp/b2b"
+    },
+    "verified": "2026-12-19"
+  },
+  {
     "name": "Binance Liquidation Price",
     "url": "https://github.com/axeautomate1-ui/binance-liquidation-price",
     "description": "Exact Binance USD-M futures liquidation price from Binance's public maintenance-margin brackets, plus mark price and distance to liquidation. Public data only: no API key, no account access, no orders.",
