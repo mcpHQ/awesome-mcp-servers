@@ -4,7 +4,7 @@
 
 Browse the web, scrape content, search, and automate browser interactions.
 
-175 servers.
+176 servers.
 
 - **<a href="https://github.com/2captcha/2captcha-mcp" target="_blank" rel="noopener noreferrer">2Captcha MCP</a>** `Official` `JavaScript` — Scrape pages past anti-bot protection, parse marketplaces into JSON, automate a browser, and solve CAPTCHAs.  
   `scraping` `web` `browser-automation` `captcha`
@@ -280,6 +280,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `shopify` `app` `store` `apify` `mamba-labs`
 - **<a href="https://shortlistsaas.com/mcp-server?ref=mcphq" target="_blank" rel="noopener noreferrer">Shortlist SaaS</a>** `Official` `TypeScript` — Search SaaS listings, rank products against a stated need, retrieve listing details, and list categories through a free remote MCP server. (<a href="https://github.com/ByteFinch-Technologies/shortlist-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `saas` `software-discovery` `search` `remote`
+- **<a href="https://silklinedata.com/docs/mcp" target="_blank" rel="noopener noreferrer">Silkline</a>** `Official` `Other` — Hosted MCP server that fetches live public data from Xiaohongshu, Douyin, Weibo, WeChat, Taobao and 30 more platforms as JSON, through 300+ endpoints billed per record returned. (<a href="https://github.com/silklinedata/silkline-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `xiaohongshu` `douyin` `weibo` `chinese-social-media` `remote`
 - **<a href="https://sitepatent.com/mcp" target="_blank" rel="noopener noreferrer">SitePatent</a>** `Official` `TypeScript` — Read-only MCP server for the SitePatent product discovery directory: search the websites, SaaS and AI tools listed there, read full listing profiles, find alternatives to a product and see what is trending; no API key, no account.  
   `search` `directory` `startups` `remote`
 - **<a href="https://github.com/GeminiGeorge22/publicrecords-mcp" target="_blank" rel="noopener noreferrer">Skool Community Scraper</a>** `JavaScript` — Search Skool communities by keyword. Members, price, rating and estimated monthly revenue for each, plus daily growth tracking.  
