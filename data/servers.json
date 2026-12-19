@@ -20375,6 +20375,35 @@
     "verified": "2026-12-19"
   },
   {
+    "name": "ZapToll",
+    "url": "https://zaptoll.com",
+    "description": "Pay-per-call MCP server for web pages, market prices, SEC filings, economic data, and property risk, with prepaid credits.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "Northwest Enterprises Inc",
+    "tags": [
+      "sec-filings",
+      "market-data",
+      "web-reading",
+      "pay-per-call",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/agrandrey-sys/zaptoll",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://zaptoll.com/mcp"
+    },
+    "auth": [
+      "api-key"
+    ],
+    "verified": "2026-12-19"
+  },
+  {
     "name": "Moltskin Browser",
     "url": "https://github.com/yushui2022/Moltskin-Browser",
     "description": "Local MCP server that drives isolated Chromium profiles with separate sessions, cookies, and proxies.",
