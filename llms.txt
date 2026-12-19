@@ -12,6 +12,19 @@ Links under each category point at the upstream project, docs, or registry page.
 - [Servers JSON](https://mcphq.org/api/servers.json): The same catalog as a JSON array.
 - [Categories JSON](https://mcphq.org/api/categories.json): Category ids, names, and descriptions.
 - [Server schema](https://github.com/mcpHQ/awesome-mcp-servers/blob/main/data/servers.schema.json): Allowed fields for each catalog entry.
+- [Catalog source](https://github.com/mcpHQ/awesome-mcp-servers/blob/main/data/servers.json): Canonical list contributors edit.
+- [Category lists](https://github.com/mcpHQ/awesome-mcp-servers/tree/main/catalog): Generated Markdown lists, one file per category.
+
+## Contributing
+
+Edit [`data/servers.json`](https://github.com/mcpHQ/awesome-mcp-servers/blob/main/data/servers.json) only. Do not hand-edit `README.md`, `catalog/*.md`, `llms.txt`, or `llms-full.txt`; those files are generated.
+
+- [Contributing guide](https://github.com/mcpHQ/awesome-mcp-servers/blob/main/CONTRIBUTING.md): Quality criteria, required fields, and the pull request checklist.
+- [Add-server issue form](https://github.com/mcpHQ/awesome-mcp-servers/issues/new?template=add-server.yml): Suggest a server without opening a pull request.
+- [Categories](https://github.com/mcpHQ/awesome-mcp-servers/blob/main/data/categories.json): Valid category ids.
+- [Server schema](https://github.com/mcpHQ/awesome-mcp-servers/blob/main/data/servers.schema.json): Allowed fields, languages, tags, transports, and auth values.
+
+Insert a new entry in the middle of `data/servers.json`, not at the end. Then run `npm run generate`, `npm run validate`, and `npm run check-generated`, and commit the updated generated files. Pull requests are reviewed on Sunday, Wednesday, and Friday.
 
 ## Official and Reference Servers
 
@@ -1614,8 +1627,9 @@ Links under each category point at the upstream project, docs, or registry page.
 ## Optional
 
 - [mcpHQ directory](https://mcphq.org/): Searchable website for this catalog, with a page and install configs for every server.
-- [GitHub repository](https://github.com/mcpHQ/awesome-mcp-servers): Catalog source, README, and issue templates.
+- [GitHub repository](https://github.com/mcpHQ/awesome-mcp-servers): Catalog source, generated README and category lists, and issue templates.
 - [Contributing guide](https://github.com/mcpHQ/awesome-mcp-servers/blob/main/CONTRIBUTING.md): How to add or update a server.
+- [Category lists](https://github.com/mcpHQ/awesome-mcp-servers/tree/main/catalog): Generated Markdown pages for each category.
 - [MCP specification](https://modelcontextprotocol.io/specification/latest): The Model Context Protocol specification.
 - [Official MCP registry](https://registry.modelcontextprotocol.io/): Official registry of publicly available MCP servers.
 - [Reference servers](https://github.com/modelcontextprotocol/servers): Official example MCP servers.
