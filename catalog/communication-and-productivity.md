@@ -4,7 +4,7 @@
 
 Integrate chat, email, calendars, and team collaboration tools.
 
-249 servers.
+250 servers.
 
 - **<a href="https://github.com/radres/call-me" target="_blank" rel="noopener noreferrer">/call-me</a>** `Python` — Hosted MCP server that rings the user's iPhone, reads the agent's question aloud and returns the spoken answer as text; it can also text. Needs the /call-me iPhone app (paid subscription).  
   `phone-call` `voice` `notifications` `human-in-the-loop` `ios`
@@ -40,6 +40,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `jira` `confluence` `sso`
 - **<a href="https://github.com/atlassian/atlassian-mcp-server" target="_blank" rel="noopener noreferrer">Atlassian MCP Server</a>** `Vendor` `TypeScript` — Manage Jira issues and Confluence pages across Atlassian Cloud.  
   `jira` `confluence` `atlassian`
+- **<a href="https://github.com/ju-li/automata-mcp" target="_blank" rel="noopener noreferrer">Automata</a>** `Vendor` `TypeScript` — Scoped, revocable access to WhatsApp, Telegram, PostgreSQL and email (IMAP) for AI clients, limited per chat, table, folder and tool. Hosted or self-hosted.  
+  `whatsapp` `telegram` `postgresql` `email` `access-control`
 - **<a href="https://backlinkgenie.com/mcp/" target="_blank" rel="noopener noreferrer">BacklinkGenie</a>** `Vendor` `TypeScript` — Hosted link-building outreach agent: find posts where your product fits, approve pitches, read editor replies and track earned backlinks; OAuth or API key.  
   `seo` `link-building` `outreach` `marketing`
 - **<a href="https://www.bazzly.ai/mcp" target="_blank" rel="noopener noreferrer">Bazzly</a>** `Vendor` `TypeScript` — Official Bazzly server to find the Reddit threads where people ask for a product like yours, draft replies in your brand voice, queue them once approved, and follow the leads they bring.  
