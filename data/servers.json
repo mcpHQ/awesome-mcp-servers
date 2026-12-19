@@ -19123,6 +19123,60 @@
     }
   },
   {
+    "name": "TestedPromos",
+    "url": "https://testedpromos.com/mcp/",
+    "description": "Hosted, read-only promo codes and referral links (Quince, ClassPass, Eight Sleep, Rakuten and more), with each fact checked daily against the brand's own site and returned with its source URL.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "TestedPromos",
+    "tags": [
+      "promo-codes",
+      "referrals",
+      "shopping",
+      "coupons",
+      "remote"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "free",
+    "endpoints": {
+      "streamableHttp": "https://testedpromos.com/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ]
+  },
+  {
+    "name": "ReviewPromo",
+    "url": "https://www.reviewpromo.com/mcp/",
+    "description": "Hosted, read-only referral codes and links (ClassPass, Eight Sleep, Rakuten, Lovesac and more) with a plain answer on who the reward actually pays and the terms behind it.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "ReviewPromo",
+    "tags": [
+      "referrals",
+      "promo-codes",
+      "shopping",
+      "rewards",
+      "remote"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "free",
+    "endpoints": {
+      "streamableHttp": "https://www.reviewpromo.com/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Symlink Data",
     "url": "https://github.com/kimoribot/symlink-mcp",
     "description": "Hosted remote MCP server for the Symlink Data API: weather, ZIP lookup, geocoding, holidays, VIN decode, recalls, FX, and tides through a free bring-your-own API key.",

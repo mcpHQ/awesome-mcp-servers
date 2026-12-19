@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1664 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1666 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1522,6 +1522,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Requstory](https://requstory.com/developers/api/): Map how a company works from its website, who owns each process, and which steps AI agents can run; search public company maps and AI-readiness scores. (PHP, official)
 - [RestoSignals](https://github.com/paperandbeyond23-gif/restosignals-mcp): Finds US restaurants and bars 1-6 months before they open by fusing public liquor-license, food-permit and new-business filings into scored venues with owner contact. (Python, official)
 - [Revenue Scout MCP](https://revenuescout.ai/product/agents): Find and review public buying conversations and work with selected leads in a Revenue Scout workspace. (TypeScript, official)
+- [ReviewPromo](https://www.reviewpromo.com/mcp/): Hosted, read-only referral codes and links (ClassPass, Eight Sleep, Rakuten, Lovesac and more) with a plain answer on who the reward actually pays and the terms behind it. (Other, official)
 - [RipSeek](https://ripseek.2cstudio.app/blog/ripseek-mcp): Live odds, expected value and chase cards for Collector Crypt graded trading-card packs on Solana, plus recent pulls and budget estimates; read-only. (TypeScript, official)
 - [RZLT](https://github.com/therzlt/rzlt-mcp): Official hosted MCP server for RZLT, an AI-native growth and marketing agency: services, case studies, a fit check, a free website AI-readiness check and a contact tool. (Other, official)
 - [SaaSCity](https://github.com/nyyhao/saascity-mcp): Audit a homepage before launch, pick launch directories from 1,600+ by DR, link type and price, and list the product on SaaSCity. (JavaScript, official)
@@ -1581,6 +1582,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Tenmomo](https://github.com/tenmomo-sokui): Search US stores for cashback rates and coupon codes, and get a tracked activation link. (PHP, official)
 - [Tenmomo Consumer Fees](https://github.com/ts7fx/tenmomo-consumer-fee-datasets-2026): Query 26 CC BY 4.0 datasets on US consumer fees and retail return policies with an offline Node.js MCP server and CLI. (TypeScript, official)
 - [Tera Ads](https://teraads.co/connect): Meta Ads from Claude, ChatGPT, Cursor or Claude Code with approval before changes, undo for pauses and budgets, and Shopify profit after returns. (Python, official)
+- [TestedPromos](https://testedpromos.com/mcp/): Hosted, read-only promo codes and referral links (Quince, ClassPass, Eight Sleep, Rakuten and more), with each fact checked daily against the brand's own site and returned with its source URL. (Other, official)
 - [Thred MCP](https://www.npmjs.com/package/thred-mcp): Lets Claude, ChatGPT and other MCP clients read and work with a Thred Ledger: invoices, bills, payments, bank transactions, journal entries and reports. (TypeScript, official)
 - [Toolbox POD](https://toolboxpod.com/docs/mcp): Design custom tees and hoodies, see mockups, and order prints made and shipped from Utah: price an order and get a checkout link to pay on toolboxpod.com. (TypeScript, official)
 - [TraderMarketCap](https://tradermarketcap.com/llms.txt): Crypto prices, market caps and volume refreshed about every 10 seconds, with a public source URL for every market; market data needs no API key, and an optional free key adds price alerts. (JavaScript, official)

@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-358 servers.
+360 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Official` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -534,6 +534,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `lead-generation` `restaurants` `sales` `public-records` `remote`
 - **<a href="https://revenuescout.ai/product/agents" target="_blank" rel="noopener noreferrer">Revenue Scout MCP</a>** `Official` `TypeScript` — Find and review public buying conversations and work with selected leads in a Revenue Scout workspace.  
   `sales` `lead-discovery` `public-conversations`
+- **<a href="https://www.reviewpromo.com/mcp/" target="_blank" rel="noopener noreferrer">ReviewPromo</a>** `Official` `Other` — Hosted, read-only referral codes and links (ClassPass, Eight Sleep, Rakuten, Lovesac and more) with a plain answer on who the reward actually pays and the terms behind it.  
+  `referrals` `promo-codes` `shopping` `rewards` `remote`
 - **<a href="https://ripseek.2cstudio.app/blog/ripseek-mcp" target="_blank" rel="noopener noreferrer">RipSeek</a>** `Official` `TypeScript` — Live odds, expected value and chase cards for Collector Crypt graded trading-card packs on Solana, plus recent pulls and budget estimates; read-only.  
   `trading-cards` `collectibles` `solana` `odds` `remote`
 - **<a href="https://github.com/therzlt/rzlt-mcp" target="_blank" rel="noopener noreferrer">RZLT</a>** `Official` `Other` — Official hosted MCP server for RZLT, an AI-native growth and marketing agency: services, case studies, a fit check, a free website AI-readiness check and a contact tool.  
@@ -652,6 +654,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `consumer-fees` `return-policies` `retail` `offline`
 - **<a href="https://teraads.co/connect" target="_blank" rel="noopener noreferrer">Tera Ads</a>** `Official` `Python` — Meta Ads from Claude, ChatGPT, Cursor or Claude Code with approval before changes, undo for pauses and budgets, and Shopify profit after returns.  
   `meta-ads` `advertising` `shopify` `ecommerce` `remote`
+- **<a href="https://testedpromos.com/mcp/" target="_blank" rel="noopener noreferrer">TestedPromos</a>** `Official` `Other` — Hosted, read-only promo codes and referral links (Quince, ClassPass, Eight Sleep, Rakuten and more), with each fact checked daily against the brand's own site and returned with its source URL.  
+  `promo-codes` `referrals` `shopping` `coupons` `remote`
 - **<a href="https://www.npmjs.com/package/thred-mcp" target="_blank" rel="noopener noreferrer">Thred MCP</a>** `Official` `TypeScript` — Lets Claude, ChatGPT and other MCP clients read and work with a Thred Ledger: invoices, bills, payments, bank transactions, journal entries and reports.  
   `accounting` `bookkeeping` `invoices` `finance`
 - **<a href="https://toolboxpod.com/docs/mcp" target="_blank" rel="noopener noreferrer">Toolbox POD</a>** `Official` `TypeScript` — Design custom tees and hoodies, see mockups, and order prints made and shipped from Utah: price an order and get a checkout link to pay on toolboxpod.com. (<a href="https://github.com/Toolbox-POD/toolbox-pod-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
