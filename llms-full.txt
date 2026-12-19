@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1701 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1707 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -9747,6 +9747,22 @@ Official Revid server to research viral TikTok, YouTube, Instagram and X videos,
 - Transport: streamable-http
 - Streamable HTTP endpoint: https://www.revid.ai/api/mcp
 
+### Ringback
+
+Estimates what missed calls cost a local service business from its own numbers and explains Ringback's missed-call text-back; customers can list their missed calls and sent texts with a personal token.
+
+- URL: https://ringback.0xpi.com/
+- Language: JavaScript
+- Provider: 0xpi
+- Official: yes
+- Tags: missed-calls, sms, small-business
+- Category: Communication and Productivity
+- License: proprietary
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: none, api-key
+- Streamable HTTP endpoint: https://ringback.0xpi.com/mcp
+
 ### Rinhelp
 
 Answer, note, assign, triage and close Rinhelp help desk conversations, search knowledge, publish help center articles, and find Shopify orders and Stripe customers; refunds and cancellations wait for a teammate's approval.
@@ -9777,6 +9793,21 @@ Use keyword research, competitor insights, brand voice, and context from your wo
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://mcp.robowrite.ai/mcp
+
+### Scholarize
+
+Study tools for students over MCP: study plans, thesis statements, citations and an AI tutor from Scholarize.
+
+- URL: https://scholar.0xpi.com/
+- Language: JavaScript
+- Provider: 0xpi
+- Official: yes
+- Tags: education, study, citations, students
+- Category: Communication and Productivity
+- License: proprietary
+- Pricing: freemium
+- Transport: streamable-http
+- Streamable HTTP endpoint: https://scholar.0xpi.com/api/mcp
 
 ### ScrapeAtlas
 
@@ -17890,6 +17921,22 @@ AI accounting MCP server: query your live AccountsOS books (balances, transactio
 - Transport: streamable-http
 - Streamable HTTP endpoint: https://accounts-os.com/api/mcp/plugin
 
+### AdCreator AI
+
+Makes a finished 1080x1080 product ad image from a public product photo, or up to 10 ad headlines labelled by persuasion technique, for Shopify and online store owners.
+
+- URL: https://adcreator-ai.com/
+- Language: JavaScript
+- Provider: 0xpi
+- Official: yes
+- Tags: advertising, shopify, ecommerce, ad-creative
+- Category: Finance, Commerce, and Business Apps
+- License: proprietary
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://adcreator-ai.com/mcp-ads
+
 ### Add to CRM
 
 Find work contact details and add people and companies to your own CRM from Claude, ChatGPT and other assistants. Checks for duplicates first and uses your field mapping and tags. Works with 29+ CRMs.
@@ -18030,6 +18077,22 @@ Hosted MCP server with one catalog of data tasks: company and people enrichment,
 - Category: Finance, Commerce, and Business Apps
 - Transport: streamable-http
 - Streamable HTTP endpoint: https://mcp.ahel.ai
+
+### AI Site Builder
+
+Turns a one-sentence description of a small local business into a link to a complete website preview that can be claimed and published on a paid plan.
+
+- URL: https://sitebuilder.adcreator-ai.com/
+- Language: JavaScript
+- Provider: 0xpi
+- Official: yes
+- Tags: website-builder, small-business, local-business
+- Category: Finance, Commerce, and Business Apps
+- License: proprietary
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://sitebuilder.adcreator-ai.com/mcp
 
 ### AI Training Pay
 
@@ -22008,6 +22071,22 @@ Spend guardrails for AI agents: check payments, track budgets, catch duplicates,
 - Verified: 2026-11-10
 - Streamable HTTP endpoint: https://screwtape.ai/mcp
 
+### SDSentry
+
+Searches manufacturer safety data sheets (SDS) with each sheet's printed revision date, explains GHS pictograms, and gives OSHA HazCom 2024 compliance dates; customers can read their own SDS binder with a personal token.
+
+- URL: https://sdsentry.0xpi.com/
+- Language: JavaScript
+- Provider: 0xpi
+- Official: yes
+- Tags: sds, osha, hazcom, safety, compliance
+- Category: Finance, Commerce, and Business Apps
+- License: proprietary
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: none, api-key
+- Streamable HTTP endpoint: https://sdsentry.0xpi.com/mcp
+
 ### SecureLend Underwriting
 
 Remote MCP for credit desks: open a credit file, chase gaps, screen sanctions, draft a cited memo. Person decides.
@@ -24943,6 +25022,21 @@ Zero-auth remote freight engineering MCP server by Strong Tower Consulting (sinc
 - Transport: streamable-http
 - Auth: none
 - Streamable HTTP endpoint: https://strongtoweronline.com/mcp
+
+### tariffmonitor-mcp
+
+Looks up US HTS codes and estimates stacked US import duty (MFN, Section 301 and Section 232) by country of origin.
+
+- URL: https://github.com/daleweaver1981/tariffmonitor-mcp
+- Language: JavaScript
+- Provider: 0xpi
+- Official: yes
+- Tags: tariffs, hts, customs, trade, import
+- Category: Logistics and Shipping
+- Pricing: free
+- Transport: stdio
+- Auth: none
+- Install: npx tariffmonitor-mcp
 
 ### TruckerFetch
 

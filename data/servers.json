@@ -19610,6 +19610,31 @@
     ]
   },
   {
+    "name": "AI Site Builder",
+    "url": "https://sitebuilder.adcreator-ai.com/",
+    "description": "Turns a one-sentence description of a small local business into a link to a complete website preview that can be claimed and published on a paid plan.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "0xpi",
+    "tags": [
+      "website-builder",
+      "small-business",
+      "local-business"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://sitebuilder.adcreator-ai.com/mcp"
+    }
+  },
+  {
     "name": "Revyl",
     "url": "https://docs.revyl.com/agents/mcp",
     "description": "Hosted server that gives coding agents cloud iOS simulators, Android emulators, web browsers and macOS computers: start a device session, carry out and check plain-language steps with screenshots, and run or create end-to-end tests.",
@@ -19637,6 +19662,60 @@
     ],
     "endpoints": {
       "streamableHttp": "https://backend.revyl.ai/api/v1/mcp"
+    }
+  },
+  {
+    "name": "tariffmonitor-mcp",
+    "url": "https://github.com/daleweaver1981/tariffmonitor-mcp",
+    "description": "Looks up US HTS codes and estimates stacked US import duty (MFN, Section 301 and Section 232) by country of origin.",
+    "category": "logistics-and-shipping",
+    "language": "JavaScript",
+    "provider": "0xpi",
+    "tags": [
+      "tariffs",
+      "hts",
+      "customs",
+      "trade",
+      "import"
+    ],
+    "official": true,
+    "repository": "https://github.com/daleweaver1981/tariffmonitor-mcp",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "tariffmonitor-mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
+    "name": "Ringback",
+    "url": "https://ringback.0xpi.com/",
+    "description": "Estimates what missed calls cost a local service business from its own numbers and explains Ringback's missed-call text-back; customers can list their missed calls and sent texts with a personal token.",
+    "category": "communication-and-productivity",
+    "language": "JavaScript",
+    "provider": "0xpi",
+    "tags": [
+      "missed-calls",
+      "sms",
+      "small-business"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none",
+      "api-key"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://ringback.0xpi.com/mcp"
     }
   },
   {
@@ -19669,6 +19748,57 @@
     ]
   },
   {
+    "name": "SDSentry",
+    "url": "https://sdsentry.0xpi.com/",
+    "description": "Searches manufacturer safety data sheets (SDS) with each sheet's printed revision date, explains GHS pictograms, and gives OSHA HazCom 2024 compliance dates; customers can read their own SDS binder with a personal token.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "0xpi",
+    "tags": [
+      "sds",
+      "osha",
+      "hazcom",
+      "safety",
+      "compliance"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none",
+      "api-key"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://sdsentry.0xpi.com/mcp"
+    }
+  },
+  {
+    "name": "Scholarize",
+    "url": "https://scholar.0xpi.com/",
+    "description": "Study tools for students over MCP: study plans, thesis statements, citations and an AI tutor from Scholarize.",
+    "category": "communication-and-productivity",
+    "language": "JavaScript",
+    "provider": "0xpi",
+    "tags": [
+      "education",
+      "study",
+      "citations",
+      "students"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://scholar.0xpi.com/api/mcp"
+    }
+  },
+  {
     "name": "RAG Eval MCP Server",
     "url": "https://github.com/rxlee123/rag-eval-mcp-server",
     "description": "Offline MCP tools for evaluating RAG retrieval metrics, chunk quality, groundedness, and run-to-run changes.",
@@ -19694,6 +19824,32 @@
     "install": {
       "command": "docker",
       "package": "ghcr.io/rxlee123/rag-eval-mcp-server:1.0.3"
+    }
+  },
+  {
+    "name": "AdCreator AI",
+    "url": "https://adcreator-ai.com/",
+    "description": "Makes a finished 1080x1080 product ad image from a public product photo, or up to 10 ad headlines labelled by persuasion technique, for Shopify and online store owners.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "0xpi",
+    "tags": [
+      "advertising",
+      "shopify",
+      "ecommerce",
+      "ad-creative"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://adcreator-ai.com/mcp-ads"
     }
   },
   {

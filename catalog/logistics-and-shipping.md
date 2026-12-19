@@ -4,7 +4,7 @@
 
 Freight and parcel shipping, carrier rates, shipment tracking, and supply chain operations.
 
-7 servers.
+8 servers.
 
 - **<a href="https://atlasverified.ai" target="_blank" rel="noopener noreferrer">Atlas Verified</a>** `Official` `TypeScript` — Verify suppliers and certifications, review trade documents, and track shipments across global trade and logistics through Atlas Verified’s hosted MCP endpoint.  
   `trade` `logistics` `suppliers` `certifications` `shipments`
@@ -16,6 +16,8 @@ Freight and parcel shipping, carrier rates, shipment tracking, and supply chain 
   `logistics` `shipping` `3d-bin-packing` `ecommerce` `eu-ppwr`
 - **<a href="https://strongtoweronline.com/mcp-server" target="_blank" rel="noopener noreferrer">Strong Tower Consulting Freight &amp; AI</a>** `Official` `JavaScript` — Zero-auth remote freight engineering MCP server by Strong Tower Consulting (since 2008): FMCSA carrier safety, 12-point fraud audit, Class 7/8 VIN recalls, weekly EIA diesel FSC, ANSI X12 EDI, and LTL density. (<a href="https://github.com/stjmelliott/strong-tower-freight-ai-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `freight` `logistics` `trucking` `edi` `remote`
+- **<a href="https://github.com/daleweaver1981/tariffmonitor-mcp" target="_blank" rel="noopener noreferrer">tariffmonitor-mcp</a>** `Official` `JavaScript` — Looks up US HTS codes and estimates stacked US import duty (MFN, Section 301 and Section 232) by country of origin.  
+  `tariffs` `hts` `customs` `trade` `import`
 - **<a href="https://github.com/truckerfetch/truckerfetch-mcp" target="_blank" rel="noopener noreferrer">TruckerFetch</a>** `Official` `JavaScript` — Research U.S. motor carriers, published operating authority, and observed insurance filings with source dates.  
   `logistics` `fmcsa` `carrier-research` `insurance`
 - **<a href="https://www.weeple.in/tools/mcp-server" target="_blank" rel="noopener noreferrer">Weeple Logistics Tools</a>** `Official` `JavaScript` — Free hosted MCP server with 217 logistics calculators (CFT, CBM, freight, customs duty), India pincode search, and transport quote links. (<a href="https://github.com/peeyushx/weeple-mcp" target="_blank" rel="noopener noreferrer">source</a>)  

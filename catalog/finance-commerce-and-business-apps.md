@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-366 servers.
+369 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Official` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -14,6 +14,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `jobs` `sales` `recruiting` `oauth` `remote`
 - **<a href="https://github.com/thriveventurelabs/accountsos-mcp-server" target="_blank" rel="noopener noreferrer">AccountsOS</a>** `Official` `TypeScript` — AI accounting MCP server: query your live AccountsOS books (balances, transactions, VAT, deadlines, invoices, documents) from any MCP client.  
   `accounting` `vat` `bookkeeping` `invoices`
+- **<a href="https://adcreator-ai.com/" target="_blank" rel="noopener noreferrer">AdCreator AI</a>** `Official` `JavaScript` — Makes a finished 1080x1080 product ad image from a public product photo, or up to 10 ad headlines labelled by persuasion technique, for Shopify and online store owners.  
+  `advertising` `shopify` `ecommerce` `ad-creative`
 - **<a href="https://github.com/crm-inputs/mcp" target="_blank" rel="noopener noreferrer">Add to CRM</a>** `Official` `Other` — Find work contact details and add people and companies to your own CRM from Claude, ChatGPT and other assistants. Checks for duplicates first and uses your field mapping and tags. Works with 29+ CRMs.  
   `crm` `sales` `contact-enrichment` `remote` `oauth`
 - **<a href="https://github.com/0xcuy/adexto" target="_blank" rel="noopener noreferrer">ADEXTO</a>** `Official` `TypeScript` — Bonding-curve token markets on Monad, Arbitrum One, Base, Robinhood Chain and 0G: list and price markets, buy with USDC on Base over x402, and prepare launch, stake and claim transactions for your own key.  
@@ -34,6 +36,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `payments` `x402` `stablecoins` `remote`
 - **<a href="https://github.com/ahel-technologies/ahel" target="_blank" rel="noopener noreferrer">Ahel</a>** `Official` `TypeScript` — Hosted MCP server with one catalog of data tasks: company and people enrichment, work email finding, SEO and SERP data, social media data and EU business registers, priced per call.  
   `enrichment` `seo` `social-media` `remote` `oauth`
+- **<a href="https://sitebuilder.adcreator-ai.com/" target="_blank" rel="noopener noreferrer">AI Site Builder</a>** `Official` `JavaScript` — Turns a one-sentence description of a small local business into a link to a complete website preview that can be claimed and published on a paid plan.  
+  `website-builder` `small-business` `local-business`
 - **<a href="https://www.aitrainingpay.com/developers" target="_blank" rel="noopener noreferrer">AI Training Pay</a>** `Official` `TypeScript` — Search open AI training jobs and the hourly pay each listing states, read from the public job boards of 16 platforms, with pay medians by field and platform; no key needed.  
   `jobs` `pay` `ai-training` `open-data` `remote`
 - **<a href="https://www.airmerce.software/ai-assistant/" target="_blank" rel="noopener noreferrer">Airmerce</a>** `Official` `Python` — Find Temu products, estimate margin after eBay fees, and prepare eBay listing drafts for review.  
@@ -564,6 +568,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `fragrance` `perfume` `shopping` `read-only` `remote`
 - **<a href="https://screwtape.ai" target="_blank" rel="noopener noreferrer">Screwtape.ai</a>** `Official` `TypeScript` — Spend guardrails for AI agents: check payments, track budgets, catch duplicates, and issue signed receipts.  
   `spend` `budget` `receipts` `agents` `guardrails`
+- **<a href="https://sdsentry.0xpi.com/" target="_blank" rel="noopener noreferrer">SDSentry</a>** `Official` `JavaScript` — Searches manufacturer safety data sheets (SDS) with each sheet's printed revision date, explains GHS pictograms, and gives OSHA HazCom 2024 compliance dates; customers can read their own SDS binder with a personal token.  
+  `sds` `osha` `hazcom` `safety` `compliance`
 - **<a href="https://github.com/SecureLend/mcp-underwriting" target="_blank" rel="noopener noreferrer">SecureLend Underwriting</a>** `Official` `TypeScript` — Remote MCP for credit desks: open a credit file, chase gaps, screen sanctions, draft a cited memo. Person decides.  
   `underwriting` `lending` `credit` `finance` `remote`
 - **<a href="https://github.com/send21io/mcp" target="_blank" rel="noopener noreferrer">send21</a>** `Official` `Other` — Create non-custodial crypto pay links and payment drafts in BTC, USDC, USDT, EURC, SOL or ETH; the payer signs in their own wallet.  
