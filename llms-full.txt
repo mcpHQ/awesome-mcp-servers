@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1813 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1814 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -22715,6 +22715,20 @@ Remote read-only server for searching AliExpress in 21 languages, returning list
 - Transport: streamable-http
 - Auth: none
 - Streamable HTTP endpoint: https://onefindme.com/mcp
+
+### Open Shop
+
+Remote MCP server for the Open Shop online store for replacement parts. Lets an agent find parts matched to a specific car, garage door opener or device, check fit, quote an order, create a checkout link and check order status.
+
+- URL: https://buyopenshop.com/for-agents
+- Language: Other
+- Provider: Open Shop
+- Backing: vendor
+- Tags: ecommerce, shopping, replacement-parts, remote
+- Category: Finance, Commerce, and Business Apps
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://buyopenshop.com/mcp
 
 ### OpenCart Greece
 

@@ -15310,6 +15310,30 @@
     "backing": "community"
   },
   {
+    "name": "Open Shop",
+    "url": "https://buyopenshop.com/for-agents",
+    "description": "Remote MCP server for the Open Shop online store for replacement parts. Lets an agent find parts matched to a specific car, garage door opener or device, check fit, quote an order, create a checkout link and check order status.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "Open Shop",
+    "tags": [
+      "ecommerce",
+      "shopping",
+      "replacement-parts",
+      "remote"
+    ],
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://buyopenshop.com/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Obsidian MCP Server",
     "url": "https://github.com/MarkusPfundstein/mcp-obsidian",
     "description": "Search and read notes from local Obsidian vaults.",
