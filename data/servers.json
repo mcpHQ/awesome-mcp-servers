@@ -19949,6 +19949,33 @@
     ]
   },
   {
+    "name": "Customermates",
+    "url": "https://customermates.com/en/docs/mcp",
+    "description": "Open-source CRM for following up on every client conversation: read and update records, deals and knowledge base pages, and save reply drafts for review from any MCP client.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "Customermates",
+    "tags": [
+      "crm",
+      "sales",
+      "remote",
+      "oauth"
+    ],
+    "official": true,
+    "endpoints": {
+      "streamableHttp": "https://customermates.com/api/v1/mcp"
+    },
+    "repository": "https://github.com/customermates/customermates",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "Waspes",
     "url": "https://waspes.com/api",
     "description": "AI website builder, 3D model generator, and Roblox Studio asset pipeline MCP server.",
