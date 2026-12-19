@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1649 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1650 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -12338,6 +12338,22 @@ Search and inspect portable agent skills through read-only hosted MCP; execution
 - License: Apache-2.0
 - Transport: streamable-http
 - Streamable HTTP endpoint: https://api.runx.ai/mcp
+
+### Rush
+
+Hand a task to a Rush agent that runs in its own cloud sandbox, then wait for it, reply to it, stop it and read its result (a pull request with checks, a report or files) through a hosted MCP server with OAuth sign-in.
+
+- URL: https://getrush.ai/docs/concepts/mcp-server/
+- Language: TypeScript
+- Provider: Phoenix
+- Official: yes
+- Tags: agents, cloud, pull-requests, remote, oauth
+- Category: AI, Agents, and Memory
+- Repository: https://github.com/phnx-labs/rush-mcp
+- License: MIT
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://api.phoenix.so/mcp
 
 ### SandBase CLI
 

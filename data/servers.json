@@ -17829,33 +17829,6 @@
     "pricing": "paid"
   },
   {
-    "name": "Rush",
-    "url": "https://getrush.ai/docs/concepts/mcp-server/",
-    "description": "Hand a task to a Rush agent that runs in its own cloud sandbox, then wait for it, reply to it, stop it and read its result (a pull request with checks, a report or files) through a hosted MCP server with OAuth sign-in.",
-    "category": "ai-agents-and-memory",
-    "language": "TypeScript",
-    "provider": "Phoenix",
-    "tags": [
-      "agents",
-      "cloud",
-      "pull-requests",
-      "remote",
-      "oauth"
-    ],
-    "official": true,
-    "repository": "https://github.com/phnx-labs/rush-mcp",
-    "license": "MIT",
-    "endpoints": {
-      "streamableHttp": "https://api.phoenix.so/mcp"
-    },
-    "transport": [
-      "streamable-http"
-    ],
-    "auth": [
-      "oauth"
-    ]
-  },
-  {
     "name": "Korean Romanize",
     "url": "https://korean-romanize.pages.dev/mcp",
     "description": "Remote MCP server with one romanize tool that converts Korean Hangul addresses, place names and personal names to the official Revised Romanization of Korean; free and needs no account.",
@@ -18921,6 +18894,33 @@
     ],
     "auth": [
       "none"
+    ]
+  },
+  {
+    "name": "Rush",
+    "url": "https://getrush.ai/docs/concepts/mcp-server/",
+    "description": "Hand a task to a Rush agent that runs in its own cloud sandbox, then wait for it, reply to it, stop it and read its result (a pull request with checks, a report or files) through a hosted MCP server with OAuth sign-in.",
+    "category": "ai-agents-and-memory",
+    "language": "TypeScript",
+    "provider": "Phoenix",
+    "tags": [
+      "agents",
+      "cloud",
+      "pull-requests",
+      "remote",
+      "oauth"
+    ],
+    "official": true,
+    "repository": "https://github.com/phnx-labs/rush-mcp",
+    "license": "MIT",
+    "endpoints": {
+      "streamableHttp": "https://api.phoenix.so/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
     ]
   },
   {
