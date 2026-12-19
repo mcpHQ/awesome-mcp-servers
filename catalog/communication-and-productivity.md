@@ -4,7 +4,7 @@
 
 Integrate chat, email, calendars, and team collaboration tools.
 
-229 servers.
+231 servers.
 
 - **<a href="https://github.com/radres/call-me" target="_blank" rel="noopener noreferrer">/call-me</a>** `Python` — Hosted MCP server that rings the user's iPhone, reads the agent's question aloud and returns the spoken answer as text; it can also text. Needs the /call-me iPhone app (paid subscription).  
   `phone-call` `voice` `notifications` `human-in-the-loop` `ios`
@@ -350,6 +350,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `email` `cold-email` `outreach` `mailboxes` `remote`
 - **<a href="https://github.com/Sequenzy/mcp" target="_blank" rel="noopener noreferrer">Sequenzy</a>** `Official` `TypeScript` — Manage email contacts, campaigns, automation sequences, transactional email and analytics.  
   `email` `marketing` `automation`
+- **<a href="https://github.com/KishSiva/luma-events-mcp" target="_blank" rel="noopener noreferrer">SF Tech Events (Luma)</a>** `JavaScript` — Remote, read-only MCP server to search upcoming San Francisco tech events from Luma (AI meetups, hackathons, founder and investor events) by keyword, topic, date and price.  
+  `events` `luma` `san-francisco` `remote`
 - **<a href="https://shager.ai/agents" target="_blank" rel="noopener noreferrer">Shager</a>** `Official` `TypeScript` — Hosted MCP server that lets an assistant schedule one post to many social accounts, each network at its own hour, answer comments, run auto-replies and report views, likes and clicks per post. (<a href="https://github.com/shagerai/shager-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `social-media` `scheduling` `analytics` `remote` `oauth`
 - **<a href="https://github.com/shipmail-to/shipmail-mcp" target="_blank" rel="noopener noreferrer">Shipmail</a>** `Official` `TypeScript` — Business email on your own domain for people and AI agents: read, search, send and reply, and manage domains, mailboxes, inbox rules, calendars, newsletters and webhooks.  
@@ -408,6 +410,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `email` `temporary-email` `otp` `mcp`
 - **<a href="https://github.com/rescue888/temple-protocol" target="_blank" rel="noopener noreferrer">Temple Board</a>** `Python` — Git-native personal task board and exchange hub with escrowed credits and an append-only hash-chained ledger. Stdio MCP server with 10 tools for agents; run `python mcp_server.py --root /path/to/board` (Python 3.9+, stdlib only).  
   `task-board` `git` `credits` `ai-agents`
+- **<a href="https://textbee.dev/docs/agents/mcp" target="_blank" rel="noopener noreferrer">textbee</a>** `Official` `TypeScript` — Send and read SMS through your own Android phone and number, check delivery status, answer conversations and use saved message templates. (<a href="https://github.com/textbee/textbee-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `sms` `android` `messaging` `remote` `oauth`
 - **<a href="https://jointextkit.com/docs/mcp" target="_blank" rel="noopener noreferrer">TextKit</a>** `Official` `TypeScript` — Hosted MCP server to send and receive SMS, verify phone numbers, buy US and Canada numbers, and manage contacts, segments, broadcasts and automations.  
   `sms` `phone-verification` `messaging` `remote`
 - **<a href="https://github.com/TextUnited/mcp-server-textunited" target="_blank" rel="noopener noreferrer">TextUnited MCP</a>** `Official` `Other` — Translate content, look up approved terminology, use style guides, and manage translation projects.  

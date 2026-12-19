@@ -4,7 +4,7 @@
 
 Repositories, CI/CD, observability, and coding workflows for software teams.
 
-168 servers.
+169 servers.
 
 - **<a href="https://github.com/harness/mcp-server" target="_blank" rel="noopener noreferrer">Harness MCP Server</a>** `Official` `TypeScript` — Official Harness.io MCP server for CI/CD pipelines, deployments, GitOps, and platform engineering workflows.  
   `harness` `cicd` `devops`
@@ -272,6 +272,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `api` `documentation` `sanctions` `sandbox`
 - **<a href="https://sandscale.dev/sandboxes/mcp" target="_blank" rel="noopener noreferrer">Sandscale</a>** `Official` `Other` — Hosted MCP server that lets an agent create a Firecracker microVM sandbox, run commands in it, move files in and out, and stop it, with every call recorded in an audit log.  
   `sandbox` `microvm` `code-execution` `remote`
+- **<a href="https://scriptsold.com/scan/" target="_blank" rel="noopener noreferrer">Scriptsold</a>** `Official` `JavaScript` — Checks whether a third-party API has shut down, is scheduled to end, moved or is deprecated, with the date and the vendor notice, and lists replacements and rewrites dead calls; keyless remote server. (<a href="https://github.com/OsakaSaul/sunset-watch" target="_blank" rel="noopener noreferrer">source</a>)  
+  `deprecation` `api-lifecycle` `dependencies` `read-only` `remote`
 - **<a href="https://github.com/semgrep/semgrep/tree/develop/cli/src/semgrep/mcp" target="_blank" rel="noopener noreferrer">Semgrep MCP Server</a>** `Official` `Python` — Run static analysis and security scans on codebases via Semgrep. (<a href="https://github.com/semgrep/semgrep" target="_blank" rel="noopener noreferrer">source</a>)  
   `security` `sast` `code-quality`
 - **<a href="https://docs.sentry.io/product/sentry-mcp/" target="_blank" rel="noopener noreferrer">Sentry MCP Server</a>** `Official` `TypeScript` — Investigate errors, releases, and performance issues in Sentry.  

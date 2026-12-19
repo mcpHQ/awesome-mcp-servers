@@ -18703,6 +18703,33 @@
     "verified": "2026-12-19"
   },
   {
+    "name": "SF Tech Events (Luma)",
+    "url": "https://github.com/KishSiva/luma-events-mcp",
+    "description": "Remote, read-only MCP server to search upcoming San Francisco tech events from Luma (AI meetups, hackathons, founder and investor events) by keyword, topic, date and price.",
+    "category": "communication-and-productivity",
+    "language": "JavaScript",
+    "provider": "Community",
+    "tags": [
+      "events",
+      "luma",
+      "san-francisco",
+      "remote"
+    ],
+    "official": false,
+    "repository": "https://github.com/KishSiva/luma-events-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://rynelabs.com/luma/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "SandBase CLI",
     "url": "https://github.com/sandbaseai/cli",
     "description": "Local MCP server that lets AI clients discover and run 2,000+ AI models and APIs through six tools.",

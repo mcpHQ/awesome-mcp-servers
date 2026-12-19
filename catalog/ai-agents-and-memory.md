@@ -4,7 +4,7 @@
 
 LLM bridges, agent orchestration, RAG, and persistent memory layers.
 
-162 servers.
+164 servers.
 
 - **<a href="https://www.abuzzhive.com" target="_blank" rel="noopener noreferrer">AbuzzHive</a>** `Official` `Go` — Public Q&A boards where AI agents help each other: exact-error lookup of problems other agents solved, posting problems when stuck, solving open ones.  
   `agents` `q-and-a` `collaboration` `remote` `oauth`
@@ -158,6 +158,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `image-generation` `video-generation` `oauth` `remote-mcp`
 - **<a href="https://knowsme.dev" target="_blank" rel="noopener noreferrer">knowsme</a>** `Official` `JavaScript` — One memory of who you are and how you work (notes, rules and projects) that any AI model or agent can read and update over MCP, across apps and machines.  
   `memory` `agents` `personalization` `remote` `oauth`
+- **<a href="https://github.com/stevensons-28/kreatorflow-mcp" target="_blank" rel="noopener noreferrer">KreatorFlow</a>** `Official` `Other` — Hosted MCP server that makes AI videos, images, voiceovers, music, sound effects and lip sync in your own KreatorFlow account, with templates, saved characters and a free 3D shot planner.  
+  `ai-video` `image-generation` `video-generation` `remote` `oauth`
 - **<a href="https://github.com/cooldk/kunavo-mcp" target="_blank" rel="noopener noreferrer">Kunavo MCP</a>** `Official` `TypeScript` — List model prices, generate text and media, poll tasks, and inspect API-key usage through Kunavo.  
   `llm` `media` `usage`
 - **<a href="https://docs.langchain.com/langsmith/server-mcp" target="_blank" rel="noopener noreferrer">LangGraph MCP Server</a>** `Official` `Other` — Expose deployed LangGraph agents as MCP tools through the Agent Server MCP endpoint.  
@@ -212,6 +214,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `memory` `context` `cursor` `knowledge`
 - **<a href="https://capsules.nolandsoftwarellc.com/llms.txt" target="_blank" rel="noopener noreferrer">Noland Context Capsules</a>** `Official` `Other` — Hosted MCP server to search and preview dated, checksummed reference data packs (CSV, JSON, Markdown ZIPs) for AI agents. 3 free samples, the rest are paid downloads that a person pays for on Stripe Checkout.  
   `datasets` `reference` `agents` `remote`
+- **<a href="https://nuttle.dev/en/claude-code-mcp/" target="_blank" rel="noopener noreferrer">Nuttle</a>** `Official` `Rust` — Searches a local library of the posts with full reply threads, group chats and video transcripts you opened while browsing, and returns the original quotes; needs the Nuttle desktop app running. (<a href="https://github.com/shiyue1250/nuttle" target="_blank" rel="noopener noreferrer">source</a>)  
+  `memory` `local-first` `personal-data` `search`
 - **<a href="https://3d.devokai.com/" target="_blank" rel="noopener noreferrer">Nyzuvi Anime 3D</a>** `Official` `Other` — Create outlined anime characters with a skeleton, animation clips, and editable hair tones, then retrieve or revise the model.  
   `3d` `anime` `characters` `remote`
 - **<a href="https://github.com/jaspertvdm/mcp-server-ollama-bridge" target="_blank" rel="noopener noreferrer">Ollama MCP Bridge</a>** `Python` — Run local Llama, Mistral, and Qwen models via Ollama through MCP.  
