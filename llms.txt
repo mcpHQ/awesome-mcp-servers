@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1654 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1655 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1350,6 +1350,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Domain Contact & Tech Stack Enricher](https://apify.com/salmon_chaparral/domain-contact-tech-enricher): Extract emails, phones, social profiles, DNS MX/SPF/DMARC deliverability hygiene, and 70+ website tech-stack signatures via MCP. (TypeScript, official)
 - [DoraFolio](https://dorafolio.zybric.com): EU DORA Register of Information (ITS 2024/2956) remote MCP server for deterministic EBA DPM 4.0 xBRL-CSV error diagnostics and live GLEIF LEI reconciliation. (TypeScript, official)
 - [Dropify](https://github.com/xozxro/dropify-mcp): Looks up the official merch stores Dropify tracks for an artist or brand and returns the page where restock and drop alerts are set. (TypeScript, official)
+- [DutyMeter MCP](https://pypi.org/project/dutymeter-mcp/): Zero-dependency Python stdio MCP server for 2026-2027 cross-border landed cost, US Section 321 repeal, EU EUR 3+2 IOSS duty, supplier origin comparison, and Big-6 de minimis thresholds. (Python, official)
 - [easyrender](https://easyrender.ai/mcp): Turn a product photo into a textured 3D model (GLB), with a free angle-sheet preview, then build with account credits. (TypeScript, official)
 - [Ecommerce Leads](https://getecommerceleads.com/docs/): Look up any ecommerce store by domain for estimated revenue, ad spend, traffic and buying signals; sign in to search 600k+ stores and reveal contacts. (PHP, official)
 - [Edge Signals](https://signals.edge.report): Remote MCP server (streamable HTTP) for live gas fees, token-risk and graded token verdicts, wallet balances, token prices, crypto news brief, Polymarket odds and DeFi funding signals; paid per call in USDC on Base via x402, from $0.001. (TypeScript, official)
