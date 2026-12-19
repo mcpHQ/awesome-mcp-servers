@@ -4,7 +4,7 @@
 
 Query, manage, and explore databases, vector stores, and data warehouses.
 
-20 servers.
+21 servers.
 
 - **<a href="https://github.com/chroma-core/chroma-mcp" target="_blank" rel="noopener noreferrer">Chroma MCP Server</a>** `Official` `Python` — Vector search and embedding storage with Chroma collections.  
   `vector` `embeddings` `rag`
@@ -42,6 +42,8 @@ Query, manage, and explore databases, vector stores, and data warehouses.
   `postgresql` `backups` `migrations`
 - **<a href="https://github.com/Snowflake-Labs/mcp" target="_blank" rel="noopener noreferrer">Snowflake MCP Server</a>** `Official` `Python` — Query Snowflake warehouses and manage data platform resources.  
   `warehouse` `sql` `analytics`
+- **<a href="https://github.com/Kopachelli/socrata-mcp" target="_blank" rel="noopener noreferrer">socrata-mcp</a>** `TypeScript` — Query 88 Socrata government open-data portals through one server: discover datasets, inspect schemas, and run SoQL queries. Free upstream APIs, no keys or accounts.  
+  `open-data` `government` `socrata` `soql` `public-datasets`
 - **<a href="https://github.com/ktanaka101/mcp-server-duckdb" target="_blank" rel="noopener noreferrer">SQLite MCP Server</a>** `Python` — Lightweight SQLite database access for local development workflows.  
   `sqlite` `local` `sql`
 - **<a href="https://github.com/supabase-community/supabase-mcp" target="_blank" rel="noopener noreferrer">Supabase MCP Server</a>** `TypeScript` — Community-maintained integration for Supabase projects, tables, and auth through MCP tools.  
