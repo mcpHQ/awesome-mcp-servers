@@ -21031,6 +21031,43 @@
     "backing": "vendor"
   },
   {
+    "name": "XFeedAPI",
+    "url": "https://xfeedapi.com/docs/hosted-mcp",
+    "description": "Public X (Twitter) data REST API and hosted Streamable HTTP MCP server for profiles, timelines, advanced search, batch tweets, replies, followers, trends, and lists.",
+    "category": "browsers-search-and-web-automation",
+    "language": "TypeScript",
+    "provider": "XFeedAPI",
+    "tags": [
+      "twitter",
+      "x",
+      "social-media",
+      "search",
+      "mcp"
+    ],
+    "repository": "https://github.com/xfeedapi/xfeedapi-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "auth": [
+      "api-key"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.xfeedapi.com/mcp"
+    },
+    "verified": "2026-12-19",
+    "install": {
+      "command": "npx",
+      "package": "xfeedapi-mcp",
+      "env": {
+        "XFEEDAPI_API_KEY": "YOUR_XFEEDAPI_API_KEY"
+      }
+    },
+    "backing": "vendor"
+  },
+  {
     "name": "Moordeck",
     "url": "https://moordeck.com/ai",
     "description": "Local-first isolated Chromium browser workspaces for AI agents, QA, and teams with Zero-CDP Native IPC, 12-tool Local MCP, and a 5-tool stateless remote MCP server.",

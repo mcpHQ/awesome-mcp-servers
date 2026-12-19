@@ -4,7 +4,7 @@
 
 Browse the web, scrape content, search, and automate browser interactions.
 
-186 servers.
+187 servers.
 
 - **<a href="https://github.com/2captcha/2captcha-mcp" target="_blank" rel="noopener noreferrer">2Captcha MCP</a>** `Vendor` `JavaScript` — Scrape pages past anti-bot protection, parse marketplaces into JSON, automate a browser, and solve CAPTCHAs.  
   `scraping` `web` `browser-automation` `captcha`
@@ -368,6 +368,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `social-media` `source-evidence` `remote`
 - **<a href="https://github.com/nirholas/xactions" target="_blank" rel="noopener noreferrer">XActions</a>** `JavaScript` — X/Twitter toolkit with an MCP server, CLI and browser scripts to scrape profiles, followers and tweets, monitor analytics and automate engagement without API fees.  
   `twitter` `scraping` `social-data` `automation`
+- **<a href="https://xfeedapi.com/docs/hosted-mcp" target="_blank" rel="noopener noreferrer">XFeedAPI</a>** `Vendor` `TypeScript` — Public X (Twitter) data REST API and hosted Streamable HTTP MCP server for profiles, timelines, advanced search, batch tweets, replies, followers, trends, and lists. (<a href="https://github.com/xfeedapi/xfeedapi-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `twitter` `x` `social-media` `search` `mcp`
 - **<a href="https://github.com/Xquik-dev/x-twitter-scraper" target="_blank" rel="noopener noreferrer">Xquik MCP Server</a>** `Vendor` `TypeScript` — Search, monitor, and extract X/Twitter data from Xquik through MCP.  
   `twitter` `social-data` `search`
 - **<a href="https://github.com/mambalabsdev/mcp-youtube-channel-transcript-extractor" target="_blank" rel="noopener noreferrer">YouTube Channel Stats Extractor MCP</a>** `Vendor` `TypeScript` — Resolve a company domain or YouTube handle to the channel with subscriber count and channel metadata.  

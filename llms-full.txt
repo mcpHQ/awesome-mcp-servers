@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1795 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1796 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -5713,6 +5713,25 @@ X/Twitter toolkit with an MCP server, CLI and browser scripts to scrape profiles
 - Backing: community
 - Tags: twitter, scraping, social-data, automation
 - Category: Browsers, Search, and Web Automation
+
+### XFeedAPI
+
+Public X (Twitter) data REST API and hosted Streamable HTTP MCP server for profiles, timelines, advanced search, batch tweets, replies, followers, trends, and lists.
+
+- URL: https://xfeedapi.com/docs/hosted-mcp
+- Language: TypeScript
+- Provider: XFeedAPI
+- Backing: vendor
+- Tags: twitter, x, social-media, search, mcp
+- Category: Browsers, Search, and Web Automation
+- Repository: https://github.com/xfeedapi/xfeedapi-mcp
+- License: MIT
+- Pricing: freemium
+- Transport: streamable-http, stdio
+- Auth: api-key
+- Install: npx xfeedapi-mcp
+- Verified: 2026-12-19
+- Streamable HTTP endpoint: https://mcp.xfeedapi.com/mcp
 
 ### Xquik MCP Server
 

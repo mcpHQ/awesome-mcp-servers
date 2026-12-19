@@ -1141,6 +1141,10 @@
         "backing": "vendor"
       },
       {
+        "name": "XFeedAPI",
+        "backing": "vendor"
+      },
+      {
         "name": "YouTube Channel Stats Extractor MCP",
         "backing": "vendor"
       },
