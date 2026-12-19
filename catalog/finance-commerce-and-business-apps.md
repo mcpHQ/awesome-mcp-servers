@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-364 servers.
+365 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Official` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -160,6 +160,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `finance` `bookkeeping` `budgeting` `tax` `remote`
 - **<a href="https://docs.corpusiq.io?utm_source=mcphq&amp;utm_medium=listing" target="_blank" rel="noopener noreferrer">CorpusIQ</a>** `Official` `Other` — Remote MCP server for live business data: read-only retrieval across 40+ connected systems including Stripe, Shopify, QuickBooks, HubSpot and GA4, with source-cited answers and OAuth 2.1 dynamic client registration. (<a href="https://github.com/CorpusIQ/corpusiq-docs" target="_blank" rel="noopener noreferrer">source</a>)  
   `business-data` `crm` `ecommerce` `finance` `remote`
+- **<a href="https://creditable.vc/agents" target="_blank" rel="noopener noreferrer">Creditable</a>** `Official` `JavaScript` — Find pre-seed and seed pitch routes, check startup credit programs and submit founder-approved projects to Creditable. (<a href="https://github.com/FlicLabs/creditable-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `startups` `fundraising` `investors` `remote`
 - **<a href="https://creditunions.fyi" target="_blank" rel="noopener noreferrer">CreditUnions</a>** `TypeScript` — Query federally insured US credit unions from NCUA call report data by city and state: charter, field of membership, assets, members and branches.  
   `credit-unions` `ncua` `banking` `directory`
 - **<a href="https://crevio.co/docs/developer/mcp" target="_blank" rel="noopener noreferrer">Crevio</a>** `Official` `Ruby` — Delegate work to an AI agent that runs your small business (products, orders, customers, email, sites), or run scripts against the Crevio API and 3,000+ connected apps.  

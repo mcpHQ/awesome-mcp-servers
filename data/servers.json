@@ -19472,6 +19472,33 @@
     ]
   },
   {
+    "name": "Creditable",
+    "url": "https://creditable.vc/agents",
+    "description": "Find pre-seed and seed pitch routes, check startup credit programs and submit founder-approved projects to Creditable.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "Creditable",
+    "tags": [
+      "startups",
+      "fundraising",
+      "investors",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/FlicLabs/creditable-mcp",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://creditable.vc/mcp"
+    },
+    "license": "MIT"
+  },
+  {
     "name": "RuleForge MCP",
     "url": "https://github.com/Dreamt-Deer-Waking-Fish/ruleforge-mcp",
     "description": "Local stdio MCP server and CI CLI that audits .cursor/rules, CLAUDE.md, AGENTS.md, and mcp.json for rule conflicts, token bloat, missing guardrails, and leaked secrets.",
