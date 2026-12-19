@@ -37271,7 +37271,7 @@
       "ota"
     ],
     "official": true,
-    "repository": "https://github.com/Cap-go/capgo.app",
+    "repository": "https://github.com/Cap-go/mcp",
     "license": "AGPL-3.0",
     "transport": [
       "streamable-http",
@@ -37285,8 +37285,10 @@
       "package": "@capgo/cli"
     },
     "auth": [
-      "oauth"
-    ]
+      "oauth",
+      "api-key"
+    ],
+    "verified": "2026-12-19"
   },
   {
     "name": "SensAI GSC",

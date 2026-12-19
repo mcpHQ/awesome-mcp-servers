@@ -861,11 +861,12 @@ Capgo: push fixes to your Capacitor users in minutes, build signed iOS and Andro
 - Official: yes
 - Tags: capacitor, mobile, live-updates, ota
 - Category: Developer Tools and Code Intelligence
-- Repository: https://github.com/Cap-go/capgo.app
+- Repository: https://github.com/Cap-go/mcp
 - License: AGPL-3.0
 - Transport: streamable-http, stdio
-- Auth: oauth
+- Auth: oauth, api-key
 - Install: npx @capgo/cli
+- Verified: 2026-12-19
 - Streamable HTTP endpoint: https://api.capgo.app/mcp
 
 ### Chain.Love MCP
