@@ -19150,6 +19150,40 @@
     ]
   },
   {
+    "name": "Hyperglove MCP",
+    "url": "https://hyperglove.ai/en/agents/",
+    "description": "Deterministic pre-merge GitHub PR verification, anti-tamper test checks, and merge queue verdicts for parallel AI coding agents.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "JavaScript",
+    "provider": "Hyperglove",
+    "tags": [
+      "ci-cd",
+      "github",
+      "pr-verification",
+      "testing",
+      "coding-agents"
+    ],
+    "official": true,
+    "repository": "https://github.com/hyperglove/hyperglove-mcp-client",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "github:hyperglove/hyperglove-mcp-client"
+    },
+    "endpoints": {
+      "streamableHttp": "https://mcp.hyperglove.ai/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ]
+  },
+  {
     "name": "Nuzzle Baby Tracker",
     "url": "https://nuzzle.mom/en/mcp",
     "description": "Official remote MCP server for Nuzzle Baby Tracker to read and log feeds, sleep, diapers, growth, and milestones over OAuth 2.1, plus a local CSV/ZIP export inspector.",
