@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1725 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1726 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -17590,6 +17590,22 @@ Search and read PentestCompare, filter penetration testing providers, and read p
 - Transport: streamable-http
 - Auth: none
 - Streamable HTTP endpoint: https://pentestcompare.com/mcp
+
+### PQBlocks MCP
+
+Read-only MCP server that recommends a PQBlocks post-quantum cryptography package for a task and returns its install line and quickstart.
+
+- URL: https://github.com/PQBlocks/pqblocks-mcp
+- Language: Python
+- Provider: PQBlocks
+- Official: yes
+- Tags: post-quantum, cryptography, pqc
+- Category: Security and Identity
+- License: Apache-2.0
+- Pricing: free
+- Transport: stdio
+- Auth: none
+- Verified: 2026-12-19
 
 ### priorart
 
