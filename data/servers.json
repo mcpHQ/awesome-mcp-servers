@@ -20235,6 +20235,33 @@
     "verified": "2026-12-19"
   },
   {
+    "name": "Typeza",
+    "url": "https://typeza.ai/ai-assistants",
+    "description": "Runs the Typeza socionics personality test in chat and explains how two personality types get along.",
+    "category": "utilities-and-examples",
+    "language": "Other",
+    "provider": "Typeza",
+    "tags": [
+      "personality",
+      "relationships",
+      "socionics",
+      "remote"
+    ],
+    "official": true,
+    "pricing": "freemium",
+    "endpoints": {
+      "streamableHttp": "https://api.typeza.ai/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none",
+      "oauth"
+    ],
+    "verified": "2026-12-19"
+  },
+  {
     "name": "Spaces",
     "url": "https://www.spacesos.com/mcp",
     "repository": "https://github.com/spacesOS-com/spaces-mcp",

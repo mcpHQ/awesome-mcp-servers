@@ -4,7 +4,7 @@
 
 Helpful utilities, templates, and starter servers for learning MCP.
 
-112 servers.
+113 servers.
 
 - **<a href="https://www.npmjs.com/package/@500toolbox/mcp" target="_blank" rel="noopener noreferrer">500Toolbox</a>** `Official` `JavaScript` — Hosted MCP server exposing 30 tools for PDF and image processing, file and data conversion, web and SEO checks, text and developer utilities, and calculators.  
   `pdf` `image-processing` `file-conversion` `seo` `calculators`
@@ -208,6 +208,8 @@ Helpful utilities, templates, and starter servers for learning MCP.
   `immigration` `visas` `travel` `remote`
 - **<a href="https://www.typematchup.org/about" target="_blank" rel="noopener noreferrer">TypeMatchup</a>** `TypeScript` — Looks up Pokémon and calculates attack multipliers and defensive profiles for single or dual types. (<a href="https://github.com/lincyang720/type-chart-calculator" target="_blank" rel="noopener noreferrer">source</a>)  
   `pokemon` `gaming` `type-effectiveness`
+- **<a href="https://typeza.ai/ai-assistants" target="_blank" rel="noopener noreferrer">Typeza</a>** `Official` `Other` — Runs the Typeza socionics personality test in chat and explains how two personality types get along.  
+  `personality` `relationships` `socionics` `remote`
 - **<a href="https://unmerge.app/docs/mcp" target="_blank" rel="noopener noreferrer">Unmerge</a>** `Official` `TypeScript` — Split a flat image into separate transparent PNG layers through a remote MCP server; pay with Unmerge credits via API key. (<a href="https://github.com/unmerge-app/unmerge-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `image-editing` `png-layers` `transparency` `remote`
 - **<a href="https://valmera.io/mcp" target="_blank" rel="noopener noreferrer">Valmera MCP Server</a>** `Official` `Python` — Edit existing video footage through an OAuth-authenticated MCP connection, review cuts and captions, request revisions, and export a finished MP4. (<a href="https://github.com/ABO3SKRALMASAOODI/valmera-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
