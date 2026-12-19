@@ -19744,6 +19744,41 @@
     "verified": "2026-12-19"
   },
   {
+    "name": "Kugu",
+    "url": "https://kugu.ai/developers/mcp/",
+    "description": "Generate coordinated 1320x2868 iPhone App Store screenshots from an App Store URL or three captures.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "JavaScript",
+    "provider": "Kugu",
+    "tags": [
+      "app-store",
+      "screenshots",
+      "ios",
+      "design",
+      "images"
+    ],
+    "official": true,
+    "repository": "https://github.com/kugu-ai/kugu-cli",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@kuguai/cli"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://kugu.ai/mcp"
+    },
+    "verified": "2026-12-19"
+  },
+  {
     "name": "Myrlin Studio",
     "url": "https://myrlin.io/docs/mcp",
     "description": "Remote MCP server for building, editing, animating, and exporting 3D models for Minecraft, Hytale, and 3D printing via Myrlin Core 2.8.",
