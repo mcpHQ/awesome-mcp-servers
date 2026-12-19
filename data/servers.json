@@ -19941,6 +19941,39 @@
     "verified": "2026-12-19"
   },
   {
+    "name": "Fulcra Context",
+    "url": "https://github.com/fulcradynamics/fulcra-context-mcp",
+    "description": "Query your personal health, sleep, workout, location, calendar and annotation data stored in Fulcra, with OAuth-scoped access.",
+    "category": "ai-agents-and-memory",
+    "language": "Python",
+    "provider": "Fulcra Dynamics",
+    "tags": [
+      "health",
+      "personal-data",
+      "wearables",
+      "calendar",
+      "location"
+    ],
+    "official": true,
+    "repository": "https://github.com/fulcradynamics/fulcra-context-mcp",
+    "license": "Apache-2.0",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.fulcradynamics.com/mcp"
+    },
+    "install": {
+      "command": "uvx",
+      "package": "fulcra-context-mcp"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "verified": "2026-12-19"
+  },
+  {
     "name": "PQBlocks MCP",
     "url": "https://github.com/PQBlocks/pqblocks-mcp",
     "description": "Read-only MCP server that recommends a PQBlocks post-quantum cryptography package for a task and returns its install line and quickstart.",
