@@ -20404,6 +20404,36 @@
     "verified": "2026-12-19"
   },
   {
+    "name": "SeoByAgents",
+    "url": "https://seobyagents.com/docs",
+    "description": "Hosted keyword research, SERP analysis, rank tracking and AI visibility tools with per-call prices and account spending limits.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "SeoByAgents",
+    "tags": [
+      "seo",
+      "keywords",
+      "rank-tracking",
+      "ai-visibility",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/SeoByAgents/seobyagents",
+    "license": "proprietary",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://seobyagents.com/mcp"
+    },
+    "auth": [
+      "api-key",
+      "oauth"
+    ],
+    "verified": "2026-12-19"
+  },
+  {
     "name": "Moltskin Browser",
     "url": "https://github.com/yushui2022/Moltskin-Browser",
     "description": "Local MCP server that drives isolated Chromium profiles with separate sessions, cookies, and proxies.",

@@ -4,7 +4,7 @@
 
 Analytics platforms, monitoring, and business intelligence tooling.
 
-222 servers.
+223 servers.
 
 - **<a href="https://github.com/10ml-com/perfume-finder-mcp" target="_blank" rel="noopener noreferrer">10ML Perfume Finder</a>** `Official` `Other` — Free perfume knowledge for AI assistants: notes, accords and families for 6,000+ perfumes, similar scents and decant prices. Remote, read-only, no key.  
   `perfume` `fragrance` `reference-data` `remote`
@@ -346,6 +346,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `google-search-console` `seo` `search-analytics` `stdio`
 - **<a href="https://github.com/CancelYourSaas/seo-mcp" target="_blank" rel="noopener noreferrer">seo-mcp</a>** `TypeScript` — SEO and AI-search ranking server: Google Search Console, GA4, Bing Webmaster and IndexNow, plus site crawling, page speed, and AI-visibility checks for ChatGPT, Claude and Perplexity.  
   `seo` `search-console` `ga4` `bing` `indexnow`
+- **<a href="https://seobyagents.com/docs" target="_blank" rel="noopener noreferrer">SeoByAgents</a>** `Official` `Other` — Hosted keyword research, SERP analysis, rank tracking and AI visibility tools with per-call prices and account spending limits. (<a href="https://github.com/SeoByAgents/seobyagents" target="_blank" rel="noopener noreferrer">source</a>)  
+  `seo` `keywords` `rank-tracking` `ai-visibility` `remote`
 - **<a href="https://seoclar.com/mcp-tools" target="_blank" rel="noopener noreferrer">SEOclar</a>** `Official` `TypeScript` — Provides keyword research, live SERPs, backlink analysis, site audits, and AI visibility data through a remote MCP server.  
   `seo` `keyword-research` `serp` `backlinks` `site-audit`
 - **<a href="https://seocrawl.ai/mcp" target="_blank" rel="noopener noreferrer">SEOcrawl AI</a>** `Official` `JavaScript` — Hosted MCP server for Google Search Console, GA4, site audits, keyword and page analysis, SEO tasks and AI visibility tracking across AI search engines. (<a href="https://github.com/SEOcrawl/seocrawl-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
