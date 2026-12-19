@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-352 servers.
+353 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Official` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -222,6 +222,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `procurement` `tenders` `remote`
 - **<a href="https://apify.com/apifmcpfactory/eu-vat-validator" target="_blank" rel="noopener noreferrer">EU VAT Validator</a>** `Other` — Bulk-check EU VAT IDs against VIES and return validation details for invoice review.  
   `vat` `vies` `remote`
+- **<a href="https://github.com/velagridlabs/eu-einvoice-mcp" target="_blank" rel="noopener noreferrer">EuroInvoice Shield MCP</a>** `Official` `TypeScript` — Validate EU e-invoice XML against EN 16931 and national rules (XRechnung, KSeF FA(2)/FA(3), Facturae, Veri*factu; Factur-X/ZUGFeRD at EN 16931 core level) with rule IDs, fix guidance and offline format detection.  
+  `e-invoicing` `en16931` `xrechnung` `ksef` `compliance`
 - **<a href="https://www.eventtia.com/mcp-server/" target="_blank" rel="noopener noreferrer">Eventtia</a>** `Official` `Other` — Official Eventtia MCP server to manage events, attendees, registrations, agendas, check-ins and payments on Eventtia from any AI assistant. (<a href="https://github.com/Eventtia/connect-mcp-server" target="_blank" rel="noopener noreferrer">source</a>)  
   `events` `event-management` `registrations` `check-in`
 - **<a href="https://ezseller.smatdesigns.com" target="_blank" rel="noopener noreferrer">EzSeller</a>** `Official` `TypeScript` — Amazon seller operations for AI clients: listing creation and repair, A+ content, pricing, orders, advertising and reports against the seller's own authorized account.  
