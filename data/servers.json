@@ -42262,5 +42262,33 @@
     "auth": [
       "none"
     ]
+  },
+  {
+    "name": "MyHandReading Palmistry",
+    "url": "https://github.com/myhandreading/palmistry-mcp",
+    "description": "Zero-upload Palmistry (Chiromancy) MCP server and Agent Skills for hand shape classification, major palm lines analysis, palm mounts lookup, and compatibility.",
+    "category": "utilities-and-examples",
+    "language": "TypeScript",
+    "provider": "MyHandReading",
+    "tags": [
+      "palmistry",
+      "chiromancy",
+      "hand-reading",
+      "agent-skills"
+    ],
+    "official": true,
+    "repository": "https://github.com/myhandreading/palmistry-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.myhandreading.com/mcp"
+    },
+    "auth": [
+      "none"
+    ]
   }
 ]
