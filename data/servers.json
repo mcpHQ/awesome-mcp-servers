@@ -5168,7 +5168,32 @@
     ]
   },
   {
-    "name": "China Industry Intel",     "url": "https://mcp.chinaindustryintel.com/developers/mcp/",     "description": "Hosted server for independent intelligence on China's industrial economy (EVs, robotics, AI, semiconductors), with article search, summaries and company profiles. Public beta: Oct 2026 snapshot (3 articles, 2 companies), not a live feed.",     "category": "browsers-search-and-web-automation",     "language": "Other",     "provider": "China Industry Intel",     "tags": [       "china",       "industry",       "news",       "company-profiles",       "remote"     ],     "official": true,     "endpoints": {       "streamableHttp": "https://mcp.chinaindustryintel.com/mcp"     },     "transport": [       "streamable-http"     ],     "auth": [       "none"     ]   },   {     "name": "Kineticist",
+    "name": "China Industry Intel",
+    "url": "https://mcp.chinaindustryintel.com/developers/mcp/",
+    "description": "Hosted server for independent intelligence on China's industrial economy (EVs, robotics, AI, semiconductors), with article search, summaries and company profiles. Public beta: Oct 2026 snapshot (3 articles, 2 companies), not a live feed.",
+    "category": "browsers-search-and-web-automation",
+    "language": "Other",
+    "provider": "China Industry Intel",
+    "tags": [
+      "china",
+      "industry",
+      "news",
+      "company-profiles",
+      "remote"
+    ],
+    "official": true,
+    "endpoints": {
+      "streamableHttp": "https://mcp.chinaindustryintel.com/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ]
+  },
+  {
+    "name": "Kineticist",
     "url": "https://github.com/colinize/kineticist-mcp",
     "description": "Pinball news, games and editions, designers, places to play and the Hype Index from Kineticist, with a free hosted endpoint and a local npm package.",
     "category": "data-analytics-and-bi",
@@ -18066,7 +18091,31 @@
       "api-key"
     ]
   },
-  {"name":"PulsePost","url":"https://nindzia.com/ai-agents","description":"Hosted MCP server for a social media scheduler: list channels, draft, schedule or publish posts and manage the queue from an AI assistant.","category":"communication-and-productivity","language":"TypeScript","provider":"PulsePost (Lil' Surprise)","tags":["social-media","scheduler","marketing","oauth","remote"],"official":true,"repository":"https://github.com/PulsePostApp/pulsepost","pricing":"paid","transport":["streamable-http"],"auth":["oauth","api-key"]},
+  {
+    "name": "PulsePost",
+    "url": "https://nindzia.com/ai-agents",
+    "description": "Hosted MCP server for a social media scheduler: list channels, draft, schedule or publish posts and manage the queue from an AI assistant.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "PulsePost (Lil' Surprise)",
+    "tags": [
+      "social-media",
+      "scheduler",
+      "marketing",
+      "oauth",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/PulsePostApp/pulsepost",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
   {
     "name": "Qdrant MCP Server",
     "url": "https://github.com/qdrant/mcp-server-qdrant",
@@ -19197,6 +19246,34 @@
     "pricing": "free",
     "endpoints": {
       "streamableHttp": "https://testedpromos.com/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ]
+  },
+  {
+    "name": "AwardClaw Points Data",
+    "url": "https://www.awardclaw.com/mcp",
+    "description": "Free, read-only US credit card welcome offer history, live transfer bonuses, every transfer bonus since 2016, and transfer partners with ratios for Chase, Amex, Citi, Capital One, Bilt and Wells Fargo.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "AwardClaw",
+    "tags": [
+      "credit-cards",
+      "points",
+      "travel",
+      "transfer-bonuses",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/williamhsu/awardclaw-points-data-mcp",
+    "license": "proprietary",
+    "pricing": "free",
+    "endpoints": {
+      "streamableHttp": "https://www.awardclaw.com/api/mcp/free"
     },
     "transport": [
       "streamable-http"
