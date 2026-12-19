@@ -34962,6 +34962,35 @@
     "backing": "vendor"
   },
   {
+    "name": "MyHandReading Palmistry",
+    "url": "https://github.com/myhandreading/palmistry-mcp",
+    "description": "Zero-upload Palmistry (Chiromancy) MCP server and Agent Skills for hand shape classification, major palm lines analysis, palm mounts lookup, and compatibility.",
+    "category": "utilities-and-examples",
+    "language": "TypeScript",
+    "provider": "MyHandReading",
+    "tags": [
+      "palmistry",
+      "chiromancy",
+      "hand-reading",
+      "agent-skills"
+    ],
+    "repository": "https://github.com/myhandreading/palmistry-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@myhandreading/palmistry-mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "CrakSEO SEO MCP",
     "url": "https://docs.crakseo.com/seo-mcp/connect",
     "repository": "https://github.com/CrakSEO/crakseo-mcp-plugins",
