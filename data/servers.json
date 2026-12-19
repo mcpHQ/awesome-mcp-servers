@@ -19553,6 +19553,34 @@
     "repository": "https://github.com/Coherta/cursor"
   },
   {
+    "name": "RAG Eval MCP Server",
+    "url": "https://github.com/rxlee123/rag-eval-mcp-server",
+    "description": "Offline MCP tools for evaluating RAG retrieval metrics, chunk quality, groundedness, and run-to-run changes.",
+    "category": "data-analytics-and-bi",
+    "language": "Python",
+    "provider": "RannyX",
+    "tags": [
+      "rag",
+      "evaluation",
+      "retrieval",
+      "offline"
+    ],
+    "official": false,
+    "repository": "https://github.com/rxlee123/rag-eval-mcp-server",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "none"
+    ],
+    "install": {
+      "command": "docker",
+      "package": "ghcr.io/rxlee123/rag-eval-mcp-server:1.0.3"
+    }
+  },
+  {
     "name": "Lansary Company Intelligence",
     "url": "https://lansary.com/agents/",
     "description": "Hosted company intelligence on 328,886 companies across 29 sectors: dossiers, events, contracts, grants and subsidies, patents and IP, officers, filings and screening.",

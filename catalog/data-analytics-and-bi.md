@@ -4,7 +4,7 @@
 
 Analytics platforms, monitoring, and business intelligence tooling.
 
-217 servers.
+218 servers.
 
 - **<a href="https://github.com/10ml-com/perfume-finder-mcp" target="_blank" rel="noopener noreferrer">10ML Perfume Finder</a>** `Official` `Other` — Free perfume knowledge for AI assistants: notes, accords and families for 6,000+ perfumes, similar scents and decant prices. Remote, read-only, no key.  
   `perfume` `fragrance` `reference-data` `remote`
@@ -312,6 +312,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `building-automation` `facilities-management` `energy` `remote`
 - **<a href="https://www.questionpunk.com/features/mcp-server" target="_blank" rel="noopener noreferrer">QuestionPunk</a>** `Official` `TypeScript` — Create, edit and publish surveys and AI-moderated interviews, then read responses and reports through a hosted MCP server.  
   `surveys` `research` `interviews` `remote`
+- **<a href="https://github.com/rxlee123/rag-eval-mcp-server" target="_blank" rel="noopener noreferrer">RAG Eval MCP Server</a>** `Python` — Offline MCP tools for evaluating RAG retrieval metrics, chunk quality, groundedness, and run-to-run changes.  
+  `rag` `evaluation` `retrieval` `offline`
 - **<a href="https://access.rankbrain.app/mcphq" target="_blank" rel="noopener noreferrer">RankBrain AI</a>** `Official` `TypeScript` — Hosted SEO MCP server for Cursor, Claude Code, Codex and others that reads your site and applies fixes to titles, meta descriptions, schema markup and link text after you approve each change.  
   `seo` `schema` `marketing` `remote`
 - **<a href="https://github.com/Recall-Kitchen/rk-mcp" target="_blank" rel="noopener noreferrer">Recall Kitchen</a>** `Official` `Go` — Hosted MCP server that searches government product recall notices from CPSC, FDA, USDA, NHTSA and Health Canada by keyword, UPC, product name or vehicle, and fetches a full notice; free API key or anonymous x402 pay-per-call.  
