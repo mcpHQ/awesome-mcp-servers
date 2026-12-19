@@ -19858,6 +19858,36 @@
     "verified": "2026-12-19"
   },
   {
+    "name": "IncoDesk",
+    "url": "https://incodesk.com/mcp",
+    "description": "Remote and local MCP server for WCO HS6 tariff lookup, China USCC supplier checks, and EXW/FOB/CIF/DDP landed-cost modeling.",
+    "category": "logistics-and-shipping",
+    "language": "JavaScript",
+    "provider": "ChinaBrandPath",
+    "tags": [
+      "hs-code",
+      "customs",
+      "landed-cost",
+      "uscc",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/yinghang815-create/incodesk-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://incodesk.com/api/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "verified": "2026-12-19"
+  },
+  {
     "name": "Health Vietnam",
     "url": "https://healthvietnam.com/en/ai-agent",
     "description": "Remote MCP server for 8-language medical search, a knowledge graph across 28 specialties, and WHO Asia-Pacific clinical calculators.",
