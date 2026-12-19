@@ -4,7 +4,7 @@
 
 Secrets, vulnerability scanning, authentication, and security operations.
 
-76 servers.
+77 servers.
 
 - **<a href="https://github.com/CakeRepository/1Password-MCP" target="_blank" rel="noopener noreferrer">1Password MCP Server</a>** `Go` — Community-maintained integration for accessing 1Password vault items in agent workflows.  
   `secrets` `passwords` `vault`
@@ -108,6 +108,8 @@ Secrets, vulnerability scanning, authentication, and security operations.
   `post-quantum` `cryptography` `pqc`
 - **<a href="https://github.com/KhomDev/priorart" target="_blank" rel="noopener noreferrer">priorart</a>** `Rust` — Local stdio MCP and CLI that searches audit reports and public write-ups for prior art and duplicate findings. Search and the MCP server read saved files only; priorart fetch is the one command that uses the network.  
   `security` `audit` `smart-contracts` `stdio`
+- **<a href="https://quorumproof.com/docs/" target="_blank" rel="noopener noreferrer">QuorumProof</a>** `Official` `Other` — Read-only Streamable HTTP MCP server for live DNS, DMARC, SPF, CAA, and DNSSEC audits, C# versus SQL Server rounding checks, and AWS RDS Extended Support calculators. (<a href="https://github.com/Quorum-Proof/quorumproof-verify" target="_blank" rel="noopener noreferrer">source</a>)  
+  `security` `dns` `dmarc` `verification` `remote`
 - **<a href="https://github.com/layervai/qurl-mcp" target="_blank" rel="noopener noreferrer">qURL</a>** `Official` `TypeScript` — Mint, resolve, audit, and rotate scope-limited expiring access links (qURLs) for AI agents.  
   `access-links` `expiring-links` `localhost-sharing` `security`
 - **<a href="https://github.com/KhomDev/realism-gate" target="_blank" rel="noopener noreferrer">realism-gate</a>** `Rust` — Local stdio MCP and CLI that statically checks Foundry, Solana, and Move (Sui/Aptos) exploit PoC tests and binds claims to evidence. Offline; never runs the PoC.  

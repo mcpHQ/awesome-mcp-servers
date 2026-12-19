@@ -20004,6 +20004,35 @@
     "verified": "2026-12-19"
   },
   {
+    "name": "QuorumProof",
+    "url": "https://quorumproof.com/docs/",
+    "description": "Read-only Streamable HTTP MCP server for live DNS, DMARC, SPF, CAA, and DNSSEC audits, C# versus SQL Server rounding checks, and AWS RDS Extended Support calculators.",
+    "category": "security-and-identity",
+    "language": "Other",
+    "provider": "QuorumProof",
+    "tags": [
+      "security",
+      "dns",
+      "dmarc",
+      "verification",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/Quorum-Proof/quorumproof-verify",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://quorumproof.com/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "verified": "2026-12-19"
+  },
+  {
     "name": "Hotels and Pets",
     "url": "https://www.hotelsandpets.com/mcp/",
     "description": "Free, read-only search of pet friendly US hotels by pet fee, weight limit, pets per room and cat rule, with town summaries, side-by-side comparisons and how each hotel chain treats pets.",
