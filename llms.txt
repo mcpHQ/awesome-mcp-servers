@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1807 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1808 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1108,6 +1108,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [HUMANOIDS.ORG](https://github.com/FlicLabs/humanoids-mcp): Zero-auth remote MCP server for humanoid robotics research: 1,640 robotics companies, 66 humanoid dossiers, 1,619 datasheet-verified parts, actuator and battery sizing, BOM audits and fleet ROI. (Other, vendor)
 - [ICP Fit Scorer MCP](https://github.com/mambalabsdev/mcp-icp-fit-scorer): Scores a company against your ideal customer profile with weighted signals via Apify. (TypeScript, vendor)
 - [iGaming Tools](https://i-gaming.tools/): Read online slot specs, slot provider profiles, gambling regulators, and iGaming industry news without an API key. (Other, vendor)
+- [Improvado MCP](https://improvado.io/docs-section-topic/improvado-mcp): Hosted MCP server for comparing ad spend and conversions across connected marketing sources in an Improvado workspace. Requires an Improvado account and OAuth sign-in. (Other, vendor)
 - [Instagram Content Test Planner](https://apify.com/apifmcpfactory/htf-instagram-discovery): Compare two public Instagram feeds, plan format tests and review three post pairs after publishing. (Other)
 - [Instagram Facebook Brand Presence Mapper MCP](https://github.com/mambalabsdev/mcp-meta-brand-presence-mapper): Resolve a company domain to its Instagram, Threads and Facebook accounts with follower and post counts. (TypeScript, vendor)
 - [Instaseer MCP](https://github.com/singaporeandurian/instaseer-mcp): Compare saved Instagram reports, inspect posts behind engagement changes, and prepare research requests for the account owner to review. (JavaScript, vendor)

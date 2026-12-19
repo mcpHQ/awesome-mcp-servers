@@ -4,7 +4,7 @@
 
 Analytics platforms, monitoring, and business intelligence tooling.
 
-245 servers.
+246 servers.
 
 - **<a href="https://github.com/10ml-com/perfume-finder-mcp" target="_blank" rel="noopener noreferrer">10ML Perfume Finder</a>** `Vendor` `Other` — Free perfume knowledge for AI assistants: notes, accords and families for 6,000+ perfumes, similar scents and decant prices. Remote, read-only, no key.  
   `perfume` `fragrance` `reference-data` `remote`
@@ -222,6 +222,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `icp` `fit` `scorer` `apify` `mamba-labs`
 - **<a href="https://i-gaming.tools/" target="_blank" rel="noopener noreferrer">iGaming Tools</a>** `Vendor` `Other` — Read online slot specs, slot provider profiles, gambling regulators, and iGaming industry news without an API key. (<a href="https://github.com/igamingtools/igaming-tools-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `igaming` `slots` `regulators` `remote`
+- **<a href="https://improvado.io/docs-section-topic/improvado-mcp" target="_blank" rel="noopener noreferrer">Improvado MCP</a>** `Vendor` `Other` — Hosted MCP server for comparing ad spend and conversions across connected marketing sources in an Improvado workspace. Requires an Improvado account and OAuth sign-in. (<a href="https://github.com/tekliner/improvado-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `marketing` `analytics` `remote`
 - **<a href="https://apify.com/apifmcpfactory/htf-instagram-discovery" target="_blank" rel="noopener noreferrer">Instagram Content Test Planner</a>** `Other` — Compare two public Instagram feeds, plan format tests and review three post pairs after publishing.  
   `instagram` `content-testing` `remote`
 - **<a href="https://github.com/mambalabsdev/mcp-meta-brand-presence-mapper" target="_blank" rel="noopener noreferrer">Instagram Facebook Brand Presence Mapper MCP</a>** `Vendor` `TypeScript` — Resolve a company domain to its Instagram, Threads and Facebook accounts with follower and post counts.  
