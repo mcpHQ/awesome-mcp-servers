@@ -465,6 +465,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Improvado MCP",
+        "backing": "vendor"
+      },
+      {
         "name": "IncoDesk",
         "backing": "vendor"
       },

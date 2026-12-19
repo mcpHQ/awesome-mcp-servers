@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1807 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1808 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -15436,6 +15436,23 @@ Read online slot specs, slot provider profiles, gambling regulators, and iGaming
 - Auth: none
 - Verified: 2026-12-19
 - Streamable HTTP endpoint: https://mcp.i-gaming.tools/mcp
+
+### Improvado MCP
+
+Hosted MCP server for comparing ad spend and conversions across connected marketing sources in an Improvado workspace. Requires an Improvado account and OAuth sign-in.
+
+- URL: https://improvado.io/docs-section-topic/improvado-mcp
+- Language: Other
+- Provider: Improvado
+- Backing: vendor
+- Tags: marketing, analytics, remote
+- Category: Data, Analytics, and BI
+- Repository: https://github.com/tekliner/improvado-mcp
+- License: proprietary
+- Transport: streamable-http
+- Auth: oauth
+- Verified: 2026-12-19
+- Streamable HTTP endpoint: https://ai.improvado.io/experimental/agent/api/mcp-customer/v1/invoke/
 
 ### Instagram Content Test Planner
 
