@@ -19389,6 +19389,34 @@
     ]
   },
   {
+    "name": "OpeningsFirst",
+    "url": "https://openingsfirst.com/ai",
+    "description": "Job search for AI assistants: new jobs read twice a day from 150,000+ company career pages in the US and India, with role market data, contacts and application tracking.",
+    "category": "communication-and-productivity",
+    "language": "Other",
+    "provider": "OpeningsFirst",
+    "tags": [
+      "jobs",
+      "job-search",
+      "careers",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/arpitpatel25/openingsfirst-mcp",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://openingsfirst.com/mcp"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ],
+    "license": "MIT"
+  },
+  {
     "name": "Quantus Cloud",
     "url": "https://www.quantus.kr/mcp",
     "description": "Remote MCP server with 18 tools for Korean and US stock backtesting, financials, factors, data coverage checks, and human-confirmed order cards.",
