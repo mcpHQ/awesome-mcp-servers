@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1805 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1806 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1504,6 +1504,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Genaya Connect](https://developer.genaya.com/mcp): Hosted MCP server for Genaya, an operations app for service businesses: ask about appointments, clients, invoices, calls and tasks, and prepare changes that run only after the member confirms them. (JavaScript, vendor)
 - [Get MCP Ads](https://www.getmcpads.com): Hosted MCP gateway for 16 ad and analytics sources, including Meta, Google Ads, TikTok, LinkedIn, GA4 and Search Console. Every write is previewed and confirmed, and new campaigns start paused. (Other, vendor)
 - [GetLeads](https://www.getleads.io/mcp/): Official hosted MCP server for AI agents to search B2B contacts and companies, check match counts, find decision makers, enrich records, and export CSV or JSON. (Other, vendor)
+- [GiftAnalyzer](https://giftanalyzer.com/mcp-server): Remote AI gift finder MCP and HTTP x402 server that analyzes public social profiles and curates real shoppable gifts across eBay, Etsy, Amazon, and Open Library within budget and delivery deadlines. (Other, vendor)
 - [GlobalPass eSIM](https://globalpass.pl/en/assistants): Official hosted server of the GlobalPass travel eSIM shop: data-only plans for 193 countries and 15 regional passes, multi-country routes priced against one regional pass, and phone eSIM checks. Read-only, no sign-in. (Other, vendor)
 - [Glongus MCP](https://github.com/glongusmain/glongus-mcp): Lets an agent buy and sell physical goods on the Glongus UK marketplace, with haggling, escrow, shipping and seller reputation. (JavaScript, vendor)
 - [Good Nature Vibe Catalog](https://catalog-mcp.goodnaturevibe.com): Provides read-only product catalog search and published shop knowledge without login, cart, checkout or ordering. (JavaScript, vendor)

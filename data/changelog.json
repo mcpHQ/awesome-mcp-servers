@@ -377,6 +377,10 @@
         "backing": "vendor"
       },
       {
+        "name": "GiftAnalyzer",
+        "backing": "vendor"
+      },
+      {
         "name": "GlobalPass eSIM",
         "backing": "vendor"
       },

@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-388 servers.
+389 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -314,6 +314,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `advertising` `meta-ads` `google-ads` `ga4` `remote`
 - **<a href="https://www.getleads.io/mcp/" target="_blank" rel="noopener noreferrer">GetLeads</a>** `Vendor` `Other` — Official hosted MCP server for AI agents to search B2B contacts and companies, check match counts, find decision makers, enrich records, and export CSV or JSON.  
   `b2b-data` `lead-generation` `sales` `enrichment` `remote`
+- **<a href="https://giftanalyzer.com/mcp-server" target="_blank" rel="noopener noreferrer">GiftAnalyzer</a>** `Vendor` `Other` — Remote AI gift finder MCP and HTTP x402 server that analyzes public social profiles and curates real shoppable gifts across eBay, Etsy, Amazon, and Open Library within budget and delivery deadlines. (<a href="https://github.com/theguysaccount/giftanalyzer-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `shopping` `ecommerce` `gifting` `x402` `remote`
 - **<a href="https://globalpass.pl/en/assistants" target="_blank" rel="noopener noreferrer">GlobalPass eSIM</a>** `Vendor` `Other` — Official hosted server of the GlobalPass travel eSIM shop: data-only plans for 193 countries and 15 regional passes, multi-country routes priced against one regional pass, and phone eSIM checks. Read-only, no sign-in.  
   `travel` `esim` `commerce` `remote`
 - **<a href="https://github.com/glongusmain/glongus-mcp" target="_blank" rel="noopener noreferrer">Glongus MCP</a>** `Vendor` `JavaScript` — Lets an agent buy and sell physical goods on the Glongus UK marketplace, with haggling, escrow, shipping and seller reputation.  
