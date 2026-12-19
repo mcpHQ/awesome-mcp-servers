@@ -42262,5 +42262,38 @@
     "auth": [
       "none"
     ]
+  },
+  {
+    "name": "60db MCP",
+    "url": "https://docs.60db.ai/mcp-server/introduction",
+    "description": "Text-to-speech, speech-to-text with speaker diarization, voice cloning, persistent agent memory with document upload, and usage tracking for the 60db voice AI platform.",
+    "category": "ai-agents-and-memory",
+    "language": "TypeScript",
+    "provider": "60db",
+    "tags": [
+      "voice",
+      "text-to-speech",
+      "speech-to-text",
+      "memory",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/60db-ai/mcp",
+    "license": "MIT",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.60db.ai/mcp"
+    },
+    "install": {
+      "command": "npx",
+      "package": "60db-mcp-server"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
   }
 ]
