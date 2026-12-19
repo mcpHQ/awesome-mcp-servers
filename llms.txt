@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1795 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1796 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -433,6 +433,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Weir](https://github.com/tarun-khatri/weir-mcp): Search and read public X (Twitter) and Reddit data: posts, replies, threads, profiles, followers, subreddits and comments, plus monitors for new matches. (TypeScript, vendor)
 - [X Post Evidence Review](https://apify.com/apifmcpfactory/x-post-evidence-review): Find cited links to X posts and check whether selected posts are available as embeds. (Other)
 - [XActions](https://github.com/nirholas/xactions): X/Twitter toolkit with an MCP server, CLI and browser scripts to scrape profiles, followers and tweets, monitor analytics and automate engagement without API fees. (JavaScript)
+- [XFeedAPI](https://xfeedapi.com/docs/hosted-mcp): Public X (Twitter) data REST API and hosted Streamable HTTP MCP server for profiles, timelines, advanced search, batch tweets, replies, followers, trends, and lists. (TypeScript, vendor)
 - [Xquik MCP Server](https://github.com/Xquik-dev/x-twitter-scraper): Search, monitor, and extract X/Twitter data from Xquik through MCP. (TypeScript, vendor)
 - [YouTube Channel Stats Extractor MCP](https://github.com/mambalabsdev/mcp-youtube-channel-transcript-extractor): Resolve a company domain or YouTube handle to the channel with subscriber count and channel metadata. (TypeScript, vendor)
 - [YouTube Transcripts MCP](https://github.com/gunnargray-dev/youtube-transcripts-mcp): Fetches YouTube transcripts with video metadata as text, timestamped segments, or SRT, plus filtered YouTube search, chapters, and timestamped extractive summaries, with no YouTube API key. (TypeScript)
