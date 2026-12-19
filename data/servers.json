@@ -43216,5 +43216,32 @@
     "auth": [
       "none"
     ]
+  },
+  {
+    "name": "DOT Verdict",
+    "url": "https://dotverdict.com/docs",
+    "description": "Free hosted read-only MCP server for U.S. FMCSA motor carrier census and authority checks, DOL OSHA establishment citations, and USCG vessel documentation lookups.",
+    "category": "logistics-and-shipping",
+    "language": "TypeScript",
+    "provider": "DOT Verdict",
+    "tags": [
+      "fmcsa",
+      "osha",
+      "uscg",
+      "compliance",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/StoicEnso/dotverdict-mcp",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://dotverdict.com/mcp"
+    },
+    "auth": [
+      "none"
+    ]
   }
 ]
