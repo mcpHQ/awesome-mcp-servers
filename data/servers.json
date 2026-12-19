@@ -21245,6 +21245,33 @@
     "backing": "vendor"
   },
   {
+    "name": "Mini Glass Bottle — Cosmetic & Perfume Packaging MCP",
+    "url": "https://miniglassbottle.com/developers/",
+    "description": "Search mini perfume sample bottles, glass vials, sprays, droppers, jars and skincare packaging, check MOQ and customization options, and prepare RFQ drafts.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "Guangzhou Mini Glass Bottle Co., Ltd.",
+    "tags": [
+      "packaging",
+      "cosmetic-packaging",
+      "perfume-bottles",
+      "ecommerce",
+      "remote"
+    ],
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://miniglassbottle.com/api/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "verified": "2026-12-19",
+    "backing": "vendor"
+  },
+  {
     "name": "Dryvn Pro",
     "url": "https://github.com/brentmelsom1005-max/dryvn-pro-mcp",
     "description": "Check jobs, estimates, tasks and invoices for trades contractors and prepare quotes and follow-ups in Dryvn Pro.",
