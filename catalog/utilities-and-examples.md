@@ -4,7 +4,7 @@
 
 Helpful utilities, templates, and starter servers for learning MCP.
 
-103 servers.
+104 servers.
 
 - **<a href="https://www.npmjs.com/package/@500toolbox/mcp" target="_blank" rel="noopener noreferrer">500Toolbox</a>** `Official` `JavaScript` — Hosted MCP server exposing 30 tools for PDF and image processing, file and data conversion, web and SEO checks, text and developer utilities, and calculators.  
   `pdf` `image-processing` `file-conversion` `seo` `calculators`
@@ -144,6 +144,8 @@ Helpful utilities, templates, and starter servers for learning MCP.
   `nesting` `dxf` `svg` `laser-cutting` `cnc`
 - **<a href="https://nukebg.com/mcp-server" target="_blank" rel="noopener noreferrer">NukeBG</a>** `Official` `Other` — Official hosted server: remove image backgrounds, erase objects by description and upscale images 2x/4x; transparent PNG/WebP or marketplace-ready white. (<a href="https://github.com/nukebg/nukebg-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `image` `background-removal` `upscale` `remote`
+- **<a href="https://nuzzle.mom/en/mcp" target="_blank" rel="noopener noreferrer">Nuzzle Baby Tracker</a>** `Official` `TypeScript` — Official remote MCP server for Nuzzle Baby Tracker to read and log feeds, sleep, diapers, growth, and milestones over OAuth 2.1, plus a local CSV/ZIP export inspector. (<a href="https://github.com/zekby/nuzzle-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `baby-tracker` `parenting` `health` `remote` `oauth`
 - **<a href="https://github.com/shoka-jp/obd2-mcp" target="_blank" rel="noopener noreferrer">obd2-mcp</a>** `TypeScript` — Read OBD-II trouble codes, live data, and freeze frames through an ELM327 adapter, with a mock vehicle for testing.  
   `automotive` `obd2` `diagnostics`
 - **<a href="https://onesimpleapi.com/docs/mcp" target="_blank" rel="noopener noreferrer">OneSimpleAPI</a>** `Official` `PHP` — Generate PDFs, screenshots, images, QR codes and short links, and validate emails through an official hosted MCP endpoint.  
