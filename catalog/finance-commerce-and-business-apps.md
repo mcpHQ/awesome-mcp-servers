@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-374 servers.
+375 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Official` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -338,6 +338,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `real-estate` `housing` `apartments` `remote` `oauth`
 - **<a href="https://hostemi.com/docs/mcp" target="_blank" rel="noopener noreferrer">Hostemi: AI Short-Term Rental Manager</a>** `Official` `TypeScript` — Hosted MCP server for vacation rentals: one calendar, prices and minimum stays across Airbnb, Booking.com, Vrbo and more, plus bookings, guest messages, reviews and reports, with every change previewed for the host first. (<a href="https://github.com/norbertlevente/hostemi-agent" target="_blank" rel="noopener noreferrer">source</a>)  
   `vacation-rental` `property-management` `airbnb` `booking` `remote`
+- **<a href="https://www.hotelsandpets.com/mcp/" target="_blank" rel="noopener noreferrer">Hotels and Pets</a>** `Official` `Other` — Free, read-only search of pet friendly US hotels by pet fee, weight limit, pets per room and cat rule, with town summaries, side-by-side comparisons and how each hotel chain treats pets. (<a href="https://github.com/williamhsu/hotelsandpets-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `travel` `hotels` `pets` `dogs` `remote`
 - **<a href="https://developers.hubspot.com/docs/apps/developer-platform/build-apps/integrate-with-the-remote-hubspot-mcp-server" target="_blank" rel="noopener noreferrer">HubSpot MCP Server</a>** `Official` `TypeScript` — Access HubSpot contacts, deals, and marketing automation data.  
   `crm` `marketing` `sales`
 - **<a href="https://apify.com/apifmcpfactory/iban-validator" target="_blank" rel="noopener noreferrer">IBAN Validator</a>** `Other` — Bulk-check IBAN checksums and country structures for customer or supplier payment review.  

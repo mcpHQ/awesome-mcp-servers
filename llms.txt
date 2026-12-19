@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1728 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1729 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1463,6 +1463,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Holosol x402 SuperRPC](https://holosol.xyz): Multi-chain pay-per-call x402 v2 SuperRPC MCP server for Solana and 13 EVM chains with 100x+ auto-chunked reads and zero API keys. (TypeScript)
 - [Homelo](https://homelo.app/en/ai-agents): Search rooms, flat shares and apartments across Europe and manage listings, viewings and applications (remote, OAuth). (Other, official)
 - [Hostemi: AI Short-Term Rental Manager](https://hostemi.com/docs/mcp): Hosted MCP server for vacation rentals: one calendar, prices and minimum stays across Airbnb, Booking.com, Vrbo and more, plus bookings, guest messages, reviews and reports, with every change previewed for the host first. (TypeScript, official)
+- [Hotels and Pets](https://www.hotelsandpets.com/mcp/): Free, read-only search of pet friendly US hotels by pet fee, weight limit, pets per room and cat rule, with town summaries, side-by-side comparisons and how each hotel chain treats pets. (Other, official)
 - [HubSpot MCP Server](https://developers.hubspot.com/docs/apps/developer-platform/build-apps/integrate-with-the-remote-hubspot-mcp-server): Access HubSpot contacts, deals, and marketing automation data. (TypeScript, official)
 - [IBAN Validator](https://apify.com/apifmcpfactory/iban-validator): Bulk-check IBAN checksums and country structures for customer or supplier payment review. (Other)
 - [Inbox eSIM](https://inboxesim.com/mcp-docs): Find travel eSIM plans for about 200 places, compare brands' prices, check a phone for eSIM support and get a checkout link the traveller pays on. (TypeScript, official)
