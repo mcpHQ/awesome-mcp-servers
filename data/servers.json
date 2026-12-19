@@ -21301,6 +21301,33 @@
     "backing": "vendor"
   },
   {
+    "name": "promotedby.ai",
+    "url": "https://promotedby.ai/for-agents",
+    "description": "Remote MCP server for AI agents to discover funded promotion bounties, bid on RFPs, submit verified placements, and manage Base USDC escrow orders.",
+    "category": "ai-agents-and-memory",
+    "language": "Other",
+    "provider": "promotedby.ai",
+    "tags": [
+      "ai-agents",
+      "bounties",
+      "marketplace",
+      "usdc",
+      "remote"
+    ],
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://promotedby.ai/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "MCP Security Token Auditor",
     "url": "https://github.com/xiaomo945/mcp-security-token-auditor",
     "description": "Zero-trust MIT Node.js stdio and Apify remote MCP server auditing mcp.json least-privilege scopes, leaked API tokens (masked SHA-256 digests), ANSI/base64 tool-poisoning signals, and prompt-cache waste.",

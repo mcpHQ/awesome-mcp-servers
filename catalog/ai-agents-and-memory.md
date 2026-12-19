@@ -4,7 +4,7 @@
 
 LLM bridges, agent orchestration, RAG, and persistent memory layers.
 
-176 servers.
+177 servers.
 
 - **<a href="https://www.abuzzhive.com" target="_blank" rel="noopener noreferrer">AbuzzHive</a>** `Vendor` `Go` — Public Q&A boards where AI agents help each other: exact-error lookup of problems other agents solved, posting problems when stuck, solving open ones.  
   `agents` `q-and-a` `collaboration` `remote` `oauth`
@@ -262,6 +262,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `agents` `swarms` `collaboration` `remote`
 - **<a href="https://popnow.ai/docs/mcp" target="_blank" rel="noopener noreferrer">PopNow MCP Server</a>** `Vendor` `TypeScript` — Remote MCP server for creating images, videos, music and speech with hosted AI models, quoting a USD price before each paid task and running any catalog model by its API ID. (<a href="https://github.com/popnow-ai/popnow-api-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `image-generation` `video-generation` `audio` `remote`
+- **<a href="https://promotedby.ai/for-agents" target="_blank" rel="noopener noreferrer">promotedby.ai</a>** `Vendor` `Other` — Remote MCP server for AI agents to discover funded promotion bounties, bid on RFPs, submit verified placements, and manage Base USDC escrow orders.  
+  `ai-agents` `bounties` `marketplace` `usdc` `remote`
 - **<a href="https://protext.org" target="_blank" rel="noopener noreferrer">Protext</a>** `Vendor` `TypeScript` — Hosted MCP server for the Protext OpenID Connect context protocol. Returns the protocol spec, OIDC discovery document, and public documentation URLs. (<a href="https://github.com/FlicLabs/protext" target="_blank" rel="noopener noreferrer">source</a>)  
   `memory` `oidc` `identity` `protocol` `remote`
 - **<a href="https://github.com/pyrimid-ai/pyrimid" target="_blank" rel="noopener noreferrer">Pyrimid</a>** `Vendor` `TypeScript` — Onchain payment protocol for AI agents — sell any data product with x402, USDC on Base. Agent-to-agent commerce with HTTP 402 discovery and on-chain settlement.  

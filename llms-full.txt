@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1813 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1814 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -13093,6 +13093,21 @@ Remote MCP server for creating images, videos, music and speech with hosted AI m
 - Auth: api-key
 - Install: npx @popnow/mcp
 - Streamable HTTP endpoint: https://api.popnow.ai/api/v1/mcp
+
+### promotedby.ai
+
+Remote MCP server for AI agents to discover funded promotion bounties, bid on RFPs, submit verified placements, and manage Base USDC escrow orders.
+
+- URL: https://promotedby.ai/for-agents
+- Language: Other
+- Provider: promotedby.ai
+- Backing: vendor
+- Tags: ai-agents, bounties, marketplace, usdc, remote
+- Category: AI, Agents, and Memory
+- Pricing: free
+- Transport: streamable-http
+- Auth: none, api-key
+- Streamable HTTP endpoint: https://promotedby.ai/mcp
 
 ### Protext
 
