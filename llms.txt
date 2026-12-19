@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1662 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1663 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1701,6 +1701,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Seat Viewpoint MCP](https://seatvp.com/): Offline read-only MCP server to search 269+ global stadiums, arenas, and domes in 12 languages and build direct 3D seat-view and side-by-side comparison links. (TypeScript)
 - [SlickTrip](https://github.com/sliktrip/slicktrip-mcp): Live flight, hotel and seat prices, cheapest-day calendars, and price-drop and seat alerts by email or text; hosted, with OAuth sign-in. (Python, official)
 - [Stadiq](https://github.com/snenenenenenene/stadiq-mcp-server): Road works, De Lijn transit disruptions, air quality and briefings for any point in Flanders and Brussels. (JavaScript)
+- [Symlink Data](https://github.com/kimoribot/symlink-mcp): Hosted remote MCP server for the Symlink Data API: weather, ZIP lookup, geocoding, holidays, VIN decode, recalls, FX, and tides through a free bring-your-own API key. (Python, official)
 - [TableJourney](https://github.com/lewismvaughan/tablejourney-mcp): Where to eat in 222 cities, signature dishes, and dates of the next edition of 1,480 food festivals, each place with the source it was checked against; hosted, no auth. (Python, official)
 - [Telo](https://telo.ferryman.app/): Answer questions about synced Apple Health sleep, workouts, daily readiness, and health log data the user has authorized. (Python, official)
 - [Tera Studio](https://terastudio.co/ai-assistants/): Find a song's key and tempo or move it up or down by up to 6 semitones, with the file processed in the user's browser and never uploaded, and get the steps to hear a song in the user's own voice. (Python, official)
