@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-360 servers.
+361 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Official` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -78,6 +78,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `sales` `outbound` `prospecting` `crm` `remote`
 - **<a href="https://github.com/AwardTravelFinder/mcp" target="_blank" rel="noopener noreferrer">Award Travel Finder</a>** `Official` `Other` — Search award flight availability and points pricing across 27 airlines and 23 loyalty programs from any MCP client.  
   `travel` `flights` `airlines` `award-travel` `points`
+- **<a href="https://www.awardclaw.com/mcp" target="_blank" rel="noopener noreferrer">AwardClaw Points Data</a>** `Official` `Other` — Free, read-only US credit card welcome offer history, live transfer bonuses, every transfer bonus since 2016, and transfer partners with ratios for Chase, Amex, Citi, Capital One, Bilt and Wells Fargo. (<a href="https://github.com/williamhsu/awardclaw-points-data-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `credit-cards` `points` `travel` `transfer-bonuses` `remote`
 - **<a href="https://www.aylistcle.com/mcp" target="_blank" rel="noopener noreferrer">AY Listicle</a>** `Official` `Other` — Remote MCP server to find best-of listicles with open spots, request editorial inclusion, propose swaps and answer requests, with a preview before credits are spent. (<a href="https://github.com/tahalatif-cmd/aylistcle-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `listicles` `content-marketing` `editorial` `remote`
 - **<a href="https://ayhire.com/agents.md" target="_blank" rel="noopener noreferrer">AyHire</a>** `Official` `Other` — Hosted OAuth MCP server to find, judge and shortlist engineers for a role from their public GitHub work, with links to the evidence for each pick.  
