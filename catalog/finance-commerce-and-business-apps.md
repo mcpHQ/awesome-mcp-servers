@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-355 servers.
+356 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Official` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -228,6 +228,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `e-invoicing` `en16931` `xrechnung` `ksef` `compliance`
 - **<a href="https://www.eventtia.com/mcp-server/" target="_blank" rel="noopener noreferrer">Eventtia</a>** `Official` `Other` — Official Eventtia MCP server to manage events, attendees, registrations, agendas, check-ins and payments on Eventtia from any AI assistant. (<a href="https://github.com/Eventtia/connect-mcp-server" target="_blank" rel="noopener noreferrer">source</a>)  
   `events` `event-management` `registrations` `check-in`
+- **<a href="https://github.com/founden-bot/evlease-mcp" target="_blank" rel="noopener noreferrer">EVLease.net</a>** `Official` `JavaScript` — Hosted MCP server for comparing electric car lease, UK salary sacrifice, EV loan and home charger offers in 14 countries by effective monthly cost, with each country's EV company-car tax rule.  
+  `electric-vehicles` `car-leasing` `price-comparison` `remote`
 - **<a href="https://ezseller.smatdesigns.com" target="_blank" rel="noopener noreferrer">EzSeller</a>** `Official` `TypeScript` — Amazon seller operations for AI clients: listing creation and repair, A+ content, pricing, orders, advertising and reports against the seller's own authorized account.  
   `amazon` `ecommerce` `seller-central` `advertising`
 - **<a href="https://factlot.com" target="_blank" rel="noopener noreferrer">FactLot</a>** `Official` `TypeScript` — Commercial real estate calculators that return every step and a versioned formula ID, plus parcel and entity IDs and fact validation. Free hosted endpoint, no API key. (<a href="https://github.com/9mp96ygnbk-alt/factlot" target="_blank" rel="noopener noreferrer">source</a>)  
