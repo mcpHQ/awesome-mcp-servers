@@ -12977,6 +12977,33 @@
     "repository": "https://github.com/tareq7/muslim-prayer-mcp"
   },
   {
+    "name": "Gradually AI Benchmarks",
+    "url": "https://www.gradually.ai/",
+    "description": "Look up the Gradually Meta-Score for language models and GraduallyBench results for image generation, decisions, speech to text and text to speech.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "Gradually AI",
+    "tags": [
+      "llm",
+      "benchmarks",
+      "leaderboard",
+      "ai-models"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.gradually.ai/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "repository": "https://github.com/blogmojo/gradually-connectors"
+  },
+  {
     "name": "Mysocial",
     "url": "https://github.com/mysocialio/mysocial-intelligence",
     "description": "Official hosted OAuth MCP for social media intelligence: connected content history, performance signals, and creator memory over Streamable HTTP.",
