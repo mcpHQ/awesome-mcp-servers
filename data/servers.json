@@ -19913,6 +19913,31 @@
     "verified": "2026-12-19"
   },
   {
+    "name": "Universal Computer Use (UCU)",
+    "url": "https://github.com/betoxf/universal-computer-use",
+    "description": "Local macOS MCP server that lets Claude Code, Codex, opencode and other agents read, click and type in Mac apps in the background, without moving the pointer or taking focus.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Python",
+    "provider": "Community",
+    "tags": [
+      "computer-use",
+      "macos",
+      "desktop-automation",
+      "accessibility"
+    ],
+    "official": false,
+    "repository": "https://github.com/betoxf/universal-computer-use",
+    "license": "Apache-2.0",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "none"
+    ],
+    "verified": "2026-12-19"
+  },
+  {
     "name": "Tanqory Store",
     "url": "https://docs.tanqory.com/connectors/",
     "description": "OAuth MCP server for one Tanqory store: products, inventory, orders, customers, and theme tools as the merchant approves.",
