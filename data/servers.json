@@ -19337,6 +19337,58 @@
     "license": "MIT"
   },
   {
+    "name": "NKS Rybbit MCP",
+    "url": "https://github.com/nks-hub/rybbit-mcp",
+    "description": "Query Rybbit analytics stats, sessions, events, errors, funnels and goals, and create or configure sites, authenticating with an API key or with email and password.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "NKS Hub",
+    "tags": [
+      "rybbit",
+      "web-analytics",
+      "self-hosted"
+    ],
+    "official": false,
+    "repository": "https://github.com/nks-hub/rybbit-mcp",
+    "license": "MIT",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@nks-hub/rybbit-mcp"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
+    "name": "NKS Zabbix MCP",
+    "url": "https://github.com/nks-hub/zabbix-mcp",
+    "description": "Query Zabbix host groups, hosts, problems, triggers and metric history, and acknowledge, suppress or close events, authenticating with an API token or a username and password.",
+    "category": "cloud-and-infrastructure",
+    "language": "TypeScript",
+    "provider": "NKS Hub",
+    "tags": [
+      "zabbix",
+      "monitoring",
+      "observability"
+    ],
+    "official": false,
+    "repository": "https://github.com/nks-hub/zabbix-mcp",
+    "license": "MIT",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@nks-hub/zabbix-mcp"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
     "name": "Quantus Cloud",
     "url": "https://www.quantus.kr/mcp",
     "description": "Remote MCP server with 18 tools for Korean and US stock backtesting, financials, factors, data coverage checks, and human-confirmed order cards.",
@@ -19360,6 +19412,55 @@
     "endpoints": {
       "streamableHttp": "https://vibe-api.quantus.kr/mcp/cloud"
     },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
+    "name": "NKS osTicket MCP",
+    "url": "https://github.com/nks-hub/nks-osticket-mcp",
+    "description": "Search and manage osTicket tickets, subtickets, replies, internal notes and attachments through the companion NKS osTicket API plugin, using an osTicket API key.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "NKS Hub",
+    "tags": [
+      "osticket",
+      "helpdesk",
+      "ticketing"
+    ],
+    "official": false,
+    "repository": "https://github.com/nks-hub/nks-osticket-mcp",
+    "license": "MIT",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@nks-hub/osticket-mcp"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
+    "name": "RemoteCmd",
+    "url": "https://github.com/nks-hub/remote-cmd",
+    "description": "Run PowerShell or bash commands, move files and capture screenshots on paired Windows, Linux and macOS machines through a self-hosted relay that agents reach over Streamable HTTP after OAuth approval.",
+    "category": "cloud-and-infrastructure",
+    "language": "C#",
+    "provider": "NKS Hub",
+    "tags": [
+      "remote-management",
+      "remote-shell",
+      "file-transfer",
+      "self-hosted"
+    ],
+    "official": true,
+    "repository": "https://github.com/nks-hub/remote-cmd",
+    "license": "MIT",
+    "transport": [
+      "streamable-http"
+    ],
     "auth": [
       "oauth"
     ]
@@ -19390,6 +19491,32 @@
     ],
     "auth": [
       "none"
+    ]
+  },
+  {
+    "name": "NKS-Web MCP",
+    "url": "https://github.com/nks-hub/nksweb-mcp",
+    "description": "Manage pages, articles, news, files, users, redirects and analytics of an NKS-Web CMS site, with tenant switching on multi-tenant installs, using an NKS-Web API key.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "NKS Hub",
+    "tags": [
+      "cms",
+      "content-management",
+      "multi-tenant"
+    ],
+    "official": true,
+    "repository": "https://github.com/nks-hub/nksweb-mcp",
+    "license": "MIT",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@nks-hub/nksweb-mcp"
+    },
+    "auth": [
+      "api-key"
     ]
   },
   {

@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1680 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1685 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -514,6 +514,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [mountable.io](https://github.com/writeitai/mountable): Manage persistent agent filesystems, issue mount tickets and revoke mount sessions through a local stdio server for the paid mountable.io service. (Go, official)
 - [NetActuate MCP Server](https://netactuate.com/mcp): Answers from NetActuate's own published data: data centers and specs, compliance by site, internet exchanges, products and pricing, marketplace apps, docs and API, each linked to its source page. (TypeScript, official)
 - [Network Sketcher](https://github.com/cisco-open/network-sketcher): Local-first MCP server for AI-driven network design, L1/L2/L3 topology diagrams, device tables, and AI Context generation. (Python, official)
+- [NKS Zabbix MCP](https://github.com/nks-hub/zabbix-mcp): Query Zabbix host groups, hosts, problems, triggers and metric history, and acknowledge, suppress or close events, authenticating with an API token or a username and password. (TypeScript)
 - [NoctHost MCP server](https://nocthost.com/docs/mcp): Create, list, and destroy hourly-billed cloud servers on Hetzner, Vultr, DigitalOcean, and Linode from one NoctHost account. (TypeScript, official)
 - [NodeRings](https://docs.noderings.com/docs/client-guides/mcp): Discover, deploy and manage compute from independent hosting providers through one API. (TypeScript, official)
 - [omnivm](https://github.com/SalyyS1/omnivm): MCP server for provisioning hardware-isolated scale-to-zero Linux microVMs on Cloud Hypervisor and KVM, with single-file JSON configuration, snapshot-based fast boot, cgroup v2 quotas, and ephemeral AI sandbox lifecycle. (Go)
@@ -521,6 +522,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Port MCP Server](https://github.com/port-labs/port-mcp-server): Manage software catalog, scorecards, and actions in Port.io. (TypeScript, official)
 - [Pulumi MCP Server](https://www.pulumi.com/docs/ai/mcp-server/): Infrastructure as code operations with Pulumi stacks and resources. (TypeScript, official)
 - [Railway MCP Server](https://docs.railway.com/cli/mcp): Deploy services and manage Railway projects through the MCP server built into the Railway CLI. (Rust, official)
+- [RemoteCmd](https://github.com/nks-hub/remote-cmd): Run PowerShell or bash commands, move files and capture screenshots on paired Windows, Linux and macOS machines through a self-hosted relay that agents reach over Streamable HTTP after OAuth approval. (C#, official)
 - [remotify-mcp](https://github.com/onlsol/relay.remotify.run): Local stdio MCP server that executes shell commands on remote computers through an HTTP relay, with optional per-command approval. (JavaScript)
 - [Rixl](https://developers.rixl.com): Official read-only MCP server and AI agent skills for Rixl media infrastructure — search API endpoints and query videos, images, feeds, analytics, and project resources. (Other, official)
 - [Sakupa](https://www.npmjs.com/package/@sakupa/mcp): Create, deploy and manage static company websites through a local stdio MCP server, with a 30-day free preview and optional paid hosting. (TypeScript, official)
@@ -659,6 +661,8 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [NeverApply](https://github.com/kasovy/neverapply-mcp): AI job-search agent: search and match jobs, tailor resumes, answer screening questions, and apply with your approval. (Other, official)
 - [NexRex](https://github.com/NexRex-Dev/nexrex-mcp): AI running coach for workouts, training plans, athlete progress, and team reviews. (Python, official)
 - [Nitrosend](https://docs.nitrosend.com/mcp): Manage email campaigns, flows, contacts, audiences, and transactional email or SMS in Nitrosend through its hosted MCP server. (Ruby, official)
+- [NKS osTicket MCP](https://github.com/nks-hub/nks-osticket-mcp): Search and manage osTicket tickets, subtickets, replies, internal notes and attachments through the companion NKS osTicket API plugin, using an osTicket API key. (TypeScript)
+- [NKS-Web MCP](https://github.com/nks-hub/nksweb-mcp): Manage pages, articles, news, files, users, redirects and analytics of an NKS-Web CMS site, with tenant switching on multi-tenant installs, using an NKS-Web API key. (TypeScript, official)
 - [NoLimit MCP](https://github.com/sharpmagazine/nolimit-mcp): Self-hosted WordPress plugin exposing 60 MCP tools over Streamable HTTP with OAuth 2.1, letting AI clients manage posts, pages, media, users, comments and SEO. (PHP)
 - [NumRadar](https://numradar.app/mcp-server): Check WhatsApp registration for individual phone numbers, submit bulk validation jobs, and read validation allowances through a hosted Streamable HTTP server or the local npm package. (TypeScript, official)
 - [NXTL eSIM](https://nxtlsim.com/mcp/): Official hosted server of NXTL travel eSIM: data rates and partner networks for 180+ countries, trip data estimates, eSIM device checks, and (after sign-in) your NXTL balance, eSIMs and usage. (PHP, official)
@@ -1085,6 +1089,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [New Job Postings MCP (Ashby, Greenhouse, Lever, SmartRecruiters)](https://github.com/GeminiGeorge22/ats-jobs-mcp): New job postings since any date or window (24h, 7d, 30d) from Ashby, Greenhouse, Lever and SmartRecruiters job boards. (JavaScript)
 - [NichePulse x402](https://nichepulse.psyverse.fun): Zero-key market demand and saturation validator scanning App Store ratings, Hacker News discussions, and npm supply for micro-SaaS opportunities. (JavaScript)
 - [Nimbus BCI](https://www.nimbusbci.com/mcp): Lets AI agents build, validate, train and analyze BCI/EEG pipelines on public MOABB/BNCI datasets, with plots, BIDS export and a leaderboard. (Python, official)
+- [NKS Rybbit MCP](https://github.com/nks-hub/rybbit-mcp): Query Rybbit analytics stats, sessions, events, errors, funnels and goals, and create or configure sites, authenticating with an API key or with email and password. (TypeScript)
 - [Ojo de Fuego Radar](https://ojodefuego.com/ia): Read-only server for firefighter (bombero/SPEIS) public job calls in Spain: open calls, deadlines, official documents and approved posts not yet called; no account or API key. (Python, official)
 - [OMOPHub](https://github.com/OMOPHub/omophub-mcp): Search, map and navigate the OHDSI OMOP standardized vocabularies (11M+ concepts, including SNOMED CT, ICD-10, LOINC and RxNorm) from AI agents, with concept hierarchies and cross-vocabulary mappings. (TypeScript, official)
 - [Open Health Sync](https://github.com/soma-intelligence/open-health-sync): Read-only MCP server, over stdio or Streamable HTTP, for a self-hosted store of wearable and health data synced from Apple Health, Health Connect, Oura, WHOOP, Withings and 8 other sources. (Go, official)
