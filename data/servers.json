@@ -19833,6 +19833,36 @@
     "verified": "2026-12-19"
   },
   {
+    "name": "Drug Patent Expiration Tracker by Ghost Reports",
+    "url": "https://cliffs.ghostreports.com/api",
+    "description": "Hosted MCP server and JSON API for US drug and biologic patent and exclusivity expiry dates, Paragraph IV certifications and a computed cliff date per FDA application, with source file dates and hashes.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "Ghost Reports",
+    "tags": [
+      "drug-patents",
+      "fda",
+      "patent-data",
+      "healthcare",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/ghostreports/drug-patent-cliffs",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://cliffs.ghostreports.com/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ],
+    "license": "MIT",
+    "verified": "2026-12-19"
+  },
+  {
     "name": "Fact-Check API for AI Agents by Ghost Reports",
     "url": "https://ghostreports.com/llms.txt",
     "repository": "https://github.com/ghostreports/ghost-reports",

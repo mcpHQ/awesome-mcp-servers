@@ -4,7 +4,7 @@
 
 Analytics platforms, monitoring, and business intelligence tooling.
 
-219 servers.
+220 servers.
 
 - **<a href="https://github.com/10ml-com/perfume-finder-mcp" target="_blank" rel="noopener noreferrer">10ML Perfume Finder</a>** `Official` `Other` — Free perfume knowledge for AI assistants: notes, accords and families for 6,000+ perfumes, similar scents and decant prices. Remote, read-only, no key.  
   `perfume` `fragrance` `reference-data` `remote`
@@ -102,6 +102,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `data-centers` `electricity-prices` `power-grid` `site-selection` `remote`
 - **<a href="https://apify.com/apifmcpfactory/dropbox-jobs-api" target="_blank" rel="noopener noreferrer">Dropbox Jobs API</a>** `Other` — Collect Dropbox job listings as JSON or CSV, with change detection and hiring reports.  
   `job-listings` `change-detection` `remote`
+- **<a href="https://cliffs.ghostreports.com/api" target="_blank" rel="noopener noreferrer">Drug Patent Expiration Tracker by Ghost Reports</a>** `Official` `Other` — Hosted MCP server and JSON API for US drug and biologic patent and exclusivity expiry dates, Paragraph IV certifications and a computed cliff date per FDA application, with source file dates and hashes. (<a href="https://github.com/ghostreports/drug-patent-cliffs" target="_blank" rel="noopener noreferrer">source</a>)  
+  `drug-patents` `fda` `patent-data` `healthcare` `remote`
 - **<a href="https://dunkapi.com" target="_blank" rel="noopener noreferrer">DunkAPI</a>** `Official` `JavaScript` — NBA, WNBA and college basketball: play-by-play with shot locations, box scores, ratings and sportsbook odds and player prop history. (<a href="https://github.com/noahowsh/dunkapi-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `nba` `basketball` `sports` `shot-charts` `remote`
 - **<a href="https://github.com/magicSEO/eigenheim-mcp" target="_blank" rel="noopener noreferrer">Eigenheim Berlin Market Data</a>** `Official` `TypeScript` — Hosted, no-key, read-only MCP for Berlin real estate data: prices per m², rental yield, official land values, forecasts and listings.  
