@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1225 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1226 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -17169,6 +17169,22 @@ Matches a profile against 100+ immigration visa pathways in 16 countries and ret
 - Category: Utilities and Examples
 - Transport: streamable-http
 - Streamable HTTP endpoint: https://transita.app/api/mcp
+
+### TwoCut Calculators
+
+Hosted MCP server with 33 read-only construction and DIY material quantity calculators (concrete, gravel, mulch, pavers, drywall, tile, paint, roofing, deck, stairs) that return worked steps and a calculator link.
+
+- URL: https://github.com/okyono4747/twocut-calculators-mcp
+- Language: JavaScript
+- Provider: TwoCut
+- Official: yes
+- Tags: calculator, construction, diy, remote
+- Category: Utilities and Examples
+- License: MIT
+- Pricing: free
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://mcp.twocutweb.com/mcp
 
 ### TypeMatchup
 

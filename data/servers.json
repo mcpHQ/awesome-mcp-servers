@@ -13400,6 +13400,24 @@
     ]
   },
   {
+    "name": "TwoCut Calculators",
+    "url": "https://github.com/okyono4747/twocut-calculators-mcp",
+    "description": "Hosted MCP server with 33 read-only construction and DIY material quantity calculators (concrete, gravel, mulch, pavers, drywall, tile, paint, roofing, deck, stairs) that return worked steps and a calculator link.",
+    "category": "utilities-and-examples",
+    "language": "JavaScript",
+    "provider": "TwoCut",
+    "tags": ["calculator", "construction", "diy", "remote"],
+    "official": true,
+    "repository": "https://github.com/okyono4747/twocut-calculators-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": ["streamable-http"],
+    "endpoints": {
+      "streamableHttp": "https://mcp.twocutweb.com/mcp"
+    },
+    "auth": ["none"]
+  },
+  {
     "name": "TranscriptLab",
     "url": "https://transcriptlab.dev/mcp",
     "description": "Pull timestamped YouTube captions, transcribe public audio and video links, search saved transcripts, export TXT/JSON/SRT/VTT/Markdown, and run batch jobs.",
