@@ -15861,22 +15861,6 @@ Soccer across 17 leagues: fixtures, lineups, match events with shot locations an
 - Auth: oauth, api-key
 - Streamable HTTP endpoint: https://mcp.strikerapi.com/mcp
 
-### Strong Tower Consulting Freight & AI
-
-Zero-auth remote freight engineering MCP server by Strong Tower Consulting (since 2008): FMCSA carrier safety, 12-point fraud audit, Class 7/8 VIN recalls, weekly EIA diesel FSC, ANSI X12 EDI, and LTL density.
-
-- URL: https://strongtoweronline.com/mcp-server
-- Language: JavaScript
-- Provider: Strong Tower Consulting, LLC
-- Official: yes
-- Tags: freight, logistics, trucking, edi, remote
-- Category: Data, Analytics, and BI
-- Repository: https://github.com/stjmelliott/strong-tower-freight-ai-mcp
-- Pricing: free
-- Transport: streamable-http
-- Auth: none
-- Streamable HTTP endpoint: https://strongtoweronline.com/mcp
-
 ### Take-Two Jobs API
 
 Collect Take-Two job listings as JSON or CSV, with change detection and hiring reports.
@@ -24811,6 +24795,22 @@ Pure-Rust 3D cartonization, 2027 UPS/FedEx 50-lb DIM-weight rating, EU PPWR Art.
 - Transport: streamable-http
 - Auth: none, api-key
 - Streamable HTTP endpoint: https://packopt.xyz/mcp
+
+### Strong Tower Consulting Freight & AI
+
+Zero-auth remote freight engineering MCP server by Strong Tower Consulting (since 2008): FMCSA carrier safety, 12-point fraud audit, Class 7/8 VIN recalls, weekly EIA diesel FSC, ANSI X12 EDI, and LTL density.
+
+- URL: https://strongtoweronline.com/mcp-server
+- Language: JavaScript
+- Provider: Strong Tower Consulting, LLC
+- Official: yes
+- Tags: freight, logistics, trucking, edi, remote
+- Category: Logistics and Shipping
+- Repository: https://github.com/stjmelliott/strong-tower-freight-ai-mcp
+- Pricing: free
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://strongtoweronline.com/mcp
 
 ### TruckerFetch
 
