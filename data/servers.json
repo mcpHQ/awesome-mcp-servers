@@ -42453,9 +42453,9 @@
   },
   {
     "name": "computer-use-mini",
-    "url": "https://github.com/joenayer/computer-use-mini",
+    "url": "https://joenayer.github.io/computer-use-mini/",
     "repository": "https://github.com/joenayer/computer-use-mini",
-    "description": "Single-binary Rust MCP server uniting cross-platform desktop accessibility control, signed-in Chrome MV3 automation with incremental ARIA+DOM diffs, shell/PTY, and filesystem tools in 21 tools.",
+    "description": "Open-source Rust MCP server and Chrome extension for background control of a signed-in Chrome browser, desktop apps, terminal PTYs, and the filesystem.",
     "category": "browsers-search-and-web-automation",
     "language": "Rust",
     "provider": "joenayer",
@@ -42475,7 +42475,8 @@
     ],
     "auth": [
       "none"
-    ]
+    ],
+    "verified": "2026-12-19"
   },
   {
     "name": "Memos",
