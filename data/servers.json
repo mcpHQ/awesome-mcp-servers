@@ -19610,6 +19610,36 @@
     ]
   },
   {
+    "name": "Revyl",
+    "url": "https://docs.revyl.com/agents/mcp",
+    "description": "Hosted server that gives coding agents cloud iOS simulators, Android emulators, web browsers and macOS computers: start a device session, carry out and check plain-language steps with screenshots, and run or create end-to-end tests.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Go",
+    "provider": "Revyl",
+    "tags": [
+      "mobile",
+      "ios",
+      "android",
+      "testing",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/RevylAI/revyl-cli",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "auth": [
+      "oauth",
+      "api-key"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://backend.revyl.ai/api/v1/mcp"
+    }
+  },
+  {
     "name": "Webin Studio x402 Intelligence Gateway",
     "url": "https://webinstudio-plugins.github.io/webin-studio-products/",
     "description": "Streamable HTTP and stdio MCP gateway with free previews and Base USDC x402 tools for prompt-injection checks, SSRF/DNS/OSV audits, token screening, and market intelligence.",

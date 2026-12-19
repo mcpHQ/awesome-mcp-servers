@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1700 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1701 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -2220,6 +2220,23 @@ Zero-API-key read-only remote MCP server for 6-hour open-source AI GitHub star v
 - Transport: streamable-http
 - Auth: none
 - Streamable HTTP endpoint: https://repoforai.com/mcp
+
+### Revyl
+
+Hosted server that gives coding agents cloud iOS simulators, Android emulators, web browsers and macOS computers: start a device session, carry out and check plain-language steps with screenshots, and run or create end-to-end tests.
+
+- URL: https://docs.revyl.com/agents/mcp
+- Language: Go
+- Provider: Revyl
+- Official: yes
+- Tags: mobile, ios, android, testing, remote
+- Category: Developer Tools and Code Intelligence
+- Repository: https://github.com/RevylAI/revyl-cli
+- License: MIT
+- Pricing: freemium
+- Transport: streamable-http, stdio
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://backend.revyl.ai/api/v1/mcp
 
 ### RoboPartPicker
 
