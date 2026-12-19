@@ -20177,6 +20177,34 @@
     "verified": "2026-12-19"
   },
   {
+    "name": "Apify MCP Servers (19 Data & Intelligence Actors)",
+    "url": "https://github.com/bigidulka/apify-mcp-servers",
+    "description": "19 hosted Streamable HTTP MCP servers and n8n workflows on Apify Store for Travel, Real Estate, ATS Jobs, SEO, Events, CVE Audit, Biopharma, KYB, Wellfound, Substack, Craigslist, and Google News.",
+    "category": "browsers-search-and-web-automation",
+    "language": "Other",
+    "provider": "Community",
+    "tags": [
+      "apify",
+      "web-data",
+      "streamable-http",
+      "jobs",
+      "travel"
+    ],
+    "official": false,
+    "repository": "https://github.com/bigidulka/apify-mcp-servers",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com/?actors=bigidulka/cyber-cve-package-audit-mcp"
+    },
+    "auth": [
+      "api-key"
+    ],
+    "verified": "2026-12-19"
+  },
+  {
     "name": "OpenClips MCP",
     "url": "https://openclips.ai/mcp/",
     "description": "Official hosted MCP server for OpenClips that generates AI videos, images and ads, with the exact credit cost shown before each render.",

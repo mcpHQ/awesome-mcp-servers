@@ -4,7 +4,7 @@
 
 Browse the web, scrape content, search, and automate browser interactions.
 
-182 servers.
+183 servers.
 
 - **<a href="https://github.com/2captcha/2captcha-mcp" target="_blank" rel="noopener noreferrer">2Captcha MCP</a>** `Official` `JavaScript` — Scrape pages past anti-bot protection, parse marketplaces into JSON, automate a browser, and solve CAPTCHAs.  
   `scraping` `web` `browser-automation` `captcha`
@@ -44,6 +44,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `scraping` `crawling` `markdown` `remote`
 - **<a href="https://github.com/apify/apify-mcp-server" target="_blank" rel="noopener noreferrer">Apify MCP Server</a>** `Official` `TypeScript` — Run Apify Actors and extract web datasets at scale.  
   `scraping` `actors` `data`
+- **<a href="https://github.com/bigidulka/apify-mcp-servers" target="_blank" rel="noopener noreferrer">Apify MCP Servers (19 Data &amp; Intelligence Actors)</a>** `Other` — 19 hosted Streamable HTTP MCP servers and n8n workflows on Apify Store for Travel, Real Estate, ATS Jobs, SEO, Events, CVE Audit, Biopharma, KYB, Wellfound, Substack, Craigslist, and Google News.  
+  `apify` `web-data` `streamable-http` `jobs` `travel`
 - **<a href="https://apptierlist.com/agents/" target="_blank" rel="noopener noreferrer">AppTierList</a>** `Official` `TypeScript` — Ranked iPhone app lists by use case (S to F) from public App Store data: find the best app for a job, alternatives to an app, and comparisons; read-only, no key. (<a href="https://github.com/apptierlist/mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `ios` `app-store` `recommendations` `remote`
 - **<a href="https://arcmira.com/docs/mcp-server" target="_blank" rel="noopener noreferrer">Arcmira: YouTube Transcript Search</a>** `Official` `Other` — YouTube transcript search and monitoring for your AI: exact quotes, full transcripts and speakers.  
