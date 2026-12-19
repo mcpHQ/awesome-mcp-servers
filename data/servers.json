@@ -18066,6 +18066,7 @@
       "api-key"
     ]
   },
+  {"name":"PulsePost","url":"https://nindzia.com/ai-agents","description":"Hosted MCP server for a social media scheduler: list channels, draft, schedule or publish posts and manage the queue from an AI assistant.","category":"communication-and-productivity","language":"TypeScript","provider":"PulsePost (Lil' Surprise)","tags":["social-media","scheduler","marketing","oauth","remote"],"official":true,"repository":"https://github.com/PulsePostApp/pulsepost","pricing":"paid","transport":["streamable-http"],"auth":["oauth","api-key"]},
   {
     "name": "Qdrant MCP Server",
     "url": "https://github.com/qdrant/mcp-server-qdrant",
