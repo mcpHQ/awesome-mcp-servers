@@ -665,6 +665,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Polycool Polymarket MCP",
+        "backing": "vendor"
+      },
+      {
         "name": "Pool Care Calculators MCP",
         "backing": "vendor"
       },

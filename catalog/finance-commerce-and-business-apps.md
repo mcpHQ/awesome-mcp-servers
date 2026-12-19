@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-384 servers.
+385 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -532,6 +532,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `plush` `manufacturing` `sourcing` `directory`
 - **<a href="https://github.com/RevList/pocket-drives-mcp" target="_blank" rel="noopener noreferrer">Pocket Drives</a>** `TypeScript` — Search, quote, and browse luxury, exotic, and EV rentals from independent hosts. Location autocomplete, availability, and airport/venue delivery. Booking finishes in the iOS app.  
   `travel` `car-rental` `marketplace`
+- **<a href="https://polycoolapp.com/polymarket-mcp" target="_blank" rel="noopener noreferrer">Polycool Polymarket MCP</a>** `Vendor` `Other` — Free read-only Polymarket data server run by Polycool: live market odds, top traders by category, trader profiles, smart money moves, whale trades and the profit leaderboard. It places no orders. (<a href="https://github.com/polycoolapp-mcp/polymarket-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `prediction-markets` `polymarket` `smart-money` `finance` `remote`
 - **<a href="https://developers.poptin.com/docs/mcp" target="_blank" rel="noopener noreferrer">Poptin</a>** `Vendor` `Other` — Create email campaigns, analyze email and popup performance, manage existing popups and forms, and build audience segments; requires a Poptin account and OAuth sign-in. (<a href="https://github.com/Poptin-LTD/Poptin-MCP" target="_blank" rel="noopener noreferrer">source</a>)  
   `email-marketing` `popups` `analytics` `segmentation` `oauth`
 - **<a href="https://www.productmetrics.io/docs/mcp/overview" target="_blank" rel="noopener noreferrer">Product Metrics</a>** `Vendor` `TypeScript` — Connect ecommerce stores and ad channels, check tracking, set up profit bidding, and manage product segmentation. (<a href="https://github.com/product-metrics/skills" target="_blank" rel="noopener noreferrer">source</a>)  
