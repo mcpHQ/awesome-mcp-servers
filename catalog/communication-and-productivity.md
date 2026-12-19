@@ -4,7 +4,7 @@
 
 Integrate chat, email, calendars, and team collaboration tools.
 
-250 servers.
+251 servers.
 
 - **<a href="https://github.com/radres/call-me" target="_blank" rel="noopener noreferrer">/call-me</a>** `Python` — Hosted MCP server that rings the user's iPhone, reads the agent's question aloud and returns the spoken answer as text; it can also text. Needs the /call-me iPhone app (paid subscription).  
   `phone-call` `voice` `notifications` `human-in-the-loop` `ios`
@@ -352,6 +352,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `linkedin` `sales` `crm` `oauth` `remote`
 - **<a href="https://realtimer.ai/help/claude/" target="_blank" rel="noopener noreferrer">Realtimer MCP</a>** `Vendor` `TypeScript` — Search saved Realtimer sales calls and open full transcripts and AI summaries. (<a href="https://github.com/aryzh/realtimer-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `sales` `calls` `transcripts` `remote`
+- **<a href="https://www.rebrandos.com/docs/mcp" target="_blank" rel="noopener noreferrer">ReBrandOS</a>** `Vendor` `Other` — Hosted MCP server for agencies to read a client's brand book, save and check post drafts, create client approval links, and schedule posts to social networks after the user approves the plan.  
+  `social-media` `scheduling` `brand-voice` `agencies` `remote`
 - **<a href="https://github.com/Bl0ck154/reddit-mcp-publisher" target="_blank" rel="noopener noreferrer">Reddit MCP Publisher</a>** `TypeScript` — Self-hosted Reddit MCP server that reads account context and prepares browser-previewed, owner-approved posts, comments and direct messages.  
   `reddit` `publishing` `browser-automation` `approval`
 - **<a href="https://www.releasepad.io/features/mcp-server/" target="_blank" rel="noopener noreferrer">ReleasePad</a>** `Vendor` `Other` — Draft, publish, schedule and analyze ReleasePad changelog posts from any MCP client. Hosted Streamable HTTP with OAuth 2.1; requires a ReleasePad Pro plan. (<a href="https://github.com/felixmacx/releasepad-mcp-server" target="_blank" rel="noopener noreferrer">source</a>)  
