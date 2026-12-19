@@ -21131,6 +21131,62 @@
     "backing": "vendor"
   },
   {
+    "name": "Milk & Minutes Public Calculators",
+    "url": "https://github.com/RyanCardin15/milk-and-minutes-mcp",
+    "description": "Free zero-auth MCP server for CDC breast milk storage windows, AAP baby feeding amounts, freezer stash runway, illustrative pumping timetables, and wake-window planning estimates.",
+    "category": "utilities-and-examples",
+    "language": "JavaScript",
+    "provider": "Cardin LLC",
+    "tags": [
+      "parenting",
+      "baby-feeding",
+      "calculators",
+      "remote"
+    ],
+    "repository": "https://github.com/RyanCardin15/milk-and-minutes-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://milkandminutes.com/api/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "verified": "2026-12-19",
+    "backing": "vendor"
+  },
+  {
+    "name": "Milk & Minutes Family Log",
+    "url": "https://milkandminutes.com/ai-assistant",
+    "description": "Privacy-minimized OAuth 2.1 MCP server for read-only Milk & Minutes baby feeding logs, daily summaries, Freezer inventory with Pro, and private PDF/CSV pediatrician exports.",
+    "category": "utilities-and-examples",
+    "language": "Other",
+    "provider": "Cardin LLC",
+    "tags": [
+      "parenting",
+      "baby-tracker",
+      "mcp-apps",
+      "remote"
+    ],
+    "repository": "https://github.com/RyanCardin15/milk-and-minutes-mcp",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://parentingsuite-cardin.web.app/mcp"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "verified": "2026-12-19",
+    "backing": "vendor"
+  },
+  {
     "name": "EazyReader",
     "url": "https://eazyreader.ai/agents/setup/",
     "description": "Hosted MCP server that lets an agent show long Markdown in a reading view, make an Open in EazyReader link, or publish an unlisted link that expires. Streamable HTTP, no sign-in.",

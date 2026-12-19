@@ -4,7 +4,7 @@
 
 Helpful utilities, templates, and starter servers for learning MCP.
 
-114 servers.
+116 servers.
 
 - **<a href="https://www.npmjs.com/package/@500toolbox/mcp" target="_blank" rel="noopener noreferrer">500Toolbox</a>** `Vendor` `JavaScript` — Hosted MCP server exposing 30 tools for PDF and image processing, file and data conversion, web and SEO checks, text and developer utilities, and calculators.  
   `pdf` `image-processing` `file-conversion` `seo` `calculators`
@@ -132,6 +132,10 @@ Helpful utilities, templates, and starter servers for learning MCP.
   `3d-printing` `mesh-repair` `stl` `3mf` `local`
 - **<a href="https://github.com/metatool-ai/metatool-app" target="_blank" rel="noopener noreferrer">MetaMCP</a>** `Vendor` `TypeScript` — Middleware MCP server that aggregates and manages multiple connections.  
   `aggregator` `gateway` `middleware`
+- **<a href="https://milkandminutes.com/ai-assistant" target="_blank" rel="noopener noreferrer">Milk &amp; Minutes Family Log</a>** `Vendor` `Other` — Privacy-minimized OAuth 2.1 MCP server for read-only Milk & Minutes baby feeding logs, daily summaries, Freezer inventory with Pro, and private PDF/CSV pediatrician exports. (<a href="https://github.com/RyanCardin15/milk-and-minutes-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `parenting` `baby-tracker` `mcp-apps` `remote`
+- **<a href="https://github.com/RyanCardin15/milk-and-minutes-mcp" target="_blank" rel="noopener noreferrer">Milk &amp; Minutes Public Calculators</a>** `Vendor` `JavaScript` — Free zero-auth MCP server for CDC breast milk storage windows, AAP baby feeding amounts, freezer stash runway, illustrative pumping timetables, and wake-window planning estimates.  
+  `parenting` `baby-feeding` `calculators` `remote`
 - **<a href="https://modelsalt.com" target="_blank" rel="noopener noreferrer">Model Salt</a>** `Vendor` `JavaScript` — Outside randomness for creative requests, so the same prompt gives different answers that still do what was asked. (<a href="https://github.com/modelsalt/model-salt" target="_blank" rel="noopener noreferrer">source</a>)  
   `creative` `randomness` `remote`
 - **<a href="https://movoa.ai/" target="_blank" rel="noopener noreferrer">Movoa</a>** `Vendor` `TypeScript` — Unlimited AI video generator with sound: hosted Remote MCP server for text-to-video and image-to-video with native audio via MiniMax H3, Seedance 2.5, and Veo 3.1 Fast. (<a href="https://github.com/abirhasan7636/movoa-video-skill" target="_blank" rel="noopener noreferrer">source</a>)  

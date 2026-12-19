@@ -593,6 +593,14 @@
         "backing": "vendor"
       },
       {
+        "name": "Milk & Minutes Family Log",
+        "backing": "vendor"
+      },
+      {
+        "name": "Milk & Minutes Public Calculators",
+        "backing": "vendor"
+      },
+      {
         "name": "Mobilebox",
         "backing": "vendor"
       },
