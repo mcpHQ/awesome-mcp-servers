@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1723 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1724 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -16676,6 +16676,24 @@ Read U.S. federal and state court filing rules, local rules, judge standing orde
 - Category: Legal and Court Data
 - Transport: streamable-http
 - Streamable HTTP endpoint: https://mcp.courtrules.app/mcp
+
+### DepositRefundKit
+
+Free remote MCP and REST API for US security-deposit return rules, deadlines, tenant repair rights, and judgment-collection info across 50 states and DC.
+
+- URL: https://depositrefundkit.com/developers
+- Language: JavaScript
+- Provider: DepositRefundKit
+- Official: yes
+- Tags: security-deposit, tenant-rights, legal-data, remote
+- Category: Legal and Court Data
+- Repository: https://github.com/dominiclifuchun-cell/security-deposit-rules
+- License: MIT
+- Pricing: free
+- Transport: streamable-http
+- Auth: none
+- Verified: 2026-12-19
+- Streamable HTTP endpoint: https://depositrefundkit.com/mcp
 
 ### DMD Costs Legal Costs Tools
 

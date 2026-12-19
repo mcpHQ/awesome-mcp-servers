@@ -4,7 +4,7 @@
 
 Court records, legal research, case search, and judicial workflow data.
 
-18 servers.
+19 servers.
 
 - **<a href="https://yellowstake.com/tools/agent-desk" target="_blank" rel="noopener noreferrer">Agent Desk</a>** `Official` `JavaScript` — Checks whether a US insurance lead can be called, autodialed or texted now, citing TCPA, Do Not Call and state calling-hours rules. (<a href="https://github.com/yellowstake/agent-desk" target="_blank" rel="noopener noreferrer">source</a>)  
   `tcpa` `compliance` `insurance` `telemarketing` `remote`
@@ -16,6 +16,8 @@ Court records, legal research, case search, and judicial workflow data.
   `spain` `company-registry` `insolvency` `remote` `oauth`
 - **<a href="https://github.com/foklepoint/court-rules-mcp" target="_blank" rel="noopener noreferrer">Court Rules MCP</a>** `Other` — Read U.S. federal and state court filing rules, local rules, judge standing orders, and court holiday calendars, with a citation back to the source document.  
   `legal` `court-rules` `standing-orders` `citations` `remote`
+- **<a href="https://depositrefundkit.com/developers" target="_blank" rel="noopener noreferrer">DepositRefundKit</a>** `Official` `JavaScript` — Free remote MCP and REST API for US security-deposit return rules, deadlines, tenant repair rights, and judgment-collection info across 50 states and DC. (<a href="https://github.com/dominiclifuchun-cell/security-deposit-rules" target="_blank" rel="noopener noreferrer">source</a>)  
+  `security-deposit` `tenant-rights` `legal-data` `remote`
 - **<a href="https://www.dmdcosts.co.uk/legal-costs-help" target="_blank" rel="noopener noreferrer">DMD Costs Legal Costs Tools</a>** `Official` `TypeScript` — Free, read-only legal costs tools for England and Wales: CPR deadlines, detailed assessment, Part 36, court fees, interest and fixed costs, each answer citing its rule.  
   `legal` `uk-law` `legal-costs` `civil-procedure` `remote`
 - **<a href="https://github.com/lrehmann/ecfr-mcp" target="_blank" rel="noopener noreferrer">eCFR MCP</a>** `TypeScript` — Search and read U.S. federal regulations with legal citations, source dates, stale-data flags, and paginated text; an independent eCFR mirror, not the official legal edition.  
