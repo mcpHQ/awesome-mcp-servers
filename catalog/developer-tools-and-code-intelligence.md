@@ -4,7 +4,7 @@
 
 Repositories, CI/CD, observability, and coding workflows for software teams.
 
-173 servers.
+174 servers.
 
 - **<a href="https://github.com/harness/mcp-server" target="_blank" rel="noopener noreferrer">Harness MCP Server</a>** `Official` `TypeScript` — Official Harness.io MCP server for CI/CD pipelines, deployments, GitOps, and platform engineering workflows.  
   `harness` `cicd` `devops`
@@ -264,6 +264,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `computer-use` `desktop-automation` `terminal` `browser` `oauth`
 - **<a href="https://repoforai.com/developers" target="_blank" rel="noopener noreferrer">RepoForAI</a>** `Official` `TypeScript` — Zero-API-key read-only remote MCP server for 6-hour open-source AI GitHub star velocity, deterministic 0-100 Engineering Health Scores, SPDX commercial license verdicts, head-to-head repo comparisons, and .md architecture briefings. (<a href="https://github.com/repoforai/repoforai-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `github` `ai-repos` `open-source` `spdx` `remote`
+- **<a href="https://docs.revyl.com/agents/mcp" target="_blank" rel="noopener noreferrer">Revyl</a>** `Official` `Go` — Hosted server that gives coding agents cloud iOS simulators, Android emulators, web browsers and macOS computers: start a device session, carry out and check plain-language steps with screenshots, and run or create end-to-end tests. (<a href="https://github.com/RevylAI/revyl-cli" target="_blank" rel="noopener noreferrer">source</a>)  
+  `mobile` `ios` `android` `testing` `remote`
 - **<a href="https://github.com/brainbook0/robopartpicker-mcp" target="_blank" rel="noopener noreferrer">RoboPartPicker</a>** `Official` `TypeScript` — Source-linked catalogue of open-source robotics projects, components and bills of materials, with a per-line evidence state (verified, probable, unresolved).  
   `robotics` `bill-of-materials` `components` `hardware`
 - **<a href="https://github.com/lm203688/roboparts" target="_blank" rel="noopener noreferrer">RoboParts</a>** `Official` `JavaScript` — Vendor-neutral robot hardware compatibility checker across 868 entities with three-state verdicts and ISO 9409-1 flange anchor.  
