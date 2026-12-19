@@ -4,7 +4,7 @@
 
 Integrate chat, email, calendars, and team collaboration tools.
 
-252 servers.
+253 servers.
 
 - **<a href="https://github.com/radres/call-me" target="_blank" rel="noopener noreferrer">/call-me</a>** `Python` — Hosted MCP server that rings the user's iPhone, reads the agent's question aloud and returns the spoken answer as text; it can also text. Needs the /call-me iPhone app (paid subscription).  
   `phone-call` `voice` `notifications` `human-in-the-loop` `ios`
@@ -100,6 +100,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `writing` `ai-detection` `editing` `content` `remote`
 - **<a href="https://easymailpro.tech/mcp" target="_blank" rel="noopener noreferrer">EasyMail Pro</a>** `Vendor` `JavaScript` — Local-first MCP server for EasyMail Pro that lets AI assistants search, read, extract attachments, draft, snooze, organize, and send email across Gmail, Outlook, and IMAP. (<a href="https://github.com/mdsolutionsdk/easymailpro-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `email` `gmail` `outlook` `imap` `local-first`
+- **<a href="https://eazyreader.ai/agents/setup/" target="_blank" rel="noopener noreferrer">EazyReader</a>** `Vendor` `Other` — Hosted MCP server that lets an agent show long Markdown in a reading view, make an Open in EazyReader link, or publish an unlisted link that expires. Streamable HTTP, no sign-in. (<a href="https://github.com/Chiadok/eazyreader" target="_blank" rel="noopener noreferrer">source</a>)  
+  `markdown` `reading` `documents` `remote`
 - **<a href="https://github.com/gyq901545-rgb/edgepost" target="_blank" rel="noopener noreferrer">EdgePost</a>** `TypeScript` — Self-hosted mail domain on Cloudflare Workers + D1 for humans and AI agents. Features Hosted Remote MCP (Streamable HTTP) and local stdio MCP, prefix-scoped tokens, OTP/magic-link long-poll extraction, and HTMLRewriter prompt-injection s...  
   `email` `cloudflare-workers` `self-hosted` `remote` `otp`
 - **<a href="https://developers.edusign.com/docs/mcp" target="_blank" rel="noopener noreferrer">Edusign MCP</a>** `Vendor` `TypeScript` — Access Edusign attendance, courses, learners, documents, and API documentation through a hosted OAuth 2.1 MCP server.  
