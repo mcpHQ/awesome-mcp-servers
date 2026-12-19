@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-369 servers.
+370 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Official` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -720,6 +720,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `crypto` `trading` `defi` `onchain` `ai-agents`
 - **<a href="https://github.com/BRDEV1990/wattyenergie-mcp" target="_blank" rel="noopener noreferrer">WattyEnergie</a>** `Official` `TypeScript` — Compare Dutch household energy contracts, calculate all-in costs, and retrieve published energy data. Includes disclosed supplier referrals; users sign contracts themselves.  
   `energy` `netherlands` `comparison`
+- **<a href="https://wearableevents.com/apps" target="_blank" rel="noopener noreferrer">WearableEvents</a>** `Official` `Other` — Remote MCP server that turns a guest count into an order quantity, price per band and total for custom engraved NFC event wristbands, and matches up to three brand colors to the closest bead materials. (<a href="https://github.com/wearableevents/skills" target="_blank" rel="noopener noreferrer">source</a>)  
+  `wristbands` `events` `pricing` `nfc` `remote`
 - **<a href="https://apify.com/apifmcpfactory/website-business-contact-review" target="_blank" rel="noopener noreferrer">Website Business Contact Review</a>** `Other` — Find published organisation inboxes, telephone links and contact forms with their source pages.  
   `business-contacts` `source-evidence` `remote`
 - **<a href="https://whimbrelresearch.com/" target="_blank" rel="noopener noreferrer">Whimbrel: Medtech Research</a>** `Official` `JavaScript` — Find US medical device clients and Contacts at each company, in ChatGPT, Claude or the web app. (<a href="https://github.com/WhimbrelResearch/whimbrel-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
