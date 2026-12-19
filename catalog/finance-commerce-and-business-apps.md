@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-392 servers.
+393 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -36,6 +36,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `payments` `x402` `stablecoins` `remote`
 - **<a href="https://github.com/ahel-technologies/ahel" target="_blank" rel="noopener noreferrer">Ahel</a>** `Vendor` `TypeScript` — Hosted MCP server with one catalog of data tasks: company and people enrichment, work email finding, SEO and SERP data, social media data and EU business registers, priced per call.  
   `enrichment` `seo` `social-media` `remote` `oauth`
+- **<a href="https://aikstockdata.com/en/mcp" target="_blank" rel="noopener noreferrer">AI K-Stock Data (aikstockdata)</a>** `Vendor` `JavaScript` — Free hosted MCP server for Korean listed companies on KOSPI, KOSDAQ and KONEX: settled closing prices, DART filings with receipt timestamps, periodic earnings, and daily price history. No sign-up or API key. (<a href="https://github.com/na77tech-creator/aikstockdata" target="_blank" rel="noopener noreferrer">source</a>)  
+  `finance` `korea` `stock-market` `dart` `remote`
 - **<a href="https://sitebuilder.adcreator-ai.com/" target="_blank" rel="noopener noreferrer">AI Site Builder</a>** `Vendor` `JavaScript` — Turns a one-sentence description of a small local business into a link to a complete website preview that can be claimed and published on a paid plan.  
   `website-builder` `small-business` `local-business`
 - **<a href="https://www.aitrainingpay.com/developers" target="_blank" rel="noopener noreferrer">AI Training Pay</a>** `Vendor` `TypeScript` — Search open AI training jobs and the hourly pay each listing states, read from the public job boards of 16 platforms, with pay medians by field and platform; no key needed.  

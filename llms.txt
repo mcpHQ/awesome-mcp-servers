@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1811 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1812 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1367,6 +1367,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [agosint](https://agosint.shveik.dev): Company and domain due diligence for AI agents: legal entity from official registers, LEI, EU VAT, sanctions lists (OFAC, EU, UK) and domain checks, every answer signed. Pay per call in stablecoins with x402 or MPP, no account. (Go, vendor)
 - [agpay](https://agpay.shveik.dev): Payments held between two agents: the buyer pays by x402 or MPP, the seller proves its wallet and delivers, the buyer confirms and the seller is paid; disputes are decided by hand. Paid in stablecoins, no account. (Go, vendor)
 - [Ahel](https://github.com/ahel-technologies/ahel): Hosted MCP server with one catalog of data tasks: company and people enrichment, work email finding, SEO and SERP data, social media data and EU business registers, priced per call. (TypeScript, vendor)
+- [AI K-Stock Data (aikstockdata)](https://aikstockdata.com/en/mcp): Free hosted MCP server for Korean listed companies on KOSPI, KOSDAQ and KONEX: settled closing prices, DART filings with receipt timestamps, periodic earnings, and daily price history. No sign-up or API key. (JavaScript, vendor)
 - [AI Site Builder](https://sitebuilder.adcreator-ai.com/): Turns a one-sentence description of a small local business into a link to a complete website preview that can be claimed and published on a paid plan. (JavaScript, vendor)
 - [AI Training Pay](https://www.aitrainingpay.com/developers): Search open AI training jobs and the hourly pay each listing states, read from the public job boards of 16 platforms, with pay medians by field and platform; no key needed. (TypeScript, vendor)
 - [Airmerce](https://www.airmerce.software/ai-assistant/): Find Temu products, estimate margin after eBay fees, and prepare eBay listing drafts for review. (Python, vendor)
