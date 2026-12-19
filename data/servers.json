@@ -20319,6 +20319,34 @@
     "verified": "2026-12-19"
   },
   {
+    "name": "RocketRide",
+    "url": "https://docs.rocketride.ai",
+    "description": "Build, test, and run AI agents and MCP tools from Python, TypeScript, a CLI, or the hosted RocketRide MCP server.",
+    "category": "ai-agents-and-memory",
+    "language": "Python",
+    "provider": "RocketRide",
+    "tags": [
+      "agents",
+      "pipelines",
+      "runtime",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/rocketride-org/rocketride-server",
+    "license": "MIT",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.rocketride.ai/mcp"
+    },
+    "auth": [
+      "api-key",
+      "oauth"
+    ],
+    "verified": "2026-12-19"
+  },
+  {
     "name": "Research Agent by Nova (CIVAI)",
     "url": "https://nova.civai.co/agent/research-agent",
     "description": "Hosted MCP server that runs multi-step web research on a question and turns the findings into a written report with sources.",
