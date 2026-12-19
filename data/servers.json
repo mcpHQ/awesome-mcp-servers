@@ -18730,6 +18730,35 @@
     "verified": "2026-12-19"
   },
   {
+    "name": "socrata-mcp",
+    "url": "https://github.com/Kopachelli/socrata-mcp",
+    "description": "Query 88 Socrata government open-data portals through one server: discover datasets, inspect schemas, and run SoQL queries. Free upstream APIs, no keys or accounts.",
+    "category": "databases-and-storage",
+    "language": "TypeScript",
+    "provider": "Kopachelli",
+    "tags": [
+      "open-data",
+      "government",
+      "socrata",
+      "soql",
+      "public-datasets"
+    ],
+    "official": false,
+    "repository": "https://github.com/Kopachelli/socrata-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "socrata-mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "SF Tech Events (Luma)",
     "url": "https://github.com/KishSiva/luma-events-mcp",
     "description": "Remote, read-only MCP server to search upcoming San Francisco tech events from Luma (AI meetups, hackathons, founder and investor events) by keyword, topic, date and price.",

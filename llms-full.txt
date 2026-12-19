@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1636 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1637 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -352,6 +352,22 @@ Query Snowflake warehouses and manage data platform resources.
 - Official: yes
 - Tags: warehouse, sql, analytics
 - Category: Databases and Storage
+
+### socrata-mcp
+
+Query 88 Socrata government open-data portals through one server: discover datasets, inspect schemas, and run SoQL queries. Free upstream APIs, no keys or accounts.
+
+- URL: https://github.com/Kopachelli/socrata-mcp
+- Language: TypeScript
+- Provider: Kopachelli
+- Official: no
+- Tags: open-data, government, socrata, soql, public-datasets
+- Category: Databases and Storage
+- License: MIT
+- Pricing: free
+- Transport: stdio
+- Auth: none
+- Install: npx socrata-mcp
 
 ### SQLite MCP Server
 
