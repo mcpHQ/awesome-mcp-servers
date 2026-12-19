@@ -18845,6 +18845,34 @@
     }
   },
   {
+    "name": "MyDramaDB",
+    "url": "https://mydramadb.com/connect",
+    "description": "Look up a Korean drama, match a character to an actor, or look up an episode with a spoiler limit.",
+    "category": "utilities-and-examples",
+    "language": "Other",
+    "provider": "MyDramaDB",
+    "tags": [
+      "kdrama",
+      "television",
+      "cast",
+      "episodes",
+      "read-only"
+    ],
+    "official": true,
+    "repository": "https://github.com/MyDramaDB/mydramadb-mcp",
+    "license": "proprietary",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mydramadb.com/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "MCPMails",
     "url": "https://mcpmails.com/docs",
     "description": "Hosted MCP for USPS physical mail and agent email: quotes, postcards, letters, Certified Mail, EDDM, and custom-domain inboxes. Quotes need no key; sending uses an API key or x402.",

@@ -4,7 +4,7 @@
 
 Helpful utilities, templates, and starter servers for learning MCP.
 
-98 servers.
+99 servers.
 
 - **<a href="https://www.npmjs.com/package/@500toolbox/mcp" target="_blank" rel="noopener noreferrer">500Toolbox</a>** `Official` `JavaScript` — Hosted MCP server exposing 30 tools for PDF and image processing, file and data conversion, web and SEO checks, text and developer utilities, and calculators.  
   `pdf` `image-processing` `file-conversion` `seo` `calculators`
@@ -132,6 +132,8 @@ Helpful utilities, templates, and starter servers for learning MCP.
   `ai-video` `text-to-video` `image-to-video` `remote`
 - **<a href="https://musictutor.app" target="_blank" rel="noopener noreferrer">Music Tutor</a>** `Official` `TypeScript` — Free hosted remote MCP server for interactive Verovio sheet music notation, piano and guitar audio playback, chord and scale diagrams, classical harmony examples, graded sight-reading, part-writing checks, and ear-training quizzes.  
   `music` `music-theory` `sheet-music` `education` `remote`
+- **<a href="https://mydramadb.com/connect" target="_blank" rel="noopener noreferrer">MyDramaDB</a>** `Official` `Other` — Look up a Korean drama, match a character to an actor, or look up an episode with a spoiler limit. (<a href="https://github.com/MyDramaDB/mydramadb-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `kdrama` `television` `cast` `episodes` `read-only`
 - **<a href="https://github.com/tengbot/nene-video-mcp" target="_blank" rel="noopener noreferrer">NENE Video</a>** `Official` `TypeScript` — Zero-auth remote MCP server for generating AI videos (Kling 4.0, Seedance 2.5, MiniMax H3, Gemini Omni 1.2), free preview images, and 60fps motion graphics storyboards.  
   `ai-video` `motion-graphics` `image-generation` `remote`
 - **<a href="https://github.com/skulitom/Nestbolt" target="_blank" rel="noopener noreferrer">Nestbolt</a>** `Rust` — Nests 2D SVG/DXF parts on fixed sheets for laser, CNC, plasma and waterjet cutting, with validated layouts and per-sheet SVG/DXF export.  
