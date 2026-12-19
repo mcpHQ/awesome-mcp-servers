@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1751 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1752 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1403,6 +1403,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Cueston](https://cueston.com/docs/mcp): Hosted MCP server to build, preview and publish in-app product tours, tooltips, banners, onboarding checklists, surveys and announcements on a SaaS app, and read their analytics. (TypeScript, official)
 - [Customermates](https://customermates.com/en/docs/mcp): Open-source CRM for following up on every client conversation: read and update records, deals and knowledge base pages, and save reply drafts for review from any MCP client. (TypeScript, official)
 - [Darioa Web Developer](https://www.darioa.nl/llms.txt): Remote server for a one-person web developer in the Netherlands: list fixed-price websites, booking sites, webshops and web apps, get the price for a described need, see client work and ask for contact. (TypeScript, official)
+- [DARWIN Income](https://github.com/ryder777777/darwin-omega-wealth-swarm): Pay-per-call MCP server for EVM risk digests, drainer signatures, scam screening, and intel packs, billed in USDC on Base over x402. (Python)
 - [Datacircle](https://datacircle.dev/docs/mcp): Datacircle lists all the GTM APIs. Our MCP server is open to anyone, with no key: add api.datacircle.dev/mcp to Claude, ChatGPT or Cursor. (Python, official)
 - [datawebot](https://github.com/datawebot/datawebot-mcp): Hosted product search and seller prices across online shops worldwide, plus extraction jobs for Amazon and Shopify pages, over remote Streamable HTTP with OAuth or an API key. (Other, official)
 - [Deep Blue Alpha](https://deepbluealpha.io/mcp): Read-only Ethereum whale-flow data from 20,000+ tracked whale wallets: per-token flows, recent large moves and a daily sentiment index, each move labelled as an exchange deposit, exchange withdrawal or DEX swap. (Python, official)

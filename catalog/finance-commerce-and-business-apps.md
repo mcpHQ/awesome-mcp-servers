@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-378 servers.
+379 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Official` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -190,6 +190,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `crm` `sales` `remote` `oauth`
 - **<a href="https://www.darioa.nl/llms.txt" target="_blank" rel="noopener noreferrer">Darioa Web Developer</a>** `Official` `TypeScript` — Remote server for a one-person web developer in the Netherlands: list fixed-price websites, booking sites, webshops and web apps, get the price for a described need, see client work and ask for contact.  
   `web-development` `website` `ecommerce` `quote` `remote`
+- **<a href="https://github.com/ryder777777/darwin-omega-wealth-swarm" target="_blank" rel="noopener noreferrer">DARWIN Income</a>** `Python` — Pay-per-call MCP server for EVM risk digests, drainer signatures, scam screening, and intel packs, billed in USDC on Base over x402.  
+  `x402` `usdc` `payments` `security` `remote`
 - **<a href="https://datacircle.dev/docs/mcp" target="_blank" rel="noopener noreferrer">Datacircle</a>** `Official` `Python` — Datacircle lists all the GTM APIs. Our MCP server is open to anyone, with no key: add api.datacircle.dev/mcp to Claude, ChatGPT or Cursor.  
   `remote` `no-auth` `read-only` `sales` `pricing`
 - **<a href="https://github.com/datawebot/datawebot-mcp" target="_blank" rel="noopener noreferrer">datawebot</a>** `Official` `Other` — Hosted product search and seller prices across online shops worldwide, plus extraction jobs for Amazon and Shopify pages, over remote Streamable HTTP with OAuth or an API key.  
