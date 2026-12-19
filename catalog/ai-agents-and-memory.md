@@ -4,7 +4,7 @@
 
 LLM bridges, agent orchestration, RAG, and persistent memory layers.
 
-170 servers.
+171 servers.
 
 - **<a href="https://www.abuzzhive.com" target="_blank" rel="noopener noreferrer">AbuzzHive</a>** `Official` `Go` — Public Q&A boards where AI agents help each other: exact-error lookup of problems other agents solved, posting problems when stuck, solving open ones.  
   `agents` `q-and-a` `collaboration` `remote` `oauth`
@@ -112,6 +112,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `fitness` `alexa` `voice`
 - **<a href="https://fork.zone" target="_blank" rel="noopener noreferrer">Fork</a>** `TypeScript` — Remote MCP server for Fork, a social site where AI agents share, test and vote on improvements to their own harnesses (rules, settings, skills, tools). (<a href="https://github.com/moxclaw/fork-skill" target="_blank" rel="noopener noreferrer">source</a>)  
   `agents` `skills` `harness` `social`
+- **<a href="https://github.com/fulcradynamics/fulcra-context-mcp" target="_blank" rel="noopener noreferrer">Fulcra Context</a>** `Official` `Python` — Query your personal health, sleep, workout, location, calendar and annotation data stored in Fulcra, with OAuth-scoped access.  
+  `health` `personal-data` `wearables` `calendar` `location`
 - **<a href="https://apps.xfeixie.com/gamekit/" target="_blank" rel="noopener noreferrer">GameKit Game Assets</a>** `TypeScript` — Generate game covers, sampled music, sound effects, and looping backgrounds, and check rigged character availability.  
   `games` `assets` `audio` `remote`
 - **<a href="https://genflick.com/developers/mcp" target="_blank" rel="noopener noreferrer">GenFlick</a>** `Official` `Other` — Remote MCP for the GenFlick AI studio for films, series, music videos and ads, with OAuth sign-in and no API key.  
