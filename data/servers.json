@@ -19581,6 +19581,35 @@
     ]
   },
   {
+    "name": "Webin Studio x402 Intelligence Gateway",
+    "url": "https://webinstudio-plugins.github.io/webin-studio-products/",
+    "description": "Streamable HTTP and stdio MCP gateway with free previews and Base USDC x402 tools for prompt-injection checks, SSRF/DNS/OSV audits, token screening, and market intelligence.",
+    "category": "security-and-identity",
+    "language": "JavaScript",
+    "provider": "Webin Studio",
+    "tags": [
+      "security",
+      "x402",
+      "osv",
+      "dns-audit",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/webinstudio-plugins/webin-x402-mcp-gateway",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://webinstudio-x402-mcp-gateway.thenthenthen.workers.dev/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "RAG Eval MCP Server",
     "url": "https://github.com/rxlee123/rag-eval-mcp-server",
     "description": "Offline MCP tools for evaluating RAG retrieval metrics, chunk quality, groundedness, and run-to-run changes.",

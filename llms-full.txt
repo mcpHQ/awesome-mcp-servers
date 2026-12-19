@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1698 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1699 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -17753,6 +17753,23 @@ Zero-dependency pure-Python MCP server and CLI for website tech stack, security 
 - Pricing: free
 - Transport: stdio
 - Auth: none
+
+### Webin Studio x402 Intelligence Gateway
+
+Streamable HTTP and stdio MCP gateway with free previews and Base USDC x402 tools for prompt-injection checks, SSRF/DNS/OSV audits, token screening, and market intelligence.
+
+- URL: https://webinstudio-plugins.github.io/webin-studio-products/
+- Language: JavaScript
+- Provider: Webin Studio
+- Official: yes
+- Tags: security, x402, osv, dns-audit, remote
+- Category: Security and Identity
+- Repository: https://github.com/webinstudio-plugins/webin-x402-mcp-gateway
+- License: MIT
+- Pricing: freemium
+- Transport: streamable-http, stdio
+- Auth: none
+- Streamable HTTP endpoint: https://webinstudio-x402-mcp-gateway.thenthenthen.workers.dev/mcp
 
 ### Wiz MCP Server
 
