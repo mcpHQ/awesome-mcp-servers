@@ -4,7 +4,7 @@
 
 Freight and parcel shipping, carrier rates, shipment tracking, and supply chain operations.
 
-6 servers.
+7 servers.
 
 - **<a href="https://atlasverified.ai" target="_blank" rel="noopener noreferrer">Atlas Verified</a>** `Official` `TypeScript` — Verify suppliers and certifications, review trade documents, and track shipments across global trade and logistics through Atlas Verified’s hosted MCP endpoint.  
   `trade` `logistics` `suppliers` `certifications` `shipments`
@@ -14,6 +14,8 @@ Freight and parcel shipping, carrier rates, shipment tracking, and supply chain 
   `freight` `logistics` `shipping` `oauth` `remote`
 - **<a href="https://packopt.xyz/mcp" target="_blank" rel="noopener noreferrer">PackOpt</a>** `Official` `Rust` — Pure-Rust 3D cartonization, 2027 UPS/FedEx 50-lb DIM-weight rating, EU PPWR Art. 24 empty-space compliance, mixed-SKU pallet Ti-Hi, and Zebra ZPL pack-slip MCP server (8 tools). (<a href="https://github.com/bittee/packopt-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `logistics` `shipping` `3d-bin-packing` `ecommerce` `eu-ppwr`
+- **<a href="https://strongtoweronline.com/mcp-server" target="_blank" rel="noopener noreferrer">Strong Tower Consulting Freight &amp; AI</a>** `Official` `JavaScript` — Zero-auth remote freight engineering MCP server by Strong Tower Consulting (since 2008): FMCSA carrier safety, 12-point fraud audit, Class 7/8 VIN recalls, weekly EIA diesel FSC, ANSI X12 EDI, and LTL density. (<a href="https://github.com/stjmelliott/strong-tower-freight-ai-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `freight` `logistics` `trucking` `edi` `remote`
 - **<a href="https://github.com/truckerfetch/truckerfetch-mcp" target="_blank" rel="noopener noreferrer">TruckerFetch</a>** `Official` `JavaScript` — Research U.S. motor carriers, published operating authority, and observed insurance filings with source dates.  
   `logistics` `fmcsa` `carrier-research` `insurance`
 - **<a href="https://www.weeple.in/tools/mcp-server" target="_blank" rel="noopener noreferrer">Weeple Logistics Tools</a>** `Official` `JavaScript` — Free hosted MCP server with 217 logistics calculators (CFT, CBM, freight, customs duty), India pincode search, and transport quote links. (<a href="https://github.com/peeyushx/weeple-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
