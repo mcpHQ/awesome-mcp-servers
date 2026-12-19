@@ -18897,6 +18897,30 @@
     ]
   },
   {
+    "name": "WebResume",
+    "url": "https://webresume.live/connect",
+    "description": "Resume builder and job tracker that writes resumes and cover letters, publishes an online CV, and tracks job applications.",
+    "category": "communication-and-productivity",
+    "language": "Other",
+    "provider": "WebResume",
+    "tags": [
+      "resume",
+      "cover-letter",
+      "job-search"
+    ],
+    "official": true,
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.webresume.live/mcp"
+    }
+  },
+  {
     "name": "Voicefinder",
     "url": "https://voicefinder.io/en/mcp",
     "description": "Text to speech from an MCP client: pick from 800+ voices in 55+ languages, add emotion tags and sound effects, see a quote, then generate studio audio.",
