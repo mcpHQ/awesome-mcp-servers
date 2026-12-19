@@ -4,7 +4,7 @@
 
 Integrate chat, email, calendars, and team collaboration tools.
 
-234 servers.
+235 servers.
 
 - **<a href="https://github.com/radres/call-me" target="_blank" rel="noopener noreferrer">/call-me</a>** `Python` — Hosted MCP server that rings the user's iPhone, reads the agent's question aloud and returns the spoken answer as text; it can also text. Needs the /call-me iPhone app (paid subscription).  
   `phone-call` `voice` `notifications` `human-in-the-loop` `ios`
@@ -60,6 +60,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `hiring` `talent` `data` `remote` `oauth`
 - **<a href="https://careerboom.ai/en/us/features/mcp-connect" target="_blank" rel="noopener noreferrer">CareerBoom</a>** `Official` `TypeScript` — Job search workspace exposing 93 tools for job search, ATS resume and cover letter tailoring, application tracking, interview calendars, job-search mailbox, and Auto Apply.  
   `career` `job-search` `resume` `productivity` `oauth`
+- **<a href="https://github.com/martincrescenzo-dotcom/chat-export-mcp" target="_blank" rel="noopener noreferrer">chat-export-mcp</a>** `Python` — Reads local WhatsApp, Telegram, Discord, ChatGPT, Claude, and Claude Code chat exports offline, with search, per-sender stats, and printable HTML transcripts.  
+  `whatsapp` `telegram` `discord` `chat-export`
 - **<a href="https://schedule.getchime.co/?utm_source=github_mcpHQ&amp;utm_medium=directory&amp;utm_campaign=scheduler_listings" target="_blank" rel="noopener noreferrer">Chime Scheduler</a>** `Official` `Other` — Hosted MCP server that schedules and publishes social posts to 15 networks, including LinkedIn, X, YouTube, Pinterest and Bluesky. Free with no channel limit, except X at 5 cents a post (75 cents with a link).  
   `social-media` `scheduling` `linkedin` `remote` `oauth`
 - **<a href="https://citewing.com/docs" target="_blank" rel="noopener noreferrer">CiteWing</a>** `Official` `TypeScript` — Find AI-cited publisher prospects, review outreach and publisher replies, and draft emails requesting brand mentions.  

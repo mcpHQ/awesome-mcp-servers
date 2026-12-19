@@ -18845,6 +18845,30 @@
     }
   },
   {
+    "name": "chat-export-mcp",
+    "url": "https://github.com/martincrescenzo-dotcom/chat-export-mcp",
+    "description": "Reads local WhatsApp, Telegram, Discord, ChatGPT, Claude, and Claude Code chat exports offline, with search, per-sender stats, and printable HTML transcripts.",
+    "category": "communication-and-productivity",
+    "language": "Python",
+    "provider": "Community",
+    "tags": [
+      "whatsapp",
+      "telegram",
+      "discord",
+      "chat-export"
+    ],
+    "official": false,
+    "repository": "https://github.com/martincrescenzo-dotcom/chat-export-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "MyDramaDB",
     "url": "https://mydramadb.com/connect",
     "description": "Look up a Korean drama, match a character to an actor, or look up an episode with a spoiler limit.",
