@@ -4,12 +4,14 @@
 
 Browse the web, scrape content, search, and automate browser interactions.
 
-185 servers.
+187 servers.
 
 - **<a href="https://github.com/2captcha/2captcha-mcp" target="_blank" rel="noopener noreferrer">2Captcha MCP</a>** `Vendor` `JavaScript` — Scrape pages past anti-bot protection, parse marketplaces into JSON, automate a browser, and solve CAPTCHAs.  
   `scraping` `web` `browser-automation` `captcha`
 - **<a href="https://402registry.com" target="_blank" rel="noopener noreferrer">402registry</a>** `Vendor` `TypeScript` — Remote MCP server (streamable HTTP, no key) to look up whether AI crawlers can see a website, with prices, docs and service status; the paid check ($0.01 over x402) stays plain HTTP.  
   `ai-crawlers` `robots` `seo` `remote`
+- **<a href="https://app.adscrawl.net/install/mcp.md" target="_blank" rel="noopener noreferrer">AdsCrawl</a>** `Vendor` `Other` — Hosted MCP server for web scraping, screenshots, and cloud browser management through Streamable HTTP.  
+  `browser` `web-scraping` `extraction` `remote`
 - **<a href="https://agbrowser.shveik.dev" target="_blank" rel="noopener noreferrer">agbrowser</a>** `Vendor` `Go` — Hosted browser sessions for agents: navigate, interact, read pages and take screenshots. Session purchases and extensions use stablecoins over x402 or MPP on Base; browser operations use session credentials.  
   `browser-automation` `x402` `remote`
 - **<a href="https://agdata.shveik.dev" target="_blank" rel="noopener noreferrer">agdata</a>** `Vendor` `Go` — Pay-per-call web data for agents: any URL as Markdown, screenshots, YouTube transcripts and comments, Maps and Amazon reviews, jobs, news, search; paid with x402 stablecoins, no API key.  
@@ -366,6 +368,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `social-media` `source-evidence` `remote`
 - **<a href="https://github.com/nirholas/xactions" target="_blank" rel="noopener noreferrer">XActions</a>** `JavaScript` — X/Twitter toolkit with an MCP server, CLI and browser scripts to scrape profiles, followers and tweets, monitor analytics and automate engagement without API fees.  
   `twitter` `scraping` `social-data` `automation`
+- **<a href="https://xfeedapi.com/docs/hosted-mcp" target="_blank" rel="noopener noreferrer">XFeedAPI</a>** `Vendor` `TypeScript` — Public X (Twitter) data REST API and hosted Streamable HTTP MCP server for profiles, timelines, advanced search, batch tweets, replies, followers, trends, and lists. (<a href="https://github.com/xfeedapi/xfeedapi-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `twitter` `x` `social-media` `search` `mcp`
 - **<a href="https://github.com/Xquik-dev/x-twitter-scraper" target="_blank" rel="noopener noreferrer">Xquik MCP Server</a>** `Vendor` `TypeScript` — Search, monitor, and extract X/Twitter data from Xquik through MCP.  
   `twitter` `social-data` `search`
 - **<a href="https://github.com/mambalabsdev/mcp-youtube-channel-transcript-extractor" target="_blank" rel="noopener noreferrer">YouTube Channel Stats Extractor MCP</a>** `Vendor` `TypeScript` — Resolve a company domain or YouTube handle to the channel with subscriber count and channel metadata.  

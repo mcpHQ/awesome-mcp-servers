@@ -4,7 +4,7 @@
 
 Integrate chat, email, calendars, and team collaboration tools.
 
-249 servers.
+253 servers.
 
 - **<a href="https://github.com/radres/call-me" target="_blank" rel="noopener noreferrer">/call-me</a>** `Python` — Hosted MCP server that rings the user's iPhone, reads the agent's question aloud and returns the spoken answer as text; it can also text. Needs the /call-me iPhone app (paid subscription).  
   `phone-call` `voice` `notifications` `human-in-the-loop` `ios`
@@ -40,6 +40,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `jira` `confluence` `sso`
 - **<a href="https://github.com/atlassian/atlassian-mcp-server" target="_blank" rel="noopener noreferrer">Atlassian MCP Server</a>** `Vendor` `TypeScript` — Manage Jira issues and Confluence pages across Atlassian Cloud.  
   `jira` `confluence` `atlassian`
+- **<a href="https://github.com/ju-li/automata-mcp" target="_blank" rel="noopener noreferrer">Automata</a>** `Vendor` `TypeScript` — Scoped, revocable access to WhatsApp, Telegram, PostgreSQL and email (IMAP) for AI clients, limited per chat, table, folder and tool. Hosted or self-hosted.  
+  `whatsapp` `telegram` `postgresql` `email` `access-control`
 - **<a href="https://backlinkgenie.com/mcp/" target="_blank" rel="noopener noreferrer">BacklinkGenie</a>** `Vendor` `TypeScript` — Hosted link-building outreach agent: find posts where your product fits, approve pitches, read editor replies and track earned backlinks; OAuth or API key.  
   `seo` `link-building` `outreach` `marketing`
 - **<a href="https://www.bazzly.ai/mcp" target="_blank" rel="noopener noreferrer">Bazzly</a>** `Vendor` `TypeScript` — Official Bazzly server to find the Reddit threads where people ask for a product like yours, draft replies in your brand voice, queue them once approved, and follow the leads they bring.  
@@ -98,6 +100,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `writing` `ai-detection` `editing` `content` `remote`
 - **<a href="https://easymailpro.tech/mcp" target="_blank" rel="noopener noreferrer">EasyMail Pro</a>** `Vendor` `JavaScript` — Local-first MCP server for EasyMail Pro that lets AI assistants search, read, extract attachments, draft, snooze, organize, and send email across Gmail, Outlook, and IMAP. (<a href="https://github.com/mdsolutionsdk/easymailpro-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `email` `gmail` `outlook` `imap` `local-first`
+- **<a href="https://eazyreader.ai/agents/setup/" target="_blank" rel="noopener noreferrer">EazyReader</a>** `Vendor` `Other` — Hosted MCP server that lets an agent show long Markdown in a reading view, make an Open in EazyReader link, or publish an unlisted link that expires. Streamable HTTP, no sign-in. (<a href="https://github.com/Chiadok/eazyreader" target="_blank" rel="noopener noreferrer">source</a>)  
+  `markdown` `reading` `documents` `remote`
 - **<a href="https://github.com/gyq901545-rgb/edgepost" target="_blank" rel="noopener noreferrer">EdgePost</a>** `TypeScript` — Self-hosted mail domain on Cloudflare Workers + D1 for humans and AI agents. Features Hosted Remote MCP (Streamable HTTP) and local stdio MCP, prefix-scoped tokens, OTP/magic-link long-poll extraction, and HTMLRewriter prompt-injection s...  
   `email` `cloudflare-workers` `self-hosted` `remote` `otp`
 - **<a href="https://developers.edusign.com/docs/mcp" target="_blank" rel="noopener noreferrer">Edusign MCP</a>** `Vendor` `TypeScript` — Access Edusign attendance, courses, learners, documents, and API documentation through a hosted OAuth 2.1 MCP server.  
@@ -350,6 +354,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `linkedin` `sales` `crm` `oauth` `remote`
 - **<a href="https://realtimer.ai/help/claude/" target="_blank" rel="noopener noreferrer">Realtimer MCP</a>** `Vendor` `TypeScript` — Search saved Realtimer sales calls and open full transcripts and AI summaries. (<a href="https://github.com/aryzh/realtimer-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `sales` `calls` `transcripts` `remote`
+- **<a href="https://www.rebrandos.com/docs/mcp" target="_blank" rel="noopener noreferrer">ReBrandOS</a>** `Vendor` `Other` — Hosted MCP server for agencies to read a client's brand book, save and check post drafts, create client approval links, and schedule posts to social networks after the user approves the plan.  
+  `social-media` `scheduling` `brand-voice` `agencies` `remote`
 - **<a href="https://github.com/Bl0ck154/reddit-mcp-publisher" target="_blank" rel="noopener noreferrer">Reddit MCP Publisher</a>** `TypeScript` — Self-hosted Reddit MCP server that reads account context and prepares browser-previewed, owner-approved posts, comments and direct messages.  
   `reddit` `publishing` `browser-automation` `approval`
 - **<a href="https://www.releasepad.io/features/mcp-server/" target="_blank" rel="noopener noreferrer">ReleasePad</a>** `Vendor` `Other` — Draft, publish, schedule and analyze ReleasePad changelog posts from any MCP client. Hosted Streamable HTTP with OAuth 2.1; requires a ReleasePad Pro plan. (<a href="https://github.com/felixmacx/releasepad-mcp-server" target="_blank" rel="noopener noreferrer">source</a>)  
@@ -376,6 +382,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `news` `monitoring` `content` `oauth`
 - **<a href="https://send-mcp.com" target="_blank" rel="noopener noreferrer">Send MCP</a>** `Vendor` `TypeScript` — Hosted cold email infrastructure for Claude: buy sending domains and mailboxes, then let an agent check capacity, send emails you approve, read and answer replies, and suppress opt-outs. (<a href="https://github.com/SolventLife/send-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `email` `cold-email` `outreach` `mailboxes` `remote`
+- **<a href="https://sendaro.email/agents" target="_blank" rel="noopener noreferrer">Sendaro</a>** `Vendor` `Other` — Send transactional email and read message status through MCP, with a person approving every send; Pro plan required.  
+  `email` `transactional-email` `remote`
 - **<a href="https://github.com/Sequenzy/mcp" target="_blank" rel="noopener noreferrer">Sequenzy</a>** `Vendor` `TypeScript` — Manage email contacts, campaigns, automation sequences, transactional email and analytics.  
   `email` `marketing` `automation`
 - **<a href="https://github.com/KishSiva/luma-events-mcp" target="_blank" rel="noopener noreferrer">SF Tech Events (Luma)</a>** `JavaScript` — Remote, read-only MCP server to search upcoming San Francisco tech events from Luma (AI meetups, hackathons, founder and investor events) by keyword, topic, date and price.  

@@ -9,6 +9,14 @@
         "backing": "vendor"
       },
       {
+        "name": "AdsCrawl",
+        "backing": "vendor"
+      },
+      {
+        "name": "Agent Accessibility Auditor MCP",
+        "backing": "vendor"
+      },
+      {
         "name": "AgentsChat",
         "backing": "vendor"
       },
@@ -17,11 +25,19 @@
         "backing": "vendor"
       },
       {
+        "name": "AI K-Stock Data (aikstockdata)",
+        "backing": "vendor"
+      },
+      {
         "name": "AI Lawyer",
         "backing": "vendor"
       },
       {
         "name": "AI Site Builder",
+        "backing": "vendor"
+      },
+      {
+        "name": "AI Tooling Detector MCP",
         "backing": "vendor"
       },
       {
@@ -45,6 +61,14 @@
         "backing": "vendor"
       },
       {
+        "name": "Apps66 Tools MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Askfirst",
+        "backing": "vendor"
+      },
+      {
         "name": "Atto Marketplace",
         "backing": "vendor"
       },
@@ -54,6 +78,10 @@
       },
       {
         "name": "AU Compliance MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Automata",
         "backing": "vendor"
       },
       {
@@ -137,6 +165,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Clay to Instantly Smartlead Push MCP",
+        "backing": "vendor"
+      },
+      {
         "name": "ClockCC",
         "backing": "vendor"
       },
@@ -149,7 +181,15 @@
         "backing": "vendor"
       },
       {
+        "name": "Company Identity Resolver MCP",
+        "backing": "vendor"
+      },
+      {
         "name": "Company Social Presence Mapper MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Contact Classifier MCP",
         "backing": "vendor"
       },
       {
@@ -201,6 +241,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Domain Deliverability Checker MCP",
+        "backing": "vendor"
+      },
+      {
         "name": "Domain to LinkedIn URL Resolver MCP",
         "backing": "vendor"
       },
@@ -213,7 +257,15 @@
         "backing": "vendor"
       },
       {
+        "name": "Dryvn Pro",
+        "backing": "vendor"
+      },
+      {
         "name": "DutyMeter MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "EazyReader",
         "backing": "vendor"
       },
       {
@@ -237,7 +289,15 @@
         "backing": "vendor"
       },
       {
+        "name": "Event Presence Index MCP",
+        "backing": "vendor"
+      },
+      {
         "name": "EVLease.net",
+        "backing": "vendor"
+      },
+      {
+        "name": "Exit Reality",
         "backing": "vendor"
       },
       {
@@ -301,7 +361,19 @@
         "backing": "vendor"
       },
       {
+        "name": "FoxAway",
+        "backing": "vendor"
+      },
+      {
         "name": "Fulcra Context",
+        "backing": "vendor"
+      },
+      {
+        "name": "FullEnrich",
+        "backing": "vendor"
+      },
+      {
+        "name": "Funding & Press Signal Scanner MCP",
         "backing": "vendor"
       },
       {
@@ -317,7 +389,15 @@
         "backing": "vendor"
       },
       {
+        "name": "GiftAnalyzer",
+        "backing": "vendor"
+      },
+      {
         "name": "GlobalPass eSIM",
+        "backing": "vendor"
+      },
+      {
+        "name": "Government Contract Award Monitor MCP",
         "backing": "vendor"
       },
       {
@@ -334,6 +414,10 @@
       },
       {
         "name": "gripui",
+        "backing": "vendor"
+      },
+      {
+        "name": "GTM Signals Aggregator MCP",
         "backing": "vendor"
       },
       {
@@ -377,6 +461,10 @@
         "backing": "vendor"
       },
       {
+        "name": "ICP Fit Scorer MCP",
+        "backing": "vendor"
+      },
+      {
         "name": "iGaming Tools",
         "backing": "vendor"
       },
@@ -386,6 +474,10 @@
       },
       {
         "name": "Importly",
+        "backing": "vendor"
+      },
+      {
+        "name": "Improvado MCP",
         "backing": "vendor"
       },
       {
@@ -402,6 +494,10 @@
       },
       {
         "name": "Influencer Profile Scraper MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Instagram Facebook Brand Presence Mapper MCP",
         "backing": "vendor"
       },
       {
@@ -525,11 +621,31 @@
         "backing": "vendor"
       },
       {
+        "name": "Meta Ad Library Monitor MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Milk & Minutes Family Log",
+        "backing": "vendor"
+      },
+      {
+        "name": "Milk & Minutes Public Calculators",
+        "backing": "vendor"
+      },
+      {
+        "name": "Mini Glass Bottle — Cosmetic & Perfume Packaging MCP",
+        "backing": "vendor"
+      },
+      {
         "name": "Mobilebox",
         "backing": "vendor"
       },
       {
         "name": "Moltskin Browser",
+        "backing": "vendor"
+      },
+      {
+        "name": "Moordeck",
         "backing": "vendor"
       },
       {
@@ -558,6 +674,10 @@
       },
       {
         "name": "nophi.sh",
+        "backing": "vendor"
+      },
+      {
+        "name": "Nordtally",
         "backing": "vendor"
       },
       {
@@ -594,6 +714,10 @@
       },
       {
         "name": "OpeningsFirst",
+        "backing": "vendor"
+      },
+      {
+        "name": "Orla",
         "backing": "vendor"
       },
       {
@@ -641,6 +765,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Pinterest Brand Presence Mapper MCP",
+        "backing": "vendor"
+      },
+      {
         "name": "PlayableNotes",
         "backing": "vendor"
       },
@@ -650,6 +778,10 @@
       },
       {
         "name": "Podcast Guest Host Finder MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Polycool Polymarket MCP",
         "backing": "vendor"
       },
       {
@@ -694,6 +826,10 @@
       },
       {
         "name": "proxy.monster",
+        "backing": "vendor"
+      },
+      {
+        "name": "Publication Cadence Tracker MCP",
         "backing": "vendor"
       },
       {
@@ -745,6 +881,10 @@
         "backing": "vendor"
       },
       {
+        "name": "ReBrandOS",
+        "backing": "vendor"
+      },
+      {
         "name": "Refto",
         "backing": "vendor"
       },
@@ -754,6 +894,10 @@
       },
       {
         "name": "RemoteCmd",
+        "backing": "vendor"
+      },
+      {
+        "name": "Reporting Window Finder MCP",
         "backing": "vendor"
       },
       {
@@ -818,6 +962,10 @@
       },
       {
         "name": "Sears William U.S. Healthcare Costs",
+        "backing": "vendor"
+      },
+      {
+        "name": "Sendaro",
         "backing": "vendor"
       },
       {
@@ -925,6 +1073,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Team Page People Extractor MCP",
+        "backing": "vendor"
+      },
+      {
         "name": "Telo",
         "backing": "vendor"
       },
@@ -934,6 +1086,10 @@
       },
       {
         "name": "TestedPromos",
+        "backing": "vendor"
+      },
+      {
+        "name": "TestMu Embody",
         "backing": "vendor"
       },
       {
@@ -993,6 +1149,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Vlaander engine catalogue",
+        "backing": "vendor"
+      },
+      {
         "name": "Voicefinder",
         "backing": "vendor"
       },
@@ -1021,11 +1181,31 @@
         "backing": "vendor"
       },
       {
+        "name": "Website Traffic Rank Estimator MCP",
+        "backing": "vendor"
+      },
+      {
         "name": "WeJob",
         "backing": "vendor"
       },
       {
+        "name": "WIMM.my",
+        "backing": "vendor"
+      },
+      {
         "name": "WordSearchClub MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Workplace Program Detector MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "X Brand Presence Mapper MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "XFeedAPI",
         "backing": "vendor"
       },
       {

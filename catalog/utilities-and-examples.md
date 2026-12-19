@@ -4,7 +4,7 @@
 
 Helpful utilities, templates, and starter servers for learning MCP.
 
-113 servers.
+117 servers.
 
 - **<a href="https://www.npmjs.com/package/@500toolbox/mcp" target="_blank" rel="noopener noreferrer">500Toolbox</a>** `Vendor` `JavaScript` — Hosted MCP server exposing 30 tools for PDF and image processing, file and data conversion, web and SEO checks, text and developer utilities, and calculators.  
   `pdf` `image-processing` `file-conversion` `seo` `calculators`
@@ -68,6 +68,8 @@ Helpful utilities, templates, and starter servers for learning MCP.
   `floor-plans` `architecture` `cad` `remote` `oauth`
 - **<a href="https://fotosize.com/docs/mcp" target="_blank" rel="noopener noreferrer">fotosize</a>** `Vendor` `TypeScript` — Read-only lookup of passport, visa and ID photo specs (photo size, head height, background color) checked against official sources.  
   `photo-specs` `passport` `visa` `remote`
+- **<a href="https://getfoxaway.com/developers/" target="_blank" rel="noopener noreferrer">FoxAway</a>** `Vendor` `Other` — Hosted MCP server for cheap flights worldwide: fares by date or month, price calendars, deals below usual prices and price alerts.  
+  `travel` `flights` `price-calendar` `remote`
 - **<a href="https://gajamap.com/developers/" target="_blank" rel="noopener noreferrer">Gaja Map</a>** `Vendor` `Other` — Korea place search, geocoding, and transit, walking, and driving directions in Korean and English, from open data licensed for AI use. (<a href="https://github.com/silver-flight-group/gajamap-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `maps` `korea` `transit` `geocoding` `remote`
 - **<a href="https://github.com/igormel81/genealogy-mcp" target="_blank" rel="noopener noreferrer">genealogy-mcp</a>** `Python` — Family history research with 79 archives and databases, name variants, historical calendars, evidence checks, GEDCOM audit, and archive-request drafts. Runs locally without API keys or network requests.  
@@ -132,6 +134,10 @@ Helpful utilities, templates, and starter servers for learning MCP.
   `3d-printing` `mesh-repair` `stl` `3mf` `local`
 - **<a href="https://github.com/metatool-ai/metatool-app" target="_blank" rel="noopener noreferrer">MetaMCP</a>** `Vendor` `TypeScript` — Middleware MCP server that aggregates and manages multiple connections.  
   `aggregator` `gateway` `middleware`
+- **<a href="https://milkandminutes.com/ai-assistant" target="_blank" rel="noopener noreferrer">Milk &amp; Minutes Family Log</a>** `Vendor` `Other` — Privacy-minimized OAuth 2.1 MCP server for read-only Milk & Minutes baby feeding logs, daily summaries, Freezer inventory with Pro, and private PDF/CSV pediatrician exports. (<a href="https://github.com/RyanCardin15/milk-and-minutes-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `parenting` `baby-tracker` `mcp-apps` `remote`
+- **<a href="https://github.com/RyanCardin15/milk-and-minutes-mcp" target="_blank" rel="noopener noreferrer">Milk &amp; Minutes Public Calculators</a>** `Vendor` `JavaScript` — Free zero-auth MCP server for CDC breast milk storage windows, AAP baby feeding amounts, freezer stash runway, illustrative pumping timetables, and wake-window planning estimates.  
+  `parenting` `baby-feeding` `calculators` `remote`
 - **<a href="https://modelsalt.com" target="_blank" rel="noopener noreferrer">Model Salt</a>** `Vendor` `JavaScript` — Outside randomness for creative requests, so the same prompt gives different answers that still do what was asked. (<a href="https://github.com/modelsalt/model-salt" target="_blank" rel="noopener noreferrer">source</a>)  
   `creative` `randomness` `remote`
 - **<a href="https://movoa.ai/" target="_blank" rel="noopener noreferrer">Movoa</a>** `Vendor` `TypeScript` — Unlimited AI video generator with sound: hosted Remote MCP server for text-to-video and image-to-video with native audio via MiniMax H3, Seedance 2.5, and Veo 3.1 Fast. (<a href="https://github.com/abirhasan7636/movoa-video-skill" target="_blank" rel="noopener noreferrer">source</a>)  
@@ -218,6 +224,8 @@ Helpful utilities, templates, and starter servers for learning MCP.
   `video` `background-removal` `oauth` `api`
 - **<a href="https://developer.vidmoat.com/developer/docs/mcp" target="_blank" rel="noopener noreferrer">Vidmoat</a>** `Vendor` `TypeScript` — Hosted video editor with a remote MCP server: agents import footage, edit a real timeline, preview frames and render MP4s.  
   `video-editing` `video-rendering` `media` `remote`
+- **<a href="https://github.com/lpm-ai/vodkagta-mcp" target="_blank" rel="noopener noreferrer">Vodka GTA MCP</a>** `JavaScript` — Local read-only MCP server for VODKA PC hardware checks, GPU guides, stutter troubleshooting, and frame-time analysis.  
+  `gaming` `gpu` `benchmarks` `diagnostics` `local`
 - **<a href="https://wavelocus.com/voice-recording-review" target="_blank" rel="noopener noreferrer">WaveLocus</a>** `Vendor` `TypeScript` — Measure peak, RMS and excerpt loudness in your browser, preview gain changes, compare original and edited recordings, and share only the measurements you approve.  
   `audio` `voice` `loudness`
 - **<a href="https://github.com/isdaniel/mcp_weather_server" target="_blank" rel="noopener noreferrer">Weather MCP Server</a>** `Python` — Fetch current weather and forecasts from public weather APIs.  

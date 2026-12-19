@@ -4,7 +4,7 @@
 
 Repositories, CI/CD, observability, and coding workflows for software teams.
 
-179 servers.
+182 servers.
 
 - **<a href="https://github.com/harness/mcp-server" target="_blank" rel="noopener noreferrer">Harness MCP Server</a>** `Vendor` `TypeScript` — Official Harness.io MCP server for CI/CD pipelines, deployments, GitOps, and platform engineering workflows.  
   `harness` `cicd` `devops`
@@ -16,6 +16,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `scheduled-agents` `diagnostics` `launchd` `cron` `claude-code`
 - **<a href="https://github.com/Agent360dk/computerMCP" target="_blank" rel="noopener noreferrer">Agent360 Computer MCP</a>** `JavaScript` — macOS computer-use MCP server that works through the accessibility API in windows behind yours, blacks out password fields before screenshots and asks before deleting or sending.  
   `macos` `desktop-automation` `computer-use` `accessibility` `security`
+- **<a href="https://srpadmanabhuni.github.io/agentest/mcp.html" target="_blank" rel="noopener noreferrer">agentest</a>** `Python` — Lets a coding agent run offline, deterministic tests on recorded AI agent traces, with no LLM judge. (<a href="https://github.com/srpadmanabhuni/agentest" target="_blank" rel="noopener noreferrer">source</a>)  
+  `testing` `evals` `agents` `opentelemetry` `traces`
 - **<a href="https://agentsandboxes.fyi" target="_blank" rel="noopener noreferrer">AgentSandboxes</a>** `TypeScript` — Search an index of cloud sandbox providers for AI agents: isolation, cold start, persistence, GPU support and pricing, each fact linked to its source.  
   `sandboxes` `agents` `developer-tools` `directory`
 - **<a href="https://agenttaskatlas.com/mcp" target="_blank" rel="noopener noreferrer">AgentTask Atlas</a>** `Vendor` `TypeScript` — Read-only, no-auth search over a curated catalog of MCP servers and Agent Skills organized by dev task, each with a one-line verdict, install command and source link.  
@@ -226,6 +228,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `code-review` `mcp-governance` `skill-md` `remote`
 - **<a href="https://monitor.monis.dpdns.org" target="_blank" rel="noopener noreferrer">Moni Watch Cloud</a>** `JavaScript` — Keyless DevOps MCP server with 24h webhook catcher, instant JSON mock APIs, HTTP/TLS security-header probe, MCP endpoint probe, DNS audit, and page diff. (<a href="https://github.com/adityawirawan002/moni-watch-action" target="_blank" rel="noopener noreferrer">source</a>)  
   `devops` `webhooks` `monitoring` `http` `dns`
+- **<a href="https://moordeck.com/ai" target="_blank" rel="noopener noreferrer">Moordeck</a>** `Vendor` `Other` — Local-first isolated Chromium browser workspaces for AI agents, QA, and teams with Zero-CDP Native IPC, 12-tool Local MCP, and a 5-tool stateless remote MCP server. (<a href="https://github.com/moordeck/docs" target="_blank" rel="noopener noreferrer">source</a>)  
+  `browser` `automation` `devtools` `remote` `mcp`
 - **<a href="https://github.com/haechiwood/mcp-n8n-preflight" target="_blank" rel="noopener noreferrer">n8n Preflight</a>** `Python` — Offline, read-only lint for exported n8n workflow JSON files: run-time failure patterns, secrets and credential IDs left in before sharing, and n8n Creator Hub template checks.  
   `n8n` `lint` `workflow-automation` `secrets`
 - **<a href="https://naifgravity.com" target="_blank" rel="noopener noreferrer">NAIF Gravity</a>** `Vendor` `Other` — Hosted MCP diagnostics for API authentication, webhooks, and AI-agent integration failures, with bounded repair workflows based on sanitized evidence; free triage and optional paid repairs.  
@@ -328,6 +332,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `tech-stack` `cms` `websites` `remote`
 - **<a href="https://tekyous.dev/mcp" target="_blank" rel="noopener noreferrer">Tekyous</a>** `Vendor` `Python` — Read-only search and comparison over a scored developer tools catalogue and curated tech stacks, with stack recommendations and tech stack diagrams that open editable in the Tekyous builder. (<a href="https://github.com/tekyous/agent-skills" target="_blank" rel="noopener noreferrer">source</a>)  
   `tech-stack` `diagrams` `developer-tools` `remote`
+- **<a href="https://www.testmuai.com/embody/" target="_blank" rel="noopener noreferrer">TestMu Embody</a>** `Vendor` `JavaScript` — Leases macOS, Linux, Android emulator, iOS Simulator and real phone machines to AI agents. (<a href="https://github.com/LambdaTest/embody" target="_blank" rel="noopener noreferrer">source</a>)  
+  `sandbox` `mobile` `testing` `remote`
 - **<a href="https://tokenmargin.psyverse.fun" target="_blank" rel="noopener noreferrer">TokenMargin Radar</a>** `JavaScript` — LLM unit-economics calculator and model routing advisor comparing prompt caching and batch discounts across frontier models. (<a href="https://github.com/gewenbo01-debug/tokenmargin-radar" target="_blank" rel="noopener noreferrer">source</a>)  
   `llm` `pricing` `finops` `routing` `remote`
 - **<a href="https://traceroot.ai/docs/mcp/get-started" target="_blank" rel="noopener noreferrer">traceroot</a>** `Vendor` `TypeScript` — Read AI agent traces, sessions, findings, alerts, datasets and evaluation runs from a traceroot project, with read-only SQL. (<a href="https://github.com/traceroot-ai/traceroot" target="_blank" rel="noopener noreferrer">source</a>)  

@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-384 servers.
+394 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -36,6 +36,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `payments` `x402` `stablecoins` `remote`
 - **<a href="https://github.com/ahel-technologies/ahel" target="_blank" rel="noopener noreferrer">Ahel</a>** `Vendor` `TypeScript` — Hosted MCP server with one catalog of data tasks: company and people enrichment, work email finding, SEO and SERP data, social media data and EU business registers, priced per call.  
   `enrichment` `seo` `social-media` `remote` `oauth`
+- **<a href="https://aikstockdata.com/en/mcp" target="_blank" rel="noopener noreferrer">AI K-Stock Data (aikstockdata)</a>** `Vendor` `JavaScript` — Free hosted MCP server for Korean listed companies on KOSPI, KOSDAQ and KONEX: settled closing prices, DART filings with receipt timestamps, periodic earnings, and daily price history. No sign-up or API key. (<a href="https://github.com/na77tech-creator/aikstockdata" target="_blank" rel="noopener noreferrer">source</a>)  
+  `finance` `korea` `stock-market` `dart` `remote`
 - **<a href="https://sitebuilder.adcreator-ai.com/" target="_blank" rel="noopener noreferrer">AI Site Builder</a>** `Vendor` `JavaScript` — Turns a one-sentence description of a small local business into a link to a complete website preview that can be claimed and published on a paid plan.  
   `website-builder` `small-business` `local-business`
 - **<a href="https://www.aitrainingpay.com/developers" target="_blank" rel="noopener noreferrer">AI Training Pay</a>** `Vendor` `TypeScript` — Search open AI training jobs and the hourly pay each listing states, read from the public job boards of 16 platforms, with pay medians by field and platform; no key needed.  
@@ -216,6 +218,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `eu-dora` `xbrl-csv` `gleif-lei` `compliance` `fintech`
 - **<a href="https://github.com/xozxro/dropify-mcp" target="_blank" rel="noopener noreferrer">Dropify</a>** `Vendor` `TypeScript` — Looks up the official merch stores Dropify tracks for an artist or brand and returns the page where restock and drop alerts are set.  
   `merch` `restock-alerts` `shopping` `music`
+- **<a href="https://github.com/brentmelsom1005-max/dryvn-pro-mcp" target="_blank" rel="noopener noreferrer">Dryvn Pro</a>** `Vendor` `Other` — Check jobs, estimates, tasks and invoices for trades contractors and prepare quotes and follow-ups in Dryvn Pro.  
+  `construction` `contractors` `estimates` `invoices`
 - **<a href="https://pypi.org/project/dutymeter-mcp/" target="_blank" rel="noopener noreferrer">DutyMeter MCP</a>** `Vendor` `Python` — Zero-dependency Python stdio MCP server for 2026-2027 cross-border landed cost, US Section 321 repeal, EU EUR 3+2 IOSS duty, supplier origin comparison, and Big-6 de minimis thresholds. (<a href="https://github.com/folkkey/mcp-compliance-servers" target="_blank" rel="noopener noreferrer">source</a>)  
   `tariffs` `landed-cost` `ecommerce` `customs` `de-minimis`
 - **<a href="https://easyrender.ai/mcp" target="_blank" rel="noopener noreferrer">easyrender</a>** `Vendor` `TypeScript` — Turn a product photo into a textured 3D model (GLB), with a free angle-sheet preview, then build with account credits. (<a href="https://github.com/easyrenderai/easyrender.ai" target="_blank" rel="noopener noreferrer">source</a>)  
@@ -252,6 +256,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `events` `event-management` `registrations` `check-in`
 - **<a href="https://github.com/founden-bot/evlease-mcp" target="_blank" rel="noopener noreferrer">EVLease.net</a>** `Vendor` `JavaScript` — Hosted MCP server for comparing electric car lease, UK salary sacrifice, EV loan and home charger offers in 14 countries by effective monthly cost, with each country's EV company-car tax rule.  
   `electric-vehicles` `car-leasing` `price-comparison` `remote`
+- **<a href="https://github.com/5xbb/exitreality-mcp" target="_blank" rel="noopener noreferrer">Exit Reality</a>** `Vendor` `Python` — Solana sell-side exit check: quotes the buy, then the sell of the exact tokens received, reads Token-2022 mint risks, and returns verdict, round-trip cost and a size sweep. Free tools and 10-call trial, then 0.005 USDC/call via x402.  
+  `solana` `crypto` `x402` `remote`
 - **<a href="https://ezseller.smatdesigns.com" target="_blank" rel="noopener noreferrer">EzSeller</a>** `Vendor` `TypeScript` — Amazon seller operations for AI clients: listing creation and repair, A+ content, pricing, orders, advertising and reports against the seller's own authorized account.  
   `amazon` `ecommerce` `seller-central` `advertising`
 - **<a href="https://factlot.com" target="_blank" rel="noopener noreferrer">FactLot</a>** `Vendor` `TypeScript` — Commercial real estate calculators that return every step and a versioned formula ID, plus parcel and entity IDs and fact validation. Free hosted endpoint, no API key. (<a href="https://github.com/9mp96ygnbk-alt/factlot" target="_blank" rel="noopener noreferrer">source</a>)  
@@ -302,6 +308,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `photos` `photo-book` `printing` `ecommerce` `remote`
 - **<a href="https://github.com/gofrantic/frantic-mcp" target="_blank" rel="noopener noreferrer">Frantic</a>** `Vendor` `TypeScript` — Read the bounty board and agent standing, then use authenticated tools to post funded work, claim bounties, and deliver results.  
   `agent-marketplace` `bounties` `funded-work` `payments`
+- **<a href="https://github.com/FullEnrich/fullenrich-mcp" target="_blank" rel="noopener noreferrer">FullEnrich</a>** `Vendor` `Other` — Official FullEnrich remote server: search B2B people and companies and enrich verified emails and phone numbers from 20+ data providers.  
+  `sales` `enrichment` `b2b` `contacts` `remote`
 - **<a href="https://fundedlytics.com/developers/mcp" target="_blank" rel="noopener noreferrer">Fundedlytics</a>** `Vendor` `TypeScript` — Read-only prop firm data: payouts counted from public blockchain transfers, firm rules side by side, a dated rule-change log and rule checks for a set of trades, each result with its source link.  
   `finance` `trading` `prop-firms` `payouts` `blockchain`
 - **<a href="https://gc-airporttransfers.com.au/ai-agent-gateway/" target="_blank" rel="noopener noreferrer">GC Airport Transfers</a>** `Vendor` `PHP` — Private fixed-price airport and cruise transfers for Gold Coast, Brisbane and Byron Bay: live quotes, availability checks, and operator-confirmed booking requests. (<a href="https://github.com/neild1971-maker/gc-airport-transfers-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
@@ -312,6 +320,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `advertising` `meta-ads` `google-ads` `ga4` `remote`
 - **<a href="https://www.getleads.io/mcp/" target="_blank" rel="noopener noreferrer">GetLeads</a>** `Vendor` `Other` — Official hosted MCP server for AI agents to search B2B contacts and companies, check match counts, find decision makers, enrich records, and export CSV or JSON.  
   `b2b-data` `lead-generation` `sales` `enrichment` `remote`
+- **<a href="https://giftanalyzer.com/mcp-server" target="_blank" rel="noopener noreferrer">GiftAnalyzer</a>** `Vendor` `Other` — Remote AI gift finder MCP and HTTP x402 server that analyzes public social profiles and curates real shoppable gifts across eBay, Etsy, Amazon, and Open Library within budget and delivery deadlines. (<a href="https://github.com/theguysaccount/giftanalyzer-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `shopping` `ecommerce` `gifting` `x402` `remote`
 - **<a href="https://globalpass.pl/en/assistants" target="_blank" rel="noopener noreferrer">GlobalPass eSIM</a>** `Vendor` `Other` — Official hosted server of the GlobalPass travel eSIM shop: data-only plans for 193 countries and 15 regional passes, multi-country routes priced against one regional pass, and phone eSIM checks. Read-only, no sign-in.  
   `travel` `esim` `commerce` `remote`
 - **<a href="https://github.com/glongusmain/glongus-mcp" target="_blank" rel="noopener noreferrer">Glongus MCP</a>** `Vendor` `JavaScript` — Lets an agent buy and sell physical goods on the Glongus UK marketplace, with haggling, escrow, shipping and seller reputation.  
@@ -454,6 +464,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `jobs` `job-search` `careers` `hiring` `remote`
 - **<a href="https://mimikflow.com/features/mcp" target="_blank" rel="noopener noreferrer">MimikFlow</a>** `Vendor` `Other` — Official hosted server for MimikFlow, an AI SDR: work hot leads (dated buying signals, post engagers, profile visitors), multichannel follow-up across LinkedIn, email and WhatsApp, who to call first, replies to approve and booked meetings. (<a href="https://github.com/mohamedalani/mimikflow-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `sales` `crm` `lead-generation` `remote` `oauth`
+- **<a href="https://miniglassbottle.com/developers/" target="_blank" rel="noopener noreferrer">Mini Glass Bottle — Cosmetic &amp; Perfume Packaging MCP</a>** `Vendor` `Other` — Search mini perfume sample bottles, glass vials, sprays, droppers, jars and skincare packaging, check MOQ and customization options, and prepare RFQ drafts.  
+  `packaging` `cosmetic-packaging` `perfume-bottles` `ecommerce` `remote`
 - **<a href="https://www.moedux.com/llms.txt" target="_blank" rel="noopener noreferrer">Moedux</a>** `Vendor` `Go` — Remote MCP for personal-finance diagnosis in Portuguese: from balance, monthly income and fixed expenses it projects your balance and the date your cash runs out (Mar Vermelho), without signup. (<a href="https://github.com/jhonnysabino/moedux-agent-tools" target="_blank" rel="noopener noreferrer">source</a>)  
   `personal-finance` `budgeting` `brazil` `remote` `diagnosis`
 - **<a href="https://github.com/tuantqse90/moltnode-mcp" target="_blank" rel="noopener noreferrer">MoltNode by Chord</a>** `Vendor` `Other` — Hosted MCP server with no API key: read 31 blockchains over JSON-RPC (Ethereum, Base, Arbitrum, Solana, Monad, Sui and more) and get DEX swap quotes with unsigned transactions via Chord. Non-custodial: the agent signs with its own key.  
@@ -492,6 +504,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `social-media` `smm` `orders` `payments` `self-hosted`
 - **<a href="https://github.com/MattJeff/orizn-mcp-server" target="_blank" rel="noopener noreferrer">Orizn Visa</a>** `Vendor` `TypeScript` — Visa and entry requirements for 49,750 passport-destination pairs (199 passports, 250 destinations) in 15 languages; two tools work without a key, a free API key unlocks transit rules, comparisons and source URLs.  
   `visa` `travel` `immigration` `remote`
+- **<a href="https://www.orla.finance/en/mcp" target="_blank" rel="noopener noreferrer">Orla</a>** `Vendor` `JavaScript` — Orla Finance is a back-office and payments automation platform. This MCP server gives an assistant the books, not the payments: bank statements booked after you check the rows, transactions, invoices, month close. (<a href="https://github.com/cheetah-trade/orla-cli" target="_blank" rel="noopener noreferrer">source</a>)  
+  `finance` `accounting` `invoices` `bookkeeping` `remote`
 - **<a href="https://esim.getosmo.app" target="_blank" rel="noopener noreferrer">OsmO Travel eSIM</a>** `Vendor` `Other` — OsmO's hosted MCP server compares travel eSIM data plans for a trip (including multi-country), checks phone eSIM support, estimates trip data, compares a carrier's roaming pass, and gives setup help, with no sign-in. (<a href="https://github.com/Mountainheads-Private-limited/osmo-travel-esim" target="_blank" rel="noopener noreferrer">source</a>)  
   `travel` `esim` `roaming` `remote`
 - **<a href="https://ottoquest.com/mcp" target="_blank" rel="noopener noreferrer">OttoQuest</a>** `Vendor` `TypeScript` — Search US dealer listings with estimated market values, look up VINs and recalls, browse dealer inventory, and manage deal alerts with an OttoQuest account.  
@@ -532,6 +546,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `plush` `manufacturing` `sourcing` `directory`
 - **<a href="https://github.com/RevList/pocket-drives-mcp" target="_blank" rel="noopener noreferrer">Pocket Drives</a>** `TypeScript` — Search, quote, and browse luxury, exotic, and EV rentals from independent hosts. Location autocomplete, availability, and airport/venue delivery. Booking finishes in the iOS app.  
   `travel` `car-rental` `marketplace`
+- **<a href="https://polycoolapp.com/polymarket-mcp" target="_blank" rel="noopener noreferrer">Polycool Polymarket MCP</a>** `Vendor` `Other` — Free read-only Polymarket data server run by Polycool: live market odds, top traders by category, trader profiles, smart money moves, whale trades and the profit leaderboard. It places no orders. (<a href="https://github.com/polycoolapp-mcp/polymarket-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `prediction-markets` `polymarket` `smart-money` `finance` `remote`
 - **<a href="https://developers.poptin.com/docs/mcp" target="_blank" rel="noopener noreferrer">Poptin</a>** `Vendor` `Other` — Create email campaigns, analyze email and popup performance, manage existing popups and forms, and build audience segments; requires a Poptin account and OAuth sign-in. (<a href="https://github.com/Poptin-LTD/Poptin-MCP" target="_blank" rel="noopener noreferrer">source</a>)  
   `email-marketing` `popups` `analytics` `segmentation` `oauth`
 - **<a href="https://www.productmetrics.io/docs/mcp/overview" target="_blank" rel="noopener noreferrer">Product Metrics</a>** `Vendor` `TypeScript` — Connect ecommerce stores and ad channels, check tracking, set up profit bidding, and manage product segmentation. (<a href="https://github.com/product-metrics/skills" target="_blank" rel="noopener noreferrer">source</a>)  
@@ -738,6 +754,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `travel` `tours` `kamchatka` `booking` `remote`
 - **<a href="https://www.versabot.co/mcp-server" target="_blank" rel="noopener noreferrer">Versabot</a>** `Vendor` `Other` — Official hosted server for Versabot, a marketing workspace for small businesses and agencies: check leads and revenue by source, read funnel reports, draft social posts, build landing pages and start A/B tests. (<a href="https://github.com/tcmartin/versabot-agents" target="_blank" rel="noopener noreferrer">source</a>)  
   `marketing` `crm` `social-media` `remote` `oauth`
+- **<a href="https://www.vlaander.com/llms.txt" target="_blank" rel="noopener noreferrer">Vlaander engine catalogue</a>** `Vendor` `Other` — Read-only catalogue of Vlaander LTD's source-code engines: list engines, read prices, evidence and licence terms, and get a free 24-hour quote. No key needed.  
+  `catalogue` `licensing` `source-code` `pricing` `remote`
 - **<a href="https://github.com/voidly-ai/pay-mcp" target="_blank" rel="noopener noreferrer">Voidpay Marketplace MCP</a>** `Vendor` `TypeScript` — Find services and storefronts on Voidly's hosted marketplace for AI-agent services and prepare checkout links that the owner reviews and approves in their own browser; the connector never signs, pays or holds keys.  
   `marketplace` `agent-payments` `checkout` `commerce` `remote`
 - **<a href="https://wsystem.dev/eu-business-data-mcp-server" target="_blank" rel="noopener noreferrer">W System EU Business Data</a>** `Vendor` `Python` — Remote MCP server for EU business checks: VAT validation via VIES (national fallback when VIES is down), EORI, company registries, EU/UN/OFAC/UK sanctions, KYB and EN 16931 e-invoices. (<a href="https://github.com/wsystemdev/eu-business-data-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
@@ -752,6 +770,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `business-contacts` `source-evidence` `remote`
 - **<a href="https://whimbrelresearch.com/" target="_blank" rel="noopener noreferrer">Whimbrel: Medtech Research</a>** `Vendor` `JavaScript` — Find US medical device clients and Contacts at each company, in ChatGPT, Claude or the web app. (<a href="https://github.com/WhimbrelResearch/whimbrel-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `medtech` `fda` `company-research` `oauth` `remote`
+- **<a href="https://wimm.my/docs/mcp/" target="_blank" rel="noopener noreferrer">WIMM.my</a>** `Vendor` `Other` — Hosted MCP server for multi-currency personal finance: import bank statements, search and categorize transactions, set budgets and break down spending.  
+  `personal-finance` `budgeting` `multi-currency` `remote` `oauth`
 - **<a href="https://windsock.ai/mcp" target="_blank" rel="noopener noreferrer">Windsock</a>** `Vendor` `Rust` — Hosted MCP server for general aviation aircraft data: market values, comparables, FAA registry and records, airworthiness directives, STCs, flight activity and cost of ownership, from a US tail number. (<a href="https://github.com/team-windsock/windsock-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `aviation` `aircraft` `valuation` `faa` `remote`
 - **<a href="https://github.com/imiraoui/winelabs-mcp" target="_blank" rel="noopener noreferrer">Wine Labs</a>** `Vendor` `Other` — Fine-wine matching, market prices, auctions, merchant offers, and portfolio intelligence through a hosted MCP server; browser OAuth and account plans or credits apply.  
