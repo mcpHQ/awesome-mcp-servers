@@ -19309,6 +19309,34 @@
     "verified": "2026-12-19"
   },
   {
+    "name": "Quantus Cloud",
+    "url": "https://www.quantus.kr/mcp",
+    "description": "Remote MCP server with 18 tools for Korean and US stock backtesting, financials, factors, data coverage checks, and human-confirmed order cards.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "Quantus",
+    "tags": [
+      "finance",
+      "stocks",
+      "backtesting",
+      "korean-stocks",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/STOA-company/quantus-plugins",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://vibe-api.quantus.kr/mcp/cloud"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "AwardClaw Points Data",
     "url": "https://www.awardclaw.com/mcp",
     "description": "Free, read-only US credit card welcome offer history, live transfer bonuses, every transfer bonus since 2016, and transfer partners with ratios for Chase, Amex, Citi, Capital One, Bilt and Wells Fargo.",
