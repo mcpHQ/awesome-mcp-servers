@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1677 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1679 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1154,6 +1154,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Viewlify](https://viewlify.app/tiktok-data-api): TikTok videos that beat their creator's usual views, plus the videos, hashtags and sounds rising by niche, from public TikTok data (read only). (TypeScript, official)
 - [Walmart Jobs API](https://apify.com/apifmcpfactory/walmart-jobs-api): Collect Walmart job listings as JSON or CSV, with change detection and hiring reports. (Other)
 - [Wattlas](https://wattlas.io/mcp/): Remote MCP server for US data center projects, local moratoriums, power markets and cited government filings. (Other, official)
+- [WeJob](https://github.com/WeJob-IT/WeJob-MCP): Public, read-only MCP server to search IT jobs, trainings and companies in Switzerland. (JavaScript, official)
 - [Wells Fargo Jobs API](https://apify.com/apifmcpfactory/wellsfargo-jobs-api): Collect Wells Fargo job listings as JSON or CSV, with change detection and hiring reports. (Other)
 - [West Kite](https://westkite.com/mcp): The data API for the physical world: US land, buildings, ownership, energy, transport, environmental risk and economic activity from 13,000+ sources, every fact sourced. (Other, official)
 - [WHOOP MCP](https://github.com/workblock100/whoop-mcp): Read-only MCP server for your own WHOOP recovery, HRV, sleep, strain and workouts, with 90-day trends and weekly summaries. (Python)
@@ -1523,6 +1524,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [QR Cloud](https://qr-cloud.com/mcp-server/): Creates dynamic QR codes and short links, sets up QR Reviews that route guests to Google or Tripadvisor, and reads click, scan and review statistics from a QR Cloud account. (PHP, official)
 - [QuantDinger MCP](https://github.com/OpenByteInc/QuantDinger/tree/main/mcp_server): Research market factors, run Python strategy backtests, and compare saved results on a QuantDinger instance. (Python, official)
 - [Quantral](https://quantral.com/mcp): Investment ideas built on alternative data: 0-100 stock scores from what investors say on X, Reddit, Substack and YouTube, track records for the accounts behind them, plus US Congress trades and insider buys. Read-only tools. (TypeScript, official)
+- [Quantus Cloud](https://www.quantus.kr/mcp): Remote MCP server with 18 tools for Korean and US stock backtesting, financials, factors, data coverage checks, and human-confirmed order cards. (Other, official)
 - [QuickBooks MCP Server](https://github.com/intuit/quickbooks-online-mcp-server): Manage QuickBooks accounting records and financial reports. (TypeScript, official)
 - [QuoteBuild](https://www.quotebuild.co.uk/chat-integrations): UK building calculators, estimate comparisons and account-scoped quoting and job costs. (TypeScript, official)
 - [reccd](https://app.getreccd.app/developers): Check whether ChatGPT, Gemini, Perplexity and Claude recommend an app or website, who they name instead and which pages they cite, then rank and write the fixes you approve. (TypeScript, official)

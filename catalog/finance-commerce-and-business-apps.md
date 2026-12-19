@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-361 servers.
+362 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Official` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -518,6 +518,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `quant` `backtesting` `trading` `stdio`
 - **<a href="https://quantral.com/mcp" target="_blank" rel="noopener noreferrer">Quantral</a>** `Official` `TypeScript` — Investment ideas built on alternative data: 0-100 stock scores from what investors say on X, Reddit, Substack and YouTube, track records for the accounts behind them, plus US Congress trades and insider buys. Read-only tools.  
   `stocks` `sentiment` `alternative-data` `congress-trades` `remote`
+- **<a href="https://www.quantus.kr/mcp" target="_blank" rel="noopener noreferrer">Quantus Cloud</a>** `Official` `Other` — Remote MCP server with 18 tools for Korean and US stock backtesting, financials, factors, data coverage checks, and human-confirmed order cards. (<a href="https://github.com/STOA-company/quantus-plugins" target="_blank" rel="noopener noreferrer">source</a>)  
+  `finance` `stocks` `backtesting` `korean-stocks` `remote`
 - **<a href="https://github.com/intuit/quickbooks-online-mcp-server" target="_blank" rel="noopener noreferrer">QuickBooks MCP Server</a>** `Official` `TypeScript` — Manage QuickBooks accounting records and financial reports.  
   `accounting` `finance` `bookkeeping`
 - **<a href="https://www.quotebuild.co.uk/chat-integrations" target="_blank" rel="noopener noreferrer">QuoteBuild</a>** `Official` `TypeScript` — UK building calculators, estimate comparisons and account-scoped quoting and job costs.  
