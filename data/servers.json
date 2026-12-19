@@ -17026,6 +17026,35 @@
     ]
   },
   {
+    "name": "Trades-Runtime",
+    "url": "https://github.com/AzielEliab/trades-runtime",
+    "description": "Local-first BYO MCP runtime for HVAC, plumbing, electrical, sewer, and cross-trades shop operations, including field-service exports; local writes are gated by operator approval, and the public read-only demo endpoint holds no tenant data.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "Community",
+    "tags": [
+      "trades",
+      "hvac",
+      "plumbing",
+      "field-service",
+      "remote"
+    ],
+    "official": false,
+    "endpoints": {
+      "streamableHttp": "https://trades-runtime.vibelock.workers.dev/mcp"
+    },
+    "repository": "https://github.com/AzielEliab/trades-runtime",
+    "license": "Apache-2.0",
+    "pricing": "free",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "PlanetScale MCP Server",
     "url": "https://planetscale.com/docs/connect/mcp",
     "description": "Manage PlanetScale MySQL databases, branches, and schema changes.",
