@@ -17223,6 +17223,34 @@
     "repository": "https://github.com/microsoft/playwright-mcp"
   },
   {
+    "name": "Silkline",
+    "url": "https://silklinedata.com/docs/mcp",
+    "description": "Hosted MCP server that fetches live public data from Xiaohongshu, Douyin, Weibo, WeChat, Taobao and 30 more platforms as JSON, through 300+ endpoints billed per record returned.",
+    "category": "browsers-search-and-web-automation",
+    "language": "Other",
+    "provider": "Silkline",
+    "tags": [
+      "xiaohongshu",
+      "douyin",
+      "weibo",
+      "chinese-social-media",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/silklinedata/silkline-mcp",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.silklinedata.com/mcp"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
     "name": "RankBrain AI",
     "url": "https://access.rankbrain.app/mcphq",
     "description": "Hosted SEO MCP server for Cursor, Claude Code, Codex and others that reads your site and applies fixes to titles, meta descriptions, schema markup and link text after you approve each change.",
