@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1941 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1942 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1968,6 +1968,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Stlify AI](https://stlify.ai/3d-printing-mcp): Remote MCP server that turns one photo or one sentence into a 3D model with STL, OBJ and GLB downloads, quoting the credit price before each model and searching a free STL library. (Other, vendor)
 - [Symlink Data](https://github.com/kimoribot/symlink-mcp): Hosted remote MCP server for the Symlink Data API: weather, ZIP lookup, geocoding, holidays, VIN decode, recalls, FX, and tides through a free bring-your-own API key. (Python, vendor)
 - [TableJourney](https://github.com/lewismvaughan/tablejourney-mcp): Where to eat in 222 cities, signature dishes, and dates of the next edition of 1,480 food festivals, each place with the source it was checked against; hosted, no auth. (Python, vendor)
+- [Taijora BaZi](https://github.com/taijora/bazi-mcp): Calculate BaZi (Four Pillars) charts with true solar time and solar term boundaries, compare Chinese zodiac signs, and query the daily Chinese almanac. (TypeScript, vendor)
 - [Telo](https://telo.ferryman.app/): Answer questions about synced Apple Health sleep, workouts, daily readiness, and health log data the user has authorized. (Python, vendor)
 - [Tentek Image Generator](https://tentek.pro/claude-image): Generate images and split icon sheets into separate PNG files using ChatGPT or Gemini through a browser extension. (JavaScript, vendor)
 - [Tera Studio](https://terastudio.co/ai-assistants/): Find a song's key and tempo or move it up or down by up to 6 semitones, with the file processed in the user's browser and never uploaded, and get the steps to hear a song in the user's own voice. (Python, vendor)
