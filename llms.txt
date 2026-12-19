@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1741 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1742 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -545,6 +545,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Termalin](https://termal.in/mcp/): Run commands, read and write files, query databases and read monitoring on your own Linux servers over SSH through a hosted MCP server with OAuth, per-server command policy and an audit log. (Rust, official)
 - [Terraform MCP Server](https://github.com/hashicorp/terraform-mcp-server): Generate and validate Terraform configurations with HashiCorp tooling. (Go, official)
 - [TiHub](https://mcp.tihub.space/): Monthly cost estimates for Databricks, Snowflake, Redshift, AWS Glue and common AWS waste on 245 dated public list prices, plus small-business AI tools; read-only except one tool that sends a request to the team after the user confirms. (JavaScript, official)
+- [TovaHub VPS](https://tovahub.com/mcp-guide/): Check Linux VPS prices and supported USDC and USDT deposit networks without a token, or use a team member token with the required permissions to order and manage servers. (Other, official)
 - [Vercel MCP Server](https://vercel.com/docs/agent-resources/vercel-mcp): Deploy and manage Vercel projects and deployments from AI clients. (Other, official)
 - [Webprompter.ai MCP](https://webprompter.ai): Deploy static sites and connect custom domains from coding agents over hosted MCP. (TypeScript, official)
 - [while.sh](https://while.sh/en/docs/get-started/connect-your-agent/): Your agent reads the company's software with each person's access, deploys apps and their databases on while's hosting, behind your company sign-in, and works under your rules. (TypeScript, official)

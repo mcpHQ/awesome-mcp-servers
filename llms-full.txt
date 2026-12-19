@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1741 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1742 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -7210,6 +7210,22 @@ Monthly cost estimates for Databricks, Snowflake, Redshift, AWS Glue and common 
 - Transport: streamable-http
 - Auth: none
 - Streamable HTTP endpoint: https://mcp.tihub.space/mcp
+
+### TovaHub VPS
+
+Check Linux VPS prices and supported USDC and USDT deposit networks without a token, or use a team member token with the required permissions to order and manage servers.
+
+- URL: https://tovahub.com/mcp-guide/
+- Language: Other
+- Provider: TovaHub
+- Official: yes
+- Tags: vps, hosting, usdc, usdt, remote
+- Category: Cloud and Infrastructure
+- Pricing: paid
+- Transport: streamable-http
+- Auth: none, api-key
+- Verified: 2026-12-19
+- Streamable HTTP endpoint: https://tovahub.com/mcp
 
 ### Vercel MCP Server
 
