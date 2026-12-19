@@ -19062,6 +19062,40 @@
     "license": "MIT"
   },
   {
+    "name": "MakersMCP",
+    "url": "https://makersmcp.com",
+    "description": "Local stdio MCP for maker kits covering brand, fonts, screenshots, launch films, reframes, captions, music, and voiceover. A hosted OAuth endpoint is also available.",
+    "category": "utilities-and-examples",
+    "language": "JavaScript",
+    "provider": "MakersMCP",
+    "tags": [
+      "video",
+      "screenshots",
+      "branding",
+      "captions",
+      "music"
+    ],
+    "official": true,
+    "repository": "https://github.com/MakersMCP/makersmcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "makersmcp"
+    },
+    "auth": [
+      "none",
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.makersmcp.com/v1"
+    }
+  },
+  {
     "name": "getByte",
     "url": "https://getbyte.co/mcp",
     "description": "Official hosted MCP server for getByte's Brazilian data lookups: vehicle plates (registration, FIPE, liens, theft/robbery), CPF, CNPJ and credit data, plus account usage, invoices and team management. Lookups are billed per query.",

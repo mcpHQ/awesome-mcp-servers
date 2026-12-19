@@ -4,7 +4,7 @@
 
 Helpful utilities, templates, and starter servers for learning MCP.
 
-101 servers.
+102 servers.
 
 - **<a href="https://www.npmjs.com/package/@500toolbox/mcp" target="_blank" rel="noopener noreferrer">500Toolbox</a>** `Official` `JavaScript` — Hosted MCP server exposing 30 tools for PDF and image processing, file and data conversion, web and SEO checks, text and developer utilities, and calculators.  
   `pdf` `image-processing` `file-conversion` `seo` `calculators`
@@ -114,6 +114,8 @@ Helpful utilities, templates, and starter servers for learning MCP.
   `logos` `branding` `images` `remote`
 - **<a href="https://makeitsay.com/docs/mcp" target="_blank" rel="noopener noreferrer">MakeItSay</a>** `Official` `TypeScript` — Change the words in a screenshot or photo and keep the original font and layout, through a remote MCP server. (<a href="https://github.com/makeitsay/makeitsay-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `image-editing` `screenshots` `ai-images` `remote`
+- **<a href="https://makersmcp.com" target="_blank" rel="noopener noreferrer">MakersMCP</a>** `Official` `JavaScript` — Local stdio MCP for maker kits covering brand, fonts, screenshots, launch films, reframes, captions, music, and voiceover. A hosted OAuth endpoint is also available. (<a href="https://github.com/MakersMCP/makersmcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `video` `screenshots` `branding` `captions` `music`
 - **<a href="https://masonry.so/mcp-server" target="_blank" rel="noopener noreferrer">Masonry</a>** `Official` `Other` — Hosted MCP server that makes AI videos, reels, voiceovers, music and images in the user's own Masonry workspace, and joins clips, narration, music and captions into one finished video.  
   `video` `image-generation` `audio` `remote`
 - **<a href="https://github.com/modelcontextprotocol/create-typescript-server" target="_blank" rel="noopener noreferrer">MCP Server Starter</a>** `Official` `TypeScript` — Official TypeScript scaffold for creating new MCP servers.  
