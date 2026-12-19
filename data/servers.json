@@ -17538,6 +17538,34 @@
     "repository": "https://github.com/postmanlabs/postman-mcp-server"
   },
   {
+    "name": "Scriptsold",
+    "url": "https://scriptsold.com/scan/",
+    "description": "Checks whether a third-party API has shut down, is scheduled to end, moved or is deprecated, with the date and the vendor notice, and lists replacements and rewrites dead calls; keyless remote server.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "JavaScript",
+    "provider": "Scriptsold",
+    "tags": [
+      "deprecation",
+      "api-lifecycle",
+      "dependencies",
+      "read-only",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/OsakaSaul/sunset-watch",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://scriptsold.com/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "verified": "2026-12-19"
+  },
+  {
     "name": "ent1-mcp",
     "url": "https://github.com/edouard-claude/ent1-mcp",
     "description": "Parent access to ENT ONE, the French primary-school digital workspace (Edifice): teacher messaging, liaison book, homework, news, calendar and documents.",
