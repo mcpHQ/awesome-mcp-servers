@@ -1141,6 +1141,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Vlaander engine catalogue",
+        "backing": "vendor"
+      },
+      {
         "name": "Voicefinder",
         "backing": "vendor"
       },
