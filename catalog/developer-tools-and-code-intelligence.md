@@ -4,7 +4,7 @@
 
 Repositories, CI/CD, observability, and coding workflows for software teams.
 
-174 servers.
+175 servers.
 
 - **<a href="https://github.com/harness/mcp-server" target="_blank" rel="noopener noreferrer">Harness MCP Server</a>** `Official` `TypeScript` — Official Harness.io MCP server for CI/CD pipelines, deployments, GitOps, and platform engineering workflows.  
   `harness` `cicd` `devops`
@@ -172,6 +172,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `websites` `publishing` `cli` `agents`
 - **<a href="https://github.com/Flux159/mcp-server-kubernetes" target="_blank" rel="noopener noreferrer">Kubernetes MCP Server</a>** `TypeScript` — Operate Kubernetes clusters with kubectl-style MCP tools.  
   `kubernetes` `devops` `cloud`
+- **<a href="https://kugu.ai/developers/mcp/" target="_blank" rel="noopener noreferrer">Kugu</a>** `Official` `JavaScript` — Generate coordinated 1320x2868 iPhone App Store screenshots from an App Store URL or three captures. (<a href="https://github.com/kugu-ai/kugu-cli" target="_blank" rel="noopener noreferrer">source</a>)  
+  `app-store` `screenshots` `ios` `design` `images`
 - **<a href="https://github.com/prajwal89/laravel-logs-mcp" target="_blank" rel="noopener noreferrer">Laravel Logs MCP</a>** `PHP` — Read-only MCP server for Laravel log files with paginated, level-filtered reads and secret redaction over stdio or authenticated HTTP.  
   `laravel` `logs` `observability` `read-only`
 - **<a href="https://latchkey.dev/documentation/connect-your-ai-agent" target="_blank" rel="noopener noreferrer">Latchkey</a>** `Official` `Other` — Official hosted MCP server for Latchkey's self-healing GitHub Actions runners: failure bundles with root cause and logs, run status, workflow dispatch, and one-off commands on fresh ephemeral runners.  
