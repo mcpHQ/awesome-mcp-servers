@@ -19553,6 +19553,34 @@
     "repository": "https://github.com/Coherta/cursor"
   },
   {
+    "name": "TiHub",
+    "url": "https://mcp.tihub.space/",
+    "description": "Monthly cost estimates for Databricks, Snowflake, Redshift, AWS Glue and common AWS waste on 245 dated public list prices, plus small-business AI tools; read-only except one tool that sends a request to the team after the user confirms.",
+    "category": "cloud-and-infrastructure",
+    "language": "JavaScript",
+    "provider": "TiHub",
+    "tags": [
+      "finops",
+      "cloud-costs",
+      "databricks",
+      "snowflake",
+      "aws"
+    ],
+    "official": true,
+    "repository": "https://github.com/ximmit/tihub-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "endpoints": {
+      "streamableHttp": "https://mcp.tihub.space/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "RAG Eval MCP Server",
     "url": "https://github.com/rxlee123/rag-eval-mcp-server",
     "description": "Offline MCP tools for evaluating RAG retrieval metrics, chunk quality, groundedness, and run-to-run changes.",

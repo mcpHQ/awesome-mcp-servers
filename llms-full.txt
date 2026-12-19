@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1697 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1698 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -7071,6 +7071,23 @@ Generate and validate Terraform configurations with HashiCorp tooling.
 - Official: yes
 - Tags: terraform, iac, infra
 - Category: Cloud and Infrastructure
+
+### TiHub
+
+Monthly cost estimates for Databricks, Snowflake, Redshift, AWS Glue and common AWS waste on 245 dated public list prices, plus small-business AI tools; read-only except one tool that sends a request to the team after the user confirms.
+
+- URL: https://mcp.tihub.space/
+- Language: JavaScript
+- Provider: TiHub
+- Official: yes
+- Tags: finops, cloud-costs, databricks, snowflake, aws
+- Category: Cloud and Infrastructure
+- Repository: https://github.com/ximmit/tihub-mcp
+- License: MIT
+- Pricing: free
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://mcp.tihub.space/mcp
 
 ### Vercel MCP Server
 
