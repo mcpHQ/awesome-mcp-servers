@@ -4,7 +4,7 @@
 
 Secrets, vulnerability scanning, authentication, and security operations.
 
-74 servers.
+75 servers.
 
 - **<a href="https://github.com/CakeRepository/1Password-MCP" target="_blank" rel="noopener noreferrer">1Password MCP Server</a>** `Go` — Community-maintained integration for accessing 1Password vault items in agent workflows.  
   `secrets` `passwords` `vault`
@@ -122,6 +122,8 @@ Secrets, vulnerability scanning, authentication, and security operations.
   `security` `web3` `solana` `evm` `x402`
 - **<a href="https://app.secuveri.com/docs/mcp" target="_blank" rel="noopener noreferrer">secuveri</a>** `Official` `Other` — Official hosted MCP server for secuveri identity and age verification: create verification links, read verification outcomes, build verification workflows, manage block and allow lists and run sanctions/PEP screenings.  
   `identity-verification` `kyc` `age-verification` `aml` `remote`
+- **<a href="https://shipreadymetrics.com/mcp-docs" target="_blank" rel="noopener noreferrer">ShipReady Metrics</a>** `Official` `Other` — Scans AI-built and vibe-coded apps for security and vulnerability gaps and turns the results into one fix-first queue. Reads public repositories only. (<a href="https://github.com/persooninc/shipreadymetrics-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `security` `vulnerability` `code-scanning` `vibe-coding` `remote`
 - **<a href="https://github.com/snyk/studio-mcp" target="_blank" rel="noopener noreferrer">Snyk MCP Server</a>** `Official` `TypeScript` — Scan dependencies and code for vulnerabilities with Snyk.  
   `security` `vulnerabilities` `dependencies`
 - **<a href="https://github.com/Timothymycompc/solana-pulse-ai-agent-gateway" target="_blank" rel="noopener noreferrer">Solana Pulse</a>** `Official` `TypeScript` — Read-only pre-sign checks for Solana agents: dry-runs a transaction on mainnet, confirms it matches the requested transfer or swap, and rates token risk; 25 free calls per tool a day, then x402 in USDC.  

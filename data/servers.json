@@ -19779,6 +19779,35 @@
     "verified": "2026-12-19"
   },
   {
+    "name": "ShipReady Metrics",
+    "url": "https://shipreadymetrics.com/mcp-docs",
+    "description": "Scans AI-built and vibe-coded apps for security and vulnerability gaps and turns the results into one fix-first queue. Reads public repositories only.",
+    "category": "security-and-identity",
+    "language": "Other",
+    "provider": "Persoon.ai Inc",
+    "tags": [
+      "security",
+      "vulnerability",
+      "code-scanning",
+      "vibe-coding",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/persooninc/shipreadymetrics-mcp",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://shipreadymetrics.com/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "license": "MIT",
+    "pricing": "freemium",
+    "verified": "2026-12-19"
+  },
+  {
     "name": "Myrlin Studio",
     "url": "https://myrlin.io/docs/mcp",
     "description": "Remote MCP server for building, editing, animating, and exporting 3D models for Minecraft, Hytale, and 3D printing via Myrlin Core 2.8.",

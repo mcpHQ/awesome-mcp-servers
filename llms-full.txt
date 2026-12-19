@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1712 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1713 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -17650,6 +17650,24 @@ Official hosted MCP server for secuveri identity and age verification: create ve
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://mcp.secuveri.com/mcp
+
+### ShipReady Metrics
+
+Scans AI-built and vibe-coded apps for security and vulnerability gaps and turns the results into one fix-first queue. Reads public repositories only.
+
+- URL: https://shipreadymetrics.com/mcp-docs
+- Language: Other
+- Provider: Persoon.ai Inc
+- Official: yes
+- Tags: security, vulnerability, code-scanning, vibe-coding, remote
+- Category: Security and Identity
+- Repository: https://github.com/persooninc/shipreadymetrics-mcp
+- License: MIT
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: none
+- Verified: 2026-12-19
+- Streamable HTTP endpoint: https://shipreadymetrics.com/mcp
 
 ### Snyk MCP Server
 
