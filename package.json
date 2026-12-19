@@ -6,8 +6,8 @@
   "scripts": {
     "prepare": "node scripts/install-hooks.mjs",
     "validate": "node scripts/validate-data.mjs",
-    "generate": "node scripts/generate-readme.mjs && node scripts/generate-llms.mjs",
-    "check-generated": "node scripts/generate-readme.mjs --check && node scripts/generate-llms.mjs --check",
+    "generate": "node scripts/generate-readme.mjs && node scripts/generate-llms.mjs && node scripts/generate-changelog.mjs",
+    "check-generated": "node scripts/generate-readme.mjs --check && node scripts/generate-llms.mjs --check && node scripts/generate-changelog.mjs --check",
     "fetch-logos": "node scripts/fetch-logos.mjs",
     "build-site": "node scripts/build-site.mjs",
     "test:site-guidance": "node --test scripts/site-guidance.test.mjs",

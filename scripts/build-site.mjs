@@ -18,7 +18,7 @@ import {
   configFor,
   cursorInstallLink,
   installCommand,
-  localConfig,
+  localConfigFor,
   serverKey,
   transportOf,
   vscodeInstallLink,
@@ -167,6 +167,7 @@ const items = servers.map((server) => {
     categoryName: category.name,
     logo: realLogo(logoMap[server.name]),
     remote: transportOf(server.endpoints),
+    official: isOfficial(server),
   };
 });
 
@@ -192,10 +193,22 @@ const tagCounts = countBy(items.flatMap((item) => item.tags), (tag) => tag);
 const stats = {
   servers: items.length,
   official: items.filter((item) => item.official).length,
+  protocol: items.filter((item) => item.backing === "protocol").length,
+  vendor: items.filter((item) => item.backing === "vendor").length,
+  community: items.filter((item) => item.backing === "community").length,
   remote: items.filter((item) => item.remote).length,
   categories: activeCategories.length,
   languages: languages.length,
 };
+
+const START_HERE = [
+  "GitHub MCP Server",
+  "Slack MCP Server",
+  "Notion MCP Server",
+  "Playwright MCP",
+  "Postgres MCP Pro",
+  "Stripe MCP Server",
+];
 
 function compareFeatured(left, right) {
   const leftOrder = left.order ?? Number.POSITIVE_INFINITY;
@@ -207,9 +220,20 @@ function compareFeatured(left, right) {
 }
 
 // Simple Icons only covers recognizable brands; GitHub-avatar and favicon logos are fallbacks.
+function isOfficial(server) {
+  return server.backing === "protocol" || server.backing === "vendor";
+}
+
+function backingLabel(backing) {
+  if (backing === "protocol") return "Protocol";
+  if (backing === "vendor") return "Vendor";
+  return "Community";
+}
+
 function featuredWeight(item) {
   const brandLogo = Boolean(item.logo) && !/^(github|domain)-/.test(item.logo);
-  return (item.official ? 4 : 0) + (brandLogo ? 2 : 0) + (item.remote ? 1 : 0);
+  const backingWeight = item.backing === "protocol" ? 6 : item.backing === "vendor" ? 4 : 0;
+  return backingWeight + (brandLogo ? 2 : 0) + (item.remote ? 1 : 0);
 }
 
 function countBy(list, keyOf) {
@@ -311,8 +335,10 @@ function langPill(language) {
 
 function badges(item) {
   const parts = [];
-  if (item.official) {
-    parts.push(`<span class="badge badge-official" title="Backed by the vendor or the MCP project">${icon("shield")}Official</span>`);
+  if (item.backing === "protocol") {
+    parts.push(`<span class="badge badge-official" title="Maintained by the MCP project">${icon("shield")}Protocol</span>`);
+  } else if (item.backing === "vendor") {
+    parts.push(`<span class="badge badge-official" title="Maintained by the named provider">${icon("shield")}Vendor</span>`);
   }
   if (item.remote) {
     parts.push(`<span class="badge badge-remote" title="Hosted endpoint, nothing to install">${icon("remote")}Remote</span>`);
@@ -351,7 +377,7 @@ function pagerHtml(label) {
 }
 
 function card(item) {
-  return `<article class="card" data-slug="${item.slug}" data-name="${esc(item.name.toLowerCase())}" data-provider="${esc(item.provider.toLowerCase())}" data-tags="${esc(item.tags.join(" "))}" data-cat="${item.category}" data-lang="${esc(item.language)}" data-official="${item.official ? 1 : 0}" data-remote="${item.remote ? 1 : 0}" data-pricing="${esc(item.pricing ?? "")}" data-auth="${esc((item.auth ?? []).join(" "))}">
+  return `<article class="card" data-slug="${item.slug}" data-name="${esc(item.name.toLowerCase())}" data-provider="${esc(item.provider.toLowerCase())}" data-tags="${esc(item.tags.join(" "))}" data-cat="${item.category}" data-lang="${esc(item.language)}" data-official="${item.official ? 1 : 0}" data-backing="${esc(item.backing)}" data-remote="${item.remote ? 1 : 0}" data-pricing="${esc(item.pricing ?? "")}" data-auth="${esc((item.auth ?? []).join(" "))}">
   <div class="card-head">
     ${logo(item)}
     <div class="card-title">
@@ -390,6 +416,7 @@ function layout({ title, description, path, body, structured = [], active = "" }
   const nav = [
     ["explore", "/", "Explore"],
     ["categories", "/categories/", "Categories"],
+    ["changelog", "/changelog/", "Changelog"],
     ["stack", "/stack/", "Stack"],
     ["developers", "/developers/", "API & agents"],
   ]
@@ -454,7 +481,7 @@ ${body}
       <p>A hand-reviewed, link-checked directory of Model Context Protocol servers. Built from <a href="${repoUrl}/blob/main/data/servers.json">open data</a> on GitHub.</p>
     </div>
     <div class="footer-cols">
-      <div><h2>Directory</h2><a href="${href("/")}">Explore</a><a href="${href("/categories/")}">Categories</a><a href="${href("/stack/")}">Stack builder</a></div>
+      <div><h2>Directory</h2><a href="${href("/")}">Explore</a><a href="${href("/categories/")}">Categories</a><a href="${href("/changelog/")}">Changelog</a><a href="${href("/stack/")}">Stack builder</a></div>
       <div><h2>Data</h2><a href="${href("/api/servers.json")}">servers.json</a><a href="${href("/llms.txt")}">llms.txt</a><a href="${href("/developers/")}">API & agents</a></div>
       <div><h2>Project</h2><a href="${submitUrl}">Submit a server</a><a href="${repoUrl}/blob/main/CONTRIBUTING.md">Contributing</a><a href="https://modelcontextprotocol.io">About MCP</a></div>
     </div>
@@ -560,20 +587,30 @@ function homePage() {
     <div class="hero-tags"><span>Popular:</span>${topTags}</div>
     <dl class="stats">
       <div><dt>Servers</dt><dd>${stats.servers}</dd></div>
-      <div><dt>Official</dt><dd>${stats.official}</dd></div>
+      <div><dt>Protocol</dt><dd>${stats.protocol}</dd></div>
+      <div><dt>Vendor</dt><dd>${stats.vendor}</dd></div>
+      <div><dt>Community</dt><dd>${stats.community}</dd></div>
       <div><dt>Remote-ready</dt><dd>${stats.remote}</dd></div>
-      <div><dt>Categories</dt><dd>${stats.categories}</dd></div>
-      <div><dt>Languages</dt><dd>${stats.languages}</dd></div>
     </dl>
     </div>
     ${preview}
   </div>
 </section>
 
+<section class="wrap start-here">
+  <div class="section-head"><h2>Start with the servers people look for first</h2><a href="${href("/changelog/")}">Weekly changelog${icon("arrow")}</a></div>
+  <div class="start-grid">${START_HERE.map((name) => items.find((item) => item.name === name))
+    .filter(Boolean)
+    .map(
+      (item) => `<a class="start-card" href="${href(serverPath(item))}">${logo(item, "sm")}<span><b>${esc(item.name)}</b><small>${esc(item.provider)} · install for Cursor, Claude, and VS Code</small></span></a>`
+    )
+    .join("")}</div>
+</section>
+
 <section class="wrap explorer" id="explore" data-explorer>
   <aside class="rail" data-rail aria-label="Filters">
     <div class="rail-head"><h2>Filters</h2><button type="button" class="link-btn" data-clear-filters>Reset</button></div>
-    ${segmented("type", "Backing", [["", "Any"], ["official", "Official"], ["community", "Community"]])}
+    ${segmented("type", "Backing", [["", "Any"], ["protocol", "Protocol"], ["vendor", "Vendor"], ["community", "Community"]])}
     ${segmented("transport", "Transport", [["", "Any"], ["remote", "Remote"], ["local", "Local"]])}
     ${items.some((item) => item.auth?.length) ? segmented("auth", "Auth", [["", "Any"], ["none", "None"], ["api-key", "API key"], ["oauth", "OAuth"]]) : ""}
     ${items.some((item) => item.pricing) ? segmented("pricing", "Pricing", [["", "Any"], ["free", "Free"], ["freemium", "Freemium"], ["paid", "Paid"]]) : ""}
@@ -693,13 +730,28 @@ function authNote(item) {
   return `Auth: ${item.auth.map((method) => AUTH_LABELS[method] ?? method).join(", ")}. Check the project docs if the client reports an auth error.`;
 }
 
+function lastCheckedNote(item) {
+  return item.verified
+    ? `Last checked ${esc(item.verified)}.`
+    : "Last checked: not recorded yet.";
+}
+
+function clientTabs(prefix) {
+  const tabs = CLIENTS.map(
+    (client, index) =>
+      `<button type="button" role="tab" data-tab="${client.id}" aria-selected="${index === 0}">${client.label}</button>`
+  ).join("");
+  return { tabs, prefix };
+}
+
 function localPanel(item, key, alongsideRemote) {
   const docsLabel = hostOf(item.url) === "github.com" ? "Open README" : "Open setup docs";
   if (!item.install) {
     const knownLocal = item.transport?.includes("stdio");
     return `<section class="panel">
-      <div class="panel-head"><h2>Set up</h2><span class="badge">${icon("terminal")}${knownLocal ? "Runs locally" : "Setup"}</span></div>
+      <div class="panel-head"><h2>${alongsideRemote ? "Or run it locally" : "Install for Cursor, Claude, and VS Code"}</h2><span class="badge">${icon("terminal")}${knownLocal ? "Runs locally" : "Setup"}</span></div>
       <p class="muted">${knownLocal ? "This server runs on your machine. " : ""}The project docs have the install command. This catalog does not yet list a package name. Most clients expect an entry shaped like this:</p>
+      <p class="muted small">${lastCheckedNote(item)}</p>
       ${codeBlock(
         JSON.stringify({ mcpServers: { [key]: { command: "<command from the docs>", args: ["<args>"] } } }, null, 2),
         "mcp.json",
@@ -709,10 +761,25 @@ function localPanel(item, key, alongsideRemote) {
     </section>`;
   }
 
+  const { tabs } = clientTabs("local");
+  const idPrefix = alongsideRemote ? "cfg-local-also" : "cfg-local";
+  const panels = CLIENTS.map(
+    (client, index) => `<div role="tabpanel" data-panel="${client.id}"${index === 0 ? "" : " hidden"}>
+        ${codeBlock(localConfigFor(client.id, key, item.install), client.file, `${idPrefix}-${client.id}`)}
+      </div>`
+  ).join("");
+  const envNote = item.install.env
+    ? ` Replace the placeholder values in <code>env</code> before connecting.`
+    : "";
+
   return `<section class="panel">
-    <div class="panel-head"><h2>${alongsideRemote ? "Or run it locally" : "Set up"}</h2><span class="badge">${icon("terminal")}${esc(item.install.command)}</span></div>
-    <p class="muted">${alongsideRemote ? "This server also runs on your machine." : "Add this to your client config."} Confirm the command in the project docs before you rely on it.</p>
-    ${codeBlock(localConfig(key, item.install), "mcp.json", alongsideRemote ? "cfg-local-also" : "cfg-local")}
+    <div class="panel-head"><h2>${alongsideRemote ? "Or run it locally" : "Install for Cursor, Claude, and VS Code"}</h2><span class="badge">${icon("terminal")}${esc(item.install.command)}</span></div>
+    <p class="muted">${alongsideRemote ? "This server also runs on your machine." : "Copy a working config for your client."}${envNote} Confirm the command in the project docs before you rely on it.</p>
+    <p class="muted small">${lastCheckedNote(item)} Command: <code>${esc(installCommand(item.install))}</code></p>
+    <div class="tabs" data-tabs>
+      <div class="tab-list" role="tablist" aria-label="Client">${tabs}</div>
+      ${panels}
+    </div>
     <a class="btn btn-primary" href="${esc(item.url)}" rel="noopener">${docsLabel}${icon("external")}</a>
   </section>`;
 }
@@ -740,8 +807,8 @@ function serverPage(item) {
 
     connect = `<section class="panel">
       <div class="panel-head"><h2>Connect</h2><span class="badge badge-remote">${icon("remote")}${item.remote.type === "http" ? "Streamable HTTP" : "SSE"}</span></div>
-      <p class="muted">This server is hosted. Add its endpoint to your client using an install link or the configuration below.</p>
-      <p class="muted small">${authNote(item)}</p>
+      <p class="muted">Install ${esc(item.name)} in Cursor, Claude, or VS Code with the endpoint below.</p>
+      <p class="muted small">${authNote(item)} ${lastCheckedNote(item)}</p>
       <div class="endpoint">
         <code>${esc(item.remote.url)}</code>
         <button class="copy-btn" type="button" data-copy-text="${esc(item.remote.url)}">${icon("copy", "when-off")}${icon("check", "when-on")}<span class="sr-only">Copy endpoint</span></button>
@@ -763,13 +830,13 @@ function serverPage(item) {
     ["Category", `<a href="${href(categoryPath(item.category))}">${esc(item.categoryName)}</a>`],
     ["Provider", esc(item.provider)],
     ["Language", langPill(item.language)],
-    ["Backing", item.official ? "Official" : "Community"],
+    ["Backing", backingLabel(item.backing)],
     ["Transport", transportLabel(item)],
     item.auth?.length ? ["Auth", esc(item.auth.map((method) => AUTH_LABELS[method] ?? method).join(", "))] : null,
     item.license ? ["License", esc(item.license)] : null,
     item.pricing ? ["Pricing", esc(PRICING_LABELS[item.pricing] ?? item.pricing)] : null,
     item.install ? ["Install", `<code>${esc(installCommand(item.install))}</code>`] : null,
-    item.verified ? ["Checked", esc(item.verified)] : null,
+    ["Last checked", item.verified ? esc(item.verified) : "Not recorded"],
     item.repository && !sameLink(item.repository, item.url)
       ? ["Repository", `<a href="${esc(item.repository)}" rel="noopener">${esc(hostOf(item.repository))}${icon("external")}</a>`]
       : null,
@@ -788,7 +855,7 @@ function serverPage(item) {
     ${logo(item, "lg")}
     <div class="detail-title">
       <h1>${esc(item.name)}</h1>
-      <p class="detail-sub">by ${esc(item.provider)} · ${langPill(item.language)}</p>
+      <p class="detail-sub">Install for Cursor, Claude, and VS Code · by ${esc(item.provider)} · ${langPill(item.language)}</p>
       <div class="detail-badges">${badges(item)}</div>
     </div>
     <div class="detail-actions">
@@ -830,8 +897,8 @@ function serverPage(item) {
 </div>`;
 
   return layout({
-    title: /\bMCP\b/i.test(item.name) ? item.name : `${item.name} MCP server`,
-    description: `${item.description} ${item.official ? "Official" : "Community"} ${item.language} MCP server by ${item.provider}${item.remote ? ", available as a hosted endpoint" : ""}.`,
+    title: `${/\bMCP\b/i.test(item.name) ? item.name : `${item.name} MCP`} install for Cursor, Claude, and VS Code`,
+    description: `${/\bMCP\b/i.test(item.name) ? item.name : `${item.name} MCP`} install for Cursor, Claude, and VS Code. ${item.description} ${backingLabel(item.backing)} ${item.language} server by ${item.provider}${item.remote ? ", available as a hosted endpoint" : ""}. ${item.verified ? `Last checked ${item.verified}.` : ""}`.trim(),
     path: serverPath(item),
     active: "explore",
     body,
@@ -873,7 +940,7 @@ function categoriesPage() {
         <p>${esc(category.description)}</p>
         <div class="cat-foot">
           <div class="logo-stack">${entries.slice(0, 5).map((entry) => logo(entry, "sm")).join("")}</div>
-          <span class="muted small">${entries.length} servers · ${official} official · ${remote} remote</span>
+          <span class="muted small">${entries.length} servers · ${official} protocol or vendor · ${remote} remote</span>
         </div>
       </a>`;
     })
@@ -912,7 +979,7 @@ function categoryPage(category) {
     <div>
       <h1>${esc(category.name)}</h1>
       <p class="lede">${esc(category.description)}</p>
-      <p class="muted">${entries.length} servers · ${official} official · ${remote} remote-ready · <a href="${href(`/?cat=${category.id}#explore`)}">Filter in explorer${icon("arrow")}</a></p>
+      <p class="muted">${entries.length} servers · ${official} protocol or vendor · ${remote} remote-ready · <a href="${href(`/?cat=${category.id}#explore`)}">Filter in explorer${icon("arrow")}</a></p>
     </div>
   </header>
   <div class="grid" data-pageable>${cardsHtml(entries)}</div>
@@ -1006,7 +1073,7 @@ function developersPage() {
   </section>
   <section class="panel">
     <h2>Quick start</h2>
-    ${codeBlock(`curl -s ${siteUrl}/api/servers.json \\\n  | jq '.[] | select(.official and .endpoints) | {name, url: .endpoints}'`, "List official hosted servers", "dev-curl")}
+    ${codeBlock(`curl -s ${siteUrl}/api/servers.json \\\n  | jq '.[] | select(.backing != "community" and .endpoints) | {name, backing, url: .endpoints}'`, "List protocol and vendor hosted servers", "dev-curl")}
     <p class="muted">Field definitions live in <a href="${repoUrl}/blob/main/data/servers.schema.json"><code>servers.schema.json</code></a>. Please link back if you build on the data.</p>
   </section>
   <section class="panel">
@@ -1020,6 +1087,57 @@ function developersPage() {
     <p class="muted">Open an issue with the <a href="${submitUrl}">submission form</a>, or edit <code>data/servers.json</code> directly and run:</p>
     ${codeBlock("npm run validate\nnpm run generate\nnpm run build-site", "Terminal", "dev-contrib")}
   </section>
+</div>`,
+  });
+}
+
+function changelogPage() {
+  const weeks = existsSync(join(root, "data/changelog.json"))
+    ? readJson("data/changelog.json")
+    : [];
+  const bodyWeeks = weeks.length
+    ? weeks
+        .map((week) => {
+          const protocol = week.added.filter((server) => server.backing === "protocol");
+          const vendor = week.added.filter((server) => server.backing === "vendor");
+          const linkName = (server) => {
+            const item = items.find((entry) => entry.name === server.name);
+            return item
+              ? `<a href="${href(serverPath(item))}">${esc(server.name)}</a>`
+              : esc(server.name);
+          };
+          const added = `<p class="muted">Added ${protocol.length} protocol and ${vendor.length} vendor ${vendor.length === 1 ? "server" : "servers"}. Removed ${week.removed.length}.</p>
+      ${
+        protocol.length
+          ? `<h3>New protocol servers</h3><ul>${protocol.map((server) => `<li>${linkName(server)}</li>`).join("")}</ul>`
+          : ""
+      }
+      ${
+        vendor.length
+          ? `<details class="changelog-more"${vendor.length <= 12 ? " open" : ""}><summary>${vendor.length} new vendor ${vendor.length === 1 ? "server" : "servers"}</summary><p class="changelog-names">${vendor.map(linkName).join(", ")}</p></details>`
+          : ""
+      }`;
+          const removed = week.removed.length
+            ? `<h3>Removals</h3><ul>${week.removed
+                .map((server) => `<li>${esc(server.name)}</li>`)
+                .join("")}</ul>`
+            : "";
+          return `<section class="panel changelog-week">
+      <div class="panel-head"><h2>${esc(week.week)}</h2><span class="muted small">${esc(week.start)} to ${esc(week.end)}</span></div>
+      ${added}${removed}
+    </section>`;
+        })
+        .join("\n")
+    : `<section class="panel"><p class="muted">No weekly notes yet.</p></section>`;
+
+  return layout({
+    title: "Weekly changelog",
+    description: "New protocol and vendor MCP servers, and catalog removals, grouped by week.",
+    path: "/changelog/",
+    active: "changelog",
+    body: `<div class="wrap page narrow">
+  <header class="page-head"><p class="eyebrow">Catalog notes</p><h1>Weekly changelog</h1><p class="lede">New protocol and vendor servers, plus every removal. Community additions stay in the directory without a weekly write-up.</p></header>
+  ${bodyWeeks}
 </div>`,
   });
 }
@@ -1068,18 +1186,28 @@ for (const item of items) {
   writePage(serverPath(item), serverPage(item));
 }
 writePage("/stack/", stackPage());
+writePage("/changelog/", changelogPage());
 writePage("/developers/", developersPage());
 writePage("/404.html", notFoundPage());
 
 const apiDir = join(outDir, "api");
 mkdirSync(apiDir, { recursive: true });
-for (const file of ["servers.json", "categories.json"]) {
-  cpSync(join(root, "data", file), join(apiDir, file));
-}
+writeFileSync(
+  join(apiDir, "servers.json"),
+  `${JSON.stringify(
+    servers.map((server) => ({
+      ...server,
+      official: isOfficial(server),
+    })),
+    null,
+    2
+  )}\n`
+);
+cpSync(join(root, "data", "categories.json"), join(apiDir, "categories.json"));
 writeFileSync(
   join(apiDir, "catalog.json"),
   JSON.stringify(
-    items.map(({ name, slug, url, repository, description, category, categoryName, language, provider, tags, official, license, pricing, transport, install, auth, verified, logo, remote }) => ({
+    items.map(({ name, slug, url, repository, description, category, categoryName, language, provider, tags, backing, official, license, pricing, transport, install, auth, verified, logo, remote }) => ({
       name,
       slug,
       url,
@@ -1090,6 +1218,7 @@ writeFileSync(
       language,
       provider,
       tags,
+      backing,
       official,
       license: license ?? null,
       pricing: pricing ?? null,
@@ -1109,6 +1238,7 @@ const sitemapPaths = [
   ...activeCategories.map((category) => categoryPath(category.id)),
   ...items.map(serverPath),
   "/stack/",
+  "/changelog/",
   "/developers/",
   "/llms.txt",
   "/llms-full.txt",

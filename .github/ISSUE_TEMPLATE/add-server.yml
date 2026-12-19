@@ -50,12 +50,13 @@ body:
       required: true
 
   - type: dropdown
-    id: official
+    id: backing
     attributes:
-      label: Is this an official or vendor-backed server?
+      label: Who maintains this server?
       options:
-        - "No"
-        - "Yes"
+        - Community
+        - Vendor
+        - Protocol
     validations:
       required: true
 
@@ -110,7 +111,7 @@ body:
     id: install
     attributes:
       label: Local install
-      description: Command and package, if known. Example, npx @example/mcp-server or uvx example-mcp.
+      description: Required for new listings unless you also provide a remote endpoint. Example, npx @example/mcp-server or uvx example-mcp.
       placeholder: npx @example/mcp-server
 
   - type: checkboxes
@@ -145,5 +146,5 @@ body:
       options:
         - label: I searched the catalog and confirmed this is not a duplicate.
           required: true
-        - label: The project has a verifiable source or installation path.
+        - label: The project has a verifiable source and an install command or remote endpoint.
           required: true

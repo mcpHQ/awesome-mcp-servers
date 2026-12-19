@@ -84,8 +84,18 @@ function categoryIcon(categoryId) {
   return CATEGORY_ICONS[categoryId] ?? "📦";
 }
 
+function backingBadge(backing) {
+  if (backing === "protocol") {
+    return "Protocol";
+  }
+  if (backing === "vendor") {
+    return "Vendor";
+  }
+  return null;
+}
+
 function renderServer(server) {
-  const badges = [server.official ? "Official" : null, server.language]
+  const badges = [backingBadge(server.backing), server.language]
     .filter(Boolean)
     .map((badge) => `\`${badge}\``)
     .join(" ");
@@ -151,8 +161,8 @@ MCP is an open protocol that lets AI applications connect to external tools and 
 
 - **Curated, not scraped.** Every entry is reviewed against the [quality criteria](#quality-criteria). Spam, impersonators, and abandoned forks are rejected.
 - **No dead links.** Every link is checked on each pull request and again every week. Broken entries get fixed or removed.
-- **Structured data.** Every server has a category, language, provider, tags, and an official/community flag in ${newTabLink("data/servers.json", "data/servers.json")}. Repository, license, pricing, transport, auth, install command, and a verified date are recorded when known. The README, category lists in ${newTabLink("catalog/", "catalog/")}, ${newTabLink("llms.txt", "llms.txt")}, ${newTabLink("llms-full.txt", "llms-full.txt")}, and the website are generated from that file.
-- **Ready to plug in.** Every server has its own page on the website. Hosted servers come with one-click install links and configs for Cursor, VS Code, Claude Code, Claude Desktop, and Codex, and you can merge several into one config with the stack builder.
+- **Structured data.** Every server has a category, language, provider, tags, and a protocol, vendor, or community backing in ${newTabLink("data/servers.json", "data/servers.json")}. Repository, license, pricing, transport, auth, install command, and a verified date are recorded when known. The README, category lists in ${newTabLink("catalog/", "catalog/")}, ${newTabLink("llms.txt", "llms.txt")}, ${newTabLink("llms-full.txt", "llms-full.txt")}, and the website are generated from that file.
+- **Ready to plug in.** Every server has its own page on the website with configs for Cursor, VS Code, Claude Code, Claude Desktop, and Codex, plus a last-checked date when a reviewer has recorded one. Hosted servers also get one-click install links, and you can merge several into one config with the stack builder.
 - **Built to be reused.** You can pull the whole catalog as JSON into your own tools, agents, or dashboards.
 
 If this list saves you time, please ⭐ star the repo. It helps other people find it.
@@ -160,6 +170,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 ## Quick Links
 
 - ${newTabLink("https://mcphq.org/", "mcpHQ directory")}: search, filter, and install servers
+- ${newTabLink("https://mcphq.org/changelog/", "Weekly changelog")}: new protocol and vendor servers, plus removals
 - ${newTabLink("https://mcphq.org/stack/", "Stack builder")}: merge several servers into one client config
 - [Use the data](#use-the-data): JSON API and LLM catalog files
 - ${newTabLink("https://mcphq.org/llms.txt", "LLM index")}: short catalog index for agents
@@ -187,7 +198,7 @@ The full catalog is published with every website deploy:
 | LLM full catalog | ${newTabLink("https://mcphq.org/llms-full.txt", "https://mcphq.org/llms-full.txt")} |
 
 \`\`\`bash
-curl -s https://mcphq.org/api/servers.json | jq '.[] | select(.official) | .name'
+curl -s https://mcphq.org/api/servers.json | jq '.[] | select(.backing != "community") | .name'
 \`\`\`
 
 The fields are described in ${newTabLink("data/servers.schema.json", "data/servers.schema.json")}. Please link back to this repo if you build on the data.

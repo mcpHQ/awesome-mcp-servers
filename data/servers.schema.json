@@ -15,7 +15,7 @@
       "language",
       "provider",
       "tags",
-      "official"
+      "backing"
     ],
     "properties": {
       "name": {
@@ -72,8 +72,9 @@
           "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
         }
       },
-      "official": {
-        "type": "boolean"
+      "backing": {
+        "description": "Who maintains the server. protocol is the MCP project, vendor is the named provider, community is everyone else.",
+        "enum": ["protocol", "vendor", "community"]
       },
       "repository": {
         "description": "Source repository. Set this when url is a docs or marketing page, and whenever a GitHub repo can be identified. Omit if the source is unknown.",
@@ -113,19 +114,34 @@
         }
       },
       "install": {
-        "description": "Package a local client can run. Omit unless the package name is known.",
+        "description": "Command a local client can run. Omit unless the command is known. Package managers also need a package name.",
         "type": "object",
         "additionalProperties": false,
-        "required": ["command", "package"],
+        "required": ["command"],
         "properties": {
           "command": {
-            "enum": ["npx", "uvx", "docker", "pip", "uv", "cargo", "go"]
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 80,
+            "pattern": "^[A-Za-z0-9._-]+$"
           },
           "package": {
             "type": "string",
             "minLength": 1,
             "maxLength": 200,
             "pattern": "^\\S+$"
+          },
+          "env": {
+            "type": "object",
+            "minProperties": 1,
+            "additionalProperties": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 200
+            },
+            "propertyNames": {
+              "pattern": "^[A-Z][A-Z0-9_]*$"
+            }
           }
         }
       },
