@@ -7539,6 +7539,32 @@
     }
   },
   {
+    "name": "email-validation.org",
+    "url": "https://email-validation.org/docs/mcp/",
+    "description": "Official hosted MCP server for checking whether email addresses can receive mail without sending a message, one at a time or as bulk list jobs, with valid, invalid, catch-all, unknown or disposable results.",
+    "category": "communication-and-productivity",
+    "language": "Other",
+    "provider": "Email Validation LLC",
+    "tags": [
+      "email",
+      "email-verification",
+      "remote"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "api-key",
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.email-validation.org/mcp"
+    }
+  },
+  {
     "name": "ContextManager",
     "url": "https://github.com/nushey/ContextManager",
     "description": "Extracts structural C# context with Roslyn and builds an incremental knowledge graph of .NET solutions for AI coding agents.",
