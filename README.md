@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1556-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1557-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -53,7 +53,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - [Legal and Court Data](#legal-and-court-data) (16)
 - [Security and Identity](#security-and-identity) (73)
 - [Finance, Commerce, and Business Apps](#finance-commerce-and-business-apps) (332)
-- [Utilities and Examples](#utilities-and-examples) (83)
+- [Utilities and Examples](#utilities-and-examples) (84)
 - [Logistics and Shipping](#logistics-and-shipping) (6)
 
 <a id="official-and-reference"></a>
@@ -3216,6 +3216,8 @@ Helpful utilities, templates, and starter servers for learning MCP.
   `traffic` `air-quality` `belgium` `transit`
 - **[TableJourney](https://github.com/lewismvaughan/tablejourney-mcp)** `Official` `Python` — Where to eat in 222 cities, signature dishes, and dates of the next edition of 1,480 food festivals, each place with the source it was checked against; hosted, no auth.  
   `travel` `food` `restaurants` `festivals` `remote`
+- **[Taijora BaZi](https://github.com/taijora/bazi-mcp)** `Official` `TypeScript` — Calculate BaZi (Four Pillars) charts with true solar time and solar term boundaries, compare Chinese zodiac signs, and query the daily Chinese almanac.  
+  `bazi` `true-solar-time` `chinese-calendar`
 - **[Tera Studio](https://terastudio.co/ai-assistants/)** `Official` `Python` — Find a song's key and tempo or move it up or down by up to 6 semitones, with the file processed in the user's browser and never uploaded, and get the steps to hear a song in the user's own voice.  
   `music` `audio` `singing` `remote`
 - **[threenative-asset-mcp](https://github.com/ThreeNativeHQ/threenative-asset-mcp)** `Official` `TypeScript` — Search, inspect and download game-ready 3D models, textures, HDRIs, animations and audio from many sources; converts owned Unreal/Fab and Unity packs to GLB. Experimental.  

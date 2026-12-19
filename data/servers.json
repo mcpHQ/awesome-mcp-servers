@@ -15486,6 +15486,32 @@
     }
   },
   {
+    "name": "Taijora BaZi",
+    "url": "https://github.com/taijora/bazi-mcp",
+    "description": "Calculate BaZi (Four Pillars) charts with true solar time and solar term boundaries, compare Chinese zodiac signs, and query the daily Chinese almanac.",
+    "category": "utilities-and-examples",
+    "language": "TypeScript",
+    "provider": "Taijora",
+    "tags": [
+      "bazi",
+      "true-solar-time",
+      "chinese-calendar"
+    ],
+    "official": true,
+    "repository": "https://github.com/taijora/bazi-mcp",
+    "license": "MIT",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.taijora.com/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "OutreachGenie",
     "url": "https://github.com/Outreachgenie/outreachgenie-linkedin-mcp",
     "description": "Manage saved prospects, lists, outreach flows and campaign drafts in an OutreachGenie workspace over hosted MCP; requires an account and OAuth or a bearer API key, with broader permissions for API keys.",
