@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1639 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1640 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -5353,6 +5353,22 @@ Create a dated watch, cite or skip queue from eligible YouTube results, with sou
 - Transport: streamable-http
 - Auth: oauth, api-key
 - Streamable HTTP endpoint: https://mcp.apify.com?tools=apifmcpfactory/youtube-video-review
+
+### ZeroLabel GEO MCP
+
+Scores a local business's AI-search readiness out of 100, generates Schema.org JSON-LD and llms.txt, and builds a blind rubric for comparing AI answers.
+
+- URL: https://github.com/BACOI-Server/zerolabel-geo-mcp
+- Language: Python
+- Provider: BACOI-Server
+- Official: no
+- Tags: geo, seo, ai-search, schema-org, llms-txt
+- Category: Browsers, Search, and Web Automation
+- License: MIT
+- Pricing: free
+- Transport: stdio
+- Auth: none
+- Install: uvx zerolabel-geo-mcp
 
 ## Filesystems and Documents
 
