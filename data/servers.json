@@ -41524,5 +41524,28 @@
     "auth": [
       "none"
     ]
+  },
+  {
+    "name": "Editorial Doc MCP",
+    "url": "https://taibaosen.github.io/editorial-doc-mcp/",
+    "description": "Generate 300 DPI CJK/Latin editorial charts, 16:9 PPTX decks, executive DOCX reports, and formula-driven XLSX workbooks via MCP stdio.",
+    "category": "filesystems-and-documents",
+    "language": "Python",
+    "provider": "taibaosen",
+    "tags": [
+      "pptx",
+      "docx",
+      "xlsx",
+      "charts",
+      "documents"
+    ],
+    "official": true,
+    "repository": "https://github.com/taibaosen/editorial-doc-mcp",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "none"
+    ]
   }
 ]
