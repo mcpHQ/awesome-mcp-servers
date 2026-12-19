@@ -4,7 +4,7 @@
 
 Helpful utilities, templates, and starter servers for learning MCP.
 
-109 servers.
+110 servers.
 
 - **<a href="https://www.npmjs.com/package/@500toolbox/mcp" target="_blank" rel="noopener noreferrer">500Toolbox</a>** `Official` `JavaScript` — Hosted MCP server exposing 30 tools for PDF and image processing, file and data conversion, web and SEO checks, text and developer utilities, and calculators.  
   `pdf` `image-processing` `file-conversion` `seo` `calculators`
@@ -184,6 +184,8 @@ Helpful utilities, templates, and starter servers for learning MCP.
   `travel` `flights` `hotels` `price-alerts` `oauth`
 - **<a href="https://github.com/snenenenenenene/stadiq-mcp-server" target="_blank" rel="noopener noreferrer">Stadiq</a>** `JavaScript` — Road works, De Lijn transit disruptions, air quality and briefings for any point in Flanders and Brussels.  
   `traffic` `air-quality` `belgium` `transit`
+- **<a href="https://stlify.ai/3d-printing-mcp" target="_blank" rel="noopener noreferrer">Stlify AI</a>** `Official` `Other` — Remote MCP server that turns one photo or one sentence into a 3D model with STL, OBJ and GLB downloads, quoting the credit price before each model and searching a free STL library.  
+  `3d-printing` `image-to-3d` `text-to-3d` `stl` `remote`
 - **<a href="https://github.com/kimoribot/symlink-mcp" target="_blank" rel="noopener noreferrer">Symlink Data</a>** `Official` `Python` — Hosted remote MCP server for the Symlink Data API: weather, ZIP lookup, geocoding, holidays, VIN decode, recalls, FX, and tides through a free bring-your-own API key.  
   `weather` `geocoding` `data-api` `remote`
 - **<a href="https://github.com/lewismvaughan/tablejourney-mcp" target="_blank" rel="noopener noreferrer">TableJourney</a>** `Official` `Python` — Where to eat in 222 cities, signature dishes, and dates of the next edition of 1,480 food festivals, each place with the source it was checked against; hosted, no auth.  

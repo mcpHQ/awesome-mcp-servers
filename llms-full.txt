@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1731 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1732 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -25035,6 +25035,22 @@ Road works, De Lijn transit disruptions, air quality and briefings for any point
 - Official: no
 - Tags: traffic, air-quality, belgium, transit
 - Category: Utilities and Examples
+
+### Stlify AI
+
+Remote MCP server that turns one photo or one sentence into a 3D model with STL, OBJ and GLB downloads, quoting the credit price before each model and searching a free STL library.
+
+- URL: https://stlify.ai/3d-printing-mcp
+- Language: Other
+- Provider: Stlify AI
+- Official: yes
+- Tags: 3d-printing, image-to-3d, text-to-3d, stl, remote
+- Category: Utilities and Examples
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth
+- Verified: 2026-12-19
+- Streamable HTTP endpoint: https://stlify.ai/api/mcp
 
 ### Symlink Data
 
