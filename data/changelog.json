@@ -45,6 +45,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Apps66 Tools MCP",
+        "backing": "vendor"
+      },
+      {
         "name": "Atto Marketplace",
         "backing": "vendor"
       },

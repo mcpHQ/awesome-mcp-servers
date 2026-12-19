@@ -4,7 +4,7 @@
 
 Read and write files, convert documents, and connect to knowledge bases.
 
-55 servers.
+56 servers.
 
 - **<a href="https://getwold.com" target="_blank" rel="noopener noreferrer">3Q Tools</a>** `Vendor` `JavaScript` — Buy-once Windows PDF and Excel tools with no subscription: 36 offline PDF commands and 8 auto-calculating spreadsheet templates, each with a direct checkout link.  
   `pdf` `excel` `documents` `offline` `remote`
@@ -16,6 +16,8 @@ Read and write files, convert documents, and connect to knowledge bases.
   `company-knowledge` `automation` `integrations` `read-only` `remote`
 - **<a href="https://github.com/domdomegg/airtable-mcp-server" target="_blank" rel="noopener noreferrer">Airtable MCP Server</a>** `TypeScript` — Read and write Airtable bases, tables, and records via MCP.  
   `airtable` `spreadsheets` `data`
+- **<a href="https://github.com/PeakProductivity/apps66-mcp" target="_blank" rel="noopener noreferrer">Apps66 Tools MCP</a>** `Vendor` `JavaScript` — Stateless remote MCP server and stdio bridge for binary game audio header inspection (FSB5/WEM/BNK/BFSTM/HCA), Netflix/BBC/YouTube subtitle QC, LUFS loudness targets, and Amazon flat-file checks.  
+  `audio` `subtitles` `game-dev` `amazon` `file-tools`
 - **<a href="https://blog.appstruct.ai/blog/docs-mcp-meeting-notes-to-project-brief?utm_source=mcphq&amp;utm_medium=referral&amp;utm_campaign=docs_claude_code_20261120&amp;utm_content=docs_listing_01" target="_blank" rel="noopener noreferrer">AppStruct Docs MCP</a>** `Vendor` `Other` — Read, search and edit documents you own in AppStruct Docs using hosted MCP and a scoped Bearer key; requires an AppStruct account with Docs access.  
   `documents` `docs` `productivity` `remote` `api-key`
 - **<a href="https://audo.ai/docs/mcp" target="_blank" rel="noopener noreferrer">Audo</a>** `Vendor` `TypeScript` — Audio and video creation and editing tools for AI agents: speech generation, voice cloning and changing, cleanup, transcription, and captions. (<a href="https://github.com/audo-ai/audo-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
