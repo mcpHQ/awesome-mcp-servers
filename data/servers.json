@@ -19417,6 +19417,35 @@
     "license": "MIT"
   },
   {
+    "name": "AI Slop UI Auditor",
+    "url": "https://287523023qq-hue.github.io/ai-slop-ui-auditor/",
+    "description": "Local and hosted MCP server that audits HTML, React, TSX, and Tailwind UI code against 12 anti-AI-slop design rules and WCAG 2.2 AA contrast ratios.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Python",
+    "provider": "Guopeng",
+    "tags": [
+      "frontend",
+      "tailwind",
+      "wcag",
+      "accessibility",
+      "local"
+    ],
+    "official": false,
+    "repository": "https://github.com/287523023qq-hue/ai-slop-ui-auditor",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://gaoyaguo.eu.cc/mcp/ui-auditor"
+    }
+  },
+  {
     "name": "llmtap",
     "url": "https://github.com/AshishAgrawal101/llmtap",
     "description": "Inspect recorded LLM requests, compare prompt cache reads and check spending from a local MCP client.",

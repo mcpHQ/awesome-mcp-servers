@@ -4,7 +4,7 @@
 
 Repositories, CI/CD, observability, and coding workflows for software teams.
 
-171 servers.
+172 servers.
 
 - **<a href="https://github.com/harness/mcp-server" target="_blank" rel="noopener noreferrer">Harness MCP Server</a>** `Official` `TypeScript` — Official Harness.io MCP server for CI/CD pipelines, deployments, GitOps, and platform engineering workflows.  
   `harness` `cicd` `devops`
@@ -22,6 +22,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `directory` `discovery` `devtools` `remote`
 - **<a href="https://github.com/purge-unlimited/ai-review" target="_blank" rel="noopener noreferrer">AI Review</a>** `JavaScript` — Zero-dependency MCP server that asks a second cloud or local OpenAI-compatible model for independent code review, architectural scrutiny, and second opinions.  
   `mcp` `code-review` `second-opinion` `llm` `stdio`
+- **<a href="https://287523023qq-hue.github.io/ai-slop-ui-auditor/" target="_blank" rel="noopener noreferrer">AI Slop UI Auditor</a>** `Python` — Local and hosted MCP server that audits HTML, React, TSX, and Tailwind UI code against 12 anti-AI-slop design rules and WCAG 2.2 AA contrast ratios. (<a href="https://github.com/287523023qq-hue/ai-slop-ui-auditor" target="_blank" rel="noopener noreferrer">source</a>)  
+  `frontend` `tailwind` `wcag` `accessibility` `local`
 - **<a href="https://github.com/CancelYourSaas/ai-detector" target="_blank" rel="noopener noreferrer">ai-detector</a>** `TypeScript` — Flag AI-sounding copy in drafts, repos and live sites with explainable tell rules plus a local open-weights classifier. Also ships as a CLI and a git-push gate.  
   `ai-detection` `writing` `linting` `cli`
 - **<a href="https://aiscentmcp.com" target="_blank" rel="noopener noreferrer">AiSCent</a>** `Official` `TypeScript` — App Store release assistant for AI clients: App Store Connect metadata, localization, screenshots, StoreKit and readiness checks.  
