@@ -4,7 +4,7 @@
 
 Analytics platforms, monitoring, and business intelligence tooling.
 
-213 servers.
+214 servers.
 
 - **<a href="https://github.com/10ml-com/perfume-finder-mcp" target="_blank" rel="noopener noreferrer">10ML Perfume Finder</a>** `Official` `Other` — Free perfume knowledge for AI assistants: notes, accords and families for 6,000+ perfumes, similar scents and decant prices. Remote, read-only, no key.  
   `perfume` `fragrance` `reference-data` `remote`
@@ -140,6 +140,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `genomics` `variant-classification` `acmg` `bioinformatics` `remote`
 - **<a href="https://fourthfeed.com/about" target="_blank" rel="noopener noreferrer">Fourth Feed</a>** `Official` `TypeScript` — Search AI video tools for prices, free credits, traffic and agent-readiness through a keyless remote MCP server. (<a href="https://github.com/fourthfeed/fourthfeed-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `ai-video` `pricing` `comparison` `read-only` `remote`
+- **<a href="https://foxapis.com/mcp" target="_blank" rel="noopener noreferrer">FoxAPIs</a>** `Official` `Other` — Public records and data-source lookups with cited answers: vendor risk, SEC Form D raises, WARN layoffs, nonprofit and federal contractor checks, PubMed, ClinicalTrials.gov, Stack Overflow and more.  
+  `public-records` `sec` `due-diligence` `remote`
 - **<a href="https://www.hifrank.ai/mcp" target="_blank" rel="noopener noreferrer">Frank AI Researcher</a>** `Official` `Other` — Official remote MCP server for Frank AI Researcher: draft AI-moderated voice interview studies with your own customers, publish them after approval, and read the transcripts. (<a href="https://github.com/nar-vardanyan/frank-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `customer-research` `interviews` `voice` `remote` `oauth`
 - **<a href="https://gaugedb.com/chatgpt" target="_blank" rel="noopener noreferrer">GaugeDB</a>** `Official` `TypeScript` — Steam game data: live player counts, reviews, regional prices with historical lows, deals, top and upcoming games, and player and price history.  

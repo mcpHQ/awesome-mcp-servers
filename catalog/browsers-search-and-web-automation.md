@@ -4,7 +4,7 @@
 
 Browse the web, scrape content, search, and automate browser interactions.
 
-178 servers.
+179 servers.
 
 - **<a href="https://github.com/2captcha/2captcha-mcp" target="_blank" rel="noopener noreferrer">2Captcha MCP</a>** `Official` `JavaScript` — Scrape pages past anti-bot protection, parse marketplaces into JSON, automate a browser, and solve CAPTCHAs.  
   `scraping` `web` `browser-automation` `captcha`
@@ -212,6 +212,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `yandex` `yandex-wordstat` `remote`
 - **<a href="https://mediapronet.com/mcp" target="_blank" rel="noopener noreferrer">MEDIAPRONET</a>** `Official` `TypeScript` — Read-only MCP server for the MEDIAPRONET directory: search 249 listed websites, SaaS and AI tools, read full listing profiles, find alternatives to a product and see what is trending; no API key, no account.  
   `search` `directory` `startups` `remote`
+- **<a href="https://mentionfox.com/help/mcp" target="_blank" rel="noopener noreferrer">MentionFox</a>** `Official` `Other` — Cited research on people and companies: snapshots, full reports, dossiers, register-based credential checks, person enrichment and mention scans.  
+  `research` `due-diligence` `people` `remote`
 - **<a href="https://www.monito.dev/docs/mcp" target="_blank" rel="noopener noreferrer">Monito</a>** `Official` `TypeScript` — Checks a deployed URL against a plain-English expectation in a cloud browser and returns passed, failed or cannot verify with screenshots, network and console logs.  
   `testing` `browser` `qa` `remote` `oauth`
 - **<a href="https://motionvideo.xyz/docs/mcp" target="_blank" rel="noopener noreferrer">MotionVideo</a>** `Official` `TypeScript` — Hosted MCP server for searching the motionvideo.xyz catalog of AI-made motion videos, pulling the original prompt behind an entry, and browsing motion tools and studios. (<a href="https://github.com/motionvideohq/motionvideo-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
