@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1662 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1663 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -23968,6 +23968,21 @@ Road works, De Lijn transit disruptions, air quality and briefings for any point
 - Official: no
 - Tags: traffic, air-quality, belgium, transit
 - Category: Utilities and Examples
+
+### Symlink Data
+
+Hosted remote MCP server for the Symlink Data API: weather, ZIP lookup, geocoding, holidays, VIN decode, recalls, FX, and tides through a free bring-your-own API key.
+
+- URL: https://github.com/kimoribot/symlink-mcp
+- Language: Python
+- Provider: Symlink
+- Official: yes
+- Tags: weather, geocoding, data-api, remote
+- Category: Utilities and Examples
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: none, api-key
+- Streamable HTTP endpoint: https://mcp.symlink.online/mcp
 
 ### TableJourney
 
