@@ -4,7 +4,7 @@
 
 Integrate chat, email, calendars, and team collaboration tools.
 
-239 servers.
+241 servers.
 
 - **<a href="https://github.com/radres/call-me" target="_blank" rel="noopener noreferrer">/call-me</a>** `Python` — Hosted MCP server that rings the user's iPhone, reads the agent's question aloud and returns the spoken answer as text; it can also text. Needs the /call-me iPhone app (paid subscription).  
   `phone-call` `voice` `notifications` `human-in-the-loop` `ios`
@@ -246,6 +246,10 @@ Integrate chat, email, calendars, and team collaboration tools.
   `running` `coaching` `training` `remote`
 - **<a href="https://docs.nitrosend.com/mcp" target="_blank" rel="noopener noreferrer">Nitrosend</a>** `Official` `Ruby` — Manage email campaigns, flows, contacts, audiences, and transactional email or SMS in Nitrosend through its hosted MCP server.  
   `email-marketing` `campaigns` `automation` `transactional-email` `oauth`
+- **<a href="https://github.com/nks-hub/nks-osticket-mcp" target="_blank" rel="noopener noreferrer">NKS osTicket MCP</a>** `TypeScript` — Search and manage osTicket tickets, subtickets, replies, internal notes and attachments through the companion NKS osTicket API plugin, using an osTicket API key.  
+  `osticket` `helpdesk` `ticketing`
+- **<a href="https://github.com/nks-hub/nksweb-mcp" target="_blank" rel="noopener noreferrer">NKS-Web MCP</a>** `Official` `TypeScript` — Manage pages, articles, news, files, users, redirects and analytics of an NKS-Web CMS site, with tenant switching on multi-tenant installs, using an NKS-Web API key.  
+  `cms` `content-management` `multi-tenant`
 - **<a href="https://github.com/sharpmagazine/nolimit-mcp" target="_blank" rel="noopener noreferrer">NoLimit MCP</a>** `PHP` — Self-hosted WordPress plugin exposing 60 MCP tools over Streamable HTTP with OAuth 2.1, letting AI clients manage posts, pages, media, users, comments and SEO.  
   `wordpress` `cms` `websites` `oauth` `remote`
 - **<a href="https://numradar.app/mcp-server" target="_blank" rel="noopener noreferrer">NumRadar</a>** `Official` `TypeScript` — Check WhatsApp registration for individual phone numbers, submit bulk validation jobs, and read validation allowances through a hosted Streamable HTTP server or the local npm package.  

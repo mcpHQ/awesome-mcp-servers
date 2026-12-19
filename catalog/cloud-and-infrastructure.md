@@ -4,7 +4,7 @@
 
 Manage cloud resources, deploy services, and operate infrastructure.
 
-57 servers.
+59 servers.
 
 - **<a href="https://www.12hpy.com/mcp?utm_source=mcphq&amp;utm_medium=list&amp;utm_campaign=listings-2026-11" target="_blank" rel="noopener noreferrer">12happy</a>** `Official` `TypeScript` — Manage 12happy uptime monitoring from an AI assistant: create monitors, read incidents, uptime and response times, and open maintenance windows. (<a href="https://github.com/12happyhq/12happy-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `uptime` `monitoring` `status` `incidents`
@@ -76,6 +76,8 @@ Manage cloud resources, deploy services, and operate infrastructure.
   `anycast` `data-centers` `edge` `networking`
 - **<a href="https://github.com/cisco-open/network-sketcher" target="_blank" rel="noopener noreferrer">Network Sketcher</a>** `Official` `Python` — Local-first MCP server for AI-driven network design, L1/L2/L3 topology diagrams, device tables, and AI Context generation.  
   `networking` `diagrams` `automation` `cursor` `cisco`
+- **<a href="https://github.com/nks-hub/zabbix-mcp" target="_blank" rel="noopener noreferrer">NKS Zabbix MCP</a>** `TypeScript` — Query Zabbix host groups, hosts, problems, triggers and metric history, and acknowledge, suppress or close events, authenticating with an API token or a username and password.  
+  `zabbix` `monitoring` `observability`
 - **<a href="https://nocthost.com/docs/mcp" target="_blank" rel="noopener noreferrer">NoctHost MCP server</a>** `Official` `TypeScript` — Create, list, and destroy hourly-billed cloud servers on Hetzner, Vultr, DigitalOcean, and Linode from one NoctHost account. (<a href="https://github.com/DanielChernov7/nocthost-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `cloud` `vps` `hosting` `remote`
 - **<a href="https://docs.noderings.com/docs/client-guides/mcp" target="_blank" rel="noopener noreferrer">NodeRings</a>** `Official` `TypeScript` — Discover, deploy and manage compute from independent hosting providers through one API.  
@@ -90,6 +92,8 @@ Manage cloud resources, deploy services, and operate infrastructure.
   `pulumi` `iac` `cloud`
 - **<a href="https://docs.railway.com/cli/mcp" target="_blank" rel="noopener noreferrer">Railway MCP Server</a>** `Official` `Rust` — Deploy services and manage Railway projects through the MCP server built into the Railway CLI.  
   `railway` `deploy` `paas`
+- **<a href="https://github.com/nks-hub/remote-cmd" target="_blank" rel="noopener noreferrer">RemoteCmd</a>** `Official` `C#` — Run PowerShell or bash commands, move files and capture screenshots on paired Windows, Linux and macOS machines through a self-hosted relay that agents reach over Streamable HTTP after OAuth approval.  
+  `remote-management` `remote-shell` `file-transfer` `self-hosted`
 - **<a href="https://github.com/onlsol/relay.remotify.run" target="_blank" rel="noopener noreferrer">remotify-mcp</a>** `JavaScript` — Local stdio MCP server that executes shell commands on remote computers through an HTTP relay, with optional per-command approval.  
   `remote-shell` `relay` `command-execution` `stdio`
 - **<a href="https://developers.rixl.com" target="_blank" rel="noopener noreferrer">Rixl</a>** `Official` `Other` — Official read-only MCP server and AI agent skills for Rixl media infrastructure — search API endpoints and query videos, images, feeds, analytics, and project resources. (<a href="https://github.com/rixlhq/skills" target="_blank" rel="noopener noreferrer">source</a>)  

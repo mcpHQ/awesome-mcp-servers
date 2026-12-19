@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1680 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1685 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -6743,6 +6743,21 @@ Local-first MCP server for AI-driven network design, L1/L2/L3 topology diagrams,
 - Tags: networking, diagrams, automation, cursor, cisco
 - Category: Cloud and Infrastructure
 
+### NKS Zabbix MCP
+
+Query Zabbix host groups, hosts, problems, triggers and metric history, and acknowledge, suppress or close events, authenticating with an API token or a username and password.
+
+- URL: https://github.com/nks-hub/zabbix-mcp
+- Language: TypeScript
+- Provider: NKS Hub
+- Official: no
+- Tags: zabbix, monitoring, observability
+- Category: Cloud and Infrastructure
+- License: MIT
+- Transport: stdio
+- Auth: api-key
+- Install: npx @nks-hub/zabbix-mcp
+
 ### NoctHost MCP server
 
 Create, list, and destroy hourly-billed cloud servers on Hetzner, Vultr, DigitalOcean, and Linode from one NoctHost account.
@@ -6837,6 +6852,20 @@ Deploy services and manage Railway projects through the MCP server built into th
 - Official: yes
 - Tags: railway, deploy, paas
 - Category: Cloud and Infrastructure
+
+### RemoteCmd
+
+Run PowerShell or bash commands, move files and capture screenshots on paired Windows, Linux and macOS machines through a self-hosted relay that agents reach over Streamable HTTP after OAuth approval.
+
+- URL: https://github.com/nks-hub/remote-cmd
+- Language: C#
+- Provider: NKS Hub
+- Official: yes
+- Tags: remote-management, remote-shell, file-transfer, self-hosted
+- Category: Cloud and Infrastructure
+- License: MIT
+- Transport: streamable-http
+- Auth: oauth
 
 ### remotify-mcp
 
@@ -8806,6 +8835,36 @@ Manage email campaigns, flows, contacts, audiences, and transactional email or S
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://api.nitrosend.com/mcp
+
+### NKS osTicket MCP
+
+Search and manage osTicket tickets, subtickets, replies, internal notes and attachments through the companion NKS osTicket API plugin, using an osTicket API key.
+
+- URL: https://github.com/nks-hub/nks-osticket-mcp
+- Language: TypeScript
+- Provider: NKS Hub
+- Official: no
+- Tags: osticket, helpdesk, ticketing
+- Category: Communication and Productivity
+- License: MIT
+- Transport: stdio
+- Auth: api-key
+- Install: npx @nks-hub/osticket-mcp
+
+### NKS-Web MCP
+
+Manage pages, articles, news, files, users, redirects and analytics of an NKS-Web CMS site, with tenant switching on multi-tenant installs, using an NKS-Web API key.
+
+- URL: https://github.com/nks-hub/nksweb-mcp
+- Language: TypeScript
+- Provider: NKS Hub
+- Official: yes
+- Tags: cms, content-management, multi-tenant
+- Category: Communication and Productivity
+- License: MIT
+- Transport: stdio
+- Auth: api-key
+- Install: npx @nks-hub/nksweb-mcp
 
 ### NoLimit MCP
 
@@ -14972,6 +15031,21 @@ Lets AI agents build, validate, train and analyze BCI/EEG pipelines on public MO
 - Auth: oauth, api-key
 - Install: uvx nimbus-mcp
 - Streamable HTTP endpoint: https://nimbus-mcp.fly.dev/mcp
+
+### NKS Rybbit MCP
+
+Query Rybbit analytics stats, sessions, events, errors, funnels and goals, and create or configure sites, authenticating with an API key or with email and password.
+
+- URL: https://github.com/nks-hub/rybbit-mcp
+- Language: TypeScript
+- Provider: NKS Hub
+- Official: no
+- Tags: rybbit, web-analytics, self-hosted
+- Category: Data, Analytics, and BI
+- License: MIT
+- Transport: stdio
+- Auth: api-key
+- Install: npx @nks-hub/rybbit-mcp
 
 ### Ojo de Fuego Radar
 
