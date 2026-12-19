@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1556 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1559 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -167,6 +167,7 @@ Links under each category point at the upstream project, docs, or registry page.
 - [pluginscope](https://github.com/SalyyS1/pluginscope): Static bytecode, shading collision, ASM dataflow leak, and paper-plugin.yml dependency auditor MCP server for Minecraft Paper and Folia plugins. (Kotlin)
 - [POSH](https://github.com/skatkov/posh-mcp): Search and read local Ruby and gem documentation matched to project versions; proprietary POSH agent-tools license required. (Go, official)
 - [Postman MCP Server](https://github.com/postmanlabs/postman-mcp-server): Explore and run Postman collections and API workflows from AI clients. (TypeScript, official)
+- [prod-code](https://github.com/alex09x/prod-code): Navigate source code and run builds and tests on a remote development machine. (Rust, official)
 - [PromptBill](https://github.com/danielneuron/promptbill): Local-first AI coding cost attribution and client PDF/Xero/QuickBooks invoice generator for Claude Code, Codex CLI, Gemini CLI, Cline, and Roo Code logs. (TypeScript, official)
 - [ProWebLook](https://proweblook.com/mcp): Remote Streamable HTTP MCP server exposing 19 real-time tools for phone, WhatsApp, email, caller ID, sub-10ms edge IP geolocation, blacklist checks, social scraping, Google SERP, and AI visibility auditing. (TypeScript, official)
 - [Pulado Arcade Studio](https://www.pulado.com/connect): Official remote MCP server for Pulado Arcade Studio: design, play-test, and publish HTML5 arcade games across 35 MCP tools for sprites, levels, music, and gameplay mods; free up to 3 games, plans from $10/mo. (Other, official)
@@ -216,6 +217,7 @@ Links under each category point at the upstream project, docs, or registry page.
 - [x402 LaunchKit](https://x402-kit.psyverse.fun): 10-point readiness auditor for x402 and MCP endpoints verifying discovery manifests, 402-first headers, and payment schemas. (JavaScript)
 - [xbox-codemode](https://github.com/0xBreadguy/xbox-codemode): Local-first Code Mode MCP server that exposes Xbox GDK, the xbox CLI, Xbox docs, and 763 PlayFab APIs to agents through two tools (search and execute). (TypeScript)
 - [xmcp](https://xmcp.dev): Search the xmcp TypeScript MCP framework documentation through a public read-only MCP server. (TypeScript, official)
+- [XRef](https://github.com/alex09x/xref): Inspect a compiled binary and query cross-references through a local, read-only MCP server. (Rust, official)
 
 ## Browsers, Search, and Web Automation
 
@@ -787,6 +789,7 @@ Links under each category point at the upstream project, docs, or registry page.
 - [Kling AI (Global) Plugin](https://github.com/klingai-tech/claude-plugin): Official Global Kling MCP via OAuth; credits are region-specific. [Guide](https://kling.ai/app/mcp/guide) · [Plugin](https://www.npmjs.com/package/@klingai/plugin-global) · [CLI](https://www.npmjs.com/package/@klingai/cli-global). (Other, official)
 - [knowsme](https://knowsme.dev): One memory of who you are and how you work (notes, rules and projects) that any AI model or agent can read and update over MCP, across apps and machines. (JavaScript, official)
 - [Kunavo MCP](https://github.com/cooldk/kunavo-mcp): List model prices, generate text and media, poll tasks, and inspect API-key usage through Kunavo. (TypeScript, official)
+- [KYB](https://github.com/alex09x/kyb): Search project decisions and record incident resolutions in a Git-backed knowledge base shared by coding agents. (Rust, official)
 - [LangGraph MCP Server](https://docs.langchain.com/langsmith/server-mcp): Expose deployed LangGraph agents as MCP tools through the Agent Server MCP endpoint. (Other, official)
 - [Launchry MCP](https://launchry.dev/install/agent.md): Official local MCP server for connecting Launchry accounts and browsing, checking access to, and installing versioned video production Skills. (TypeScript, official)
 - [Liminal](https://github.com/jaybro2042-alt/liminality-mcp): Liminal turns objectives into structured work by strategizing through an atomic, deterministic basis: setting guardrails around scope, compiling resources and constraints, uncovering gaps, and organizing research and next steps. (Python, official)

@@ -8624,6 +8624,23 @@
     ]
   },
   {
+    "name": "XRef",
+    "url": "https://github.com/alex09x/xref",
+    "description": "Inspect a compiled binary and query cross-references through a local, read-only MCP server.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Rust",
+    "provider": "Alexander Panasenko",
+    "tags": [
+      "binary-analysis",
+      "cross-references",
+      "developer-tools"
+    ],
+    "official": true,
+    "transport": [
+      "stdio"
+    ]
+  },
+  {
     "name": "AppScreen",
     "url": "https://appscreen.pro",
     "description": "Build App Store and Google Play screenshots in the AppScreen browser editor: slides, phone frames, captions, app screenshots, backgrounds and PNG export at store sizes, over remote Streamable HTTP with OAuth 2.1.",
@@ -20501,6 +20518,23 @@
     ]
   },
   {
+    "name": "prod-code",
+    "url": "https://github.com/alex09x/prod-code",
+    "description": "Navigate source code and run builds and tests on a remote development machine.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Rust",
+    "provider": "Alexander Panasenko",
+    "tags": [
+      "code-intelligence",
+      "remote-development",
+      "testing"
+    ],
+    "official": true,
+    "transport": [
+      "stdio"
+    ]
+  },
+  {
     "name": "Warmerly",
     "url": "https://github.com/warmerly",
     "description": "Warm up mailboxes, check SPF, DKIM and DMARC, run placement tests, search leads, build draft cold email campaigns and triage replies in Warmerly; campaigns are launched by the person in the dashboard, not by the assistant.",
@@ -28311,6 +28345,24 @@
     },
     "auth": [
       "none"
+    ]
+  },
+  {
+    "name": "KYB",
+    "url": "https://github.com/alex09x/kyb",
+    "description": "Search project decisions and record incident resolutions in a Git-backed knowledge base shared by coding agents.",
+    "category": "ai-agents-and-memory",
+    "language": "Rust",
+    "provider": "Alexander Panasenko",
+    "tags": [
+      "agent-memory",
+      "knowledge-base",
+      "git"
+    ],
+    "official": true,
+    "license": "MIT",
+    "transport": [
+      "streamable-http"
     ]
   },
   {
