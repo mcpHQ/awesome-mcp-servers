@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1813 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1814 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1326,6 +1326,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [QuorumProof](https://quorumproof.com/docs/): Read-only Streamable HTTP MCP server for live DNS, DMARC, SPF, CAA, and DNSSEC audits, C# versus SQL Server rounding checks, and AWS RDS Extended Support calculators. (Other, vendor)
 - [qURL](https://github.com/layervai/qurl-mcp): Mint, resolve, audit, and rotate scope-limited expiring access links (qURLs) for AI agents. (TypeScript, vendor)
 - [realism-gate](https://github.com/KhomDev/realism-gate): Local stdio MCP and CLI that statically checks Foundry, Solana, and Move (Sui/Aptos) exploit PoC tests and binds claims to evidence. Offline; never runs the PoC. (Rust)
+- [Resync](https://resyncsecrets.com): Official hosted MCP server for Resync team secrets on OpenBao: list projects, environments and key names, set or delete keys after a preview-and-confirm step, and read values you name. (Other, vendor)
 - [SafeToCall](https://safetocall.xyz): Token and contract risk check for AI agents before a swap, approval or deposit: honeypot and rug-pull signals (simulated buy/sell, taxes, owner powers), recent proxy upgrades, queued timelock changes. Read-only. Not an audit. (Python, vendor)
 - [Scalekit MCP Server](https://github.com/scalekit-inc/scalekit-mcp-server): Manage Scalekit organizations, users, SSO connections, and MCP OAuth from an official hosted server. (TypeScript, vendor)
 - [Scanify](https://scanify.to/developers/agents): Checks a link before an AI agent opens it, and a sign-in or payment page before it types a password or pays, answering allow, review or block with the reasons. (JavaScript, vendor)

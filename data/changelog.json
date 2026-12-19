@@ -905,6 +905,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Resync",
+        "backing": "vendor"
+      },
+      {
         "name": "ReviewPromo",
         "backing": "vendor"
       },

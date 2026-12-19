@@ -23290,6 +23290,31 @@
     "backing": "vendor"
   },
   {
+    "name": "Resync",
+    "url": "https://resyncsecrets.com",
+    "description": "Official hosted MCP server for Resync team secrets on OpenBao: list projects, environments and key names, set or delete keys after a preview-and-confirm step, and read values you name.",
+    "category": "security-and-identity",
+    "language": "Other",
+    "provider": "Devino",
+    "tags": [
+      "secrets",
+      "secrets-management",
+      "openbao",
+      "remote"
+    ],
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://app.resyncsecrets.com/api/mcp"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Nuzzle Baby Tracker",
     "url": "https://nuzzle.mom/en/mcp",
     "description": "Official remote MCP server for Nuzzle Baby Tracker to read and log feeds, sleep, diapers, growth, and milestones over OAuth 2.1, plus a local CSV/ZIP export inspector.",
