@@ -4,7 +4,7 @@
 
 Repositories, CI/CD, observability, and coding workflows for software teams.
 
-172 servers.
+173 servers.
 
 - **<a href="https://github.com/harness/mcp-server" target="_blank" rel="noopener noreferrer">Harness MCP Server</a>** `Official` `TypeScript` — Official Harness.io MCP server for CI/CD pipelines, deployments, GitOps, and platform engineering workflows.  
   `harness` `cicd` `devops`
@@ -270,6 +270,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `robotics` `hardware` `compatibility` `industrial` `iso-9409-1`
 - **<a href="https://roopedia.com/mcp" target="_blank" rel="noopener noreferrer">Roopedia MCP</a>** `JavaScript` — Query 786+ verified AI tools, SaaS pricing freshness, and MCP server security records in English and French. (<a href="https://github.com/hajejbusiness/roopedia-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `ai-tools` `mcp-registry` `pricing` `security`
+- **<a href="https://github.com/Dreamt-Deer-Waking-Fish/ruleforge-mcp" target="_blank" rel="noopener noreferrer">RuleForge MCP</a>** `TypeScript` — Local stdio MCP server and CI CLI that audits .cursor/rules, CLAUDE.md, AGENTS.md, and mcp.json for rule conflicts, token bloat, missing guardrails, and leaked secrets.  
+  `mcp` `linter` `cursor-rules` `agents-md` `security`
 - **<a href="https://runheed.com/mcp-server?ref=mcphq" target="_blank" rel="noopener noreferrer">Runheed</a>** `Official` `TypeScript` — Error tracking your coding agent can read: search production errors, read stack traces and breadcrumbs, and resolve them with the fixing commit. Hosted remote server with OAuth 2.1. (<a href="https://github.com/getrunheed/runheed-plugin" target="_blank" rel="noopener noreferrer">source</a>)  
   `error-tracking` `debugging` `monitoring` `remote` `oauth`
 - **<a href="https://runlater.app" target="_blank" rel="noopener noreferrer">RunLater</a>** `Official` `TypeScript` — Hosted MCP server that schedules HTTP requests from an agent: once at an exact time or on a cron schedule, with retries and a log of every run. (<a href="https://github.com/runlater-app/runlater-plugin" target="_blank" rel="noopener noreferrer">source</a>)  
