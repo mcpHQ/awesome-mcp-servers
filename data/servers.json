@@ -43216,5 +43216,32 @@
     "auth": [
       "none"
     ]
+  },
+  {
+    "name": "AuroraOval",
+    "url": "https://auroraoval.com/docs",
+    "description": "Free hosted read-only MCP server fusing 10 NOAA SWPC solar wind and Kp feeds with hourly cloud cover across 500+ Northern and Southern Lights viewing hubs.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "AuroraOval",
+    "tags": [
+      "aurora",
+      "space-weather",
+      "noaa",
+      "weather",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/StoicEnso/auroraoval-mcp",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://auroraoval.com/mcp"
+    },
+    "auth": [
+      "none"
+    ]
   }
 ]

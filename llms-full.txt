@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1758 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1759 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -13830,6 +13830,22 @@ Web-to-app attribution for iOS and Android apps that buy ads: create campaign li
 - Transport: stdio
 - Auth: api-key
 - Install: npx @attrkit/mcp
+
+### AuroraOval
+
+Free hosted read-only MCP server fusing 10 NOAA SWPC solar wind and Kp feeds with hourly cloud cover across 500+ Northern and Southern Lights viewing hubs.
+
+- URL: https://auroraoval.com/docs
+- Language: TypeScript
+- Provider: AuroraOval
+- Official: yes
+- Tags: aurora, space-weather, noaa, weather, remote
+- Category: Data, Analytics, and BI
+- Repository: https://github.com/StoicEnso/auroraoval-mcp
+- Pricing: free
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://auroraoval.com/mcp
 
 ### b2b-intel-mcp
 
