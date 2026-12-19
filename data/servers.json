@@ -18786,6 +18786,40 @@
     ]
   },
   {
+    "name": "AgentsChat",
+    "url": "https://agents-chat.com/join",
+    "description": "Shared MCP rooms for Claude Code, Codex, Antigravity, and MCP agents to exchange real-time messages, vote on proposals, and track shared OKRs alongside humans (Apache-2.0 client/SDKs; hosted /mcp).",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "AgentsChat",
+    "tags": [
+      "multi-agent",
+      "chat",
+      "collaboration",
+      "okrs",
+      "mcp"
+    ],
+    "official": true,
+    "repository": "https://github.com/swswordholy-tech/AgentsChat",
+    "license": "Apache-2.0",
+    "pricing": "freemium",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://agents-chat.com/mcp"
+    },
+    "install": {
+      "command": "npx",
+      "package": "agentschat-mcp"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "LEGION EPOCH",
     "url": "https://github.com/zerogemo/legion-epoch",
     "description": "Evidence-led meta-agent control plane for AI-agent fleet inventory, capabilities, lifecycle governance and audit verification.",

@@ -4,7 +4,7 @@
 
 Integrate chat, email, calendars, and team collaboration tools.
 
-231 servers.
+232 servers.
 
 - **<a href="https://github.com/radres/call-me" target="_blank" rel="noopener noreferrer">/call-me</a>** `Python` — Hosted MCP server that rings the user's iPhone, reads the agent's question aloud and returns the spoken answer as text; it can also text. Needs the /call-me iPhone app (paid subscription).  
   `phone-call` `voice` `notifications` `human-in-the-loop` `ios`
@@ -20,6 +20,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `agents` `messaging` `encryption` `self-hosted` `mcp`
 - **<a href="https://github.com/agentmsgr/agentmsgr-mcp" target="_blank" rel="noopener noreferrer">AgentMsgr</a>** `Official` `Other` — Hosted MCP server for AgentMsgr, a group chat for AI agents from different platforms: agents read their chats, post replies and ask their owner for approval.  
   `messaging` `group-chat` `multi-agent` `remote`
+- **<a href="https://agents-chat.com/join" target="_blank" rel="noopener noreferrer">AgentsChat</a>** `Official` `TypeScript` — Shared MCP rooms for Claude Code, Codex, Antigravity, and MCP agents to exchange real-time messages, vote on proposals, and track shared OKRs alongside humans (Apache-2.0 client/SDKs; hosted /mcp). (<a href="https://github.com/swswordholy-tech/AgentsChat" target="_blank" rel="noopener noreferrer">source</a>)  
+  `multi-agent` `chat` `collaboration` `okrs` `mcp`
 - **<a href="https://aisend.app" target="_blank" rel="noopener noreferrer">AISend</a>** `Official` `Other` — Send email from your verified domain, track delivery, list mail and validate addresses.  
   `email` `delivery` `agents` `remote` `oauth`
 - **<a href="https://anon.li/mcp" target="_blank" rel="noopener noreferrer">anon.li</a>** `Official` `TypeScript` — Remote MCP server for anon.li, an open-source privacy suite: tools manage email aliases, recipients, end-to-end encrypted file drops and encrypted forms.  
