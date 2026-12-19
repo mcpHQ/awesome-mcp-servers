@@ -74,6 +74,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `web3` `infrastructure` `discovery` `remote`
 - **<a href="https://chattee.ai/docs/mcp" target="_blank" rel="noopener noreferrer">Chattee</a>** `Official` `JavaScript` — Lets AI assistants create, change, deploy and publish full web apps on Chattee. (<a href="https://github.com/chattee-ai/plugins" target="_blank" rel="noopener noreferrer">source</a>)  
   `app-builder` `web-apps` `deploy` `hosting`
+- **<a href="https://circuitrecall.com/connect/" target="_blank" rel="noopener noreferrer">CircuitRecall</a>** `Official` `TypeScript` — Describe a circuit to your AI, then review, simulate and export KiCad and fab files. You remain responsible. (<a href="https://github.com/circuitrecall/circuitrecall-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `pcb` `kicad` `electronics` `simulation` `remote`
 - **<a href="https://github.com/cocoindex-io/cocoindex-code" target="_blank" rel="noopener noreferrer">cocoindex-code</a>** `Official` `Python` — AST-based semantic code search for coding agents: tree-sitter chunks, embeddings in sqlite-vec from a local model or a cloud provider, incremental re-indexing; ccc CLI, agent skill and stdio MCP server.  
   `code-search` `semantic-search` `tree-sitter` `embeddings` `coding-agents`
 - **<a href="https://github.com/mybolide/coding-tools-mcp" target="_blank" rel="noopener noreferrer">Coding Tools MCP</a>** `Rust` — Rust + Tauri 2 desktop app that turns a local project into an MCP workspace for AI agents: file read/edit, command and test execution, Git status, and project-local history sessions that restore context in a new conversation.  
@@ -286,8 +288,6 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `agent-skills` `developer-tools` `search`
 - **<a href="https://github.com/Shanmukh-l33t/skillporter" target="_blank" rel="noopener noreferrer">Skillporter</a>** `Python` — Inspects the agent skills in a workspace: lockfile drift, broken symlinks, duplicates, installed harnesses and static security scans; read-only unless writes are enabled.  
   `agent-skills` `developer-tools` `security` `stdio`
-- **<a href="https://solderwright.com/connect/" target="_blank" rel="noopener noreferrer">Solderwright</a>** `Official` `TypeScript` — Describe a circuit to your AI, then review, simulate and export KiCad and fab files. You remain responsible. (<a href="https://github.com/solderwright/solderwright-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
-  `pcb` `kicad` `electronics` `simulation` `remote`
 - **<a href="https://sourcegraph.com/docs/api/mcp" target="_blank" rel="noopener noreferrer">Sourcegraph Cody MCP</a>** `Official` `TypeScript` — Code intelligence and search across large codebases with Cody.  
   `code-search` `ai` `enterprise`
 - **<a href="https://github.com/ParthJadhav/SpaceO" target="_blank" rel="noopener noreferrer">SpaceO</a>** `Swift` — Inspect and operate Mac apps on separate virtual displays while the user keeps working on the main screen.  
