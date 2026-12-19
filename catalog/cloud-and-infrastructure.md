@@ -4,7 +4,7 @@
 
 Manage cloud resources, deploy services, and operate infrastructure.
 
-60 servers.
+61 servers.
 
 - **<a href="https://www.12hpy.com/mcp?utm_source=mcphq&amp;utm_medium=list&amp;utm_campaign=listings-2026-11" target="_blank" rel="noopener noreferrer">12happy</a>** `Official` `TypeScript` — Manage 12happy uptime monitoring from an AI assistant: create monitors, read incidents, uptime and response times, and open maintenance windows. (<a href="https://github.com/12happyhq/12happy-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `uptime` `monitoring` `status` `incidents`
@@ -114,6 +114,8 @@ Manage cloud resources, deploy services, and operate infrastructure.
   `terraform` `iac` `infra`
 - **<a href="https://mcp.tihub.space/" target="_blank" rel="noopener noreferrer">TiHub</a>** `Official` `JavaScript` — Monthly cost estimates for Databricks, Snowflake, Redshift, AWS Glue and common AWS waste on 245 dated public list prices, plus small-business AI tools; read-only except one tool that sends a request to the team after the user confirms. (<a href="https://github.com/ximmit/tihub-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `finops` `cloud-costs` `databricks` `snowflake` `aws`
+- **<a href="https://tovahub.com/mcp-guide/" target="_blank" rel="noopener noreferrer">TovaHub VPS</a>** `Official` `Other` — Check Linux VPS prices and supported USDC and USDT deposit networks without a token, or use a team member token with the required permissions to order and manage servers.  
+  `vps` `hosting` `usdc` `usdt` `remote`
 - **<a href="https://vercel.com/docs/agent-resources/vercel-mcp" target="_blank" rel="noopener noreferrer">Vercel MCP Server</a>** `Official` `Other` — Deploy and manage Vercel projects and deployments from AI clients.  
   `vercel` `deploy` `frontend`
 - **<a href="https://webprompter.ai" target="_blank" rel="noopener noreferrer">Webprompter.ai MCP</a>** `Official` `TypeScript` — Deploy static sites and connect custom domains from coding agents over hosted MCP.  

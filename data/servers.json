@@ -20177,6 +20177,34 @@
     "verified": "2026-12-19"
   },
   {
+    "name": "TovaHub VPS",
+    "url": "https://tovahub.com/mcp-guide/",
+    "description": "Check Linux VPS prices and supported USDC and USDT deposit networks without a token, or use a team member token with the required permissions to order and manage servers.",
+    "category": "cloud-and-infrastructure",
+    "language": "Other",
+    "provider": "TovaHub",
+    "tags": [
+      "vps",
+      "hosting",
+      "usdc",
+      "usdt",
+      "remote"
+    ],
+    "official": true,
+    "endpoints": {
+      "streamableHttp": "https://tovahub.com/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none",
+      "api-key"
+    ],
+    "pricing": "paid",
+    "verified": "2026-12-19"
+  },
+  {
     "name": "Apify MCP Servers (19 Data & Intelligence Actors)",
     "url": "https://github.com/bigidulka/apify-mcp-servers",
     "description": "19 hosted Streamable HTTP MCP servers and n8n workflows on Apify Store for Travel, Real Estate, ATS Jobs, SEO, Events, CVE Audit, Biopharma, KYB, Wellfound, Substack, Craigslist, and Google News.",
