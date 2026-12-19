@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1725 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1726 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -463,6 +463,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Markovo](https://github.com/fisher-byte/markovo): Convert PDF, DOCX, PPTX, XLSX and authorized public HTTPS pages into clean Markdown for agent context; hosted Streamable HTTP with OAuth 2.1 plus sandboxed local stdio. (Python)
 - [media-transcript-mcp](https://media-transcript.remotify.run): Retrieve and search existing YouTube captions, podcast transcripts, and local subtitle files, returning timestamped passages and source links. (JavaScript)
 - [Mesken Fatura MCP](https://github.com/Umutoku/mesken-fatura-mcp): Compare Turkish residential electricity bills on Windows and cite original pages and OCR regions. (Python)
+- [nodh](https://nodh.dev): Local stdio MCP server for plain-file incremental backups, BLAKE3 verification, tags/notes, and offline search across unplugged drives. (Rust, official)
 - [Notion MCP Server](https://github.com/makenotion/notion-mcp-server): Read and write Notion pages, databases, and workspace content. (TypeScript, official)
 - [Obsidian MCP Server](https://github.com/MarkusPfundstein/mcp-obsidian): Search and read notes from local Obsidian vaults. (TypeScript)
 - [officegrep](https://github.com/Asgoresmilelong/officegrep): Full-text search inside Word, PowerPoint, Excel and PDF files, with paragraph, slide, cell and page locators, backed by a local SQLite FTS5 index. (Python)

@@ -4,7 +4,7 @@
 
 Read and write files, convert documents, and connect to knowledge bases.
 
-55 servers.
+56 servers.
 
 - **<a href="https://getwold.com" target="_blank" rel="noopener noreferrer">3Q Tools</a>** `Official` `JavaScript` — Buy-once Windows PDF and Excel tools with no subscription: 36 offline PDF commands and 8 auto-calculating spreadsheet templates, each with a direct checkout link.  
   `pdf` `excel` `documents` `offline` `remote`
@@ -72,6 +72,8 @@ Read and write files, convert documents, and connect to knowledge bases.
   `transcripts` `youtube` `podcasts` `stdio`
 - **<a href="https://github.com/Umutoku/mesken-fatura-mcp" target="_blank" rel="noopener noreferrer">Mesken Fatura MCP</a>** `Python` — Compare Turkish residential electricity bills on Windows and cite original pages and OCR regions.  
   `turkey` `electricity` `bills` `stdio`
+- **<a href="https://nodh.dev" target="_blank" rel="noopener noreferrer">nodh</a>** `Official` `Rust` — Local stdio MCP server for plain-file incremental backups, BLAKE3 verification, tags/notes, and offline search across unplugged drives. (<a href="https://github.com/uttam-gelot/nodh" target="_blank" rel="noopener noreferrer">source</a>)  
+  `backup` `filesystems` `blake3` `sqlite` `local-first`
 - **<a href="https://github.com/makenotion/notion-mcp-server" target="_blank" rel="noopener noreferrer">Notion MCP Server</a>** `Official` `TypeScript` — Read and write Notion pages, databases, and workspace content.  
   `notion` `knowledge-base` `docs`
 - **<a href="https://github.com/MarkusPfundstein/mcp-obsidian" target="_blank" rel="noopener noreferrer">Obsidian MCP Server</a>** `TypeScript` — Search and read notes from local Obsidian vaults.  

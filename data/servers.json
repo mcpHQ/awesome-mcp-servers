@@ -19941,6 +19941,35 @@
     "verified": "2026-12-19"
   },
   {
+    "name": "nodh",
+    "url": "https://nodh.dev",
+    "description": "Local stdio MCP server for plain-file incremental backups, BLAKE3 verification, tags/notes, and offline search across unplugged drives.",
+    "category": "filesystems-and-documents",
+    "language": "Rust",
+    "provider": "nodh",
+    "tags": [
+      "backup",
+      "filesystems",
+      "blake3",
+      "sqlite",
+      "local-first"
+    ],
+    "official": true,
+    "repository": "https://github.com/uttam-gelot/nodh",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@uge/nodh"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "PQBlocks MCP",
     "url": "https://github.com/PQBlocks/pqblocks-mcp",
     "description": "Read-only MCP server that recommends a PQBlocks post-quantum cryptography package for a task and returns its install line and quickstart.",
