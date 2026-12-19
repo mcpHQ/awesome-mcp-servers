@@ -20090,6 +20090,36 @@
     "verified": "2026-12-19"
   },
   {
+    "name": "RequestProduct",
+    "url": "https://www.requestproduct.com/agents",
+    "description": "Find software that fits a need from a community directory of product requests, ranked by how many real requests each product solved, and browse what people are asking for.",
+    "category": "browsers-search-and-web-automation",
+    "language": "Other",
+    "provider": "RequestProduct",
+    "tags": [
+      "software",
+      "product-discovery",
+      "saas",
+      "recommendations",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/williamhsu/requestproduct-mcp",
+    "license": "proprietary",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none",
+      "api-key"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://www.requestproduct.com/mcp"
+    },
+    "verified": "2026-12-19"
+  },
+  {
     "name": "TherapyMatched",
     "url": "https://therapymatched.com/ai",
     "description": "Free, read-only search of about 193,000 US therapists and counselling practices by location, what the person wants help with, insurance or sliding-scale fees, with full profiles covering methods, telehealth states and licence.",

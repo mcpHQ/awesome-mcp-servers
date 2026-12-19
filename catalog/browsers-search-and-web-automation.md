@@ -4,7 +4,7 @@
 
 Browse the web, scrape content, search, and automate browser interactions.
 
-181 servers.
+182 servers.
 
 - **<a href="https://github.com/2captcha/2captcha-mcp" target="_blank" rel="noopener noreferrer">2Captcha MCP</a>** `Official` `JavaScript` — Scrape pages past anti-bot protection, parse marketplaces into JSON, automate a browser, and solve CAPTCHAs.  
   `scraping` `web` `browser-automation` `captcha`
@@ -266,6 +266,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `video` `screen-recording` `html5-ads` `remote` `oauth`
 - **<a href="https://apify.com/apifmcpfactory/reddit-thread-evidence-review" target="_blank" rel="noopener noreferrer">Reddit Thread Evidence Review</a>** `Other` — Find Reddit threads cited by Wikipedia or compare metrics in authorised dated datasets.  
   `reddit` `source-evidence` `remote`
+- **<a href="https://www.requestproduct.com/agents" target="_blank" rel="noopener noreferrer">RequestProduct</a>** `Official` `Other` — Find software that fits a need from a community directory of product requests, ranked by how many real requests each product solved, and browse what people are asking for. (<a href="https://github.com/williamhsu/requestproduct-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `software` `product-discovery` `saas` `recommendations` `remote`
 - **<a href="https://rolesemsp.com.br/connect.md" target="_blank" rel="noopener noreferrer">Rolês em SP</a>** `Official` `JavaScript` — Curated São Paulo cultural outing discovery through a hosted MCP endpoint requiring OAuth.  
   `travel` `events` `sao-paulo` `remote` `streamable-http`
 - **<a href="https://github.com/yuki4266/ruin-everything" target="_blank" rel="noopener noreferrer">Ruin Everything</a>** `Python` — Inspects application verification prompts in local Chrome and retrieves saved Ashby submission receipts by job URL.  
