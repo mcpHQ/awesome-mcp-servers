@@ -70,7 +70,7 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `error-tracking` `monitoring` `debugging` `remote` `oauth`
 - **<a href="https://github.com/flatlogic/cadground" target="_blank" rel="noopener noreferrer">CADground</a>** `Official` `TypeScript` — Give agents a virtual drone and MCP tools to inspect real-world scans, take measurements, and reconstruct editable CAD geometry.  
   `cad` `3d` `measurement` `stdio`
-- **<a href="https://capgo.app/docs/ai/mcp/" target="_blank" rel="noopener noreferrer">Capgo</a>** `Official` `TypeScript` — Capgo: push fixes to your Capacitor users in minutes, build signed iOS and Android apps without a Mac, and roll back in one click. (<a href="https://github.com/Cap-go/capgo.app" target="_blank" rel="noopener noreferrer">source</a>)  
+- **<a href="https://capgo.app/docs/ai/mcp/" target="_blank" rel="noopener noreferrer">Capgo</a>** `Official` `TypeScript` — Capgo: push fixes to your Capacitor users in minutes, build signed iOS and Android apps without a Mac, and roll back in one click. (<a href="https://github.com/Cap-go/mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `capacitor` `mobile` `live-updates` `ota`
 - **<a href="https://github.com/Chain-Love/chain.love-mcp" target="_blank" rel="noopener noreferrer">Chain.Love MCP</a>** `Official` `Other` — Hosted MCP gateway for searching and comparing Web3 infrastructure services, such as RPC, indexing, and oracle providers, by blockchain network.  
   `web3` `infrastructure` `discovery` `remote`

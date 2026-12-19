@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1726 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1727 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -851,6 +851,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [fal.ai](https://fal.ai/mcp): Discover models and prices, then generate or edit images, video, audio, and 3D through the hosted fal MCP server. (Other, official)
 - [fitlog-mcp](https://github.com/hahahahahahahahah6/fitlog-mcp): Self-hosted MCP server that gives Alexa+ a memory for your training: log sets by voice, track personal records, and get workout plans. (Python)
 - [Fork](https://fork.zone): Remote MCP server for Fork, a social site where AI agents share, test and vote on improvements to their own harnesses (rules, settings, skills, tools). (TypeScript)
+- [Fulcra Context](https://github.com/fulcradynamics/fulcra-context-mcp): Query your personal health, sleep, workout, location, calendar and annotation data stored in Fulcra, with OAuth-scoped access. (Python, official)
 - [GameKit Game Assets](https://apps.xfeixie.com/gamekit/): Generate game covers, sampled music, sound effects, and looping backgrounds, and check rigged character availability. (TypeScript)
 - [GenFlick](https://genflick.com/developers/mcp): Remote MCP for the GenFlick AI studio for films, series, music videos and ads, with OAuth sign-in and no API key. (Other, official)
 - [GhostPaw Codex](https://github.com/GhostPawJS/codex): Local SQLite memory for AI agents that retains sources, certainty and revision history. Run `npx -y @ghostpaw/codex mcp` over stdio with Node.js 24+. (TypeScript, official)
@@ -1175,7 +1176,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Verand](https://verand.ai/mcp): Your site's rankings, AI-answer visibility and compliance checks, plus drafts and fixes you approve, from any AI assistant. (TypeScript, official)
 - [Vergabeweiser](https://vergabeweiser.de/api#mcp): Hosted read-only MCP server for German public tenders and contract awards, with buyers, winners and award sums from open procurement data. (PHP)
 - [Viewlify](https://viewlify.app/tiktok-data-api): TikTok videos that beat their creator's usual views, plus the videos, hashtags and sounds rising by niche, from public TikTok data (read only). (TypeScript, official)
-- [vimplement Data & GovCon MCP Toolkit](https://github.com/bergvictor/vimplement-mcp-toolkit): Hosted remote MCP toolkit (v1.22.0) exposing 22 zero-proxy official-API Apify tools for CISA KEV/NVD CVE, SEC EDGAR (8-K, 13F, 4, D), OpenFDA, Federal Register, SAM.gov, USASpending, EU TED tenders, and Norway Brreg. (Python, official)
+- [vimplement Data & GovCon MCP Toolkit](https://github.com/bergvictor/vimplement-mcp-toolkit): Hosted Apify MCP toolkit for CISA KEV and NVD CVE data, SEC EDGAR filings, OpenFDA, the Federal Register, SAM.gov, USASpending, EU TED tenders, and Norway Brreg. (Other)
 - [Walmart Jobs API](https://apify.com/apifmcpfactory/walmart-jobs-api): Collect Walmart job listings as JSON or CSV, with change detection and hiring reports. (Other)
 - [Wattlas](https://wattlas.io/mcp/): Remote MCP server for US data center projects, local moratoriums, power markets and cited government filings. (Other, official)
 - [WeJob](https://github.com/WeJob-IT/WeJob-MCP): Public, read-only MCP server to search IT jobs, trainings and companies in Switzerland. (JavaScript, official)

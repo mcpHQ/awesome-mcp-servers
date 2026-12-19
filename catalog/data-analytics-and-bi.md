@@ -414,7 +414,7 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `public-tenders` `procurement` `germany` `contract-awards` `remote`
 - **<a href="https://viewlify.app/tiktok-data-api" target="_blank" rel="noopener noreferrer">Viewlify</a>** `Official` `TypeScript` — TikTok videos that beat their creator's usual views, plus the videos, hashtags and sounds rising by niche, from public TikTok data (read only). (<a href="https://github.com/benjaminb10/viewlify-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `tiktok` `social-media` `analytics` `trends` `remote`
-- **<a href="https://github.com/bergvictor/vimplement-mcp-toolkit" target="_blank" rel="noopener noreferrer">vimplement Data &amp; GovCon MCP Toolkit</a>** `Official` `Python` — Hosted remote MCP toolkit (v1.22.0) exposing 22 zero-proxy official-API Apify tools for CISA KEV/NVD CVE, SEC EDGAR (8-K, 13F, 4, D), OpenFDA, Federal Register, SAM.gov, USASpending, EU TED tenders, and Norway Brreg.  
+- **<a href="https://github.com/bergvictor/vimplement-mcp-toolkit" target="_blank" rel="noopener noreferrer">vimplement Data &amp; GovCon MCP Toolkit</a>** `Other` — Hosted Apify MCP toolkit for CISA KEV and NVD CVE data, SEC EDGAR filings, OpenFDA, the Federal Register, SAM.gov, USASpending, EU TED tenders, and Norway Brreg.  
   `sec-edgar` `govcon` `public-data` `openfda` `apify`
 - **<a href="https://apify.com/apifmcpfactory/walmart-jobs-api" target="_blank" rel="noopener noreferrer">Walmart Jobs API</a>** `Other` — Collect Walmart job listings as JSON or CSV, with change detection and hiring reports.  
   `job-listings` `change-detection` `remote`
