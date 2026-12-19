@@ -20194,13 +20194,13 @@ Design and launch Apple Wallet and Google Wallet loyalty stamp cards for shops a
 
 ### Ledgorithm
 
-Remote MCP server for small business and rental accounting: ask about your books, categorize bank lines, and draft invoices and bills for owner approval.
+Remote MCP server for small business and rental accounting: ask about your books, categorize bank lines, and draft invoices and bills for owner approval. Plans from $15/mo with a 14-day trial.
 
 - URL: https://ledgorithm.com/resources/docs/mcp
 - Language: Other
 - Provider: Ledgorithm
 - Official: yes
-- Tags: accounting, bookkeeping, invoicing, finance, remote
+- Tags: accounting, bookkeeping, invoicing, rentals, remote
 - Category: Finance, Commerce, and Business Apps
 - Pricing: paid
 - Transport: streamable-http
