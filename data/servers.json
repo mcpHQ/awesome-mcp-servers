@@ -38,7 +38,7 @@
       "analytics"
     ],
     "official": true,
-    "repository": "github.com/edrone/edrone-cursor-plugin",
+    "repository": "https://github.com/edrone/edrone-cursor-plugin",
     "license": "MIT",
     "pricing": "freemium",
     "transport": [
