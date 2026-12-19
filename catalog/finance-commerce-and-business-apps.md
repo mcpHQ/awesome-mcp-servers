@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-390 servers.
+391 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -460,6 +460,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `jobs` `job-search` `careers` `hiring` `remote`
 - **<a href="https://mimikflow.com/features/mcp" target="_blank" rel="noopener noreferrer">MimikFlow</a>** `Vendor` `Other` — Official hosted server for MimikFlow, an AI SDR: work hot leads (dated buying signals, post engagers, profile visitors), multichannel follow-up across LinkedIn, email and WhatsApp, who to call first, replies to approve and booked meetings. (<a href="https://github.com/mohamedalani/mimikflow-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `sales` `crm` `lead-generation` `remote` `oauth`
+- **<a href="https://miniglassbottle.com/developers/" target="_blank" rel="noopener noreferrer">Mini Glass Bottle — Cosmetic &amp; Perfume Packaging MCP</a>** `Vendor` `Other` — Search mini perfume sample bottles, glass vials, sprays, droppers, jars and skincare packaging, check MOQ and customization options, and prepare RFQ drafts.  
+  `packaging` `cosmetic-packaging` `perfume-bottles` `ecommerce` `remote`
 - **<a href="https://www.moedux.com/llms.txt" target="_blank" rel="noopener noreferrer">Moedux</a>** `Vendor` `Go` — Remote MCP for personal-finance diagnosis in Portuguese: from balance, monthly income and fixed expenses it projects your balance and the date your cash runs out (Mar Vermelho), without signup. (<a href="https://github.com/jhonnysabino/moedux-agent-tools" target="_blank" rel="noopener noreferrer">source</a>)  
   `personal-finance` `budgeting` `brazil` `remote` `diagnosis`
 - **<a href="https://github.com/tuantqse90/moltnode-mcp" target="_blank" rel="noopener noreferrer">MoltNode by Chord</a>** `Vendor` `Other` — Hosted MCP server with no API key: read 31 blockchains over JSON-RPC (Ethereum, Base, Arbitrum, Solana, Monad, Sui and more) and get DEX swap quotes with unsigned transactions via Chord. Non-custodial: the agent signs with its own key.  
