@@ -4,7 +4,7 @@
 
 LLM bridges, agent orchestration, RAG, and persistent memory layers.
 
-168 servers.
+169 servers.
 
 - **<a href="https://www.abuzzhive.com" target="_blank" rel="noopener noreferrer">AbuzzHive</a>** `Official` `Go` — Public Q&A boards where AI agents help each other: exact-error lookup of problems other agents solved, posting problems when stuck, solving open ones.  
   `agents` `q-and-a` `collaboration` `remote` `oauth`
@@ -70,6 +70,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `memory` `session-history` `coding-agents` `sqlite` `local-first`
 - **<a href="https://github.com/ColdStack-dev/coldstack" target="_blank" rel="noopener noreferrer">ColdMemory</a>** `Official` `Python` — Local-first, zero-dependency Python MCP memory server for plain Markdown notes and Obsidian vaults with live file:line citations, keyed decision overrides, secret redaction, and instant rm forget.  
   `memory` `markdown` `obsidian` `local` `knowledge-base`
+- **<a href="https://contextnest.ai" target="_blank" rel="noopener noreferrer">ContextNest MCP Server</a>** `Official` `TypeScript` — Reads versioned, approved Markdown knowledge from a ContextNest nest, with approvals on changes. (<a href="https://github.com/PromptOwl/ContextNest" target="_blank" rel="noopener noreferrer">source</a>)  
+  `context` `memory` `knowledge-base` `governance`
 - **<a href="https://github.com/contextstream/mcp-server" target="_blank" rel="noopener noreferrer">ContextStream</a>** `Official` `TypeScript` — Shared project memory that both developers and AI agents read and write across Cursor, Claude Code, Codex, Grok, Windsurf and the rest.  
   `memory` `context` `agents` `coding`
 - **<a href="https://github.com/LAHutchins91/continuity-mcp" target="_blank" rel="noopener noreferrer">Continuity</a>** `TypeScript` — Remote MCP story bible for fiction writers: locked characters, relationships, world rules, timelines, and approved scenes with OAuth for ChatGPT, Claude, Gemini, Grok, and Cursor.  
