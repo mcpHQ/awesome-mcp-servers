@@ -20582,6 +20582,36 @@
     "backing": "vendor"
   },
   {
+    "name": "Vodka GTA MCP",
+    "url": "https://github.com/lpm-ai/vodkagta-mcp",
+    "description": "Local read-only MCP server for VODKA PC hardware checks, GPU guides, stutter troubleshooting, and frame-time analysis.",
+    "category": "utilities-and-examples",
+    "language": "JavaScript",
+    "provider": "Vodka GTA",
+    "tags": [
+      "gaming",
+      "gpu",
+      "benchmarks",
+      "diagnostics",
+      "local"
+    ],
+    "backing": "community",
+    "repository": "https://github.com/lpm-ai/vodkagta-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "vodkagta-mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "verified": "2026-12-19"
+  },
+  {
     "name": "Automata",
     "url": "https://github.com/ju-li/automata-mcp",
     "description": "Scoped, revocable access to WhatsApp, Telegram, PostgreSQL and email (IMAP) for AI clients, limited per chat, table, folder and tool. Hosted or self-hosted.",
