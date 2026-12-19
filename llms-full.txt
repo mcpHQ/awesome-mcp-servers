@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1679 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1680 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -19914,6 +19914,23 @@ Parse resumes and CVs into structured JSON, extract weighted criteria from a job
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://hirelayer.co/mcp
+
+### Holosol x402 SuperRPC
+
+Multi-chain pay-per-call x402 v2 SuperRPC MCP server for Solana and 13 EVM chains with 100x+ auto-chunked reads and zero API keys.
+
+- URL: https://holosol.xyz
+- Language: TypeScript
+- Provider: Holosol
+- Official: no
+- Tags: solana, evm, rpc, x402, web3
+- Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/staccDOTsol/holosol-iaas
+- License: MIT
+- Pricing: paid
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://holosol.xyz/mcp
 
 ### Homelo
 
