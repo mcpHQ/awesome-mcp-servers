@@ -20676,6 +20676,31 @@
     "backing": "vendor"
   },
   {
+    "name": "AdsCrawl",
+    "url": "https://app.adscrawl.net/install/mcp.md",
+    "description": "Hosted MCP server for web scraping, screenshots, and cloud browser management through Streamable HTTP.",
+    "category": "browsers-search-and-web-automation",
+    "language": "Other",
+    "provider": "AdsCrawl",
+    "tags": [
+      "browser",
+      "web-scraping",
+      "extraction",
+      "remote"
+    ],
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.adscrawl.net/mcp"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "verified": "2026-12-19",
+    "backing": "vendor"
+  },
+  {
     "name": "ReBrandOS",
     "url": "https://www.rebrandos.com/docs/mcp",
     "description": "Hosted MCP server for agencies to read a client's brand book, save and check post drafts, create client approval links, and schedule posts to social networks after the user approves the plan.",
