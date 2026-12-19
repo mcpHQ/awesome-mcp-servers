@@ -19499,6 +19499,33 @@
     "license": "MIT"
   },
   {
+    "name": "proxy.monster",
+    "url": "https://proxy.monster/mcp",
+    "description": "Buy and manage residential, ISP, datacenter and IPv6 proxies with no KYC: check the balance, list products and prices, get quotes, generate proxy lines and connection code, and buy or renew only when the user allows spending.",
+    "category": "browsers-search-and-web-automation",
+    "language": "Other",
+    "provider": "proxy.monster",
+    "tags": [
+      "proxies",
+      "web-scraping",
+      "data-collection",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/proxy-monster/mcp",
+    "license": "MIT",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.proxy.monster/mcp"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "gripui",
     "url": "https://gripui.com",
     "description": "Local CLI and stdio MCP server driving local Chrome (CDP) or Firefox (WebDriver BiDi) with numbered refs and mid-run human handoff for logins and 2FA. Paid ($129/yr Solo Dev, $499/yr Pro Runner; no free tier).",
