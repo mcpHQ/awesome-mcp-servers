@@ -4,7 +4,7 @@
 
 Analytics platforms, monitoring, and business intelligence tooling.
 
-223 servers.
+224 servers.
 
 - **<a href="https://github.com/10ml-com/perfume-finder-mcp" target="_blank" rel="noopener noreferrer">10ML Perfume Finder</a>** `Official` `Other` — Free perfume knowledge for AI assistants: notes, accords and families for 6,000+ perfumes, similar scents and decant prices. Remote, read-only, no key.  
   `perfume` `fragrance` `reference-data` `remote`
@@ -342,6 +342,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `seo` `analytics` `ai-visibility` `remote` `oauth`
 - **<a href="https://searchcon.co/INSTALL.md" target="_blank" rel="noopener noreferrer">SearchCon</a>** `Official` `Python` — Read a site owner's Google Search Console, Google Analytics 4, Bing Webmaster Tools, and page speed data. (<a href="https://github.com/ninecatlife/searchcon-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `seo` `analytics` `search-console` `remote`
+- **<a href="https://github.com/searswilliam/healthcare-costs-mcp" target="_blank" rel="noopener noreferrer">Sears William U.S. Healthcare Costs</a>** `Official` `Other` — Read-only MCP server for published U.S. healthcare costs, including drug prices, Medicare procedure costs, hospital profiles, Marketplace networks, and denial rates.  
+  `healthcare` `drug-prices` `medicare` `hospitals` `remote`
 - **<a href="https://sensai.io/gsc/" target="_blank" rel="noopener noreferrer">SensAI GSC</a>** `Official` `TypeScript` — Free MCP server and CLI for read-only access to Google Search Console: list properties, query search performance, export CSV, check sitemaps and inspect indexed URLs. (<a href="https://github.com/sensai-academy/sensai-gsc" target="_blank" rel="noopener noreferrer">source</a>)  
   `google-search-console` `seo` `search-analytics` `stdio`
 - **<a href="https://github.com/CancelYourSaas/seo-mcp" target="_blank" rel="noopener noreferrer">seo-mcp</a>** `TypeScript` — SEO and AI-search ranking server: Google Search Console, GA4, Bing Webmaster and IndexNow, plus site crawling, page speed, and AI-visibility checks for ChatGPT, Claude and Perplexity.  

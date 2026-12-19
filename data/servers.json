@@ -20404,6 +20404,35 @@
     "verified": "2026-12-19"
   },
   {
+    "name": "Sears William U.S. Healthcare Costs",
+    "url": "https://github.com/searswilliam/healthcare-costs-mcp",
+    "description": "Read-only MCP server for published U.S. healthcare costs, including drug prices, Medicare procedure costs, hospital profiles, Marketplace networks, and denial rates.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "searswilliam.com",
+    "tags": [
+      "healthcare",
+      "drug-prices",
+      "medicare",
+      "hospitals",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/searswilliam/healthcare-costs-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://searswilliam.com/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "verified": "2026-12-19"
+  },
+  {
     "name": "SeoByAgents",
     "url": "https://seobyagents.com/docs",
     "description": "Hosted keyword research, SERP analysis, rank tracking and AI visibility tools with per-call prices and account spending limits.",
