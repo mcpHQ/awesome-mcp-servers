@@ -20642,6 +20642,40 @@
     "backing": "community"
   },
   {
+    "name": "TestMu Embody",
+    "url": "https://www.testmuai.com/embody/",
+    "description": "Leases macOS, Linux, Android emulator, iOS Simulator and real phone machines to AI agents.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "JavaScript",
+    "provider": "TestMu AI",
+    "tags": [
+      "sandbox",
+      "mobile",
+      "testing",
+      "remote"
+    ],
+    "repository": "https://github.com/LambdaTest/embody",
+    "license": "Apache-2.0",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@testmuai/embody"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://embody-mcp.lambdatest.com/mcp"
+    },
+    "verified": "2026-12-19",
+    "backing": "vendor"
+  },
+  {
     "name": "FullEnrich",
     "url": "https://github.com/FullEnrich/fullenrich-mcp",
     "description": "Official FullEnrich remote server: search B2B people and companies and enrich verified emails and phone numbers from 20+ data providers.",
