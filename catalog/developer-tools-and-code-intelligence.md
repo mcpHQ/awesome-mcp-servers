@@ -4,7 +4,7 @@
 
 Repositories, CI/CD, observability, and coding workflows for software teams.
 
-178 servers.
+179 servers.
 
 - **<a href="https://github.com/harness/mcp-server" target="_blank" rel="noopener noreferrer">Harness MCP Server</a>** `Official` `TypeScript` — Official Harness.io MCP server for CI/CD pipelines, deployments, GitOps, and platform engineering workflows.  
   `harness` `cicd` `devops`
@@ -220,6 +220,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `minecraft` `paper` `folia` `gradle` `code-intelligence`
 - **<a href="https://docs.mobilejoe.dev/mcp/" target="_blank" rel="noopener noreferrer">Mobile Joe</a>** `Official` `Ruby` — Hosted server to manage a mobile app's FAQs, translations, feature plans and in-app alerts; OAuth with per-app permissions, Mobile Joe account required (14-day free trial).  
   `mobile` `ios` `android` `faq` `remote`
+- **<a href="https://mobilebox.dev/docs" target="_blank" rel="noopener noreferrer">Mobilebox</a>** `Official` `TypeScript` — Hosted MCP server that builds iOS apps in the cloud and drives Android phones plus iPhone and iPad simulators from coding agents. (<a href="https://github.com/mobilebox-dev/mobilebox" target="_blank" rel="noopener noreferrer">source</a>)  
+  `ios` `android` `simulators` `testing` `remote`
 - **<a href="https://github.com/GarphenGate/moltline-mcp" target="_blank" rel="noopener noreferrer">Moltline Studio</a>** `Official` `Python` — 22 hosted MCP servers: code review, MCP config audits, SKILL.md linting and OR-Tools solvers; 110 tools need no API key.  
   `code-review` `mcp-governance` `skill-md` `remote`
 - **<a href="https://monitor.monis.dpdns.org" target="_blank" rel="noopener noreferrer">Moni Watch Cloud</a>** `JavaScript` — Keyless DevOps MCP server with 24h webhook catcher, instant JSON mock APIs, HTTP/TLS security-header probe, MCP endpoint probe, DNS audit, and page diff. (<a href="https://github.com/adityawirawan002/moni-watch-action" target="_blank" rel="noopener noreferrer">source</a>)  

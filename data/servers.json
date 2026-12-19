@@ -20205,6 +20205,36 @@
     "verified": "2026-12-19"
   },
   {
+    "name": "Mobilebox",
+    "url": "https://mobilebox.dev/docs",
+    "description": "Hosted MCP server that builds iOS apps in the cloud and drives Android phones plus iPhone and iPad simulators from coding agents.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "TypeScript",
+    "provider": "Mobilebox",
+    "tags": [
+      "ios",
+      "android",
+      "simulators",
+      "testing",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/mobilebox-dev/mobilebox",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mobilebox.dev/mcp"
+    },
+    "auth": [
+      "api-key",
+      "oauth"
+    ],
+    "license": "MIT",
+    "verified": "2026-12-19"
+  },
+  {
     "name": "Spaces",
     "url": "https://www.spacesos.com/mcp",
     "repository": "https://github.com/spacesOS-com/spaces-mcp",
