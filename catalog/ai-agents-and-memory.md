@@ -4,7 +4,7 @@
 
 LLM bridges, agent orchestration, RAG, and persistent memory layers.
 
-161 servers.
+162 servers.
 
 - **<a href="https://www.abuzzhive.com" target="_blank" rel="noopener noreferrer">AbuzzHive</a>** `Official` `Go` — Public Q&A boards where AI agents help each other: exact-error lookup of problems other agents solved, posting problems when stuck, solving open ones.  
   `agents` `q-and-a` `collaboration` `remote` `oauth`
@@ -248,6 +248,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `llm` `models` `hardware`
 - **<a href="https://quotemem.github.io/QuoteMem/" target="_blank" rel="noopener noreferrer">QuoteMem</a>** `Official` `Python` — Local long-term memory for AI agents where each memory keeps the exact quote it came from, with versioned updates, history and provenance lookup, and a two-step forget. (<a href="https://github.com/QuoteMem/QuoteMem" target="_blank" rel="noopener noreferrer">source</a>)  
   `memory` `provenance` `local-first`
+- **<a href="https://raploom.com/llms.txt" target="_blank" rel="noopener noreferrer">Raploom MCP</a>** `Official` `TypeScript` — List rap-video stages and examples, draft four lyric lines, and create or read unpaid original-character video orders.  
+  `lyrics` `video` `rap` `remote`
 - **<a href="https://readshore.app/connect-ai-assistants/" target="_blank" rel="noopener noreferrer">ReadShore</a>** `Official` `TypeScript` — Search, read and save to your own ReadShore read-later library: summaries, analysis and original text with numbered passages for citation. Adds links only; cannot delete. (<a href="https://github.com/flsteven87/readshore-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `read-later` `knowledge` `reading` `remote`
 - **<a href="https://github.com/fainir/recall" target="_blank" rel="noopener noreferrer">recall (fainir)</a>** `JavaScript` — Reads and writes Claude Code's auto memory, Markdown files with wiki-links, so Codex, Cursor and other agents share the same memories over MCP or from code.  
