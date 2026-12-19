@@ -20033,6 +20033,33 @@
     "verified": "2026-12-19"
   },
   {
+    "name": "Stlify AI",
+    "url": "https://stlify.ai/3d-printing-mcp",
+    "description": "Remote MCP server that turns one photo or one sentence into a 3D model with STL, OBJ and GLB downloads, quoting the credit price before each model and searching a free STL library.",
+    "category": "utilities-and-examples",
+    "language": "Other",
+    "provider": "Stlify AI",
+    "tags": [
+      "3d-printing",
+      "image-to-3d",
+      "text-to-3d",
+      "stl",
+      "remote"
+    ],
+    "official": true,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://stlify.ai/api/mcp"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "verified": "2026-12-19"
+  },
+  {
     "name": "TreatmentsWise MCP Server",
     "url": "https://mcp.treatmentswise.com/",
     "description": "Read-only comparison of US telehealth providers (weight loss/GLP-1, ED, TRT/HRT, hair loss) from TreatmentsWise's independent reviews: prices, billing cycles, cancellation and refund terms, methodology.",
