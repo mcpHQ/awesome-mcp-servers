@@ -4,7 +4,7 @@
 
 Secrets, vulnerability scanning, authentication, and security operations.
 
-73 servers.
+74 servers.
 
 - **<a href="https://github.com/CakeRepository/1Password-MCP" target="_blank" rel="noopener noreferrer">1Password MCP Server</a>** `Go` — Community-maintained integration for accessing 1Password vault items in agent workflows.  
   `secrets` `passwords` `vault`
@@ -148,6 +148,8 @@ Secrets, vulnerability scanning, authentication, and security operations.
   `authorization` `guardrails` `audit` `oauth`
 - **<a href="https://github.com/tuonili/web-intel-cli" target="_blank" rel="noopener noreferrer">web-intel-cli</a>** `Official` `Python` — Zero-dependency pure-Python MCP server and CLI for website tech stack, security headers, DoH DNS (SPF/DMARC), RDAP/WHOIS, sitemaps, RSS feeds, and llms.txt audits.  
   `web-intel` `security-headers` `dns` `rdap` `llms-txt`
+- **<a href="https://webinstudio-plugins.github.io/webin-studio-products/" target="_blank" rel="noopener noreferrer">Webin Studio x402 Intelligence Gateway</a>** `Official` `JavaScript` — Streamable HTTP and stdio MCP gateway with free previews and Base USDC x402 tools for prompt-injection checks, SSRF/DNS/OSV audits, token screening, and market intelligence. (<a href="https://github.com/webinstudio-plugins/webin-x402-mcp-gateway" target="_blank" rel="noopener noreferrer">source</a>)  
+  `security` `x402` `osv` `dns-audit` `remote`
 - **<a href="https://www.wiz.io/blog/introducing-mcp-server-for-wiz" target="_blank" rel="noopener noreferrer">Wiz MCP Server</a>** `Official` `TypeScript` — Cloud security posture management and risk insights from Wiz.  
   `cloud-security` `cspm` `risk`
 - **<a href="https://xainvault.com/docs/connect-agents" target="_blank" rel="noopener noreferrer">Xainvault</a>** `Official` `TypeScript` — Serves AI agent skills that were scanned, checked against company policy and approved by a person, so Claude, ChatGPT, Cursor and VS Code only load approved versions. (<a href="https://github.com/xainvault/xainvault-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
