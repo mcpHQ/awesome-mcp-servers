@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-376 servers.
+377 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Official` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -684,6 +684,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `meta-ads` `advertising` `shopify` `ecommerce` `remote`
 - **<a href="https://testedpromos.com/mcp/" target="_blank" rel="noopener noreferrer">TestedPromos</a>** `Official` `Other` — Hosted, read-only promo codes and referral links (Quince, ClassPass, Eight Sleep, Rakuten and more), with each fact checked daily against the brand's own site and returned with its source URL.  
   `promo-codes` `referrals` `shopping` `coupons` `remote`
+- **<a href="https://therapymatched.com/ai" target="_blank" rel="noopener noreferrer">TherapyMatched</a>** `Official` `Other` — Free, read-only search of about 193,000 US therapists and counselling practices by location, what the person wants help with, insurance or sliding-scale fees, with full profiles covering methods, telehealth states and licence. (<a href="https://github.com/williamhsu/therapymatched-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `health` `mental-health` `therapy` `directory` `remote`
 - **<a href="https://www.npmjs.com/package/thred-mcp" target="_blank" rel="noopener noreferrer">Thred MCP</a>** `Official` `TypeScript` — Lets Claude, ChatGPT and other MCP clients read and work with a Thred Ledger: invoices, bills, payments, bank transactions, journal entries and reports.  
   `accounting` `bookkeeping` `invoices` `finance`
 - **<a href="https://toolboxpod.com/docs/mcp" target="_blank" rel="noopener noreferrer">Toolbox POD</a>** `Official` `TypeScript` — Design custom tees and hoodies, see mockups, and order prints made and shipped from Utah: price an order and get a checkout link to pay on toolboxpod.com. (<a href="https://github.com/Toolbox-POD/toolbox-pod-mcp" target="_blank" rel="noopener noreferrer">source</a>)  

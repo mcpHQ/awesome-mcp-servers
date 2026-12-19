@@ -20060,6 +20060,35 @@
     "verified": "2026-12-19"
   },
   {
+    "name": "TherapyMatched",
+    "url": "https://therapymatched.com/ai",
+    "description": "Free, read-only search of about 193,000 US therapists and counselling practices by location, what the person wants help with, insurance or sliding-scale fees, with full profiles covering methods, telehealth states and licence.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "TherapyMatched",
+    "tags": [
+      "health",
+      "mental-health",
+      "therapy",
+      "directory",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/williamhsu/therapymatched-mcp",
+    "license": "proprietary",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://therapymatched.com/mcp"
+    },
+    "verified": "2026-12-19"
+  },
+  {
     "name": "TreatmentsWise MCP Server",
     "url": "https://mcp.treatmentswise.com/",
     "description": "Read-only comparison of US telehealth providers (weight loss/GLP-1, ED, TRT/HRT, hair loss) from TreatmentsWise's independent reviews: prices, billing cycles, cancellation and refund terms, methodology.",
