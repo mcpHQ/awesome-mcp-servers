@@ -19096,6 +19096,33 @@
     }
   },
   {
+    "name": "Symlink Data",
+    "url": "https://github.com/kimoribot/symlink-mcp",
+    "description": "Hosted remote MCP server for the Symlink Data API: weather, ZIP lookup, geocoding, holidays, VIN decode, recalls, FX, and tides through a free bring-your-own API key.",
+    "category": "utilities-and-examples",
+    "language": "Python",
+    "provider": "Symlink",
+    "tags": [
+      "weather",
+      "geocoding",
+      "data-api",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/kimoribot/symlink-mcp",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.symlink.online/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ]
+  },
+  {
     "name": "getByte",
     "url": "https://getbyte.co/mcp",
     "description": "Official hosted MCP server for getByte's Brazilian data lookups: vehicle plates (registration, FIPE, liens, theft/robbery), CPF, CNPJ and credit data, plus account usage, invoices and team management. Lookups are billed per query.",
