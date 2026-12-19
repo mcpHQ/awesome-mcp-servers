@@ -4,7 +4,7 @@
 
 Read and write files, convert documents, and connect to knowledge bases.
 
-55 servers.
+56 servers.
 
 - **<a href="https://getwold.com" target="_blank" rel="noopener noreferrer">3Q Tools</a>** `Official` `JavaScript` — Buy-once Windows PDF and Excel tools with no subscription: 36 offline PDF commands and 8 auto-calculating spreadsheet templates, each with a direct checkout link.  
   `pdf` `excel` `documents` `offline` `remote`
@@ -84,6 +84,8 @@ Read and write files, convert documents, and connect to knowledge bases.
   `design` `inspiration` `moodboards` `remote`
 - **<a href="https://github.com/Skaarking/pdf-to-markdown-api" target="_blank" rel="noopener noreferrer">PDF &amp; Image to Markdown/Text (Apify Actors)</a>** `JavaScript` — Converts public text-layer PDF URLs to Markdown with page markers and detected tables, and extracts text from images with English/Spanish OCR, via two hosted Apify Actors billed per document.  
   `pdf` `markdown` `ocr` `rag` `remote`
+- **<a href="https://nova.civai.co/agent/pdf-agent" target="_blank" rel="noopener noreferrer">PDF Agent by Nova (CIVAI)</a>** `Official` `Other` — Hosted MCP server that turns markdown into a PDF: preview the document first, then generate a downloadable file. (<a href="https://github.com/civai-technologies/pdf-agent-mcp-by-nova-civai" target="_blank" rel="noopener noreferrer">source</a>)  
+  `pdf` `markdown` `documents` `remote`
 - **<a href="https://github.com/jztan/pdf-mcp" target="_blank" rel="noopener noreferrer">PDF MCP Server</a>** `Python` — Extract text and metadata from PDF documents for analysis.  
   `pdf` `documents` `extraction`
 - **<a href="https://apify.com/apifmcpfactory/pdf-toolkit" target="_blank" rel="noopener noreferrer">PDF Toolkit</a>** `Other` — Merge, split, compress, convert, rotate and watermark PDFs, including batch jobs.  
