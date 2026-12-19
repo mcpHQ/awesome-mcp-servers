@@ -21031,6 +21031,35 @@
     "backing": "vendor"
   },
   {
+    "name": "Moordeck",
+    "url": "https://moordeck.com/ai",
+    "description": "Local-first isolated Chromium browser workspaces for AI agents, QA, and teams with Zero-CDP Native IPC, 12-tool Local MCP, and a 5-tool stateless remote MCP server.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Other",
+    "provider": "Moordeck",
+    "tags": [
+      "browser",
+      "automation",
+      "devtools",
+      "remote",
+      "mcp"
+    ],
+    "repository": "https://github.com/moordeck/docs",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://moordeck.com/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "verified": "2026-12-19",
+    "backing": "vendor"
+  },
+  {
     "name": "FullEnrich",
     "url": "https://github.com/FullEnrich/fullenrich-mcp",
     "description": "Official FullEnrich remote server: search B2B people and companies and enrich verified emails and phone numbers from 20+ data providers.",

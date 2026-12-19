@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1794 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1795 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -1986,6 +1986,23 @@ Keyless DevOps MCP server with 24h webhook catcher, instant JSON mock APIs, HTTP
 - Auth: none
 - Install: npx moni-watch-cli
 - Streamable HTTP endpoint: https://monitor.monis.dpdns.org/mcp
+
+### Moordeck
+
+Local-first isolated Chromium browser workspaces for AI agents, QA, and teams with Zero-CDP Native IPC, 12-tool Local MCP, and a 5-tool stateless remote MCP server.
+
+- URL: https://moordeck.com/ai
+- Language: Other
+- Provider: Moordeck
+- Backing: vendor
+- Tags: browser, automation, devtools, remote, mcp
+- Category: Developer Tools and Code Intelligence
+- Repository: https://github.com/moordeck/docs
+- Pricing: freemium
+- Transport: streamable-http, stdio
+- Auth: none
+- Verified: 2026-12-19
+- Streamable HTTP endpoint: https://moordeck.com/mcp
 
 ### n8n Preflight
 
