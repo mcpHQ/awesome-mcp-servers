@@ -15399,6 +15399,32 @@
     }
   },
   {
+    "name": "Raploom MCP",
+    "url": "https://raploom.com/llms.txt",
+    "description": "List rap-video stages and examples, draft four lyric lines, and create or read unpaid original-character video orders.",
+    "category": "ai-agents-and-memory",
+    "language": "TypeScript",
+    "provider": "Raploom",
+    "tags": [
+      "lyrics",
+      "video",
+      "rap",
+      "remote"
+    ],
+    "official": true,
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://raploom.com/mcp"
+    },
+    "verified": "2026-12-19"
+  },
+  {
     "name": "Ollama MCP Bridge",
     "url": "https://github.com/jaspertvdm/mcp-server-ollama-bridge",
     "description": "Run local Llama, Mistral, and Qwen models via Ollama through MCP.",
@@ -21155,6 +21181,31 @@
     "transport": [
       "streamable-http"
     ]
+  },
+  {
+    "name": "Overdrive Lab",
+    "url": "https://overdrivelab.com/agents",
+    "description": "Research, draft, review, schedule, and rotate approved social posts for a brand, then report how they performed.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "Shifted Media Group",
+    "tags": [
+      "social-media",
+      "scheduling",
+      "publishing",
+      "remote"
+    ],
+    "official": true,
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.overdrivelab.com/mcp"
+    },
+    "verified": "2026-12-19"
   },
   {
     "name": "TubeText E-commerce Prices: Amazon, Taobao, AliExpress, Idealo",
@@ -28234,6 +28285,33 @@
       "none",
       "api-key"
     ]
+  },
+  {
+    "name": "Keyword Planner Export Review",
+    "url": "https://apify.com/apifmcpfactory/keyword-demand-evidence",
+    "description": "Review authorised Google Keyword Planner exports, preserve the supplied source settings, and flag gaps in the keyword evidence.",
+    "category": "data-analytics-and-bi",
+    "language": "JavaScript",
+    "provider": "HTF Agentic",
+    "tags": [
+      "keyword-planner",
+      "seo",
+      "analytics",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth",
+      "api-key"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/keyword-demand-evidence"
+    },
+    "verified": "2026-12-19"
   },
   {
     "name": "NextReset MCP",
