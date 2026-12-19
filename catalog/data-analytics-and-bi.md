@@ -4,7 +4,7 @@
 
 Analytics platforms, monitoring, and business intelligence tooling.
 
-220 servers.
+222 servers.
 
 - **<a href="https://github.com/10ml-com/perfume-finder-mcp" target="_blank" rel="noopener noreferrer">10ML Perfume Finder</a>** `Official` `Other` — Free perfume knowledge for AI assistants: notes, accords and families for 6,000+ perfumes, similar scents and decant prices. Remote, read-only, no key.  
   `perfume` `fragrance` `reference-data` `remote`
@@ -62,6 +62,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `data-pipelines` `orchestration` `remote` `oauth`
 - **<a href="https://getbruin.com/docs/bruin/getting-started/bruin-mcp.html" target="_blank" rel="noopener noreferrer">Bruin MCP</a>** `Official` `Go` — Local MCP server in the open-source Bruin CLI that lets agents query databases, ingest data, compare tables, and build SQL and Python data pipelines.  
   `data-pipelines` `etl` `sql` `data-quality`
+- **<a href="https://getcaffeineiq.com/mcp/" target="_blank" rel="noopener noreferrer">CaffeineIQ</a>** `Official` `Other` — Free, read-only caffeine lookup for about 10,000 drinks, foods and supplements from brand, USDA and DailyMed sources, with side-by-side comparisons and the latest time to have caffeine before bed. (<a href="https://github.com/williamhsu/caffeineiq-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `health` `caffeine` `nutrition` `sleep` `remote`
 - **<a href="https://apify.com/apifmcpfactory/career-board-feed" target="_blank" rel="noopener noreferrer">Career Board Feed</a>** `Other` — Combine named Greenhouse, Lever and Ashby boards into one feed with per-board coverage.  
   `job-boards` `job-feed` `remote`
 - **<a href="https://github.com/yumaheymans/carejobs-mcp" target="_blank" rel="noopener noreferrer">CareJobs.Now Healthcare Jobs</a>** `Official` `Other` — Remote MCP server for US healthcare jobs: search 170,000+ open jobs read daily from 270 hospitals' and health systems' career sites, with the posted pay. Free, read-only, no API key.  
@@ -414,6 +416,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `public-tenders` `procurement` `germany` `contract-awards` `remote`
 - **<a href="https://viewlify.app/tiktok-data-api" target="_blank" rel="noopener noreferrer">Viewlify</a>** `Official` `TypeScript` — TikTok videos that beat their creator's usual views, plus the videos, hashtags and sounds rising by niche, from public TikTok data (read only). (<a href="https://github.com/benjaminb10/viewlify-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `tiktok` `social-media` `analytics` `trends` `remote`
+- **<a href="https://github.com/bergvictor/vimplement-mcp-toolkit" target="_blank" rel="noopener noreferrer">vimplement Data &amp; GovCon MCP Toolkit</a>** `Other` — Hosted Apify MCP toolkit for CISA KEV and NVD CVE data, SEC EDGAR filings, OpenFDA, the Federal Register, SAM.gov, USASpending, EU TED tenders, and Norway Brreg.  
+  `sec-edgar` `govcon` `public-data` `openfda` `apify`
 - **<a href="https://apify.com/apifmcpfactory/walmart-jobs-api" target="_blank" rel="noopener noreferrer">Walmart Jobs API</a>** `Other` — Collect Walmart job listings as JSON or CSV, with change detection and hiring reports.  
   `job-listings` `change-detection` `remote`
 - **<a href="https://wattlas.io/mcp/" target="_blank" rel="noopener noreferrer">Wattlas</a>** `Official` `Other` — Remote MCP server for US data center projects, local moratoriums, power markets and cited government filings. (<a href="https://github.com/WattlasIO/wattlas-mcp" target="_blank" rel="noopener noreferrer">source</a>)  

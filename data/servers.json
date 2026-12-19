@@ -14455,34 +14455,6 @@
     ]
   },
   {
-    "name": "KiteTasks",
-    "url": "https://kitetasks.com/mcp",
-    "repository": "https://github.com/Kitetasks/kitetasks-mcp",
-    "description": "Hosted server for Google Tasks and read-only Google Calendar: plan a day around your events, and list, search, create, update, complete, move and delete tasks; Google OAuth sign-in, free.",
-    "category": "communication-and-productivity",
-    "language": "TypeScript",
-    "provider": "KiteTasks",
-    "tags": [
-      "google-tasks",
-      "google-calendar",
-      "tasks",
-      "remote",
-      "oauth"
-    ],
-    "official": true,
-    "license": "MIT",
-    "pricing": "free",
-    "transport": [
-      "streamable-http"
-    ],
-    "auth": [
-      "oauth"
-    ],
-    "endpoints": {
-      "streamableHttp": "https://mcp.kitetasks.com/mcp"
-    }
-  },
-  {
     "name": "Netdata MCP Server",
     "url": "https://github.com/netdata/netdata",
     "description": "Real-time infrastructure monitoring and health metrics via MCP.",
@@ -19965,6 +19937,645 @@
     },
     "auth": [
       "none"
+    ],
+    "verified": "2026-12-19"
+  },
+  {
+    "name": "Fulcra Context",
+    "url": "https://github.com/fulcradynamics/fulcra-context-mcp",
+    "description": "Query your personal health, sleep, workout, location, calendar and annotation data stored in Fulcra, with OAuth-scoped access.",
+    "category": "ai-agents-and-memory",
+    "language": "Python",
+    "provider": "Fulcra Dynamics",
+    "tags": [
+      "health",
+      "personal-data",
+      "wearables",
+      "calendar",
+      "location"
+    ],
+    "official": true,
+    "repository": "https://github.com/fulcradynamics/fulcra-context-mcp",
+    "license": "Apache-2.0",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.fulcradynamics.com/mcp"
+    },
+    "install": {
+      "command": "uvx",
+      "package": "fulcra-context-mcp"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "verified": "2026-12-19"
+  },
+  {
+    "name": "CalculatorLib",
+    "url": "https://calculatorlib.com/mcp/docs",
+    "description": "Hosted MCP server to search and run 8,000+ calculators (finance, tax, payroll, health, math), 67 unit-conversion categories and a step-by-step math solver; results include the formula and inputs used.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "CalculatorLib",
+    "tags": [
+      "calculators",
+      "math",
+      "finance",
+      "unit-conversion",
+      "remote"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://calculatorlib.com/mcp"
+    },
+    "auth": [
+      "none",
+      "oauth",
+      "api-key"
+    ],
+    "pricing": "freemium",
+    "verified": "2026-12-19"
+  },
+  {
+    "name": "QuorumProof",
+    "url": "https://quorumproof.com/docs/",
+    "description": "Read-only Streamable HTTP MCP server for live DNS, DMARC, SPF, CAA, and DNSSEC audits, C# versus SQL Server rounding checks, and AWS RDS Extended Support calculators.",
+    "category": "security-and-identity",
+    "language": "Other",
+    "provider": "QuorumProof",
+    "tags": [
+      "security",
+      "dns",
+      "dmarc",
+      "verification",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/Quorum-Proof/quorumproof-verify",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://quorumproof.com/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "verified": "2026-12-19"
+  },
+  {
+    "name": "Stlify AI",
+    "url": "https://stlify.ai/3d-printing-mcp",
+    "description": "Remote MCP server that turns one photo or one sentence into a 3D model with STL, OBJ and GLB downloads, quoting the credit price before each model and searching a free STL library.",
+    "category": "utilities-and-examples",
+    "language": "Other",
+    "provider": "Stlify AI",
+    "tags": [
+      "3d-printing",
+      "image-to-3d",
+      "text-to-3d",
+      "stl",
+      "remote"
+    ],
+    "official": true,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://stlify.ai/api/mcp"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "verified": "2026-12-19"
+  },
+  {
+    "name": "JustBacked",
+    "url": "https://justbacked.com/developers",
+    "description": "Search and track open roles at venture-backed startups that raised in the last six months, with the round, investors, pay, application questions and a job tracker.",
+    "category": "communication-and-productivity",
+    "language": "Other",
+    "provider": "JustBacked",
+    "tags": [
+      "jobs",
+      "startups",
+      "venture-capital",
+      "job-search",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/williamhsu/justbacked-mcp",
+    "license": "proprietary",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth",
+      "api-key"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://justbacked.com/api/mcp"
+    },
+    "verified": "2026-12-19"
+  },
+  {
+    "name": "IndieCRM",
+    "url": "https://indiecrm.app/plugin",
+    "description": "Hosted OAuth MCP server to review CRM pipelines, find contacts and companies, update deals, and log activities in IndieCRM.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "IndieCRM",
+    "tags": [
+      "crm",
+      "sales",
+      "pipeline",
+      "remote"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://indiecrm.app/mcp"
+    },
+    "repository": "https://github.com/danielsinewe/indiecrm-claude",
+    "verified": "2026-12-19"
+  },
+  {
+    "name": "CaffeineIQ",
+    "url": "https://getcaffeineiq.com/mcp/",
+    "description": "Free, read-only caffeine lookup for about 10,000 drinks, foods and supplements from brand, USDA and DailyMed sources, with side-by-side comparisons and the latest time to have caffeine before bed.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "CaffeineIQ",
+    "tags": [
+      "health",
+      "caffeine",
+      "nutrition",
+      "sleep",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/williamhsu/caffeineiq-mcp",
+    "license": "proprietary",
+    "pricing": "free",
+    "endpoints": {
+      "streamableHttp": "https://getcaffeineiq.com/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
+    "verified": "2026-12-19"
+  },
+  {
+    "name": "Gaja Map",
+    "url": "https://gajamap.com/developers/",
+    "description": "Korea place search, geocoding, and transit, walking, and driving directions in Korean and English, from open data licensed for AI use.",
+    "category": "utilities-and-examples",
+    "language": "Other",
+    "provider": "Silver Flight Group",
+    "tags": [
+      "maps",
+      "korea",
+      "transit",
+      "geocoding",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/silver-flight-group/gajamap-mcp",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.gajamap.com/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ],
+    "license": "MIT",
+    "verified": "2026-12-19"
+  },
+  {
+    "name": "TovaHub VPS",
+    "url": "https://tovahub.com/mcp-guide/",
+    "description": "Check Linux VPS prices and supported USDC and USDT deposit networks without a token, or use a team member token with the required permissions to order and manage servers.",
+    "category": "cloud-and-infrastructure",
+    "language": "Other",
+    "provider": "TovaHub",
+    "tags": [
+      "vps",
+      "hosting",
+      "usdc",
+      "usdt",
+      "remote"
+    ],
+    "official": true,
+    "endpoints": {
+      "streamableHttp": "https://tovahub.com/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none",
+      "api-key"
+    ],
+    "pricing": "paid",
+    "verified": "2026-12-19"
+  },
+  {
+    "name": "Mobilebox",
+    "url": "https://mobilebox.dev/docs",
+    "description": "Hosted MCP server that builds iOS apps in the cloud and drives Android phones plus iPhone and iPad simulators from coding agents.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "TypeScript",
+    "provider": "Mobilebox",
+    "tags": [
+      "ios",
+      "android",
+      "simulators",
+      "testing",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/mobilebox-dev/mobilebox",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mobilebox.dev/mcp"
+    },
+    "auth": [
+      "api-key",
+      "oauth"
+    ],
+    "license": "MIT",
+    "verified": "2026-12-19"
+  },
+  {
+    "name": "Agnost AI",
+    "url": "https://docs.agnost.ai/agnost-mcp-server",
+    "description": "Ask about an Agnost AI project's agent conversations, user intents, tool-call failures, patterns, alerts and eval experiments, and create and test a live evaluator on recent logs. Hosted remote server with OAuth.",
+    "category": "ai-agents-and-memory",
+    "language": "Other",
+    "provider": "Agnost AI",
+    "tags": [
+      "observability",
+      "evals",
+      "ai-agents",
+      "oauth",
+      "remote"
+    ],
+    "official": true,
+    "pricing": "freemium",
+    "endpoints": {
+      "streamableHttp": "https://mcp.agnost.ai/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "verified": "2026-12-19"
+  },
+  {
+    "name": "KiteTasks",
+    "url": "https://kitetasks.com/mcp",
+    "repository": "https://github.com/Kitetasks/kitetasks-mcp",
+    "description": "Hosted server for Google Tasks and read-only Google Calendar: plan a day around your events, and list, search, create, update, complete, move and delete tasks; Google OAuth sign-in, free.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "KiteTasks",
+    "tags": [
+      "google-tasks",
+      "google-calendar",
+      "tasks",
+      "remote",
+      "oauth"
+    ],
+    "official": true,
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.kitetasks.com/mcp"
+    },
+    "verified": "2026-12-19"
+  },
+  {
+    "name": "Typeza",
+    "url": "https://typeza.ai/ai-assistants",
+    "description": "Runs the Typeza socionics personality test in chat and explains how two personality types get along.",
+    "category": "utilities-and-examples",
+    "language": "Other",
+    "provider": "Typeza",
+    "tags": [
+      "personality",
+      "relationships",
+      "socionics",
+      "remote"
+    ],
+    "official": true,
+    "pricing": "freemium",
+    "endpoints": {
+      "streamableHttp": "https://api.typeza.ai/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none",
+      "oauth"
+    ],
+    "verified": "2026-12-19"
+  },
+  {
+    "name": "Spaces",
+    "url": "https://www.spacesos.com/mcp",
+    "repository": "https://github.com/spacesOS-com/spaces-mcp",
+    "description": "Read and answer Instagram, WhatsApp, LinkedIn and Messenger chats, with pacing and recommended daily and hourly limits.",
+    "category": "communication-and-productivity",
+    "language": "Other",
+    "provider": "SpacesOS",
+    "tags": [
+      "whatsapp",
+      "instagram",
+      "linkedin",
+      "messenger",
+      "remote"
+    ],
+    "official": true,
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth",
+      "api-key"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.spacesos.com/mcp"
+    },
+    "license": "MIT",
+    "pricing": "freemium",
+    "verified": "2026-12-19"
+  },
+  {
+    "name": "Apify MCP Servers (19 Data & Intelligence Actors)",
+    "url": "https://github.com/bigidulka/apify-mcp-servers",
+    "description": "19 hosted Streamable HTTP MCP servers and n8n workflows on Apify Store for Travel, Real Estate, ATS Jobs, SEO, Events, CVE Audit, Biopharma, KYB, Wellfound, Substack, Craigslist, and Google News.",
+    "category": "browsers-search-and-web-automation",
+    "language": "Other",
+    "provider": "Community",
+    "tags": [
+      "apify",
+      "web-data",
+      "streamable-http",
+      "jobs",
+      "travel"
+    ],
+    "official": false,
+    "repository": "https://github.com/bigidulka/apify-mcp-servers",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com/?actors=bigidulka/cyber-cve-package-audit-mcp"
+    },
+    "auth": [
+      "api-key"
+    ],
+    "verified": "2026-12-19"
+  },
+  {
+    "name": "OpenClips MCP",
+    "url": "https://openclips.ai/mcp/",
+    "description": "Official hosted MCP server for OpenClips that generates AI videos, images and ads, with the exact credit cost shown before each render.",
+    "category": "utilities-and-examples",
+    "language": "Python",
+    "provider": "OpenClips (Coinis)",
+    "tags": [
+      "ai-video",
+      "image-generation",
+      "marketing",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/openclips/skills",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.openclips.ai"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "verified": "2026-12-19"
+  },
+  {
+    "name": "mcp-code-mode",
+    "url": "https://github.com/sontoriyama/mcp-code-mode",
+    "description": "Zero-dependency MCP Code Mode bridge (stdio + Streamable HTTP/SSE, Node.js >=20 & Bun) that collapses upstream MCP servers into run_code + read_spill and batches MCP or CLI calls in one turn.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "JavaScript",
+    "provider": "sontoriyama",
+    "tags": [
+      "code-mode",
+      "aggregator",
+      "batching",
+      "sandbox",
+      "context-optimization"
+    ],
+    "official": false,
+    "repository": "https://github.com/sontoriyama/mcp-code-mode",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@sontoriyama/mcp-code-mode"
+    },
+    "auth": [
+      "none"
+    ],
+    "verified": "2026-12-19"
+  },
+  {
+    "name": "RequestProduct",
+    "url": "https://www.requestproduct.com/agents",
+    "description": "Find software that fits a need from a community directory of product requests, ranked by how many real requests each product solved, and browse what people are asking for.",
+    "category": "browsers-search-and-web-automation",
+    "language": "Other",
+    "provider": "RequestProduct",
+    "tags": [
+      "software",
+      "product-discovery",
+      "saas",
+      "recommendations",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/williamhsu/requestproduct-mcp",
+    "license": "proprietary",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none",
+      "api-key"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://www.requestproduct.com/mcp"
+    },
+    "verified": "2026-12-19"
+  },
+  {
+    "name": "TherapyMatched",
+    "url": "https://therapymatched.com/ai",
+    "description": "Free, read-only search of about 193,000 US therapists and counselling practices by location, what the person wants help with, insurance or sliding-scale fees, with full profiles covering methods, telehealth states and licence.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "TherapyMatched",
+    "tags": [
+      "health",
+      "mental-health",
+      "therapy",
+      "directory",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/williamhsu/therapymatched-mcp",
+    "license": "proprietary",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://therapymatched.com/mcp"
+    },
+    "verified": "2026-12-19"
+  },
+  {
+    "name": "TreatmentsWise MCP Server",
+    "url": "https://mcp.treatmentswise.com/",
+    "description": "Read-only comparison of US telehealth providers (weight loss/GLP-1, ED, TRT/HRT, hair loss) from TreatmentsWise's independent reviews: prices, billing cycles, cancellation and refund terms, methodology.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "TreatmentsWise",
+    "tags": [
+      "telehealth",
+      "comparison",
+      "reviews",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/madrank8/treatmentswise-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.treatmentswise.com/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "verified": "2026-12-19"
+  },
+  {
+    "name": "Hotels and Pets",
+    "url": "https://www.hotelsandpets.com/mcp/",
+    "description": "Free, read-only search of pet friendly US hotels by pet fee, weight limit, pets per room and cat rule, with town summaries, side-by-side comparisons and how each hotel chain treats pets.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "Hotels and Pets",
+    "tags": [
+      "travel",
+      "hotels",
+      "pets",
+      "dogs",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/williamhsu/hotelsandpets-mcp",
+    "license": "proprietary",
+    "pricing": "free",
+    "endpoints": {
+      "streamableHttp": "https://www.hotelsandpets.com/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
+    "verified": "2026-12-19"
+  },
+  {
+    "name": "vimplement Data & GovCon MCP Toolkit",
+    "url": "https://github.com/bergvictor/vimplement-mcp-toolkit",
+    "description": "Hosted Apify MCP toolkit for CISA KEV and NVD CVE data, SEC EDGAR filings, OpenFDA, the Federal Register, SAM.gov, USASpending, EU TED tenders, and Norway Brreg.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "vimplement",
+    "tags": [
+      "sec-edgar",
+      "govcon",
+      "public-data",
+      "openfda",
+      "apify"
+    ],
+    "official": false,
+    "repository": "https://github.com/bergvictor/vimplement-mcp-toolkit",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com/?actors=vimplement/cisa-kev-nvd-cve-vulnerabilities-api,vimplement/sec-form-8k-material-events-api,vimplement/openfda-drug-shortages-ndc-approvals-api,vimplement/federal-register-rules-executive-orders-api,vimplement/sec-form-13f-hedge-fund-holdings-api,vimplement/sec-form-4-insider-trading-api,vimplement/usaspending-federal-contract-awards-api,vimplement/eu-ted-public-procurement-tenders-api,vimplement/openfda-medical-devices-recalls-api,vimplement/clinicaltrials-gov-studies-contacts-api,vimplement/sec-form-d-startup-funding-leads-api,vimplement/sam-gov-federal-contracts-api,vimplement/kalshi-polymarket-prediction-markets-api,vimplement/podcast-rss-host-email-episode-scraper,vimplement/website-contact-pixel-tech-enricher,vimplement/b2b-email-mx-smtp-deliverability-verifier,vimplement/ai-search-geo-llms-txt-readiness-auditor,vimplement/website-to-llm-markdown-rag-crawler,vimplement/shopify-store-product-catalog-monitor,vimplement/norway-brreg-company-lead-registry-scraper,vimplement/document-to-markdown,vimplement/career-site-jobs"
+    },
+    "auth": [
+      "api-key"
     ],
     "verified": "2026-12-19"
   },
@@ -37299,7 +37910,7 @@
       "ota"
     ],
     "official": true,
-    "repository": "https://github.com/Cap-go/capgo.app",
+    "repository": "https://github.com/Cap-go/mcp",
     "license": "AGPL-3.0",
     "transport": [
       "streamable-http",
@@ -37313,8 +37924,10 @@
       "package": "@capgo/cli"
     },
     "auth": [
-      "oauth"
-    ]
+      "oauth",
+      "api-key"
+    ],
+    "verified": "2026-12-19"
   },
   {
     "name": "SensAI GSC",
@@ -41869,9 +42482,9 @@
   },
   {
     "name": "computer-use-mini",
-    "url": "https://github.com/joenayer/computer-use-mini",
+    "url": "https://joenayer.github.io/computer-use-mini/",
     "repository": "https://github.com/joenayer/computer-use-mini",
-    "description": "Single-binary Rust MCP server uniting cross-platform desktop accessibility control, signed-in Chrome MV3 automation with incremental ARIA+DOM diffs, shell/PTY, and filesystem tools in 21 tools.",
+    "description": "Open-source Rust MCP server and Chrome extension for background control of a signed-in Chrome browser, desktop apps, terminal PTYs, and the filesystem.",
     "category": "browsers-search-and-web-automation",
     "language": "Rust",
     "provider": "joenayer",
@@ -41891,7 +42504,8 @@
     ],
     "auth": [
       "none"
-    ]
+    ],
+    "verified": "2026-12-19"
   },
   {
     "name": "Memos",

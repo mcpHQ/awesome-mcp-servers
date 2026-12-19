@@ -4,7 +4,7 @@
 
 Browse the web, scrape content, search, and automate browser interactions.
 
-181 servers.
+183 servers.
 
 - **<a href="https://github.com/2captcha/2captcha-mcp" target="_blank" rel="noopener noreferrer">2Captcha MCP</a>** `Official` `JavaScript` — Scrape pages past anti-bot protection, parse marketplaces into JSON, automate a browser, and solve CAPTCHAs.  
   `scraping` `web` `browser-automation` `captcha`
@@ -44,6 +44,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `scraping` `crawling` `markdown` `remote`
 - **<a href="https://github.com/apify/apify-mcp-server" target="_blank" rel="noopener noreferrer">Apify MCP Server</a>** `Official` `TypeScript` — Run Apify Actors and extract web datasets at scale.  
   `scraping` `actors` `data`
+- **<a href="https://github.com/bigidulka/apify-mcp-servers" target="_blank" rel="noopener noreferrer">Apify MCP Servers (19 Data &amp; Intelligence Actors)</a>** `Other` — 19 hosted Streamable HTTP MCP servers and n8n workflows on Apify Store for Travel, Real Estate, ATS Jobs, SEO, Events, CVE Audit, Biopharma, KYB, Wellfound, Substack, Craigslist, and Google News.  
+  `apify` `web-data` `streamable-http` `jobs` `travel`
 - **<a href="https://apptierlist.com/agents/" target="_blank" rel="noopener noreferrer">AppTierList</a>** `Official` `TypeScript` — Ranked iPhone app lists by use case (S to F) from public App Store data: find the best app for a job, alternatives to an app, and comparisons; read-only, no key. (<a href="https://github.com/apptierlist/mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `ios` `app-store` `recommendations` `remote`
 - **<a href="https://arcmira.com/docs/mcp-server" target="_blank" rel="noopener noreferrer">Arcmira: YouTube Transcript Search</a>** `Official` `Other` — YouTube transcript search and monitoring for your AI: exact quotes, full transcripts and speakers.  
@@ -106,7 +108,7 @@ Browse the web, scrape content, search, and automate browser interactions.
   `company` `social` `presence` `apify` `mamba-labs`
 - **<a href="https://github.com/danielctc/comparethecloud-mcp" target="_blank" rel="noopener noreferrer">Compare the Cloud</a>** `Official` `TypeScript` — Read-only UK B2B technology provider directory (20,000+ cloud, MSP, cybersecurity and AI vendors) with Compare the Cloud articles, news and expert opinion, through 10 search and lookup tools.  
   `directory` `b2b` `uk` `cloud` `remote`
-- **<a href="https://github.com/joenayer/computer-use-mini" target="_blank" rel="noopener noreferrer">computer-use-mini</a>** `Rust` — Single-binary Rust MCP server uniting cross-platform desktop accessibility control, signed-in Chrome MV3 automation with incremental ARIA+DOM diffs, shell/PTY, and filesystem tools in 21 tools.  
+- **<a href="https://joenayer.github.io/computer-use-mini/" target="_blank" rel="noopener noreferrer">computer-use-mini</a>** `Rust` — Open-source Rust MCP server and Chrome extension for background control of a signed-in Chrome browser, desktop apps, terminal PTYs, and the filesystem. (<a href="https://github.com/joenayer/computer-use-mini" target="_blank" rel="noopener noreferrer">source</a>)  
   `browser-automation` `computer-use` `chrome-extension` `desktop-automation` `rust`
 - **<a href="https://github.com/Synthenova/conthunt-mcp" target="_blank" rel="noopener noreferrer">ContHunt</a>** `Official` `Other` — Discover and research viral social content on TikTok, Instagram Reels, and YouTube Shorts.  
   `social` `content` `research` `tiktok`
@@ -266,6 +268,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `video` `screen-recording` `html5-ads` `remote` `oauth`
 - **<a href="https://apify.com/apifmcpfactory/reddit-thread-evidence-review" target="_blank" rel="noopener noreferrer">Reddit Thread Evidence Review</a>** `Other` — Find Reddit threads cited by Wikipedia or compare metrics in authorised dated datasets.  
   `reddit` `source-evidence` `remote`
+- **<a href="https://www.requestproduct.com/agents" target="_blank" rel="noopener noreferrer">RequestProduct</a>** `Official` `Other` — Find software that fits a need from a community directory of product requests, ranked by how many real requests each product solved, and browse what people are asking for. (<a href="https://github.com/williamhsu/requestproduct-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `software` `product-discovery` `saas` `recommendations` `remote`
 - **<a href="https://rolesemsp.com.br/connect.md" target="_blank" rel="noopener noreferrer">Rolês em SP</a>** `Official` `JavaScript` — Curated São Paulo cultural outing discovery through a hosted MCP endpoint requiring OAuth.  
   `travel` `events` `sao-paulo` `remote` `streamable-http`
 - **<a href="https://github.com/yuki4266/ruin-everything" target="_blank" rel="noopener noreferrer">Ruin Everything</a>** `Python` — Inspects application verification prompts in local Chrome and retrieves saved Ashby submission receipts by job URL.  
