@@ -4,12 +4,18 @@
 
 Freight and parcel shipping, carrier rates, shipment tracking, and supply chain operations.
 
-9 servers.
+12 servers.
 
 - **<a href="https://atlasverified.ai" target="_blank" rel="noopener noreferrer">Atlas Verified</a>** `Official` `TypeScript` — Verify suppliers and certifications, review trade documents, and track shipments across global trade and logistics through Atlas Verified’s hosted MCP endpoint.  
   `trade` `logistics` `suppliers` `certifications` `shipments`
 - **<a href="https://carriershield.velagridlabs.com" target="_blank" rel="noopener noreferrer">CarrierShield MCP</a>** `Official` `TypeScript` — Verify U.S. DOT / FMCSA motor carriers, search by name or state, and batch-screen double-brokering risk signals from live FMCSA census, insurance, revocation, and crash data. (<a href="https://github.com/velagridlabs/carriershield-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `logistics` `freight` `fmcsa` `usdot` `compliance`
+- **<a href="https://forthmatch.io/" target="_blank" rel="noopener noreferrer">ForthMatch 3PL Directory</a>** `Official` `Other` — Remote MCP server for searching a free 3PL fulfillment directory and requesting quotes across the US, Canada, the UK, Europe, and Australia. (<a href="https://github.com/Reits0/forth-agent-skills" target="_blank" rel="noopener noreferrer">source</a>)  
+  `3pl` `fulfillment` `logistics` `warehousing` `remote`
+- **<a href="https://forthroute.io/" target="_blank" rel="noopener noreferrer">ForthRoute Returns</a>** `Official` `Other` — Shopify returns triage, exchange retention modeling, and multi-carrier return label diagnostics remote MCP server. (<a href="https://github.com/Reits0/forth-agent-skills" target="_blank" rel="noopener noreferrer">source</a>)  
+  `shopify` `returns` `shipping` `ecommerce` `remote`
+- **<a href="https://forthsource.io/" target="_blank" rel="noopener noreferrer">ForthSource Supplier Intel</a>** `Official` `Other` — Factory sourcing, supplier risk verification, and landed-cost margin calculator remote MCP server for ecommerce brands. (<a href="https://github.com/Reits0/forth-agent-skills" target="_blank" rel="noopener noreferrer">source</a>)  
+  `sourcing` `supply-chain` `manufacturing` `ecommerce` `remote`
 - **<a href="https://incodesk.com/mcp" target="_blank" rel="noopener noreferrer">IncoDesk</a>** `Official` `JavaScript` — Remote and local MCP server for WCO HS6 tariff lookup, China USCC supplier checks, and EXW/FOB/CIF/DDP landed-cost modeling. (<a href="https://github.com/yinghang815-create/incodesk-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `hs-code` `customs` `landed-cost` `uscc` `remote`
 - **<a href="https://github.com/mothership/agent-plugins" target="_blank" rel="noopener noreferrer">Mothership</a>** `Official` `TypeScript` — Mothership LTL, FTL & Local Freight: get quotes and track shipments.  
