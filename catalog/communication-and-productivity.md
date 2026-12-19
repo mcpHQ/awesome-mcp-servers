@@ -4,7 +4,7 @@
 
 Integrate chat, email, calendars, and team collaboration tools.
 
-233 servers.
+234 servers.
 
 - **<a href="https://github.com/radres/call-me" target="_blank" rel="noopener noreferrer">/call-me</a>** `Python` — Hosted MCP server that rings the user's iPhone, reads the agent's question aloud and returns the spoken answer as text; it can also text. Needs the /call-me iPhone app (paid subscription).  
   `phone-call` `voice` `notifications` `human-in-the-loop` `ios`
@@ -314,6 +314,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `chat` `team` `ai-agents` `collaboration` `remote`
 - **<a href="https://github.com/process-street/process-street-mcp" target="_blank" rel="noopener noreferrer">Process Street MCP Server</a>** `Official` `Other` — Connect AI clients to Process Street workflows, workflow runs, tasks, users, data sets, and operational records.  
   `workflows` `tasks` `process-management` `operations`
+- **<a href="https://prosode.dev/docs" target="_blank" rel="noopener noreferrer">Prosode</a>** `Official` `Python` — Open-source writing-voice LoRA engine and MCP server that trains private pre-RLHF adapters on 20-200 real samples and renders drafts in your voice with NLI fact verification. (<a href="https://github.com/jordan-gibbs/prosode" target="_blank" rel="noopener noreferrer">source</a>)  
+  `writing` `voice` `lora` `fine-tuning` `oauth`
 - **<a href="https://github.com/CancelYourSaas/publishr-mcp" target="_blank" rel="noopener noreferrer">publishr-mcp</a>** `Python` — Write, score and publish SEO articles: on-page SEO scoring and an AI-copy check, then saves drafts to WordPress, Ghost, Notion, Shopify, HubSpot or a webhook. No LLM API key needed.  
   `seo` `content` `wordpress` `ghost` `cms`
 - **<a href="https://github.com/publora/mcp-server" target="_blank" rel="noopener noreferrer">Publora</a>** `Official` `JavaScript` — Hosted MCP server to draft, schedule and publish posts to LinkedIn, X, Instagram, Threads, TikTok, YouTube, Facebook, Bluesky, Mastodon and Telegram, with media uploads, post and profile stats, and agency workspaces with approvals.  
