@@ -4,7 +4,7 @@
 
 Helpful utilities, templates, and starter servers for learning MCP.
 
-113 servers.
+114 servers.
 
 - **<a href="https://www.npmjs.com/package/@500toolbox/mcp" target="_blank" rel="noopener noreferrer">500Toolbox</a>** `Vendor` `JavaScript` — Hosted MCP server exposing 30 tools for PDF and image processing, file and data conversion, web and SEO checks, text and developer utilities, and calculators.  
   `pdf` `image-processing` `file-conversion` `seo` `calculators`
@@ -218,6 +218,8 @@ Helpful utilities, templates, and starter servers for learning MCP.
   `video` `background-removal` `oauth` `api`
 - **<a href="https://developer.vidmoat.com/developer/docs/mcp" target="_blank" rel="noopener noreferrer">Vidmoat</a>** `Vendor` `TypeScript` — Hosted video editor with a remote MCP server: agents import footage, edit a real timeline, preview frames and render MP4s.  
   `video-editing` `video-rendering` `media` `remote`
+- **<a href="https://github.com/lpm-ai/vodkagta-mcp" target="_blank" rel="noopener noreferrer">Vodka GTA MCP</a>** `JavaScript` — Local read-only MCP server for VODKA PC hardware checks, GPU guides, stutter troubleshooting, and frame-time analysis.  
+  `gaming` `gpu` `benchmarks` `diagnostics` `local`
 - **<a href="https://wavelocus.com/voice-recording-review" target="_blank" rel="noopener noreferrer">WaveLocus</a>** `Vendor` `TypeScript` — Measure peak, RMS and excerpt loudness in your browser, preview gain changes, compare original and edited recordings, and share only the measurements you approve.  
   `audio` `voice` `loudness`
 - **<a href="https://github.com/isdaniel/mcp_weather_server" target="_blank" rel="noopener noreferrer">Weather MCP Server</a>** `Python` — Fetch current weather and forecasts from public weather APIs.  
