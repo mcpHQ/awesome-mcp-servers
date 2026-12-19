@@ -18645,7 +18645,7 @@ Local stdio MCP and CLI that statically checks Foundry, Solana, and Move (Sui/Ap
 
 Official hosted MCP server for Resync team secrets on OpenBao: list projects, environments and key names, set or delete keys after a preview-and-confirm step, and read values you name.
 
-- URL: https://resyncsecrets.com
+- URL: https://resyncsecrets.com/mcp
 - Language: Other
 - Provider: Devino
 - Backing: vendor

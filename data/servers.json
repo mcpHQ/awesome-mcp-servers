@@ -23291,7 +23291,7 @@
   },
   {
     "name": "Resync",
-    "url": "https://resyncsecrets.com",
+    "url": "https://resyncsecrets.com/mcp",
     "description": "Official hosted MCP server for Resync team secrets on OpenBao: list projects, environments and key names, set or delete keys after a preview-and-confirm step, and read values you name.",
     "category": "security-and-identity",
     "language": "Other",
