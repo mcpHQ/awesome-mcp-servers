@@ -8036,6 +8036,31 @@
     ]
   },
   {
+    "name": "Tianji Ziwei MCP",
+    "url": "https://github.com/xuejinwei97/tianji-ziwei-skill",
+    "description": "Zero-dependency local STDIO MCP server for deterministic 3-layer Ziwei Doushu (Natal × Decadal × Yearly) lunisolar charts with China 1986–1991 DST warnings and Tianji Yangzhai 64-hexagram lookup.",
+    "category": "utilities-and-examples",
+    "language": "TypeScript",
+    "provider": "xuejinwei97",
+    "tags": [
+      "ziwei-doushu",
+      "lunisolar-calendar",
+      "iching",
+      "deterministic",
+      "stdio"
+    ],
+    "official": false,
+    "repository": "https://github.com/xuejinwei97/tianji-ziwei-skill",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Melso",
     "url": "https://docs.melso.ai/mcp/overview",
     "description": "OAuth-protected remote MCP for Spanish fiscal records, invoices, expenses and tax calendars in Melso.",

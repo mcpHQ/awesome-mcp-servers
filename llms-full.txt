@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1556 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1557 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -22282,6 +22282,21 @@ Twelve fail-closed MCP tools that turn a reference image into user-owned procedu
 - License: Apache-2.0
 - Pricing: free
 - Transport: stdio
+
+### Tianji Ziwei MCP
+
+Zero-dependency local STDIO MCP server for deterministic 3-layer Ziwei Doushu (Natal × Decadal × Yearly) lunisolar charts with China 1986–1991 DST warnings and Tianji Yangzhai 64-hexagram lookup.
+
+- URL: https://github.com/xuejinwei97/tianji-ziwei-skill
+- Language: TypeScript
+- Provider: xuejinwei97
+- Official: no
+- Tags: ziwei-doushu, lunisolar-calendar, iching, deterministic, stdio
+- Category: Utilities and Examples
+- License: MIT
+- Pricing: free
+- Transport: stdio
+- Auth: none
 
 ### TranscriptLab
 
