@@ -8509,13 +8509,24 @@
     "category": "ai-agents-and-memory",
     "language": "TypeScript",
     "provider": "PromptOwl",
-    "tags": ["context", "memory", "knowledge-base", "governance"],
+    "tags": [
+      "context",
+      "memory",
+      "knowledge-base",
+      "governance"
+    ],
     "official": true,
     "repository": "https://github.com/PromptOwl/ContextNest",
     "license": "AGPL-3.0",
     "pricing": "freemium",
-    "transport": ["stdio", "streamable-http"],
-    "auth": ["none", "oauth"]
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "auth": [
+      "none",
+      "oauth"
+    ]
   },
   {
     "name": "W System EU Business Data",
@@ -18642,7 +18653,7 @@
   {
     "name": "Ledgorithm",
     "url": "https://ledgorithm.com/resources/docs/mcp",
-    "description": "Remote MCP server for small business and rental accounting: categorize bank lines, track inventory and COGS, and draft invoices and bills. Plans from $15/mo (Basic $15, Plus $49, Pro $89), 14-day Pro trial, no card.",
+    "description": "Remote MCP server for small business and rental accounting: ask about your books, categorize bank lines, and draft invoices and bills for owner approval. Plans from $15/mo with a 14-day trial.",
     "category": "finance-commerce-and-business-apps",
     "language": "Other",
     "provider": "Ledgorithm",
@@ -18650,10 +18661,8 @@
       "accounting",
       "bookkeeping",
       "invoicing",
-      "finance",
-      "remote",
-      "inventory",
-      "rentals"
+      "rentals",
+      "remote"
     ],
     "official": true,
     "pricing": "paid",
