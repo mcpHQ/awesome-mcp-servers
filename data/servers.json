@@ -19693,6 +19693,34 @@
     ]
   },
   {
+    "name": "WearableEvents",
+    "url": "https://wearableevents.com/apps",
+    "description": "Remote MCP server that turns a guest count into an order quantity, price per band and total for custom engraved NFC event wristbands, and matches up to three brand colors to the closest bead materials.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "WearableEvents",
+    "tags": [
+      "wristbands",
+      "events",
+      "pricing",
+      "nfc",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/wearableevents/skills",
+    "license": "MIT",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://wearableevents.com/api/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "verified": "2026-12-19"
+  },
+  {
     "name": "Ringback",
     "url": "https://ringback.0xpi.com/",
     "description": "Estimates what missed calls cost a local service business from its own numbers and explains Ringback's missed-call text-back; customers can list their missed calls and sent texts with a personal token.",
