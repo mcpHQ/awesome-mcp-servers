@@ -4,7 +4,7 @@
 
 Repositories, CI/CD, observability, and coding workflows for software teams.
 
-168 servers.
+169 servers.
 
 - **<a href="https://github.com/harness/mcp-server" target="_blank" rel="noopener noreferrer">Harness MCP Server</a>** `Official` `TypeScript` — Official Harness.io MCP server for CI/CD pipelines, deployments, GitOps, and platform engineering workflows.  
   `harness` `cicd` `devops`
@@ -74,6 +74,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `web3` `infrastructure` `discovery` `remote`
 - **<a href="https://chattee.ai/docs/mcp" target="_blank" rel="noopener noreferrer">Chattee</a>** `Official` `JavaScript` — Lets AI assistants create, change, deploy and publish full web apps on Chattee. (<a href="https://github.com/chattee-ai/plugins" target="_blank" rel="noopener noreferrer">source</a>)  
   `app-builder` `web-apps` `deploy` `hosting`
+- **<a href="https://circuitrecall.com/connect/" target="_blank" rel="noopener noreferrer">CircuitRecall</a>** `Official` `TypeScript` — Describe a circuit to your AI, then review, simulate and export KiCad and fab files. You remain responsible. (<a href="https://github.com/circuitrecall/circuitrecall-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `pcb` `kicad` `electronics` `simulation` `remote`
 - **<a href="https://github.com/cocoindex-io/cocoindex-code" target="_blank" rel="noopener noreferrer">cocoindex-code</a>** `Official` `Python` — AST-based semantic code search for coding agents: tree-sitter chunks, embeddings in sqlite-vec from a local model or a cloud provider, incremental re-indexing; ccc CLI, agent skill and stdio MCP server.  
   `code-search` `semantic-search` `tree-sitter` `embeddings` `coding-agents`
 - **<a href="https://github.com/mybolide/coding-tools-mcp" target="_blank" rel="noopener noreferrer">Coding Tools MCP</a>** `Rust` — Rust + Tauri 2 desktop app that turns a local project into an MCP workspace for AI agents: file read/edit, command and test execution, Git status, and project-local history sessions that restore context in a new conversation.  
@@ -272,6 +274,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `api` `documentation` `sanctions` `sandbox`
 - **<a href="https://sandscale.dev/sandboxes/mcp" target="_blank" rel="noopener noreferrer">Sandscale</a>** `Official` `Other` — Hosted MCP server that lets an agent create a Firecracker microVM sandbox, run commands in it, move files in and out, and stop it, with every call recorded in an audit log.  
   `sandbox` `microvm` `code-execution` `remote`
+- **<a href="https://scriptsold.com/scan/" target="_blank" rel="noopener noreferrer">Scriptsold</a>** `Official` `JavaScript` — Checks whether a third-party API has shut down, is scheduled to end, moved or is deprecated, with the date and the vendor notice, and lists replacements and rewrites dead calls; keyless remote server. (<a href="https://github.com/OsakaSaul/sunset-watch" target="_blank" rel="noopener noreferrer">source</a>)  
+  `deprecation` `api-lifecycle` `dependencies` `read-only` `remote`
 - **<a href="https://github.com/semgrep/semgrep/tree/develop/cli/src/semgrep/mcp" target="_blank" rel="noopener noreferrer">Semgrep MCP Server</a>** `Official` `Python` — Run static analysis and security scans on codebases via Semgrep. (<a href="https://github.com/semgrep/semgrep" target="_blank" rel="noopener noreferrer">source</a>)  
   `security` `sast` `code-quality`
 - **<a href="https://docs.sentry.io/product/sentry-mcp/" target="_blank" rel="noopener noreferrer">Sentry MCP Server</a>** `Official` `TypeScript` — Investigate errors, releases, and performance issues in Sentry.  
@@ -284,8 +288,6 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `agent-skills` `developer-tools` `search`
 - **<a href="https://github.com/Shanmukh-l33t/skillporter" target="_blank" rel="noopener noreferrer">Skillporter</a>** `Python` — Inspects the agent skills in a workspace: lockfile drift, broken symlinks, duplicates, installed harnesses and static security scans; read-only unless writes are enabled.  
   `agent-skills` `developer-tools` `security` `stdio`
-- **<a href="https://solderwright.com/connect/" target="_blank" rel="noopener noreferrer">Solderwright</a>** `Official` `TypeScript` — Describe a circuit to your AI, then review, simulate and export KiCad and fab files. You remain responsible. (<a href="https://github.com/solderwright/solderwright-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
-  `pcb` `kicad` `electronics` `simulation` `remote`
 - **<a href="https://sourcegraph.com/docs/api/mcp" target="_blank" rel="noopener noreferrer">Sourcegraph Cody MCP</a>** `Official` `TypeScript` — Code intelligence and search across large codebases with Cody.  
   `code-search` `ai` `enterprise`
 - **<a href="https://github.com/ParthJadhav/SpaceO" target="_blank" rel="noopener noreferrer">SpaceO</a>** `Swift` — Inspect and operate Mac apps on separate virtual displays while the user keeps working on the main screen.  

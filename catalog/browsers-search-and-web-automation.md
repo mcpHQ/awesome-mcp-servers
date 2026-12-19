@@ -4,7 +4,7 @@
 
 Browse the web, scrape content, search, and automate browser interactions.
 
-173 servers.
+176 servers.
 
 - **<a href="https://github.com/2captcha/2captcha-mcp" target="_blank" rel="noopener noreferrer">2Captcha MCP</a>** `Official` `JavaScript` — Scrape pages past anti-bot protection, parse marketplaces into JSON, automate a browser, and solve CAPTCHAs.  
   `scraping` `web` `browser-automation` `captcha`
@@ -272,12 +272,16 @@ Browse the web, scrape content, search, and automate browser interactions.
   `web-scraping` `youtube-transcript` `tiktok` `seo` `api`
 - **<a href="https://github.com/sudomichael/search-console-mcp" target="_blank" rel="noopener noreferrer">search-console-mcp</a>** `Official` `TypeScript` — Google Search Console for any MCP client - 30-second login, no Google Cloud project. Read-only.  
   `claude` `cursor` `google-search-console` `seo`
+- **<a href="https://www.searchapi.io/integrations/mcp" target="_blank" rel="noopener noreferrer">SearchApi</a>** `Official` `Other` — Official hosted MCP server with 300+ tools for real-time search results from Google (web, Maps, Shopping, Flights, Hotels, News, Scholar, Jobs, Trends), Bing, YouTube, Amazon and other sites. (<a href="https://github.com/SearchApi/searchapi-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `search` `serp` `google` `web` `remote`
 - **<a href="https://selan.ai/browser?utm_source=mcphq&amp;utm_medium=directory&amp;utm_campaign=extension-mcp" target="_blank" rel="noopener noreferrer">Selan MCP Extension</a>** `Official` `Other` — Chrome extension plus hosted MCP server that lets MCP clients open and use tabs in your own signed-in Chrome, only in its own tab group and only on sites you allow; free, no account.  
   `chrome` `browser` `automation` `hosted`
 - **<a href="https://github.com/mambalabsdev/mcp-shopify-app-store-chrome-web-store-listings" target="_blank" rel="noopener noreferrer">Shopify App Store Chrome Web Store Listings MCP</a>** `Official` `TypeScript` — Shopify apps and Chrome extensions by category, keyword, or URL, with rating, reviews, pricing or users, and the developer's website, domain, address, and email.  
   `shopify` `app` `store` `apify` `mamba-labs`
 - **<a href="https://shortlistsaas.com/mcp-server?ref=mcphq" target="_blank" rel="noopener noreferrer">Shortlist SaaS</a>** `Official` `TypeScript` — Search SaaS listings, rank products against a stated need, retrieve listing details, and list categories through a free remote MCP server. (<a href="https://github.com/ByteFinch-Technologies/shortlist-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `saas` `software-discovery` `search` `remote`
+- **<a href="https://silklinedata.com/docs/mcp" target="_blank" rel="noopener noreferrer">Silkline</a>** `Official` `Other` — Hosted MCP server that fetches live public data from Xiaohongshu, Douyin, Weibo, WeChat, Taobao and 30 more platforms as JSON, through 300+ endpoints billed per record returned. (<a href="https://github.com/silklinedata/silkline-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `xiaohongshu` `douyin` `weibo` `chinese-social-media` `remote`
 - **<a href="https://sitepatent.com/mcp" target="_blank" rel="noopener noreferrer">SitePatent</a>** `Official` `TypeScript` — Read-only MCP server for the SitePatent product discovery directory: search the websites, SaaS and AI tools listed there, read full listing profiles, find alternatives to a product and see what is trending; no API key, no account.  
   `search` `directory` `startups` `remote`
 - **<a href="https://github.com/GeminiGeorge22/publicrecords-mcp" target="_blank" rel="noopener noreferrer">Skool Community Scraper</a>** `JavaScript` — Search Skool communities by keyword. Members, price, rating and estimated monthly revenue for each, plus daily growth tracking.  
@@ -352,3 +356,5 @@ Browse the web, scrape content, search, and automate browser interactions.
   `youtube` `transcripts` `search` `summaries` `remote`
 - **<a href="https://apify.com/apifmcpfactory/youtube-video-review" target="_blank" rel="noopener noreferrer">YouTube Video Review Queue</a>** `Other` — Create a dated watch, cite or skip queue from eligible YouTube results, with source links.  
   `youtube` `video-review` `remote`
+- **<a href="https://github.com/BACOI-Server/zerolabel-geo-mcp" target="_blank" rel="noopener noreferrer">ZeroLabel GEO MCP</a>** `Python` — Scores a local business's AI-search readiness out of 100, generates Schema.org JSON-LD and llms.txt, and builds a blind rubric for comparing AI answers.  
+  `geo` `seo` `ai-search` `schema-org` `llms-txt`

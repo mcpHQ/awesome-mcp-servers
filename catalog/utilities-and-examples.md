@@ -4,7 +4,7 @@
 
 Helpful utilities, templates, and starter servers for learning MCP.
 
-97 servers.
+99 servers.
 
 - **<a href="https://www.npmjs.com/package/@500toolbox/mcp" target="_blank" rel="noopener noreferrer">500Toolbox</a>** `Official` `JavaScript` — Hosted MCP server exposing 30 tools for PDF and image processing, file and data conversion, web and SEO checks, text and developer utilities, and calculators.  
   `pdf` `image-processing` `file-conversion` `seo` `calculators`
@@ -132,6 +132,8 @@ Helpful utilities, templates, and starter servers for learning MCP.
   `ai-video` `text-to-video` `image-to-video` `remote`
 - **<a href="https://musictutor.app" target="_blank" rel="noopener noreferrer">Music Tutor</a>** `Official` `TypeScript` — Free hosted remote MCP server for interactive Verovio sheet music notation, piano and guitar audio playback, chord and scale diagrams, classical harmony examples, graded sight-reading, part-writing checks, and ear-training quizzes.  
   `music` `music-theory` `sheet-music` `education` `remote`
+- **<a href="https://mydramadb.com/connect" target="_blank" rel="noopener noreferrer">MyDramaDB</a>** `Official` `Other` — Look up a Korean drama, match a character to an actor, or look up an episode with a spoiler limit. (<a href="https://github.com/MyDramaDB/mydramadb-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `kdrama` `television` `cast` `episodes` `read-only`
 - **<a href="https://github.com/tengbot/nene-video-mcp" target="_blank" rel="noopener noreferrer">NENE Video</a>** `Official` `TypeScript` — Zero-auth remote MCP server for generating AI videos (Kling 4.0, Seedance 2.5, MiniMax H3, Gemini Omni 1.2), free preview images, and 60fps motion graphics storyboards.  
   `ai-video` `motion-graphics` `image-generation` `remote`
 - **<a href="https://github.com/skulitom/Nestbolt" target="_blank" rel="noopener noreferrer">Nestbolt</a>** `Rust` — Nests 2D SVG/DXF parts on fixed sheets for laser, CNC, plasma and waterjet cutting, with validated layouts and per-sheet SVG/DXF export.  
@@ -158,6 +160,8 @@ Helpful utilities, templates, and starter servers for learning MCP.
   `website-directory` `startup-directory` `agent-submission`
 - **<a href="https://routemarket.io/en/polaczenia" target="_blank" rel="noopener noreferrer">RouteMarket</a>** `Official` `TypeScript` — Hosted MCP server that saves a trip plan from an AI chat to a map notebook, adds places, records Definitely/Maybe/No decisions and sets trip dates; the assistant cannot delete data.  
   `travel` `itinerary` `trip-planning` `maps` `remote`
+- **<a href="https://www.runningcompass.com/" target="_blank" rel="noopener noreferrer">RunningCompass</a>** `Official` `TypeScript` — Find running events by location, date or distance and look up public race and registration details in English or German. (<a href="https://github.com/blogmojo/runningcompass-connectors" target="_blank" rel="noopener noreferrer">source</a>)  
+  `running` `races` `sports` `events`
 - **<a href="https://seatvp.com/" target="_blank" rel="noopener noreferrer">Seat Viewpoint MCP</a>** `TypeScript` — Offline read-only MCP server to search 269+ global stadiums, arenas, and domes in 12 languages and build direct 3D seat-view and side-by-side comparison links. (<a href="https://github.com/boh5/seatvp-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `stadiums` `arenas` `concerts` `3d` `seating-charts`
 - **<a href="https://github.com/sliktrip/slicktrip-mcp" target="_blank" rel="noopener noreferrer">SlickTrip</a>** `Official` `Python` — Live flight, hotel and seat prices, cheapest-day calendars, and price-drop and seat alerts by email or text; hosted, with OAuth sign-in.  
