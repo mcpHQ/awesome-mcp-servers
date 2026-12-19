@@ -27412,6 +27412,34 @@
     "backing": "vendor"
   },
   {
+    "name": "Keepall",
+    "url": "https://github.com/MedLines/keepall/tree/main/packages/mcp",
+    "description": "Search, read and organize a local-first Keepall library of links, notes, images, videos and PDFs that stays in the browser, through an end-to-end encrypted relay.",
+    "category": "ai-agents-and-memory",
+    "language": "TypeScript",
+    "provider": "Keepall",
+    "tags": [
+      "bookmarks",
+      "knowledge",
+      "local-first",
+      "notes"
+    ],
+    "repository": "https://github.com/MedLines/keepall",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@keepall/mcp"
+    },
+    "auth": [
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Wellness Project",
     "url": "https://github.com/turnnoblindeye/wellness-project-mcp",
     "description": "Read and log personal workouts, nutrition, sleep, recovery, goals, and wearable data through a hosted MCP server.",

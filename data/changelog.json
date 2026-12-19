@@ -529,6 +529,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Keepall",
+        "backing": "vendor"
+      },
+      {
         "name": "KiteTasks",
         "backing": "vendor"
       },
