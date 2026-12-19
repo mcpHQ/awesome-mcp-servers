@@ -21160,6 +21160,32 @@
     "backing": "vendor"
   },
   {
+    "name": "Askfirst",
+    "url": "https://getaskfirst.com/docs",
+    "description": "Hosted MCP server that lets an agent ask opted-in people by email to approve or deny an action, and returns their decision and note to the agent.",
+    "category": "ai-agents-and-memory",
+    "language": "Other",
+    "provider": "Askfirst",
+    "tags": [
+      "human-in-the-loop",
+      "approvals",
+      "agents",
+      "remote"
+    ],
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://getaskfirst.com/mcp"
+    },
+    "auth": [
+      "api-key"
+    ],
+    "verified": "2026-12-19",
+    "backing": "vendor"
+  },
+  {
     "name": "Milk & Minutes Family Log",
     "url": "https://milkandminutes.com/ai-assistant",
     "description": "Privacy-minimized OAuth 2.1 MCP server for read-only Milk & Minutes baby feeding logs, daily summaries, Freezer inventory with Pro, and private PDF/CSV pediatrician exports.",

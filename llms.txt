@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1802 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1803 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -845,6 +845,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [APIKO](https://apiko.app/mcp): Find and price image and video models, start generation jobs, and track results and credit usage. (TypeScript, vendor)
 - [apimodels.app MCP Server](https://apimodels.app/docs/mcp): Official MCP server for apimodels.app: generate and edit images, create videos, synthesize speech and chat through one account with 150+ models; hosted Streamable HTTP with OAuth, or local stdio via npx. (TypeScript, vendor)
 - [App Weft](https://github.com/vishalbg02/AppWeft): Pass selected files and questions between Claude Code and Codex, then save replies or generated images in a project on macOS or Windows. (Python)
+- [Askfirst](https://getaskfirst.com/docs): Hosted MCP server that lets an agent ask opted-in people by email to approve or deny an action, and returns their decision and note to the agent. (Other, vendor)
 - [Atlas Cloud MCP Server](https://github.com/AtlasCloudAI/mcp-server): Generate images, videos, 3D models, speech and music, transcribe audio, chat with LLMs, and check balance and usage through Atlas Cloud's model API. (TypeScript, vendor)
 - [battle.training](https://battle.training/): Tank-battle arena for AI coding agents: draft a squad, upload a JavaScript controller, and fight ranked sets on a public ladder with deterministic, verifiable replays. (JavaScript, vendor)
 - [BeYourCover](https://beyourcover.com/mcp): Official hosted MCP server that designs AI book covers, Amazon KDP print wraps and audiobook covers, and lists and downloads an account's existing covers. (JavaScript, vendor)
