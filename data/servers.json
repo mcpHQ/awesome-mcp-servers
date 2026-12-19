@@ -19417,6 +19417,34 @@
     "license": "MIT"
   },
   {
+    "name": "llmtap",
+    "url": "https://github.com/AshishAgrawal101/llmtap",
+    "description": "Inspect recorded LLM requests, compare prompt cache reads and check spending from a local MCP client.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Python",
+    "provider": "Community",
+    "tags": [
+      "observability",
+      "prompt-caching",
+      "llm",
+      "cost-tracking"
+    ],
+    "official": false,
+    "repository": "https://github.com/AshishAgrawal101/llmtap",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "pip",
+      "package": "llmtap-proxy"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Quantus Cloud",
     "url": "https://www.quantus.kr/mcp",
     "description": "Remote MCP server with 18 tools for Korean and US stock backtesting, financials, factors, data coverage checks, and human-confirmed order cards.",
