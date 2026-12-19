@@ -20060,6 +20060,36 @@
     "verified": "2026-12-19"
   },
   {
+    "name": "JustBacked",
+    "url": "https://justbacked.com/developers",
+    "description": "Search and track open roles at venture-backed startups that raised in the last six months, with the round, investors, pay, application questions and a job tracker.",
+    "category": "communication-and-productivity",
+    "language": "Other",
+    "provider": "JustBacked",
+    "tags": [
+      "jobs",
+      "startups",
+      "venture-capital",
+      "job-search",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/williamhsu/justbacked-mcp",
+    "license": "proprietary",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth",
+      "api-key"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://justbacked.com/api/mcp"
+    },
+    "verified": "2026-12-19"
+  },
+  {
     "name": "TherapyMatched",
     "url": "https://therapymatched.com/ai",
     "description": "Free, read-only search of about 193,000 US therapists and counselling practices by location, what the person wants help with, insurance or sliding-scale fees, with full profiles covering methods, telehealth states and licence.",

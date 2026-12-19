@@ -4,7 +4,7 @@
 
 Integrate chat, email, calendars, and team collaboration tools.
 
-244 servers.
+245 servers.
 
 - **<a href="https://github.com/radres/call-me" target="_blank" rel="noopener noreferrer">/call-me</a>** `Python` — Hosted MCP server that rings the user's iPhone, reads the agent's question aloud and returns the spoken answer as text; it can also text. Needs the /call-me iPhone app (paid subscription).  
   `phone-call` `voice` `notifications` `human-in-the-loop` `ios`
@@ -186,6 +186,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `education` `tutoring` `booking` `remote`
 - **<a href="https://juncts.com/docs/mcp-cloud-connectors?utm_source=mcphq&amp;utm_medium=directory&amp;utm_campaign=authority" target="_blank" rel="noopener noreferrer">Juncts</a>** `Official` `TypeScript` — Hosted MCP server for a LinkedIn, X, Instagram, WhatsApp and Telegram inbox: read, search and label conversations and save reply drafts. Needs the Juncts inbox open in a desktop browser.  
   `inbox` `messaging` `linkedin` `whatsapp` `oauth`
+- **<a href="https://justbacked.com/developers" target="_blank" rel="noopener noreferrer">JustBacked</a>** `Official` `Other` — Search and track open roles at venture-backed startups that raised in the last six months, with the round, investors, pay, application questions and a job tracker. (<a href="https://github.com/williamhsu/justbacked-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `jobs` `startups` `venture-capital` `job-search` `remote`
 - **<a href="https://kanbanmcp.com/docs/connect" target="_blank" rel="noopener noreferrer">KanbanMCP</a>** `Official` `Other` — Hosted kanban board with a remote MCP server where AI agents claim cards, check in while they work, and hand off with notes.  
   `kanban` `project-management` `multi-agent` `remote`
 - **<a href="https://github.com/open-kanvas/kanvas" target="_blank" rel="noopener noreferrer">Kanvas</a>** `TypeScript` — Gives an AI agent a screen in any browser to show tables, dashboards and diagrams.  
