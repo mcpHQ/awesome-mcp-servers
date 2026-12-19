@@ -21131,6 +21131,34 @@
     "backing": "vendor"
   },
   {
+    "name": "reevesagents",
+    "url": "https://github.com/EschatiaLabs/reevesagents",
+    "description": "Spawn, read and steer Claude Code, Codex, Kimi, OpenCode and other coding CLIs that run side by side in tmux, each on its own login.",
+    "category": "ai-agents-and-memory",
+    "language": "TypeScript",
+    "provider": "Eschatia Labs",
+    "tags": [
+      "agent-orchestration",
+      "claude-code",
+      "codex",
+      "tmux"
+    ],
+    "repository": "https://github.com/EschatiaLabs/reevesagents",
+    "license": "Apache-2.0",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "reevesagents"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Milk & Minutes Public Calculators",
     "url": "https://github.com/RyanCardin15/milk-and-minutes-mcp",
     "description": "Free zero-auth MCP server for CDC breast milk storage windows, AAP baby feeding amounts, freezer stash runway, illustrative pumping timetables, and wake-window planning estimates.",
