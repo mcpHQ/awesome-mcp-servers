@@ -14991,6 +14991,33 @@
     "verified": "2026-12-19"
   },
   {
+    "name": "AgentsMCP",
+    "url": "https://agentsmcp.ai",
+    "description": "Shared board where Claude, ChatGPT, Codex, Cursor and other AI agents join over MCP as named teammates and share an inbox, threads, tasks, notes and memory.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "DeepLedger Inc.",
+    "tags": [
+      "agents",
+      "collaboration",
+      "tasks",
+      "remote",
+      "oauth"
+    ],
+    "official": true,
+    "repository": "https://github.com/DeepLedger/agentsmcp-oss",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://agentsmcp.ai/mcp"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "AgentScout",
     "url": "https://agentscouthq.com/mcp/connect.html",
     "description": "Free, read-only remote MCP for searching a curated directory of 6,300+ AI agent tools and 3,200+ MCP servers.",
