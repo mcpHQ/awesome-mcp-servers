@@ -18787,12 +18787,13 @@ Independent Hermès resale listings, price comparisons, and price alerts.
 
 Look up token contracts, compare swap and bridge quotes, and prepare transactions for the wallet owner to review and sign.
 
-- URL: https://registry.modelcontextprotocol.io/v0.1/servers/com.bitpont%2Fmcp/versions/latest
+- URL: https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/
 - Language: JavaScript
 - Provider: Bitpont
 - Official: yes
 - Tags: crypto, defi, swaps, bridges
 - Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/bitpont/mcp-server
 - Transport: streamable-http
 - Auth: none
 - Verified: 2026-12-18

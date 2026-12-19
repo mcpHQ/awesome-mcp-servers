@@ -21726,7 +21726,8 @@
   },
   {
     "name": "Bitpont",
-    "url": "https://registry.modelcontextprotocol.io/v0.1/servers/com.bitpont%2Fmcp/versions/latest",
+    "url": "https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/",
+    "repository": "https://github.com/bitpont/mcp-server",
     "description": "Look up token contracts, compare swap and bridge quotes, and prepare transactions for the wallet owner to review and sign.",
     "category": "finance-commerce-and-business-apps",
     "language": "JavaScript",

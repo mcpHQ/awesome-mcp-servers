@@ -110,7 +110,7 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `invoicing` `finance` `e-invoicing` `oauth` `remote`
 - **<a href="https://birkinbagstock.com/llms.txt" target="_blank" rel="noopener noreferrer">BirkinBagStock</a>** `Official` `Other` — Independent Hermès resale listings, price comparisons, and price alerts.  
   `ecommerce` `resale` `price-comparison` `remote`
-- **<a href="https://registry.modelcontextprotocol.io/v0.1/servers/com.bitpont%2Fmcp/versions/latest" target="_blank" rel="noopener noreferrer">Bitpont</a>** `Official` `JavaScript` — Look up token contracts, compare swap and bridge quotes, and prepare transactions for the wallet owner to review and sign.  
+- **<a href="https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/" target="_blank" rel="noopener noreferrer">Bitpont</a>** `Official` `JavaScript` — Look up token contracts, compare swap and bridge quotes, and prepare transactions for the wallet owner to review and sign. (<a href="https://github.com/bitpont/mcp-server" target="_blank" rel="noopener noreferrer">source</a>)  
   `crypto` `defi` `swaps` `bridges`
 - **<a href="https://app.bkkstaff.com/mcp" target="_blank" rel="noopener noreferrer">BKK Staff</a>** `Official` `Other` — Automated resume screening for small businesses: create and manage job posts, rank applicants (strong/possible/weak), search candidates and email applicants via a hosted OAuth MCP server.  
   `recruiting` `hiring` `resume-screening` `remote` `oauth`
