@@ -19744,6 +19744,34 @@
     "verified": "2026-12-19"
   },
   {
+    "name": "Myrlin Studio",
+    "url": "https://myrlin.io/docs/mcp",
+    "description": "Remote MCP server for building, editing, animating, and exporting 3D models for Minecraft, Hytale, and 3D printing via Myrlin Core 2.8.",
+    "category": "utilities-and-examples",
+    "language": "Other",
+    "provider": "Myrlin Labs",
+    "tags": [
+      "3d-models",
+      "minecraft",
+      "hytale",
+      "3d-printing",
+      "remote"
+    ],
+    "official": true,
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.myrlin.io/mcp"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ],
+    "verified": "2026-12-19"
+  },
+  {
     "name": "Proofscene",
     "url": "https://proofscene.com/apps/",
     "description": "Remote MCP server that shows any company's logo turning in 3D, finds its logo files as SVG, PNG, PDF or EPS, and explains 3D proofs for print clients.",

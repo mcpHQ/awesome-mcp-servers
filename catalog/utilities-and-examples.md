@@ -4,7 +4,7 @@
 
 Helpful utilities, templates, and starter servers for learning MCP.
 
-106 servers.
+107 servers.
 
 - **<a href="https://www.npmjs.com/package/@500toolbox/mcp" target="_blank" rel="noopener noreferrer">500Toolbox</a>** `Official` `JavaScript` — Hosted MCP server exposing 30 tools for PDF and image processing, file and data conversion, web and SEO checks, text and developer utilities, and calculators.  
   `pdf` `image-processing` `file-conversion` `seo` `calculators`
@@ -138,6 +138,8 @@ Helpful utilities, templates, and starter servers for learning MCP.
   `music` `music-theory` `sheet-music` `education` `remote`
 - **<a href="https://mydramadb.com/connect" target="_blank" rel="noopener noreferrer">MyDramaDB</a>** `Official` `Other` — Look up a Korean drama, match a character to an actor, or look up an episode with a spoiler limit. (<a href="https://github.com/MyDramaDB/mydramadb-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `kdrama` `television` `cast` `episodes` `read-only`
+- **<a href="https://myrlin.io/docs/mcp" target="_blank" rel="noopener noreferrer">Myrlin Studio</a>** `Official` `Other` — Remote MCP server for building, editing, animating, and exporting 3D models for Minecraft, Hytale, and 3D printing via Myrlin Core 2.8.  
+  `3d-models` `minecraft` `hytale` `3d-printing` `remote`
 - **<a href="https://github.com/tengbot/nene-video-mcp" target="_blank" rel="noopener noreferrer">NENE Video</a>** `Official` `TypeScript` — Zero-auth remote MCP server for generating AI videos (Kling 4.0, Seedance 2.5, MiniMax H3, Gemini Omni 1.2), free preview images, and 60fps motion graphics storyboards.  
   `ai-video` `motion-graphics` `image-generation` `remote`
 - **<a href="https://github.com/skulitom/Nestbolt" target="_blank" rel="noopener noreferrer">Nestbolt</a>** `Rust` — Nests 2D SVG/DXF parts on fixed sheets for laser, CNC, plasma and waterjet cutting, with validated layouts and per-sheet SVG/DXF export.  
