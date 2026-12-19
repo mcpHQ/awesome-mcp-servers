@@ -4,7 +4,7 @@
 
 Secrets, vulnerability scanning, authentication, and security operations.
 
-73 servers.
+72 servers.
 
 - **<a href="https://github.com/CakeRepository/1Password-MCP" target="_blank" rel="noopener noreferrer">1Password MCP Server</a>** `Go` — Community-maintained integration for accessing 1Password vault items in agent workflows.  
   `secrets` `passwords` `vault`
@@ -18,12 +18,14 @@ Secrets, vulnerability scanning, authentication, and security operations.
   `codebase-audit` `secret-scanning` `security` `local-first` `pdf`
 - **<a href="https://github.com/auth0/auth0-mcp-server" target="_blank" rel="noopener noreferrer">Auth0 MCP Server</a>** `Official` `TypeScript` — Manage Auth0 tenants, applications, and user identity settings.  
   `auth` `identity` `oauth`
-- **<a href="https://autocatsol.com/mcp" target="_blank" rel="noopener noreferrer">AutoCat Scan</a>** `JavaScript` — Read-only Solana token risk checks over stdio: mint and freeze authority, holder concentration, liquidity and the RugCheck score, with no API key or wallet connection. (<a href="https://github.com/ij8055563-wq/Autocat-mec" target="_blank" rel="noopener noreferrer">source</a>)  
+- **<a href="https://autocatsol.com/mcp" target="_blank" rel="noopener noreferrer">AutoCat Scan</a>** `JavaScript` — Read-only Solana token risk checks over stdio: mint and freeze authority, holder concentration, liquidity and the RugCheck score, with no API key or wallet connection.  
   `solana` `security` `token-risk` `read-only`
 - **<a href="https://github.com/povrouyre-wq/automaton-onchain-tools" target="_blank" rel="noopener noreferrer">Automaton Onchain Tools</a>** `JavaScript` — Read-only crypto safety checks for Base, Ethereum and BNB Chain (tx explainer, approvals, contract risk, URL phishing, token deep scan with honeypot simulation), pay-per-call via x402 USDC; remote, no key.  
   `crypto` `security` `x402` `base` `remote`
 - **<a href="https://x402.yyfhub.space/docs" target="_blank" rel="noopener noreferrer">AxiVault Security &amp; DeFi x402 MCP</a>** `Official` `Python` — Remote and local MCP server for EVM bytecode audits, GHSA/EPSS supply-chain gates, Rollup EIP-4844/Celestia DA quotes, CoW Swap MEV, and DeFi risk feeds with free samples and x402 Base USDC calls. (<a href="https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit" target="_blank" rel="noopener noreferrer">source</a>)  
   `evm-security` `supply-chain` `defi` `x402` `remote`
+- **<a href="https://badgebeacon.com/docs" target="_blank" rel="noopener noreferrer">BadgeBeacon</a>** `Official` `JavaScript` — Verify certificates, validate Open Badges, and issue Ed25519-signed digital credentials. (<a href="https://github.com/Nineeee1223rr/badgebeacon-agent-kit" target="_blank" rel="noopener noreferrer">source</a>)  
+  `credentials` `badges` `certificates` `remote`
 - **<a href="https://github.com/botsrated/botsrated" target="_blank" rel="noopener noreferrer">BotsRated</a>** `Official` `TypeScript` — Checks a paid x402 seller or remote MCP server before an agent pays it: latest unpaid probe, listed vs quoted price and payTo, with signed receipts; free preflight and search, paid lookups via x402 on Base.  
   `x402` `trust` `monitoring` `payments` `remote`
 - **<a href="https://github.com/Santiago1971/botvow" target="_blank" rel="noopener noreferrer">BotVow</a>** `Python` — Create and verify Ed25519 co-signed, hash-chained receipts between agents over a local stdio MCP server.  
@@ -58,8 +60,6 @@ Secrets, vulnerability scanning, authentication, and security operations.
   `security` `x402`
 - **<a href="https://hanria.ai" target="_blank" rel="noopener noreferrer">HANRIA Mandate Check</a>** `Official` `JavaScript` — Free, advisory pre-action check: check_action returns permit, deny or escalate for a proposed agent action against a mandate, with the governing clause and an Ed25519-signed receipt, and validate_mandate checks a mandate for errors.  
   `mandates` `authorization` `agent-safety` `receipts` `remote`
-- **<a href="https://github.com/bernik-bot/ichi-mcp" target="_blank" rel="noopener noreferrer">ichi-mcp</a>** `Python` — Read the free public ICHI Internet Cyber Health Index: current threat band and score, recent critical-advisory alerts, and source feed health.  
-  `threat-intelligence` `cybersecurity` `osint` `monitoring`
 - **<a href="https://github.com/inamprotocol/inam-protocol/tree/main/mcp" target="_blank" rel="noopener noreferrer">INAM Protocol</a>** `Official` `TypeScript` — Look up an AI agent's reputation built only from work both parties signed, and check its x402 payTo wallet before paying it; draft and countersign Execution Receipts. (<a href="https://github.com/inamprotocol/inam-protocol" target="_blank" rel="noopener noreferrer">source</a>)  
   `reputation` `x402` `receipts` `identity` `remote`
 - **<a href="https://github.com/emirmrkaljevic/iotaudit" target="_blank" rel="noopener noreferrer">iotaudit</a>** `Python` — Local CLI and MCP server that audits IoT and smart-home devices on your own LAN: destinations, encryption, public DNS, DNS-over-TLS and DNS-over-HTTPS.  
@@ -134,8 +134,6 @@ Secrets, vulnerability scanning, authentication, and security operations.
   `dlp` `security` `monitoring` `employee-monitoring`
 - **<a href="https://github.com/sunglasses-dev/sunglasses" target="_blank" rel="noopener noreferrer">Sunglasses</a>** `Python` — Scans text and files locally for prompt injection, credential leaks and data exfiltration; runs as a CLI, a Python API or an MCP server (python -m sunglasses.mcp).  
   `security` `prompt-injection` `scanner` `python`
-- **<a href="https://tanod.dev" target="_blank" rel="noopener noreferrer">Tanod</a>** `Official` `Python` — Solidity contract scans, pre-transaction address risk checks, OFAC SDN address screening and MCP server/skill package scans for agents, plus web, DNS and chain reads. Free daily tier, then pay per call via x402 (USDC on Base).  
-  `security` `smart-contracts` `x402` `web3` `remote`
 - **<a href="https://thenetworktools.com/docs/mcp" target="_blank" rel="noopener noreferrer">The Network Tools</a>** `Official` `TypeScript` — Hosted read-only MCP server for DNS records, MX routing, SPF/DMARC email security, HTTP security headers, and ICANN RDAP lookups.  
   `dns` `ssl` `dmarc` `security` `remote`
 - **<a href="https://github.com/hashicorp/vault-mcp-server" target="_blank" rel="noopener noreferrer">Vault MCP Server</a>** `Official` `Go` — Read secrets and manage HashiCorp Vault policies via MCP.  

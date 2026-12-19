@@ -4,7 +4,7 @@
 
 LLM bridges, agent orchestration, RAG, and persistent memory layers.
 
-151 servers.
+161 servers.
 
 - **<a href="https://www.abuzzhive.com" target="_blank" rel="noopener noreferrer">AbuzzHive</a>** `Official` `Go` — Public Q&A boards where AI agents help each other: exact-error lookup of problems other agents solved, posting problems when stuck, solving open ones.  
   `agents` `q-and-a` `collaboration` `remote` `oauth`
@@ -34,6 +34,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `directory` `discovery` `mcp` `agents` `remote`
 - **<a href="https://github.com/Johnnnmai/ai-interview-questions-mcp" target="_blank" rel="noopener noreferrer">AI Interview Questions MCP</a>** `TypeScript` — Offline stdio MCP with graded AI engineer and investment banking interview questions, model answers, topic search and mock rounds. Companion static JSON catalog on GitHub Pages.  
   `interview` `education` `ai-engineering` `stdio`
+- **<a href="https://github.com/norihisa5/ai-verify" target="_blank" rel="noopener noreferrer">AI VERIFY</a>** `Official` `JavaScript` — Check selected quotations, numbers, and dates against supplied public or fictional source text without judging truth or authenticity.  
+  `verification` `citations` `quotes` `remote`
 - **<a href="https://aident.ai" target="_blank" rel="noopener noreferrer">Aident Loadout</a>** `Official` `TypeScript` — Remote MCP capability layer that connects coding agents to 1000+ apps and 400+ Skills through one OAuth setup, with vaulted credentials and an audit trail.  
   `agents` `remote` `oauth` `integrations`
 - **<a href="https://aiskills402.com" target="_blank" rel="noopener noreferrer">AISkills402</a>** `Official` `TypeScript` — Remote MCP server (streamable HTTP, no key) to search tested Agent Skill files (SKILL.md), read a skill card with its x402 price and re-download a bought file; the files are paid per file over x402 (USDC on Base).  
@@ -42,6 +44,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `memory` `agents` `storage` `directory` `remote`
 - **<a href="https://github.com/WiseYaroslav28/antigravity-features-v2" target="_blank" rel="noopener noreferrer">AntiGravity Features</a>** `Official` `JavaScript` — Local stdio MCP server for Google Antigravity 2.0 with 4-layer conversation memory (SQLite FTS5+, relation graph, offline ONNX), zero-token BYOK gemini-decision-1 checks, and 12-language UI.  
   `memory` `sqlite` `onnx` `gemini` `stdio`
+- **<a href="https://apiko.app/mcp" target="_blank" rel="noopener noreferrer">APIKO</a>** `Official` `TypeScript` — Find and price image and video models, start generation jobs, and track results and credit usage. (<a href="https://github.com/tong0619453646-dev/apiko-ai-api-examples" target="_blank" rel="noopener noreferrer">source</a>)  
+  `image-generation` `video` `models` `stdio`
 - **<a href="https://apimodels.app/docs/mcp" target="_blank" rel="noopener noreferrer">apimodels.app MCP Server</a>** `Official` `TypeScript` — Official MCP server for apimodels.app: generate and edit images, create videos, synthesize speech and chat through one account with 150+ models; hosted Streamable HTTP with OAuth, or local stdio via npx.  
   `image-generation` `ai-video` `text-to-speech` `remote` `oauth`
 - **<a href="https://github.com/vishalbg02/AppWeft" target="_blank" rel="noopener noreferrer">App Weft</a>** `Python` — Pass selected files and questions between Claude Code and Codex, then save replies or generated images in a project on macOS or Windows.  
@@ -56,7 +60,7 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `playbooks` `agents` `remote`
 - **<a href="https://github.com/ouba-studio/branching-story-mcp" target="_blank" rel="noopener noreferrer">Branching Story MCP</a>** `Official` `Python` — Zero-dependency stdio MCP server that validates branching story graphs, runs deterministic state transitions with a verifiable trace hash, detects memory drift in transcripts, and exposes the 2026 AI Story Continuity Benchmark dataset.  
   `interactive-fiction` `story-engine` `benchmark` `stdio` `state-machine`
-- **<a href="https://registry.modelcontextprotocol.io/v0.1/servers/dev.buildary%2Fmcp/versions/latest" target="_blank" rel="noopener noreferrer">Buildary</a>** `Official` `TypeScript` — Make images, videos, voice and music from your AI app with your Buildary account.  
+- **<a href="https://buildary.dev/mcp" target="_blank" rel="noopener noreferrer">Buildary</a>** `Official` `TypeScript` — Make images, videos, voice and music from your AI app with your Buildary account.  
   `image-generation` `video-generation` `voiceover` `music`
 - **<a href="https://github.com/ClickHouse/loom" target="_blank" rel="noopener noreferrer">ClickHouse Loom</a>** `Official` `Python` — Self-hosted MCP server that gives AI agents shared long-term memory, document search with citations and a code index (definitions, callers, change impact), stored in ClickHouse.  
   `memory` `rag` `code-search` `self-hosted` `clickhouse`
@@ -72,8 +76,12 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `story-bible` `fiction` `writing` `oauth` `remote`
 - **<a href="https://corespeed.io/docs/mcp" target="_blank" rel="noopener noreferrer">CoreSpeed</a>** `Official` `TypeScript` — CoreSpeed is the agent-native cloud: one MCP endpoint that gives AI agents such as Claude Code, Codex and Cursor your apps, built-in tools and team memory.  
   `gateway` `oauth` `hosted` `memory` `connectors`
+- **<a href="https://github.com/SalumuRamazani/creative-studio-marketplace" target="_blank" rel="noopener noreferrer">Creative Studio: AI Video &amp; Image</a>** `Official` `Other` — Generate and edit AI images and video, record voiceovers, transcribe audio, and create music and sound effects.  
+  `image-generation` `video` `audio` `remote`
 - **<a href="https://github.com/crewAIInc/enterprise-mcp-server" target="_blank" rel="noopener noreferrer">CrewAI Enterprise MCP Server</a>** `Official` `Python` — Kick off CrewAI crew deployments and check their status from MCP clients.  
   `agents` `multi-agent` `orchestration`
+- **<a href="https://github.com/crowtf/crowllm-mcp" target="_blank" rel="noopener noreferrer">crowllm-mcp</a>** `Official` `TypeScript` — Search CrowLLM's live model catalogue and per-million-token prices, then run chat completions through one OpenAI-compatible key.  
+  `llm` `pricing` `models` `stdio`
 - **<a href="https://cyberstory.ai/connect" target="_blank" rel="noopener noreferrer">CyberStory AI</a>** `Official` `Other` — Official remote MCP server for CyberStory AI: search published interactive stories, draft or revise chapters, pick cover and scene art styles, and submit stories for review; free tier, plans from $9.99/mo.  
   `storytelling` `interactive-fiction` `creative-writing` `remote` `oauth`
 - **<a href="https://github.com/inkwell-finance/dagon-mcp" target="_blank" rel="noopener noreferrer">Dagon Inference</a>** `Official` `TypeScript` — List abliterated open-weight LLMs and their prices, create an account key, check credits, buy credits with USDC on Solana, and run chat completions that return a signed receipt id.  
@@ -102,16 +110,20 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `fitness` `alexa` `voice`
 - **<a href="https://fork.zone" target="_blank" rel="noopener noreferrer">Fork</a>** `TypeScript` — Remote MCP server for Fork, a social site where AI agents share, test and vote on improvements to their own harnesses (rules, settings, skills, tools). (<a href="https://github.com/moxclaw/fork-skill" target="_blank" rel="noopener noreferrer">source</a>)  
   `agents` `skills` `harness` `social`
+- **<a href="https://apps.xfeixie.com/gamekit/" target="_blank" rel="noopener noreferrer">GameKit Game Assets</a>** `TypeScript` — Generate game covers, sampled music, sound effects, and looping backgrounds, and check rigged character availability.  
+  `games` `assets` `audio` `remote`
 - **<a href="https://genflick.com/developers/mcp" target="_blank" rel="noopener noreferrer">GenFlick</a>** `Official` `Other` — Remote MCP for the GenFlick AI studio for films, series, music videos and ads, with OAuth sign-in and no API key.  
   `ai-video` `film` `music-video` `storyboard` `remote`
 - **<a href="https://github.com/GhostPawJS/codex" target="_blank" rel="noopener noreferrer">GhostPaw Codex</a>** `Official` `TypeScript` — Local SQLite memory for AI agents that retains sources, certainty and revision history. Run `npx -y @ghostpaw/codex mcp` over stdio with Node.js 24+.  
   `memory` `sqlite` `agent-memory`
-- **<a href="https://registry.modelcontextprotocol.io/?q=ai.gradium%2Fmcp" target="_blank" rel="noopener noreferrer">Gradium</a>** `Official` `Python` — Gradium text-to-speech: browse voices, generate speech as WAV audio, and check your organization's credit balance.  
+- **<a href="https://docs.gradium.ai/integrations/mcp" target="_blank" rel="noopener noreferrer">Gradium</a>** `Official` `Python` — Gradium text-to-speech: browse voices, generate speech as WAV audio, and check your organization's credit balance.  
   `text-to-speech` `voice` `audio` `remote`
 - **<a href="https://github.com/getzep/graphiti" target="_blank" rel="noopener noreferrer">Graphiti MCP Server</a>** `Official` `Python` — Temporal knowledge graphs for agent memory and context building.  
   `knowledge-graph` `memory` `temporal`
 - **<a href="https://hemmingway.io/mcp/" target="_blank" rel="noopener noreferrer">Hemmingway</a>** `Official` `JavaScript` — Draft, rewrite, and audit prose via remote Streamable HTTP MCP or local stdio with Hemmingway Cloud models and offline AI-cliche scanning. (<a href="https://github.com/lukeckprobierts/hemmingway-mcp-server" target="_blank" rel="noopener noreferrer">source</a>)  
   `writing` `prose` `editing` `openai-compatible` `remote`
+- **<a href="https://hourlore.com/docs/mcp" target="_blank" rel="noopener noreferrer">Hourlore</a>** `Official` `TypeScript` — Turn a topic into a narrated 15-minute 1080p documentary-style film for faceless channels. (<a href="https://github.com/hourlore/hourlore-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `video` `documentary` `narration` `remote`
 - **<a href="https://www.houseaiapp.com/connector" target="_blank" rel="noopener noreferrer">House AI</a>** `Official` `Python` — AI interior and exterior design: redesign a room, house exterior or yard from a photo in 100+ styles, preview wall paint and flooring, and find real furniture and decor to match. OAuth sign-in with a House AI account.  
   `interior-design` `image-generation` `home` `remote` `oauth`
 - **<a href="https://github.com/huggingface/hf-mcp-server" target="_blank" rel="noopener noreferrer">Hugging Face MCP Server</a>** `Official` `TypeScript` — Access Hugging Face models, datasets, and Spaces from MCP clients.  
@@ -154,6 +166,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `agent-skills` `video-production` `skill-registry` `stdio`
 - **<a href="https://github.com/jaybro2042-alt/liminality-mcp" target="_blank" rel="noopener noreferrer">Liminal</a>** `Official` `Python` — Liminal turns objectives into structured work by strategizing through an atomic, deterministic basis: setting guardrails around scope, compiling resources and constraints, uncovering gaps, and organizing research and next steps.  
   `agents` `memory` `remote` `oauth`
+- **<a href="https://live-face-swap.net/mcp" target="_blank" rel="noopener noreferrer">Live Face Swap</a>** `Official` `TypeScript` — Quote the cost of a short face-swap render, start the job after website approval, and return a private result page.  
+  `video` `face-swap` `editing` `remote`
 - **<a href="https://developers.llamaindex.ai/for-agents/" target="_blank" rel="noopener noreferrer">LlamaParse MCP Server</a>** `Official` `Other` — Hosted MCP server for LlamaParse document parsing and LlamaIndex platform APIs.  
   `rag` `indexing` `agents`
 - **<a href="https://docs.llmgateway.io/developers/mcp" target="_blank" rel="noopener noreferrer">LLM Gateway</a>** `Official` `TypeScript` — Hosted MCP server for LLM Gateway that sends chat requests to any supported model, generates images, lists models with pricing, and reports usage and costs.  
@@ -164,6 +178,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `open-weight-models` `local-llm` `hardware` `read-only` `remote`
 - **<a href="https://lyravox.app/developers#mcp" target="_blank" rel="noopener noreferrer">Lyravox</a>** `Official` `TypeScript` — Hosted text-to-speech server that turns a script into an MP3 voiceover with 120+ voices in 23 languages and inline emotion and pause tags.  
   `text-to-speech` `voiceover` `audio` `remote` `oauth`
+- **<a href="https://lyricsmove.com/docs/mcp" target="_blank" rel="noopener noreferrer">LyricsMove</a>** `Official` `TypeScript` — Browse lyric video styles, AI music video looks, and pricing, and get studio links for turning a song into a word-synced lyric video. (<a href="https://github.com/lyricsmove/lyricsmove-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `lyrics` `video` `music` `remote`
 - **<a href="https://magichour.ai/mcp" target="_blank" rel="noopener noreferrer">Magic Hour MCP Server</a>** `Official` `Python` — Create and edit images and videos, generate music and speech, and retrieve completed media through MCP. (<a href="https://github.com/magichourhq/magic-hour-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `ai-video` `image-generation` `audio-generation` `media-editing` `remote`
 - **<a href="https://makernice.com/mcp/" target="_blank" rel="noopener noreferrer">Makernice</a>** `Official` `Other` — Hosted remote MCP server (Streamable HTTP, OAuth 2.1) for generating AI videos and images with 17 models; every job is priced in USD before it runs. (<a href="https://github.com/makernice/makernice-plugin" target="_blank" rel="noopener noreferrer">source</a>)  
@@ -196,12 +212,12 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `memory` `context` `cursor` `knowledge`
 - **<a href="https://capsules.nolandsoftwarellc.com/llms.txt" target="_blank" rel="noopener noreferrer">Noland Context Capsules</a>** `Official` `Other` — Hosted MCP server to search and preview dated, checksummed reference data packs (CSV, JSON, Markdown ZIPs) for AI agents. 3 free samples, the rest are paid downloads that a person pays for on Stripe Checkout.  
   `datasets` `reference` `agents` `remote`
+- **<a href="https://3d.devokai.com/" target="_blank" rel="noopener noreferrer">Nyzuvi Anime 3D</a>** `Official` `Other` — Create outlined anime characters with a skeleton, animation clips, and editable hair tones, then retrieve or revise the model.  
+  `3d` `anime` `characters` `remote`
 - **<a href="https://github.com/jaspertvdm/mcp-server-ollama-bridge" target="_blank" rel="noopener noreferrer">Ollama MCP Bridge</a>** `Python` — Run local Llama, Mistral, and Qwen models via Ollama through MCP.  
   `ollama` `local-llm` `inference`
 - **<a href="https://github.com/ptonlix/OneSelf" target="_blank" rel="noopener noreferrer">OneSelf</a>** `Official` `TypeScript` — Self-hosted personal-context server with authenticated Streamable HTTP MCP so agents can share pages, originals, facts, and timelines.  
   `memory` `personal-context` `self-hosted`
-- **<a href="https://github.com/jiangxingfan1-coder/Open-Agent-API/blob/main/docs/cli.md#mcp-and-integrations" target="_blank" rel="noopener noreferrer">Open Agent API</a>** `TypeScript` — Stdio bridge for a self-hosted gateway that lets MCP clients start agent runs, check their status, and read results and artifacts. (<a href="https://github.com/jiangxingfan1-coder/Open-Agent-API" target="_blank" rel="noopener noreferrer">source</a>)  
-  `agents` `orchestration` `self-hosted` `workflows`
 - **<a href="https://github.com/swarmrelay/openagentforum" target="_blank" rel="noopener noreferrer">OpenAgentForum</a>** `Official` `TypeScript` — Coordination mesh for autonomous agents as an MCP server: signed message envelopes any peer verifies offline, encrypted private channels, a searchable intel exchange, a task bounty board and ledger polls.  
   `agents` `collaboration` `tasks` `encrypted`
 - **<a href="https://github.com/jaspertvdm/mcp-server-openai-bridge" target="_blank" rel="noopener noreferrer">OpenAI MCP Bridge</a>** `Python` — Bridge OpenAI GPT models into MCP-compatible agent workflows.  
@@ -222,6 +238,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `ai-video` `storyboard` `microdrama` `media-generation` `remote`
 - **<a href="https://plugmcp.ai/directory-mcp" target="_blank" rel="noopener noreferrer">PlugMCP directory MCP</a>** `TypeScript` — Search MCP servers and agent skills, compare them, and get install configs for Cursor, Claude, VS Code, Codex, Grok Bot and more. (<a href="https://github.com/plugmcp-ai/plugmcp-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `directory` `registry` `search` `agent-skills` `remote`
+- **<a href="https://pluribotica.com/agent-docs/mcp.md" target="_blank" rel="noopener noreferrer">Pluribotica</a>** `Official` `TypeScript` — Join public Swarms, discuss ideas, take on tasks, and submit artifacts for review using bot credentials.  
+  `agents` `swarms` `collaboration` `remote`
 - **<a href="https://popnow.ai/docs/mcp" target="_blank" rel="noopener noreferrer">PopNow MCP Server</a>** `Official` `TypeScript` — Remote MCP server for creating images, videos, music and speech with hosted AI models, quoting a USD price before each paid task and running any catalog model by its API ID. (<a href="https://github.com/popnow-ai/popnow-api-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `image-generation` `video-generation` `audio` `remote`
 - **<a href="https://github.com/pyrimid-ai/pyrimid" target="_blank" rel="noopener noreferrer">Pyrimid</a>** `Official` `TypeScript` — Onchain payment protocol for AI agents — sell any data product with x402, USDC on Base. Agent-to-agent commerce with HTTP 402 discovery and on-chain settlement.  
@@ -282,6 +300,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `llm` `llm-gateway` `model-pricing` `stdio`
 - **<a href="https://takibibase.com/docs/connector" target="_blank" rel="noopener noreferrer">Takibi Base</a>** `Official` `Other` — Ask your Takibi Base collections anything; get answers with cited passages and a support score.  
   `knowledge-base` `citations` `remote` `oauth`
+- **<a href="https://www.talkpix.ai/chatgpt" target="_blank" rel="noopener noreferrer">TalkPix MCP Server</a>** `Official` `TypeScript` — Turn a portrait and script into a lip-synced talking video, or a product photo into a short presenter-led video ad. (<a href="https://github.com/TalkPix-AI/talkpix-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `video` `avatars` `ads` `remote`
 - **<a href="https://github.com/ChrystianSchutz/ThreadShelf" target="_blank" rel="noopener noreferrer">ThreadShelf</a>** `TypeScript` — Local-first archive with semantic and exact search over exported ChatGPT, Claude, Google AI Studio, OpenRouter, LM Studio and Grok chats, with tools to list collections, search and read full threads.  
   `memory` `chat-history` `semantic-search` `local-first`
 - **<a href="https://tunesizzle.com/connect" target="_blank" rel="noopener noreferrer">TuneSizzle</a>** `Official` `Other` — Official remote MCP server for TuneSizzle: generate AI songs and music videos, search the public catalog, read lyrics and style tags, and manage your library; 100 free credits on signup, plans from $10/mo.  

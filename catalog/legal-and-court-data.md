@@ -4,10 +4,12 @@
 
 Court records, legal research, case search, and judicial workflow data.
 
-16 servers.
+18 servers.
 
 - **<a href="https://yellowstake.com/tools/agent-desk" target="_blank" rel="noopener noreferrer">Agent Desk</a>** `Official` `JavaScript` — Checks whether a US insurance lead can be called, autodialed or texted now, citing TCPA, Do Not Call and state calling-hours rules. (<a href="https://github.com/yellowstake/agent-desk" target="_blank" rel="noopener noreferrer">source</a>)  
   `tcpa` `compliance` `insurance` `telemarketing` `remote`
+- **<a href="https://ailawyer.pro/docs/use-ai-lawyer-in-claude-and-chatgpt" target="_blank" rel="noopener noreferrer">AI Lawyer</a>** `Official` `Other` — Ask questions about stored documents, organize files by case, and draft agreements for Word or PDF export. (<a href="https://github.com/AiLawTech/claude-plugin" target="_blank" rel="noopener noreferrer">source</a>)  
+  `legal` `documents` `drafting` `remote`
 - **<a href="https://amendment.app/data" target="_blank" rel="noopener noreferrer">Amendment</a>** `Official` `Other` — Current, cited U.S. law your agent can call: federal and state bills, the U.S. Code, C.F.R. and Constitution, politicians, and lobbying joined to SEC companies.  
   `legal` `legislation` `government` `oauth` `remote`
 - **<a href="https://github.com/bormeapi/borme-mcp" target="_blank" rel="noopener noreferrer">BORME API</a>** `Official` `Other` — Spain's company registry gazette (BORME) as typed events: more than 9.6 million events since 2009, with company, officer and insolvency lookups, over a hosted Streamable HTTP server with an API key or OAuth.  
@@ -34,6 +36,8 @@ Court records, legal research, case search, and judicial workflow data.
   `legal` `legislation` `case-law` `citations` `streamable-http`
 - **<a href="https://github.com/kamilkaczmareksolutions/polish-mcp-servers" target="_blank" rel="noopener noreferrer">Polish MCP Servers</a>** `TypeScript` — Stdio server with 12 read-only tools for Polish law and public registers (Sejm ELI acts, SAOS judgments, tenders, building permits, land parcels and zoning), each running a public Apify Actor billed to your Apify account.  
   `legal` `court-data` `poland` `public-registers` `apify`
+- **<a href="https://mcp.theoctopusfiles.com/" target="_blank" rel="noopener noreferrer">The Octopus Files Open Records</a>** `Official` `JavaScript` — Search declassified government records and return the source PDF and page for every hit.  
+  `archives` `foia` `records` `remote`
 - **<a href="https://github.com/lrehmann/uscode-mcp" target="_blank" rel="noopener noreferrer">US Code MCP</a>** `TypeScript` — Read-only U.S. Code search, section retrieval, and title browsing with citations linked to uscode.ecfr.io and published OLRC release metadata; independent OLRC corpus mirror, not a government service.  
   `legal` `statutes` `us-code` `citations`
 - **<a href="https://records.zerolog.ch/api" target="_blank" rel="noopener noreferrer">ZeroLog Public Records Observatory</a>** `Official` `Other` — Read-only MCP server for searching Swiss and European public procurement notices, parliamentary items, legal publications, and official gazettes with source provenance links.  
