@@ -57,6 +57,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Automata",
+        "backing": "vendor"
+      },
+      {
         "name": "AwardClaw Points Data",
         "backing": "vendor"
       },
