@@ -21272,6 +21272,35 @@
     "backing": "vendor"
   },
   {
+    "name": "AI K-Stock Data (aikstockdata)",
+    "url": "https://aikstockdata.com/en/mcp",
+    "description": "Free hosted MCP server for Korean listed companies on KOSPI, KOSDAQ and KONEX: settled closing prices, DART filings with receipt timestamps, periodic earnings, and daily price history. No sign-up or API key.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "aikstockdata",
+    "tags": [
+      "finance",
+      "korea",
+      "stock-market",
+      "dart",
+      "remote"
+    ],
+    "repository": "https://github.com/na77tech-creator/aikstockdata",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.aikstockdata.com/mcp"
+    },
+    "verified": "2026-12-19",
+    "backing": "vendor"
+  },
+  {
     "name": "Vlaander engine catalogue",
     "url": "https://www.vlaander.com/llms.txt",
     "description": "Read-only catalogue of Vlaander LTD's source-code engines: list engines, read prices, evidence and licence terms, and get a free 24-hour quote. No key needed.",

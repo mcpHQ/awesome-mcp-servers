@@ -25,6 +25,10 @@
         "backing": "vendor"
       },
       {
+        "name": "AI K-Stock Data (aikstockdata)",
+        "backing": "vendor"
+      },
+      {
         "name": "AI Lawyer",
         "backing": "vendor"
       },
