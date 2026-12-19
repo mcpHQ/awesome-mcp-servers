@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1756 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1757 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1156,6 +1156,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [SearchCon](https://searchcon.co/INSTALL.md): Read a site owner's Google Search Console, Google Analytics 4, Bing Webmaster Tools, and page speed data. (Python, official)
 - [SensAI GSC](https://sensai.io/gsc/): Free MCP server and CLI for read-only access to Google Search Console: list properties, query search performance, export CSV, check sitemaps and inspect indexed URLs. (TypeScript, official)
 - [seo-mcp](https://github.com/CancelYourSaas/seo-mcp): SEO and AI-search ranking server: Google Search Console, GA4, Bing Webmaster and IndexNow, plus site crawling, page speed, and AI-visibility checks for ChatGPT, Claude and Perplexity. (TypeScript)
+- [SeoByAgents](https://seobyagents.com/docs): Hosted keyword research, SERP analysis, rank tracking and AI visibility tools with per-call prices and account spending limits. (Other, official)
 - [SEOclar](https://seoclar.com/mcp-tools): Provides keyword research, live SERPs, backlink analysis, site audits, and AI visibility data through a remote MCP server. (TypeScript, official)
 - [SEOcrawl AI](https://seocrawl.ai/mcp): Hosted MCP server for Google Search Console, GA4, site audits, keyword and page analysis, SEO tasks and AI visibility tracking across AI search engines. (JavaScript, official)
 - [Seonix](https://seonix.ai/mcp): Hosted read-only MCP server for a Seonix SEO project: Search Console and GA4 rankings and clicks, site audit issues, keyword clusters, articles, and brand mentions in ChatGPT, Gemini, Claude and Perplexity answers. (Other, official)
