@@ -18210,7 +18210,7 @@
     "official": true,
     "repository": "https://github.com/capturebatch/website-screenshot-mcp-server",
     "license": "MIT",
-    "pricing": "paid",
+    "pricing": "freemium",
     "endpoints": {
       "streamableHttp": "https://mcp.capturebatch.com/mcp"
     },

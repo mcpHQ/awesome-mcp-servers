@@ -3411,7 +3411,7 @@ Capture screenshots of many web pages, schedule repeats and keep 12 months of da
 - Category: Browsers, Search, and Web Automation
 - Repository: https://github.com/capturebatch/website-screenshot-mcp-server
 - License: MIT
-- Pricing: paid
+- Pricing: freemium
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://mcp.capturebatch.com/mcp
