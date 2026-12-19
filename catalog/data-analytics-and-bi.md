@@ -4,7 +4,7 @@
 
 Analytics platforms, monitoring, and business intelligence tooling.
 
-224 servers.
+225 servers.
 
 - **<a href="https://github.com/10ml-com/perfume-finder-mcp" target="_blank" rel="noopener noreferrer">10ML Perfume Finder</a>** `Official` `Other` — Free perfume knowledge for AI assistants: notes, accords and families for 6,000+ perfumes, similar scents and decant prices. Remote, read-only, no key.  
   `perfume` `fragrance` `reference-data` `remote`
@@ -48,6 +48,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `b2b-intel` `sec-edgar` `gov-tenders` `market-intelligence` `stdio`
 - **<a href="https://apify.com/apifmcpfactory/bankofamerica-jobs-api" target="_blank" rel="noopener noreferrer">Bank of America Jobs API</a>** `Other` — Collect Bank of America job listings as JSON or CSV, with change detection and hiring reports.  
   `job-listings` `change-detection` `remote`
+- **<a href="https://barowatch.com/docs" target="_blank" rel="noopener noreferrer">BaroWatch</a>** `Official` `TypeScript` — Free hosted read-only MCP server providing 96-hour barometric pressure-drop velocity telemetry for migraine weather risk windows and local atmospheric alerts. (<a href="https://github.com/StoicEnso/barowatch-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `weather` `barometric-pressure` `migraine` `health` `remote`
 - **<a href="https://github.com/Basedash/mcp" target="_blank" rel="noopener noreferrer">Basedash MCP Server</a>** `Official` `Other` — Governed BI MCP. Ask questions of live company data and list workspace sources via OAuth.  
   `bi` `dashboards` `sql`
 - **<a href="https://github.com/batchdataco/batchdata-mcp-server" target="_blank" rel="noopener noreferrer">BatchData</a>** `Official` `Other` — Hosted MCP server for U.S. property data: property search, comps, owner skip tracing, and phone and address verification. OAuth 2.1 or API token.  

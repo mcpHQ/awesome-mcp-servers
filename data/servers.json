@@ -43216,5 +43216,32 @@
     "auth": [
       "none"
     ]
+  },
+  {
+    "name": "BaroWatch",
+    "url": "https://barowatch.com/docs",
+    "description": "Free hosted read-only MCP server providing 96-hour barometric pressure-drop velocity telemetry for migraine weather risk windows and local atmospheric alerts.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "BaroWatch",
+    "tags": [
+      "weather",
+      "barometric-pressure",
+      "migraine",
+      "health",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/StoicEnso/barowatch-mcp",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://barowatch.com/mcp"
+    },
+    "auth": [
+      "none"
+    ]
   }
 ]
