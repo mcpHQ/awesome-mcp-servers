@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1691 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1692 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1355,6 +1355,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Company Profile Evidence Review](https://apify.com/apifmcpfactory/company-profile-evidence-review): Review company links, listed websites and dated staffing figures with source evidence. (Other)
 - [Contha](https://contha.com/ai?ref=mcphq): Personal and small-business books: ask Claude what you can spend, what you owe in US tax (Schedule C) and where money went. 22 read tools, 6 write tools; it cannot move money. (Other, official)
 - [CorpusIQ](https://docs.corpusiq.io?utm_source=mcphq&utm_medium=listing): Remote MCP server for live business data: read-only retrieval across 40+ connected systems including Stripe, Shopify, QuickBooks, HubSpot and GA4, with source-cited answers and OAuth 2.1 dynamic client registration. (Other, official)
+- [Creditable](https://creditable.vc/agents): Find pre-seed and seed pitch routes, check startup credit programs and submit founder-approved projects to Creditable. (JavaScript, official)
 - [CreditUnions](https://creditunions.fyi): Query federally insured US credit unions from NCUA call report data by city and state: charter, field of membership, assets, members and branches. (TypeScript)
 - [Crevio](https://crevio.co/docs/developer/mcp): Delegate work to an AI agent that runs your small business (products, orders, customers, email, sites), or run scripts against the Crevio API and 3,000+ connected apps. (Ruby, official)
 - [CrowdWisdom Trading](https://github.com/CrowdWisdomTradingx402/crowdwisdomtrading-python): Hosted MCP server that returns a crowd sentiment score from -100 to +100 and the count of pro traders for a ticker, for today or for the week. (Python, official)
