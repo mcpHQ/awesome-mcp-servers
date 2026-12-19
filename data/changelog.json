@@ -13,6 +13,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Agent Accessibility Auditor MCP",
+        "backing": "vendor"
+      },
+      {
         "name": "AgentsChat",
         "backing": "vendor"
       },
@@ -26,6 +30,10 @@
       },
       {
         "name": "AI Site Builder",
+        "backing": "vendor"
+      },
+      {
+        "name": "AI Tooling Detector MCP",
         "backing": "vendor"
       },
       {
@@ -145,6 +153,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Clay to Instantly Smartlead Push MCP",
+        "backing": "vendor"
+      },
+      {
         "name": "ClockCC",
         "backing": "vendor"
       },
@@ -157,7 +169,15 @@
         "backing": "vendor"
       },
       {
+        "name": "Company Identity Resolver MCP",
+        "backing": "vendor"
+      },
+      {
         "name": "Company Social Presence Mapper MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Contact Classifier MCP",
         "backing": "vendor"
       },
       {
@@ -209,6 +229,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Domain Deliverability Checker MCP",
+        "backing": "vendor"
+      },
+      {
         "name": "Domain to LinkedIn URL Resolver MCP",
         "backing": "vendor"
       },
@@ -242,6 +266,10 @@
       },
       {
         "name": "EuroInvoice Shield MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Event Presence Index MCP",
         "backing": "vendor"
       },
       {
@@ -317,6 +345,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Funding & Press Signal Scanner MCP",
+        "backing": "vendor"
+      },
+      {
         "name": "Gaja Map",
         "backing": "vendor"
       },
@@ -333,6 +365,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Government Contract Award Monitor MCP",
+        "backing": "vendor"
+      },
+      {
         "name": "Green Jobs HQ",
         "backing": "vendor"
       },
@@ -346,6 +382,10 @@
       },
       {
         "name": "gripui",
+        "backing": "vendor"
+      },
+      {
+        "name": "GTM Signals Aggregator MCP",
         "backing": "vendor"
       },
       {
@@ -389,6 +429,10 @@
         "backing": "vendor"
       },
       {
+        "name": "ICP Fit Scorer MCP",
+        "backing": "vendor"
+      },
+      {
         "name": "iGaming Tools",
         "backing": "vendor"
       },
@@ -414,6 +458,10 @@
       },
       {
         "name": "Influencer Profile Scraper MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Instagram Facebook Brand Presence Mapper MCP",
         "backing": "vendor"
       },
       {
@@ -537,6 +585,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Meta Ad Library Monitor MCP",
+        "backing": "vendor"
+      },
+      {
         "name": "Mobilebox",
         "backing": "vendor"
       },
@@ -653,6 +705,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Pinterest Brand Presence Mapper MCP",
+        "backing": "vendor"
+      },
+      {
         "name": "PlayableNotes",
         "backing": "vendor"
       },
@@ -710,6 +766,10 @@
       },
       {
         "name": "proxy.monster",
+        "backing": "vendor"
+      },
+      {
+        "name": "Publication Cadence Tracker MCP",
         "backing": "vendor"
       },
       {
@@ -774,6 +834,10 @@
       },
       {
         "name": "RemoteCmd",
+        "backing": "vendor"
+      },
+      {
+        "name": "Reporting Window Finder MCP",
         "backing": "vendor"
       },
       {
@@ -945,6 +1009,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Team Page People Extractor MCP",
+        "backing": "vendor"
+      },
+      {
         "name": "Telo",
         "backing": "vendor"
       },
@@ -1045,11 +1113,23 @@
         "backing": "vendor"
       },
       {
+        "name": "Website Traffic Rank Estimator MCP",
+        "backing": "vendor"
+      },
+      {
         "name": "WeJob",
         "backing": "vendor"
       },
       {
         "name": "WordSearchClub MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Workplace Program Detector MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "X Brand Presence Mapper MCP",
         "backing": "vendor"
       },
       {
