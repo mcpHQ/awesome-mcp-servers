@@ -4,12 +4,14 @@
 
 Freight and parcel shipping, carrier rates, shipment tracking, and supply chain operations.
 
-8 servers.
+9 servers.
 
 - **<a href="https://atlasverified.ai" target="_blank" rel="noopener noreferrer">Atlas Verified</a>** `Official` `TypeScript` — Verify suppliers and certifications, review trade documents, and track shipments across global trade and logistics through Atlas Verified’s hosted MCP endpoint.  
   `trade` `logistics` `suppliers` `certifications` `shipments`
 - **<a href="https://carriershield.velagridlabs.com" target="_blank" rel="noopener noreferrer">CarrierShield MCP</a>** `Official` `TypeScript` — Verify U.S. DOT / FMCSA motor carriers, search by name or state, and batch-screen double-brokering risk signals from live FMCSA census, insurance, revocation, and crash data. (<a href="https://github.com/velagridlabs/carriershield-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `logistics` `freight` `fmcsa` `usdot` `compliance`
+- **<a href="https://incodesk.com/mcp" target="_blank" rel="noopener noreferrer">IncoDesk</a>** `Official` `JavaScript` — Remote and local MCP server for WCO HS6 tariff lookup, China USCC supplier checks, and EXW/FOB/CIF/DDP landed-cost modeling. (<a href="https://github.com/yinghang815-create/incodesk-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `hs-code` `customs` `landed-cost` `uscc` `remote`
 - **<a href="https://github.com/mothership/agent-plugins" target="_blank" rel="noopener noreferrer">Mothership</a>** `Official` `TypeScript` — Mothership LTL, FTL & Local Freight: get quotes and track shipments.  
   `freight` `logistics` `shipping` `oauth` `remote`
 - **<a href="https://packopt.xyz/mcp" target="_blank" rel="noopener noreferrer">PackOpt</a>** `Official` `Rust` — Pure-Rust 3D cartonization, 2027 UPS/FedEx 50-lb DIM-weight rating, EU PPWR Art. 24 empty-space compliance, mixed-SKU pallet Ti-Hi, and Zebra ZPL pack-slip MCP server (8 tools). (<a href="https://github.com/bittee/packopt-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
