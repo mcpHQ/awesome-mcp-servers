@@ -19526,6 +19526,33 @@
     ]
   },
   {
+    "name": "Coherta",
+    "url": "https://www.coherta.com/uk",
+    "description": "Review sales campaigns, inspect lead lists and compare LinkedIn post performance in an authorized Coherta Extended workspace.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "Coherta",
+    "tags": [
+      "sales",
+      "marketing",
+      "linkedin",
+      "analytics"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.coherta.com/mcp"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "repository": "https://github.com/Coherta/cursor"
+  },
+  {
     "name": "Lansary Company Intelligence",
     "url": "https://lansary.com/agents/",
     "description": "Hosted company intelligence on 328,886 companies across 29 sectors: dossiers, events, contracts, grants and subsidies, patents and IP, officers, filings and screening.",

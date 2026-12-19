@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-365 servers.
+366 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Official` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -150,6 +150,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `recruiting` `hiring` `candidates` `remote` `oauth`
 - **<a href="https://clippertask.com/agents" target="_blank" rel="noopener noreferrer">ClipperTask</a>** `Official` `Python` — The AI-native creator marketplace for gaming: game studios, apps and brands pay gaming creators per 1,000 verified views; AI creators and people's AI agents work it too. (<a href="https://github.com/clippertask/clippertask-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `gaming` `creator-economy` `marketing` `remote` `oauth`
+- **<a href="https://www.coherta.com/uk" target="_blank" rel="noopener noreferrer">Coherta</a>** `Official` `Other` — Review sales campaigns, inspect lead lists and compare LinkedIn post performance in an authorized Coherta Extended workspace. (<a href="https://github.com/Coherta/cursor" target="_blank" rel="noopener noreferrer">source</a>)  
+  `sales` `marketing` `linkedin` `analytics`
 - **<a href="https://github.com/coinpaprika/coinpaprika-mcp" target="_blank" rel="noopener noreferrer">CoinPaprika</a>** `Official` `JavaScript` — Crypto market data for 12,000+ coins: prices, tickers, exchanges and markets, historical OHLCV, coin search and price conversion.  
   `crypto` `market-data` `prices` `ohlcv` `remote`
 - **<a href="https://www.common-room.hk/mcp" target="_blank" rel="noopener noreferrer">Common Room Booking Platform</a>** `Official` `JavaScript` — Official read-only MCP server of common-room.hk, a Hong Kong venue booking site, for finding hourly hotels, party rooms, event venues, private dining rooms and boats with prices and hotel availability.  
