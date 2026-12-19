@@ -597,6 +597,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Moordeck",
+        "backing": "vendor"
+      },
+      {
         "name": "MyDramaDB",
         "backing": "vendor"
       },

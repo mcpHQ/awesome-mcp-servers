@@ -4,7 +4,7 @@
 
 Repositories, CI/CD, observability, and coding workflows for software teams.
 
-181 servers.
+182 servers.
 
 - **<a href="https://github.com/harness/mcp-server" target="_blank" rel="noopener noreferrer">Harness MCP Server</a>** `Vendor` `TypeScript` — Official Harness.io MCP server for CI/CD pipelines, deployments, GitOps, and platform engineering workflows.  
   `harness` `cicd` `devops`
@@ -228,6 +228,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `code-review` `mcp-governance` `skill-md` `remote`
 - **<a href="https://monitor.monis.dpdns.org" target="_blank" rel="noopener noreferrer">Moni Watch Cloud</a>** `JavaScript` — Keyless DevOps MCP server with 24h webhook catcher, instant JSON mock APIs, HTTP/TLS security-header probe, MCP endpoint probe, DNS audit, and page diff. (<a href="https://github.com/adityawirawan002/moni-watch-action" target="_blank" rel="noopener noreferrer">source</a>)  
   `devops` `webhooks` `monitoring` `http` `dns`
+- **<a href="https://moordeck.com/ai" target="_blank" rel="noopener noreferrer">Moordeck</a>** `Vendor` `Other` — Local-first isolated Chromium browser workspaces for AI agents, QA, and teams with Zero-CDP Native IPC, 12-tool Local MCP, and a 5-tool stateless remote MCP server. (<a href="https://github.com/moordeck/docs" target="_blank" rel="noopener noreferrer">source</a>)  
+  `browser` `automation` `devtools` `remote` `mcp`
 - **<a href="https://github.com/haechiwood/mcp-n8n-preflight" target="_blank" rel="noopener noreferrer">n8n Preflight</a>** `Python` — Offline, read-only lint for exported n8n workflow JSON files: run-time failure patterns, secrets and credential IDs left in before sharing, and n8n Creator Hub template checks.  
   `n8n` `lint` `workflow-automation` `secrets`
 - **<a href="https://naifgravity.com" target="_blank" rel="noopener noreferrer">NAIF Gravity</a>** `Vendor` `Other` — Hosted MCP diagnostics for API authentication, webhooks, and AI-agent integration failures, with bounded repair workflows based on sanitized evidence; free triage and optional paid repairs.  
