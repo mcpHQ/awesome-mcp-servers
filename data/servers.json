@@ -3625,6 +3625,31 @@
     ]
   },
   {
+    "name": "DexTrading",
+    "url": "https://dextrading.com/mcp",
+    "description": "Hosted read-only MCP server for on-chain copy-trading research: traders worth copying by realised profit, wallet report cards, wallet comparisons, copy squads and smart-money buys. No API key.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "DexTrading",
+    "tags": [
+      "finance",
+      "trading",
+      "crypto",
+      "remote"
+    ],
+    "official": true,
+    "pricing": "free",
+    "endpoints": {
+      "streamableHttp": "https://dextrading.com/api/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Fincept MCP",
     "url": "https://github.com/Fincept-Corporation/fincept-mcp-docs",
     "description": "Hosted MCP server for Fincept Terminal: quotes, candles, option chains, fundamentals, economic data, SEC filings, news, backtests, paper trading and 15 quant engines, with OAuth sign-in.",
@@ -15399,6 +15424,32 @@
     }
   },
   {
+    "name": "Raploom MCP",
+    "url": "https://raploom.com/llms.txt",
+    "description": "List rap-video stages and examples, draft four lyric lines, and create or read unpaid original-character video orders.",
+    "category": "ai-agents-and-memory",
+    "language": "TypeScript",
+    "provider": "Raploom",
+    "tags": [
+      "lyrics",
+      "video",
+      "rap",
+      "remote"
+    ],
+    "official": true,
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://raploom.com/mcp"
+    },
+    "verified": "2026-12-19"
+  },
+  {
     "name": "Ollama MCP Bridge",
     "url": "https://github.com/jaspertvdm/mcp-server-ollama-bridge",
     "description": "Run local Llama, Mistral, and Qwen models via Ollama through MCP.",
@@ -16476,6 +16527,39 @@
     ]
   },
   {
+    "name": "textbee",
+    "url": "https://textbee.dev/docs/agents/mcp",
+    "description": "Send and read SMS through your own Android phone and number, check delivery status, answer conversations and use saved message templates.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "textbee",
+    "tags": [
+      "sms",
+      "android",
+      "messaging",
+      "remote",
+      "oauth"
+    ],
+    "official": true,
+    "repository": "https://github.com/textbee/textbee-mcp",
+    "license": "MIT",
+    "endpoints": {
+      "streamableHttp": "https://mcp.textbee.dev/mcp"
+    },
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@textbee/mcp"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "GC Airport Transfers",
     "url": "https://gc-airporttransfers.com.au/ai-agent-gateway/",
     "description": "Private fixed-price airport and cruise transfers for Gold Coast, Brisbane and Byron Bay: live quotes, availability checks, and operator-confirmed booking requests.",
@@ -16972,6 +17056,35 @@
     ],
     "auth": [
       "oauth"
+    ]
+  },
+  {
+    "name": "Trades-Runtime",
+    "url": "https://github.com/AzielEliab/trades-runtime",
+    "description": "Local-first BYO MCP runtime for HVAC, plumbing, electrical, sewer, and cross-trades shop operations, including field-service exports; local writes are gated by operator approval, and the public read-only demo endpoint holds no tenant data.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "Community",
+    "tags": [
+      "trades",
+      "hvac",
+      "plumbing",
+      "field-service",
+      "remote"
+    ],
+    "official": false,
+    "endpoints": {
+      "streamableHttp": "https://trades-runtime.vibelock.workers.dev/mcp"
+    },
+    "repository": "https://github.com/AzielEliab/trades-runtime",
+    "license": "Apache-2.0",
+    "pricing": "free",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
     ]
   },
   {
@@ -17885,6 +17998,39 @@
       "paas"
     ],
     "official": true
+  },
+  {
+    "name": "NoviCheck",
+    "url": "https://novicheck.com/api",
+    "description": "Remote MCP server with on-chain rug alarms for Pump.fun and Flap tokens (first-block bundles, linked wallet clusters, volume bots, dev sells), real versus fake volume, and evidence-backed labels for Solana wallets.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "NoviCheck",
+    "tags": [
+      "solana",
+      "crypto",
+      "pump-fun",
+      "security",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/b-turi/novicheck-api",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://novicheck.com/mcp"
+    },
+    "install": {
+      "command": "npx",
+      "package": "novicheck-mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ]
   },
   {
     "name": "SocialTap",
@@ -18931,6 +19077,34 @@
     ]
   },
   {
+    "name": "StoreMundi MCP",
+    "url": "https://storemundi.eu/api-docs/mcp/",
+    "description": "Search European webshops by country, ecommerce platform and installed technologies, enrich company domains, find lookalikes and track technology changes and migrations through a hosted MCP server.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "StoreMundi",
+    "tags": [
+      "ecommerce",
+      "market-research",
+      "lead-generation",
+      "technographics",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/storemundi/storemundi-mcp",
+    "license": "proprietary",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth",
+      "api-key"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://storemundi.eu/mcp"
+    }
+  },
+  {
     "name": "ShortSmash",
     "url": "https://github.com/hydope/shortsmash",
     "description": "MCP server + CLI that turns a prompt into a published short video: AI script, 50-language dubbing, karaoke captions, 10 publishing platforms.",
@@ -19443,6 +19617,33 @@
     ]
   },
   {
+    "name": "Nuttle",
+    "url": "https://nuttle.dev/en/claude-code-mcp/",
+    "description": "Searches a local library of the posts with full reply threads, group chats and video transcripts you opened while browsing, and returns the original quotes; needs the Nuttle desktop app running.",
+    "category": "ai-agents-and-memory",
+    "language": "Rust",
+    "provider": "Nuttle",
+    "tags": [
+      "memory",
+      "local-first",
+      "personal-data",
+      "search"
+    ],
+    "official": true,
+    "repository": "https://github.com/shiyue1250/nuttle",
+    "license": "AGPL-3.0",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "nuttle-mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Pandex",
     "url": "https://www.pandex.io/docs",
     "description": "Official legislation and case law for AI agents (EU, UK, DE, FR, ES, NL, AT, CH and more): every past version with dates, citations linked to the passage. Remote MCP, free tier.",
@@ -19772,6 +19973,33 @@
     ],
     "auth": [
       "oauth"
+    ]
+  },
+  {
+    "name": "Customermates",
+    "url": "https://customermates.com/en/docs/mcp",
+    "description": "Open-source CRM for following up on every client conversation: read and update records, deals and knowledge base pages, and save reply drafts for review from any MCP client.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "Customermates",
+    "tags": [
+      "crm",
+      "sales",
+      "remote",
+      "oauth"
+    ],
+    "official": true,
+    "endpoints": {
+      "streamableHttp": "https://customermates.com/api/v1/mcp"
+    },
+    "repository": "https://github.com/customermates/customermates",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth",
+      "api-key"
     ]
   },
   {
@@ -21184,6 +21412,31 @@
     ]
   },
   {
+    "name": "Overdrive Lab",
+    "url": "https://overdrivelab.com/agents",
+    "description": "Research, draft, review, schedule, and rotate approved social posts for a brand, then report how they performed.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "Shifted Media Group",
+    "tags": [
+      "social-media",
+      "scheduling",
+      "publishing",
+      "remote"
+    ],
+    "official": true,
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.overdrivelab.com/mcp"
+    },
+    "verified": "2026-12-19"
+  },
+  {
     "name": "TubeText E-commerce Prices: Amazon, Taobao, AliExpress, Idealo",
     "url": "https://github.com/LMSlay/tubetext-mcp/tree/main/registry/ecommerce-prices",
     "description": "Products, prices and sellers from Amazon, Taobao/Tmall, AliExpress, TikTok Shop and Idealo (EU). Hosted on Apify (OAuth), pay per result.",
@@ -21936,6 +22189,33 @@
       "none",
       "oauth",
       "api-key"
+    ]
+  },
+  {
+    "name": "KreatorFlow",
+    "url": "https://github.com/stevensons-28/kreatorflow-mcp",
+    "description": "Hosted MCP server that makes AI videos, images, voiceovers, music, sound effects and lip sync in your own KreatorFlow account, with templates, saved characters and a free 3D shot planner.",
+    "category": "ai-agents-and-memory",
+    "language": "Other",
+    "provider": "KreatorFlow",
+    "tags": [
+      "ai-video",
+      "image-generation",
+      "video-generation",
+      "remote",
+      "oauth"
+    ],
+    "official": true,
+    "repository": "https://github.com/stevensons-28/kreatorflow-mcp",
+    "pricing": "paid",
+    "endpoints": {
+      "streamableHttp": "https://kreatorflow.ai/api/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
     ]
   },
   {
@@ -28261,6 +28541,33 @@
       "none",
       "api-key"
     ]
+  },
+  {
+    "name": "Keyword Planner Export Review",
+    "url": "https://apify.com/apifmcpfactory/keyword-demand-evidence",
+    "description": "Review authorised Google Keyword Planner exports, preserve the supplied source settings, and flag gaps in the keyword evidence.",
+    "category": "data-analytics-and-bi",
+    "language": "JavaScript",
+    "provider": "HTF Agentic",
+    "tags": [
+      "keyword-planner",
+      "seo",
+      "analytics",
+      "remote"
+    ],
+    "official": false,
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth",
+      "api-key"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=apifmcpfactory/keyword-demand-evidence"
+    },
+    "verified": "2026-12-19"
   },
   {
     "name": "NextReset MCP",

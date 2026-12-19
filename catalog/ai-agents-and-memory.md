@@ -248,6 +248,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `llm` `models` `hardware`
 - **<a href="https://quotemem.github.io/QuoteMem/" target="_blank" rel="noopener noreferrer">QuoteMem</a>** `Official` `Python` — Local long-term memory for AI agents where each memory keeps the exact quote it came from, with versioned updates, history and provenance lookup, and a two-step forget. (<a href="https://github.com/QuoteMem/QuoteMem" target="_blank" rel="noopener noreferrer">source</a>)  
   `memory` `provenance` `local-first`
+- **<a href="https://raploom.com/llms.txt" target="_blank" rel="noopener noreferrer">Raploom MCP</a>** `Official` `TypeScript` — List rap-video stages and examples, draft four lyric lines, and create or read unpaid original-character video orders.  
+  `lyrics` `video` `rap` `remote`
 - **<a href="https://readshore.app/connect-ai-assistants/" target="_blank" rel="noopener noreferrer">ReadShore</a>** `Official` `TypeScript` — Search, read and save to your own ReadShore read-later library: summaries, analysis and original text with numbered passages for citation. Adds links only; cannot delete. (<a href="https://github.com/flsteven87/readshore-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `read-later` `knowledge` `reading` `remote`
 - **<a href="https://github.com/fainir/recall" target="_blank" rel="noopener noreferrer">recall (fainir)</a>** `JavaScript` — Reads and writes Claude Code's auto memory, Markdown files with wiki-links, so Codex, Cursor and other agents share the same memories over MCP or from code.  
@@ -260,8 +262,6 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `models` `media-generation` `inference`
 - **<a href="https://runx.ai/docs/mcp" target="_blank" rel="noopener noreferrer">Runx</a>** `Official` `TypeScript` — Search and inspect portable agent skills through read-only hosted MCP; execution and signed receipts belong to Runx's Apache-2.0 local runtime.  
   `agent-skills` `discovery` `governance` `receipts` `open-source`
-- **<a href="https://getrush.ai/docs/concepts/mcp-server/" target="_blank" rel="noopener noreferrer">Rush</a>** `Official` `TypeScript` — Hand a task to a Rush agent that runs in its own cloud sandbox, then wait for it, reply to it, stop it and read its result (a pull request with checks, a report or files) through a hosted MCP server with OAuth sign-in. (<a href="https://github.com/phnx-labs/rush-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
-  `agents` `cloud` `pull-requests` `remote` `oauth`
 - **<a href="https://github.com/sandbaseai/cli" target="_blank" rel="noopener noreferrer">SandBase CLI</a>** `Official` `TypeScript` — Local MCP server that lets AI clients discover and run 2,000+ AI models and APIs through six tools.  
   `ai-models` `api-gateway` `local`
 - **<a href="https://github.com/sandbaseai/sandbase-harness" target="_blank" rel="noopener noreferrer">SandBase Harness</a>** `Official` `TypeScript` — Self-hosted MCP bridge for agent sessions, sandboxed turns, artifacts, audit, and replay.  
