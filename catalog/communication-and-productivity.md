@@ -4,7 +4,7 @@
 
 Integrate chat, email, calendars, and team collaboration tools.
 
-242 servers.
+244 servers.
 
 - **<a href="https://github.com/radres/call-me" target="_blank" rel="noopener noreferrer">/call-me</a>** `Python` — Hosted MCP server that rings the user's iPhone, reads the agent's question aloud and returns the spoken answer as text; it can also text. Needs the /call-me iPhone app (paid subscription).  
   `phone-call` `voice` `notifications` `human-in-the-loop` `ios`
@@ -354,10 +354,14 @@ Integrate chat, email, calendars, and team collaboration tools.
   `social-media` `scheduling` `publishing` `drafts` `cross-posting`
 - **<a href="https://www.revid.ai/mcp" target="_blank" rel="noopener noreferrer">Revid</a>** `Official` `TypeScript` — Official Revid server to research viral TikTok, YouTube, Instagram and X videos, make finished short-form videos with voice, captions and music, and publish or schedule them.  
   `video` `video-generation` `social-media` `remote`
+- **<a href="https://ringback.0xpi.com/" target="_blank" rel="noopener noreferrer">Ringback</a>** `Official` `JavaScript` — Estimates what missed calls cost a local service business from its own numbers and explains Ringback's missed-call text-back; customers can list their missed calls and sent texts with a personal token.  
+  `missed-calls` `sms` `small-business`
 - **<a href="https://docs.rinhelp.com/articles/98a0def1-a07d-4c34-9f19-4d168626b40c-connect-your-ai-agent" target="_blank" rel="noopener noreferrer">Rinhelp</a>** `Official` `TypeScript` — Answer, note, assign, triage and close Rinhelp help desk conversations, search knowledge, publish help center articles, and find Shopify orders and Stripe customers; refunds and cancellations wait for a teammate's approval.  
   `helpdesk` `customer-support` `shared-inbox` `help-center` `oauth`
 - **<a href="https://www.robowrite.ai/guides/robowrite-mcp" target="_blank" rel="noopener noreferrer">RoboWrite</a>** `Official` `TypeScript` — Use keyword research, competitor insights, brand voice, and context from your workspace knowledge base for editorial briefs and SEO/GEO content generation, or find and revise saved Markdown drafts. (<a href="https://github.com/RoboAdApp/robowrite-plugin" target="_blank" rel="noopener noreferrer">source</a>)  
   `seo` `geo` `keyword-research` `competitor-research` `rag`
+- **<a href="https://scholar.0xpi.com/" target="_blank" rel="noopener noreferrer">Scholarize</a>** `Official` `JavaScript` — Study tools for students over MCP: study plans, thesis statements, citations and an AI tutor from Scholarize.  
+  `education` `study` `citations` `students`
 - **<a href="https://scrapeatlas.com/mcp/" target="_blank" rel="noopener noreferrer">ScrapeAtlas</a>** `Official` `Other` — Hosted MCP server for public social media and marketplace data from 60 platforms, returned as JSON, with 435 documented endpoints. (<a href="https://github.com/ScrapeAtlas/social-media-agent-skills" target="_blank" rel="noopener noreferrer">source</a>)  
   `social-media` `data` `research` `remote`
 - **<a href="https://script.it/MCP/" target="_blank" rel="noopener noreferrer">Script.it</a>** `Official` `Python` — Remote MCP server that turns agent tasks into cloud automations: every step is code with its input and output saved, run on a schedule, webhook or app event. (<a href="https://github.com/script-it/cli" target="_blank" rel="noopener noreferrer">source</a>)  
