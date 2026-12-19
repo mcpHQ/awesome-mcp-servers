@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1738 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1739 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -24910,6 +24910,24 @@ Generate PDFs, screenshots, images, QR codes and short links, and validate email
 - Transport: streamable-http
 - Auth: oauth, api-key
 - Streamable HTTP endpoint: https://onesimpleapi.com/mcp
+
+### OpenClips MCP
+
+Official hosted MCP server for OpenClips that generates AI videos, images and ads, with the exact credit cost shown before each render.
+
+- URL: https://openclips.ai/mcp/
+- Language: Python
+- Provider: OpenClips (Coinis)
+- Official: yes
+- Tags: ai-video, image-generation, marketing, remote
+- Category: Utilities and Examples
+- Repository: https://github.com/openclips/skills
+- License: MIT
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: oauth
+- Verified: 2026-12-19
+- Streamable HTTP endpoint: https://mcp.openclips.ai
 
 ### papergarden
 

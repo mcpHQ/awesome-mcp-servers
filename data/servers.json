@@ -20147,6 +20147,34 @@
     "verified": "2026-12-19"
   },
   {
+    "name": "OpenClips MCP",
+    "url": "https://openclips.ai/mcp/",
+    "description": "Official hosted MCP server for OpenClips that generates AI videos, images and ads, with the exact credit cost shown before each render.",
+    "category": "utilities-and-examples",
+    "language": "Python",
+    "provider": "OpenClips (Coinis)",
+    "tags": [
+      "ai-video",
+      "image-generation",
+      "marketing",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/openclips/skills",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.openclips.ai"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "verified": "2026-12-19"
+  },
+  {
     "name": "mcp-code-mode",
     "url": "https://github.com/sontoriyama/mcp-code-mode",
     "description": "Zero-dependency MCP Code Mode bridge (stdio + Streamable HTTP/SSE, Node.js >=20 & Bun) that collapses upstream MCP servers into run_code + read_spill and batches MCP or CLI calls in one turn.",

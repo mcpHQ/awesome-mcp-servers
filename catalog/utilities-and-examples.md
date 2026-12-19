@@ -4,7 +4,7 @@
 
 Helpful utilities, templates, and starter servers for learning MCP.
 
-110 servers.
+111 servers.
 
 - **<a href="https://www.npmjs.com/package/@500toolbox/mcp" target="_blank" rel="noopener noreferrer">500Toolbox</a>** `Official` `JavaScript` — Hosted MCP server exposing 30 tools for PDF and image processing, file and data conversion, web and SEO checks, text and developer utilities, and calculators.  
   `pdf` `image-processing` `file-conversion` `seo` `calculators`
@@ -154,6 +154,8 @@ Helpful utilities, templates, and starter servers for learning MCP.
   `automotive` `obd2` `diagnostics`
 - **<a href="https://onesimpleapi.com/docs/mcp" target="_blank" rel="noopener noreferrer">OneSimpleAPI</a>** `Official` `PHP` — Generate PDFs, screenshots, images, QR codes and short links, and validate emails through an official hosted MCP endpoint.  
   `pdf` `images` `screenshots` `qr-codes` `url-shortener`
+- **<a href="https://openclips.ai/mcp/" target="_blank" rel="noopener noreferrer">OpenClips MCP</a>** `Official` `Python` — Official hosted MCP server for OpenClips that generates AI videos, images and ads, with the exact credit cost shown before each render. (<a href="https://github.com/openclips/skills" target="_blank" rel="noopener noreferrer">source</a>)  
+  `ai-video` `image-generation` `marketing` `remote`
 - **<a href="https://papergarden.ai/skill.md" target="_blank" rel="noopener noreferrer">papergarden</a>** `Official` `Other` — Hosted MCP server for making a personalized illustrated book in a chat, with the people in it painted from your photos, and ordering it as a printed hardcover. (<a href="https://github.com/ocluf/papergarden-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `illustrated-books` `image-generation` `print-on-demand` `remote`
 - **<a href="https://github.com/SikamikanikoBG/patzer" target="_blank" rel="noopener noreferrer">Patzer</a>** `TypeScript` — Read-only local MCP server for a self-hosted Patzer instance: list your saved chess games, read game details with the bundled Stockfish analysis, and fetch an existing review.  
