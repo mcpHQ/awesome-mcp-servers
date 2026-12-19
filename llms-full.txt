@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1751 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1752 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -21301,6 +21301,23 @@ Remote MCP server for small business and rental accounting: ask about your books
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://ledgorithm.com/api/mcp
+
+### LevelPDF MCP
+
+Validate European EN 16931 e-invoices (XRechnung, Factur-X PDF/A-3b, Peppol, KSeF, FatturaPA, Facturae), verify offline 9-country EU VAT and Peppol EAS check digits, and generate SEPA IBAN and GiroCode QR payloads.
+
+- URL: https://github.com/francis-lhj1994/levelpdf-mcp
+- Language: JavaScript
+- Provider: LevelPDF
+- Official: yes
+- Tags: e-invoicing, en-16931, eu-vat, peppol, sepa
+- Category: Finance, Commerce, and Business Apps
+- License: MIT
+- Pricing: free
+- Transport: stdio, streamable-http
+- Auth: none, api-key
+- Install: docker ghcr.io/francis-lhj1994/levelpdf-mcp:latest
+- Streamable HTTP endpoint: https://levelpdf.com/mcp
 
 ### Lexio
 
