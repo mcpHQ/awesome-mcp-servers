@@ -20131,6 +20131,31 @@
     "verified": "2026-12-19"
   },
   {
+    "name": "Awesome Directory MCP",
+    "url": "https://github.com/buttercannfly/awesome-directory-mcp",
+    "description": "Search and pre-flight check open-source project eligibility across 11 CI-curated awesome directories (1,124 live-verified entries).",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "JavaScript",
+    "provider": "buttercannfly",
+    "tags": [
+      "awesome-list",
+      "directory",
+      "discovery",
+      "ci",
+      "open-source"
+    ],
+    "official": false,
+    "repository": "https://github.com/buttercannfly/awesome-directory-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Myrlin Studio",
     "url": "https://myrlin.io/docs/mcp",
     "description": "Remote MCP server for building, editing, animating, and exporting 3D models for Minecraft, Hytale, and 3D printing via Myrlin Core 2.8.",

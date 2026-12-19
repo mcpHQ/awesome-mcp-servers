@@ -4,7 +4,7 @@
 
 Repositories, CI/CD, observability, and coding workflows for software teams.
 
-177 servers.
+178 servers.
 
 - **<a href="https://github.com/harness/mcp-server" target="_blank" rel="noopener noreferrer">Harness MCP Server</a>** `Official` `TypeScript` — Official Harness.io MCP server for CI/CD pipelines, deployments, GitOps, and platform engineering workflows.  
   `harness` `cicd` `devops`
@@ -52,6 +52,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `claude-md` `agents-md` `linting` `prompt-injection` `markdown`
 - **<a href="https://github.com/diego-alexsander/auttickn-skill" target="_blank" rel="noopener noreferrer">auttickn</a>** `Official` `TypeScript` — Hosted MCP server that records a narrated tutorial video and a help article with one screenshot per step of a feature, on your published app, from steps your coding agent declares.  
   `tutorial` `documentation` `video` `remote` `oauth`
+- **<a href="https://github.com/buttercannfly/awesome-directory-mcp" target="_blank" rel="noopener noreferrer">Awesome Directory MCP</a>** `JavaScript` — Search and pre-flight check open-source project eligibility across 11 CI-curated awesome directories (1,124 live-verified entries).  
+  `awesome-list` `directory` `discovery` `ci` `open-source`
 - **<a href="https://github.com/sandikodev/awesome-virtualbox-mcp" target="_blank" rel="noopener noreferrer">awesome-virtualbox-mcp</a>** `TypeScript` — Read-only MCP discovery server that compares community VirtualBox MCP servers by activity, features, client support, and blind spots.  
   `virtualbox` `mcp` `discovery` `read-only` `landscape`
 - **<a href="https://github.com/Necmttn/ax" target="_blank" rel="noopener noreferrer">ax</a>** `TypeScript` — Local-first MCP server for querying coding-agent sessions, tool calls, skills, and costs.  
