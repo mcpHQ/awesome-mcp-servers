@@ -18815,6 +18815,36 @@
     ]
   },
   {
+    "name": "Prosode",
+    "url": "https://prosode.dev/docs",
+    "description": "Open-source writing-voice LoRA engine and MCP server that trains private pre-RLHF adapters on 20-200 real samples and renders drafts in your voice with NLI fact verification.",
+    "category": "communication-and-productivity",
+    "language": "Python",
+    "provider": "Thalient Labs Inc.",
+    "tags": [
+      "writing",
+      "voice",
+      "lora",
+      "fine-tuning",
+      "oauth"
+    ],
+    "official": true,
+    "repository": "https://github.com/jordan-gibbs/prosode",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "auth": [
+      "oauth",
+      "api-key"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://prosode.dev/v1/mcp"
+    }
+  },
+  {
     "name": "MCPMails",
     "url": "https://mcpmails.com/docs",
     "description": "Hosted MCP for USPS physical mail and agent email: quotes, postcards, letters, Certified Mail, EDDM, and custom-domain inboxes. Quotes need no key; sending uses an API key or x402.",
