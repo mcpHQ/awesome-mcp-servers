@@ -4,7 +4,7 @@
 
 Browse the web, scrape content, search, and automate browser interactions.
 
-176 servers.
+178 servers.
 
 - **<a href="https://github.com/2captcha/2captcha-mcp" target="_blank" rel="noopener noreferrer">2Captcha MCP</a>** `Official` `JavaScript` — Scrape pages past anti-bot protection, parse marketplaces into JSON, automate a browser, and solve CAPTCHAs.  
   `scraping` `web` `browser-automation` `captcha`
@@ -82,6 +82,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `games` `search` `browser-games`
 - **<a href="https://cheaterbusting.com/agents.md" target="_blank" rel="noopener noreferrer">CheaterBusting</a>** `Official` `JavaScript` — Checks Tinder, Bumble, Hinge and 9 more dating apps for a public profile matching a photo, name, age and city: plans, apps covered, how it works, and the start link. Read-only, no sign-in. (<a href="https://github.com/MindCraftersGroup/cheaterbusting-plugin" target="_blank" rel="noopener noreferrer">source</a>)  
   `dating` `search` `lifestyle` `remote`
+- **<a href="https://mcp.chinaindustryintel.com/developers/mcp/" target="_blank" rel="noopener noreferrer">China Industry Intel</a>** `Official` `Other` — Hosted server for independent intelligence on China's industrial economy (EVs, robotics, AI, semiconductors), with article search, summaries and company profiles. Public beta: Oct 2026 snapshot (3 articles, 2 companies), not a live feed.  
+  `china` `industry` `news` `company-profiles` `remote`
 - **<a href="https://github.com/ChromeDevTools/chrome-devtools-mcp" target="_blank" rel="noopener noreferrer">Chrome DevTools MCP</a>** `Official` `TypeScript` — Control and inspect Chrome through DevTools protocol for debugging and automation.  
   `chrome` `devtools` `debugging`
 - **<a href="https://github.com/xiaokillua/chrome-mcp-bridge/blob/main/docs/INSTALL.md" target="_blank" rel="noopener noreferrer">Chrome MCP Bridge</a>** `TypeScript` — Use MCP to read, scroll, fill forms and inspect diagnostics in assigned tabs in an existing Chrome profile. (<a href="https://github.com/xiaokillua/chrome-mcp-bridge" target="_blank" rel="noopener noreferrer">source</a>)  
@@ -226,6 +228,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `live-music` `venues` `touring` `directory` `remote`
 - **<a href="https://okdata.online/mcp/?src=gh-list-mcphq" target="_blank" rel="noopener noreferrer">okdata</a>** `Official` `TypeScript` — Remote MCP server for public posts, comments, profiles, search results and trending lists from TikTok, YouTube, X, Instagram, Reddit, RedNote, Douyin, WeChat and other platforms, paid per call. (<a href="https://github.com/okdataapi/okdata" target="_blank" rel="noopener noreferrer">source</a>)  
   `social-media` `tiktok` `xiaohongshu` `douyin` `remote`
+- **<a href="https://github.com/Alexanderhe1212/open-backlink-kit" target="_blank" rel="noopener noreferrer">Open Backlink Kit</a>** `JavaScript` — Zero-dependency local stdio MCP server with 7 tools for SEO and GEO auditing, whole-site crawling, official search standards sync, and white-hat backlink discovery.  
+  `seo` `geo` `auditing` `backlinks` `crawler`
 - **<a href="https://github.com/kaneliu120/opendata-best-web-data-mcp" target="_blank" rel="noopener noreferrer">OpenData Best Web Data</a>** `Official` `Python` — Remote MCP server with 298 tools for real-time structured data from 170 public websites (ecommerce, travel, jobs, real estate, local business). Pay per call in USDC via x402, priced per row; no account or API key.  
   `web-data` `structured-data` `x402` `ecommerce` `real-estate`
 - **<a href="https://mcp.outscraper.com/" target="_blank" rel="noopener noreferrer">Outscraper MCP</a>** `Official` `TypeScript` — Business catalog search, Google Maps scraping, reviews, and enrichment through a local Node bridge using an API key or the hosted OAuth MCP endpoint. (<a href="https://github.com/outscraper/outscraper-mcp-server" target="_blank" rel="noopener noreferrer">source</a>)  

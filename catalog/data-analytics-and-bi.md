@@ -4,7 +4,7 @@
 
 Analytics platforms, monitoring, and business intelligence tooling.
 
-211 servers.
+213 servers.
 
 - **<a href="https://github.com/10ml-com/perfume-finder-mcp" target="_blank" rel="noopener noreferrer">10ML Perfume Finder</a>** `Official` `Other` — Free perfume knowledge for AI assistants: notes, accords and families for 6,000+ perfumes, similar scents and decant prices. Remote, read-only, no key.  
   `perfume` `fragrance` `reference-data` `remote`
@@ -188,6 +188,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `session-replay` `heatmaps` `web-analytics` `debugging`
 - **<a href="https://hospitalaid.org/for-ai/" target="_blank" rel="noopener noreferrer">HospitalAid</a>** `Official` `JavaScript` — Free, read-only lookup of US hospital charity care policies and health center sliding fees, with a source link for each number. Five tools find facilities, estimate eligibility, show the policy and the steps to apply.  
   `healthcare` `hospital-bills` `charity-care` `public-data` `remote`
+- **<a href="https://github.com/FlicLabs/humanoids-mcp" target="_blank" rel="noopener noreferrer">HUMANOIDS.ORG</a>** `Official` `Other` — Zero-auth remote MCP server for humanoid robotics research: 1,640 robotics companies, 66 humanoid dossiers, 1,619 datasheet-verified parts, actuator and battery sizing, BOM audits and fleet ROI.  
+  `robotics` `humanoid-robots` `hardware` `remote`
 - **<a href="https://i-gaming.tools/" target="_blank" rel="noopener noreferrer">iGaming Tools</a>** `Official` `Other` — Read online slot specs, slot provider profiles, gambling regulators, and iGaming industry news without an API key. (<a href="https://github.com/igamingtools/igaming-tools-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `igaming` `slots` `regulators` `remote`
 - **<a href="https://apify.com/apifmcpfactory/htf-instagram-discovery" target="_blank" rel="noopener noreferrer">Instagram Content Test Planner</a>** `Other` — Compare two public Instagram feeds, plan format tests and review three post pairs after publishing.  
@@ -352,6 +354,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `poker` `game-theory` `analytics` `sports` `remote`
 - **<a href="https://github.com/socialityio/sociality-mcp" target="_blank" rel="noopener noreferrer">Sociality MCP</a>** `Official` `Other` — Hosted OAuth MCP server from Sociality.io for social media analytics, post insights, and competitor benchmarking across Facebook, X, Instagram, YouTube, LinkedIn, and TikTok.  
   `social-media` `analytics` `competitor-analysis` `marketing` `oauth`
+- **<a href="https://sohomap.cc/open-data" target="_blank" rel="noopener noreferrer">Soho Houses Map</a>** `Official` `JavaScript` — Remote and local server over open data on every Soho House worldwide, open and announced: coordinates, nearest Houses to a point, where to stay nearby, 2027 city plans and multi-House trips. Read-only, no key. (<a href="https://github.com/founden-bot/soho-houses-locations" target="_blank" rel="noopener noreferrer">source</a>)  
+  `travel` `maps` `geojson` `open-data` `remote`
 - **<a href="https://sourcey.com/mcp" target="_blank" rel="noopener noreferrer">Sourcey</a>** `Official` `TypeScript` — Search startup credits and offers, and inspect evidence-backed Agent Readiness report cards in Sourcey's public record.  
   `startup-credits` `company-data` `agent-readiness` `evidence`
 - **<a href="https://apify.com/publicrecords/sports-odds-api" target="_blank" rel="noopener noreferrer">Sports Odds API (BetRivers, Unibet &amp; 22 more books)</a>** `JavaScript` — Live odds from 24 Kambi-powered sportsbooks in one call, including BetRivers (12 US states + Ontario), Unibet, Paf, Svenska Spel and ATG, with every book's price and the best price per outcome; pay per call.  
