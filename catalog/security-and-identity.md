@@ -4,7 +4,7 @@
 
 Secrets, vulnerability scanning, authentication, and security operations.
 
-75 servers.
+76 servers.
 
 - **<a href="https://github.com/CakeRepository/1Password-MCP" target="_blank" rel="noopener noreferrer">1Password MCP Server</a>** `Go` — Community-maintained integration for accessing 1Password vault items in agent workflows.  
   `secrets` `passwords` `vault`
@@ -104,6 +104,8 @@ Secrets, vulnerability scanning, authentication, and security operations.
   `penetration-testing` `security-headers` `security-audit` `remote`
 - **<a href="https://pentestcompare.com/developers/" target="_blank" rel="noopener noreferrer">PentestCompare MCP</a>** `Official` `JavaScript` — Search and read PentestCompare, filter penetration testing providers, and read provider profiles. (<a href="https://github.com/Excession-Labs/mcp-servers" target="_blank" rel="noopener noreferrer">source</a>)  
   `penetration-testing` `security-providers` `directory` `remote`
+- **<a href="https://github.com/PQBlocks/pqblocks-mcp" target="_blank" rel="noopener noreferrer">PQBlocks MCP</a>** `Official` `Python` — Read-only MCP server that recommends a PQBlocks post-quantum cryptography package for a task and returns its install line and quickstart.  
+  `post-quantum` `cryptography` `pqc`
 - **<a href="https://github.com/KhomDev/priorart" target="_blank" rel="noopener noreferrer">priorart</a>** `Rust` — Local stdio MCP and CLI that searches audit reports and public write-ups for prior art and duplicate findings. Search and the MCP server read saved files only; priorart fetch is the one command that uses the network.  
   `security` `audit` `smart-contracts` `stdio`
 - **<a href="https://github.com/layervai/qurl-mcp" target="_blank" rel="noopener noreferrer">qURL</a>** `Official` `TypeScript` — Mint, resolve, audit, and rotate scope-limited expiring access links (qURLs) for AI agents.  
