@@ -19472,6 +19472,31 @@
     ]
   },
   {
+    "name": "RuleForge MCP",
+    "url": "https://github.com/Dreamt-Deer-Waking-Fish/ruleforge-mcp",
+    "description": "Local stdio MCP server and CI CLI that audits .cursor/rules, CLAUDE.md, AGENTS.md, and mcp.json for rule conflicts, token bloat, missing guardrails, and leaked secrets.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "TypeScript",
+    "provider": "NovaDev Studio",
+    "tags": [
+      "mcp",
+      "linter",
+      "cursor-rules",
+      "agents-md",
+      "security"
+    ],
+    "official": false,
+    "repository": "https://github.com/Dreamt-Deer-Waking-Fish/ruleforge-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "OffMedian",
     "url": "https://offmedian.com/agent",
     "description": "Find English and Chinese posts on X that outperform each creator’s usual reach and compare when topics trend in each language.",
