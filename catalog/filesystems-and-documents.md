@@ -4,7 +4,7 @@
 
 Read and write files, convert documents, and connect to knowledge bases.
 
-55 servers.
+56 servers.
 
 - **<a href="https://getwold.com" target="_blank" rel="noopener noreferrer">3Q Tools</a>** `Official` `JavaScript` — Buy-once Windows PDF and Excel tools with no subscription: 36 offline PDF commands and 8 auto-calculating spreadsheet templates, each with a direct checkout link.  
   `pdf` `excel` `documents` `offline` `remote`
@@ -40,6 +40,8 @@ Read and write files, convert documents, and connect to knowledge bases.
   `pdf` `document-generation` `form-filling` `invoice`
 - **<a href="https://drop.space/en/agent-file-transfer/#desktop-or-remote-mcp" target="_blank" rel="noopener noreferrer">DROP File Transfer</a>** `Official` `TypeScript` — Send selected files, collect client uploads through file requests, and share approved results from an agent with expiring download links.  
   `file-transfer` `file-requests` `client-uploads`
+- **<a href="https://taibaosen.github.io/editorial-doc-mcp/" target="_blank" rel="noopener noreferrer">Editorial Doc MCP</a>** `Official` `Python` — Generate 300 DPI CJK/Latin editorial charts, 16:9 PPTX decks, executive DOCX reports, and formula-driven XLSX workbooks via MCP stdio. (<a href="https://github.com/taibaosen/editorial-doc-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `pptx` `docx` `xlsx` `charts` `documents`
 - **<a href="https://github.com/fastocr-org/fastocr-mcp" target="_blank" rel="noopener noreferrer">FastOCR MCP</a>** `Official` `Python` — OCR local PDF files through the FastOCR API and check API balance from MCP clients.  
   `ocr` `pdf` `documents`
 - **<a href="https://genppt.com" target="_blank" rel="noopener noreferrer">GenPPT</a>** `Official` `TypeScript` — Generate AI slide decks and pitch decks from a prompt and export native PowerPoint (.pptx) and PDF files. (<a href="https://github.com/Illyism/genppt-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
