@@ -4,7 +4,7 @@
 
 Helpful utilities, templates, and starter servers for learning MCP.
 
-109 servers.
+114 servers.
 
 - **<a href="https://www.npmjs.com/package/@500toolbox/mcp" target="_blank" rel="noopener noreferrer">500Toolbox</a>** `Official` `JavaScript` — Hosted MCP server exposing 30 tools for PDF and image processing, file and data conversion, web and SEO checks, text and developer utilities, and calculators.  
   `pdf` `image-processing` `file-conversion` `seo` `calculators`
@@ -68,6 +68,8 @@ Helpful utilities, templates, and starter servers for learning MCP.
   `floor-plans` `architecture` `cad` `remote` `oauth`
 - **<a href="https://fotosize.com/docs/mcp" target="_blank" rel="noopener noreferrer">fotosize</a>** `Official` `TypeScript` — Read-only lookup of passport, visa and ID photo specs (photo size, head height, background color) checked against official sources.  
   `photo-specs` `passport` `visa` `remote`
+- **<a href="https://gajamap.com/developers/" target="_blank" rel="noopener noreferrer">Gaja Map</a>** `Official` `Other` — Korea place search, geocoding, and transit, walking, and driving directions in Korean and English, from open data licensed for AI use. (<a href="https://github.com/silver-flight-group/gajamap-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `maps` `korea` `transit` `geocoding` `remote`
 - **<a href="https://github.com/igormel81/genealogy-mcp" target="_blank" rel="noopener noreferrer">genealogy-mcp</a>** `Python` — Family history research with 79 archives and databases, name variants, historical calendars, evidence checks, GEDCOM audit, and archive-request drafts. Runs locally without API keys or network requests.  
   `genealogy` `family-history` `archives` `gedcom` `evidence`
 - **<a href="https://github.com/AETHER-CORE1219/genesis-astro-mcp" target="_blank" rel="noopener noreferrer">GenesisCore Astrology</a>** `Other` — Remote MCP server for Western (tropical) and Vedic (sidereal, Lahiri) astrology calculations: signs, nakshatra, ascendant, retrogrades and ingresses.  
@@ -154,6 +156,8 @@ Helpful utilities, templates, and starter servers for learning MCP.
   `automotive` `obd2` `diagnostics`
 - **<a href="https://onesimpleapi.com/docs/mcp" target="_blank" rel="noopener noreferrer">OneSimpleAPI</a>** `Official` `PHP` — Generate PDFs, screenshots, images, QR codes and short links, and validate emails through an official hosted MCP endpoint.  
   `pdf` `images` `screenshots` `qr-codes` `url-shortener`
+- **<a href="https://openclips.ai/mcp/" target="_blank" rel="noopener noreferrer">OpenClips MCP</a>** `Official` `Python` — Official hosted MCP server for OpenClips that generates AI videos, images and ads, with the exact credit cost shown before each render. (<a href="https://github.com/openclips/skills" target="_blank" rel="noopener noreferrer">source</a>)  
+  `ai-video` `image-generation` `marketing` `remote`
 - **<a href="https://papergarden.ai/skill.md" target="_blank" rel="noopener noreferrer">papergarden</a>** `Official` `Other` — Hosted MCP server for making a personalized illustrated book in a chat, with the people in it painted from your photos, and ordering it as a printed hardcover. (<a href="https://github.com/ocluf/papergarden-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `illustrated-books` `image-generation` `print-on-demand` `remote`
 - **<a href="https://github.com/SikamikanikoBG/patzer" target="_blank" rel="noopener noreferrer">Patzer</a>** `TypeScript` — Read-only local MCP server for a self-hosted Patzer instance: list your saved chess games, read game details with the bundled Stockfish analysis, and fetch an existing review.  
@@ -182,8 +186,12 @@ Helpful utilities, templates, and starter servers for learning MCP.
   `stadiums` `arenas` `concerts` `3d` `seating-charts`
 - **<a href="https://github.com/sliktrip/slicktrip-mcp" target="_blank" rel="noopener noreferrer">SlickTrip</a>** `Official` `Python` — Live flight, hotel and seat prices, cheapest-day calendars, and price-drop and seat alerts by email or text; hosted, with OAuth sign-in.  
   `travel` `flights` `hotels` `price-alerts` `oauth`
+- **<a href="https://nova.civai.co/agent/slidegen-agent" target="_blank" rel="noopener noreferrer">Slidegen Agent by Nova (CIVAI)</a>** `Official` `Other` — Hosted MCP server that generates single images, slide graphics and sets of matching graphics from a text prompt. (<a href="https://github.com/civai-technologies/slidegen-agent-mcp-by-nova-civai" target="_blank" rel="noopener noreferrer">source</a>)  
+  `images` `slides` `graphics` `remote`
 - **<a href="https://github.com/snenenenenenene/stadiq-mcp-server" target="_blank" rel="noopener noreferrer">Stadiq</a>** `JavaScript` — Road works, De Lijn transit disruptions, air quality and briefings for any point in Flanders and Brussels.  
   `traffic` `air-quality` `belgium` `transit`
+- **<a href="https://stlify.ai/3d-printing-mcp" target="_blank" rel="noopener noreferrer">Stlify AI</a>** `Official` `Other` — Remote MCP server that turns one photo or one sentence into a 3D model with STL, OBJ and GLB downloads, quoting the credit price before each model and searching a free STL library.  
+  `3d-printing` `image-to-3d` `text-to-3d` `stl` `remote`
 - **<a href="https://github.com/kimoribot/symlink-mcp" target="_blank" rel="noopener noreferrer">Symlink Data</a>** `Official` `Python` — Hosted remote MCP server for the Symlink Data API: weather, ZIP lookup, geocoding, holidays, VIN decode, recalls, FX, and tides through a free bring-your-own API key.  
   `weather` `geocoding` `data-api` `remote`
 - **<a href="https://github.com/lewismvaughan/tablejourney-mcp" target="_blank" rel="noopener noreferrer">TableJourney</a>** `Official` `Python` — Where to eat in 222 cities, signature dishes, and dates of the next edition of 1,480 food festivals, each place with the source it was checked against; hosted, no auth.  
@@ -202,6 +210,8 @@ Helpful utilities, templates, and starter servers for learning MCP.
   `immigration` `visas` `travel` `remote`
 - **<a href="https://www.typematchup.org/about" target="_blank" rel="noopener noreferrer">TypeMatchup</a>** `TypeScript` — Looks up Pokémon and calculates attack multipliers and defensive profiles for single or dual types. (<a href="https://github.com/lincyang720/type-chart-calculator" target="_blank" rel="noopener noreferrer">source</a>)  
   `pokemon` `gaming` `type-effectiveness`
+- **<a href="https://typeza.ai/ai-assistants" target="_blank" rel="noopener noreferrer">Typeza</a>** `Official` `Other` — Runs the Typeza socionics personality test in chat and explains how two personality types get along.  
+  `personality` `relationships` `socionics` `remote`
 - **<a href="https://unmerge.app/docs/mcp" target="_blank" rel="noopener noreferrer">Unmerge</a>** `Official` `TypeScript` — Split a flat image into separate transparent PNG layers through a remote MCP server; pay with Unmerge credits via API key. (<a href="https://github.com/unmerge-app/unmerge-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `image-editing` `png-layers` `transparency` `remote`
 - **<a href="https://valmera.io/mcp" target="_blank" rel="noopener noreferrer">Valmera MCP Server</a>** `Official` `Python` — Edit existing video footage through an OAuth-authenticated MCP connection, review cuts and captions, request revisions, and export a finished MP4. (<a href="https://github.com/ABO3SKRALMASAOODI/valmera-mcp" target="_blank" rel="noopener noreferrer">source</a>)  

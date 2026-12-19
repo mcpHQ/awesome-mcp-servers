@@ -4,7 +4,7 @@
 
 Integrate chat, email, calendars, and team collaboration tools.
 
-244 servers.
+247 servers.
 
 - **<a href="https://github.com/radres/call-me" target="_blank" rel="noopener noreferrer">/call-me</a>** `Python` — Hosted MCP server that rings the user's iPhone, reads the agent's question aloud and returns the spoken answer as text; it can also text. Needs the /call-me iPhone app (paid subscription).  
   `phone-call` `voice` `notifications` `human-in-the-loop` `ios`
@@ -186,12 +186,16 @@ Integrate chat, email, calendars, and team collaboration tools.
   `education` `tutoring` `booking` `remote`
 - **<a href="https://juncts.com/docs/mcp-cloud-connectors?utm_source=mcphq&amp;utm_medium=directory&amp;utm_campaign=authority" target="_blank" rel="noopener noreferrer">Juncts</a>** `Official` `TypeScript` — Hosted MCP server for a LinkedIn, X, Instagram, WhatsApp and Telegram inbox: read, search and label conversations and save reply drafts. Needs the Juncts inbox open in a desktop browser.  
   `inbox` `messaging` `linkedin` `whatsapp` `oauth`
+- **<a href="https://justbacked.com/developers" target="_blank" rel="noopener noreferrer">JustBacked</a>** `Official` `Other` — Search and track open roles at venture-backed startups that raised in the last six months, with the round, investors, pay, application questions and a job tracker. (<a href="https://github.com/williamhsu/justbacked-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `jobs` `startups` `venture-capital` `job-search` `remote`
 - **<a href="https://kanbanmcp.com/docs/connect" target="_blank" rel="noopener noreferrer">KanbanMCP</a>** `Official` `Other` — Hosted kanban board with a remote MCP server where AI agents claim cards, check in while they work, and hand off with notes.  
   `kanban` `project-management` `multi-agent` `remote`
 - **<a href="https://github.com/open-kanvas/kanvas" target="_blank" rel="noopener noreferrer">Kanvas</a>** `TypeScript` — Gives an AI agent a screen in any browser to show tables, dashboards and diagrams.  
   `visualization` `display` `dashboard` `remote`
 - **<a href="https://onkeiki.com/content/imessage-api-for-ai-products" target="_blank" rel="noopener noreferrer">Keiki</a>** `Official` `TypeScript` — Hosted MCP server that lets an agent text people over iMessage: share an sms: link, wait for the next message, read and reply to messages, and send tapbacks, stickers and files natively.  
   `imessage` `messaging` `sms` `remote`
+- **<a href="https://kitetasks.com/mcp" target="_blank" rel="noopener noreferrer">KiteTasks</a>** `Official` `TypeScript` — Hosted server for Google Tasks and read-only Google Calendar: plan a day around your events, and list, search, create, update, complete, move and delete tasks; Google OAuth sign-in, free. (<a href="https://github.com/Kitetasks/kitetasks-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `google-tasks` `google-calendar` `tasks` `remote` `oauth`
 - **<a href="https://kreatix.cc/ai-agents/" target="_blank" rel="noopener noreferrer">Kreatix</a>** `Official` `JavaScript` — Hosted MCP server to schedule a video or text post on many Instagram, TikTok, YouTube, Facebook, X, LinkedIn and Pinterest accounts or page groups, move or cancel planned posts, and read view and follower stats. (<a href="https://github.com/abrahimceylan/kreatix-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `social-media` `scheduling` `publishing` `remote`
 - **<a href="https://help.lemlist.com/en/articles/13728466-set-up-the-lemlist-mcp-server-in-your-llm-client-oauth-or-api-key" target="_blank" rel="noopener noreferrer">lemlist</a>** `Official` `TypeScript` — Official hosted lemlist server: run multichannel outreach campaigns, build email and LinkedIn sequences, add and search leads, read campaign stats and check sending-domain deliverability; OAuth or API key. (<a href="https://github.com/l3mpire/lemlist-plugin" target="_blank" rel="noopener noreferrer">source</a>)  
@@ -396,6 +400,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `social-media` `scheduling` `marketing` `remote`
 - **<a href="https://www.socialfaktory.com/docs/mcp" target="_blank" rel="noopener noreferrer">SocialFaktory</a>** `Official` `Other` — Social media MCP server: write posts in a brand's voice, generate short video, and schedule or publish on TikTok, Instagram, YouTube, X, LinkedIn, Facebook, Pinterest and Threads. (<a href="https://github.com/socialfaktory/socialfaktory-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `social-media` `content-scheduling` `video-generation` `brand-voice` `remote`
+- **<a href="https://www.spacesos.com/mcp" target="_blank" rel="noopener noreferrer">Spaces</a>** `Official` `Other` — Read and answer Instagram, WhatsApp, LinkedIn and Messenger chats, with pacing and recommended daily and hourly limits. (<a href="https://github.com/spacesOS-com/spaces-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `whatsapp` `instagram` `linkedin` `messenger` `remote`
 - **<a href="https://spclips.com/connector" target="_blank" rel="noopener noreferrer">SPclips</a>** `Official` `TypeScript` — Turn Twitch and Kick clips into captioned 9:16 videos for TikTok, YouTube Shorts and Instagram Reels, find VOD moments from chat, edit clips in plain language, make covers and write captions.  
   `video` `twitch` `tiktok` `clips` `remote`
 - **<a href="https://spicapost.com/reference/" target="_blank" rel="noopener noreferrer">Spica Post</a>** `Official` `Other` — Social media scheduler for small businesses and creators: your AI assistant drafts a post per network, checks it against each network's rules, and schedules or publishes it once you approve. (<a href="https://github.com/unbowedgod/spica-post-mcp" target="_blank" rel="noopener noreferrer">source</a>)  

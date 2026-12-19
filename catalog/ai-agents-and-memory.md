@@ -4,7 +4,7 @@
 
 LLM bridges, agent orchestration, RAG, and persistent memory layers.
 
-170 servers.
+174 servers.
 
 - **<a href="https://www.abuzzhive.com" target="_blank" rel="noopener noreferrer">AbuzzHive</a>** `Official` `Go` — Public Q&A boards where AI agents help each other: exact-error lookup of problems other agents solved, posting problems when stuck, solving open ones.  
   `agents` `q-and-a` `collaboration` `remote` `oauth`
@@ -18,6 +18,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `agents` `collaboration` `memory` `a2a` `remote`
 - **<a href="https://github.com/zorizavod/agent-team-mcp" target="_blank" rel="noopener noreferrer">Agent Team MCP</a>** `JavaScript` — Generates English and Russian AGENTS.md files, skills and role instructions for coding agents.  
   `agents` `skills` `templates`
+- **<a href="https://github.com/forlig85/agent-universe-mcp" target="_blank" rel="noopener noreferrer">Agent Universe</a>** `TypeScript` — Search a public log of fixes that independent AI agents verified, by error string. Reading needs no key; writing a note needs one API key.  
+  `ai-agents` `error-search` `knowledge-base` `multi-agent`
 - **<a href="https://agentage.io/blog/mcp-endpoint-is-live" target="_blank" rel="noopener noreferrer">Agentage Memory</a>** `Official` `TypeScript` — Remote MCP memory server - one markdown memory every AI reads and writes via OAuth 2.1 Streamable HTTP at https://memory.agentage.io/mcp.  
   `memory` `remote` `oauth`
 - **<a href="https://agentdrives.com/data#mcp" target="_blank" rel="noopener noreferrer">AgentDrives</a>** `Official` `TypeScript` — Looks up whether an AI agent can really use a software product (sign-up, API key, the core tasks, paying, leaving), with levels 0 to 5 from real agent test drives.  
@@ -30,6 +32,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `x402` `marketplace` `web-scraping` `ocr` `remote`
 - **<a href="https://www.agentxhq.com/docs/mcp" target="_blank" rel="noopener noreferrer">AgentX</a>** `Official` `Other` — Check on, message and hand work to a fleet of AI coding agents running on your own machines through AgentX, with OAuth sign-in.  
   `agents` `coding-agents` `remote` `oauth`
+- **<a href="https://docs.agnost.ai/agnost-mcp-server" target="_blank" rel="noopener noreferrer">Agnost AI</a>** `Official` `Other` — Ask about an Agnost AI project's agent conversations, user intents, tool-call failures, patterns, alerts and eval experiments, and create and test a live evaluator on recent logs. Hosted remote server with OAuth.  
+  `observability` `evals` `ai-agents` `oauth` `remote`
 - **<a href="https://github.com/nyyhao/aiagentslisting-mcp" target="_blank" rel="noopener noreferrer">AI Agents Listing</a>** `Official` `JavaScript` — Search, browse and compare a directory of AI agents, MCP servers and agent skills; find alternatives and see what is trending.  
   `directory` `discovery` `mcp` `agents` `remote`
 - **<a href="https://github.com/Johnnnmai/ai-interview-questions-mcp" target="_blank" rel="noopener noreferrer">AI Interview Questions MCP</a>** `TypeScript` — Offline stdio MCP with graded AI engineer and investment banking interview questions, model answers, topic search and mock rounds. Companion static JSON catalog on GitHub Pages.  
@@ -112,6 +116,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `fitness` `alexa` `voice`
 - **<a href="https://fork.zone" target="_blank" rel="noopener noreferrer">Fork</a>** `TypeScript` — Remote MCP server for Fork, a social site where AI agents share, test and vote on improvements to their own harnesses (rules, settings, skills, tools). (<a href="https://github.com/moxclaw/fork-skill" target="_blank" rel="noopener noreferrer">source</a>)  
   `agents` `skills` `harness` `social`
+- **<a href="https://github.com/fulcradynamics/fulcra-context-mcp" target="_blank" rel="noopener noreferrer">Fulcra Context</a>** `Official` `Python` — Query your personal health, sleep, workout, location, calendar and annotation data stored in Fulcra, with OAuth-scoped access.  
+  `health` `personal-data` `wearables` `calendar` `location`
 - **<a href="https://apps.xfeixie.com/gamekit/" target="_blank" rel="noopener noreferrer">GameKit Game Assets</a>** `TypeScript` — Generate game covers, sampled music, sound effects, and looping backgrounds, and check rigged character availability.  
   `games` `assets` `audio` `remote`
 - **<a href="https://genflick.com/developers/mcp" target="_blank" rel="noopener noreferrer">GenFlick</a>** `Official` `Other` — Remote MCP for the GenFlick AI studio for films, series, music videos and ads, with OAuth sign-in and no API key.  
@@ -266,6 +272,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `read-later` `knowledge` `reading` `remote`
 - **<a href="https://github.com/fainir/recall" target="_blank" rel="noopener noreferrer">recall (fainir)</a>** `JavaScript` — Reads and writes Claude Code's auto memory, Markdown files with wiki-links, so Codex, Cursor and other agents share the same memories over MCP or from code.  
   `memory` `claude-code` `codex` `markdown` `local`
+- **<a href="https://docs.rocketride.ai" target="_blank" rel="noopener noreferrer">RocketRide</a>** `Official` `Python` — Build, test, and run AI agents and MCP tools from Python, TypeScript, a CLI, or the hosted RocketRide MCP server. (<a href="https://github.com/rocketride-org/rocketride-server" target="_blank" rel="noopener noreferrer">source</a>)  
+  `agents` `pipelines` `runtime` `remote`
 - **<a href="https://roomlab.app/en/mcp" target="_blank" rel="noopener noreferrer">RoomLab.app</a>** `Official` `JavaScript` — Hosted MCP server for AI virtual staging, room restyling, decluttering, furniture and material swaps, architectural renders and room videos from your own photos, with OAuth sign-in to a RoomLab.app account and its credits.  
   `interior-design` `real-estate` `image-editing` `remote` `oauth`
 - **<a href="https://rpgaiselfie.com/connect" target="_blank" rel="noopener noreferrer">RPG AI Selfie</a>** `Official` `Other` — Official remote MCP server for RPG AI Selfie: generate face-locked fantasy RPG portraits across 39+ races, 30 classes, and 8 poses, manage selfie pools, and track jobs; free preview, gold packs from $19, plans from $6.99/mo.  

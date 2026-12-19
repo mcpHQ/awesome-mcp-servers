@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-374 servers.
+381 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Official` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -130,6 +130,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `shopping` `preferences` `remote` `oauth`
 - **<a href="https://buywhere.ai" target="_blank" rel="noopener noreferrer">BuyWhere MCP</a>** `Official` `TypeScript` — Hosted product-search MCP server for multi-merchant price comparison across Singapore, SEA, and US catalogs.  
   `ecommerce` `shopping` `search` `remote`
+- **<a href="https://calculatorlib.com/mcp/docs" target="_blank" rel="noopener noreferrer">CalculatorLib</a>** `Official` `Other` — Hosted MCP server to search and run 8,000+ calculators (finance, tax, payroll, health, math), 67 unit-conversion categories and a step-by-step math solver; results include the formula and inputs used.  
+  `calculators` `math` `finance` `unit-conversion` `remote`
 - **<a href="https://github.com/arhancanli/canli-validation-mcp" target="_blank" rel="noopener noreferrer">canli-validation-mcp</a>** `Official` `JavaScript` — Checks whether a backtest result is real or just the luckiest of the variants tried: deflated Sharpe ratio, CSCV overfitting probability, data-snooping tests, lookahead checks and pipeline placebos.  
   `finance` `backtesting` `statistics` `quant` `remote`
 - **<a href="https://aicarvideo.com/mcp/" target="_blank" rel="noopener noreferrer">Car Listing Check</a>** `Official` `TypeScript` — Checks a vehicle listing you supply and returns a 0-100 completeness score, missing fields and prioritised fixes, plus listing checklists for Germany, the US, the UK or a generic market. (<a href="https://github.com/TRW123123/car-listing-check-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
@@ -190,6 +192,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `crm` `sales` `remote` `oauth`
 - **<a href="https://www.darioa.nl/llms.txt" target="_blank" rel="noopener noreferrer">Darioa Web Developer</a>** `Official` `TypeScript` — Remote server for a one-person web developer in the Netherlands: list fixed-price websites, booking sites, webshops and web apps, get the price for a described need, see client work and ask for contact.  
   `web-development` `website` `ecommerce` `quote` `remote`
+- **<a href="https://github.com/ryder777777/darwin-omega-wealth-swarm" target="_blank" rel="noopener noreferrer">DARWIN Income</a>** `Python` — Pay-per-call MCP server for EVM risk digests, drainer signatures, scam screening, and intel packs, billed in USDC on Base over x402.  
+  `x402` `usdc` `payments` `security` `remote`
 - **<a href="https://datacircle.dev/docs/mcp" target="_blank" rel="noopener noreferrer">Datacircle</a>** `Official` `Python` — Datacircle lists all the GTM APIs. Our MCP server is open to anyone, with no key: add api.datacircle.dev/mcp to Claude, ChatGPT or Cursor.  
   `remote` `no-auth` `read-only` `sales` `pricing`
 - **<a href="https://github.com/datawebot/datawebot-mcp" target="_blank" rel="noopener noreferrer">datawebot</a>** `Official` `Other` — Hosted product search and seller prices across online shops worldwide, plus extraction jobs for Amazon and Shopify pages, over remote Streamable HTTP with OAuth or an API key.  
@@ -338,12 +342,16 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `real-estate` `housing` `apartments` `remote` `oauth`
 - **<a href="https://hostemi.com/docs/mcp" target="_blank" rel="noopener noreferrer">Hostemi: AI Short-Term Rental Manager</a>** `Official` `TypeScript` — Hosted MCP server for vacation rentals: one calendar, prices and minimum stays across Airbnb, Booking.com, Vrbo and more, plus bookings, guest messages, reviews and reports, with every change previewed for the host first. (<a href="https://github.com/norbertlevente/hostemi-agent" target="_blank" rel="noopener noreferrer">source</a>)  
   `vacation-rental` `property-management` `airbnb` `booking` `remote`
+- **<a href="https://www.hotelsandpets.com/mcp/" target="_blank" rel="noopener noreferrer">Hotels and Pets</a>** `Official` `Other` — Free, read-only search of pet friendly US hotels by pet fee, weight limit, pets per room and cat rule, with town summaries, side-by-side comparisons and how each hotel chain treats pets. (<a href="https://github.com/williamhsu/hotelsandpets-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `travel` `hotels` `pets` `dogs` `remote`
 - **<a href="https://developers.hubspot.com/docs/apps/developer-platform/build-apps/integrate-with-the-remote-hubspot-mcp-server" target="_blank" rel="noopener noreferrer">HubSpot MCP Server</a>** `Official` `TypeScript` — Access HubSpot contacts, deals, and marketing automation data.  
   `crm` `marketing` `sales`
 - **<a href="https://apify.com/apifmcpfactory/iban-validator" target="_blank" rel="noopener noreferrer">IBAN Validator</a>** `Other` — Bulk-check IBAN checksums and country structures for customer or supplier payment review.  
   `iban` `banking` `remote`
 - **<a href="https://inboxesim.com/mcp-docs" target="_blank" rel="noopener noreferrer">Inbox eSIM</a>** `Official` `TypeScript` — Find travel eSIM plans for about 200 places, compare brands' prices, check a phone for eSIM support and get a checkout link the traveller pays on.  
   `travel` `esim` `commerce` `remote`
+- **<a href="https://indiecrm.app/plugin" target="_blank" rel="noopener noreferrer">IndieCRM</a>** `Official` `Other` — Hosted OAuth MCP server to review CRM pipelines, find contacts and companies, update deals, and log activities in IndieCRM. (<a href="https://github.com/danielsinewe/indiecrm-claude" target="_blank" rel="noopener noreferrer">source</a>)  
+  `crm` `sales` `pipeline` `remote`
 - **<a href="https://github.com/inreels-ai/inreels-mcp" target="_blank" rel="noopener noreferrer">inReels</a>** `Official` `JavaScript` — Generate video ads, UGC ads, static image ads, voiceover and faceless videos from an agent, with exact credit quotes before spending.  
   `video-generation` `ads` `ugc` `marketing` `remote`
 - **<a href="https://instockfetch.com/target-mcp-server" target="_blank" rel="noopener noreferrer">InStockFetch</a>** `Official` `TypeScript` — Read-only Target US product search, store inventory by ZIP code, prices, reviews, and store lookup using an InStockFetch API key. (<a href="https://github.com/ecom-crawl/instockfetch-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
@@ -682,6 +690,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `meta-ads` `advertising` `shopify` `ecommerce` `remote`
 - **<a href="https://testedpromos.com/mcp/" target="_blank" rel="noopener noreferrer">TestedPromos</a>** `Official` `Other` — Hosted, read-only promo codes and referral links (Quince, ClassPass, Eight Sleep, Rakuten and more), with each fact checked daily against the brand's own site and returned with its source URL.  
   `promo-codes` `referrals` `shopping` `coupons` `remote`
+- **<a href="https://therapymatched.com/ai" target="_blank" rel="noopener noreferrer">TherapyMatched</a>** `Official` `Other` — Free, read-only search of about 193,000 US therapists and counselling practices by location, what the person wants help with, insurance or sliding-scale fees, with full profiles covering methods, telehealth states and licence. (<a href="https://github.com/williamhsu/therapymatched-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `health` `mental-health` `therapy` `directory` `remote`
 - **<a href="https://www.npmjs.com/package/thred-mcp" target="_blank" rel="noopener noreferrer">Thred MCP</a>** `Official` `TypeScript` — Lets Claude, ChatGPT and other MCP clients read and work with a Thred Ledger: invoices, bills, payments, bank transactions, journal entries and reports.  
   `accounting` `bookkeeping` `invoices` `finance`
 - **<a href="https://toolboxpod.com/docs/mcp" target="_blank" rel="noopener noreferrer">Toolbox POD</a>** `Official` `TypeScript` — Design custom tees and hoodies, see mockups, and order prints made and shipped from Utah: price an order and get a checkout link to pay on toolboxpod.com. (<a href="https://github.com/Toolbox-POD/toolbox-pod-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
@@ -702,6 +712,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `twitter` `sponsorship` `creators` `remote`
 - **<a href="https://traxy.ai/linkedin-mcp" target="_blank" rel="noopener noreferrer">traxy</a>** `Official` `TypeScript` — Find B2B leads that match an ideal customer profile, do ICP prospecting, and draft LinkedIn and email outbound. (<a href="https://github.com/traxy-ai/traxy-plugin" target="_blank" rel="noopener noreferrer">source</a>)  
   `leads` `linkedin` `outbound` `gtm` `remote`
+- **<a href="https://mcp.treatmentswise.com/" target="_blank" rel="noopener noreferrer">TreatmentsWise MCP Server</a>** `Official` `TypeScript` — Read-only comparison of US telehealth providers (weight loss/GLP-1, ED, TRT/HRT, hair loss) from TreatmentsWise's independent reviews: prices, billing cycles, cancellation and refund terms, methodology. (<a href="https://github.com/madrank8/treatmentswise-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `telehealth` `comparison` `reviews` `remote`
 - **<a href="https://truo.com.au/docs" target="_blank" rel="noopener noreferrer">Truo</a>** `Official` `TypeScript` — Remote MCP that lets Australian households ask Claude or ChatGPT about their own bank accounts under the Consumer Data Right, read-only at the bank.  
   `australia` `banking` `cdr` `remote` `oauth`
 - **<a href="https://github.com/LMSlay/tubetext-mcp/tree/main/registry/ecommerce-prices" target="_blank" rel="noopener noreferrer">TubeText E-commerce Prices: Amazon, Taobao, AliExpress, Idealo</a>** `Official` `Other` — Products, prices and sellers from Amazon, Taobao/Tmall, AliExpress, TikTok Shop and Idealo (EU). Hosted on Apify (OAuth), pay per result. (<a href="https://github.com/LMSlay/tubetext-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
@@ -746,6 +758,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `jobs` `recruiting` `remote` `oauth`
 - **<a href="https://workspace369.com/integrations/mcp/" target="_blank" rel="noopener noreferrer">Workspace369</a>** `Official` `TypeScript` — Official remote MCP server for Workspace369: manage CRM clients, proposals signed online, invoices, payments, projects, time tracking, and shared inbox with approval-gated client sends. (<a href="https://github.com/Workspace369-LLC/workspace369-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `crm` `invoicing` `proposals` `remote` `oauth`
+- **<a href="https://zaptoll.com" target="_blank" rel="noopener noreferrer">ZapToll</a>** `Official` `JavaScript` — Pay-per-call MCP server for web pages, market prices, SEC filings, economic data, and property risk, with prepaid credits. (<a href="https://github.com/agrandrey-sys/zaptoll" target="_blank" rel="noopener noreferrer">source</a>)  
+  `sec-filings` `market-data` `web-reading` `pay-per-call` `remote`
 - **<a href="https://github.com/shaodianzuo-code/zeroai-mcp" target="_blank" rel="noopener noreferrer">ZeroAi MCP</a>** `TypeScript` — Read-only stdio MCP server for the ZeroAi storefront: search AI membership and CDK products, check stock, get purchase links. No orders or payments, no API key. 质保订阅，不保封号.  
   `ecommerce` `storefront` `catalog` `read-only` `stdio`
 - **<a href="https://payment-monitor.zerolog.ch/api-docs" target="_blank" rel="noopener noreferrer">ZeroLog Payment Monitor</a>** `Official` `Other` — Read-only MCP server for live status, incident timelines, and maintenance notices across Swiss and European payment rails including TWINT, SIC, PostFinance, SEPA, T2, and TIPS.  
