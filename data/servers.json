@@ -18730,6 +18730,33 @@
     "verified": "2026-12-19"
   },
   {
+    "name": "Property How Much",
+    "url": "https://www.propertyhowmuch.sg/mcp",
+    "description": "Hosted MCP server with the sale prices of Singapore private condos and executive condos, from URA records: search, get, compare, resale profit and loss, and one unit's sales history.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "Property How Much",
+    "tags": [
+      "real-estate",
+      "singapore",
+      "property-prices",
+      "remote",
+      "oauth"
+    ],
+    "official": true,
+    "repository": "https://github.com/how-much-issit/property-how-much-mcp",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.propertyhowmuch.sg/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "socrata-mcp",
     "url": "https://github.com/Kopachelli/socrata-mcp",
     "description": "Query 88 Socrata government open-data portals through one server: discover datasets, inspect schemas, and run SoQL queries. Free upstream APIs, no keys or accounts.",
