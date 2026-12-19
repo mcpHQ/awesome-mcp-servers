@@ -4,7 +4,7 @@
 
 Read and write files, convert documents, and connect to knowledge bases.
 
-50 servers.
+55 servers.
 
 - **<a href="https://getwold.com" target="_blank" rel="noopener noreferrer">3Q Tools</a>** `Official` `JavaScript` — Buy-once Windows PDF and Excel tools with no subscription: 36 offline PDF commands and 8 auto-calculating spreadsheet templates, each with a direct checkout link.  
   `pdf` `excel` `documents` `offline` `remote`
@@ -68,6 +68,10 @@ Read and write files, convert documents, and connect to knowledge bases.
   `documents` `conversion` `markdown`
 - **<a href="https://github.com/fisher-byte/markovo" target="_blank" rel="noopener noreferrer">Markovo</a>** `Python` — Convert PDF, DOCX, PPTX, XLSX and authorized public HTTPS pages into clean Markdown for agent context; hosted Streamable HTTP with OAuth 2.1 plus sandboxed local stdio.  
   `pdf` `documents` `markdown` `conversion` `remote`
+- **<a href="https://media-transcript.remotify.run" target="_blank" rel="noopener noreferrer">media-transcript-mcp</a>** `JavaScript` — Retrieve and search existing YouTube captions, podcast transcripts, and local subtitle files, returning timestamped passages and source links. (<a href="https://github.com/onlsol/media-transcript.remotify.run" target="_blank" rel="noopener noreferrer">source</a>)  
+  `transcripts` `youtube` `podcasts` `stdio`
+- **<a href="https://github.com/Umutoku/mesken-fatura-mcp" target="_blank" rel="noopener noreferrer">Mesken Fatura MCP</a>** `Python` — Compare Turkish residential electricity bills on Windows and cite original pages and OCR regions.  
+  `turkey` `electricity` `bills` `stdio`
 - **<a href="https://github.com/makenotion/notion-mcp-server" target="_blank" rel="noopener noreferrer">Notion MCP Server</a>** `Official` `TypeScript` — Read and write Notion pages, databases, and workspace content.  
   `notion` `knowledge-base` `docs`
 - **<a href="https://github.com/MarkusPfundstein/mcp-obsidian" target="_blank" rel="noopener noreferrer">Obsidian MCP Server</a>** `TypeScript` — Search and read notes from local Obsidian vaults.  
@@ -76,6 +80,8 @@ Read and write files, convert documents, and connect to knowledge bases.
   `documents` `search` `docx` `pdf` `sqlite`
 - **<a href="https://pagelive.io/mcp" target="_blank" rel="noopener noreferrer">Pagelive MCP Server</a>** `Official` `TypeScript` — Publish HTML that Claude builds as a private, view-tracked link, then update it, read views and answer comments.  
   `publishing` `html` `documents` `oauth` `remote`
+- **<a href="https://pano.vasa.works/mcp" target="_blank" rel="noopener noreferrer">PANO Design Inspiration MCP</a>** `Official` `Python` — Search tagged design references from the PANO library and save them to moodboards from an AI assistant. (<a href="https://github.com/huseyingayiran/inspiration-skills" target="_blank" rel="noopener noreferrer">source</a>)  
+  `design` `inspiration` `moodboards` `remote`
 - **<a href="https://github.com/Skaarking/pdf-to-markdown-api" target="_blank" rel="noopener noreferrer">PDF &amp; Image to Markdown/Text (Apify Actors)</a>** `JavaScript` — Converts public text-layer PDF URLs to Markdown with page markers and detected tables, and extracts text from images with English/Spanish OCR, via two hosted Apify Actors billed per document.  
   `pdf` `markdown` `ocr` `rag` `remote`
 - **<a href="https://github.com/jztan/pdf-mcp" target="_blank" rel="noopener noreferrer">PDF MCP Server</a>** `Python` — Extract text and metadata from PDF documents for analysis.  
@@ -92,6 +98,10 @@ Read and write files, convert documents, and connect to knowledge bases.
   `wechat` `markdown` `documents` `reader`
 - **<a href="https://github.com/readwiseio/readwise-mcp" target="_blank" rel="noopener noreferrer">Readwise MCP Server</a>** `Official` `TypeScript` — Search highlights and reading notes from Readwise.  
   `highlights` `reading` `knowledge`
+- **<a href="https://refto.one/app/docs/for-agents" target="_blank" rel="noopener noreferrer">Refto</a>** `Official` `Go` — Search a local Mac library of images, PDFs, and saved web pages, inspect references, and organize them when write access is enabled.  
+  `references` `macos` `library` `stdio`
+- **<a href="https://relay.md/mcp" target="_blank" rel="noopener noreferrer">Relay MCP</a>** `Official` `Other` — Read and edit existing Markdown notes in selected Relay Cloud folders connected to Obsidian.  
+  `obsidian` `notes` `markdown` `remote`
 - **<a href="https://seal.net/docs/mcp" target="_blank" rel="noopener noreferrer">SEAL MCP</a>** `Official` `TypeScript` — Transfer large files and secrets between people and AI agents through client-side encrypted, expiring handoffs.  
   `file-transfer` `encryption` `agents` `handoff`
 - **<a href="https://github.com/signbee/mcp" target="_blank" rel="noopener noreferrer">Signbee MCP Server</a>** `Official` `TypeScript` — Send Markdown or PDF documents for two-party electronic signing with SHA-256 cryptographic audit certificates and OTP verification.  

@@ -4,7 +4,7 @@
 
 Analytics platforms, monitoring, and business intelligence tooling.
 
-215 servers.
+207 servers.
 
 - **<a href="https://github.com/10ml-com/perfume-finder-mcp" target="_blank" rel="noopener noreferrer">10ML Perfume Finder</a>** `Official` `Other` — Free perfume knowledge for AI assistants: notes, accords and families for 6,000+ perfumes, similar scents and decant prices. Remote, read-only, no key.  
   `perfume` `fragrance` `reference-data` `remote`
@@ -28,8 +28,6 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `seo` `ai-seo` `geo` `citations` `remote`
 - **<a href="https://ailiste.app/mcp/" target="_blank" rel="noopener noreferrer">ailiste</a>** `Official` `Python` — New-build homes in Cyprus: buildings with the stage seen on site and the day, developers, and district asking prices per m², read-only. (<a href="https://github.com/ahmlvs/ailiste-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `real-estate` `cyprus` `property-prices` `new-builds` `remote`
-- **<a href="https://github.com/theluckystrike/airport-delays-faa-status-mcp" target="_blank" rel="noopener noreferrer">Airport Delays FAA Status MCP</a>** `TypeScript` — Live FAA ground stops, ground delay programs, arrival and departure delays, closures and deicing at US airports, plus a multi-airport trip check.  
-  `travel` `airports` `flight-delays` `faa`
 - **<a href="https://github.com/AltoRank/altorank" target="_blank" rel="noopener noreferrer">AltoRank</a>** `Official` `TypeScript` — Hosted MCP server for open-source SEO content software: site readiness checks, keyword research, Search Console data and sourced drafts into a review queue via OAuth; no publish tool.  
   `seo` `content` `marketing` `remote` `oauth`
 - **<a href="https://amplitude.com/docs/amplitude-ai/amplitude-mcp" target="_blank" rel="noopener noreferrer">Amplitude MCP Server</a>** `Official` `TypeScript` — Analyze product analytics events and user behavior in Amplitude.  
@@ -46,8 +44,6 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `jobs` `recruiting` `greenhouse` `lever` `ashby`
 - **<a href="https://github.com/KamyarTaher/attrikit-mcp" target="_blank" rel="noopener noreferrer">AttriKit</a>** `Official` `TypeScript` — Web-to-app attribution for iOS and Android apps that buy ads: create campaign links, import ad spend, read each campaign's scale, cut or hold call, manage Meta, TikTok and RevenueCat connections, and export installs and events.  
   `attribution` `mobile-apps` `advertising` `marketing-analytics` `api-key`
-- **<a href="https://github.com/theluckystrike/avalanche-forecast-danger-rating-mcp" target="_blank" rel="noopener noreferrer">Avalanche Forecast Danger Rating MCP</a>** `TypeScript` — Today avalanche danger ratings by zone and elevation, avalanche problems and bottom line summaries from US avalanche centers.  
-  `weather` `avalanche` `backcountry` `safety`
 - **<a href="https://github.com/tuonili/b2b-intel" target="_blank" rel="noopener noreferrer">b2b-intel-mcp</a>** `Official` `Python` — Zero-dependency Python MCP server for daily SEC Form D funded startups, UK/EU/US government tenders, and Chrome Web Store market signals with free public previews.  
   `b2b-intel` `sec-edgar` `gov-tenders` `market-intelligence` `stdio`
 - **<a href="https://apify.com/apifmcpfactory/bankofamerica-jobs-api" target="_blank" rel="noopener noreferrer">Bank of America Jobs API</a>** `Other` — Collect Bank of America job listings as JSON or CSV, with change detection and hiring reports.  
@@ -62,8 +58,6 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `seo` `blogging` `content` `wordpress` `remote`
 - **<a href="https://github.com/kikiyop1101/boim-mcp" target="_blank" rel="noopener noreferrer">BOIM (보임)</a>** `Official` `Other` — Hosted read-only MCP server for finding Korean businesses (2.7M, all industries), public-procurement vendors (75,000+) and open public bids; no auth, free tier returns 5 results per tool.  
   `korea` `business-directory` `public-procurement` `public-bids` `read-only`
-- **<a href="https://github.com/theluckystrike/border-wait-times-canada-mexico-mcp" target="_blank" rel="noopener noreferrer">Border Wait Times Canada Mexico MCP</a>** `TypeScript` — Live CBP wait times at every US-Mexico and US-Canada land crossing for cars, SENTRI, NEXUS, Ready Lane, pedestrians and trucks, with the fastest crossing.  
-  `travel` `border` `wait-times` `cbp`
 - **<a href="https://getbruin.com/docs/bruin/cloud/mcp-setup.html" target="_blank" rel="noopener noreferrer">Bruin Cloud MCP</a>** `Official` `Other` — Hosted MCP server for Bruin Cloud to list data pipelines, inspect runs, and trigger actions from Claude, Cursor, Claude Code, or Codex via OAuth or an access token.  
   `data-pipelines` `orchestration` `remote` `oauth`
 - **<a href="https://getbruin.com/docs/bruin/getting-started/bruin-mcp.html" target="_blank" rel="noopener noreferrer">Bruin MCP</a>** `Official` `Go` — Local MCP server in the open-source Bruin CLI that lets agents query databases, ingest data, compare tables, and build SQL and Python data pipelines.  
@@ -88,8 +82,6 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `ad-library` `google-ads` `linkedin-ads` `competitor-research` `remote`
 - **<a href="https://countrymanager.app/mcp" target="_blank" rel="noopener noreferrer">countrymanager</a>** `Official` `TypeScript` — Hosted OAuth MCP server for App Store and Google Play reviews: filter reviews by app, country and rating, read translations, insights and per-country ratings, and draft replies in the reviewer's language that a person sends.  
   `app-store` `google-play` `app-reviews` `remote`
-- **<a href="https://github.com/theluckystrike/covid-flu-rsv-wastewater-levels-mcp" target="_blank" rel="noopener noreferrer">COVID Flu RSV Wastewater Levels MCP</a>** `TypeScript` — CDC wastewater viral activity levels for COVID-19, flu and RSV by US state and county, plus ER respiratory illness activity and national test positivity.  
-  `public-health` `covid` `wastewater` `cdc`
 - **<a href="https://coworkingview.com/en/mcp" target="_blank" rel="noopener noreferrer">CoworkingView</a>** `Official` `Other` — Hosted, no-key, read-only MCP server for coworking spaces, private offices and city price medians in European and UAE cities.  
   `real-estate` `coworking` `europe` `remote`
 - **<a href="https://docs.crakseo.com/mcp-servers/search-console" target="_blank" rel="noopener noreferrer">CrakSEO Search Console MCP</a>** `Official` `Other` — Free remote MCP access to owned-site Google Search Console and Bing Webmaster data; CrakSEO authentication and authorization for the user's own properties required.  
@@ -144,16 +136,12 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `ufc` `mma` `sports` `fight-data` `remote`
 - **<a href="https://flightqueue.com/mcp" target="_blank" rel="noopener noreferrer">FlightQueue</a>** `Official` `Other` — Airport security wait times, forecasts, FAA delays, EES border queues and baggage stats for 8,000+ airports over a hosted MCP server.  
   `travel` `airports` `wait-times` `flight-delays`
-- **<a href="https://github.com/theluckystrike/flood-zone-lookup-fema-flood-map-mcp" target="_blank" rel="noopener noreferrer">Flood Zone Lookup FEMA Flood Map MCP</a>** `TypeScript` — FEMA flood zone, Special Flood Hazard Area status, base flood elevation, FIRM panel and nearby floodplain for any US address from the National Flood Hazard Layer.  
-  `flood-zone` `fema` `geospatial` `real-estate`
 - **<a href="https://folklore.helena.bio/integrations/mcp" target="_blank" rel="noopener noreferrer">Folklore Clinical Variant Interpretation MCP</a>** `Official` `Python` — ACMG/AMP germline variant classification, gene profiles, disease associations and literature. (<a href="https://github.com/helena-bioinformatics/folklore-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `genomics` `variant-classification` `acmg` `bioinformatics` `remote`
 - **<a href="https://fourthfeed.com/about" target="_blank" rel="noopener noreferrer">Fourth Feed</a>** `Official` `TypeScript` — Search AI video tools for prices, free credits, traffic and agent-readiness through a keyless remote MCP server. (<a href="https://github.com/fourthfeed/fourthfeed-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `ai-video` `pricing` `comparison` `read-only` `remote`
 - **<a href="https://www.hifrank.ai/mcp" target="_blank" rel="noopener noreferrer">Frank AI Researcher</a>** `Official` `Other` — Official remote MCP server for Frank AI Researcher: draft AI-moderated voice interview studies with your own customers, publish them after approval, and read the transcripts. (<a href="https://github.com/nar-vardanyan/frank-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `customer-research` `interviews` `voice` `remote` `oauth`
-- **<a href="https://github.com/theluckystrike/fuel-economy-gas-mileage-mpg-mcp" target="_blank" rel="noopener noreferrer">Fuel Economy Gas Mileage MPG MCP</a>** `TypeScript` — EPA city, highway and combined MPG, EV range and annual fuel cost for any car by year, make and model from fueleconomy.gov, with side-by-side comparisons.  
-  `fuel-economy` `mpg` `vehicles` `epa`
 - **<a href="https://gaugedb.com/chatgpt" target="_blank" rel="noopener noreferrer">GaugeDB</a>** `Official` `TypeScript` — Steam game data: live player counts, reviews, regional prices with historical lows, deals, top and upcoming games, and player and price history.  
   `steam` `games` `prices` `player-counts` `remote`
 - **<a href="https://github.com/sudomichael/gizmoanalytics-mcp" target="_blank" rel="noopener noreferrer">gizmoanalytics-mcp</a>** `Official` `JavaScript` — Cookieless web analytics for AI coding agents.  
@@ -194,16 +182,16 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `remote` `jobs` `technology` `x402`
 - **<a href="https://apify.com/apifmcpfactory/homedepot-jobs-api" target="_blank" rel="noopener noreferrer">Home Depot Jobs API</a>** `Other` — Collect Home Depot job listings as JSON or CSV, with change detection and hiring reports.  
   `job-listings` `change-detection` `remote`
-- **<a href="https://github.com/theluckystrike/home-health-hospice-ratings-care-compare-mcp" target="_blank" rel="noopener noreferrer">Home Health and Hospice Ratings MCP</a>** `TypeScript` — Medicare Care Compare star ratings, patient and family survey results and quality measures for US home health agencies and hospices by ZIP code.  
-  `healthcare` `home-health` `hospice` `cms`
 - **<a href="https://github.com/Parallel-Platforms/hootlens-mcp" target="_blank" rel="noopener noreferrer">Hoot Lens</a>** `Official` `TypeScript` — Read website session replays, click heatmaps and broken clicks, trace one to its JavaScript error and source line, and check whether a shipped change helped.  
   `session-replay` `heatmaps` `web-analytics` `debugging`
-- **<a href="https://github.com/theluckystrike/hospital-ratings-cms-star-ratings-mcp" target="_blank" rel="noopener noreferrer">Hospital Ratings CMS Star Ratings MCP</a>** `TypeScript` — CMS overall hospital star ratings, patient survey (HCAHPS) stars, ER wait times and quality measures for every US hospital from Medicare Care Compare.  
-  `healthcare` `hospitals` `medicare` `cms`
 - **<a href="https://hospitalaid.org/for-ai/" target="_blank" rel="noopener noreferrer">HospitalAid</a>** `Official` `JavaScript` — Free, read-only lookup of US hospital charity care policies and health center sliding fees, with a source link for each number. Five tools find facilities, estimate eligibility, show the policy and the steps to apply.  
   `healthcare` `hospital-bills` `charity-care` `public-data` `remote`
+- **<a href="https://i-gaming.tools/" target="_blank" rel="noopener noreferrer">iGaming Tools</a>** `Official` `Other` — Read online slot specs, slot provider profiles, gambling regulators, and iGaming industry news without an API key. (<a href="https://github.com/igamingtools/igaming-tools-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `igaming` `slots` `regulators` `remote`
 - **<a href="https://apify.com/apifmcpfactory/htf-instagram-discovery" target="_blank" rel="noopener noreferrer">Instagram Content Test Planner</a>** `Other` — Compare two public Instagram feeds, plan format tests and review three post pairs after publishing.  
   `instagram` `content-testing` `remote`
+- **<a href="https://github.com/singaporeandurian/instaseer-mcp" target="_blank" rel="noopener noreferrer">Instaseer MCP</a>** `Official` `JavaScript` — Compare saved Instagram reports, inspect posts behind engagement changes, and prepare research requests for the account owner to review.  
+  `instagram` `analytics` `reports` `remote`
 - **<a href="https://invokely.ai/docs" target="_blank" rel="noopener noreferrer">Invokely</a>** `Official` `Other` — Query source-cited official statistics by indicator, place and period; retrieve values and time series, compare places, and rank regions. No-account MCP trial allows 25 calls per IP per day.  
   `official-statistics` `public-data` `time-series` `source-citations` `remote`
 - **<a href="https://iqfluence.io/docs/mcp" target="_blank" rel="noopener noreferrer">IQFluence MCP</a>** `Official` `Python` — Hosted MCP server for influencer analytics: search 455M+ Instagram, TikTok and YouTube creators, open audience reports with fake-follower checks, check audience overlap and build media plans. (<a href="https://github.com/iqfluence/iqfluence-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
@@ -218,8 +206,6 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `reddit` `audience-research` `subreddits` `analytics` `remote`
 - **<a href="https://www.land-axis.com/conector-ia" target="_blank" rel="noopener noreferrer">LandAxis</a>** `Official` `TypeScript` — Hosted MCP server with zoning and lot data for Curitiba, Brazil: look up a lot by address or tax ID, its zoning parameters, outorga onerosa simulation, neighboring lots and average price per m².  
   `real-estate` `zoning` `urban-planning` `brazil` `remote`
-- **<a href="https://github.com/theluckystrike/last-frost-date-hardiness-zone-mcp" target="_blank" rel="noopener noreferrer">Last Frost Date Hardiness Zone MCP</a>** `TypeScript` — USDA hardiness zone by ZIP code, median last spring and first fall frost dates from 30 seasons of weather history, a frost forecast and a planting calendar.  
-  `gardening` `hardiness-zone` `frost-dates` `weather`
 - **<a href="https://leadli.me/en/guides/mcp-server" target="_blank" rel="noopener noreferrer">leadli.me</a>** `Official` `TypeScript` — Connects AI assistants to subscriber reports and Meta/TikTok ad attribution for Telegram channels and bots, with an organization API key.  
   `telegram` `ad-attribution` `analytics` `marketing` `remote`
 - **<a href="https://linkdr.com/docs/mcp" target="_blank" rel="noopener noreferrer">LinkDR</a>** `Official` `TypeScript` — Domain rating and backlink research, SERP and keyword analysis, AI search visibility checks, publisher site approvals, and managed backlink ordering. (<a href="https://github.com/Illyism/linkdr-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
@@ -248,8 +234,6 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `morocco` `public-procurement` `tenders` `public-data` `remote`
 - **<a href="https://maviapi.com/docs#mcp" target="_blank" rel="noopener noreferrer">maviapi</a>** `Official` `TypeScript` — The unofficial API for any website, as MCP tools: search ready site APIs, read their endpoints, call them for live structured JSON, or have a new one built. Data only; it never acts on the target sites. (<a href="https://github.com/kuzenlabs/maviapi-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `structured-data` `json` `site-apis` `remote`
-- **<a href="https://github.com/theluckystrike/measles-cases-by-state-outbreak-mcp" target="_blank" rel="noopener noreferrer">Measles Cases by State Outbreak MCP</a>** `TypeScript` — CDC confirmed US measles cases by state, outbreak counts, hospitalizations, weekly trends and kindergarten MMR vaccination rates.  
-  `public-health` `cdc` `epidemiology` `open-data`
 - **<a href="https://mentionsapi.com/docs/mcp" target="_blank" rel="noopener noreferrer">MentionsAPI</a>** `Official` `TypeScript` — Hosted MCP server that tracks brand mentions, rank, and citations across ChatGPT, Claude, Gemini, and Perplexity. OAuth or API key; 300 free credits on signup.  
   `ai-visibility` `brand-monitoring` `geo` `remote` `oauth`
 - **<a href="https://apify.com/apifmcpfactory/meta-ad-change-review" target="_blank" rel="noopener noreferrer">Meta Ad Library Change Review</a>** `Other` — Compare two dated Meta Ad Library samples and review changes with source evidence.  
@@ -264,6 +248,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `app-store` `google-play` `aso` `remote` `oauth`
 - **<a href="https://github.com/mysocialio/mysocial-intelligence" target="_blank" rel="noopener noreferrer">Mysocial</a>** `Official` `JavaScript` — Official hosted OAuth MCP for social media intelligence: connected content history, performance signals, and creator memory over Streamable HTTP.  
   `social-media` `content-memory` `analytics` `oauth`
+- **<a href="https://nameideahub.com/developers/mcp/" target="_blank" rel="noopener noreferrer">Nameidea MCP</a>** `Official` `TypeScript` — Search a 3,000-record subset of 2010 U.S. Census surname data and retrieve curated surname records with source links.  
+  `surnames` `census` `genealogy` `remote`
 - **<a href="https://getnameio.com/docs/mcp" target="_blank" rel="noopener noreferrer">NameIO</a>** `Official` `TypeScript` — Hosted OAuth 2.1 MCP server for AI visibility tracking across ChatGPT, Gemini, Google AI Overviews, and Perplexity, plus GSC/GA4 diagnostics, SERP research, and reviewable page-fix drafts. (<a href="https://github.com/ludditenoti-maker/nameio-plugin" target="_blank" rel="noopener noreferrer">source</a>)  
   `seo` `ai-visibility` `analytics` `shopify` `oauth`
 - **<a href="https://github.com/julianfaalk/nebenkostenpro-mcp" target="_blank" rel="noopener noreferrer">NebenkostenPro</a>** `Official` `Go` — Free remote MCP server for German utility costs (Nebenkosten): property tax rates for 10,304 municipalities, costs of 400 cities, housing benefit levels, deadlines and links to check or create a utility bill.  
@@ -276,8 +262,6 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `market-research` `demand` `saas` `analytics` `remote`
 - **<a href="https://www.nimbusbci.com/mcp" target="_blank" rel="noopener noreferrer">Nimbus BCI</a>** `Official` `Python` — Lets AI agents build, validate, train and analyze BCI/EEG pipelines on public MOABB/BNCI datasets, with plots, BIDS export and a leaderboard. (<a href="https://github.com/nimbusbci/nimbus-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `bci` `eeg` `datasets`
-- **<a href="https://github.com/theluckystrike/nursing-home-ratings-medicare-care-compare-mcp" target="_blank" rel="noopener noreferrer">Nursing Home Ratings Care Compare MCP</a>** `TypeScript` — Medicare Care Compare star ratings, nurse staffing hours, turnover, inspection deficiencies, fines and abuse flags for every US nursing home.  
-  `healthcare` `nursing-homes` `medicare` `cms`
 - **<a href="https://ojodefuego.com/ia" target="_blank" rel="noopener noreferrer">Ojo de Fuego Radar</a>** `Official` `Python` — Read-only server for firefighter (bombero/SPEIS) public job calls in Spain: open calls, deadlines, official documents and approved posts not yet called; no account or API key.  
   `jobs` `spain` `government-data` `firefighters` `remote`
 - **<a href="https://github.com/OMOPHub/omophub-mcp" target="_blank" rel="noopener noreferrer">OMOPHub</a>** `Official` `TypeScript` — Search, map and navigate the OHDSI OMOP standardized vocabularies (11M+ concepts, including SNOMED CT, ICD-10, LOINC and RxNorm) from AI agents, with concept hierarchies and cross-vocabulary mappings.  
@@ -296,8 +280,6 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `ios` `app-store` `aso` `ads` `remote`
 - **<a href="https://pinnfeed.io/docs/mcp" target="_blank" rel="noopener noreferrer">PinnFeed</a>** `Official` `Other` — Hosted Streamable HTTP MCP for live and prematch Pinnacle odds, no-vig fair prices, drops and closing lines, with a free plan. (<a href="https://github.com/pinnfeed/pinnfeed-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `sports` `odds` `mcp` `remote`
-- **<a href="https://github.com/theluckystrike/powerball-mega-millions-winning-numbers-mcp" target="_blank" rel="noopener noreferrer">Powerball Mega Millions Winning Numbers MCP</a>** `TypeScript` — Latest and past Powerball and Mega Millions winning numbers from NY Gaming Commission open data, a ticket checker with prize tier and amount, and hot and cold numbers.  
-  `lottery` `powerball` `mega-millions` `open-data`
 - **<a href="https://github.com/PreReason/mcp" target="_blank" rel="noopener noreferrer">PreReason</a>** `Official` `JavaScript` — Financial market context for AI agents, reasoned in advance, from the economy and markets to listed companies' reported results; remote Streamable HTTP or npm stdio bridge.  
   `finance` `markets` `economics` `remote`
 - **<a href="https://presentofai.com/mcp" target="_blank" rel="noopener noreferrer">Present of AI</a>** `Official` `Other` — Read-only remote MCP server exposing an open CC BY 4.0 AI timeline dataset (5,200+ events from 1,360+ publishers), a daily 16,700+ AI jobs tracker, and AI industry news.  
@@ -318,8 +300,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `seo` `schema` `marketing` `remote`
 - **<a href="https://github.com/Recall-Kitchen/rk-mcp" target="_blank" rel="noopener noreferrer">Recall Kitchen</a>** `Official` `Go` — Hosted MCP server that searches government product recall notices from CPSC, FDA, USDA, NHTSA and Health Canada by keyword, UPC, product name or vehicle, and fetches a full notice; free API key or anonymous x402 pay-per-call.  
   `recalls` `product-safety` `government-data` `remote`
-- **<a href="https://github.com/theluckystrike/restaurant-health-inspection-scores-mcp" target="_blank" rel="noopener noreferrer">Restaurant Health Inspection Scores MCP</a>** `TypeScript` — Latest restaurant health inspection grades, scores, violations and closures in NYC, Chicago, Austin and Boston from city open data portals.  
-  `food-safety` `restaurants` `open-data` `inspections`
+- **<a href="https://riemann.wiki/about" target="_blank" rel="noopener noreferrer">Riemann Wiki</a>** `Official` `TypeScript` — Track claimed Riemann Hypothesis proof status, independent verifications, mathematician reactions, and daily updates. (<a href="https://github.com/RiemannWiki/riemannwiki-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `mathematics` `research` `tracker` `remote`
 - **<a href="https://rivalead.com/integrations/mcp-server" target="_blank" rel="noopener noreferrer">Rivalead</a>** `Official` `Python` — Track competitor pricing and product changes, compare positioning, and prepare sales battlecards with a Rivalead workspace token. (<a href="https://github.com/imiraoui/rivalead-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `competitive-intelligence` `pricing` `sales`
 - **<a href="https://roamseo.com/docs/mcp" target="_blank" rel="noopener noreferrer">RoamSEO MCP</a>** `Official` `TypeScript` — Remote server that lets an agent pull search demand for a keyword, list who links to a rival domain, read daily Google positions, crawl a site for issues and test whether chatbots mention a brand. (<a href="https://github.com/roamseo/roamseo-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
@@ -334,6 +316,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `social-media` `scraping` `transcripts` `remote` `oauth`
 - **<a href="https://screpy.com/feature/seo-mcp/" target="_blank" rel="noopener noreferrer">Screpy SEO MCP</a>** `Official` `Other` — Hosted SEO MCP for project-scoped crawl, rank tracking, stored AI visibility, Core Web Vitals, and uptime data via OAuth.  
   `seo` `analytics` `ai-visibility` `remote` `oauth`
+- **<a href="https://searchcon.co/INSTALL.md" target="_blank" rel="noopener noreferrer">SearchCon</a>** `Official` `Python` — Read a site owner's Google Search Console, Google Analytics 4, Bing Webmaster Tools, and page speed data. (<a href="https://github.com/ninecatlife/searchcon-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `seo` `analytics` `search-console` `remote`
 - **<a href="https://sensai.io/gsc/" target="_blank" rel="noopener noreferrer">SensAI GSC</a>** `Official` `TypeScript` — Free MCP server and CLI for read-only access to Google Search Console: list properties, query search performance, export CSV, check sitemaps and inspect indexed URLs. (<a href="https://github.com/sensai-academy/sensai-gsc" target="_blank" rel="noopener noreferrer">source</a>)  
   `google-search-console` `seo` `search-analytics` `stdio`
 - **<a href="https://github.com/CancelYourSaas/seo-mcp" target="_blank" rel="noopener noreferrer">seo-mcp</a>** `TypeScript` — SEO and AI-search ranking server: Google Search Console, GA4, Bing Webmaster and IndexNow, plus site crawling, page speed, and AI-visibility checks for ChatGPT, Claude and Perplexity.  
@@ -350,6 +334,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `seo` `analytics` `ai-visibility` `remote`
 - **<a href="https://serpier.com/mcp" target="_blank" rel="noopener noreferrer">Serpier</a>** `Official` `TypeScript` — Hosted SEO server: track rankings, search traffic and AI visibility, monitor published links, browse vetted publishers and place link-building orders; OAuth sign-in.  
   `seo` `link-building` `ai-visibility` `remote` `oauth`
+- **<a href="https://seventhfeed.com/about" target="_blank" rel="noopener noreferrer">Seventh Feed</a>** `Official` `TypeScript` — Search AI marketing, SEO, GEO, outreach, and writing tools with prices, traffic, and revenue. (<a href="https://github.com/seventhfeed/seventhfeed-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `marketing` `seo` `directory` `remote`
 - **<a href="https://apify.com/apifmcpfactory/sheet-transfer-review" target="_blank" rel="noopener noreferrer">Sheet Transfer Review</a>** `JavaScript` — Previews a bounded Google Sheets transfer and verifies the values and types copied into a new tab.  
   `google-sheets` `data-transfer` `remote`
 - **<a href="https://github.com/spcaeo/skald" target="_blank" rel="noopener noreferrer">Skald</a>** `Official` `Python` — Self-hosted web analytics from your server access log, with a mostly read-only MCP server so an agent can ask which pages AI assistants fetched, how periods compare, and which days were withheld.  
@@ -358,8 +344,6 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `history` `wikipedia` `reference-data` `remote`
 - **<a href="https://github.com/Smarter-Poker/smarter-poker-mcp" target="_blank" rel="noopener noreferrer">Smarter.Poker MCP Server</a>** `Official` `JavaScript` — Keyless stdio and streamable-HTTP server with 26 tools for poker hand and range equity, ICM, Nash push/fold charts, bankroll risk of ruin and US poker venue discovery.  
   `poker` `game-theory` `analytics` `sports` `remote`
-- **<a href="https://github.com/theluckystrike/snow-depth-snowpack-snotel-mcp" target="_blank" rel="noopener noreferrer">Snow Depth Snowpack SNOTEL MCP</a>** `TypeScript` — Daily USDA NRCS SNOTEL snow depth, snow water equivalent and percent of 30-year median for western US mountain stations.  
-  `weather` `snowpack` `snotel` `usda`
 - **<a href="https://github.com/socialityio/sociality-mcp" target="_blank" rel="noopener noreferrer">Sociality MCP</a>** `Official` `Other` — Hosted OAuth MCP server from Sociality.io for social media analytics, post insights, and competitor benchmarking across Facebook, X, Instagram, YouTube, LinkedIn, and TikTok.  
   `social-media` `analytics` `competitor-analysis` `marketing` `oauth`
 - **<a href="https://sourcey.com/mcp" target="_blank" rel="noopener noreferrer">Sourcey</a>** `Official` `TypeScript` — Search startup credits and offers, and inspect evidence-backed Agent Readiness report cards in Sourcey's public record.  
@@ -386,7 +370,7 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `tiktok` `change-detection` `remote`
 - **<a href="https://apify.com/apifmcpfactory/trending-now-region-review" target="_blank" rel="noopener noreferrer">Trending Now Region Review</a>** `Other` — Review current Google Trends topics by country and compare matching titles across regions.  
   `google-trends` `regional-analysis` `remote`
-- **<a href="https://github.com/trendsmcp-ai/Trends-MCP" target="_blank" rel="noopener noreferrer">Trends MCP</a>** `Official` `Python` — Gives AI assistants trend data (search interest over time, growth percentages and live top-trends boards) from Google Search, YouTube, TikTok, Reddit, Amazon, Wikipedia, news, npm, Steam and app stores through one remote MCP server.  
+- **<a href="https://trendsmcp.ai" target="_blank" rel="noopener noreferrer">Trends MCP</a>** `Official` `Python` — Gives AI assistants trend data (search interest over time, growth percentages and live top-trends boards) from Google Search, YouTube, TikTok, Reddit, Amazon, Wikipedia, news, npm, Steam and app stores through one remote MCP server.  
   `trends` `search-interest` `market-research` `remote`
 - **<a href="https://apify.com/apifmcpfactory/tripadvisor-jobs-api" target="_blank" rel="noopener noreferrer">Tripadvisor Jobs API</a>** `Other` — Collect Tripadvisor job listings as JSON or CSV, with change detection and hiring reports.  
   `job-listings` `change-detection` `remote`
