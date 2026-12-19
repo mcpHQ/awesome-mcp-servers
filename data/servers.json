@@ -20676,6 +20676,32 @@
     "backing": "vendor"
   },
   {
+    "name": "ReBrandOS",
+    "url": "https://www.rebrandos.com/docs/mcp",
+    "description": "Hosted MCP server for agencies to read a client's brand book, save and check post drafts, create client approval links, and schedule posts to social networks after the user approves the plan.",
+    "category": "communication-and-productivity",
+    "language": "Other",
+    "provider": "Fessburn, LLC",
+    "tags": [
+      "social-media",
+      "scheduling",
+      "brand-voice",
+      "agencies",
+      "remote"
+    ],
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://ops.rebrandos.com/mcp"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "verified": "2026-12-19",
+    "backing": "vendor"
+  },
+  {
     "name": "TestMu Embody",
     "url": "https://www.testmuai.com/embody/",
     "description": "Leases macOS, Linux, Android emulator, iOS Simulator and real phone machines to AI agents.",

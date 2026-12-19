@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1770 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1771 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -9998,6 +9998,21 @@ Search saved Realtimer sales calls and open full transcripts and AI summaries.
 - Auth: oauth
 - Verified: 2026-12-19
 - Streamable HTTP endpoint: https://realtimer.ai/api/mcp
+
+### ReBrandOS
+
+Hosted MCP server for agencies to read a client's brand book, save and check post drafts, create client approval links, and schedule posts to social networks after the user approves the plan.
+
+- URL: https://www.rebrandos.com/docs/mcp
+- Language: Other
+- Provider: Fessburn, LLC
+- Backing: vendor
+- Tags: social-media, scheduling, brand-voice, agencies, remote
+- Category: Communication and Productivity
+- Transport: streamable-http
+- Auth: oauth
+- Verified: 2026-12-19
+- Streamable HTTP endpoint: https://ops.rebrandos.com/mcp
 
 ### Reddit MCP Publisher
 

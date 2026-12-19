@@ -753,6 +753,10 @@
         "backing": "vendor"
       },
       {
+        "name": "ReBrandOS",
+        "backing": "vendor"
+      },
+      {
         "name": "Refto",
         "backing": "vendor"
       },
