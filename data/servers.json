@@ -19704,6 +19704,29 @@
     ]
   },
   {
+    "name": "seo-audit-skill",
+    "url": "https://github.com/lalawgwg99/seo-audit-skill",
+    "description": "Audits a website's SEO, design and passive security with evidence-backed scores and a prioritized fix list, in Traditional Chinese and English.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "JavaScript",
+    "provider": "Community",
+    "tags": [
+      "seo",
+      "website-audit",
+      "security",
+      "design"
+    ],
+    "official": false,
+    "repository": "https://github.com/lalawgwg99/seo-audit-skill",
+    "license": "MIT",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Taskfolk",
     "url": "https://github.com/taskfolk/mcp",
     "description": "Project management for teams and their AI agents. Agents join as named members.",
