@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1677 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1679 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -16011,6 +16011,21 @@ Remote MCP server for US data center projects, local moratoriums, power markets 
 - Verified: 2026-12-10
 - Streamable HTTP endpoint: https://app.wattlas.io/mcp
 
+### WeJob
+
+Public, read-only MCP server to search IT jobs, trainings and companies in Switzerland.
+
+- URL: https://github.com/WeJob-IT/WeJob-MCP
+- Language: JavaScript
+- Provider: WeJob
+- Official: yes
+- Tags: jobs, switzerland, careers, remote
+- Category: Data, Analytics, and BI
+- License: MIT
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://mcp.wejob.ch/mcp
+
 ### Wells Fargo Jobs API
 
 Collect Wells Fargo job listings as JSON or CSV, with change detection and hiring reports.
@@ -21387,6 +21402,23 @@ Investment ideas built on alternative data: 0-100 stock scores from what investo
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://app.quantral.com/api/mcp
+
+### Quantus Cloud
+
+Remote MCP server with 18 tools for Korean and US stock backtesting, financials, factors, data coverage checks, and human-confirmed order cards.
+
+- URL: https://www.quantus.kr/mcp
+- Language: Other
+- Provider: Quantus
+- Official: yes
+- Tags: finance, stocks, backtesting, korean-stocks, remote
+- Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/STOA-company/quantus-plugins
+- License: MIT
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://vibe-api.quantus.kr/mcp/cloud
 
 ### QuickBooks MCP Server
 

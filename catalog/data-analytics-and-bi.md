@@ -4,7 +4,7 @@
 
 Analytics platforms, monitoring, and business intelligence tooling.
 
-214 servers.
+215 servers.
 
 - **<a href="https://github.com/10ml-com/perfume-finder-mcp" target="_blank" rel="noopener noreferrer">10ML Perfume Finder</a>** `Official` `Other` — Free perfume knowledge for AI assistants: notes, accords and families for 6,000+ perfumes, similar scents and decant prices. Remote, read-only, no key.  
   `perfume` `fragrance` `reference-data` `remote`
@@ -408,6 +408,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `job-listings` `change-detection` `remote`
 - **<a href="https://wattlas.io/mcp/" target="_blank" rel="noopener noreferrer">Wattlas</a>** `Official` `Other` — Remote MCP server for US data center projects, local moratoriums, power markets and cited government filings. (<a href="https://github.com/WattlasIO/wattlas-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `data-centers` `power-markets` `government-filings` `remote`
+- **<a href="https://github.com/WeJob-IT/WeJob-MCP" target="_blank" rel="noopener noreferrer">WeJob</a>** `Official` `JavaScript` — Public, read-only MCP server to search IT jobs, trainings and companies in Switzerland.  
+  `jobs` `switzerland` `careers` `remote`
 - **<a href="https://apify.com/apifmcpfactory/wellsfargo-jobs-api" target="_blank" rel="noopener noreferrer">Wells Fargo Jobs API</a>** `Other` — Collect Wells Fargo job listings as JSON or CSV, with change detection and hiring reports.  
   `job-listings` `change-detection` `remote`
 - **<a href="https://westkite.com/mcp" target="_blank" rel="noopener noreferrer">West Kite</a>** `Official` `Other` — The data API for the physical world: US land, buildings, ownership, energy, transport, environmental risk and economic activity from 13,000+ sources, every fact sourced. (<a href="https://github.com/west-kite-org/west-kite-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
