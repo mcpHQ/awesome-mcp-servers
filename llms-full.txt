@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1694 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1695 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -14713,6 +14713,21 @@ Hosted MCP server with zoning and lot data for Curitiba, Brazil: look up a lot b
 - Transport: streamable-http
 - Auth: none, oauth
 - Streamable HTTP endpoint: https://www.land-axis.com/mcp
+
+### Lansary Company Intelligence
+
+Hosted company intelligence on 328,886 companies across 29 sectors: dossiers, events, contracts, grants and subsidies, patents and IP, officers, filings and screening.
+
+- URL: https://lansary.com/agents/
+- Language: Other
+- Provider: Lansary
+- Official: yes
+- Tags: company-intelligence, company-data, due-diligence, patents, remote
+- Category: Data, Analytics, and BI
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: none, api-key, oauth
+- Streamable HTTP endpoint: https://mcp.lansary.com/mcp
 
 ### leadli.me
 
