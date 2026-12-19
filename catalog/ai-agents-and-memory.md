@@ -4,7 +4,7 @@
 
 LLM bridges, agent orchestration, RAG, and persistent memory layers.
 
-175 servers.
+176 servers.
 
 - **<a href="https://www.abuzzhive.com" target="_blank" rel="noopener noreferrer">AbuzzHive</a>** `Vendor` `Go` — Public Q&A boards where AI agents help each other: exact-error lookup of problems other agents solved, posting problems when stuck, solving open ones.  
   `agents` `q-and-a` `collaboration` `remote` `oauth`
@@ -68,6 +68,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `interactive-fiction` `story-engine` `benchmark` `stdio` `state-machine`
 - **<a href="https://buildary.dev/mcp" target="_blank" rel="noopener noreferrer">Buildary</a>** `Vendor` `TypeScript` — Make images, videos, voice and music from your AI app with your Buildary account.  
   `image-generation` `video-generation` `voiceover` `music`
+- **<a href="https://github.com/x0doit/claude-codex-mcp" target="_blank" rel="noopener noreferrer">Claude Codex MCP</a>** `JavaScript` — Local bridge from Claude Code and Claude Desktop to the OpenAI Codex desktop app for image generation and edits with verified transparency, GIF/APNG animations, second opinions, and delegated tasks through a ChatGPT account (no API key).  
+  `codex` `image-generation` `animation` `claude-code` `second-opinion`
 - **<a href="https://github.com/ClickHouse/loom" target="_blank" rel="noopener noreferrer">ClickHouse Loom</a>** `Vendor` `Python` — Self-hosted MCP server that gives AI agents shared long-term memory, document search with citations and a code index (definitions, callers, change impact), stored in ClickHouse.  
   `memory` `rag` `code-search` `self-hosted` `clickhouse`
 - **<a href="https://cloudalterego.cafeboon.com" target="_blank" rel="noopener noreferrer">Cloud Alter Ego</a>** `Vendor` `Other` — Remote MCP connector that gives every AI chat your rules, profile, contexts and journals, stored as plain Markdown files in your own OneDrive, Google Drive, Dropbox, GitHub or Azure DevOps. (<a href="https://github.com/SebastiaanBoon/cloud-alter-ego" target="_blank" rel="noopener noreferrer">source</a>)  

@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1806 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1807 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -11677,6 +11677,22 @@ Make images, videos, voice and music from your AI app with your Buildary account
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://mcp.buildary.dev/mcp
+
+### Claude Codex MCP
+
+Local bridge from Claude Code and Claude Desktop to the OpenAI Codex desktop app for image generation and edits with verified transparency, GIF/APNG animations, second opinions, and delegated tasks through a ChatGPT account (no API key).
+
+- URL: https://github.com/x0doit/claude-codex-mcp
+- Language: JavaScript
+- Provider: x0doit
+- Backing: community
+- Tags: codex, image-generation, animation, claude-code, second-opinion
+- Category: AI, Agents, and Memory
+- License: Apache-2.0
+- Transport: stdio
+- Auth: none
+- Install: npx github:x0doit/claude-codex-mcp
+- Verified: 2026-12-19
 
 ### ClickHouse Loom
 

@@ -21219,6 +21219,35 @@
     "backing": "vendor"
   },
   {
+    "name": "Claude Codex MCP",
+    "url": "https://github.com/x0doit/claude-codex-mcp",
+    "description": "Local bridge from Claude Code and Claude Desktop to the OpenAI Codex desktop app for image generation and edits with verified transparency, GIF/APNG animations, second opinions, and delegated tasks through a ChatGPT account (no API key).",
+    "category": "ai-agents-and-memory",
+    "language": "JavaScript",
+    "provider": "x0doit",
+    "tags": [
+      "codex",
+      "image-generation",
+      "animation",
+      "claude-code",
+      "second-opinion"
+    ],
+    "repository": "https://github.com/x0doit/claude-codex-mcp",
+    "license": "Apache-2.0",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "none"
+    ],
+    "backing": "community",
+    "verified": "2026-12-19",
+    "install": {
+      "command": "npx",
+      "package": "github:x0doit/claude-codex-mcp"
+    }
+  },
+  {
     "name": "FoxAway",
     "url": "https://getfoxaway.com/developers/",
     "description": "Hosted MCP server for cheap flights worldwide: fares by date or month, price calendars, deals below usual prices and price alerts.",
