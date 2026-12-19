@@ -16321,6 +16321,30 @@
     "official": true
   },
   {
+    "name": "IAP Break-Even",
+    "url": "https://github.com/Dot1226/iap-break-even",
+    "description": "Calculates cash payback and peak funding for subscription apps from pricing, churn, acquisition costs and payout delays using a local Node.js model.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "Community",
+    "tags": [
+      "subscriptions",
+      "cash-flow",
+      "mobile-apps",
+      "unit-economics"
+    ],
+    "official": false,
+    "repository": "https://github.com/Dot1226/iap-break-even",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "NodeRings",
     "url": "https://docs.noderings.com/docs/client-guides/mcp",
     "description": "Discover, deploy and manage compute from independent hosting providers through one API.",
