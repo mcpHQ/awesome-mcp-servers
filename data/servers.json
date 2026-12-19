@@ -18983,6 +18983,35 @@
     ]
   },
   {
+    "name": "DutyMeter MCP",
+    "url": "https://pypi.org/project/dutymeter-mcp/",
+    "description": "Zero-dependency Python stdio MCP server for 2026-2027 cross-border landed cost, US Section 321 repeal, EU EUR 3+2 IOSS duty, supplier origin comparison, and Big-6 de minimis thresholds.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Python",
+    "provider": "DutyMeter",
+    "tags": [
+      "tariffs",
+      "landed-cost",
+      "ecommerce",
+      "customs",
+      "de-minimis"
+    ],
+    "official": true,
+    "repository": "https://github.com/folkkey/mcp-compliance-servers",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "uvx",
+      "package": "dutymeter-mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "FindMyBedding",
     "url": "https://findmybedding.com/mcp",
     "description": "Remote read-only server for finding bedding on AliExpress by exact bed size in any language, with prices for the delivery country and honest labels, plus a mattress size converter between countries and the site's guides.",
