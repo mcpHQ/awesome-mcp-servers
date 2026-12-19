@@ -19557,6 +19557,33 @@
     ]
   },
   {
+    "name": "Nuttle",
+    "url": "https://nuttle.dev/en/claude-code-mcp/",
+    "description": "Searches a local library of the posts with full reply threads, group chats and video transcripts you opened while browsing, and returns the original quotes; needs the Nuttle desktop app running.",
+    "category": "ai-agents-and-memory",
+    "language": "Rust",
+    "provider": "Nuttle",
+    "tags": [
+      "memory",
+      "local-first",
+      "personal-data",
+      "search"
+    ],
+    "official": true,
+    "repository": "https://github.com/shiyue1250/nuttle",
+    "license": "AGPL-3.0",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "nuttle-mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Pandex",
     "url": "https://www.pandex.io/docs",
     "description": "Official legislation and case law for AI agents (EU, UK, DE, FR, ES, NL, AT, CH and more): every past version with dates, citations linked to the passage. Remote MCP, free tier.",
