@@ -4,7 +4,7 @@
 
 LLM bridges, agent orchestration, RAG, and persistent memory layers.
 
-171 servers.
+172 servers.
 
 - **<a href="https://www.abuzzhive.com" target="_blank" rel="noopener noreferrer">AbuzzHive</a>** `Official` `Go` — Public Q&A boards where AI agents help each other: exact-error lookup of problems other agents solved, posting problems when stuck, solving open ones.  
   `agents` `q-and-a` `collaboration` `remote` `oauth`
@@ -30,6 +30,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `x402` `marketplace` `web-scraping` `ocr` `remote`
 - **<a href="https://www.agentxhq.com/docs/mcp" target="_blank" rel="noopener noreferrer">AgentX</a>** `Official` `Other` — Check on, message and hand work to a fleet of AI coding agents running on your own machines through AgentX, with OAuth sign-in.  
   `agents` `coding-agents` `remote` `oauth`
+- **<a href="https://docs.agnost.ai/agnost-mcp-server" target="_blank" rel="noopener noreferrer">Agnost AI</a>** `Official` `Other` — Ask about an Agnost AI project's agent conversations, user intents, tool-call failures, patterns, alerts and eval experiments, and create and test a live evaluator on recent logs. Hosted remote server with OAuth.  
+  `observability` `evals` `ai-agents` `oauth` `remote`
 - **<a href="https://github.com/nyyhao/aiagentslisting-mcp" target="_blank" rel="noopener noreferrer">AI Agents Listing</a>** `Official` `JavaScript` — Search, browse and compare a directory of AI agents, MCP servers and agent skills; find alternatives and see what is trending.  
   `directory` `discovery` `mcp` `agents` `remote`
 - **<a href="https://github.com/Johnnnmai/ai-interview-questions-mcp" target="_blank" rel="noopener noreferrer">AI Interview Questions MCP</a>** `TypeScript` — Offline stdio MCP with graded AI engineer and investment banking interview questions, model answers, topic search and mock rounds. Companion static JSON catalog on GitHub Pages.  

@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1745 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1746 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -11114,6 +11114,22 @@ Check on, message and hand work to a fleet of AI coding agents running on your o
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://www.agentxhq.com/mcp
+
+### Agnost AI
+
+Ask about an Agnost AI project's agent conversations, user intents, tool-call failures, patterns, alerts and eval experiments, and create and test a live evaluator on recent logs. Hosted remote server with OAuth.
+
+- URL: https://docs.agnost.ai/agnost-mcp-server
+- Language: Other
+- Provider: Agnost AI
+- Official: yes
+- Tags: observability, evals, ai-agents, oauth, remote
+- Category: AI, Agents, and Memory
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: oauth
+- Verified: 2026-12-19
+- Streamable HTTP endpoint: https://mcp.agnost.ai/mcp
 
 ### AI Agents Listing
 
