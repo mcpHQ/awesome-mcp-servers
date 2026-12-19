@@ -1,6 +1,6 @@
 # Contributing to Awesome MCP Servers
 
-Thanks for helping improve this catalog. This project keeps a curated list of MCP servers in `data/servers.json` and generates the README, `llms.txt`, `llms-full.txt`, and the [website](https://mcphq.org) from that file.
+Thanks for helping improve this catalog. This project keeps a curated list of MCP servers in `data/servers.json` and generates the README, the category lists in [`catalog/`](catalog/), `llms.txt`, `llms-full.txt`, and the [website](https://mcphq.org) from that file.
 
 ## What belongs here
 
@@ -50,7 +50,7 @@ Omit any optional field you cannot verify. Do not guess a license, a price, an i
 > same end of the file cause merge conflicts with each other. Instead, insert
 > your entry at a **random position in the middle** of the array, between two
 > existing entries. Ordering does not matter — the generators sort entries
-> when building the README and `llms*.txt` files. Apply the same rule to any
+> when building the README, `catalog/*.md`, and `llms*.txt` files. Apply the same rule to any
 > other file you edit by hand.
 
 ### Field guidelines
