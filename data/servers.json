@@ -19721,6 +19721,29 @@
     "verified": "2026-12-19"
   },
   {
+    "name": "Patzer",
+    "url": "https://github.com/SikamikanikoBG/patzer",
+    "description": "Read-only local MCP server for a self-hosted Patzer instance: list your saved chess games, read game details with the bundled Stockfish analysis, and fetch an existing review.",
+    "category": "utilities-and-examples",
+    "language": "TypeScript",
+    "provider": "SikamikanikoBG",
+    "tags": [
+      "chess",
+      "game-analysis",
+      "self-hosted",
+      "local-first",
+      "read-only"
+    ],
+    "official": false,
+    "repository": "https://github.com/SikamikanikoBG/patzer",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "verified": "2026-12-19"
+  },
+  {
     "name": "Proofscene",
     "url": "https://proofscene.com/apps/",
     "description": "Remote MCP server that shows any company's logo turning in 3D, finds its logo files as SVG, PNG, PDF or EPS, and explains 3D proofs for print clients.",
