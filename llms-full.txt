@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1709 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1710 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -24478,6 +24478,21 @@ Generate PDFs, screenshots, images, QR codes and short links, and validate email
 - Transport: streamable-http
 - Auth: oauth, api-key
 - Streamable HTTP endpoint: https://onesimpleapi.com/mcp
+
+### Patzer
+
+Read-only local MCP server for a self-hosted Patzer instance: list your saved chess games, read game details with the bundled Stockfish analysis, and fetch an existing review.
+
+- URL: https://github.com/SikamikanikoBG/patzer
+- Language: TypeScript
+- Provider: SikamikanikoBG
+- Official: no
+- Tags: chess, game-analysis, self-hosted, local-first, read-only
+- Category: Utilities and Examples
+- License: MIT
+- Pricing: free
+- Transport: stdio
+- Verified: 2026-12-19
 
 ### Phone Number Validator MCP
 
