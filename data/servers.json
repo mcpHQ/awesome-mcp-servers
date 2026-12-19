@@ -14796,6 +14796,26 @@
     ]
   },
   {
+    "name": "Pitstop",
+    "url": "https://github.com/jackpas23/pitstop",
+    "description": "Check progress and handoff state in one local Claude Code task queue. An optional tool reads the current task title and prompt.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Python",
+    "provider": "Pitstop",
+    "tags": [
+      "claude-code",
+      "task-queue",
+      "local",
+      "read-only"
+    ],
+    "official": true,
+    "repository": "https://github.com/jackpas23/pitstop",
+    "license": "MIT",
+    "transport": [
+      "stdio"
+    ]
+  },
+  {
     "name": "Kleo",
     "url": "https://kleooai.com/video-generation-mcp/",
     "description": "Hosted MCP server for making videos (Seedance 2.5, Kling 4.0, Wan 3.0), pictures (Nano Banana Pro, GPT Image 2.5, FLUX 3), voiceovers, music and narrated films; each generation first returns its credit price.",
