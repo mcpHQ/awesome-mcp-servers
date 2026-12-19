@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-373 servers.
+374 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Official` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -110,6 +110,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `invoicing` `finance` `e-invoicing` `oauth` `remote`
 - **<a href="https://birkinbagstock.com/llms.txt" target="_blank" rel="noopener noreferrer">BirkinBagStock</a>** `Official` `Other` — Independent Hermès resale listings, price comparisons, and price alerts.  
   `ecommerce` `resale` `price-comparison` `remote`
+- **<a href="https://registry.modelcontextprotocol.io/v0.1/servers/com.bitpont%2Fmcp/versions/latest" target="_blank" rel="noopener noreferrer">Bitpont</a>** `Official` `JavaScript` — Look up token contracts, compare swap and bridge quotes, and prepare transactions for the wallet owner to review and sign.  
+  `crypto` `defi` `swaps` `bridges`
 - **<a href="https://app.bkkstaff.com/mcp" target="_blank" rel="noopener noreferrer">BKK Staff</a>** `Official` `Other` — Automated resume screening for small businesses: create and manage job posts, rank applicants (strong/possible/weak), search candidates and email applicants via a hosted OAuth MCP server.  
   `recruiting` `hiring` `resume-screening` `remote` `oauth`
 - **<a href="https://blackflagalert.com/api/mcp" target="_blank" rel="noopener noreferrer">Black Flag Alert</a>** `Official` `Python` — Remote and Python MCP server for UK company credit-risk checks across 5.1M England & Wales companies: R-Score credit ratings, 5 years of Companies House accounts, CCJs, winding-up petitions and director checks. (<a href="https://github.com/lorquaid/black-flag-alert-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
