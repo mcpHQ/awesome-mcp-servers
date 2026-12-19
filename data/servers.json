@@ -18955,6 +18955,34 @@
     ]
   },
   {
+    "name": "StoreMundi MCP",
+    "url": "https://storemundi.eu/api-docs/mcp/",
+    "description": "Search European webshops by country, ecommerce platform and installed technologies, enrich company domains, find lookalikes and track technology changes and migrations through a hosted MCP server.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "StoreMundi",
+    "tags": [
+      "ecommerce",
+      "market-research",
+      "lead-generation",
+      "technographics",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/storemundi/storemundi-mcp",
+    "license": "proprietary",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth",
+      "api-key"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://storemundi.eu/mcp"
+    }
+  },
+  {
     "name": "ShortSmash",
     "url": "https://github.com/hydope/shortsmash",
     "description": "MCP server + CLI that turns a prompt into a published short video: AI script, 50-language dubbing, karaoke captions, 10 publishing platforms.",
