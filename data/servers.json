@@ -10431,6 +10431,32 @@
     }
   },
   {
+    "name": "WeJob",
+    "url": "https://github.com/WeJob-IT/WeJob-MCP",
+    "description": "Public, read-only MCP server to search IT jobs, trainings and companies in Switzerland.",
+    "category": "data-analytics-and-bi",
+    "language": "JavaScript",
+    "provider": "WeJob",
+    "tags": [
+      "jobs",
+      "switzerland",
+      "careers",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/WeJob-IT/WeJob-MCP",
+    "license": "MIT",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.wejob.ch/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Straitly MCP",
     "url": "https://github.com/Straitly-ai/straitly-mcp",
     "description": "Official local MCP server for Straitly that lists its 100+ models, shows each maker's list price next to the Straitly price, compares 2 to 5 models side by side, and runs chat completions through Straitly's OpenAI-compatible API.",
