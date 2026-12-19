@@ -4,7 +4,7 @@
 
 Analytics platforms, monitoring, and business intelligence tooling.
 
-210 servers.
+211 servers.
 
 - **<a href="https://github.com/10ml-com/perfume-finder-mcp" target="_blank" rel="noopener noreferrer">10ML Perfume Finder</a>** `Official` `Other` — Free perfume knowledge for AI assistants: notes, accords and families for 6,000+ perfumes, similar scents and decant prices. Remote, read-only, no key.  
   `perfume` `fragrance` `reference-data` `remote`
@@ -144,6 +144,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `customer-research` `interviews` `voice` `remote` `oauth`
 - **<a href="https://gaugedb.com/chatgpt" target="_blank" rel="noopener noreferrer">GaugeDB</a>** `Official` `TypeScript` — Steam game data: live player counts, reviews, regional prices with historical lows, deals, top and upcoming games, and player and price history.  
   `steam` `games` `prices` `player-counts` `remote`
+- **<a href="https://getbyte.co/mcp" target="_blank" rel="noopener noreferrer">getByte</a>** `Official` `Other` — Official hosted MCP server for getByte's Brazilian data lookups: vehicle plates (registration, FIPE, liens, theft/robbery), CPF, CNPJ and credit data, plus account usage, invoices and team management. Lookups are billed per query.  
+  `brazil` `cpf` `cnpj` `vehicle-data` `remote`
 - **<a href="https://github.com/sudomichael/gizmoanalytics-mcp" target="_blank" rel="noopener noreferrer">gizmoanalytics-mcp</a>** `Official` `JavaScript` — Cookieless web analytics for AI coding agents.  
   `data-analytics` `analytics` `dashboard` `ide` `remote`
 - **<a href="https://api.globaldatabase.com/docs/v2/#mcp-server" target="_blank" rel="noopener noreferrer">Global Database</a>** `Official` `Other` — Hosted MCP server for company profiles, financials, ownership, officers, business contacts and KYB checks, with browser-based OAuth authentication.  
