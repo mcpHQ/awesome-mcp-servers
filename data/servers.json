@@ -21189,6 +21189,32 @@
     "backing": "vendor"
   },
   {
+    "name": "FoxAway",
+    "url": "https://getfoxaway.com/developers/",
+    "description": "Hosted MCP server for cheap flights worldwide: fares by date or month, price calendars, deals below usual prices and price alerts.",
+    "category": "utilities-and-examples",
+    "language": "Other",
+    "provider": "FoxAway Ltd",
+    "tags": [
+      "travel",
+      "flights",
+      "price-calendar",
+      "remote"
+    ],
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://getfoxaway.com/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "verified": "2026-12-19",
+    "backing": "vendor"
+  },
+  {
     "name": "Askfirst",
     "url": "https://getaskfirst.com/docs",
     "description": "Hosted MCP server that lets an agent ask opted-in people by email to approve or deny an action, and returns their decision and note to the agent.",
