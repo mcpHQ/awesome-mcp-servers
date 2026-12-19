@@ -22650,6 +22650,31 @@
     }
   },
   {
+    "name": "BlitzGraph",
+    "url": "https://blitzgraph.com/docs",
+    "description": "Build and host apps from your AI agent with a managed graph database, a frontend, authentication and automated workflows.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "TypeScript",
+    "provider": "Blitz",
+    "tags": [
+      "app-builder",
+      "graph-database",
+      "workflows",
+      "hosting"
+    ],
+    "official": true,
+    "repository": "https://github.com/Blitzapps/agent-plugins",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://blitzgraph.com/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "ThreadShelf",
     "url": "https://github.com/ChrystianSchutz/ThreadShelf",
     "description": "Local-first archive with semantic and exact search over exported ChatGPT, Claude, Google AI Studio, OpenRouter, LM Studio and Grok chats, with tools to list collections, search and read full threads.",
