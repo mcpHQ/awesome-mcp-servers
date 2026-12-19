@@ -8,6 +8,7 @@ on:
       - "data/**"
       - "scripts/**"
       - "site/**"
+      - "catalog/**"
       - "*.md"
       - "llms.txt"
       - "llms-full.txt"
@@ -33,7 +34,7 @@ jobs:
       - name: Validate catalog data
         run: npm run validate
 
-      - name: Verify generated README
+      - name: Verify generated README and category lists
         run: npm run check-generated
 
       - name: Build website
