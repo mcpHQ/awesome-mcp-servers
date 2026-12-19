@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1738 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1739 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1757,6 +1757,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Nuzzle Baby Tracker](https://nuzzle.mom/en/mcp): Official remote MCP server for Nuzzle Baby Tracker to read and log feeds, sleep, diapers, growth, and milestones over OAuth 2.1, plus a local CSV/ZIP export inspector. (TypeScript, official)
 - [obd2-mcp](https://github.com/shoka-jp/obd2-mcp): Read OBD-II trouble codes, live data, and freeze frames through an ELM327 adapter, with a mock vehicle for testing. (TypeScript)
 - [OneSimpleAPI](https://onesimpleapi.com/docs/mcp): Generate PDFs, screenshots, images, QR codes and short links, and validate emails through an official hosted MCP endpoint. (PHP, official)
+- [OpenClips MCP](https://openclips.ai/mcp/): Official hosted MCP server for OpenClips that generates AI videos, images and ads, with the exact credit cost shown before each render. (Python, official)
 - [papergarden](https://papergarden.ai/skill.md): Hosted MCP server for making a personalized illustrated book in a chat, with the people in it painted from your photos, and ordering it as a printed hardcover. (Other, official)
 - [Patzer](https://github.com/SikamikanikoBG/patzer): Read-only local MCP server for a self-hosted Patzer instance: list your saved chess games, read game details with the bundled Stockfish analysis, and fetch an existing review. (TypeScript)
 - [Phone Number Validator MCP](https://apify.com/publicrecords/phone-number-validator): Validate and format phone numbers to E.164 with country and line type from the numbering plan. Not a live carrier lookup. (JavaScript)
