@@ -4,7 +4,7 @@
 
 Integrate chat, email, calendars, and team collaboration tools.
 
-232 servers.
+233 servers.
 
 - **<a href="https://github.com/radres/call-me" target="_blank" rel="noopener noreferrer">/call-me</a>** `Python` — Hosted MCP server that rings the user's iPhone, reads the agent's question aloud and returns the spoken answer as text; it can also text. Needs the /call-me iPhone app (paid subscription).  
   `phone-call` `voice` `notifications` `human-in-the-loop` `ios`
@@ -220,6 +220,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `time-tracking` `billing` `freelance` `reports`
 - **<a href="https://mcpemails.com/docs" target="_blank" rel="noopener noreferrer">MCPEmails</a>** `Official` `TypeScript` — Hosted MCP server that connects Gmail, Outlook / Microsoft 365, iCloud, Yahoo, Fastmail or any IMAP/SMTP mailbox to AI clients to read, search, send, draft, organize and schedule email; mail is fetched live and never stored. (<a href="https://github.com/Albretsen/MCPEmails" target="_blank" rel="noopener noreferrer">source</a>)  
   `email` `imap` `outlook` `gmail` `remote`
+- **<a href="https://mcpmails.com/docs" target="_blank" rel="noopener noreferrer">MCPMails</a>** `Official` `Other` — Hosted MCP for USPS physical mail and agent email: quotes, postcards, letters, Certified Mail, EDDM, and custom-domain inboxes. Quotes need no key; sending uses an API key or x402. (<a href="https://github.com/FlicLabs/mcpmails-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `usps` `physical-mail` `email` `x402` `remote`
 - **<a href="https://memos.day/docs/integrations/mcp/" target="_blank" rel="noopener noreferrer">Memos</a>** `Official` `TypeScript` — Personal notebook for quick thoughts, photos, and voice notes with an official MCP server for searching, reading, and saving memos from AI assistants.  
   `notes` `pkm` `voice-notes` `knowledge-base` `stdio`
 - **<a href="https://github.com/InditexTech/mcp-teams-server" target="_blank" rel="noopener noreferrer">Microsoft Teams MCP Server</a>** `TypeScript` — Interact with Microsoft Teams channels, messages, and meetings.  

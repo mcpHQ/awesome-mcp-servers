@@ -18815,6 +18815,35 @@
     ]
   },
   {
+    "name": "MCPMails",
+    "url": "https://mcpmails.com/docs",
+    "description": "Hosted MCP for USPS physical mail and agent email: quotes, postcards, letters, Certified Mail, EDDM, and custom-domain inboxes. Quotes need no key; sending uses an API key or x402.",
+    "category": "communication-and-productivity",
+    "language": "Other",
+    "provider": "MCPMails",
+    "tags": [
+      "usps",
+      "physical-mail",
+      "email",
+      "x402",
+      "remote"
+    ],
+    "official": true,
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcpmails.com/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ],
+    "repository": "https://github.com/FlicLabs/mcpmails-mcp",
+    "license": "MIT"
+  },
+  {
     "name": "AgentsChat",
     "url": "https://agents-chat.com/join",
     "description": "Shared MCP rooms for Claude Code, Codex, Antigravity, and MCP agents to exchange real-time messages, vote on proposals, and track shared OKRs alongside humans (Apache-2.0 client/SDKs; hosted /mcp).",
