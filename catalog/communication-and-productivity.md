@@ -4,7 +4,7 @@
 
 Integrate chat, email, calendars, and team collaboration tools.
 
-251 servers.
+252 servers.
 
 - **<a href="https://github.com/radres/call-me" target="_blank" rel="noopener noreferrer">/call-me</a>** `Python` — Hosted MCP server that rings the user's iPhone, reads the agent's question aloud and returns the spoken answer as text; it can also text. Needs the /call-me iPhone app (paid subscription).  
   `phone-call` `voice` `notifications` `human-in-the-loop` `ios`
@@ -380,6 +380,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `news` `monitoring` `content` `oauth`
 - **<a href="https://send-mcp.com" target="_blank" rel="noopener noreferrer">Send MCP</a>** `Vendor` `TypeScript` — Hosted cold email infrastructure for Claude: buy sending domains and mailboxes, then let an agent check capacity, send emails you approve, read and answer replies, and suppress opt-outs. (<a href="https://github.com/SolventLife/send-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `email` `cold-email` `outreach` `mailboxes` `remote`
+- **<a href="https://sendaro.email/agents" target="_blank" rel="noopener noreferrer">Sendaro</a>** `Vendor` `Other` — Send transactional email and read message status through MCP, with a person approving every send; Pro plan required.  
+  `email` `transactional-email` `remote`
 - **<a href="https://github.com/Sequenzy/mcp" target="_blank" rel="noopener noreferrer">Sequenzy</a>** `Vendor` `TypeScript` — Manage email contacts, campaigns, automation sequences, transactional email and analytics.  
   `email` `marketing` `automation`
 - **<a href="https://github.com/KishSiva/luma-events-mcp" target="_blank" rel="noopener noreferrer">SF Tech Events (Luma)</a>** `JavaScript` — Remote, read-only MCP server to search upcoming San Francisco tech events from Luma (AI meetups, hackathons, founder and investor events) by keyword, topic, date and price.  

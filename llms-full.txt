@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1796 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1798 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -10256,6 +10256,24 @@ Hosted cold email infrastructure for Claude: buy sending domains and mailboxes, 
 - Auth: api-key
 - Streamable HTTP endpoint: https://api.send-mcp.com/mcp
 
+### Sendaro
+
+Send transactional email and read message status through MCP, with a person approving every send; Pro plan required.
+
+- URL: https://sendaro.email/agents
+- Language: Other
+- Provider: Sendaro
+- Backing: vendor
+- Tags: email, transactional-email, remote
+- Category: Communication and Productivity
+- License: MIT
+- Pricing: paid
+- Transport: stdio, streamable-http
+- Auth: api-key, oauth
+- Install: npx sendaro-mcp
+- Verified: 2026-12-19
+- Streamable HTTP endpoint: https://sendaro.email/api/mcp
+
 ### Sequenzy
 
 Manage email contacts, campaigns, automation sequences, transactional email and analytics.
@@ -15999,6 +16017,22 @@ Query Rybbit analytics stats, sessions, events, errors, funnels and goals, and c
 - Transport: stdio
 - Auth: api-key
 - Install: npx @nks-hub/rybbit-mcp
+
+### Nordtally
+
+Cookieless web analytics MCP: list sites, read totals, time series and breakdowns, and set up sites when write access is granted.
+
+- URL: https://nordtally.com/docs/mcp
+- Language: Other
+- Provider: Nordtally
+- Backing: vendor
+- Tags: analytics, web-analytics, remote
+- Category: Data, Analytics, and BI
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: api-key, oauth
+- Verified: 2026-12-19
+- Streamable HTTP endpoint: https://app.nordtally.com/api/mcp
 
 ### OffMedian
 

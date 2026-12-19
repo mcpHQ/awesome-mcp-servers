@@ -21068,6 +21068,67 @@
     "backing": "vendor"
   },
   {
+    "name": "Sendaro",
+    "url": "https://sendaro.email/agents",
+    "description": "Send transactional email and read message status through MCP, with a person approving every send; Pro plan required.",
+    "category": "communication-and-productivity",
+    "language": "Other",
+    "provider": "Sendaro",
+    "tags": [
+      "email",
+      "transactional-email",
+      "remote"
+    ],
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://sendaro.email/api/mcp"
+    },
+    "install": {
+      "command": "npx",
+      "package": "sendaro-mcp",
+      "env": {
+        "SENDARO_API_KEY": "YOUR_SENDARO_API_KEY"
+      }
+    },
+    "auth": [
+      "api-key",
+      "oauth"
+    ],
+    "verified": "2026-12-19",
+    "backing": "vendor"
+  },
+  {
+    "name": "Nordtally",
+    "url": "https://nordtally.com/docs/mcp",
+    "description": "Cookieless web analytics MCP: list sites, read totals, time series and breakdowns, and set up sites when write access is granted.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "Nordtally",
+    "tags": [
+      "analytics",
+      "web-analytics",
+      "remote"
+    ],
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://app.nordtally.com/api/mcp"
+    },
+    "auth": [
+      "api-key",
+      "oauth"
+    ],
+    "verified": "2026-12-19",
+    "backing": "vendor"
+  },
+  {
     "name": "Moordeck",
     "url": "https://moordeck.com/ai",
     "description": "Local-first isolated Chromium browser workspaces for AI agents, QA, and teams with Zero-CDP Native IPC, 12-tool Local MCP, and a 5-tool stateless remote MCP server.",
