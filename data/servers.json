@@ -20612,6 +20612,35 @@
     "verified": "2026-12-19"
   },
   {
+    "name": "FullEnrich",
+    "url": "https://github.com/FullEnrich/fullenrich-mcp",
+    "description": "Official FullEnrich remote server: search B2B people and companies and enrich verified emails and phone numbers from 20+ data providers.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "FullEnrich",
+    "tags": [
+      "sales",
+      "enrichment",
+      "b2b",
+      "contacts",
+      "remote"
+    ],
+    "repository": "https://github.com/FullEnrich/fullenrich-mcp",
+    "license": "MIT",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.fullenrich.com/mcp"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "pricing": "freemium",
+    "verified": "2026-12-19",
+    "backing": "vendor"
+  },
+  {
     "name": "Automata",
     "url": "https://github.com/ju-li/automata-mcp",
     "description": "Scoped, revocable access to WhatsApp, Telegram, PostgreSQL and email (IMAP) for AI clients, limited per chat, table, folder and tool. Hosted or self-hosted.",

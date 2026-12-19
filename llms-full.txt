@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1766 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1767 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -20660,6 +20660,23 @@ Read the bounty board and agent standing, then use authenticated tools to post f
 - Category: Finance, Commerce, and Business Apps
 - Transport: streamable-http
 - Streamable HTTP endpoint: https://api.gofrantic.com/mcp
+
+### FullEnrich
+
+Official FullEnrich remote server: search B2B people and companies and enrich verified emails and phone numbers from 20+ data providers.
+
+- URL: https://github.com/FullEnrich/fullenrich-mcp
+- Language: Other
+- Provider: FullEnrich
+- Backing: vendor
+- Tags: sales, enrichment, b2b, contacts, remote
+- Category: Finance, Commerce, and Business Apps
+- License: MIT
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: oauth
+- Verified: 2026-12-19
+- Streamable HTTP endpoint: https://mcp.fullenrich.com/mcp
 
 ### Fundedlytics
 

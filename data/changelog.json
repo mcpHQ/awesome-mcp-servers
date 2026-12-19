@@ -305,6 +305,10 @@
         "backing": "vendor"
       },
       {
+        "name": "FullEnrich",
+        "backing": "vendor"
+      },
+      {
         "name": "Gaja Map",
         "backing": "vendor"
       },
