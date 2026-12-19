@@ -4,12 +4,14 @@
 
 Browse the web, scrape content, search, and automate browser interactions.
 
-185 servers.
+186 servers.
 
 - **<a href="https://github.com/2captcha/2captcha-mcp" target="_blank" rel="noopener noreferrer">2Captcha MCP</a>** `Vendor` `JavaScript` — Scrape pages past anti-bot protection, parse marketplaces into JSON, automate a browser, and solve CAPTCHAs.  
   `scraping` `web` `browser-automation` `captcha`
 - **<a href="https://402registry.com" target="_blank" rel="noopener noreferrer">402registry</a>** `Vendor` `TypeScript` — Remote MCP server (streamable HTTP, no key) to look up whether AI crawlers can see a website, with prices, docs and service status; the paid check ($0.01 over x402) stays plain HTTP.  
   `ai-crawlers` `robots` `seo` `remote`
+- **<a href="https://app.adscrawl.net/install/mcp.md" target="_blank" rel="noopener noreferrer">AdsCrawl</a>** `Vendor` `Other` — Hosted MCP server for web scraping, screenshots, and cloud browser management through Streamable HTTP.  
+  `browser` `web-scraping` `extraction` `remote`
 - **<a href="https://agbrowser.shveik.dev" target="_blank" rel="noopener noreferrer">agbrowser</a>** `Vendor` `Go` — Hosted browser sessions for agents: navigate, interact, read pages and take screenshots. Session purchases and extensions use stablecoins over x402 or MPP on Base; browser operations use session credentials.  
   `browser-automation` `x402` `remote`
 - **<a href="https://agdata.shveik.dev" target="_blank" rel="noopener noreferrer">agdata</a>** `Vendor` `Go` — Pay-per-call web data for agents: any URL as Markdown, screenshots, YouTube transcripts and comments, Maps and Amazon reviews, jobs, news, search; paid with x402 stablecoins, no API key.  

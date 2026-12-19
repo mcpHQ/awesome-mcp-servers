@@ -9,6 +9,10 @@
         "backing": "vendor"
       },
       {
+        "name": "AdsCrawl",
+        "backing": "vendor"
+      },
+      {
         "name": "AgentsChat",
         "backing": "vendor"
       },
