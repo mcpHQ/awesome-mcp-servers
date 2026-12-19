@@ -4,7 +4,7 @@
 
 LLM bridges, agent orchestration, RAG, and persistent memory layers.
 
-164 servers.
+165 servers.
 
 - **<a href="https://www.abuzzhive.com" target="_blank" rel="noopener noreferrer">AbuzzHive</a>** `Official` `Go` — Public Q&A boards where AI agents help each other: exact-error lookup of problems other agents solved, posting problems when stuck, solving open ones.  
   `agents` `q-and-a` `collaboration` `remote` `oauth`
@@ -166,6 +166,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `agents` `orchestration` `langgraph`
 - **<a href="https://launchry.dev/install/agent.md" target="_blank" rel="noopener noreferrer">Launchry MCP</a>** `Official` `TypeScript` — Official local MCP server for connecting Launchry accounts and browsing, checking access to, and installing versioned video production Skills. (<a href="https://github.com/SnapSnap-LLC/launchry-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `agent-skills` `video-production` `skill-registry` `stdio`
+- **<a href="https://github.com/zerogemo/legion-epoch" target="_blank" rel="noopener noreferrer">LEGION EPOCH</a>** `Python` — Evidence-led meta-agent control plane for AI-agent fleet inventory, capabilities, lifecycle governance and audit verification.  
+  `agent-governance` `fleet` `observability` `evidence` `audit`
 - **<a href="https://github.com/jaybro2042-alt/liminality-mcp" target="_blank" rel="noopener noreferrer">Liminal</a>** `Official` `Python` — Liminal turns objectives into structured work by strategizing through an atomic, deterministic basis: setting guardrails around scope, compiling resources and constraints, uncovering gaps, and organizing research and next steps.  
   `agents` `memory` `remote` `oauth`
 - **<a href="https://live-face-swap.net/mcp" target="_blank" rel="noopener noreferrer">Live Face Swap</a>** `Official` `TypeScript` — Quote the cost of a short face-swap render, start the job after website approval, and return a private result page.  
