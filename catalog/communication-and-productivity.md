@@ -4,7 +4,7 @@
 
 Integrate chat, email, calendars, and team collaboration tools.
 
-236 servers.
+237 servers.
 
 - **<a href="https://github.com/radres/call-me" target="_blank" rel="noopener noreferrer">/call-me</a>** `Python` — Hosted MCP server that rings the user's iPhone, reads the agent's question aloud and returns the spoken answer as text; it can also text. Needs the /call-me iPhone app (paid subscription).  
   `phone-call` `voice` `notifications` `human-in-the-loop` `ios`
@@ -402,6 +402,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `knowledge` `automations` `productivity`
 - **<a href="https://github.com/TaplioOfficial/taplio-linkedin-mcp" target="_blank" rel="noopener noreferrer">Taplio for LinkedIn</a>** `Official` `Other` — Official hosted Taplio server for LinkedIn: search Taplio's lead database, draft, schedule, publish and analyze posts, find posts and comments to engage with, draft replies, like posts and send connection requests. OAuth.  
   `linkedin` `social-media` `content` `remote` `oauth`
+- **<a href="https://github.com/taskade/mcp" target="_blank" rel="noopener noreferrer">Taskade MCP Server</a>** `Official` `TypeScript` — Official Taskade MCP server for projects, tasks, AI agents, automations and Taskade Genesis apps. Hosted server with OAuth sign-in, or a local stdio package. Works on every Taskade plan, Free included.  
+  `tasks` `project-management` `ai-agents` `remote` `oauth`
 - **<a href="https://github.com/taskfolk/mcp" target="_blank" rel="noopener noreferrer">Taskfolk</a>** `Official` `Other` — Project management for teams and their AI agents. Agents join as named members.  
   `project-management` `tasks` `agents` `remote`
 - **<a href="https://taskhold.com" target="_blank" rel="noopener noreferrer">Taskhold</a>** `Official` `TypeScript` — Hosted MCP server for a task list shared by a person and their coding agents: next task, steps, live progress, blocked questions and full change history.  
