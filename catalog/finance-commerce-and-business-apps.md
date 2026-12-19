@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-356 servers.
+357 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Official` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -298,6 +298,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `hotels` `travel` `vacation-rentals` `remote`
 - **<a href="https://graviola.dev/product" target="_blank" rel="noopener noreferrer">Graviola</a>** `Official` `Other` — Hosted MCP for recruiting and B2B prospecting: search professional profiles, build candidate or prospect shortlists, retrieve available contact details, and run authorized email sequences through connected mailboxes.  
   `recruiting` `people-search` `sales` `remote` `oauth`
+- **<a href="https://greenjobshq.com/mcp" target="_blank" rel="noopener noreferrer">Green Jobs HQ</a>** `Official` `TypeScript` — Search live climate, clean-energy and sustainability jobs worldwide by sector, function, country, remote status and salary; read-only. (<a href="https://github.com/freeman14/green-jobs-hq-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `jobs` `climate` `sustainability` `remote`
 - **<a href="https://github.com/rezearcher/x402-data-api" target="_blank" rel="noopener noreferrer">Grey Ridge x402 Market &amp; DeFi Data</a>** `TypeScript` — Keyless Base market data for agents: live DeFi yields, perp funding rates, crypto spot prices, Polymarket odds and a pre-trade token-safety gate. Free preview tools; paid calls settle per request in USDC via x402, no key or account.  
   `x402` `base` `defi` `crypto` `remote`
 - **<a href="https://growfast.sh" target="_blank" rel="noopener noreferrer">GrowFast</a>** `Official` `Other` — Find B2B customers for a product: score matching companies, draft emails, listen on Reddit.  

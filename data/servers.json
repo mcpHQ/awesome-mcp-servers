@@ -19026,6 +19026,33 @@
     "license": "MIT"
   },
   {
+    "name": "Green Jobs HQ",
+    "url": "https://greenjobshq.com/mcp",
+    "description": "Search live climate, clean-energy and sustainability jobs worldwide by sector, function, country, remote status and salary; read-only.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "Green Jobs HQ",
+    "tags": [
+      "jobs",
+      "climate",
+      "sustainability",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/freeman14/green-jobs-hq-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.greenjobshq.com"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "EVLease.net",
     "url": "https://github.com/founden-bot/evlease-mcp",
     "description": "Hosted MCP server for comparing electric car lease, UK salary sacrifice, EV loan and home charger offers in 14 countries by effective monthly cost, with each country's EV company-car tax rule.",
