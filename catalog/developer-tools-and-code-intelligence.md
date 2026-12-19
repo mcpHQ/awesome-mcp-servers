@@ -4,7 +4,7 @@
 
 Repositories, CI/CD, observability, and coding workflows for software teams.
 
-179 servers.
+180 servers.
 
 - **<a href="https://github.com/harness/mcp-server" target="_blank" rel="noopener noreferrer">Harness MCP Server</a>** `Vendor` `TypeScript` — Official Harness.io MCP server for CI/CD pipelines, deployments, GitOps, and platform engineering workflows.  
   `harness` `cicd` `devops`
@@ -16,6 +16,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `scheduled-agents` `diagnostics` `launchd` `cron` `claude-code`
 - **<a href="https://github.com/Agent360dk/computerMCP" target="_blank" rel="noopener noreferrer">Agent360 Computer MCP</a>** `JavaScript` — macOS computer-use MCP server that works through the accessibility API in windows behind yours, blacks out password fields before screenshots and asks before deleting or sending.  
   `macos` `desktop-automation` `computer-use` `accessibility` `security`
+- **<a href="https://srpadmanabhuni.github.io/agentest/mcp.html" target="_blank" rel="noopener noreferrer">agentest</a>** `Python` — Lets a coding agent run offline, deterministic tests on recorded AI agent traces, with no LLM judge. (<a href="https://github.com/srpadmanabhuni/agentest" target="_blank" rel="noopener noreferrer">source</a>)  
+  `testing` `evals` `agents` `opentelemetry` `traces`
 - **<a href="https://agentsandboxes.fyi" target="_blank" rel="noopener noreferrer">AgentSandboxes</a>** `TypeScript` — Search an index of cloud sandbox providers for AI agents: isolation, cold start, persistence, GPU support and pricing, each fact linked to its source.  
   `sandboxes` `agents` `developer-tools` `directory`
 - **<a href="https://agenttaskatlas.com/mcp" target="_blank" rel="noopener noreferrer">AgentTask Atlas</a>** `Vendor` `TypeScript` — Read-only, no-auth search over a curated catalog of MCP servers and Agent Skills organized by dev task, each with a one-line verdict, install command and source link.  
