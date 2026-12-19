@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1675 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1677 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -342,6 +342,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [MapExporter](https://mapexporter.app/google-maps-scraper-mcp/): Hosted remote MCP server for Google Maps data: search places, read reviews and list public photos as structured JSON. (Other, official)
 - [MCPKit — Yandex Wordstat MCP](https://mcpkit.ru/mcp-wordstat?utm_source=mcphq&utm_medium=mcp_directory&utm_campaign=yandex_wordstat): Research Yandex keyword demand, trends and regional statistics in ChatGPT. Yandex statistical API charges apply. (Python)
 - [MEDIAPRONET](https://mediapronet.com/mcp): Read-only MCP server for the MEDIAPRONET directory: search 249 listed websites, SaaS and AI tools, read full listing profiles, find alternatives to a product and see what is trending; no API key, no account. (TypeScript, official)
+- [MentionFox](https://mentionfox.com/help/mcp): Cited research on people and companies: snapshots, full reports, dossiers, register-based credential checks, person enrichment and mention scans. (Other, official)
 - [Monito](https://www.monito.dev/docs/mcp): Checks a deployed URL against a plain-English expectation in a cloud browser and returns passed, failed or cannot verify with screenshots, network and console logs. (TypeScript, official)
 - [MotionVideo](https://motionvideo.xyz/docs/mcp): Hosted MCP server for searching the motionvideo.xyz catalog of AI-made motion videos, pulling the original prompt behind an entry, and browsing motion tools and studios. (TypeScript, official)
 - [Multi-ATS Career Jobs MCP](https://apify.com/salmon_chaparral/ats-career-jobs-mcp): Auto-detect ATS boards (Greenhouse, Lever, Ashby, Workable, SmartRecruiters) and extract live open jobs via Streamable HTTP MCP. (TypeScript, official)
@@ -1019,6 +1020,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [FlightQueue](https://flightqueue.com/mcp): Airport security wait times, forecasts, FAA delays, EES border queues and baggage stats for 8,000+ airports over a hosted MCP server. (Other, official)
 - [Folklore Clinical Variant Interpretation MCP](https://folklore.helena.bio/integrations/mcp): ACMG/AMP germline variant classification, gene profiles, disease associations and literature. (Python, official)
 - [Fourth Feed](https://fourthfeed.com/about): Search AI video tools for prices, free credits, traffic and agent-readiness through a keyless remote MCP server. (TypeScript, official)
+- [FoxAPIs](https://foxapis.com/mcp): Public records and data-source lookups with cited answers: vendor risk, SEC Form D raises, WARN layoffs, nonprofit and federal contractor checks, PubMed, ClinicalTrials.gov, Stack Overflow and more. (Other, official)
 - [Frank AI Researcher](https://www.hifrank.ai/mcp): Official remote MCP server for Frank AI Researcher: draft AI-moderated voice interview studies with your own customers, publish them after approval, and read the transcripts. (Other, official)
 - [GaugeDB](https://gaugedb.com/chatgpt): Steam game data: live player counts, reviews, regional prices with historical lows, deals, top and upcoming games, and player and price history. (TypeScript, official)
 - [getByte](https://getbyte.co/mcp): Official hosted MCP server for getByte's Brazilian data lookups: vehicle plates (registration, FIPE, liens, theft/robbery), CPF, CNPJ and credit data, plus account usage, invoices and team management. Lookups are billed per query. (Other, official)

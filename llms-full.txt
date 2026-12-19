@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1675 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1677 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -4306,6 +4306,23 @@ Read-only MCP server for the MEDIAPRONET directory: search 249 listed websites, 
 - Transport: streamable-http
 - Auth: none
 - Streamable HTTP endpoint: https://mediapronet.com/api/mcp
+
+### MentionFox
+
+Cited research on people and companies: snapshots, full reports, dossiers, register-based credential checks, person enrichment and mention scans.
+
+- URL: https://mentionfox.com/help/mcp
+- Language: Other
+- Provider: MentionFox
+- Official: yes
+- Tags: research, due-diligence, people, remote
+- Category: Browsers, Search, and Web Automation
+- License: proprietary
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: oauth
+- Verified: 2026-12-19
+- Streamable HTTP endpoint: https://mentionfox.com/mcp
 
 ### Monito
 
@@ -13989,6 +14006,23 @@ Search AI video tools for prices, free credits, traffic and agent-readiness thro
 - Transport: streamable-http
 - Auth: none
 - Streamable HTTP endpoint: https://fourthfeed.com/mcp
+
+### FoxAPIs
+
+Public records and data-source lookups with cited answers: vendor risk, SEC Form D raises, WARN layoffs, nonprofit and federal contractor checks, PubMed, ClinicalTrials.gov, Stack Overflow and more.
+
+- URL: https://foxapis.com/mcp
+- Language: Other
+- Provider: FoxAPIs
+- Official: yes
+- Tags: public-records, sec, due-diligence, remote
+- Category: Data, Analytics, and BI
+- License: proprietary
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: none, api-key
+- Verified: 2026-12-19
+- Streamable HTTP endpoint: https://foxapis.com/mcp/data
 
 ### Frank AI Researcher
 
