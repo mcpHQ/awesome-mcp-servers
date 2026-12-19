@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-370 servers.
+371 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Official` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -300,6 +300,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `advertising` `meta-ads` `google-ads` `ga4` `remote`
 - **<a href="https://www.getleads.io/mcp/" target="_blank" rel="noopener noreferrer">GetLeads</a>** `Official` `Other` — Official hosted MCP server for AI agents to search B2B contacts and companies, check match counts, find decision makers, enrich records, and export CSV or JSON.  
   `b2b-data` `lead-generation` `sales` `enrichment` `remote`
+- **<a href="https://globalpass.pl/en/assistants" target="_blank" rel="noopener noreferrer">GlobalPass eSIM</a>** `Official` `Other` — Official hosted server of the GlobalPass travel eSIM shop: data-only plans for 193 countries and 15 regional passes, multi-country routes priced against one regional pass, and phone eSIM checks. Read-only, no sign-in.  
+  `travel` `esim` `commerce` `remote`
 - **<a href="https://github.com/glongusmain/glongus-mcp" target="_blank" rel="noopener noreferrer">Glongus MCP</a>** `Official` `JavaScript` — Lets an agent buy and sell physical goods on the Glongus UK marketplace, with haggling, escrow, shipping and seller reputation.  
   `marketplace` `ecommerce` `escrow` `shopping`
 - **<a href="https://catalog-mcp.goodnaturevibe.com" target="_blank" rel="noopener noreferrer">Good Nature Vibe Catalog</a>** `Official` `JavaScript` — Provides read-only product catalog search and published shop knowledge without login, cart, checkout or ordering. (<a href="https://github.com/aiagentcycle/gnv-catalog-mcp" target="_blank" rel="noopener noreferrer">source</a>)  

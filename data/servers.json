@@ -19779,6 +19779,32 @@
     "verified": "2026-12-19"
   },
   {
+    "name": "GlobalPass eSIM",
+    "url": "https://globalpass.pl/en/assistants",
+    "description": "Official hosted server of the GlobalPass travel eSIM shop: data-only plans for 193 countries and 15 regional passes, multi-country routes priced against one regional pass, and phone eSIM checks. Read-only, no sign-in.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "GlobalPass",
+    "tags": [
+      "travel",
+      "esim",
+      "commerce",
+      "remote"
+    ],
+    "official": true,
+    "pricing": "free",
+    "endpoints": {
+      "streamableHttp": "https://globalpass.pl/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
+    "verified": "2026-12-19"
+  },
+  {
     "name": "ShipReady Metrics",
     "url": "https://shipreadymetrics.com/mcp-docs",
     "description": "Scans AI-built and vibe-coded apps for security and vulnerability gaps and turns the results into one fix-first queue. Reads public repositories only.",
