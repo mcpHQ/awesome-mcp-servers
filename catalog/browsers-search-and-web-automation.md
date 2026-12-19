@@ -4,7 +4,7 @@
 
 Browse the web, scrape content, search, and automate browser interactions.
 
-180 servers.
+181 servers.
 
 - **<a href="https://github.com/2captcha/2captcha-mcp" target="_blank" rel="noopener noreferrer">2Captcha MCP</a>** `Official` `JavaScript` — Scrape pages past anti-bot protection, parse marketplaces into JSON, automate a browser, and solve CAPTCHAs.  
   `scraping` `web` `browser-automation` `captcha`
@@ -256,6 +256,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `company-research` `source-evidence` `remote`
 - **<a href="https://agents.proxies.sx/mcp/" target="_blank" rel="noopener noreferrer">Proxies.sx</a>** `Official` `TypeScript` — Mobile and residential proxies for agents, metered per GB: check live stock by country, build rotating or sticky HTTP and SOCKS5 proxy URLs, rotate IPs, read usage and gateway errors, and rent a dedicated 4G/5G modem by day, week or month.  
   `proxy` `residential-proxy` `mobile-proxy` `web-scraping` `remote`
+- **<a href="https://proxy.monster/mcp" target="_blank" rel="noopener noreferrer">proxy.monster</a>** `Official` `Other` — Buy and manage residential, ISP, datacenter and IPv6 proxies with no KYC: check the balance, list products and prices, get quotes, generate proxy lines and connection code, and buy or renew only when the user allows spending. (<a href="https://github.com/proxy-monster/mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `proxies` `web-scraping` `data-collection` `remote`
 - **<a href="https://github.com/merajmehrabi/puppeteer-mcp-server" target="_blank" rel="noopener noreferrer">Puppeteer MCP Server</a>** `TypeScript` — Headless Chrome automation using Puppeteer for scraping and testing.  
   `puppeteer` `browser` `scraping`
 - **<a href="https://github.com/masakaai/rea-captcha" target="_blank" rel="noopener noreferrer">rea-captcha</a>** `Official` `TypeScript` — MCP server that completes authorized test or owned verification flows in an agent's existing Playwright or CDP session, then resumes after fresh server validation.  
