@@ -4,7 +4,7 @@
 
 Analytics platforms, monitoring, and business intelligence tooling.
 
-209 servers.
+210 servers.
 
 - **<a href="https://github.com/10ml-com/perfume-finder-mcp" target="_blank" rel="noopener noreferrer">10ML Perfume Finder</a>** `Official` `Other` — Free perfume knowledge for AI assistants: notes, accords and families for 6,000+ perfumes, similar scents and decant prices. Remote, read-only, no key.  
   `perfume` `fragrance` `reference-data` `remote`
@@ -288,6 +288,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `ai-news` `ai-jobs` `dataset` `research` `remote`
 - **<a href="https://proofsource.co/docs/chatgpt-and-claude" target="_blank" rel="noopener noreferrer">Proofsource</a>** `Official` `Go` — Hosted AI visibility server: which buyer questions name your brand in ChatGPT, Perplexity, Claude and Google AI Overviews, competitors named instead, cited sources, and fix tracking. OAuth.  
   `ai-visibility` `geo` `aeo` `marketing` `remote`
+- **<a href="https://www.propertyhowmuch.sg/mcp" target="_blank" rel="noopener noreferrer">Property How Much</a>** `Official` `TypeScript` — Hosted MCP server with the sale prices of Singapore private condos and executive condos, from URA records: search, get, compare, resale profit and loss, and one unit's sales history. (<a href="https://github.com/how-much-issit/property-how-much-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `real-estate` `singapore` `property-prices` `remote` `oauth`
 - **<a href="https://propheus.com/digital-atlas/mcp" target="_blank" rel="noopener noreferrer">Propheus Digital Atlas</a>** `Official` `Python` — Real-world US location intelligence for AI agents across 20 tools: demographics, spending, livability, H3 spatial economics, places, drive/walk trade areas, lookalike areas, and site scorecards. (<a href="https://github.com/Propheus/digital-atlas" target="_blank" rel="noopener noreferrer">source</a>)  
   `geospatial` `location-intelligence` `demographics` `remote` `oauth`
 - **<a href="https://puckapi.com" target="_blank" rel="noopener noreferrer">PuckAPI</a>** `Official` `JavaScript` — NHL play-by-play with rink coordinates, xG and goalie stats, plus AHL, PWHL and junior leagues, standings and sportsbook odds history. (<a href="https://github.com/PuckAPI/mcp" target="_blank" rel="noopener noreferrer">source</a>)  
