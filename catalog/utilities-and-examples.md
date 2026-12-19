@@ -4,7 +4,7 @@
 
 Helpful utilities, templates, and starter servers for learning MCP.
 
-83 servers.
+97 servers.
 
 - **<a href="https://www.npmjs.com/package/@500toolbox/mcp" target="_blank" rel="noopener noreferrer">500Toolbox</a>** `Official` `JavaScript` — Hosted MCP server exposing 30 tools for PDF and image processing, file and data conversion, web and SEO checks, text and developer utilities, and calculators.  
   `pdf` `image-processing` `file-conversion` `seo` `calculators`
@@ -26,6 +26,10 @@ Helpful utilities, templates, and starter servers for learning MCP.
   `unit-conversion` `text-analysis` `readability` `accessibility` `color`
 - **<a href="https://actnow.dev/audiosmith" target="_blank" rel="noopener noreferrer">AudioSmith</a>** `Go` — Local Apple Silicon (MLX) macOS app and built-in MCP server for text-to-speech, voice cloning, multi-speaker stories, audiobooks, dubbing, and transcription. (<a href="https://github.com/hehehai/AudioSmith" target="_blank" rel="noopener noreferrer">source</a>)  
   `tts` `voice-cloning` `audio` `transcription` `macos`
+- **<a href="https://biggervs.com/.well-known/mcp.json" target="_blank" rel="noopener noreferrer">Bigger vs Measurements</a>** `Official` `TypeScript` — Search real-world dimensions, read the original measurement source and scope, or compare two objects using published data.  
+  `measurements` `dimensions` `comparison` `remote`
+- **<a href="https://bornthen.life/docs/mcp" target="_blank" rel="noopener noreferrer">Born Then</a>** `Official` `TypeScript` — Run a history life simulator that places a birth in any year from 1 CE to 2025, weighted by real human births. (<a href="https://github.com/bornthen/bornthen-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `history` `simulation` `education` `remote`
 - **<a href="https://brassperch.com/mcp-guide" target="_blank" rel="noopener noreferrer">Brass Perch</a>** `Official` `JavaScript` — Remote Streamable HTTP and stdio MCP server for an anti-whale crypto mining economy on Base L2 with 14 tools for PoW arcade challenges, rig crafting, P2P market orders, and BaseScan-verified USDC proof of reserves. (<a href="https://github.com/BergerBerger/brass-perch-agent" target="_blank" rel="noopener noreferrer">source</a>)  
   `gaming` `base` `usdc` `ai-agents` `remote`
 - **<a href="https://nextmove.im/docs/en/features/open-api" target="_blank" rel="noopener noreferrer">CardMove BaZi, Qi Men, I Ching &amp; Almanac</a>** `Official` `JavaScript` — Deterministic True Solar Time BaZi (Four Pillars), hourly Qi Men Dun Jia Nine Palaces, 64 I Ching hexagrams, and Chinese Lunar Almanac server verified against 22 astronomical test vectors. (<a href="https://github.com/lkj1998/cardmove-bazi-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
@@ -46,8 +50,12 @@ Helpful utilities, templates, and starter servers for learning MCP.
   `audio` `sound-effects` `memes` `remote`
 - **<a href="https://github.com/jangtrinh/design-os-3d-blender" target="_blank" rel="noopener noreferrer">DESIGN:OS 3D Blender</a>** `Python` — Free stdio server for Blender 5.2 LTS: check the runtime, query a bpy knowledge base, validate part specs and run headless passes to build parametric parts with glTF/STL export. Source-available (PolyForm Shield).  
   `blender` `3d-modeling` `cad` `gltf` `local`
+- **<a href="https://doesitworkin.com/about" target="_blank" rel="noopener noreferrer">Does It Work In</a>** `Official` `TypeScript` — Look up verified travel compatibility for eSIMs, VPNs, Alipay, WeChat Pay, IC cards, and maps abroad. (<a href="https://github.com/doesitworkin/doesitworkin-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `travel` `esim` `vpn` `payments` `remote`
 - **<a href="https://github.com/johnsmalls22-rgb/domain-search-king-mcp" target="_blank" rel="noopener noreferrer">Domain Search King</a>** `Official` `JavaScript` — Suggests .com domain names and returns only those currently available to register, checked against the Verisign RDAP registry; hosted, no API key.  
   `domains` `rdap` `naming`
+- **<a href="https://eikino.com/docs/mcp" target="_blank" rel="noopener noreferrer">Eikino</a>** `Official` `TypeScript` — Geolocate photos or video frames and check media for signs of AI generation.  
+  `geolocation` `media` `forensics` `remote`
 - **<a href="https://github.com/shcdwz1234/Everything2MCP" target="_blank" rel="noopener noreferrer">Everything2MCP</a>** `TypeScript` — Turn local capabilities, private-net services, OpenAPI/gRPC/MQTT/queues, and Feishu/DingTalk/WeCom into one MCP surface with hot-reload and Safe defaults.  
   `openapi` `grpc` `mqtt` `hot-reload` `integrations`
 - **<a href="https://github.com/jlowin/fastmcp" target="_blank" rel="noopener noreferrer">FastMCP</a>** `Python` — Python framework for building MCP servers quickly with decorators.  
@@ -72,18 +80,28 @@ Helpful utilities, templates, and starter servers for learning MCP.
   `holidays` `business-days` `calendar` `sla` `remote`
 - **<a href="https://www.profilfoto-ki.de/mcp/" target="_blank" rel="noopener noreferrer">Headshot Photo Check</a>** `Official` `TypeScript` — Checks the technical quality of a profile or job-application photo (resolution, crop, format; brightness, contrast, sharpness when pixels are analysed) and returns a score and prioritised tips. (<a href="https://github.com/TRW123123/bewerbungsfoto-check-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `image` `headshot` `photo-quality` `linkedin` `remote`
+- **<a href="https://heightpair.com/llms-full.txt" target="_blank" rel="noopener noreferrer">HeightPair</a>** `Official` `TypeScript` — Compare heights, convert units, calculate reference-based height percentiles, and look up sourced dimensions.  
+  `height` `units` `percentiles` `remote`
 - **<a href="https://www.heyfonts.com/docs/" target="_blank" rel="noopener noreferrer">Hey Fonts</a>** `Official` `PHP` — Searches 25,000+ free fonts by style, language and license, and shows whether each can be used in logos, products, ads or client work. (<a href="https://github.com/cristiangguasch/heyfonts-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `fonts` `typography` `font-license` `design`
 - **<a href="https://github.com/gusgordon/ignav-skill" target="_blank" rel="noopener noreferrer">Ignav Flights</a>** `Official` `Python` — Search live flight prices, compare departure dates, resolve airports, and get booking links.  
   `travel` `flights` `booking-links` `remote` `oauth`
+- **<a href="https://www.ilook.fit/ai-agent-face-analysis-api" target="_blank" rel="noopener noreferrer">iLook Face Analysis</a>** `Official` `JavaScript` — Analyze a user-provided photo for face shape, symmetry signals, proportion ratios, hairstyle direction, and colour palette. (<a href="https://github.com/harshul1404/ilook-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `face-analysis` `photo` `beauty` `remote`
 - **<a href="https://indaga.ai/connect" target="_blank" rel="noopener noreferrer">Indaga AI</a>** `Official` `Python` — Connect Claude, ChatGPT or another assistant to your Indaga DNA record and ask about your report. (<a href="https://github.com/indaga-ai/indaga-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `health` `genomics` `dna` `oauth` `wellness`
-- **<a href="https://github.com/theluckystrike/ingredient-convert-mcp" target="_blank" rel="noopener noreferrer">Ingredient Convert MCP</a>** `TypeScript` — Cooking ingredient unit converter (cups, tablespoons, teaspoons, ml, grams, ounces) using a measured density table plus recipe scaling.  
+- **<a href="https://ingredient-convert-mcp.lipmichal.workers.dev/mcp" target="_blank" rel="noopener noreferrer">Ingredient Convert MCP</a>** `TypeScript` — Cooking ingredient unit converter (cups, tablespoons, teaspoons, ml, grams, ounces) using a measured density table plus recipe scaling.  
   `cooking` `unit-converter` `recipes` `baking`
 - **<a href="https://inkspira.de/tattoo-generator/" target="_blank" rel="noopener noreferrer">Inkspira</a>** `Official` `JavaScript` — Plan a tattoo with style and placement options, prefilled generator links, actual-size 3 cm and 5 cm print samples, and a photo placement preview. (<a href="https://github.com/TJLDC/inkspira-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `tattoo` `design` `printables` `remote`
-- **<a href="https://korean-romanize.pages.dev/home" target="_blank" rel="noopener noreferrer">Korean Romanize</a>** `Other` — Remote MCP server with one romanize tool that converts Korean Hangul addresses, place names and personal names to the official Revised Romanization of Korean; free and needs no account.  
+- **<a href="https://iqinsight.io/developers/mcp/" target="_blank" rel="noopener noreferrer">IQInsight MCP</a>** `Official` `TypeScript` — Calculate a theoretical IQ percentile on a fixed mean-100/SD-15 curve and explain score ranges from published guides.  
+  `education` `statistics` `percentile` `remote`
+- **<a href="https://jotoak.com/developers/mcp/" target="_blank" rel="noopener noreferrer">JotOak MCP</a>** `Official` `TypeScript` — Search published printable word searches, crosswords, and mazes and retrieve puzzle details and Letter or A4 PDF files.  
+  `puzzles` `printables` `pdf` `remote`
+- **<a href="https://korean-romanize.pages.dev/mcp" target="_blank" rel="noopener noreferrer">Korean Romanize</a>** `Other` — Remote MCP server with one romanize tool that converts Korean Hangul addresses, place names and personal names to the official Revised Romanization of Korean; free and needs no account.  
   `korean` `romanization` `hangul` `translation` `remote`
+- **<a href="https://labslope.com/docs/mcp" target="_blank" rel="noopener noreferrer">LabSlope</a>** `Official` `TypeScript` — Track longitudinal blood-test drift, normalize units, and run clinical biomarker calculators. (<a href="https://github.com/LabSlope/labslope-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `health` `labs` `biomarkers` `remote`
 - **<a href="https://lfgatlas.pages.dev/developers/" target="_blank" rel="noopener noreferrer">LFG Atlas</a>** `Official` `Other` — Find LFG groups for 110 games, official game news, live player counts and what's hot.  
   `gaming` `lfg` `news` `remote`
 - **<a href="https://github.com/ltvspot/library-of-alexandria-mcp" target="_blank" rel="noopener noreferrer">Library of Alexandria</a>** `Official` `Other` — Search 200,000+ classic books in 25 languages to read and listen to, with a free preview of every book and a free trial; no key needed.  
@@ -122,15 +140,21 @@ Helpful utilities, templates, and starter servers for learning MCP.
   `image` `background-removal` `upscale` `remote`
 - **<a href="https://github.com/shoka-jp/obd2-mcp" target="_blank" rel="noopener noreferrer">obd2-mcp</a>** `TypeScript` — Read OBD-II trouble codes, live data, and freeze frames through an ELM327 adapter, with a mock vehicle for testing.  
   `automotive` `obd2` `diagnostics`
-- **<a href="https://registry.modelcontextprotocol.io/v0.1/servers/com.onesimpleapi%2Fonesimpleapi/versions/1.0.0" target="_blank" rel="noopener noreferrer">OneSimpleAPI</a>** `Official` `PHP` — Generate PDFs, screenshots, images, QR codes and short links, and validate emails through an official hosted MCP endpoint.  
+- **<a href="https://onesimpleapi.com/docs/mcp" target="_blank" rel="noopener noreferrer">OneSimpleAPI</a>** `Official` `PHP` — Generate PDFs, screenshots, images, QR codes and short links, and validate emails through an official hosted MCP endpoint.  
   `pdf` `images` `screenshots` `qr-codes` `url-shortener`
 - **<a href="https://apify.com/publicrecords/phone-number-validator" target="_blank" rel="noopener noreferrer">Phone Number Validator MCP</a>** `JavaScript` — Validate and format phone numbers to E.164 with country and line type from the numbering plan. Not a live carrier lookup. (<a href="https://github.com/GeminiGeorge22/publicrecords-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `phone` `validation` `e164` `remote`
 - **<a href="https://pic2svg.com/mcp/" target="_blank" rel="noopener noreferrer">Pic2SVG MCP</a>** `Official` `JavaScript` — Source-installed local stdio server that uploads raster images to Pic2SVG's hosted tracing API and writes SVG filled paths.  
   `svg` `raster-tracing` `images`
+- **<a href="https://playablenotes.com/claude" target="_blank" rel="noopener noreferrer">PlayableNotes</a>** `Official` `TypeScript` — Open a piano score, transpose it, simplify a hand, and share a practice version students can slow down in a browser.  
+  `piano` `music` `education` `remote`
+- **<a href="https://poolcarecalculators.com/mcp/" target="_blank" rel="noopener noreferrer">Pool Care Calculators MCP</a>** `Official` `TypeScript` — Estimate pool salt addition and pool volume from measured readings and user-supplied targets.  
+  `pool` `calculators` `maintenance` `remote`
+- **<a href="https://pugsoda.com/docs/mcp" target="_blank" rel="noopener noreferrer">PugSoda</a>** `Official` `TypeScript` — List trending meme templates and search or fetch a template without an API key. (<a href="https://github.com/pugsoda/pugsoda-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `memes` `templates` `images` `remote`
 - **<a href="https://qrx.codes/developers/mcp" target="_blank" rel="noopener noreferrer">QRX</a>** `Official` `TypeScript` — Creates artistic, print-ready QR codes from a prompt and a link, checks that each one decodes before returning it, and serves it through a hosted qrx.to short link.  
   `qr-code` `image-generation` `design` `api-key` `remote`
-- **<a href="https://registry.modelcontextprotocol.io/v0.1/servers/com.robodebut%2Fsubmissions/versions/1.0.0" target="_blank" rel="noopener noreferrer">RoboDebut</a>** `Official` `TypeScript` — RoboDebut, run by Boon who also builds LinkBunny, lets agents submit websites and startups for operator review through an anonymous MCP server; ordinary submissions need a followed homepage badge and private maker email.  
+- **<a href="https://robodebut.com/llms.txt" target="_blank" rel="noopener noreferrer">RoboDebut</a>** `Official` `TypeScript` — RoboDebut, run by Boon who also builds LinkBunny, lets agents submit websites and startups for operator review through an anonymous MCP server; ordinary submissions need a followed homepage badge and private maker email.  
   `website-directory` `startup-directory` `agent-submission`
 - **<a href="https://routemarket.io/en/polaczenia" target="_blank" rel="noopener noreferrer">RouteMarket</a>** `Official` `TypeScript` — Hosted MCP server that saves a trip plan from an AI chat to a map notebook, adds places, records Definitely/Maybe/No decisions and sets trip dates; the assistant cannot delete data.  
   `travel` `itinerary` `trip-planning` `maps` `remote`
@@ -142,6 +166,8 @@ Helpful utilities, templates, and starter servers for learning MCP.
   `traffic` `air-quality` `belgium` `transit`
 - **<a href="https://github.com/lewismvaughan/tablejourney-mcp" target="_blank" rel="noopener noreferrer">TableJourney</a>** `Official` `Python` — Where to eat in 222 cities, signature dishes, and dates of the next edition of 1,480 food festivals, each place with the source it was checked against; hosted, no auth.  
   `travel` `food` `restaurants` `festivals` `remote`
+- **<a href="https://telo.ferryman.app/" target="_blank" rel="noopener noreferrer">Telo</a>** `Official` `Python` — Answer questions about synced Apple Health sleep, workouts, daily readiness, and health log data the user has authorized.  
+  `health` `apple-health` `sleep` `remote`
 - **<a href="https://terastudio.co/ai-assistants/" target="_blank" rel="noopener noreferrer">Tera Studio</a>** `Official` `Python` — Find a song's key and tempo or move it up or down by up to 6 semitones, with the file processed in the user's browser and never uploaded, and get the steps to hear a song in the user's own voice.  
   `music` `audio` `singing` `remote`
 - **<a href="https://github.com/ThreeNativeHQ/threenative-asset-mcp" target="_blank" rel="noopener noreferrer">threenative-asset-mcp</a>** `Official` `TypeScript` — Search, inspect and download game-ready 3D models, textures, HDRIs, animations and audio from many sources; converts owned Unreal/Fab and Unity packs to GLB. Experimental.  
@@ -162,12 +188,14 @@ Helpful utilities, templates, and starter servers for learning MCP.
   `video` `background-removal` `oauth` `api`
 - **<a href="https://developer.vidmoat.com/developer/docs/mcp" target="_blank" rel="noopener noreferrer">Vidmoat</a>** `Official` `TypeScript` — Hosted video editor with a remote MCP server: agents import footage, edit a real timeline, preview frames and render MP4s.  
   `video-editing` `video-rendering` `media` `remote`
-- **<a href="https://registry.modelcontextprotocol.io/v0.1/servers/com.wavelocus%2Fassistant/versions/0.3.1" target="_blank" rel="noopener noreferrer">WaveLocus</a>** `Official` `TypeScript` — Measure peak, RMS and excerpt loudness in your browser, preview gain changes, compare original and edited recordings, and share only the measurements you approve.  
+- **<a href="https://wavelocus.com/voice-recording-review" target="_blank" rel="noopener noreferrer">WaveLocus</a>** `Official` `TypeScript` — Measure peak, RMS and excerpt loudness in your browser, preview gain changes, compare original and edited recordings, and share only the measurements you approve.  
   `audio` `voice` `loudness`
 - **<a href="https://github.com/isdaniel/mcp_weather_server" target="_blank" rel="noopener noreferrer">Weather MCP Server</a>** `Python` — Fetch current weather and forecasts from public weather APIs.  
   `weather` `api` `utility`
 - **<a href="https://wheremind.ai" target="_blank" rel="noopener noreferrer">Wheremind</a>** `Official` `Other` — Hosted maps MCP server for AI agents: live place search, place details, nearby search, geocoding, and directions, with no Maps API key to manage.  
   `maps` `geocoding` `places` `directions` `remote`
+- **<a href="https://wordsearchclub.com/developers/mcp/" target="_blank" rel="noopener noreferrer">WordSearchClub MCP</a>** `Official` `TypeScript` — Search a published word-search catalogue and return source pages, fixed puzzles, and Letter or A4 puzzle and answer PDFs.  
+  `puzzles` `word-search` `pdf` `remote`
 - **<a href="https://github.com/Kopachelli/x402-mcp" target="_blank" rel="noopener noreferrer">x402-mcp (Kopachelli API Fleet)</a>** `JavaScript` — Pay-per-call x402 MCP server with 140 curated tools over USDC on Base, Polygon, Arbitrum, and World—government, science, finance, weather, and geocoding APIs via a local wallet.  
   `x402` `usdc` `micropayments` `api-aggregator` `data-apis`
 - **<a href="https://selfark.com/xshots/support" target="_blank" rel="noopener noreferrer">XShots MCP</a>** `Official` `Other` — Local stdio server bundled with XShots on macOS 14+ to list templates and device frames and render app-store screenshot sets. Requires an active three-day trial, paid pass, or lifetime license.  

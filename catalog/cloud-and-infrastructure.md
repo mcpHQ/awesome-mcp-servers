@@ -4,7 +4,7 @@
 
 Manage cloud resources, deploy services, and operate infrastructure.
 
-53 servers.
+57 servers.
 
 - **<a href="https://www.12hpy.com/mcp?utm_source=mcphq&amp;utm_medium=list&amp;utm_campaign=listings-2026-11" target="_blank" rel="noopener noreferrer">12happy</a>** `Official` `TypeScript` — Manage 12happy uptime monitoring from an AI assistant: create monitors, read incidents, uptime and response times, and open maintenance windows. (<a href="https://github.com/12happyhq/12happy-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `uptime` `monitoring` `status` `incidents`
@@ -22,6 +22,8 @@ Manage cloud resources, deploy services, and operate infrastructure.
   `aws` `cloud` `cli`
 - **<a href="https://github.com/microsoft/mcp/tree/main/servers/Azure.Mcp.Server" target="_blank" rel="noopener noreferrer">Azure MCP Server</a>** `Official` `C#` — Manage Azure resources and services through MCP tools. (<a href="https://github.com/microsoft/mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `azure` `cloud` `infra`
+- **<a href="https://github.com/bestcloudcomputersbenchmarks/bcc-mcp" target="_blank" rel="noopener noreferrer">Best Cloud Computers</a>** `Official` `JavaScript` — Find a cloud server or VPS for an AI agent by CPU, RAM, disk, budget, and region, with sourced prices and test results.  
+  `vps` `cloud` `benchmarks` `remote`
 - **<a href="https://github.com/nops-io/clara-mcp" target="_blank" rel="noopener noreferrer">Clara by nOps</a>** `Official` `Other` — Official nOps FinOps assistant: query AWS, GCP and Azure cost and usage, Reserved Instance and Savings Plan performance, budgets, reports and anomalies over OAuth.  
   `finops` `cloud-cost` `aws` `remote`
 - **<a href="https://github.com/towardsthecloud/cloudburn" target="_blank" rel="noopener noreferrer">CloudBurn</a>** `Official` `TypeScript` — Read-only AWS cost analysis for Terraform, CloudFormation, and live AWS accounts through a local stdio MCP server.  
@@ -38,6 +40,8 @@ Manage cloud resources, deploy services, and operate infrastructure.
   `finops` `cloud-costs` `kubernetes` `remote` `oauth`
 - **<a href="https://deed.page/docs" target="_blank" rel="noopener noreferrer">deed.page</a>** `Official` `TypeScript` — Publishes HTML or a static folder to a permanent HTTPS URL with no account; update, version, restore and delete sites through a remote MCP server.  
   `hosting` `static-sites` `deploy` `publish` `remote`
+- **<a href="https://domain-discovery.remotify.run" target="_blank" rel="noopener noreferrer">Domain Discovery MCP</a>** `JavaScript` — Bulk-check domain availability and retrieve registry RDAP registration records and DNS data. (<a href="https://github.com/onlsol/domain-discovery.remotify.run" target="_blank" rel="noopener noreferrer">source</a>)  
+  `domains` `dns` `rdap` `remote`
 - **<a href="https://apify.com/apifmcpfactory/domain-health-audit" target="_blank" rel="noopener noreferrer">Domain Health Audit</a>** `Other` — Review DNS, WHOIS, TLS, HTTP and email-authentication problems, with exportable reports.  
   `dns` `tls` `remote`
 - **<a href="https://docs.droply.so/#mcp" target="_blank" rel="noopener noreferrer">Droply</a>** `Official` `TypeScript` — Hosted MCP server that publishes HTML pages, documents and files as shareable links on name.droply.page and updates them without changing the link.  
@@ -72,10 +76,14 @@ Manage cloud resources, deploy services, and operate infrastructure.
   `anycast` `data-centers` `edge` `networking`
 - **<a href="https://github.com/cisco-open/network-sketcher" target="_blank" rel="noopener noreferrer">Network Sketcher</a>** `Official` `Python` — Local-first MCP server for AI-driven network design, L1/L2/L3 topology diagrams, device tables, and AI Context generation.  
   `networking` `diagrams` `automation` `cursor` `cisco`
+- **<a href="https://nocthost.com/docs/mcp" target="_blank" rel="noopener noreferrer">NoctHost MCP server</a>** `Official` `TypeScript` — Create, list, and destroy hourly-billed cloud servers on Hetzner, Vultr, DigitalOcean, and Linode from one NoctHost account. (<a href="https://github.com/DanielChernov7/nocthost-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `cloud` `vps` `hosting` `remote`
 - **<a href="https://docs.noderings.com/docs/client-guides/mcp" target="_blank" rel="noopener noreferrer">NodeRings</a>** `Official` `TypeScript` — Discover, deploy and manage compute from independent hosting providers through one API.  
   `cloud` `infrastructure` `hosting` `mcp`
 - **<a href="https://github.com/SalyyS1/omnivm" target="_blank" rel="noopener noreferrer">omnivm</a>** `Go` — MCP server for provisioning hardware-isolated scale-to-zero Linux microVMs on Cloud Hypervisor and KVM, with single-file JSON configuration, snapshot-based fast boot, cgroup v2 quotas, and ephemeral AI sandbox lifecycle.  
   `kvm` `microvm` `sandbox` `cloud-hypervisor` `scale-to-zero`
+- **<a href="https://pakish.net/for-agents" target="_blank" rel="noopener noreferrer">Pakish.NET Hosting MCP</a>** `Official` `TypeScript` — Compare Pakish.NET shared hosting plans and renewal terms, and prepare nonbinding inquiries or quotes with customer consent.  
+  `hosting` `plans` `quotes` `remote`
 - **<a href="https://github.com/port-labs/port-mcp-server" target="_blank" rel="noopener noreferrer">Port MCP Server</a>** `Official` `TypeScript` — Manage software catalog, scorecards, and actions in Port.io.  
   `platform-engineering` `catalog` `devops`
 - **<a href="https://www.pulumi.com/docs/ai/mcp-server/" target="_blank" rel="noopener noreferrer">Pulumi MCP Server</a>** `Official` `TypeScript` — Infrastructure as code operations with Pulumi stacks and resources.  

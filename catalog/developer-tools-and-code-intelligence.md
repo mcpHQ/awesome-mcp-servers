@@ -4,7 +4,7 @@
 
 Repositories, CI/CD, observability, and coding workflows for software teams.
 
-164 servers.
+168 servers.
 
 - **<a href="https://github.com/harness/mcp-server" target="_blank" rel="noopener noreferrer">Harness MCP Server</a>** `Official` `TypeScript` — Official Harness.io MCP server for CI/CD pipelines, deployments, GitOps, and platform engineering workflows.  
   `harness` `cicd` `devops`
@@ -66,6 +66,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `sandbox` `pipelines` `deployments` `git` `remote`
 - **<a href="https://bugsly.dev" target="_blank" rel="noopener noreferrer">Bugsly</a>** `Official` `Other` — List, read and resolve Bugsly error-tracking issues and check monitors.  
   `error-tracking` `monitoring` `debugging` `remote` `oauth`
+- **<a href="https://github.com/flatlogic/cadground" target="_blank" rel="noopener noreferrer">CADground</a>** `Official` `TypeScript` — Give agents a virtual drone and MCP tools to inspect real-world scans, take measurements, and reconstruct editable CAD geometry.  
+  `cad` `3d` `measurement` `stdio`
 - **<a href="https://capgo.app/docs/ai/mcp/" target="_blank" rel="noopener noreferrer">Capgo</a>** `Official` `TypeScript` — Capgo: push fixes to your Capacitor users in minutes, build signed iOS and Android apps without a Mac, and roll back in one click. (<a href="https://github.com/Cap-go/capgo.app" target="_blank" rel="noopener noreferrer">source</a>)  
   `capacitor` `mobile` `live-updates` `ota`
 - **<a href="https://github.com/Chain-Love/chain.love-mcp" target="_blank" rel="noopener noreferrer">Chain.Love MCP</a>** `Official` `Other` — Hosted MCP gateway for searching and comparing Web3 infrastructure services, such as RPC, indexing, and oracle providers, by blockchain network.  
@@ -114,8 +116,6 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `eda` `pcb` `altium` `kicad` `electronics`
 - **<a href="https://github.com/Protremix/erius-phone-mcp" target="_blank" rel="noopener noreferrer">ERIUS PHONE MCP</a>** `Official` `Python` — Drive an ERIUS PHONE hosted Android phone or tablet: read the screen, tap, type, swipe, launch apps, install APKs, and pull crash logs.  
   `android` `mobile` `testing` `automation`
-- **<a href="https://github.com/jiangxingfan1-coder/EverythingConnect" target="_blank" rel="noopener noreferrer">EverythingConnect Deconstructor</a>** `Official` `TypeScript` — Local MCP server for inspecting application metadata and drafting ConnectIR definitions; requires local setup and approved read roots.  
-  `developer-tools` `desktop` `stdio`
 - **<a href="https://github.com/finogeeks/fintether" target="_blank" rel="noopener noreferrer">FinTether</a>** `Rust` — Self-hosted MCP gateway and outbound device daemon so an agent can use allowlisted tools and files on one paired machine, with browser write approvals and hash-chained audit.  
   `gateway` `self-hosted` `agents` `audit`
 - **<a href="https://flareapp.io/docs/flare/general/our-mcp-server" target="_blank" rel="noopener noreferrer">Flare</a>** `Official` `PHP` — Investigate, resolve, snooze and assign errors, search logs, and find slow routes, queries and jobs in Flare, Spatie's error tracking and performance monitoring for Laravel and PHP.  
@@ -220,6 +220,12 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `design` `ui` `ux` `remote` `oauth`
 - **<a href="https://github.com/ateymoori/oh-my-android" target="_blank" rel="noopener noreferrer">Oh My Android</a>** `Swift` — Native macOS app with a built-in MCP server that lets AI agents see and drive the Android Emulator and adb devices: screenshots, UI tree in dp, taps, logcat, dark mode, font scale, and locale.  
   `android` `emulator` `mobile` `testing`
+- **<a href="https://olkot.com/api" target="_blank" rel="noopener noreferrer">OLKOT</a>** `Official` `Python` — Find APIs for a task, check route-specific credentials and dated evidence, and read selected documentation sections. (<a href="https://github.com/asyabodrova-droid/olkot" target="_blank" rel="noopener noreferrer">source</a>)  
+  `apis` `discovery` `documentation` `remote`
+- **<a href="https://github.com/mishafyi/OpenDesign-MCP" target="_blank" rel="noopener noreferrer">OpenDesign MCP</a>** `TypeScript` — Search an offline index of UI components from shadcn partner registries, the 21st.dev marketplace, and UIverse, and show how each installs.  
+  `ui` `components` `shadcn` `stdio`
+- **<a href="https://github.com/mishafyi/OpenFigma-MCP" target="_blank" rel="noopener noreferrer">OpenFigma MCP</a>** `TypeScript` — Read and edit Figma and FigJam files through a desktop plugin, including layers, components, styles, variables, and image exports.  
+  `figma` `figjam` `design` `stdio`
 - **<a href="https://github.com/openhook-dev/openhook-inbox" target="_blank" rel="noopener noreferrer">Openhook</a>** `Official` `Python` — Open-source webhook inbox for AI agents to capture callbacks, inspect payloads, and wait for events over MCP; hosted or self-hosted, with private per-inbox access tokens.  
   `webhooks` `testing` `callbacks` `agents`
 - **<a href="https://github.com/Reggiebro/oppi-digital-products" target="_blank" rel="noopener noreferrer">Oppi Digital Products</a>** `JavaScript` — MCP server for browsing sample-first digital products, crypto payment instructions, read-only on-chain verification, and delivery requests.  
@@ -282,11 +288,13 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `pcb` `kicad` `electronics` `simulation` `remote`
 - **<a href="https://sourcegraph.com/docs/api/mcp" target="_blank" rel="noopener noreferrer">Sourcegraph Cody MCP</a>** `Official` `TypeScript` — Code intelligence and search across large codebases with Cody.  
   `code-search` `ai` `enterprise`
+- **<a href="https://github.com/ParthJadhav/SpaceO" target="_blank" rel="noopener noreferrer">SpaceO</a>** `Swift` — Inspect and operate Mac apps on separate virtual displays while the user keeps working on the main screen.  
+  `macos` `desktop` `automation` `stdio`
 - **<a href="https://github.com/zakariagharzouli/sparda" target="_blank" rel="noopener noreferrer">SPARDA</a>** `JavaScript` — Behavioural verification engine for backends: compiles declared routes, mutations, guards, effects and constraints into a deterministic graph, then evaluates verification obligations on it, and runs offline with a CLI and an MCP runtime.  
   `backend` `verification` `static-analysis`
 - **<a href="https://appliedmanifold.com/docs/mcp/" target="_blank" rel="noopener noreferrer">Spatial Compiler</a>** `Official` `TypeScript` — Hosted MCP server that compiles engine-ready 3D from a .spc.toml spec for Godot, three.js, Unity, and Unreal. (<a href="https://github.com/applied-manifold/mcp-npm" target="_blank" rel="noopener noreferrer">source</a>)  
   `3d` `mcp` `godot` `unity` `simulation`
-- **<a href="https://specgate.profalexandrezamboni.workers.dev/integrations/mcp-server-cursor-claude-code" target="_blank" rel="noopener noreferrer">SpecGate</a>** `Official` `Python` — Zero-login remote MCP server for deterministic OpenAPI 3.x breaking-change SemVer diffs, RFC 7208 SPF 10-lookup flattening, and WCAG 2.2 / EN 301 549 CI gates with SARIF output. (<a href="https://github.com/profalexandrezamboni-ui/specgate-action" target="_blank" rel="noopener noreferrer">source</a>)  
+- **<a href="https://github.com/profalexandrezamboni-ui/specgate-action" target="_blank" rel="noopener noreferrer">SpecGate</a>** `Official` `Python` — Zero-login remote MCP server for deterministic OpenAPI 3.x breaking-change SemVer diffs, RFC 7208 SPF 10-lookup flattening, and WCAG 2.2 / EN 301 549 CI gates with SARIF output.  
   `openapi` `ci-cd` `devops` `accessibility` `remote`
 - **<a href="https://github.com/GeiserX/spinnaker-mcp" target="_blank" rel="noopener noreferrer">Spinnaker MCP Server</a>** `Go` — Read and operate a Spinnaker instance through its Gate API: 37 tools for applications, pipelines, executions, deployment strategies, and infrastructure, plus a read-only toolset.  
   `spinnaker` `continuous-delivery` `devops`
@@ -306,7 +314,7 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `observability` `tracing` `evaluation` `ai-agents`
 - **<a href="https://github.com/ArtAndrew/TreeHarbor/blob/v0.1.19-alpha.1/docs/mcp.md" target="_blank" rel="noopener noreferrer">TreeHarbor MCP</a>** `Official` `Rust` — Read files at a pinned Git revision and submit changes that survive workspace cleanup through a local TreeHarbor service. (<a href="https://github.com/ArtAndrew/TreeHarbor" target="_blank" rel="noopener noreferrer">source</a>)  
   `git` `source-control` `coding-agents`
-- **<a href="https://registry.modelcontextprotocol.io/v0.1/servers/ai.uberdesigner%2Flibrary/versions/latest" target="_blank" rel="noopener noreferrer">uberdesigner</a>** `Official` `Other` — Hosted MCP server that connects AI coding tools to 400+ designed website templates: name a template or describe a site and the agent builds it from a finished design.  
+- **<a href="https://uberdesigner.ai/mcp" target="_blank" rel="noopener noreferrer">uberdesigner</a>** `Official` `Other` — Hosted MCP server that connects AI coding tools to 400+ designed website templates: name a template or describe a site and the agent builds it from a finished design.  
   `website-templates` `web-design` `frontend` `remote`
 - **<a href="https://uiverify.ai/docs/triage-with-your-agent" target="_blank" rel="noopener noreferrer">UI Verify MCP Server</a>** `Official` `TypeScript` — Review a pull request's visual diffs, read the AI judge's verdict on each change, and accept new baselines in UI Verify from a coding agent.  
   `visual-testing` `testing` `code-review` `api-key` `remote`

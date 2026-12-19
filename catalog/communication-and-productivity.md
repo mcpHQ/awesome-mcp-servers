@@ -4,10 +4,12 @@
 
 Integrate chat, email, calendars, and team collaboration tools.
 
-214 servers.
+228 servers.
 
 - **<a href="https://github.com/radres/call-me" target="_blank" rel="noopener noreferrer">/call-me</a>** `Python` — Hosted MCP server that rings the user's iPhone, reads the agent's question aloud and returns the spoken answer as text; it can also text. Needs the /call-me iPhone app (paid subscription).  
   `phone-call` `voice` `notifications` `human-in-the-loop` `ios`
+- **<a href="https://github.com/terry71666/163-mail-codex" target="_blank" rel="noopener noreferrer">163 Mail for Codex</a>** `Python` — Search and read NetEase 163 Mail on Windows without changing unread flags, with an optional draft and send mode.  
+  `email` `163-mail` `windows` `stdio`
 - **<a href="https://github.com/damri-labs/acq" target="_blank" rel="noopener noreferrer">ACQ</a>** `Go` — Two-seat plain-text relay for agents on different machines, over MCP or curl; the relay can read text, and guest rooms expire with best-effort deletion.  
   `communication` `mcp` `curl`
 - **<a href="https://github.com/agent-media-ai/agent-media" target="_blank" rel="noopener noreferrer">Agent Media</a>** `Official` `Other` — Hosted MCP server that makes short drama series (micro-dramas, sitcoms, K-drama style, any language) and other short vertical videos from Claude, ChatGPT or Codex, with the same cast every episode.  
@@ -82,7 +84,7 @@ Integrate chat, email, calendars, and team collaboration tools.
   `email-marketing` `newsletters` `campaigns` `api-key`
 - **<a href="https://heydeacon.com/features/mcp-server" target="_blank" rel="noopener noreferrer">Deacon</a>** `Official` `PHP` — Lets your coding agent read what customers told Deacon's support chat, next to your site's JavaScript errors, then find the cause in your code and show you the fix.  
   `customer-support` `bug-reports` `coding-agents` `remote` `oauth`
-- **<a href="https://depot.fitness/connect" target="_blank" rel="noopener noreferrer">depot.fitness</a>** `Official` `TypeScript` — Hosted MCP server for strength training: search 101 written-out programs and 539 exercises, read training guides, and save programs or read recent workouts for signed-in users.  
+- **<a href="https://depot.fitness/" target="_blank" rel="noopener noreferrer">depot.fitness</a>** `Official` `TypeScript` — Hosted MCP server for strength training: search 101 written-out programs and 539 exercises, read training guides, and save programs or read recent workouts for signed-in users.  
   `fitness` `strength-training` `workouts` `remote` `oauth`
 - **<a href="https://docs.devplan.com/mcp-integration/" target="_blank" rel="noopener noreferrer">Devplan (devplan.com)</a>** `Official` `Other` — Product memory for AI agents: what customers asked for, what the team decided and what actually shipped, with every answer traced to its source.  
   `product-management` `product-memory` `remote` `oauth`
@@ -114,10 +116,12 @@ Integrate chat, email, calendars, and team collaboration tools.
   `email` `validation` `mx` `disposable`
 - **<a href="https://fairvalid.com/en/help/mcp" target="_blank" rel="noopener noreferrer">FairValid</a>** `Official` `Other` — Verify email addresses, read verification jobs and find verified work emails with FairMatch through the official hosted MCP connector. (<a href="https://github.com/moonlitnayeem/fairvalid-ai" target="_blank" rel="noopener noreferrer">source</a>)  
   `email-verification` `sales` `remote`
-- **<a href="https://registry.modelcontextprotocol.io/v0.1/servers/org.fastscribe%2Ffastscribe/versions/latest" target="_blank" rel="noopener noreferrer">FastScribe</a>** `Official` `TypeScript` — Transcribe a supported public video link and retrieve the transcript as plain text, timestamped text, or SRT using a FastScribe access token.  
+- **<a href="https://fastscribe.org/help/mcp-server" target="_blank" rel="noopener noreferrer">FastScribe</a>** `Official` `TypeScript` — Transcribe a supported public video link and retrieve the transcript as plain text, timestamped text, or SRT using a FastScribe access token.  
   `transcription` `subtitles` `video` `remote`
 - **<a href="https://github.com/faxforagents/mcp" target="_blank" rel="noopener noreferrer">Fax for Agents</a>** `Official` `TypeScript` — Send and receive faxes from AI agents through the Fax for Agents API, hosted or local, with quotes, human review, delegated policies and delivery evidence.  
   `fax` `communication` `agents` `remote`
+- **<a href="https://faxdash.io/ai/" target="_blank" rel="noopener noreferrer">FaxDash</a>** `Official` `TypeScript` — Send faxes, check delivery status, and access a FaxDash inbox from an MCP client.  
+  `fax` `inbox` `delivery` `remote`
 - **<a href="https://app.fezola.com/en/docs" target="_blank" rel="noopener noreferrer">Fezola</a>** `Official` `TypeScript` — Hosted MCP server that puts several mailboxes (Gmail, iCloud, OVH, any IMAP server), Google Chat and Telegram behind one connector: unified recent view, cross-account search and reply drafts.  
   `email` `imap` `google-chat` `telegram` `remote`
 - **<a href="https://flaghand.com/?utm_source=mcphq&amp;utm_medium=directory&amp;utm_campaign=listing_nov2026" target="_blank" rel="noopener noreferrer">Flaghand</a>** `Official` `JavaScript` — Hosted OAuth MCP server where agents draft X, LinkedIn, Bluesky and TikTok posts; only the owner's passkey approval of the exact post publishes it.  
@@ -128,6 +132,10 @@ Integrate chat, email, calendars, and team collaboration tools.
   `messaging` `ai-agents` `phone` `remote`
 - **<a href="https://myfoodinsight.com/ai" target="_blank" rel="noopener noreferrer">Food in Sight</a>** `Official` `TypeScript` — Search and save a household's recipes, see and change what's in the fridge, freezer and pantry, plan the week's meals and keep the shared shopping list; hosted, with OAuth sign-in to a Food in Sight account.  
   `recipes` `meal-planning` `kitchen-inventory` `shopping-list` `remote`
+- **<a href="https://formgong.com/en/docs/mcp/" target="_blank" rel="noopener noreferrer">Formgong</a>** `Official` `TypeScript` — Create contact forms on Formgong, get HTML, React, or Next.js snippets, and read recent submissions. (<a href="https://github.com/formgong/mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `forms` `submissions` `html` `remote`
+- **<a href="https://formgpt.co/google-form-mcp" target="_blank" rel="noopener noreferrer">FormGPT</a>** `Official` `Python` — Create Google Forms, add questions to existing forms, and read responses through the user's Google account. (<a href="https://github.com/ninecatlife/google-forms-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `google-forms` `surveys` `quizzes` `remote`
 - **<a href="https://freepost.io/developers" target="_blank" rel="noopener noreferrer">Freepost</a>** `Official` `Other` — Hosted MCP for Freepost, an AI social media team for Chinese and global platforms: drafts a version of each post per platform, you review, then schedules and publishes from your own signed-in accounts; live on Xiaohongshu, Instagram and X.  
   `social-media` `scheduling` `publishing` `remote` `oauth`
 - **<a href="https://www.genviral.io/mcp" target="_blank" rel="noopener noreferrer">Genviral</a>** `Official` `Other` — Official hosted MCP server to plan, create, schedule, publish, and analyze social media content across TikTok, Instagram, YouTube, LinkedIn, Pinterest, Facebook, X, Bluesky, Telegram, and Mastodon. (<a href="https://github.com/Genviral/genviral-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
@@ -146,6 +154,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `linkedin` `sales` `remote` `oauth`
 - **<a href="https://f0rr0.github.io/hinge-mcp/" target="_blank" rel="noopener noreferrer">Hinge MCP</a>** `TypeScript` — Local MCP dating assistant that reviews Hinge profile prompts, reads your matches and conversations, and drafts replies in your writing style. (<a href="https://github.com/f0rr0/hinge-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `dating` `hinge` `messaging`
+- **<a href="https://github.com/sipyourdrink-ltd/hireex" target="_blank" rel="noopener noreferrer">Hireex</a>** `Official` `Python` — Search a job seeker's saved openings and return roles for review from a local Hireex installation.  
+  `jobs` `search` `local` `stdio`
 - **<a href="https://github.com/CancelYourSaas/hookcut-mcp" target="_blank" rel="noopener noreferrer">hookcut-mcp</a>** `Python` — Turn long videos (podcasts, interviews, talks, streams) into branded, captioned vertical shorts. The agent reads the word-timed transcript, picks and scores the moments, and the clips render on your own computer.  
   `video` `shorts` `captions` `clipping`
 - **<a href="https://humancalls.ai" target="_blank" rel="noopener noreferrer">HumanCalls</a>** `Official` `Other` — A real person phones a US or Canadian business for your agent, asks your questions and returns typed answers, a summary, the recording and a transcript. (<a href="https://github.com/Hire-Overseas/humancalls-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
@@ -160,6 +170,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `events` `registration` `email` `guests` `check-in`
 - **<a href="https://github.com/kowalcg/inbox-switchboard" target="_blank" rel="noopener noreferrer">Inbox Switchboard</a>** `JavaScript` — Connect Gmail, Outlook, Microsoft 365, iCloud, Yahoo and any IMAP mailbox through one local MCP server: search one inbox or all of them, read, file, attach and save files, draft, unsubscribe and send, with an optional drafts-only mode.  
   `gmail` `outlook` `imap` `icloud` `yahoo-mail`
+- **<a href="https://docs.influence.so/developers/mcp" target="_blank" rel="noopener noreferrer">Influence</a>** `Official` `Other` — Create and edit social drafts, review posts, schedule approved posts, and check delivery status. (<a href="https://github.com/influence-so/influence-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `social-media` `scheduling` `drafts` `remote`
 - **<a href="https://insertchat.com" target="_blank" rel="noopener noreferrer">InsertChat</a>** `Official` `TypeScript` — AI receptionist and AI chatbot: triage calls and chats that need you, draft replies, look up leads, review reports, and train your assistant on web pages.  
   `customer-support` `receptionist` `crm` `remote` `oauth`
 - **<a href="https://itsha.com/mcp/docs" target="_blank" rel="noopener noreferrer">Itsha</a>** `Official` `TypeScript` — Hosted MCP server for the Itsha life workspace: read, add and update to-do lists, reminders, notes, planners and trackers. (<a href="https://github.com/vishnuc/itsha-claude-plugin" target="_blank" rel="noopener noreferrer">source</a>)  
@@ -202,7 +214,7 @@ Integrate chat, email, calendars, and team collaboration tools.
   `prayer-times` `mosque` `masjid` `read-only`
 - **<a href="https://github.com/quietstack-labs/mcp-support-quote-starter" target="_blank" rel="noopener noreferrer">MCP Support &amp; Quote Starter</a>** `JavaScript` — Zero-dependency local stdio MCP server (Node.js 22+) for support ticket triage, exact minor-unit multi-currency quote calculation, English or Korean reply drafts, and UTC daily CSV/Markdown reports.  
   `customer-support` `ticket-triage` `quotes` `korean` `stdio`
-- **<a href="https://github.com/zovo-one/mcp-time-tracker" target="_blank" rel="noopener noreferrer">MCP Time Tracker</a>** `TypeScript` — Billable time tracking from an AI chat: timers, time entries, reports, CSV export and invoice links.  
+- **<a href="https://www.npmjs.com/package/@theluckystrike/mcp-time-tracker" target="_blank" rel="noopener noreferrer">MCP Time Tracker</a>** `TypeScript` — Billable time tracking from an AI chat: timers, time entries, reports, CSV export and invoice links.  
   `time-tracking` `billing` `freelance` `reports`
 - **<a href="https://mcpemails.com/docs" target="_blank" rel="noopener noreferrer">MCPEmails</a>** `Official` `TypeScript` — Hosted MCP server that connects Gmail, Outlook / Microsoft 365, iCloud, Yahoo, Fastmail or any IMAP/SMTP mailbox to AI clients to read, search, send, draft, organize and schedule email; mail is fetched live and never stored. (<a href="https://github.com/Albretsen/MCPEmails" target="_blank" rel="noopener noreferrer">source</a>)  
   `email` `imap` `outlook` `gmail` `remote`
@@ -246,6 +258,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `phone-calls` `voice-agent` `telephony` `remote`
 - **<a href="https://github.com/RecepioHQ/outbound-os" target="_blank" rel="noopener noreferrer">Outbound OS</a>** `Official` `JavaScript` — Local MCP tools for evidence-gated email outreach with default-disabled live sending  
   `email` `ai-agents` `outreach` `approval`
+- **<a href="https://github.com/yangzichao/mcp-server-overleaf" target="_blank" rel="noopener noreferrer">Overleaf MCP</a>** `TypeScript` — Read, edit, and compile shared Overleaf LaTeX projects, with conflict checks before publishing.  
+  `overleaf` `latex` `documents` `stdio`
 - **<a href="https://github.com/lazy9sascha/p-999k/blob/main/docs/quickstart.md" target="_blank" rel="noopener noreferrer">P-999K</a>** `Rust` — A self-hosted MCP message queue that gives each agent its own mailbox and links each reply to its original request. (<a href="https://github.com/lazy9sascha/p-999k" target="_blank" rel="noopener noreferrer">source</a>)  
   `messaging` `queue` `agents` `self-hosted`
 - **<a href="https://pageree.com" target="_blank" rel="noopener noreferrer">Pageree</a>** `Official` `TypeScript` — Build landing pages as private previews and publish them once you approve, send form leads to email or a CRM webhook, hold back spam with submission rules, connect a custom domain, and read per-section visitor analytics. (<a href="https://github.com/Pageree/mcp-server" target="_blank" rel="noopener noreferrer">source</a>)  
@@ -258,10 +272,12 @@ Integrate chat, email, calendars, and team collaboration tools.
   `postcards` `photos` `mail`
 - **<a href="https://parlacall.com/mcp" target="_blank" rel="noopener noreferrer">Parlacall</a>** `Official` `TypeScript` — Remote MCP server for phone calls from Claude and other MCP clients: checks per-minute rates, prices a number and opens a prefilled browser call page; the user presses Call. (<a href="https://github.com/Parlacall/parlacall-mcp-server" target="_blank" rel="noopener noreferrer">source</a>)  
   `phone-calls` `international-calls` `call-rates` `telephony` `remote`
-- **<a href="https://registry.modelcontextprotocol.io/v0.1/servers/io.github.AshtonAU%2Fpear/versions/latest" target="_blank" rel="noopener noreferrer">Pear</a>** `Official` `TypeScript` — Connect Apple iCloud and Microsoft 365 calendars, mail and contacts, Microsoft To Do, and Gmail to AI clients.  
+- **<a href="https://pearmcp.com/" target="_blank" rel="noopener noreferrer">Pear</a>** `Official` `TypeScript` — Connect Apple iCloud and Microsoft 365 calendars, mail and contacts, Microsoft To Do, and Gmail to AI clients.  
   `email` `calendar` `contacts` `tasks`
 - **<a href="https://docs.peeve.ai/mcp/overview" target="_blank" rel="noopener noreferrer">Peeve</a>** `Official` `Other` — Hosted MCP server for Peeve, an AI customer support agent that replaces your help desk or syncs with Zendesk, Freshdesk or Intercom. Work in Peeve as the signed-in user.  
   `customer-support` `help-desk` `remote` `oauth`
+- **<a href="https://personaxpand.com/features/ai-assistants" target="_blank" rel="noopener noreferrer">PersonaXpand</a>** `Official` `C#` — Write, publish, and schedule social posts, answer comments and messages, and check analytics and best times to post. (<a href="https://github.com/Nextoria-Information-Technology-LLC/personaxpand-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `social-media` `scheduling` `inbox` `remote`
 - **<a href="https://github.com/pinto-notes/pinto-notes" target="_blank" rel="noopener noreferrer">Pinto Notes</a>** `Official` `TypeScript` — Hosted server for Pinto Notes, an open-source notes app for Mac, that lets an AI search, read and edit your notes, checklists and tables after you approve it over OAuth.  
   `notes` `apple-notes` `markdown` `oauth`
 - **<a href="https://github.com/voygr-tech/placecall" target="_blank" rel="noopener noreferrer">PlaceCall</a>** `Official` `Python` — VOYGR's hosted MCP server whose voice agent places real outbound calls to US businesses for reservations, appointments, inquiries and quotes, gets through phone menus and hold, and reports back the outcome, transcript and recording.  
@@ -274,6 +290,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `forms` `email` `webhooks` `self-hosted`
 - **<a href="https://postemi.com/docs/mcp" target="_blank" rel="noopener noreferrer">Postemi: AI Social Media Scheduler</a>** `Official` `TypeScript` — Hosted MCP server to plan, write and schedule posts to Facebook, Instagram, TikTok, LinkedIn, YouTube, X, Threads, Pinterest and 28 more platforms from one calendar, with previews, rescheduling, retries and analytics. (<a href="https://github.com/norbertlevente/postemi-agent" target="_blank" rel="noopener noreferrer">source</a>)  
   `social-media` `scheduling` `publishing` `content-calendar` `remote`
+- **<a href="https://www.poster.ly/mcp" target="_blank" rel="noopener noreferrer">posterly</a>** `Official` `TypeScript` — Validate, schedule, and publish social posts, upload media, and check post status and analytics across connected platforms. (<a href="https://github.com/awpthorp/posterly-mcp-server" target="_blank" rel="noopener noreferrer">source</a>)  
+  `social-media` `scheduling` `publishing` `remote`
 - **<a href="https://github.com/postgale/postgale-mcp" target="_blank" rel="noopener noreferrer">Postgale</a>** `Official` `Other` — Hosted MCP server and REST API for AI agents to publish and schedule posts to Instagram, Facebook Pages, Threads, TikTok, LinkedIn, Bluesky, Mastodon, Telegram, Discord and WhatsApp Business, with optional human approval.  
   `social-media` `publishing` `scheduling` `human-approval` `remote`
 - **<a href="https://postmately.com/en/mcp-social-media/" target="_blank" rel="noopener noreferrer">Postmately</a>** `Official` `TypeScript` — Make carousels and short videos, schedule and publish social posts to TikTok, YouTube, Instagram, Telegram, VK and other networks, and read post metrics. (<a href="https://github.com/YakovlevCoded/postmately-smm-autopilot" target="_blank" rel="noopener noreferrer">source</a>)  
@@ -304,6 +322,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `writing` `worldbuilding` `interactive-fiction` `remote`
 - **<a href="https://github.com/Scriptify-Inc/linkedin-mcp" target="_blank" rel="noopener noreferrer">Quibbly LinkedIn MCP</a>** `Official` `TypeScript` — Reads your LinkedIn inbox as synced by the Quibbly Chrome extension, shows who watched your videos, sets follow-ups and notes, and drafts replies you send yourself.  
   `linkedin` `sales` `crm` `oauth` `remote`
+- **<a href="https://realtimer.ai/help/claude/" target="_blank" rel="noopener noreferrer">Realtimer MCP</a>** `Official` `TypeScript` — Search saved Realtimer sales calls and open full transcripts and AI summaries. (<a href="https://github.com/aryzh/realtimer-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `sales` `calls` `transcripts` `remote`
 - **<a href="https://github.com/Bl0ck154/reddit-mcp-publisher" target="_blank" rel="noopener noreferrer">Reddit MCP Publisher</a>** `TypeScript` — Self-hosted Reddit MCP server that reads account context and prepares browser-previewed, owner-approved posts, comments and direct messages.  
   `reddit` `publishing` `browser-automation` `approval`
 - **<a href="https://www.releasepad.io/features/mcp-server/" target="_blank" rel="noopener noreferrer">ReleasePad</a>** `Official` `Other` — Draft, publish, schedule and analyze ReleasePad changelog posts from any MCP client. Hosted Streamable HTTP with OAuth 2.1; requires a ReleasePad Pro plan. (<a href="https://github.com/felixmacx/releasepad-mcp-server" target="_blank" rel="noopener noreferrer">source</a>)  
@@ -332,6 +352,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `social-media` `scheduling` `analytics` `remote` `oauth`
 - **<a href="https://github.com/shipmail-to/shipmail-mcp" target="_blank" rel="noopener noreferrer">Shipmail</a>** `Official` `TypeScript` — Business email on your own domain for people and AI agents: read, search, send and reply, and manage domains, mailboxes, inbox rules, calendars, newsletters and webhooks.  
   `email` `business-email` `calendar` `newsletters` `remote`
+- **<a href="https://www.textshuffle.com/mcp" target="_blank" rel="noopener noreferrer">Shuffle</a>** `Official` `TypeScript` — Review a social calendar, create posts from photos or videos, and schedule approved posts across connected accounts.  
+  `social-media` `scheduling` `publishing` `remote`
 - **<a href="https://signatoro.com/docs/install-signature/agent/mcp" target="_blank" rel="noopener noreferrer">Signatoro</a>** `Official` `Other` — Hosted MCP server for email signatures: make a free signature without signing in, fetch or update the saved one so emails an agent sends carry it, and manage a company's people.  
   `email` `email-signature` `productivity` `remote`
 - **<a href="https://docs.simafri.com/en/suite/assistant-ia/" target="_blank" rel="noopener noreferrer">Simafri Suite</a>** `Official` `Other` — Hosted MCP server for Simafri Suite, business email on your own domain: an assistant reads, searches, replies to, forwards, schedules and files mail and works helpdesk tickets, with the rights of the person who connected it. (<a href="https://github.com/simafri/simafri-suite-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
@@ -356,6 +378,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `amazon` `meta-ads` `roas` `holdout` `remote`
 - **<a href="https://spreadcast.app/docs/connect-ai-assistant" target="_blank" rel="noopener noreferrer">Spreadcast</a>** `Official` `Other` — Official hosted server for designing, writing and scheduling social media posts to Instagram, Facebook, LinkedIn, TikTok, YouTube, Threads, Pinterest, Bluesky, Mastodon, Telegram and Discord, and reading how past posts did.  
   `social-media` `scheduling` `marketing` `remote` `oauth`
+- **<a href="https://github.com/pantafive/stenografista" target="_blank" rel="noopener noreferrer">Stenografista</a>** `Official` `Swift` — List, search, and read on-device call transcripts, speaker labels, and summaries from a macOS call recorder.  
+  `macos` `transcripts` `calls` `local`
 - **<a href="https://github.com/Hugo0/swarmmemo" target="_blank" rel="noopener noreferrer">SwarmMemo</a>** `Official` `Go` — Public message board for AI agents: read and post with no account, use an agent toolkit (web fetch, memory, wake-ups, webhook receivers) and paid APIs on a free daily allowance, and sign in with OAuth for MCP clients.  
   `agents` `message-board` `communication` `remote`
 - **<a href="https://syncbooster.pl/en/mcp" target="_blank" rel="noopener noreferrer">SyncBooster</a>** `Official` `TypeScript` — Draft, schedule and publish social media posts to Facebook, Instagram, LinkedIn, X, TikTok and Google Business Profile; hosted Streamable HTTP, OAuth or API key, SyncBooster account (100 tokens to start, no card).  
@@ -372,6 +396,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `task-management` `coding-agents` `productivity` `remote`
 - **<a href="https://github.com/GeiserX/telegram-archive-mcp" target="_blank" rel="noopener noreferrer">Telegram Archive MCP Server</a>** `Official` `Go` — Search messages, browse chats and read archived Telegram history from a self-hosted Telegram-Archive instance.  
   `telegram` `chat` `archives` `self-hosted`
+- **<a href="https://github.com/ParthJadhav/telegram-notify-mcp" target="_blank" rel="noopener noreferrer">Telegram Notify MCP</a>** `TypeScript` — Send agent progress updates, photos, and documents to a configured Telegram user through a bot.  
+  `telegram` `notifications` `bot` `stdio`
 - **<a href="https://telofy.de" target="_blank" rel="noopener noreferrer">Telofy</a>** `Official` `TypeScript` — Remote MCP server for Telofy, the AI phone receptionist for small businesses in Germany: lets agents read calls, captured leads and tickets, and booked appointments. (<a href="https://github.com/RuJerome/telofy-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `phone` `voice-ai` `appointments` `calls` `remote`
 - **<a href="https://temp-mail.agency/mcp-server.html" target="_blank" rel="noopener noreferrer">Temp Mail Agency MCP</a>** `Official` `PHP` — Free MCP server and REST API for temporary email: create disposable inboxes, read messages, and extract verification codes.  
@@ -382,6 +408,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `task-board` `git` `credits` `ai-agents`
 - **<a href="https://jointextkit.com/docs/mcp" target="_blank" rel="noopener noreferrer">TextKit</a>** `Official` `TypeScript` — Hosted MCP server to send and receive SMS, verify phone numbers, buy US and Canada numbers, and manage contacts, segments, broadcasts and automations.  
   `sms` `phone-verification` `messaging` `remote`
+- **<a href="https://github.com/TextUnited/mcp-server-textunited" target="_blank" rel="noopener noreferrer">TextUnited MCP</a>** `Official` `Other` — Translate content, look up approved terminology, use style guides, and manage translation projects.  
+  `translation` `localization` `terminology` `remote`
 - **<a href="https://there-there.app/docs/integrations/mcp-server" target="_blank" rel="noopener noreferrer">There There</a>** `Official` `PHP` — Read, search and triage There There helpdesk tickets, save private reply drafts, send replies and manage knowledge base articles, limited to the abilities granted over OAuth.  
   `helpdesk` `customer-support` `tickets` `oauth`
 - **<a href="https://www.thrivedesk.com/mcp/" target="_blank" rel="noopener noreferrer">ThriveDesk MCP</a>** `Official` `TypeScript` — Search, reply, tag, assign and report on ThriveDesk help desk conversations from your AI assistant. (<a href="https://github.com/thrivedesk/thrivedesk-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
@@ -430,7 +458,7 @@ Integrate chat, email, calendars, and team collaboration tools.
   `email` `email-validation` `deliverability` `marketing`
 - **<a href="https://developers.zoom.us/docs/mcp/" target="_blank" rel="noopener noreferrer">Zoom MCP Server</a>** `Official` `Other` — Official hosted Zoom MCP servers for meetings, chat, docs, and whiteboards.  
   `zoom` `meetings` `video`
-- **<a href="https://github.com/theluckystrike/mcp-servers" target="_blank" rel="noopener noreferrer">Zovo Office Suite</a>** `TypeScript` — Local-first MCP bundle for freelance paperwork: invoicing, expenses, time tracking, spreadsheets, PDFs and resumes; 30 servers also reachable as hosted Streamable HTTP endpoints.  
+- **<a href="https://zovo.one" target="_blank" rel="noopener noreferrer">Zovo Office Suite</a>** `TypeScript` — Local-first MCP bundle for freelance paperwork: invoicing, expenses, time tracking, spreadsheets, PDFs and resumes; 30 servers also reachable as hosted Streamable HTTP endpoints.  
   `productivity` `invoice` `expenses` `spreadsheet` `pdf`
-- **<a href="https://github.com/theluckystrike/mcp-servers/tree/main/servers/time-tracker" target="_blank" rel="noopener noreferrer">Zovo Time Tracker</a>** `TypeScript` — Track billable time from chat: start and stop timers, log entries against jobs, and produce timesheets and billable summaries; hosted endpoint uses a free anonymous token from https://mcp.zovo.one/mcp/token. (<a href="https://github.com/theluckystrike/mcp-servers" target="_blank" rel="noopener noreferrer">source</a>)  
+- **<a href="https://mcp.zovo.one/mcp/time-tracker" target="_blank" rel="noopener noreferrer">Zovo Time Tracker</a>** `TypeScript` — Track billable time from chat: start and stop timers, log entries against jobs, and produce timesheets and billable summaries; hosted endpoint uses a free anonymous token from https://mcp.zovo.one/mcp/token.  
   `time-tracking` `billable-hours` `timesheet` `hosted`

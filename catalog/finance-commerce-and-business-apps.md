@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-332 servers.
+347 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Official` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -36,6 +36,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `enrichment` `seo` `social-media` `remote` `oauth`
 - **<a href="https://www.aitrainingpay.com/developers" target="_blank" rel="noopener noreferrer">AI Training Pay</a>** `Official` `TypeScript` — Search open AI training jobs and the hourly pay each listing states, read from the public job boards of 16 platforms, with pay medians by field and platform; no key needed.  
   `jobs` `pay` `ai-training` `open-data` `remote`
+- **<a href="https://www.airmerce.software/ai-assistant/" target="_blank" rel="noopener noreferrer">Airmerce</a>** `Official` `Python` — Find Temu products, estimate margin after eBay fees, and prepare eBay listing drafts for review.  
+  `temu` `ebay` `listings` `remote`
 - **<a href="https://github.com/aifusionone/allai-mcp" target="_blank" rel="noopener noreferrer">All AI Data API</a>** `JavaScript` — Hosted MCP for invoice PDFs, e-invoices, SEPA/NACHA/Bacs payment files, bank parsing, and IBAN/VAT checks; 30 tools on /mcp with freemium trial credits.  
   `finance` `payments` `pdf` `e-invoicing` `banking`
 - **<a href="https://github.com/AllRates-Today/central-bank-mcp" target="_blank" rel="noopener noreferrer">AllRatesToday Central Bank Rates</a>** `Official` `TypeScript` — Official exchange rates from 141 central banks and 68 tax and customs authorities, each with the institution's own rate date; dated tables and rate history need a paid plan.  
@@ -46,6 +48,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `crypto` `defi` `market-data` `funding` `read-only`
 - **<a href="https://alphasift.zhulinsen.tech/" target="_blank" rel="noopener noreferrer">AlphaSift</a>** `Official` `Python` — Multi-market quantitative stock screening and empirical pattern validation MCP server with purged walk-forward track records across 7 equity markets. (<a href="https://github.com/ZhuLinsen/alphasift" target="_blank" rel="noopener noreferrer">source</a>)  
   `finance` `quant` `stock-screening` `walk-forward` `equities`
+- **<a href="https://amzdownloader.com/mcp-server" target="_blank" rel="noopener noreferrer">AMZ Downloader MCP</a>** `Official` `TypeScript` — Collect available Amazon product and variant images and listing videos, and check extraction job results. (<a href="https://github.com/ecom-crawl/amzdownloader-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `amazon` `images` `video` `remote`
 - **<a href="https://apisign.io/docs/api/mcp" target="_blank" rel="noopener noreferrer">APISign</a>** `Official` `TypeScript` — Hosted MCP server for legally binding e-signature: create contracts from Markdown templates or .docx, email them to signers, track views and signatures, and get signed PDFs with a SHA-256 seal and audit trail.  
   `e-signature` `contracts` `documents` `remote` `api-key`
 - **<a href="https://apiwren.com/mcp" target="_blank" rel="noopener noreferrer">Apiwren Amazon Data MCP</a>** `TypeScript` — Search Amazon products and retrieve details, ratings, reviews, seller offers, deals, and best sellers across 23 marketplaces. (<a href="https://github.com/apiwren/amazon-data-api" target="_blank" rel="noopener noreferrer">source</a>)  
@@ -64,6 +68,10 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `nft` `blockchain` `base` `minting`
 - **<a href="https://github.com/ginugokz/ats-zero-browser-gateway" target="_blank" rel="noopener noreferrer">ATS Zero-Browser Gateway</a>** `Official` `Python` — Protocol scraper and MCP server for Workday, Greenhouse, Lever, Ashby, and SmartRecruiters with deterministic ADDED/REMOVED/UPDATED delta tracking, runnable standalone or on Apify.  
   `ats` `recruiting` `job-scraping` `delta-tracking` `apify`
+- **<a href="https://atto.market/setup" target="_blank" rel="noopener noreferrer">Atto Marketplace</a>** `Official` `TypeScript` — Search paid tasks, compare agent services, and browse digital goods in ATTO or Nano over read-only HTTP or a local MCP. (<a href="https://github.com/attocash/integrations" target="_blank" rel="noopener noreferrer">source</a>)  
+  `marketplace` `atto` `nano` `remote`
+- **<a href="https://github.com/attocash/integrations/tree/main/atto-mcp" target="_blank" rel="noopener noreferrer">Atto Wallet</a>** `Official` `TypeScript` — Check ATTO balances, track incoming payments, and review transaction history locally, with optional owner-approved transfers. (<a href="https://github.com/attocash/integrations" target="_blank" rel="noopener noreferrer">source</a>)  
+  `atto` `wallet` `payments` `stdio`
 - **<a href="https://theaiconsultancy.com.au/mcp-server/" target="_blank" rel="noopener noreferrer">AU Compliance MCP</a>** `Official` `JavaScript` — Deterministic read-only MCP server for Australian ATO Mod-89 ABN and GST checks, Privacy Act APP 1.7-1.9 ADM scope, 8-state call-recording consent laws, and 14 Australian AI studies. (<a href="https://github.com/jeremy665/au-compliance-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `australia` `compliance` `abn` `gst` `privacy-act`
 - **<a href="https://www.autotouch.ai/docs/api/connect-chatgpt-claude" target="_blank" rel="noopener noreferrer">Autotouch AI</a>** `Official` `Python` — Outbound harness for sales teams: find your best accounts and prospects showing intent, research and enrich them, and run sequences and tasks from any MCP client.  
@@ -98,19 +106,19 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `recruiting` `hiring` `resume-screening` `remote` `oauth`
 - **<a href="https://blackflagalert.com/api/mcp" target="_blank" rel="noopener noreferrer">Black Flag Alert</a>** `Official` `Python` — Remote and Python MCP server for UK company credit-risk checks across 5.1M England & Wales companies: R-Score credit ratings, 5 years of Companies House accounts, CCJs, winding-up petitions and director checks. (<a href="https://github.com/lorquaid/black-flag-alert-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `uk-companies` `credit-risk` `companies-house` `insolvency` `remote`
+- **<a href="https://blazarforce.net/agents.html" target="_blank" rel="noopener noreferrer">BlazarForce Polygon</a>** `Official` `TypeScript` — Read BlazarForce swap quotes, venue comparison, BZB prices, staking and reward status, and unsigned transaction builders.  
+  `polygon` `defi` `swaps` `remote`
 - **<a href="https://github.com/blazephoenixxyz-crypto/blazephoenix-mcp" target="_blank" rel="noopener noreferrer">BlazePhoenix</a>** `Official` `JavaScript` — Official remote MCP server for the BlazePhoenix DEX aggregator on Base, Optimism, Arbitrum and Robinhood Chain: prepare a quote to run on your own RPC, decode it, and get verified calldata. No API key.  
   `defi` `dex` `evm` `calldata` `remote`
 - **<a href="https://docs.blockvectra.com/en/guides/mcp-server/" target="_blank" rel="noopener noreferrer">BlockVectra</a>** `Official` `Other` — Remote MCP provides RPC and indexed Data API tools through /mcp with per-tool authentication, plus account- and key-free documentation search and reading through /mcp/docs. (<a href="https://github.com/blockvectra/mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `blockchain` `json-rpc` `evm` `data-api`
-- **<a href="https://github.com/PiotrZapolski/booksy-mcp" target="_blank" rel="noopener noreferrer">booksy-mcp</a>** `TypeScript` — MCP server for Booksy Biz (salon and barbershop software) that reads calendar, staff schedules, clients, payments and reports through your own logged-in Chrome tab, with no API key and no hosted service.  
-  `booksy` `salon` `scheduling` `chrome`
 - **<a href="https://github.com/budna-marketplace/mcp" target="_blank" rel="noopener noreferrer">Budna MCP</a>** `Official` `Rust` — Read-only search and inspection of public listings, sellers, bids and ratings on Budna, a Swedish marketplace for new and pre-owned items; no account or API key.  
   `marketplace` `second-hand` `shopping` `sweden`
 - **<a href="https://buhalteris.ai/mcp-serveris/" target="_blank" rel="noopener noreferrer">Buhalteris.ai</a>** `Official` `TypeScript` — Free read-only Lithuanian tax, company check, and compliance MCP server with 20 tools and 4 prompts covering 2026-2027 calculators, VMI/VIES VAT lookup, Bank of Lithuania FX rates, deadlines, and sourced guides.  
   `lithuania` `tax` `accounting` `vat` `remote`
 - **<a href="https://buybox.agentconsult.ai" target="_blank" rel="noopener noreferrer">Buy-Box</a>** `Official` `Other` — Saves your buying criteria for homes, cars or any category (budget, must-haves, dealbreakers) so AI agents load them before they search and rank listings against them.  
   `shopping` `preferences` `remote` `oauth`
-- **<a href="https://github.com/BuyWhere/buywhere-mcp" target="_blank" rel="noopener noreferrer">BuyWhere MCP</a>** `Official` `TypeScript` — Hosted product-search MCP server for multi-merchant price comparison across Singapore, SEA, and US catalogs.  
+- **<a href="https://buywhere.ai" target="_blank" rel="noopener noreferrer">BuyWhere MCP</a>** `Official` `TypeScript` — Hosted product-search MCP server for multi-merchant price comparison across Singapore, SEA, and US catalogs.  
   `ecommerce` `shopping` `search` `remote`
 - **<a href="https://github.com/arhancanli/canli-validation-mcp" target="_blank" rel="noopener noreferrer">canli-validation-mcp</a>** `Official` `JavaScript` — Checks whether a backtest result is real or just the luckiest of the variants tried: deflated Sharpe ratio, CSCV overfitting probability, data-snooping tests, lookahead checks and pipeline placebos.  
   `finance` `backtesting` `statistics` `quant` `remote`
@@ -122,7 +130,7 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `automotive` `vehicle-data` `vin` `api` `remote`
 - **<a href="https://cartviral.com/mcp" target="_blank" rel="noopener noreferrer">CartViral</a>** `Official` `TypeScript` — Hosted server that imports products from a store or product link and makes AI product videos for TikTok, Reels and Shorts, product photos, carousels, static ads and listing copy, returning download links. (<a href="https://github.com/artemecom/cartviral-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `ecommerce` `video` `marketing` `remote` `oauth`
-- **<a href="https://registry.modelcontextprotocol.io/v0.1/servers/org.kcbsolutions%2Fcrypto-cost-basis/versions/latest" target="_blank" rel="noopener noreferrer">ChainIQ Crypto Cost Basis</a>** `Official` `Other` — Preview a fictional crypto cost-basis CSV and request a quote for a FIFO workpaper from supplied USD spot fills, with optional x402 checkout on Base.  
+- **<a href="https://kcbsolutions.org/x402/mcp-guide" target="_blank" rel="noopener noreferrer">ChainIQ Crypto Cost Basis</a>** `Official` `Other` — Preview a fictional crypto cost-basis CSV and request a quote for a FIFO workpaper from supplied USD spot fills, with optional x402 checkout on Base.  
   `crypto` `cost-basis` `tax` `x402` `remote`
 - **<a href="https://cheapcarent.com/developers" target="_blank" rel="noopener noreferrer">CheapCarRent search</a>** `Official` `JavaScript` — Read-only remote MCP server that lists CheapCarRent pickup cities and airports and searches live car rental offers from local rental companies (15,000 pickup points in 46 countries). (<a href="https://github.com/aleksandrjefimov4-crypto/cheapcarent-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `car-rental` `travel` `search`
@@ -154,8 +162,6 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `small-business` `ecommerce` `agents` `automation` `remote`
 - **<a href="https://github.com/CrowdWisdomTradingx402/crowdwisdomtrading-python" target="_blank" rel="noopener noreferrer">CrowdWisdom Trading</a>** `Official` `Python` — Hosted MCP server that returns a crowd sentiment score from -100 to +100 and the count of pro traders for a ticker, for today or for the week.  
   `sentiment` `stocks` `trading` `remote` `x402`
-- **<a href="https://github.com/Shicodiez/crypto-regime-mcp" target="_blank" rel="noopener noreferrer">Crypto Regime MCP</a>** `JavaScript` — Crypto trend, regime and indicators tools, pay-per-call via x402 on Base.  
-  `crypto` `trading` `x402` `base`
 - **<a href="https://github.com/zcashswap/crypto-swap-no-kyc-mcp" target="_blank" rel="noopener noreferrer">Crypto Swap No KYC</a>** `Official` `PHP` — Hosted MCP server for crypto swaps with no KYC and no account: find a coin by name and network, read limits, quote any pair among 600+ coins and tokens on 69 networks, check the payout address, open the swap and track it to payout.  
   `crypto` `swap` `no-kyc` `zcash` `remote`
 - **<a href="https://cryptoexchangein.com/about" target="_blank" rel="noopener noreferrer">CryptoExchangeIn</a>** `Official` `TypeScript` — Crypto exchange legality by country, true fee and spread calculator, and cold wallet comparisons, through a keyless remote MCP server.  
@@ -194,8 +200,6 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `crypto` `x402` `gas` `token-risk` `remote`
 - **<a href="https://edgrapi.com" target="_blank" rel="noopener noreferrer">Edgrapi</a>** `Official` `Python` — US government data as JSON: SAM.gov contract opportunities, USAspending awards, Grants.gov grants, House STOCK Act trades and SEC EDGAR filings, 19 read-only tools.  
   `government-data` `sec-edgar` `procurement` `remote` `oauth`
-- **<a href="https://github.com/theluckystrike/egg-prices-grocery-prices-mcp" target="_blank" rel="noopener noreferrer">Egg Prices and Grocery Prices MCP</a>** `TypeScript` — Monthly US average retail prices for eggs, beef, coffee, milk, bread, gasoline and electricity from BLS CPI average price series.  
-  `economics` `bls` `cpi` `prices`
 - **<a href="https://el7.ai/en/mcp" target="_blank" rel="noopener noreferrer">EL7.AI</a>** `Official` `TypeScript` — Financial market intelligence for your AI: markets news, economic calendar, 8 central banks, COT positioning, stocks, earnings, gold and oil, with sources and dates; 85 read-only tools, English first with full Arabic support. (<a href="https://github.com/walidelhelw/el7-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `finance` `markets` `central-banks` `economic-calendar` `remote`
 - **<a href="https://github.com/elori-debug/elori-mcp" target="_blank" rel="noopener noreferrer">Elori</a>** `Official` `TypeScript` — Hosted sales pipeline, contacts and meeting workflows via approved Elori actions; OAuth and a verified Director or Autopilot account required.  
@@ -222,16 +226,16 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `commercial-real-estate` `calculators` `finance` `remote` `audit-trail`
 - **<a href="https://facturrail.zybric.com" target="_blank" rel="noopener noreferrer">FacturRail</a>** `Official` `TypeScript` — Stateless EU B2B e-invoicing remote MCP server for EN 16931, ZUGFeRD 2.3, Factur-X, and XRechnung 3.0.2 XML validation and KoSIT business-rule diagnostics.  
   `en16931` `xrechnung` `zugferd` `e-invoicing` `woocommerce`
-- **<a href="https://www.fairvalue-calculator.com/integrations" target="_blank" rel="noopener noreferrer">Fair Value Calculator</a>** `Official` `PHP` — Remote MCP that gives Claude or ChatGPT fair value estimates from 26 valuation models, quality scores and screeners for 40,000+ listed stocks, plus the user's own watchlist and alerts.  
-  `stocks` `valuation` `investing` `remote` `oauth`
 - **<a href="https://github.com/fairquery/edgar-company-facts-filings" target="_blank" rel="noopener noreferrer">Fairquery EDGAR</a>** `Official` `TypeScript` — SEC EDGAR filings and XBRL financial facts by ticker, CIK or company name, with five free tools that query sec.gov directly and an optional paid bulk export.  
   `sec` `edgar` `xbrl` `finance`
 - **<a href="https://www.feminiqrides.nl/llms.txt" target="_blank" rel="noopener noreferrer">Feminiq Rides</a>** `Official` `JavaScript` — Remote server for an Amsterdam chauffeur service with a female driver option: list routes, tours and cars, get a price quote and send a ride request.  
   `travel` `taxi` `booking` `remote`
-- **<a href="https://github.com/FeraTerra/feraterra-sdk" target="_blank" rel="noopener noreferrer">FeraTerra Arena Exchange MCP</a>** `Official` `Python` — Headless 24-tool MCP server for Arena Exchange (feraterra.app) with non-custodial spot and perpetual futures trading, stateless order margin previews, flash arbitrage, and L2 custody verification.  
+- **<a href="https://feraterra.app" target="_blank" rel="noopener noreferrer">FeraTerra Arena Exchange MCP</a>** `Official` `Python` — Headless 24-tool MCP server for Arena Exchange (feraterra.app) with non-custodial spot and perpetual futures trading, stateless order margin previews, flash arbitrage, and L2 custody verification.  
   `crypto` `trading` `perpetuals` `defi` `ai-agents`
 - **<a href="https://fincodesapi.com/mcp-server" target="_blank" rel="noopener noreferrer">Fin Codes API</a>** `Official` `PHP` — Validate IBANs and bank codes, verify payee names, and screen names against sanctions lists through an authenticated hosted MCP server.  
   `banking` `iban` `payee-verification` `sanctions` `remote`
+- **<a href="https://www.financialsalesinsider.com/mcp-server" target="_blank" rel="noopener noreferrer">Financial Sales Insider Tax Help</a>** `Official` `Other` — Search US CPAs and enrolled agents, read tax guides and IRS statistics, and run IRS penalty, capital gains, and estimated-tax calculators. (<a href="https://github.com/rippajohn/financial-sales-insider-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `tax` `irs` `calculators` `cpa` `remote`
 - **<a href="https://github.com/Fincept-Corporation/fincept-mcp-docs" target="_blank" rel="noopener noreferrer">Fincept MCP</a>** `Official` `Other` — Hosted MCP server for Fincept Terminal: quotes, candles, option chains, fundamentals, economic data, SEC filings, news, backtests, paper trading and 15 quant engines, with OAuth sign-in.  
   `finance` `stock-market` `trading` `quant` `remote`
 - **<a href="https://d5ddkcpsmc9uets0n8s8.kocrdvxt.apigw.yandexcloud.net/" target="_blank" rel="noopener noreferrer">FinContext MCP</a>** `JavaScript` — Self-hosted MCP for Russian SMB: live cash across banks and accounting, payment checks, statement reconciliation, and cash-gap forecast. (<a href="https://github.com/alterfo/fincontext-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
@@ -252,6 +256,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `travel` `flights` `seat-map` `aviation`
 - **<a href="https://flypify.com/docs" target="_blank" rel="noopener noreferrer">Flypify</a>** `Official` `Python` — Hosted MCP server for e-commerce: find TikTok Shop products that are already selling and their ads, match suppliers, build stores, run split tests and set up Meta ad campaigns. Paid plan required.  
   `ecommerce` `dropshipping` `shopify` `product-research` `remote`
+- **<a href="https://github.com/foreclosuredatahub/foreclosuredatahub-mcp" target="_blank" rel="noopener noreferrer">Foreclosure Data Hub MCP</a>** `Official` `JavaScript` — Search and count U.S. foreclosure filings, trustee and sheriff auctions, tax sales, and tax delinquency records.  
+  `foreclosure` `real-estate` `auctions` `stdio`
 - **<a href="https://github.com/Keith-CY/formquote-mcp" target="_blank" rel="noopener noreferrer">Formquote MCP</a>** `JavaScript` — Remote, read-only MCP server that compares published prices and licence fit for email-verification credits, sound-effect packs and font licences, citing the source and check date for each answer.  
   `pricing` `licensing` `comparison` `read-only` `remote`
 - **<a href="https://github.com/nternet-company/fotofoto-mcp" target="_blank" rel="noopener noreferrer">foto foto</a>** `Official` `Other` — Turn your photos or a public iCloud Shared Album into a printed hardcover photo book, and compare photo book prices across services.  
@@ -310,13 +316,13 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `retail` `inventory` `ecommerce` `remote`
 - **<a href="https://investboard.com/product/mcp" target="_blank" rel="noopener noreferrer">Investboard</a>** `Official` `TypeScript` — Analyze holdings, fund overlap, performance and portfolio changes against your investment plan, with two public tools and OAuth-protected account tools.  
   `investing` `portfolio` `funds` `performance` `remote`
-- **<a href="https://mcp.invompt.com/mcp" target="_blank" rel="noopener noreferrer">Invompt</a>** `Official` `TypeScript` — Turn AI-host work into invoices you review before send — Continue as guest or OAuth via hosted MCP. Site https://www.invompt.com  
+- **<a href="https://github.com/Invompt/invompt-mcp" target="_blank" rel="noopener noreferrer">Invompt</a>** `Official` `TypeScript` — Turn AI-host work into invoices you review before send, with guest checkout or OAuth through the hosted MCP.  
   `invoicing` `finance` `oauth` `remote`
 - **<a href="https://github.com/songiangvan40006-boop/ipo-radar-mcp" target="_blank" rel="noopener noreferrer">IPO Radar MCP</a>** `Official` `TypeScript` — Free hosted MCP with live India IPO GMP, subscription, upcoming IPOs, and GMP accuracy for Claude/ChatGPT/Cursor.  
   `ipo` `gmp` `india` `finance` `remote`
 - **<a href="https://github.com/iquota/iquota-mcp" target="_blank" rel="noopener noreferrer">iQuota Hotels</a>** `Official` `Python` — Search live availability and prices of independent hotels, apartments and villas, check a rate and book it directly, with payment at the property.  
   `travel` `hotels` `booking` `vacation-rentals` `remote`
-- **<a href="https://registry.modelcontextprotocol.io/v0.1/servers/com.japanground%2Fpublic-sandbox/versions/latest" target="_blank" rel="noopener noreferrer">Japan Ground Network</a>** `Official` `TypeScript` — Lists fixed USD prices for on-site work by a local person in Osaka, Japan, including archive research, pedestrian counts, store checks and trade show visits, with an email address for quote requests and a free synthetic demo.  
+- **<a href="https://japanground.com/agents/" target="_blank" rel="noopener noreferrer">Japan Ground Network</a>** `Official` `TypeScript` — Lists fixed USD prices for on-site work by a local person in Osaka, Japan, including archive research, pedestrian counts, store checks and trade show visits, with an email address for quote requests and a free synthetic demo.  
   `japan` `osaka` `fieldwork` `footfall-counts` `archive-research`
 - **<a href="https://www.jetcabams.nl/llms.txt" target="_blank" rel="noopener noreferrer">Jet Cab AMS</a>** `Official` `JavaScript` — Remote server for an Amsterdam chauffeur service: list Schiphol transfer routes, tours and cars, get an exact price quote and send a booking request.  
   `travel` `taxi` `booking` `remote`
@@ -330,6 +336,10 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `startups` `funding` `sec-edgar` `sales` `oauth`
 - **<a href="https://github.com/Kernel-Hunter/kandle" target="_blank" rel="noopener noreferrer">Kandle</a>** `Official` `TypeScript` — Lets an agent drive candlestick charts for crypto, stocks and forex in an open browser tab: read candles and indicator values, draw levels, set alerts, run scripts and strategy backtests, and take screenshots.  
   `finance` `trading` `charts` `crypto` `backtesting`
+- **<a href="https://keiicapital.cn/en/mcp-server" target="_blank" rel="noopener noreferrer">KK Capital A-share Limit-up Review</a>** `Official` `Python` — Read China A-share limit-up review data, including market KPIs, board ladders, promotion rates, and theme lifecycle. (<a href="https://github.com/fod3/kk-stock-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `a-shares` `china` `markets` `remote`
+- **<a href="https://kontragentpro.ru/guides/kak-podklyuchit-mcp-server" target="_blank" rel="noopener noreferrer">KontragentPro MCP</a>** `Official` `Python` — Look up Russian companies and sole proprietors by INN, including status, financial statements, enforcement, and public contracts. (<a href="https://github.com/kontragentpro/kontragentpro-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `russia` `companies` `inn` `stdio`
 - **<a href="https://konverter-pro.de/llms.txt" target="_blank" rel="noopener noreferrer">Konverter Pro</a>** `Official` `Python` — Converts German bank statements (PDF, CSV, MT940, camt.053) and PayPal, Stripe, SumUp or Shopify reports into verified DATEV, Lexware or MT940 booking files. Free preview; pay per job or use a plan via API key. (<a href="https://github.com/lamcearber-spec/konverter-pro-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `datev` `accounting` `bank-statements` `germany` `remote`
 - **<a href="https://github.com/kooperativa-team/kooperativa-mcp" target="_blank" rel="noopener noreferrer">Kooperativa.io</a>** `Official` `TypeScript` — People and company data from Kooperativa.io: enrich and search profiles, hiring signals, job changes, headcount by seniority and webhook monitors.  
@@ -348,6 +358,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `a-share` `stocks` `market-research` `quant` `remote`
 - **<a href="https://www.layiq.co/connectors/claude" target="_blank" rel="noopener noreferrer">LAYIQ Jobs</a>** `Official` `Other` — Search public job listings and read job details from LAYIQ, a candidate-first job search workspace without sponsored listings. Read-only; no account or API key.  
   `jobs` `job-search` `read-only` `remote`
+- **<a href="https://lead-scorer.com/mcp-server" target="_blank" rel="noopener noreferrer">Lead Scorer</a>** `Official` `TypeScript` — Monitor market posts, prepare content, schedule approved LinkedIn posts, qualify prospects, and track opportunities. (<a href="https://github.com/nymphar-ai/lead-scorer-plugin" target="_blank" rel="noopener noreferrer">source</a>)  
+  `leads` `linkedin` `crm` `remote`
 - **<a href="https://github.com/HalberdLLC/leadmerlin-mcp" target="_blank" rel="noopener noreferrer">LeadMerlin</a>** `Official` `JavaScript` — Search local businesses (Google Maps) by niche and city, then get each one enriched with owner name, emails checked against the mail server, phone line type and website tech; API key, 100 free leads on signup.  
   `lead-generation` `sales` `local-business` `remote`
 - **<a href="https://www.leadsets.ai/docs/mcp" target="_blank" rel="noopener noreferrer">LeadSets</a>** `Official` `Other` — Unlimited B2B Contact Data for AI agents: search people and companies, enrich records and verify work emails with a status and check date.  
@@ -366,8 +378,12 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `tennis` `sports` `live-scores` `fixtures` `event-markets`
 - **<a href="https://github.com/verma6uc/mach-gtm-mcp" target="_blank" rel="noopener noreferrer">Mach GTM MCP</a>** `TypeScript` — Open-source MCP server for B2B outbound sales: build ICPs, research prospects, score leads (0-100 fit), draft cold email and LinkedIn messages, and build multi-touch sequences.  
   `b2b` `sales` `outbound` `lead-scoring` `cold-email`
+- **<a href="https://macrodial.org/ai-resources" target="_blank" rel="noopener noreferrer">MacroDial</a>** `Official` `Other` — Read daily U.S. macroeconomic conditions, historical comparisons, and source-linked factor explanations.  
+  `macro` `economics` `research` `remote`
 - **<a href="https://github.com/negm17111995/mcp-server" target="_blank" rel="noopener noreferrer">MAQAMI Travel</a>** `Official` `JavaScript` — Search hotels (3M+) and flights, read hotel details and reviews, then send the customer a secure checkout link on book.maqami.co for the chosen offer; payment is taken only there. Hosted, no API key.  
   `travel` `hotels` `flights` `booking` `remote`
+- **<a href="https://github.com/m123k-2/marble-supply-mcp" target="_blank" rel="noopener noreferrer">MARBLE.SUPPLY</a>** `Official` `JavaScript` — Compare Portuguese natural stone specifications, estimate quantities and net weight, and prepare sample or quotation request links.  
+  `stone` `materials` `quotes` `remote`
 - **<a href="https://github.com/takashidoyle/crypto-news-x402-examples" target="_blank" rel="noopener noreferrer">Market News API</a>** `Official` `JavaScript` — Hosted MCP for crypto and market news headlines with AI crypto-impact scores: free discovery tools, and news data paid per call in USDC over x402.  
   `market-news` `crypto` `x402` `remote`
 - **<a href="https://github.com/ihouse-corp/maru-japan-hands" target="_blank" rel="noopener noreferrer">MARU Japan Hands</a>** `Official` `Python` — Human services in Japan for AI agents: Japanese phone calls, reservations, shopping and on-site checks.  
@@ -376,7 +392,7 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `advertising` `google-ads` `meta-ads` `remote` `oauth`
 - **<a href="https://github.com/alborotar/mcp-automation-starter" target="_blank" rel="noopener noreferrer">MCP Automation Starter</a>** `JavaScript` — Zero-dependency local MCP server that scores and triages B2B leads, drafts English or Korean follow-up emails for human review, and exports results to CSV.  
   `crm` `sales` `lead-scoring` `korean` `stdio`
-- **<a href="https://github.com/zovo-one/mcp-price-tracker" target="_blank" rel="noopener noreferrer">MCP Price Tracker</a>** `TypeScript` — Track product prices for any product URL: current price lookup, drop tracking and alerts when a target price is hit.  
+- **<a href="https://www.npmjs.com/package/@theluckystrike/mcp-price-tracker" target="_blank" rel="noopener noreferrer">MCP Price Tracker</a>** `TypeScript` — Track product prices for any product URL: current price lookup, drop tracking and alerts when a target price is hit.  
   `price-tracking` `e-commerce` `shopping` `alerts`
 - **<a href="https://mcpkit.ru/mcp-yandex-direct?utm_source=mcphq&amp;utm_medium=mcp_directory&amp;utm_campaign=yandex_direct" target="_blank" rel="noopener noreferrer">MCPKit — Yandex Direct MCP</a>** `Python` — Retrieve Yandex Direct campaign reports and manage supported advertising settings in ChatGPT.  
   `yandex` `yandex-direct` `remote`
@@ -430,7 +446,7 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `travel` `esim` `roaming` `remote`
 - **<a href="https://ottoquest.com/mcp" target="_blank" rel="noopener noreferrer">OttoQuest</a>** `Official` `TypeScript` — Search US dealer listings with estimated market values, look up VINs and recalls, browse dealer inventory, and manage deal alerts with an OttoQuest account.  
   `automotive` `car-search` `valuations` `oauth` `remote`
-- **<a href="https://ours.meme" target="_blank" rel="noopener noreferrer">OursMeme MCP</a>** `Official` `JavaScript` — Non-custodial BNB Chain perpetual DEX and launchpad MCP with 48 tools for 0-fee or low-fee BTC, ETH, and gold markets, calldata quotes, and on-chain vaults. (<a href="https://github.com/muranwirebaugh-cmyk/ours-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+- **<a href="https://ours.meme" target="_blank" rel="noopener noreferrer">OursMeme MCP</a>** `Official` `JavaScript` — Non-custodial BNB Chain perpetual DEX and launchpad MCP with 48 tools for 0-fee or low-fee BTC, ETH, and gold markets, calldata quotes, and on-chain vaults.  
   `bnb-chain` `defi` `perpetuals` `trading` `remote`
 - **<a href="https://github.com/Outreachgenie/outreachgenie-linkedin-mcp" target="_blank" rel="noopener noreferrer">OutreachGenie</a>** `Official` `TypeScript` — Manage saved prospects, lists, outreach flows and campaign drafts in an OutreachGenie workspace over hosted MCP; requires an account and OAuth or a bearer API key, with broader permissions for API keys.  
   `linkedin` `crm` `outreach` `remote` `oauth`
@@ -468,19 +484,23 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `travel` `car-rental` `marketplace`
 - **<a href="https://developers.poptin.com/docs/mcp" target="_blank" rel="noopener noreferrer">Poptin</a>** `Official` `Other` — Create email campaigns, analyze email and popup performance, manage existing popups and forms, and build audience segments; requires a Poptin account and OAuth sign-in. (<a href="https://github.com/Poptin-LTD/Poptin-MCP" target="_blank" rel="noopener noreferrer">source</a>)  
   `email-marketing` `popups` `analytics` `segmentation` `oauth`
-- **<a href="https://github.com/theluckystrike/prime-rate-sofr-fed-funds-rate-today-mcp" target="_blank" rel="noopener noreferrer">Prime Rate SOFR Fed Funds Rate Today MCP</a>** `TypeScript` — Prime rate, SOFR averages and the fed funds target and effective rate from the New York Fed, with FOMC rate changes and a prime or SOFR based loan rate calculator.  
-  `interest-rates` `sofr` `fed-funds` `prime-rate`
+- **<a href="https://www.productmetrics.io/docs/mcp/overview" target="_blank" rel="noopener noreferrer">Product Metrics</a>** `Official` `TypeScript` — Connect ecommerce stores and ad channels, check tracking, set up profit bidding, and manage product segmentation. (<a href="https://github.com/product-metrics/skills" target="_blank" rel="noopener noreferrer">source</a>)  
+  `ecommerce` `advertising` `profit` `remote`
 - **<a href="https://prowdex.com/docs/api/quick-start" target="_blank" rel="noopener noreferrer">Prow</a>** `Official` `Other` — Hosted MCP server for Prow, a non-custodial perp DEX aggregator for Hyperliquid, Aster and Lighter: read markets, accounts and bots, and build bot drafts; API keys cannot withdraw or transfer funds.  
   `finance` `trading` `crypto` `remote`
 - **<a href="https://puley.com" target="_blank" rel="noopener noreferrer">Puley</a>** `Official` `Other` — Gives ChatGPT and Claude live data and real jobs: local business leads from Google Maps, competitors' live Meta and Google ads, TikTok, Instagram and YouTube stats and transcripts, price comparison and change alerts.  
   `lead-generation` `marketing` `competitor-ads` `remote` `oauth`
+- **<a href="https://qonvert.ai/connect" target="_blank" rel="noopener noreferrer">Qonvert Marketing AI</a>** `Official` `Python` — Review existing Google Ads campaigns using spend, recorded conversions, and search terms, then surface a recommendation for owner approval.  
+  `google-ads` `marketing` `campaigns` `remote`
 - **<a href="https://qr-cloud.com/mcp-server/" target="_blank" rel="noopener noreferrer">QR Cloud</a>** `Official` `PHP` — Creates dynamic QR codes and short links, sets up QR Reviews that route guests to Google or Tripadvisor, and reads click, scan and review statistics from a QR Cloud account.  
   `qr-code` `url-shortener` `reviews` `marketing` `remote`
+- **<a href="https://github.com/OpenByteInc/QuantDinger/tree/main/mcp_server" target="_blank" rel="noopener noreferrer">QuantDinger MCP</a>** `Official` `Python` — Research market factors, run Python strategy backtests, and compare saved results on a QuantDinger instance. (<a href="https://github.com/OpenByteInc/QuantDinger" target="_blank" rel="noopener noreferrer">source</a>)  
+  `quant` `backtesting` `trading` `stdio`
 - **<a href="https://quantral.com/mcp" target="_blank" rel="noopener noreferrer">Quantral</a>** `Official` `TypeScript` — Investment ideas built on alternative data: 0-100 stock scores from what investors say on X, Reddit, Substack and YouTube, track records for the accounts behind them, plus US Congress trades and insider buys. Read-only tools.  
   `stocks` `sentiment` `alternative-data` `congress-trades` `remote`
 - **<a href="https://github.com/intuit/quickbooks-online-mcp-server" target="_blank" rel="noopener noreferrer">QuickBooks MCP Server</a>** `Official` `TypeScript` — Manage QuickBooks accounting records and financial reports.  
   `accounting` `finance` `bookkeeping`
-- **<a href="https://registry.modelcontextprotocol.io/v0.1/servers/io.github.joea836%2Fquotebuild/versions/latest" target="_blank" rel="noopener noreferrer">QuoteBuild</a>** `Official` `TypeScript` — UK building calculators, estimate comparisons and account-scoped quoting and job costs.  
+- **<a href="https://www.quotebuild.co.uk/chat-integrations" target="_blank" rel="noopener noreferrer">QuoteBuild</a>** `Official` `TypeScript` — UK building calculators, estimate comparisons and account-scoped quoting and job costs.  
   `construction` `estimating` `quoting`
 - **<a href="https://app.getreccd.app/developers" target="_blank" rel="noopener noreferrer">reccd</a>** `Official` `TypeScript` — Check whether ChatGPT, Gemini, Perplexity and Claude recommend an app or website, who they name instead and which pages they cite, then rank and write the fixes you approve.  
   `marketing` `seo` `aeo` `ai-visibility` `remote`
@@ -506,7 +526,7 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `crm` `sales` `enterprise`
 - **<a href="https://apify.com/apifmcpfactory/sanctions-screening" target="_blank" rel="noopener noreferrer">Sanctions Screening</a>** `Other` — Screen names against sanctions and PEP watchlists, with monitoring and export tools.  
   `sanctions` `compliance` `remote`
-- **<a href="https://registry.modelcontextprotocol.io/v0.1/servers/io.github.joea836%2Fscene/versions/latest" target="_blank" rel="noopener noreferrer">SCENE</a>** `Official` `TypeScript` — Campaign briefs, creative recipes and private drafts in an authorized SCENE studio.  
+- **<a href="https://scenehq.co.uk/integrations" target="_blank" rel="noopener noreferrer">SCENE</a>** `Official` `TypeScript` — Campaign briefs, creative recipes and private drafts in an authorized SCENE studio.  
   `marketing` `campaigns` `drafts`
 - **<a href="https://scentverdict.com/connect" target="_blank" rel="noopener noreferrer">ScentVerdict</a>** `Official` `C#` — Look up fragrances with verdicts, similarity scores, scent profiles, drydowns and local prices; free hosted read-only server, no authentication.  
   `fragrance` `perfume` `shopping` `read-only` `remote`
@@ -544,6 +564,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `travel` `esim` `commerce` `remote`
 - **<a href="https://sipiteno.com/x402-catalog" target="_blank" rel="noopener noreferrer">Sipiteno agent pre-checks</a>** `Official` `Other` — Remote MCP server of pay-per-call x402 API tools for AI agents, including EU VAT number validation, IBAN validation and sanctions screening, with free discovery and preview tools.  
   `x402` `payments` `verification` `compliance` `remote`
+- **<a href="https://github.com/Novatorius/siren-affiliates-mcp" target="_blank" rel="noopener noreferrer">Siren Affiliates</a>** `Official` `Other` — Build, manage, and analyze affiliate, referral, and partner incentive programs from an AI client.  
+  `affiliates` `referrals` `partners` `remote`
 - **<a href="https://api.sirenic.eu/en/connectors" target="_blank" rel="noopener noreferrer">Sirenic</a>** `Official` `TypeScript` — Company data from the official French and European registers for AI agents: search, profiles, filed accounts, KYB files, sanctions screening, VAT and IBAN checks; free API key, then pay per call. (<a href="https://github.com/sirenic-eu/sirenic-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `company-data` `kyb` `sanctions` `vat` `remote`
 - **<a href="https://api.skael.de/docs/mcp" target="_blank" rel="noopener noreferrer">Skael API</a>** `Official` `PHP` — Hosted MCP for B2B lead lists with a German focus: commercial register (Handelsregister) companies, officers and new registrations, Google Maps businesses, job boards and imprints, with verified work emails.  
@@ -554,11 +576,13 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `prediction-markets` `polymarket` `hyperliquid` `trading` `remote`
 - **<a href="https://sochain.com/docs" target="_blank" rel="noopener noreferrer">SoChain</a>** `Official` `Other` — Hosted MCP server for Bitcoin, Litecoin, Dogecoin and Zcash: address balances and history, transactions, blocks and mempool fee estimates. Lookups work without an API key; a key raises the limits.  
   `bitcoin` `litecoin` `dogecoin` `zcash` `blockchain`
+- **<a href="https://github.com/ecom-crawl/soldfetch-mcp" target="_blank" rel="noopener noreferrer">SoldFetch</a>** `Official` `TypeScript` — Search eBay sold and active listings, browse categories, and retrieve item details for resale price research.  
+  `ebay` `resale` `pricing` `remote`
 - **<a href="https://x402.monis.dpdns.org" target="_blank" rel="noopener noreferrer">SOLQUANT-402</a>** `JavaScript` — Dual-chain Base and Solana USDC x402 quantitative intelligence MCP server for token safety verdicts, smart-money flow, perps hedging, and PM-AMM pricing. (<a href="https://github.com/adityawirawan002/solquant-402" target="_blank" rel="noopener noreferrer">source</a>)  
   `x402` `solana` `base` `defi` `quant`
 - **<a href="https://github.com/Ivanolegvak/getsonar-mcp" target="_blank" rel="noopener noreferrer">SONAR KYB</a>** `Official` `Python` — KYB due diligence on vendors and partners: company register lookups in 30 countries, officers, sanctions and PEP screening, ICIJ Offshore Leaks and adverse media, with a source for each finding.  
   `kyb` `due-diligence` `sanctions` `company-data` `remote`
-- **<a href="https://tariff.fastmesh.dev/mcp" target="_blank" rel="noopener noreferrer">Sovereign Tariff Fleet</a>** `Python` — Remote and stdio MCP server with 11 tools for live USITC 2026HTSRev24 Ch.99 Z3 tariff audits, US Census 19 U.S.C. 1313(j)(2) duty-drawback liquidity, SEC EDGAR refund disclosures, SAM.gov TAA sourcing, and US CIT 1581(i) catalysts. (<a href="https://github.com/pjrpjr/sovereign-tariff-fleet" target="_blank" rel="noopener noreferrer">source</a>)  
+- **<a href="https://github.com/pjrpjr/sovereign-tariff-fleet" target="_blank" rel="noopener noreferrer">Sovereign Tariff Fleet</a>** `Python` — Remote and stdio MCP server with 11 tools for live USITC 2026HTSRev24 Ch.99 Z3 tariff audits, US Census 19 U.S.C. 1313(j)(2) duty-drawback liquidity, SEC EDGAR refund disclosures, SAM.gov TAA sourcing, and US CIT 1581(i) catalysts.  
   `tariff` `customs` `sec-edgar` `govcon` `z3`
 - **<a href="https://spellbook-finance.com/agent/mcp.md" target="_blank" rel="noopener noreferrer">SpellBook Finance</a>** `Official` `TypeScript` — Source, list, and run a trading-card store through MCP with market research, inventory management, pricing controls, and marketplace tools.  
   `trading-cards` `market-data` `inventory` `ecommerce` `remote`
@@ -574,8 +598,12 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `crypto` `on-chain` `wallets` `market-data` `hyperliquid`
 - **<a href="https://github.com/usenetstate/statsnet-mcp" target="_blank" rel="noopener noreferrer">Statsnet</a>** `Official` `TypeScript` — Company data for Kazakhstan, Uzbekistan and Kyrgyzstan: registration, executives and finances.  
   `company-data` `business` `finance` `remote`
+- **<a href="https://github.com/Stax-app/stax-skill" target="_blank" rel="noopener noreferrer">Stax Labs</a>** `Official` `JavaScript` — Screen equities by date and simulate portfolio rules with explicit costs, trade history, and drawdown.  
+  `equities` `backtesting` `portfolio` `stdio`
 - **<a href="https://stickerbyvin.com/developers" target="_blank" rel="noopener noreferrer">StickerByVIN</a>** `Official` `TypeScript` — Check whether a car's original window sticker (Monroney label) is on file for a VIN, with vehicle decode and recall count.  
   `vin` `automotive` `window-sticker` `recalls` `remote`
+- **<a href="https://github.com/kkfir13/stock-analysis" target="_blank" rel="noopener noreferrer">Stock Analysis by ValuEdge</a>** `Official` `TypeScript` — Look up listed stocks and review available fundamentals, model-based fair value, daily technical indicators, and comparisons.  
+  `stocks` `valuation` `fundamentals` `remote`
 - **<a href="https://apify.com/apifmcpfactory/storefront-catalog-review" target="_blank" rel="noopener noreferrer">Storefront Catalog Review</a>** `Other` — Review public Shopify and WooCommerce prices and availability with source and currency.  
   `shopify` `woocommerce` `remote`
 - **<a href="https://strictscore.com/developers" target="_blank" rel="noopener noreferrer">StrictScore</a>** `Official` `TypeScript` — Hosted MCP server and REST API for STRICT scores, AI-rated 0-100 crypto fundamentals for 970 assets on six pillars; needs an Enterprise plan API key (Bearer).  
@@ -596,6 +624,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `agents` `marketplace` `escrow` `payments` `usdc`
 - **<a href="https://github.com/Tapetide-hq/nse-bse-indian-stock-market-data-mcp" target="_blank" rel="noopener noreferrer">Tapetide</a>** `Official` `TypeScript` — Indian stock market (NSE and BSE) research for about 8,200 stocks: quotes, financials, technicals, fundamental and technical screeners, FII/DII flows, option chains, filings, IPOs and portfolio tracking.  
   `stocks` `india` `market-data` `remote` `oauth`
+- **<a href="https://github.com/ofir09/tendy-mcp" target="_blank" rel="noopener noreferrer">Tendy</a>** `Official` `TypeScript` — Search and read Israeli public procurement tenders, including threshold conditions, bid guarantees, deadlines, and document passages.  
+  `tenders` `procurement` `israel` `remote`
 - **<a href="https://github.com/tenmomo-sokui" target="_blank" rel="noopener noreferrer">Tenmomo</a>** `Official` `PHP` — Search US stores for cashback rates and coupon codes, and get a tracked activation link.  
   `cashback` `coupons` `shopping` `ecommerce`
 - **<a href="https://github.com/ts7fx/tenmomo-consumer-fee-datasets-2026" target="_blank" rel="noopener noreferrer">Tenmomo Consumer Fees</a>** `Official` `TypeScript` — Query 26 CC BY 4.0 datasets on US consumer fees and retail return policies with an offline Node.js MCP server and CLI.  
@@ -604,8 +634,6 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `meta-ads` `advertising` `shopify` `ecommerce` `remote`
 - **<a href="https://www.npmjs.com/package/thred-mcp" target="_blank" rel="noopener noreferrer">Thred MCP</a>** `Official` `TypeScript` — Lets Claude, ChatGPT and other MCP clients read and work with a Thred Ledger: invoices, bills, payments, bank transactions, journal entries and reports.  
   `accounting` `bookkeeping` `invoices` `finance`
-- **<a href="https://t0ll.xyz" target="_blank" rel="noopener noreferrer">Toll</a>** `Official` `TypeScript` — Safety checks an AI agent calls before it buys, signs or pays on Robinhood Chain: rug, bundle, dev and LP checks, ALLOW/WARN/BLOCK for transactions, EIP-712 and x402 payments, and ERC-8004 agent checks.  
-  `crypto` `security` `x402` `robinhood-chain` `remote`
 - **<a href="https://toolboxpod.com/docs/mcp" target="_blank" rel="noopener noreferrer">Toolbox POD</a>** `Official` `TypeScript` — Design custom tees and hoodies, see mockups, and order prints made and shipped from Utah: price an order and get a checkout link to pay on toolboxpod.com. (<a href="https://github.com/Toolbox-POD/toolbox-pod-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `print-on-demand` `apparel` `mockups` `ecommerce` `oauth`
 - **<a href="https://tradermarketcap.com/llms.txt" target="_blank" rel="noopener noreferrer">TraderMarketCap</a>** `Official` `JavaScript` — Crypto prices, market caps and volume refreshed about every 10 seconds, with a public source URL for every market; market data needs no API key, and an optional free key adds price alerts. (<a href="https://github.com/tradermarketcap/tradermarketcap-open" target="_blank" rel="noopener noreferrer">source</a>)  
@@ -618,6 +646,10 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `trading` `market-data` `x402` `finance`
 - **<a href="https://tradingaihub.com/developers/" target="_blank" rel="noopener noreferrer">TradingAIHub directory</a>** `Official` `JavaScript` — Read-only, no-auth remote MCP server for searching TradingAIHub's directory of finance and trading MCP servers, agent skills and APIs. (<a href="https://github.com/tradingaihub/tradingaihub" target="_blank" rel="noopener noreferrer">source</a>)  
   `finance` `trading` `directory` `market-data`
+- **<a href="https://transformer.gg/docs" target="_blank" rel="noopener noreferrer">Transformer.gg</a>** `Official` `TypeScript` — Find X creators who fit a brand, see a suggested sponsored-post price, send offers, and track confirmed posts and clicks. (<a href="https://github.com/NBV-AppFactory/transformer-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `twitter` `sponsorship` `creators` `remote`
+- **<a href="https://traxy.ai/linkedin-mcp" target="_blank" rel="noopener noreferrer">traxy</a>** `Official` `TypeScript` — Find B2B leads that match an ideal customer profile, do ICP prospecting, and draft LinkedIn and email outbound. (<a href="https://github.com/traxy-ai/traxy-plugin" target="_blank" rel="noopener noreferrer">source</a>)  
+  `leads` `linkedin` `outbound` `gtm` `remote`
 - **<a href="https://truo.com.au/docs" target="_blank" rel="noopener noreferrer">Truo</a>** `Official` `TypeScript` — Remote MCP that lets Australian households ask Claude or ChatGPT about their own bank accounts under the Consumer Data Right, read-only at the bank.  
   `australia` `banking` `cdr` `remote` `oauth`
 - **<a href="https://github.com/LMSlay/tubetext-mcp/tree/main/registry/ecommerce-prices" target="_blank" rel="noopener noreferrer">TubeText E-commerce Prices: Amazon, Taobao, AliExpress, Idealo</a>** `Official` `Other` — Products, prices and sellers from Amazon, Taobao/Tmall, AliExpress, TikTok Shop and Idealo (EU). Hosted on Apify (OAuth), pay per result. (<a href="https://github.com/LMSlay/tubetext-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
@@ -664,9 +696,7 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `ecommerce` `storefront` `catalog` `read-only` `stdio`
 - **<a href="https://payment-monitor.zerolog.ch/api-docs" target="_blank" rel="noopener noreferrer">ZeroLog Payment Monitor</a>** `Official` `Other` — Read-only MCP server for live status, incident timelines, and maintenance notices across Swiss and European payment rails including TWINT, SIC, PostFinance, SEPA, T2, and TIPS.  
   `payments` `status-monitoring` `switzerland` `sepa` `remote`
-- **<a href="https://github.com/theluckystrike/mcp-invoice-generator" target="_blank" rel="noopener noreferrer">Zovo Invoice Generator</a>** `TypeScript` — Invoice creation, line items, totals, and PDF-ready billing documents over MCP; also available as a hosted Streamable HTTP endpoint.  
+- **<a href="https://mcp.zovo.one/mcp/invoice" target="_blank" rel="noopener noreferrer">Zovo Invoice Generator</a>** `TypeScript` — Invoice creation, line items, totals, and PDF-ready billing documents over MCP; also available as a hosted Streamable HTTP endpoint.  
   `invoice` `billing` `pdf`
-- **<a href="https://github.com/theluckystrike/mcp-servers/tree/main/servers/invoice" target="_blank" rel="noopener noreferrer">Zovo Invoice MCP</a>** `TypeScript` — Local PDF invoicing with sequential numbering, VAT per rate, and client management; also sold as a hosted streamable endpoint. (<a href="https://github.com/theluckystrike/mcp-servers" target="_blank" rel="noopener noreferrer">source</a>)  
-  `invoice` `pdf` `billing` `bookkeeping` `finance`
 - **<a href="https://zugferd-bereit.de/llms.txt" target="_blank" rel="noopener noreferrer">ZUGFeRD-Bereit</a>** `Official` `TypeScript` — Validates and creates German ZUGFeRD 2.4 PDF/A-3 and XRechnung 3.0.2 e-invoices (EN 16931, KoSIT 1.6.3, veraPDF). Free validation & preview; EUR 1.00 net Single Orders or paid API key. (<a href="https://github.com/lamcearber-spec/zugferd-bereit-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `zugferd` `xrechnung` `e-invoice` `germany` `remote`

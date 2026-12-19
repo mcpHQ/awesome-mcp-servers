@@ -4,7 +4,7 @@
 
 Browse the web, scrape content, search, and automate browser interactions.
 
-168 servers.
+173 servers.
 
 - **<a href="https://github.com/2captcha/2captcha-mcp" target="_blank" rel="noopener noreferrer">2Captcha MCP</a>** `Official` `JavaScript` — Scrape pages past anti-bot protection, parse marketplaces into JSON, automate a browser, and solve CAPTCHAs.  
   `scraping` `web` `browser-automation` `captcha`
@@ -40,6 +40,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `news` `ai-news` `chinese` `remote`
 - **<a href="https://github.com/allscreenshots/allscreenshots-plugin" target="_blank" rel="noopener noreferrer">Allscreenshots</a>** `Official` `Python` — Captures website screenshots, runs bulk captures, and manages screenshot schedules and history via the Allscreenshots API; available as a local Python server or a remote endpoint.  
   `screenshot` `web-capture` `remote`
+- **<a href="https://webscraper.apexflowlabs.com" target="_blank" rel="noopener noreferrer">Apex Flow Web Scraper</a>** `Official` `Python` — Scrape, crawl, map, and search public web pages, PDFs, and DOCX files as Markdown or JSON, with change tracking. (<a href="https://github.com/Apexflowlabsllc/apex-flow-web-scraper" target="_blank" rel="noopener noreferrer">source</a>)  
+  `scraping` `crawling` `markdown` `remote`
 - **<a href="https://github.com/apify/apify-mcp-server" target="_blank" rel="noopener noreferrer">Apify MCP Server</a>** `Official` `TypeScript` — Run Apify Actors and extract web datasets at scale.  
   `scraping` `actors` `data`
 - **<a href="https://apptierlist.com/agents/" target="_blank" rel="noopener noreferrer">AppTierList</a>** `Official` `TypeScript` — Ranked iPhone app lists by use case (S to F) from public App Store data: find the best app for a job, alternatives to an app, and comparisons; read-only, no key. (<a href="https://github.com/apptierlist/mcp" target="_blank" rel="noopener noreferrer">source</a>)  
@@ -76,7 +78,7 @@ Browse the web, scrape content, search, and automate browser interactions.
   `screenshots` `full-page` `scheduling` `remote`
 - **<a href="https://apify.com/apifmcpfactory/career-site-posting-index" target="_blank" rel="noopener noreferrer">Career Site Posting Index</a>** `Other` — Find source-linked postings by employer domain and check whether saved jobs were removed.  
   `job-search` `career-sites` `remote`
-- **<a href="https://registry.modelcontextprotocol.io/v0.1/servers/gg.cassette%2Ffind/versions/latest" target="_blank" rel="noopener noreferrer">Cassette Game Finder</a>** `Official` `Rust` — Search browser games, read game details, find similar games and list genres on Cassette; read-only, no sign-in.  
+- **<a href="https://cassette.gg/llms.txt" target="_blank" rel="noopener noreferrer">Cassette Game Finder</a>** `Official` `Rust` — Search browser games, read game details, find similar games and list genres on Cassette; read-only, no sign-in.  
   `games` `search` `browser-games`
 - **<a href="https://cheaterbusting.com/agents.md" target="_blank" rel="noopener noreferrer">CheaterBusting</a>** `Official` `JavaScript` — Checks Tinder, Bumble, Hinge and 9 more dating apps for a public profile matching a photo, name, age and city: plans, apps covered, how it works, and the start link. Read-only, no sign-in. (<a href="https://github.com/MindCraftersGroup/cheaterbusting-plugin" target="_blank" rel="noopener noreferrer">source</a>)  
   `dating` `search` `lifestyle` `remote`
@@ -84,8 +86,12 @@ Browse the web, scrape content, search, and automate browser interactions.
   `chrome` `devtools` `debugging`
 - **<a href="https://github.com/xiaokillua/chrome-mcp-bridge/blob/main/docs/INSTALL.md" target="_blank" rel="noopener noreferrer">Chrome MCP Bridge</a>** `TypeScript` — Use MCP to read, scroll, fill forms and inspect diagnostics in assigned tabs in an existing Chrome profile. (<a href="https://github.com/xiaokillua/chrome-mcp-bridge" target="_blank" rel="noopener noreferrer">source</a>)  
   `chrome` `browser-automation` `chrome-extension` `developer-tools`
+- **<a href="https://citedby.eu/mcp-server" target="_blank" rel="noopener noreferrer">CitedBy MCP</a>** `TypeScript` — Check whether a website can be found and cited by AI assistants, including page checks, crawler access, llms.txt, and backlinks. (<a href="https://github.com/citedby-eu/citedby-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `seo` `citations` `llms-txt` `remote`
 - **<a href="https://clearfetch.dev" target="_blank" rel="noopener noreferrer">ClearFetch MCP</a>** `Official` `TypeScript` — Unblocked web scraping and token-optimized Markdown reader with residential anti-bot challenge bypass. (<a href="https://github.com/zenkdom/clearfetch" target="_blank" rel="noopener noreferrer">source</a>)  
   `scraping` `web` `markdown` `anti-bot`
+- **<a href="https://apps.xfeixie.com/cliplink/" target="_blank" rel="noopener noreferrer">ClipLink MCP</a>** `TypeScript` — Turn authorized Douyin and WeChat Channels share links into downloadable MP4 files and return a direct media URL.  
+  `video` `download` `douyin` `remote`
 - **<a href="https://github.com/swimmwatch/cloakbrowser-mcp" target="_blank" rel="noopener noreferrer">CloakBrowser MCP</a>** `TypeScript` — Runs upstream Playwright MCP with CloakBrowser Chromium, preserving its browser tools and adding bridge diagnostics.  
   `browser-automation` `playwright` `chromium` `stdio`
 - **<a href="https://cloudbrowser.tv/docs/mcp" target="_blank" rel="noopener noreferrer">Cloudbrowser MCP</a>** `Official` `TypeScript` — Use scoped Playwright tools in a persistent Chrome workspace to navigate Cloudbrowser pages and follow the same desktop in Live View.  
@@ -96,7 +102,7 @@ Browse the web, scrape content, search, and automate browser interactions.
   `search` `directory` `startups` `remote`
 - **<a href="https://github.com/mambalabsdev/mcp-company-social-presence-mapper" target="_blank" rel="noopener noreferrer">Company Social Presence Mapper MCP</a>** `Official` `TypeScript` — Map a company domain to its official LinkedIn, X, Instagram, Facebook, and YouTube URLs plus follower counts, returned as flat Clay-ready JSON.  
   `company` `social` `presence` `apify` `mamba-labs`
-- **<a href="https://mcp.comparethecloud.net" target="_blank" rel="noopener noreferrer">Compare the Cloud</a>** `Official` `TypeScript` — Read-only UK B2B technology provider directory (20,000+ cloud, MSP, cybersecurity and AI vendors) with Compare the Cloud articles, news and expert opinion, through 10 search and lookup tools. (<a href="https://github.com/danielctc/comparethecloud-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+- **<a href="https://github.com/danielctc/comparethecloud-mcp" target="_blank" rel="noopener noreferrer">Compare the Cloud</a>** `Official` `TypeScript` — Read-only UK B2B technology provider directory (20,000+ cloud, MSP, cybersecurity and AI vendors) with Compare the Cloud articles, news and expert opinion, through 10 search and lookup tools.  
   `directory` `b2b` `uk` `cloud` `remote`
 - **<a href="https://github.com/joenayer/computer-use-mini" target="_blank" rel="noopener noreferrer">computer-use-mini</a>** `Rust` — Single-binary Rust MCP server uniting cross-platform desktop accessibility control, signed-in Chrome MV3 automation with incremental ARIA+DOM diffs, shell/PTY, and filesystem tools in 21 tools.  
   `browser-automation` `computer-use` `chrome-extension` `desktop-automation` `rust`
@@ -130,16 +136,18 @@ Browse the web, scrape content, search, and automate browser interactions.
   `seo` `llms-txt` `robots-txt` `tech-stack`
 - **<a href="https://findaiforwork.com/llms.txt" target="_blank" rel="noopener noreferrer">FindAIforWork</a>** `Official` `TypeScript` — Read-only MCP server for a human-reviewed AI tools directory organized by work scenario: search tools, list categories, read listing details and compare tools; no account or API key.  
   `search` `directory` `ai-tools` `remote`
+- **<a href="https://finedata.ai/mcp/" target="_blank" rel="noopener noreferrer">FineData MCP Server</a>** `Official` `Python` — Scrape pages with JavaScript rendering and residential proxies, run batch jobs, and return structured Google Search results. (<a href="https://github.com/quality-network/finedata-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `scraping` `proxies` `search` `remote`
 - **<a href="https://github.com/mendableai/firecrawl-mcp-server" target="_blank" rel="noopener noreferrer">Firecrawl MCP Server</a>** `Official` `TypeScript` — Scrape, crawl, and extract structured web data with Firecrawl.  
   `scraping` `crawl` `web`
 - **<a href="https://github.com/rocosen/flashdata-mcp" target="_blank" rel="noopener noreferrer">FlashData Google Search, YouTube Data &amp; Download</a>** `Official` `TypeScript` — Fast, affordable access to Google search, YouTube data, and YouTube video/audio downloads via MCP, with a free trial.  
   `google-search` `youtube` `transcripts` `research` `data-api`
-- **<a href="https://gmapscrawl.com/google-maps-scraper-mcp" target="_blank" rel="noopener noreferrer">G Maps Crawl</a>** `Official` `TypeScript` — Search public Google Maps business listings by keyword and location and return structured addresses, websites, phone numbers, ratings, and other available listing details.  
-  `google-maps` `local-business` `search` `lead-generation` `remote`
 - **<a href="https://github.com/geekflare/geekflare-api-mcp" target="_blank" rel="noopener noreferrer">Geekflare MCP Server</a>** `Official` `TypeScript` — Web scraping, web and Google SERP search, site crawling, screenshots and website checks through the Geekflare API.  
   `scraping` `search` `crawl` `screenshot` `web`
 - **<a href="https://little7-qaq.github.io/geofix-llmstxt-toolkit/" target="_blank" rel="noopener noreferrer">GeoFix E-Commerce GEO &amp; EU EAA Auto-Fix</a>** `JavaScript` — Audit AI search crawlers, validate /llms.txt and Schema.org citability, and generate EU EAA accessibility patches for storefronts via Apify MCP. (<a href="https://github.com/little7-qaq/geofix-llmstxt-toolkit" target="_blank" rel="noopener noreferrer">source</a>)  
   `geo` `llms-txt` `seo` `accessibility`
+- **<a href="https://geonode.com/integrations/mcp" target="_blank" rel="noopener noreferrer">Geonode MCP Server</a>** `Official` `Python` — Search the web, extract pages, discover URLs, crawl sites, and run batches for research and downstream analysis. (<a href="https://github.com/geonodecom/mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `scraping` `search` `crawling` `remote`
 - **<a href="https://github.com/tubeagentkit/youtube-mcp" target="_blank" rel="noopener noreferrer">GetYouTubeTranscript</a>** `Official` `JavaScript` — YouTube transcripts and data over MCP: fetch a video's captions (language choice, optional timestamps), search YouTube, and browse channels, playlists and related videos.  
   `youtube` `transcripts` `video` `search` `remote`
 - **<a href="https://github.com/avivgerz-hue/ghost-qa" target="_blank" rel="noopener noreferrer">ghost-qa</a>** `TypeScript` — Headless Playwright QA for web apps that checks console errors, network failures, layout, accessibility and Core Web Vitals across desktop, tablet and mobile in light and dark themes, with a QA health score and regression diffing.  
@@ -196,7 +204,7 @@ Browse the web, scrape content, search, and automate browser interactions.
   `x402` `seo` `security` `web-scraping` `remote`
 - **<a href="https://lurkapi.com/docs" target="_blank" rel="noopener noreferrer">LurkAPI</a>** `Official` `TypeScript` — Hosted remote MCP server with live public data from 16 social platforms and the web: posts, profiles, comments, video transcripts and Meta, Google, TikTok and LinkedIn ad library results.  
   `social-media` `ad-library` `transcripts` `remote` `oauth`
-- **<a href="https://mapexporter.app/google-maps-scraper-mcp/" target="_blank" rel="noopener noreferrer">MapExporter</a>** `Official` `Other` — Hosted remote MCP server for Google Maps data: search places, read reviews and list public photos as structured JSON. (<a href="https://github.com/zbhydra/google-maps-scraper-examples" target="_blank" rel="noopener noreferrer">source</a>)  
+- **<a href="https://mapexporter.app/google-maps-scraper-mcp/" target="_blank" rel="noopener noreferrer">MapExporter</a>** `Official` `Other` — Hosted remote MCP server for Google Maps data: search places, read reviews and list public photos as structured JSON.  
   `google-maps` `scraping` `places` `reviews` `remote`
 - **<a href="https://mcpkit.ru/mcp-wordstat?utm_source=mcphq&amp;utm_medium=mcp_directory&amp;utm_campaign=yandex_wordstat" target="_blank" rel="noopener noreferrer">MCPKit — Yandex Wordstat MCP</a>** `Python` — Research Yandex keyword demand, trends and regional statistics in ChatGPT. Yandex statistical API charges apply.  
   `yandex` `yandex-wordstat` `remote`
@@ -238,7 +246,7 @@ Browse the web, scrape content, search, and automate browser interactions.
   `product` `hunt` `launches` `apify` `mamba-labs`
 - **<a href="https://apify.com/apifmcpfactory/professional-people-evidence-search" target="_blank" rel="noopener noreferrer">Professional People Evidence Search</a>** `Other` — Find a bounded list of people with public employer evidence and a source link for each match.  
   `company-research` `source-evidence` `remote`
-- **<a href="https://agents.proxies.sx/mcp/" target="_blank" rel="noopener noreferrer">Proxies.sx</a>** `Official` `TypeScript` — Mobile and residential proxies for agents, metered per GB: check live stock by country, build rotating or sticky HTTP and SOCKS5 proxy URLs, rotate IPs, read usage and gateway errors, and rent a dedicated 4G/5G modem by day, week or month. (<a href="https://github.com/bolivian-peru/proxies-sx-mcp-server" target="_blank" rel="noopener noreferrer">source</a>)  
+- **<a href="https://agents.proxies.sx/mcp/" target="_blank" rel="noopener noreferrer">Proxies.sx</a>** `Official` `TypeScript` — Mobile and residential proxies for agents, metered per GB: check live stock by country, build rotating or sticky HTTP and SOCKS5 proxy URLs, rotate IPs, read usage and gateway errors, and rent a dedicated 4G/5G modem by day, week or month.  
   `proxy` `residential-proxy` `mobile-proxy` `web-scraping` `remote`
 - **<a href="https://github.com/merajmehrabi/puppeteer-mcp-server" target="_blank" rel="noopener noreferrer">Puppeteer MCP Server</a>** `TypeScript` — Headless Chrome automation using Puppeteer for scraping and testing.  
   `puppeteer` `browser` `scraping`
@@ -276,7 +284,7 @@ Browse the web, scrape content, search, and automate browser interactions.
   `skool` `communities` `search` `remote`
 - **<a href="https://www.socialfetch.dev/docs/integrations/mcp" target="_blank" rel="noopener noreferrer">Social Fetch</a>** `Official` `Other` — Hosted MCP server for public social posts, profiles, comments, transcripts and search. (<a href="https://github.com/social-freak-ltd/socialfetch-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `social-media` `tiktok` `instagram` `search` `remote`
-- **<a href="https://socialmediascraper.org/docs/" target="_blank" rel="noopener noreferrer">SocialMediaScraper MCP</a>** `Official` `Python` — Offline public social-data operation discovery, schema inspection and request previews, with optional prepaid retrieval disabled by default. (<a href="https://github.com/aistudio12/socialmediascraper-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+- **<a href="https://socialmediascraper.org/docs/" target="_blank" rel="noopener noreferrer">SocialMediaScraper MCP</a>** `Official` `Python` — Offline public social-data operation discovery, schema inspection and request previews, with optional prepaid retrieval disabled by default.  
   `social-data` `request-planning` `python` `stdio`
 - **<a href="https://socialtap.dev/docs/mcp/?ref=oss-mcphq" target="_blank" rel="noopener noreferrer">SocialTap</a>** `Official` `TypeScript` — Hosted MCP server for public social media data: profiles, posts, comments, video transcripts, search and ad libraries from TikTok, Instagram, YouTube, X, LinkedIn, Reddit and more. (<a href="https://github.com/SocialTapDev/socialtap-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `social-media` `transcripts` `ad-library` `search` `remote`
@@ -292,6 +300,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `browser` `testing` `staging` `ci-cd`
 - **<a href="https://github.com/mambalabsdev/mcp-substack-scraper" target="_blank" rel="noopener noreferrer">Substack Scraper MCP</a>** `Official` `TypeScript` — Read Substack publications and posts, or search Substack by keyword: subscriber counts, paid plan prices, and every post with date, paid flag, likes, comments, and restacks.  
   `substack` `scraper` `apify` `mamba-labs`
+- **<a href="https://tabgecko.com/documentation/mcp/" target="_blank" rel="noopener noreferrer">TabGecko</a>** `Official` `JavaScript` — Open test pages, manage tabs, and compare screenshots across separate Chromium and Firefox profiles in the TabGecko desktop app. (<a href="https://github.com/Sucukdeluxe/tabgecko-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `browser` `testing` `screenshots` `stdio`
 - **<a href="https://tapline.sh/docs/mcp" target="_blank" rel="noopener noreferrer">Tapline</a>** `Official` `Other` — Structured JSON from YouTube, Airbnb, TikTok, Instagram, Facebook, LinkedIn, Zillow and Google Maps. (<a href="https://github.com/TaplineData/tapline-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `web-scraping` `data-extraction` `hosted` `oauth`
 - **<a href="https://github.com/tavily-ai/tavily-mcp" target="_blank" rel="noopener noreferrer">Tavily MCP Server</a>** `Official` `Python` — AI-native search and content extraction for research agents.  
@@ -324,7 +334,7 @@ Browse the web, scrape content, search, and automate browser interactions.
   `markdown` `web-scraping` `browser`
 - **<a href="https://github.com/nyx464664816-stack/webextract" target="_blank" rel="noopener noreferrer">WebExtract</a>** `Official` `Other` — Turns a public URL into structured JSON (product, tables, metadata) plus clean Markdown. 20 free calls a day per caller IP, then x402 USDC or credits. Sandbox benchmark, 10 pages: markdown 38/40, extract 40/40 (webextract.dev/benchmark).  
   `web-scraping` `markdown` `structured-data` `x402` `remote`
-- **<a href="https://registry.modelcontextprotocol.io/v0.1/servers/run.webfetch%2Fwebfetch/versions/latest" target="_blank" rel="noopener noreferrer">webfetch</a>** `Official` `Other` — Hosted MCP server and API that fetch a public URL as markdown, HTML, text or a screenshot, rendering JavaScript in a real browser. A failed or blocked fetch is not charged.  
+- **<a href="https://webfetch.run" target="_blank" rel="noopener noreferrer">webfetch</a>** `Official` `Other` — Hosted MCP server and API that fetch a public URL as markdown, HTML, text or a screenshot, rendering JavaScript in a real browser. A failed or blocked fetch is not charged.  
   `web-scraping` `markdown` `browser-rendering` `remote` `fetch`
 - **<a href="https://github.com/mambalabsdev/mcp-website-phrase-business-model-classifier" target="_blank" rel="noopener noreferrer">Website Phrase Business Model Classifier MCP</a>** `Official` `TypeScript` — Classify company websites as B2B or B2C, SaaS, online store, agency, manufacturer, wholesaler, distributor, or marketplace, and match your own phrases, with quoted evidence from each site.  
   `website` `phrase` `business` `apify` `mamba-labs`
