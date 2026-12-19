@@ -19309,6 +19309,34 @@
     "verified": "2026-12-19"
   },
   {
+    "name": "Holosol x402 SuperRPC",
+    "url": "https://holosol.xyz",
+    "description": "Multi-chain pay-per-call x402 v2 SuperRPC MCP server for Solana and 13 EVM chains with 100x+ auto-chunked reads and zero API keys.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "Holosol",
+    "tags": [
+      "solana",
+      "evm",
+      "rpc",
+      "x402",
+      "web3"
+    ],
+    "official": false,
+    "repository": "https://github.com/staccDOTsol/holosol-iaas",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://holosol.xyz/mcp"
+    },
+    "license": "MIT"
+  },
+  {
     "name": "Quantus Cloud",
     "url": "https://www.quantus.kr/mcp",
     "description": "Remote MCP server with 18 tools for Korean and US stock backtesting, financials, factors, data coverage checks, and human-confirmed order cards.",

@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-362 servers.
+363 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Official` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -318,6 +318,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `jobs` `recruiting` `resumes` `self-hosted`
 - **<a href="https://github.com/HireLayer/hirelayer-mcp" target="_blank" rel="noopener noreferrer">HireLayer</a>** `Official` `TypeScript` — Parse resumes and CVs into structured JSON, extract weighted criteria from a job description, match and rank candidates with per-criterion explanations, and normalize skills.  
   `recruiting` `resume-parsing` `hiring` `remote` `oauth`
+- **<a href="https://holosol.xyz" target="_blank" rel="noopener noreferrer">Holosol x402 SuperRPC</a>** `TypeScript` — Multi-chain pay-per-call x402 v2 SuperRPC MCP server for Solana and 13 EVM chains with 100x+ auto-chunked reads and zero API keys. (<a href="https://github.com/staccDOTsol/holosol-iaas" target="_blank" rel="noopener noreferrer">source</a>)  
+  `solana` `evm` `rpc` `x402` `web3`
 - **<a href="https://homelo.app/en/ai-agents" target="_blank" rel="noopener noreferrer">Homelo</a>** `Official` `Other` — Search rooms, flat shares and apartments across Europe and manage listings, viewings and applications (remote, OAuth). (<a href="https://github.com/aaad-studio/homelo-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `real-estate` `housing` `apartments` `remote` `oauth`
 - **<a href="https://hostemi.com/docs/mcp" target="_blank" rel="noopener noreferrer">Hostemi: AI Short-Term Rental Manager</a>** `Official` `TypeScript` — Hosted MCP server for vacation rentals: one calendar, prices and minimum stays across Airbnb, Booking.com, Vrbo and more, plus bookings, guest messages, reviews and reports, with every change previewed for the host first. (<a href="https://github.com/norbertlevente/hostemi-agent" target="_blank" rel="noopener noreferrer">source</a>)  
