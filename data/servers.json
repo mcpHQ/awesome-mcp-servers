@@ -40806,5 +40806,32 @@
     "endpoints": {
       "streamableHttp": "https://sohomap.cc/api/mcp"
     }
+  },
+  {
+    "name": "HUMANOIDS.ORG",
+    "url": "https://github.com/FlicLabs/humanoids-mcp",
+    "description": "Zero-auth remote MCP server for humanoid robotics research: 1,640 robotics companies, 66 humanoid dossiers, 1,619 datasheet-verified parts, actuator and battery sizing, BOM audits and fleet ROI.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "HUMANOIDS.ORG",
+    "tags": [
+      "robotics",
+      "humanoid-robots",
+      "hardware",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/FlicLabs/humanoids-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://humanoids.org/api/mcp"
+    },
+    "auth": [
+      "none"
+    ]
   }
 ]

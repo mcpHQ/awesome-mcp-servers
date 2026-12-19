@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1669 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1672 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -4416,6 +4416,22 @@ Remote MCP server for public posts, comments, profiles, search results and trend
 - Install: npx @okdata/mcp
 - Streamable HTTP endpoint: https://api.okdata.online/mcp
 
+### Open Backlink Kit
+
+Zero-dependency local stdio MCP server with 7 tools for SEO and GEO auditing, whole-site crawling, official search standards sync, and white-hat backlink discovery.
+
+- URL: https://github.com/Alexanderhe1212/open-backlink-kit
+- Language: JavaScript
+- Provider: BuyerNova
+- Official: no
+- Tags: seo, geo, auditing, backlinks, crawler
+- Category: Browsers, Search, and Web Automation
+- License: MIT
+- Pricing: free
+- Transport: stdio
+- Auth: none
+- Install: npx github:Alexanderhe1212/open-backlink-kit
+
 ### OpenData Best Web Data
 
 Remote MCP server with 298 tools for real-time structured data from 170 public websites (ecommerce, travel, jobs, real estate, local business). Pay per call in USDC via x402, priced per row; no account or API key.
@@ -7705,6 +7721,22 @@ Check MX, SPF, DKIM and DMARC records and email-domain signals without probing m
 - Transport: streamable-http
 - Auth: oauth, api-key
 - Streamable HTTP endpoint: https://mcp.apify.com?tools=apifmcpfactory/email-domain-checker
+
+### email-validation.org
+
+Official hosted MCP server for checking whether email addresses can receive mail without sending a message, one at a time or as bulk list jobs, with valid, invalid, catch-all, unknown or disposable results.
+
+- URL: https://email-validation.org/docs/mcp/
+- Language: Other
+- Provider: Email Validation LLC
+- Official: yes
+- Tags: email, email-verification, remote
+- Category: Communication and Productivity
+- License: proprietary
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: api-key, oauth
+- Streamable HTTP endpoint: https://api.email-validation.org/mcp
 
 ### EmailFig
 
@@ -14276,6 +14308,22 @@ Free, read-only lookup of US hospital charity care policies and health center sl
 - Transport: streamable-http
 - Auth: none
 - Streamable HTTP endpoint: https://hospitalaid.org/mcp
+
+### HUMANOIDS.ORG
+
+Zero-auth remote MCP server for humanoid robotics research: 1,640 robotics companies, 66 humanoid dossiers, 1,619 datasheet-verified parts, actuator and battery sizing, BOM audits and fleet ROI.
+
+- URL: https://github.com/FlicLabs/humanoids-mcp
+- Language: Other
+- Provider: HUMANOIDS.ORG
+- Official: yes
+- Tags: robotics, humanoid-robots, hardware, remote
+- Category: Data, Analytics, and BI
+- License: MIT
+- Pricing: free
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://humanoids.org/api/mcp
 
 ### iGaming Tools
 
