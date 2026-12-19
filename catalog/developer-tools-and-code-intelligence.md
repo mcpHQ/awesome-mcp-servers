@@ -4,7 +4,7 @@
 
 Repositories, CI/CD, observability, and coding workflows for software teams.
 
-176 servers.
+177 servers.
 
 - **<a href="https://github.com/harness/mcp-server" target="_blank" rel="noopener noreferrer">Harness MCP Server</a>** `Official` `TypeScript` — Official Harness.io MCP server for CI/CD pipelines, deployments, GitOps, and platform engineering workflows.  
   `harness` `cicd` `devops`
@@ -334,6 +334,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `website-templates` `web-design` `frontend` `remote`
 - **<a href="https://uiverify.ai/docs/triage-with-your-agent" target="_blank" rel="noopener noreferrer">UI Verify MCP Server</a>** `Official` `TypeScript` — Review a pull request's visual diffs, read the AI judge's verdict on each change, and accept new baselines in UI Verify from a coding agent.  
   `visual-testing` `testing` `code-review` `api-key` `remote`
+- **<a href="https://github.com/betoxf/universal-computer-use" target="_blank" rel="noopener noreferrer">Universal Computer Use (UCU)</a>** `Python` — Local macOS MCP server that lets Claude Code, Codex, opencode and other agents read, click and type in Mac apps in the background, without moving the pointer or taking focus.  
+  `computer-use` `macos` `desktop-automation` `accessibility`
 - **<a href="https://unloopr.com" target="_blank" rel="noopener noreferrer">Unloopr</a>** `Official` `Python` — Code coach for AI-generated code: history-backed incident research, static checks on unified diffs, coaching cycles and fix verification.  
   `code-review` `static-analysis` `coaching`
 - **<a href="https://github.com/avivgerz-hue/unslop" target="_blank" rel="noopener noreferrer">unslop</a>** `TypeScript` — Design-craft linter with 72 rules for CSS, Tailwind and React that audits contrast, typography and spacing, exposed to MCP clients through 4 tools.  
