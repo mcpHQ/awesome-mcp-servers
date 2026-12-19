@@ -1,5 +1,36 @@
 [
   {
+    "name": "Filltrace",
+    "url": "https://filltrace.citedcart.com",
+    "description": "Inspect Polymarket resolution rules, order book depth and estimated fees without connecting a wallet or placing orders.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "Filltrace",
+    "tags": [
+      "polymarket",
+      "prediction-markets",
+      "market-data"
+    ],
+    "backing": "community",
+    "repository": "https://github.com/edtool79-collab/filltrace-mcp",
+    "license": "source-available",
+    "pricing": "free",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "filltrace-mcp"
+    },
+    "endpoints": {
+      "streamableHttp": "https://filltrace.citedcart.com/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Yirla",
     "url": "https://github.com/sschnaars/yirla-mcp",
     "description": "AI paid media analyst: competitor ad intelligence across over 20 million advertisers plus read-only analysis of your LinkedIn, Google, Meta, Reddit, TikTok, and OpenAI ad accounts.",
