@@ -18012,40 +18012,6 @@
     ]
   },
   {
-    "name": "Hyperglove MCP",
-    "url": "https://hyperglove.ai/en/agents/",
-    "description": "Deterministic pre-merge GitHub PR verification, anti-tamper test checks, and merge queue verdicts for parallel AI coding agents.",
-    "category": "developer-tools-and-code-intelligence",
-    "language": "JavaScript",
-    "provider": "Hyperglove",
-    "tags": [
-      "ci-cd",
-      "github",
-      "pr-verification",
-      "testing",
-      "coding-agents"
-    ],
-    "official": true,
-    "repository": "https://github.com/hyperglove/hyperglove-mcp-client",
-    "license": "MIT",
-    "pricing": "paid",
-    "transport": [
-      "stdio",
-      "streamable-http"
-    ],
-    "install": {
-      "command": "npx",
-      "package": "github:hyperglove/hyperglove-mcp-client"
-    },
-    "endpoints": {
-      "streamableHttp": "https://mcp.hyperglove.ai/mcp"
-    },
-    "auth": [
-      "none",
-      "api-key"
-    ]
-  },
-  {
     "name": "Qdrant MCP Server",
     "url": "https://github.com/qdrant/mcp-server-qdrant",
     "description": "Store and retrieve vectors in Qdrant for RAG workflows.",
@@ -19181,6 +19147,40 @@
     ],
     "auth": [
       "none"
+    ]
+  },
+  {
+    "name": "Hyperglove MCP",
+    "url": "https://hyperglove.ai/en/agents/",
+    "description": "Deterministic pre-merge GitHub PR verification, anti-tamper test checks, and merge queue verdicts for parallel AI coding agents.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "JavaScript",
+    "provider": "Hyperglove",
+    "tags": [
+      "ci-cd",
+      "github",
+      "pr-verification",
+      "testing",
+      "coding-agents"
+    ],
+    "official": true,
+    "repository": "https://github.com/hyperglove/hyperglove-mcp-client",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "github:hyperglove/hyperglove-mcp-client"
+    },
+    "endpoints": {
+      "streamableHttp": "https://mcp.hyperglove.ai/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
     ]
   },
   {
