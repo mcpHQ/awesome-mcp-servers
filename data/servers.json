@@ -19446,6 +19446,32 @@
     }
   },
   {
+    "name": "OffMedian",
+    "url": "https://offmedian.com/agent",
+    "description": "Find English and Chinese posts on X that outperform each creator’s usual reach and compare when topics trend in each language.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "OffMedian",
+    "tags": [
+      "analytics",
+      "social-media",
+      "trends",
+      "twitter"
+    ],
+    "official": true,
+    "repository": "https://github.com/offmedian/offmedian-mcp",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://offmedian.com/mcp"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
     "name": "llmtap",
     "url": "https://github.com/AshishAgrawal101/llmtap",
     "description": "Inspect recorded LLM requests, compare prompt cache reads and check spending from a local MCP client.",
