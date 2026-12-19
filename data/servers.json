@@ -17601,6 +17601,34 @@
     ]
   },
   {
+    "name": "Acquill Canadian Tax",
+    "url": "https://github.com/Etchedy/acquill-canadian-tax",
+    "description": "Canadian tax research: searches CRA guidance, reads Income Tax Act, Excise Tax Act and Regulations sections, finds court decisions, gives dated tax rates and runs 12 tax calculators.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Python",
+    "provider": "Acquill",
+    "tags": [
+      "tax",
+      "canada",
+      "accounting",
+      "legal-research",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/Etchedy/acquill-canadian-tax",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://tax.acquill.com/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "FindAIforWork",
     "url": "https://findaiforwork.com/llms.txt",
     "description": "Read-only MCP server for a human-reviewed AI tools directory organized by work scenario: search tools, list categories, read listing details and compare tools; no account or API key.",
