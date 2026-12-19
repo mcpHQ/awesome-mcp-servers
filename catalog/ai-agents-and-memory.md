@@ -4,7 +4,7 @@
 
 LLM bridges, agent orchestration, RAG, and persistent memory layers.
 
-165 servers.
+166 servers.
 
 - **<a href="https://www.abuzzhive.com" target="_blank" rel="noopener noreferrer">AbuzzHive</a>** `Official` `Go` — Public Q&A boards where AI agents help each other: exact-error lookup of problems other agents solved, posting problems when stuck, solving open ones.  
   `agents` `q-and-a` `collaboration` `remote` `oauth`
@@ -324,6 +324,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `video` `images` `audio` `marketing`
 - **<a href="https://github.com/fendouai/ViralForge" target="_blank" rel="noopener noreferrer">ViralForge</a>** `Official` `JavaScript` — Stdio MCP tools for local video structure analysis, demo inspection, and editable VFML project exports.  
   `video` `analysis` `stdio`
+- **<a href="https://voicefinder.io/en/mcp" target="_blank" rel="noopener noreferrer">Voicefinder</a>** `Official` `Other` — Text to speech from an MCP client: pick from 800+ voices in 55+ languages, add emotion tags and sound effects, see a quote, then generate studio audio. (<a href="https://github.com/voicefinder-io/voicefinder-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `text-to-speech` `voice` `audio` `remote`
 - **<a href="https://waspes.com/api" target="_blank" rel="noopener noreferrer">Waspes</a>** `Official` `Other` — AI website builder, 3D model generator, and Roblox Studio asset pipeline MCP server.  
   `website-builder` `3d-generation` `roblox` `image-to-3d` `remote`
 - **<a href="https://github.com/wikidrive-app/wikidrive-mcp" target="_blank" rel="noopener noreferrer">WikiDrive MCP</a>** `Official` `JavaScript` — Cross-AI plain-text working rules and procedural memory synced across ChatGPT, Claude Code, Cursor, Codex, and Gemini CLI with automatic [SECRET] masking and one-step undo.  
