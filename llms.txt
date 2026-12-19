@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1730 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1731 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1647,6 +1647,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [TradingAIHub directory](https://tradingaihub.com/developers/): Read-only, no-auth remote MCP server for searching TradingAIHub's directory of finance and trading MCP servers, agent skills and APIs. (JavaScript, official)
 - [Transformer.gg](https://transformer.gg/docs): Find X creators who fit a brand, see a suggested sponsored-post price, send offers, and track confirmed posts and clicks. (TypeScript, official)
 - [traxy](https://traxy.ai/linkedin-mcp): Find B2B leads that match an ideal customer profile, do ICP prospecting, and draft LinkedIn and email outbound. (TypeScript, official)
+- [TreatmentsWise MCP Server](https://mcp.treatmentswise.com/): Read-only comparison of US telehealth providers (weight loss/GLP-1, ED, TRT/HRT, hair loss) from TreatmentsWise's independent reviews: prices, billing cycles, cancellation and refund terms, methodology. (TypeScript, official)
 - [Truo](https://truo.com.au/docs): Remote MCP that lets Australian households ask Claude or ChatGPT about their own bank accounts under the Consumer Data Right, read-only at the bank. (TypeScript, official)
 - [TubeText E-commerce Prices: Amazon, Taobao, AliExpress, Idealo](https://github.com/LMSlay/tubetext-mcp/tree/main/registry/ecommerce-prices): Products, prices and sellers from Amazon, Taobao/Tmall, AliExpress, TikTok Shop and Idealo (EU). Hosted on Apify (OAuth), pay per result. (Other, official)
 - [TvojeLajky MCP](https://tvojelajky.cz/developers): Czech Instagram/TikTok follower, like and view service catalog, exact quotes, order status and paid CZK purchases; private operations use OAuth and customer-approved prepaid budgets. (TypeScript, official)

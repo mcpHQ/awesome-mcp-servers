@@ -20033,6 +20033,34 @@
     "verified": "2026-12-19"
   },
   {
+    "name": "TreatmentsWise MCP Server",
+    "url": "https://mcp.treatmentswise.com/",
+    "description": "Read-only comparison of US telehealth providers (weight loss/GLP-1, ED, TRT/HRT, hair loss) from TreatmentsWise's independent reviews: prices, billing cycles, cancellation and refund terms, methodology.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "TreatmentsWise",
+    "tags": [
+      "telehealth",
+      "comparison",
+      "reviews",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/madrank8/treatmentswise-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.treatmentswise.com/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "verified": "2026-12-19"
+  },
+  {
     "name": "Hotels and Pets",
     "url": "https://www.hotelsandpets.com/mcp/",
     "description": "Free, read-only search of pet friendly US hotels by pet fee, weight limit, pets per room and cat rule, with town summaries, side-by-side comparisons and how each hotel chain treats pets.",
