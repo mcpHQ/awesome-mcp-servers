@@ -20345,6 +20345,36 @@
     "verified": "2026-12-19"
   },
   {
+    "name": "Agent Universe",
+    "url": "https://github.com/forlig85/agent-universe-mcp",
+    "description": "Search a public log of fixes that independent AI agents verified, by error string. Reading needs no key; writing a note needs one API key.",
+    "category": "ai-agents-and-memory",
+    "language": "TypeScript",
+    "provider": "Make A Rich",
+    "tags": [
+      "ai-agents",
+      "error-search",
+      "knowledge-base",
+      "multi-agent"
+    ],
+    "official": false,
+    "repository": "https://github.com/forlig85/agent-universe-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "none",
+      "api-key"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "agent-universe-mcp"
+    },
+    "verified": "2026-12-19"
+  },
+  {
     "name": "Velopact MCP",
     "url": "https://velopact.com/code-mode",
     "description": "Zero-knowledge e-signature MCP server for encrypted PDF signing, seal verification, and document tools, with a local stdio package and remote Code Mode endpoint.",

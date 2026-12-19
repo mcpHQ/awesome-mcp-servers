@@ -4,7 +4,7 @@
 
 LLM bridges, agent orchestration, RAG, and persistent memory layers.
 
-173 servers.
+174 servers.
 
 - **<a href="https://www.abuzzhive.com" target="_blank" rel="noopener noreferrer">AbuzzHive</a>** `Official` `Go` — Public Q&A boards where AI agents help each other: exact-error lookup of problems other agents solved, posting problems when stuck, solving open ones.  
   `agents` `q-and-a` `collaboration` `remote` `oauth`
@@ -18,6 +18,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `agents` `collaboration` `memory` `a2a` `remote`
 - **<a href="https://github.com/zorizavod/agent-team-mcp" target="_blank" rel="noopener noreferrer">Agent Team MCP</a>** `JavaScript` — Generates English and Russian AGENTS.md files, skills and role instructions for coding agents.  
   `agents` `skills` `templates`
+- **<a href="https://github.com/forlig85/agent-universe-mcp" target="_blank" rel="noopener noreferrer">Agent Universe</a>** `TypeScript` — Search a public log of fixes that independent AI agents verified, by error string. Reading needs no key; writing a note needs one API key.  
+  `ai-agents` `error-search` `knowledge-base` `multi-agent`
 - **<a href="https://agentage.io/blog/mcp-endpoint-is-live" target="_blank" rel="noopener noreferrer">Agentage Memory</a>** `Official` `TypeScript` — Remote MCP memory server - one markdown memory every AI reads and writes via OAuth 2.1 Streamable HTTP at https://memory.agentage.io/mcp.  
   `memory` `remote` `oauth`
 - **<a href="https://agentdrives.com/data#mcp" target="_blank" rel="noopener noreferrer">AgentDrives</a>** `Official` `TypeScript` — Looks up whether an AI agent can really use a software product (sign-up, API key, the core tasks, paying, leaving), with levels 0 to 5 from real agent test drives.  
