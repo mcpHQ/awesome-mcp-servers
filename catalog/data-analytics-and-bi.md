@@ -4,7 +4,7 @@
 
 Analytics platforms, monitoring, and business intelligence tooling.
 
-218 servers.
+219 servers.
 
 - **<a href="https://github.com/10ml-com/perfume-finder-mcp" target="_blank" rel="noopener noreferrer">10ML Perfume Finder</a>** `Official` `Other` — Free perfume knowledge for AI assistants: notes, accords and families for 6,000+ perfumes, similar scents and decant prices. Remote, read-only, no key.  
   `perfume` `fragrance` `reference-data` `remote`
@@ -74,6 +74,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `china` `government` `policy` `indicators` `bilingual`
 - **<a href="https://clema.ai/docs/mcp" target="_blank" rel="noopener noreferrer">Clema</a>** `Official` `Other` — Hosted MCP server for higher-ed institutional research teams to manage IR data request tickets and run read-only SQL on public IPEDS and College Scorecard data. (<a href="https://github.com/wilsonbright/clema-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `higher-education` `ipeds` `college-scorecard` `institutional-research` `sql`
+- **<a href="https://collegesportsapi.com" target="_blank" rel="noopener noreferrer">CollegeSportsAPI</a>** `Official` `Other` — Division I football, men's and women's basketball and baseball: games, play-by-play, ratings and odds history. (<a href="https://github.com/sports-data-hq/college-sports-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `college` `football` `basketball` `baseball` `sports`
 - **<a href="https://apify.com/redfoxscout/company-signals-mcp" target="_blank" rel="noopener noreferrer">Company Signals MCP</a>** `Official` `JavaScript` — Search 240,000+ open jobs at 7,500+ startups, list one company's live jobs from its own career board, and detect which applicant tracking system it uses. Pay per call on Apify.  
   `jobs` `hiring` `recruiting` `remote`
 - **<a href="https://companyproof.ai/docs/mcp" target="_blank" rel="noopener noreferrer">CompanyProof</a>** `Official` `Other` — Hosted company search, registry profiles and verification of six company identity fields with source evidence, OAuth or API key access, and shared account credits.  
