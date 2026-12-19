@@ -26622,6 +26622,32 @@
     "backing": "vendor"
   },
   {
+    "name": "Turbofy",
+    "url": "https://docs.turbofy.com/en/mcp",
+    "description": "Hosted MCP server for building and editing internal tools, client portals and other business apps in a Turbofy workspace.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Other",
+    "provider": "GraphApi.io GmbH",
+    "tags": [
+      "app-builder",
+      "no-code",
+      "internal-tools",
+      "remote"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/turbofy-ai/turbofy-ai-plugin",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.turbofy.com/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "TubeText TikTok Transcripts & Video Breakdown",
     "url": "https://github.com/LMSlay/tubetext-mcp/tree/main/registry/tiktok-transcripts",
     "description": "TikTok video transcripts (captions or Whisper AI) plus AI hook, shot list and script breakdown. Hosted on Apify (OAuth), pay per result.",
