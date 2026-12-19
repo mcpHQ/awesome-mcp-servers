@@ -4,7 +4,7 @@
 
 Helpful utilities, templates, and starter servers for learning MCP.
 
-100 servers.
+101 servers.
 
 - **<a href="https://www.npmjs.com/package/@500toolbox/mcp" target="_blank" rel="noopener noreferrer">500Toolbox</a>** `Official` `JavaScript` — Hosted MCP server exposing 30 tools for PDF and image processing, file and data conversion, web and SEO checks, text and developer utilities, and calculators.  
   `pdf` `image-processing` `file-conversion` `seo` `calculators`
@@ -36,6 +36,8 @@ Helpful utilities, templates, and starter servers for learning MCP.
   `bazi` `i-ching` `qimen-dunjia` `chinese-calendar` `astronomy`
 - **<a href="https://github.com/tandemloop/careclinic_mcp" target="_blank" rel="noopener noreferrer">CareClinic Health Tracker</a>** `Other` — Track symptoms, mood, medications, and wellness patterns through a remote OAuth MCP server.  
   `health` `tracking` `oauth` `wellness`
+- **<a href="https://cazimi.live/methodology#api" target="_blank" rel="noopener noreferrer">Cazimi</a>** `Official` `Other` — Remote read-only MCP server for planetary retrograde timing: station times for Mercury through Pluto to the minute (UTC), plus pre-shadow, post-shadow and cazimi dates, computed from NASA JPL's DE421 ephemeris.  
+  `astronomy` `ephemeris` `planets` `remote`
 - **<a href="https://chessmovecalc.com/mcp/" target="_blank" rel="noopener noreferrer">ChessMoveCalc</a>** `PHP` — Remote MCP server with chess calculators: Elo rating change, win probability, performance rating, FEN validation and SAN move explanations. (<a href="https://github.com/chessmovecalc-spec/chessmovecalc-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `chess` `elo` `fen` `calculator` `remote`
 - **<a href="https://github.com/christianpure/connector" target="_blank" rel="noopener noreferrer">Christian Pure</a>** `Official` `PHP` — Written prayers for a need, Bible verses by subject, and Christian articles on faith and church history from christianpure.com. Free hosted read-only server, no key.  
