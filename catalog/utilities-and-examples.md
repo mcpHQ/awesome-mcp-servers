@@ -4,7 +4,7 @@
 
 Helpful utilities, templates, and starter servers for learning MCP.
 
-111 servers.
+112 servers.
 
 - **<a href="https://www.npmjs.com/package/@500toolbox/mcp" target="_blank" rel="noopener noreferrer">500Toolbox</a>** `Official` `JavaScript` — Hosted MCP server exposing 30 tools for PDF and image processing, file and data conversion, web and SEO checks, text and developer utilities, and calculators.  
   `pdf` `image-processing` `file-conversion` `seo` `calculators`
@@ -68,6 +68,8 @@ Helpful utilities, templates, and starter servers for learning MCP.
   `floor-plans` `architecture` `cad` `remote` `oauth`
 - **<a href="https://fotosize.com/docs/mcp" target="_blank" rel="noopener noreferrer">fotosize</a>** `Official` `TypeScript` — Read-only lookup of passport, visa and ID photo specs (photo size, head height, background color) checked against official sources.  
   `photo-specs` `passport` `visa` `remote`
+- **<a href="https://gajamap.com/developers/" target="_blank" rel="noopener noreferrer">Gaja Map</a>** `Official` `Other` — Korea place search, geocoding, and transit, walking, and driving directions in Korean and English, from open data licensed for AI use. (<a href="https://github.com/silver-flight-group/gajamap-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `maps` `korea` `transit` `geocoding` `remote`
 - **<a href="https://github.com/igormel81/genealogy-mcp" target="_blank" rel="noopener noreferrer">genealogy-mcp</a>** `Python` — Family history research with 79 archives and databases, name variants, historical calendars, evidence checks, GEDCOM audit, and archive-request drafts. Runs locally without API keys or network requests.  
   `genealogy` `family-history` `archives` `gedcom` `evidence`
 - **<a href="https://github.com/AETHER-CORE1219/genesis-astro-mcp" target="_blank" rel="noopener noreferrer">GenesisCore Astrology</a>** `Other` — Remote MCP server for Western (tropical) and Vedic (sidereal, Lahiri) astrology calculations: signs, nakshatra, ascendant, retrogrades and ingresses.  
