@@ -18454,6 +18454,35 @@
     "repository": "https://github.com/GeLi2001/shopify-mcp"
   },
   {
+    "name": "CalcBasis",
+    "url": "https://calcbasis.com",
+    "description": "Open-source engineering calculation engine and MCP server with 768+ calculations across fasteners, welds, piping, pressure vessels, structural steel and loads, with unit checking and standards citations.",
+    "category": "utilities-and-examples",
+    "language": "Python",
+    "provider": "CalcBasis",
+    "tags": [
+      "engineering",
+      "calculations",
+      "mechanical-engineering",
+      "structural-engineering",
+      "units"
+    ],
+    "official": false,
+    "repository": "https://github.com/CalcBasis/calcbasis",
+    "license": "AGPL-3.0",
+    "pricing": "free",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "auth": [
+      "none"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.calcbasis.com/mcp"
+    }
+  },
+  {
     "name": "SigRank MCP",
     "url": "https://github.com/SunrisesIllNeverSee/sigrank-mcp",
     "description": "AI operator token-efficiency leaderboard + yield cascade metrics. 15 tools for agents to measure, rank, and improve token usage.",
