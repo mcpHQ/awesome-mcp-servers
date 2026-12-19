@@ -4,7 +4,7 @@
 
 Repositories, CI/CD, observability, and coding workflows for software teams.
 
-180 servers.
+181 servers.
 
 - **<a href="https://github.com/harness/mcp-server" target="_blank" rel="noopener noreferrer">Harness MCP Server</a>** `Vendor` `TypeScript` — Official Harness.io MCP server for CI/CD pipelines, deployments, GitOps, and platform engineering workflows.  
   `harness` `cicd` `devops`
@@ -330,6 +330,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `tech-stack` `cms` `websites` `remote`
 - **<a href="https://tekyous.dev/mcp" target="_blank" rel="noopener noreferrer">Tekyous</a>** `Vendor` `Python` — Read-only search and comparison over a scored developer tools catalogue and curated tech stacks, with stack recommendations and tech stack diagrams that open editable in the Tekyous builder. (<a href="https://github.com/tekyous/agent-skills" target="_blank" rel="noopener noreferrer">source</a>)  
   `tech-stack` `diagrams` `developer-tools` `remote`
+- **<a href="https://www.testmuai.com/embody/" target="_blank" rel="noopener noreferrer">TestMu Embody</a>** `Vendor` `JavaScript` — Leases macOS, Linux, Android emulator, iOS Simulator and real phone machines to AI agents. (<a href="https://github.com/LambdaTest/embody" target="_blank" rel="noopener noreferrer">source</a>)  
+  `sandbox` `mobile` `testing` `remote`
 - **<a href="https://tokenmargin.psyverse.fun" target="_blank" rel="noopener noreferrer">TokenMargin Radar</a>** `JavaScript` — LLM unit-economics calculator and model routing advisor comparing prompt caching and batch discounts across frontier models. (<a href="https://github.com/gewenbo01-debug/tokenmargin-radar" target="_blank" rel="noopener noreferrer">source</a>)  
   `llm` `pricing` `finops` `routing` `remote`
 - **<a href="https://traceroot.ai/docs/mcp/get-started" target="_blank" rel="noopener noreferrer">traceroot</a>** `Vendor` `TypeScript` — Read AI agent traces, sessions, findings, alerts, datasets and evaluation runs from a traceroot project, with read-only SQL. (<a href="https://github.com/traceroot-ai/traceroot" target="_blank" rel="noopener noreferrer">source</a>)  
