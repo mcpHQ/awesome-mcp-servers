@@ -17704,6 +17704,33 @@
     ]
   },
   {
+    "name": "BlenderAPI",
+    "url": "https://blenderapi.com/mcp",
+    "description": "Hosted MCP server that preflights, quotes and renders Blender .blend scenes with Cycles on cloud NVIDIA GPUs, with a hard spend cap per render and SHA-256 verified PNG or ZIP output.",
+    "category": "utilities-and-examples",
+    "language": "Other",
+    "provider": "BlenderAPI",
+    "tags": [
+      "blender",
+      "3d-rendering",
+      "cycles",
+      "gpu",
+      "remote"
+    ],
+    "official": true,
+    "license": "proprietary",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://blenderapi.com/mcp"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
     "name": "SandBase CLI",
     "url": "https://github.com/sandbaseai/cli",
     "description": "Local MCP server that lets AI clients discover and run 2,000+ AI models and APIs through six tools.",
