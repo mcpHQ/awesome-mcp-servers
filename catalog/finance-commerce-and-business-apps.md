@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-387 servers.
+388 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -250,6 +250,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `events` `event-management` `registrations` `check-in`
 - **<a href="https://github.com/founden-bot/evlease-mcp" target="_blank" rel="noopener noreferrer">EVLease.net</a>** `Vendor` `JavaScript` — Hosted MCP server for comparing electric car lease, UK salary sacrifice, EV loan and home charger offers in 14 countries by effective monthly cost, with each country's EV company-car tax rule.  
   `electric-vehicles` `car-leasing` `price-comparison` `remote`
+- **<a href="https://github.com/5xbb/exitreality-mcp" target="_blank" rel="noopener noreferrer">Exit Reality</a>** `Vendor` `Python` — Solana sell-side exit check: quotes the buy, then the sell of the exact tokens received, reads Token-2022 mint risks, and returns verdict, round-trip cost and a size sweep. Free tools and 10-call trial, then 0.005 USDC/call via x402.  
+  `solana` `crypto` `x402` `remote`
 - **<a href="https://ezseller.smatdesigns.com" target="_blank" rel="noopener noreferrer">EzSeller</a>** `Vendor` `TypeScript` — Amazon seller operations for AI clients: listing creation and repair, A+ content, pricing, orders, advertising and reports against the seller's own authorized account.  
   `amazon` `ecommerce` `seller-central` `advertising`
 - **<a href="https://factlot.com" target="_blank" rel="noopener noreferrer">FactLot</a>** `Vendor` `TypeScript` — Commercial real estate calculators that return every step and a versioned formula ID, plus parcel and entity IDs and fact validation. Free hosted endpoint, no API key. (<a href="https://github.com/9mp96ygnbk-alt/factlot" target="_blank" rel="noopener noreferrer">source</a>)  
