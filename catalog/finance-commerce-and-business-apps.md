@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-380 servers.
+381 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Official` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -108,6 +108,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `x402` `solana` `usdc` `remote`
 - **<a href="https://billstride.com/mcp" target="_blank" rel="noopener noreferrer">Billstride</a>** `Official` `TypeScript` — Hosted OAuth MCP server to create, send and track invoices from a conversation, chase overdue payments, see revenue, and export e-invoices (ZUGFeRD, XRechnung) and DATEV; open sign-up, first invoice free.  
   `invoicing` `finance` `e-invoicing` `oauth` `remote`
+- **<a href="https://github.com/axeautomate1-ui/binance-liquidation-price" target="_blank" rel="noopener noreferrer">Binance Liquidation Price</a>** `Python` — Exact Binance USD-M futures liquidation price from Binance's public maintenance-margin brackets, plus mark price and distance to liquidation. Public data only: no API key, no account access, no orders.  
+  `crypto` `binance` `futures` `liquidation` `read-only`
 - **<a href="https://birkinbagstock.com/llms.txt" target="_blank" rel="noopener noreferrer">BirkinBagStock</a>** `Official` `Other` — Independent Hermès resale listings, price comparisons, and price alerts.  
   `ecommerce` `resale` `price-comparison` `remote`
 - **<a href="https://app.bkkstaff.com/mcp" target="_blank" rel="noopener noreferrer">BKK Staff</a>** `Official` `Other` — Automated resume screening for small businesses: create and manage job posts, rank applicants (strong/possible/weak), search candidates and email applicants via a hosted OAuth MCP server.  

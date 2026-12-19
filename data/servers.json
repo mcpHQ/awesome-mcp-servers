@@ -20433,6 +20433,32 @@
     "verified": "2026-12-19"
   },
   {
+    "name": "Binance Liquidation Price",
+    "url": "https://github.com/axeautomate1-ui/binance-liquidation-price",
+    "description": "Exact Binance USD-M futures liquidation price from Binance's public maintenance-margin brackets, plus mark price and distance to liquidation. Public data only: no API key, no account access, no orders.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Python",
+    "provider": "Community",
+    "tags": [
+      "crypto",
+      "binance",
+      "futures",
+      "liquidation",
+      "read-only"
+    ],
+    "official": false,
+    "repository": "https://github.com/axeautomate1-ui/binance-liquidation-price",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "none"
+    ],
+    "verified": "2026-12-19"
+  },
+  {
     "name": "SeoByAgents",
     "url": "https://seobyagents.com/docs",
     "description": "Hosted keyword research, SERP analysis, rank tracking and AI visibility tools with per-call prices and account spending limits.",
