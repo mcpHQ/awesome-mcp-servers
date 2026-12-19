@@ -4,7 +4,7 @@
 
 Repositories, CI/CD, observability, and coding workflows for software teams.
 
-170 servers.
+171 servers.
 
 - **<a href="https://github.com/harness/mcp-server" target="_blank" rel="noopener noreferrer">Harness MCP Server</a>** `Official` `TypeScript` — Official Harness.io MCP server for CI/CD pipelines, deployments, GitOps, and platform engineering workflows.  
   `harness` `cicd` `devops`
@@ -186,6 +186,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `llms-txt` `documentation` `remote`
 - **<a href="https://apify.com/apifmcpfactory/llms-txt-suite" target="_blank" rel="noopener noreferrer">llms.txt Suite</a>** `Other` — Generate, audit and monitor llms.txt, with an AI-readiness score and a publishable file.  
   `llms-txt` `monitoring` `remote`
+- **<a href="https://github.com/AshishAgrawal101/llmtap" target="_blank" rel="noopener noreferrer">llmtap</a>** `Python` — Inspect recorded LLM requests, compare prompt cache reads and check spending from a local MCP client.  
+  `observability` `prompt-caching` `llm` `cost-tracking`
 - **<a href="https://docs.logbrew.co/guides/mcp" target="_blank" rel="noopener noreferrer">LogBrew</a>** `Official` `Rust` — Read LogBrew error tracking and application monitoring data in your coding agent, including issues, logs, traces, metrics, and releases, and with the write scope resolve, assign, and prioritize issues. Hosted remote server with OAuth. (<a href="https://github.com/LogBrewCo/mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `error-tracking` `logs` `observability` `remote` `oauth`
 - **<a href="https://studios.lou15.com/agents?ref=mcp" target="_blank" rel="noopener noreferrer">Louis Studios</a>** `Official` `TypeScript` — Hosted designer for coding agents that plans React pages and installs animated components fitted to a brand.  
