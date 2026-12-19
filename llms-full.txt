@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1708 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1709 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -24539,6 +24539,23 @@ Estimate pool salt addition and pool volume from measured readings and user-supp
 - Auth: none
 - Verified: 2026-12-19
 - Streamable HTTP endpoint: https://poolcarecalculators.com/mcp
+
+### Proofscene
+
+Remote MCP server that shows any company's logo turning in 3D, finds its logo files as SVG, PNG, PDF or EPS, and explains 3D proofs for print clients.
+
+- URL: https://proofscene.com/apps/
+- Language: Other
+- Provider: Proofscene
+- Official: yes
+- Tags: 3d, logo, design, proofs, remote
+- Category: Utilities and Examples
+- Repository: https://github.com/proofscene/skills
+- License: MIT
+- Transport: streamable-http
+- Auth: none
+- Verified: 2026-12-19
+- Streamable HTTP endpoint: https://proofscene.com/api/mcp
 
 ### PugSoda
 

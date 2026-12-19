@@ -19721,6 +19721,34 @@
     "verified": "2026-12-19"
   },
   {
+    "name": "Proofscene",
+    "url": "https://proofscene.com/apps/",
+    "description": "Remote MCP server that shows any company's logo turning in 3D, finds its logo files as SVG, PNG, PDF or EPS, and explains 3D proofs for print clients.",
+    "category": "utilities-and-examples",
+    "language": "Other",
+    "provider": "Proofscene",
+    "tags": [
+      "3d",
+      "logo",
+      "design",
+      "proofs",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/proofscene/skills",
+    "license": "MIT",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://proofscene.com/api/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "verified": "2026-12-19"
+  },
+  {
     "name": "Ringback",
     "url": "https://ringback.0xpi.com/",
     "description": "Estimates what missed calls cost a local service business from its own numbers and explains Ringback's missed-call text-back; customers can list their missed calls and sent texts with a personal token.",
