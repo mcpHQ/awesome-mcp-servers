@@ -19805,6 +19805,36 @@
     "verified": "2026-12-19"
   },
   {
+    "name": "Fact-Check API for AI Agents by Ghost Reports",
+    "url": "https://ghostreports.com/llms.txt",
+    "repository": "https://github.com/ghostreports/ghost-reports",
+    "description": "Checks npm/PyPI packages, vulnerabilities, papers, citations, statutes, companies, and OFAC crypto addresses, and returns a SHA-256 receipt for each successful check.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Other",
+    "provider": "Ghost Reports",
+    "tags": [
+      "verification",
+      "citations",
+      "vulnerabilities",
+      "x402",
+      "remote"
+    ],
+    "official": true,
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://ghostreports.com/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ],
+    "license": "MIT",
+    "verified": "2026-12-19"
+  },
+  {
     "name": "ShipReady Metrics",
     "url": "https://shipreadymetrics.com/mcp-docs",
     "description": "Scans AI-built and vibe-coded apps for security and vulnerability gaps and turns the results into one fix-first queue. Reads public repositories only.",
