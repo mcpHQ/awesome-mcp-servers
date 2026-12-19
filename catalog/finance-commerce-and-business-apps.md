@@ -380,8 +380,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `sales` `lead-generation` `enrichment` `remote` `oauth`
 - **<a href="https://www.getleal.com/mcp" target="_blank" rel="noopener noreferrer">Leal</a>** `Official` `Ruby` — Design and launch Apple Wallet and Google Wallet loyalty stamp cards for shops and cafés: brand kit from a website, live pass previews, rewards, QR signup posters.  
   `loyalty` `apple-wallet` `retail` `remote` `oauth`
-- **<a href="https://ledgorithm.com/resources/docs/mcp" target="_blank" rel="noopener noreferrer">Ledgorithm</a>** `Official` `Other` — Remote MCP server for small business and rental accounting: ask about your books, categorize bank lines, and draft invoices and bills for owner approval.  
-  `accounting` `bookkeeping` `invoicing` `finance` `remote`
+- **<a href="https://ledgorithm.com/resources/docs/mcp" target="_blank" rel="noopener noreferrer">Ledgorithm</a>** `Official` `Other` — Remote MCP server for small business and rental accounting: ask about your books, categorize bank lines, and draft invoices and bills for owner approval. Plans from $15/mo with a 14-day trial.  
+  `accounting` `bookkeeping` `invoicing` `rentals` `remote`
 - **<a href="https://lexio.rent/mcp" target="_blank" rel="noopener noreferrer">Lexio</a>** `Official` `TypeScript` — Read-only remote MCP server for Lexio vehicle rental software: availability, rentals, customers, fleet, maintenance and pricing, with OAuth sign-in.  
   `vehicle-rental` `fleet-management` `rentals` `read-only` `remote`
 - **<a href="https://github.com/lgda-technologies/lgda-autonomic-node" target="_blank" rel="noopener noreferrer">LGDA Autonomic Pacing Node</a>** `Official` `Python` — Remote MCP server selling biometric wellness music to AI agents via x402 ($5.99/track USDC on Base), with measured HRV session evidence per track.  
