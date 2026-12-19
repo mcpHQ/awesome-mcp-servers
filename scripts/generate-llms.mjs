@@ -74,10 +74,24 @@ function compareServers(left, right) {
 function renderLlms() {
   const data = `## Data
 
-- [Full catalog](${siteUrl}/llms-full.txt): Every server in Markdown, with language, provider, tags, official status, and, when listed, repository, license, pricing, transport, auth, install, and remote endpoints.
+- [Full catalog](${siteUrl}/llms-full.txt): Every server in Markdown, with language, provider, tags, backing, and, when listed, repository, license, pricing, transport, auth, install, and remote endpoints.
+- [Weekly changelog](${siteUrl}/changelog/): New protocol and vendor servers, and removals, grouped by week.
 - [Servers JSON](${siteUrl}/api/servers.json): The same catalog as a JSON array.
 - [Categories JSON](${siteUrl}/api/categories.json): Category ids, names, and descriptions.
-- [Server schema](${repoUrl}/blob/main/data/servers.schema.json): Allowed fields for each catalog entry.`;
+- [Server schema](${repoUrl}/blob/main/data/servers.schema.json): Allowed fields for each catalog entry.
+- [Catalog source](${repoUrl}/blob/main/data/servers.json): Canonical list contributors edit.
+- [Category lists](${repoUrl}/tree/main/catalog): Generated Markdown lists, one file per category.`;
+
+  const contributing = `## Contributing
+
+Edit [\`data/servers.json\`](${repoUrl}/blob/main/data/servers.json) only. Do not hand-edit \`README.md\`, \`catalog/*.md\`, \`llms.txt\`, or \`llms-full.txt\`; those files are generated.
+
+- [Contributing guide](${repoUrl}/blob/main/CONTRIBUTING.md): Quality criteria, required fields, and the pull request checklist.
+- [Add-server issue form](${repoUrl}/issues/new?template=add-server.yml): Suggest a server without opening a pull request.
+- [Categories](${repoUrl}/blob/main/data/categories.json): Valid category ids.
+- [Server schema](${repoUrl}/blob/main/data/servers.schema.json): Allowed fields, languages, tags, transports, and auth values.
+
+Insert a new entry in the middle of \`data/servers.json\`, not at the end. Then run \`npm run generate\`, \`npm run validate\`, and \`npm run check-generated\`, and commit the updated generated files. Pull requests are reviewed on Sunday, Wednesday, and Friday.`;
 
   const sections = activeCategories
     .map((category) => {
@@ -98,21 +112,25 @@ function renderLlms() {
   const optional = `## Optional
 
 - [mcpHQ directory](${siteUrl}/): Searchable website for this catalog, with a page and install configs for every server.
-- [GitHub repository](${repoUrl}): Catalog source, README, and issue templates.
+- [Weekly changelog](${siteUrl}/changelog/): New protocol and vendor servers, and removals, grouped by week.
+- [GitHub repository](${repoUrl}): Catalog source, generated README and category lists, and issue templates.
 - [Contributing guide](${repoUrl}/blob/main/CONTRIBUTING.md): How to add or update a server.
+- [Category lists](${repoUrl}/tree/main/catalog): Generated Markdown pages for each category.
 - [MCP specification](https://modelcontextprotocol.io/specification/latest): The Model Context Protocol specification.
 - [Official MCP registry](https://registry.modelcontextprotocol.io/): Official registry of publicly available MCP servers.
 - [Reference servers](https://github.com/modelcontextprotocol/servers): Official example MCP servers.`;
 
   return `# Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of ${servers.length} Model Context Protocol (MCP) servers in ${activeCategories.length} categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of ${servers.length} Model Context Protocol (MCP) servers in ${activeCategories.length} categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
 Links under each category point at the upstream project, docs, or registry page. Use the Data section for the complete Markdown catalog and the JSON API. The Optional section is background an agent can skip.
 
 ${data}
+
+${contributing}
 
 ${sections}
 
@@ -134,7 +152,7 @@ function renderLlmsFull() {
             `- URL: ${server.url}`,
             `- Language: ${server.language}`,
             `- Provider: ${server.provider}`,
-            `- Official: ${server.official ? "yes" : "no"}`,
+            `- Backing: ${server.backing}`,
             `- Tags: ${server.tags.join(", ")}`,
             `- Category: ${category.name}`,
           ];
@@ -183,7 +201,9 @@ ${rows}`;
 
 > Full Markdown catalog of ${servers.length} hand-curated Model Context Protocol (MCP) servers. A shorter index lives at ${siteUrl}/llms.txt. The same records are published as JSON at ${siteUrl}/api/servers.json.
 
-This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. \`Official: yes\` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
+This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. \`Backing: protocol\` means the MCP project maintains the server. \`Backing: vendor\` means the named provider maintains it. \`Backing: community\` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
+
+Contributors should edit \`data/servers.json\` and run \`npm run generate\`. Do not edit this file, \`llms.txt\`, \`README.md\`, or \`catalog/*.md\` by hand. See ${repoUrl}/blob/main/CONTRIBUTING.md.
 
 ${sections}
 `;
@@ -191,8 +211,8 @@ ${sections}
 
 function metaNote(server) {
   const parts = [server.language];
-  if (server.official) {
-    parts.push("official");
+  if (server.backing && server.backing !== "community") {
+    parts.push(server.backing);
   }
   return `(${parts.join(", ")})`;
 }
