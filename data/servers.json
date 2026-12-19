@@ -20612,6 +20612,36 @@
     "verified": "2026-12-19"
   },
   {
+    "name": "agentest",
+    "url": "https://srpadmanabhuni.github.io/agentest/mcp.html",
+    "description": "Lets a coding agent run offline, deterministic tests on recorded AI agent traces, with no LLM judge.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Python",
+    "provider": "AiEnsured",
+    "tags": [
+      "testing",
+      "evals",
+      "agents",
+      "opentelemetry",
+      "traces"
+    ],
+    "repository": "https://github.com/srpadmanabhuni/agentest",
+    "license": "Apache-2.0",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "pip",
+      "package": "agentest-ai[mcp]"
+    },
+    "auth": [
+      "none"
+    ],
+    "verified": "2026-12-19",
+    "backing": "community"
+  },
+  {
     "name": "FullEnrich",
     "url": "https://github.com/FullEnrich/fullenrich-mcp",
     "description": "Official FullEnrich remote server: search B2B people and companies and enrich verified emails and phone numbers from 20+ data providers.",
