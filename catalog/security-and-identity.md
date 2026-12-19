@@ -4,7 +4,7 @@
 
 Secrets, vulnerability scanning, authentication, and security operations.
 
-72 servers.
+73 servers.
 
 - **<a href="https://github.com/CakeRepository/1Password-MCP" target="_blank" rel="noopener noreferrer">1Password MCP Server</a>** `Go` — Community-maintained integration for accessing 1Password vault items in agent workflows.  
   `secrets` `passwords` `vault`
@@ -58,6 +58,8 @@ Secrets, vulnerability scanning, authentication, and security operations.
   `identity-verification` `kyc` `mcp` `sandbox`
 - **<a href="https://github.com/argus-forge/grounded-screen" target="_blank" rel="noopener noreferrer">grounded-screen</a>** `Python` — Two paid tools, Grounded Extract at 0.005 USDC per call and Grounded Screen at 0.003 USDC per call, paid per call over x402.  
   `security` `x402`
+- **<a href="https://github.com/HailBytes/security-mcp" target="_blank" rel="noopener noreferrer">HailBytes Security MCP</a>** `Official` `TypeScript` — Read-only security tools for CVSS scoring, CVE lookup with CISA KEV and EPSS, SBOM scanning and diffing, security header and CSP grading, SPF/DKIM/DMARC checks, pentest scope checks and MCP config scanning.  
+  `security` `vulnerability-management` `sbom` `email-security` `remote`
 - **<a href="https://hanria.ai" target="_blank" rel="noopener noreferrer">HANRIA Mandate Check</a>** `Official` `JavaScript` — Free, advisory pre-action check: check_action returns permit, deny or escalate for a proposed agent action against a mandate, with the governing clause and an Ed25519-signed receipt, and validate_mandate checks a mandate for errors.  
   `mandates` `authorization` `agent-safety` `receipts` `remote`
 - **<a href="https://github.com/inamprotocol/inam-protocol/tree/main/mcp" target="_blank" rel="noopener noreferrer">INAM Protocol</a>** `Official` `TypeScript` — Look up an AI agent's reputation built only from work both parties signed, and check its x402 payTo wallet before paying it; draft and countersign Execution Receipts. (<a href="https://github.com/inamprotocol/inam-protocol" target="_blank" rel="noopener noreferrer">source</a>)  
