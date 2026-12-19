@@ -4,7 +4,7 @@
 
 Helpful utilities, templates, and starter servers for learning MCP.
 
-108 servers.
+109 servers.
 
 - **<a href="https://www.npmjs.com/package/@500toolbox/mcp" target="_blank" rel="noopener noreferrer">500Toolbox</a>** `Official` `JavaScript` — Hosted MCP server exposing 30 tools for PDF and image processing, file and data conversion, web and SEO checks, text and developer utilities, and calculators.  
   `pdf` `image-processing` `file-conversion` `seo` `calculators`
@@ -82,6 +82,8 @@ Helpful utilities, templates, and starter servers for learning MCP.
   `holidays` `business-days` `calendar` `sla` `remote`
 - **<a href="https://www.profilfoto-ki.de/mcp/" target="_blank" rel="noopener noreferrer">Headshot Photo Check</a>** `Official` `TypeScript` — Checks the technical quality of a profile or job-application photo (resolution, crop, format; brightness, contrast, sharpness when pixels are analysed) and returns a score and prioritised tips. (<a href="https://github.com/TRW123123/bewerbungsfoto-check-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `image` `headshot` `photo-quality` `linkedin` `remote`
+- **<a href="https://healthvietnam.com/en/ai-agent" target="_blank" rel="noopener noreferrer">Health Vietnam</a>** `Official` `Other` — Remote MCP server for 8-language medical search, a knowledge graph across 28 specialties, and WHO Asia-Pacific clinical calculators. (<a href="https://github.com/healthvietnam/healthvietnam.com" target="_blank" rel="noopener noreferrer">source</a>)  
+  `healthcare` `medical` `clinical-calculators` `remote`
 - **<a href="https://heightpair.com/llms-full.txt" target="_blank" rel="noopener noreferrer">HeightPair</a>** `Official` `TypeScript` — Compare heights, convert units, calculate reference-based height percentiles, and look up sourced dimensions.  
   `height` `units` `percentiles` `remote`
 - **<a href="https://www.heyfonts.com/docs/" target="_blank" rel="noopener noreferrer">Hey Fonts</a>** `Official` `PHP` — Searches 25,000+ free fonts by style, language and license, and shows whether each can be used in logos, products, ads or client work. (<a href="https://github.com/cristiangguasch/heyfonts-mcp" target="_blank" rel="noopener noreferrer">source</a>)  

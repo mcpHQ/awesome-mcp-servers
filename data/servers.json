@@ -19858,6 +19858,33 @@
     "verified": "2026-12-19"
   },
   {
+    "name": "Health Vietnam",
+    "url": "https://healthvietnam.com/en/ai-agent",
+    "description": "Remote MCP server for 8-language medical search, a knowledge graph across 28 specialties, and WHO Asia-Pacific clinical calculators.",
+    "category": "utilities-and-examples",
+    "language": "Other",
+    "provider": "Health Vietnam",
+    "tags": [
+      "healthcare",
+      "medical",
+      "clinical-calculators",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/healthvietnam/healthvietnam.com",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://healthvietnam.com/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "verified": "2026-12-19"
+  },
+  {
     "name": "Drug Patent Expiration Tracker by Ghost Reports",
     "url": "https://cliffs.ghostreports.com/api",
     "description": "Hosted MCP server and JSON API for US drug and biologic patent and exclusivity expiry dates, Paragraph IV certifications and a computed cliff date per FDA application, with source file dates and hashes.",
