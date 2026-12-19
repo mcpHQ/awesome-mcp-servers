@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1813 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1814 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -21324,6 +21324,23 @@ Read-only prop firm data: payouts counted from public blockchain transfers, firm
 - Auth: api-key
 - Install: npx fundedlytics-mcp
 - Streamable HTTP endpoint: https://fundedlytics.com/mcp
+
+### FundedThisWeek
+
+Zero-dependency Python MCP server exposing daily verified U.S. SEC EDGAR Form D operating startup raises with fund noise stripped and live ATS hiring counts.
+
+- URL: https://fundedthisweek.com
+- Language: Python
+- Provider: FundedThisWeek
+- Backing: vendor
+- Tags: sec-edgar, startup-funding, form-d, venture-capital, stdio
+- Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/DPWonder/fundedthisweek-open-data
+- Pricing: free
+- Transport: stdio
+- Auth: none
+- Install: uvx git+https://github.com/DPWonder/fundedthisweek-open-data
+- Verified: 2026-12-19
 
 ### GC Airport Transfers
 

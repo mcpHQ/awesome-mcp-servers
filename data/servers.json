@@ -21301,6 +21301,35 @@
     "backing": "vendor"
   },
   {
+    "name": "FundedThisWeek",
+    "url": "https://fundedthisweek.com",
+    "description": "Zero-dependency Python MCP server exposing daily verified U.S. SEC EDGAR Form D operating startup raises with fund noise stripped and live ATS hiring counts.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Python",
+    "provider": "FundedThisWeek",
+    "tags": [
+      "sec-edgar",
+      "startup-funding",
+      "form-d",
+      "venture-capital",
+      "stdio"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/DPWonder/fundedthisweek-open-data",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "uvx",
+      "package": "git+https://github.com/DPWonder/fundedthisweek-open-data"
+    },
+    "auth": [
+      "none"
+    ],
+    "verified": "2026-12-19"
+  },
+  {
     "name": "MCP Security Token Auditor",
     "url": "https://github.com/xiaomo945/mcp-security-token-auditor",
     "description": "Zero-trust MIT Node.js stdio and Apify remote MCP server auditing mcp.json least-privilege scopes, leaked API tokens (masked SHA-256 digests), ANSI/base64 tool-poisoning signals, and prompt-cache waste.",
