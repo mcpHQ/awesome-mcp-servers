@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-375 servers.
+376 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Official` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -704,6 +704,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `twitter` `sponsorship` `creators` `remote`
 - **<a href="https://traxy.ai/linkedin-mcp" target="_blank" rel="noopener noreferrer">traxy</a>** `Official` `TypeScript` — Find B2B leads that match an ideal customer profile, do ICP prospecting, and draft LinkedIn and email outbound. (<a href="https://github.com/traxy-ai/traxy-plugin" target="_blank" rel="noopener noreferrer">source</a>)  
   `leads` `linkedin` `outbound` `gtm` `remote`
+- **<a href="https://mcp.treatmentswise.com/" target="_blank" rel="noopener noreferrer">TreatmentsWise MCP Server</a>** `Official` `TypeScript` — Read-only comparison of US telehealth providers (weight loss/GLP-1, ED, TRT/HRT, hair loss) from TreatmentsWise's independent reviews: prices, billing cycles, cancellation and refund terms, methodology. (<a href="https://github.com/madrank8/treatmentswise-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `telehealth` `comparison` `reviews` `remote`
 - **<a href="https://truo.com.au/docs" target="_blank" rel="noopener noreferrer">Truo</a>** `Official` `TypeScript` — Remote MCP that lets Australian households ask Claude or ChatGPT about their own bank accounts under the Consumer Data Right, read-only at the bank.  
   `australia` `banking` `cdr` `remote` `oauth`
 - **<a href="https://github.com/LMSlay/tubetext-mcp/tree/main/registry/ecommerce-prices" target="_blank" rel="noopener noreferrer">TubeText E-commerce Prices: Amazon, Taobao, AliExpress, Idealo</a>** `Official` `Other` — Products, prices and sellers from Amazon, Taobao/Tmall, AliExpress, TikTok Shop and Idealo (EU). Hosted on Apify (OAuth), pay per result. (<a href="https://github.com/LMSlay/tubetext-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
