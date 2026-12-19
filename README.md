@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-[![Servers](https://img.shields.io/badge/servers-1556-brightgreen)](#catalog)
+[![Servers](https://img.shields.io/badge/servers-1557-brightgreen)](#catalog)
 [![GitHub stars](https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github)](https://github.com/mcpHQ/awesome-mcp-servers/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers)](https://github.com/mcpHQ/awesome-mcp-servers/commits/main)
 [![Link check](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg)](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml)
@@ -43,7 +43,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 
 - [Official and Reference Servers](#official-and-reference) (11)
 - [Databases and Storage](#databases-and-storage) (20)
-- [Developer Tools and Code Intelligence](#developer-tools-and-code-intelligence) (164)
+- [Developer Tools and Code Intelligence](#developer-tools-and-code-intelligence) (165)
 - [Browsers, Search, and Web Automation](#browsers-search-and-web-automation) (168)
 - [Filesystems and Documents](#filesystems-and-documents) (50)
 - [Cloud and Infrastructure](#cloud-and-infrastructure) (53)
@@ -360,6 +360,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `accessibility` `wcag` `design-qa` `qa` `issue-tracking`
 - **[Persqo](https://github.com/YaakovTzedek/persqo-mcp)** `Official` `JavaScript` — AI personas test a web app in a real browser and return findings and fix prompts; start runs, read findings, and pull fix prompts from MCP clients.  
   `testing` `qa` `usability` `remote`
+- **[Pitstop](https://github.com/jackpas23/pitstop)** `Official` `Python` — Check progress and handoff state in one local Claude Code task queue. An optional tool reads the current task title and prompt.  
+  `claude-code` `task-queue` `local` `read-only`
 - **[Playbook MCP](https://playbookmcp.com)** `Official` `Other` — Hosted MCP server with field-tested playbooks on launching, growing and shipping software that a coding agent can list, search and read chapter by chapter. ([source](https://github.com/HalberdLLC/playbook-plugin))  
   `playbooks` `agent-skills` `devtools` `remote`
 - **[pluginscope](https://github.com/SalyyS1/pluginscope)** `Kotlin` — Static bytecode, shading collision, ASM dataflow leak, and paper-plugin.yml dependency auditor MCP server for Minecraft Paper and Folia plugins.  
