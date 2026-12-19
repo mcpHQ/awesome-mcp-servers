@@ -21103,6 +21103,34 @@
     "backing": "vendor"
   },
   {
+    "name": "EazyReader",
+    "url": "https://eazyreader.ai/agents/setup/",
+    "description": "Hosted MCP server that lets an agent show long Markdown in a reading view, make an Open in EazyReader link, or publish an unlisted link that expires. Streamable HTTP, no sign-in.",
+    "category": "communication-and-productivity",
+    "language": "Other",
+    "provider": "EazyReader",
+    "tags": [
+      "markdown",
+      "reading",
+      "documents",
+      "remote"
+    ],
+    "repository": "https://github.com/Chiadok/eazyreader",
+    "license": "proprietary",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://eazyreader.ai/mcp"
+    },
+    "verified": "2026-12-19",
+    "backing": "vendor"
+  },
+  {
     "name": "Nordtally",
     "url": "https://nordtally.com/docs/mcp",
     "description": "Cookieless web analytics MCP: list sites, read totals, time series and breakdowns, and set up sites when write access is granted.",

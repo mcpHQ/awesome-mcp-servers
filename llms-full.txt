@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1798 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1799 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -8168,6 +8168,24 @@ Local-first MCP server for EasyMail Pro that lets AI assistants search, read, ex
 - Transport: stdio
 - Auth: api-key
 - Install: npx @easymailpro/mcp
+
+### EazyReader
+
+Hosted MCP server that lets an agent show long Markdown in a reading view, make an Open in EazyReader link, or publish an unlisted link that expires. Streamable HTTP, no sign-in.
+
+- URL: https://eazyreader.ai/agents/setup/
+- Language: Other
+- Provider: EazyReader
+- Backing: vendor
+- Tags: markdown, reading, documents, remote
+- Category: Communication and Productivity
+- Repository: https://github.com/Chiadok/eazyreader
+- License: proprietary
+- Pricing: free
+- Transport: streamable-http
+- Auth: none
+- Verified: 2026-12-19
+- Streamable HTTP endpoint: https://eazyreader.ai/mcp
 
 ### EdgePost
 
