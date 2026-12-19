@@ -21245,6 +21245,33 @@
     "backing": "vendor"
   },
   {
+    "name": "Dryvn Pro",
+    "url": "https://github.com/brentmelsom1005-max/dryvn-pro-mcp",
+    "description": "Check jobs, estimates, tasks and invoices for trades contractors and prepare quotes and follow-ups in Dryvn Pro.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "Dryvn AI Inc.",
+    "tags": [
+      "construction",
+      "contractors",
+      "estimates",
+      "invoices"
+    ],
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.dryvn.ca/mcp"
+    },
+    "repository": "https://github.com/brentmelsom1005-max/dryvn-pro-mcp",
+    "pricing": "paid",
+    "verified": "2026-12-19",
+    "backing": "vendor"
+  },
+  {
     "name": "Claude Codex MCP",
     "url": "https://github.com/x0doit/claude-codex-mcp",
     "description": "Local bridge from Claude Code and Claude Desktop to the OpenAI Codex desktop app for image generation and edits with verified transparency, GIF/APNG animations, second opinions, and delegated tasks through a ChatGPT account (no API key).",

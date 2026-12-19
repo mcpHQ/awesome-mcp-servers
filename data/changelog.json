@@ -249,6 +249,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Dryvn Pro",
+        "backing": "vendor"
+      },
+      {
         "name": "DutyMeter MCP",
         "backing": "vendor"
       },
