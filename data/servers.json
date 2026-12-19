@@ -18957,6 +18957,34 @@
     ]
   },
   {
+    "name": "FindMyBedding",
+    "url": "https://findmybedding.com/mcp",
+    "description": "Remote read-only server for finding bedding on AliExpress by exact bed size in any language, with prices for the delivery country and honest labels, plus a mattress size converter between countries and the site's guides.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "FindMyBedding",
+    "tags": [
+      "bedding",
+      "size-converter",
+      "shopping",
+      "aliexpress",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/skazi1976/findmybedding",
+    "license": "MIT",
+    "pricing": "free",
+    "endpoints": {
+      "streamableHttp": "https://findmybedding.com/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "EuroInvoice Shield MCP",
     "url": "https://github.com/velagridlabs/eu-einvoice-mcp",
     "description": "Validate EU e-invoice XML against EN 16931 and national rules (XRechnung, KSeF FA(2)/FA(3), Facturae, Veri*factu; Factur-X/ZUGFeRD at EN 16931 core level) with rule IDs, fix guidance and offline format detection.",
@@ -28429,35 +28457,7 @@
     "auth": [
       "none"
     ]
-  },  {
-    "name": "FindMyBedding",
-    "url": "https://findmybedding.com/mcp",
-    "description": "Remote read-only server for finding bedding on AliExpress by exact bed size in any language, with prices for the delivery country and honest labels, plus a mattress size converter between countries and the site's guides.",
-    "category": "finance-commerce-and-business-apps",
-    "language": "JavaScript",
-    "provider": "FindMyBedding",
-    "tags": [
-      "bedding",
-      "size-converter",
-      "shopping",
-      "aliexpress",
-      "remote"
-    ],
-    "official": false,
-    "repository": "https://github.com/skazi1976/findmybedding",
-    "license": "MIT",
-    "pricing": "free",
-    "endpoints": {
-      "streamableHttp": "https://findmybedding.com/mcp"
-    },
-    "transport": [
-      "streamable-http"
-    ],
-    "auth": [
-      "none"
-    ]
   },
-
   {
     "name": "ClipLink MCP",
     "url": "https://apps.xfeixie.com/cliplink/",

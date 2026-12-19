@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-353 servers.
+354 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Official` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -248,6 +248,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `finance` `accounting` `cash-flow` `banking`
 - **<a href="https://mcp.finder.work" target="_blank" rel="noopener noreferrer">Finder Jobs</a>** `Official` `Python` — Job vacancies and salary stats for Russia, Kazakhstan, Belarus, Kyrgyzstan, Germany, France, Belgium, Switzerland, Sweden and Indonesia. Free, read-only, no auth.  
   `jobs` `salaries` `vacancies` `remote`
+- **<a href="https://findmybedding.com/mcp" target="_blank" rel="noopener noreferrer">FindMyBedding</a>** `Official` `Other` — Remote read-only server for finding bedding on AliExpress by exact bed size in any language, with prices for the delivery country and honest labels, plus a mattress size converter between countries and the site's guides. (<a href="https://github.com/skazi1976/findmybedding" target="_blank" rel="noopener noreferrer">source</a>)  
+  `bedding` `size-converter` `shopping` `aliexpress` `remote`
 - **<a href="https://www.finerxfinder.com/en/connect" target="_blank" rel="noopener noreferrer">FineRx</a>** `Official` `Python` — Observed US prescription prices by pharmacy chain with the date seen, the free FineRx discount card and US equivalents of foreign-brand medicines, in 12 languages; an independent comparison service, not insurance or medical advice. (<a href="https://github.com/andrewfinerx/finerx-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `drug-prices` `pharmacy` `healthcare` `discount-card` `multilingual`
 - **<a href="https://finhot.wangdada8208.xyz/api/v1/agent" target="_blank" rel="noopener noreferrer">FinHot</a>** `Official` `Other` — Read-only bilingual finance news server covering China and global markets with hot topics, curated items, daily/weekly/monthly briefs, event timelines, search, and story details. (<a href="https://github.com/wangdada8208/finhot-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
