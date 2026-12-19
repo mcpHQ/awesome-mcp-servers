@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1715 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1716 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -24565,6 +24565,24 @@ Generate PDFs, screenshots, images, QR codes and short links, and validate email
 - Transport: streamable-http
 - Auth: oauth, api-key
 - Streamable HTTP endpoint: https://onesimpleapi.com/mcp
+
+### papergarden
+
+Hosted MCP server for making a personalized illustrated book in a chat, with the people in it painted from your photos, and ordering it as a printed hardcover.
+
+- URL: https://papergarden.ai/skill.md
+- Language: Other
+- Provider: papergarden
+- Official: yes
+- Tags: illustrated-books, image-generation, print-on-demand, remote
+- Category: Utilities and Examples
+- Repository: https://github.com/ocluf/papergarden-mcp
+- License: MIT
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: oauth
+- Verified: 2026-12-19
+- Streamable HTTP endpoint: https://papergarden.ai/mcp
 
 ### Patzer
 
