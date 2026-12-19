@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-<a href="#catalog"><img src="https://img.shields.io/badge/servers-1692-brightgreen" alt="Servers"></a>
+<a href="#catalog"><img src="https://img.shields.io/badge/servers-1693-brightgreen" alt="Servers"></a>
 <a href="https://github.com/mcpHQ/awesome-mcp-servers" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github" alt="GitHub stars"></a>
 <a href="https://github.com/mcpHQ/awesome-mcp-servers/commits/main" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers" alt="Last commit"></a>
 <a href="https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml" target="_blank" rel="noopener noreferrer"><img src="https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg" alt="Link check"></a>
@@ -41,12 +41,12 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 
 ## Catalog
 
-1692 servers across 14 categories. Open a category for the full list, or search the <a href="https://mcphq.org/" target="_blank" rel="noopener noreferrer">mcpHQ directory</a>.
+1693 servers across 14 categories. Open a category for the full list, or search the <a href="https://mcphq.org/" target="_blank" rel="noopener noreferrer">mcpHQ directory</a>.
 
 - <a id="official-and-reference"></a>🛡️ <a href="catalog/official-and-reference.md" target="_blank" rel="noopener noreferrer">Official and Reference Servers</a> (11)
 - <a id="databases-and-storage"></a>🗄️ <a href="catalog/databases-and-storage.md" target="_blank" rel="noopener noreferrer">Databases and Storage</a> (21)
 - <a id="developer-tools-and-code-intelligence"></a>🛠️ <a href="catalog/developer-tools-and-code-intelligence.md" target="_blank" rel="noopener noreferrer">Developer Tools and Code Intelligence</a> (173)
-- <a id="browsers-search-and-web-automation"></a>🌐 <a href="catalog/browsers-search-and-web-automation.md" target="_blank" rel="noopener noreferrer">Browsers, Search, and Web Automation</a> (179)
+- <a id="browsers-search-and-web-automation"></a>🌐 <a href="catalog/browsers-search-and-web-automation.md" target="_blank" rel="noopener noreferrer">Browsers, Search, and Web Automation</a> (180)
 - <a id="filesystems-and-documents"></a>📁 <a href="catalog/filesystems-and-documents.md" target="_blank" rel="noopener noreferrer">Filesystems and Documents</a> (55)
 - <a id="cloud-and-infrastructure"></a>☁️ <a href="catalog/cloud-and-infrastructure.md" target="_blank" rel="noopener noreferrer">Cloud and Infrastructure</a> (59)
 - <a id="communication-and-productivity"></a>💬 <a href="catalog/communication-and-productivity.md" target="_blank" rel="noopener noreferrer">Communication and Productivity</a> (242)

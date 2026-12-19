@@ -4,7 +4,7 @@
 
 Browse the web, scrape content, search, and automate browser interactions.
 
-179 servers.
+180 servers.
 
 - **<a href="https://github.com/2captcha/2captcha-mcp" target="_blank" rel="noopener noreferrer">2Captcha MCP</a>** `Official` `JavaScript` — Scrape pages past anti-bot protection, parse marketplaces into JSON, automate a browser, and solve CAPTCHAs.  
   `scraping` `web` `browser-automation` `captcha`
@@ -162,6 +162,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `travel` `destinations` `places` `remote` `read-only`
 - **<a href="https://greenai.guide/for-ai-agents/" target="_blank" rel="noopener noreferrer">greenai.guide</a>** `Official` `Other` — Hosted, read-only MCP server for greenai.guide: plain-English green AI guides, how-to answers and free directories of courses, PhDs, research and funding for cutting AI's energy, carbon and water footprint.  
   `sustainability` `green-ai` `education` `research` `remote`
+- **<a href="https://gripui.com" target="_blank" rel="noopener noreferrer">gripui</a>** `Official` `Other` — Local CLI and stdio MCP server driving local Chrome (CDP) or Firefox (WebDriver BiDi) with numbered refs and mid-run human handoff for logins and 2FA. Paid ($129/yr Solo Dev, $499/yr Pro Runner; no free tier). (<a href="https://github.com/DO-SAY-GO/gripui" target="_blank" rel="noopener noreferrer">source</a>)  
+  `browser-automation` `chrome` `firefox` `cdp` `cli`
 - **<a href="https://groundsocial.dev/docs/mcp" target="_blank" rel="noopener noreferrer">Groundsocial</a>** `Official` `TypeScript` — Read public data from 77 platforms (Reddit, X, TikTok, Instagram, YouTube, LinkedIn, Google, Amazon) as each platform's own JSON. Remote Streamable HTTP at https://api.groundsocial.dev/mcp. (<a href="https://github.com/shivanshmehendiratta/groundsocial-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `social-media` `scraping` `reddit` `search` `remote`
 - **<a href="https://h1dr4.dev/docs.md" target="_blank" rel="noopener noreferrer">H1DR4</a>** `Official` `JavaScript` — Hosted MCP server for finding public investigation reports, reading source-linked evidence and comparing sampled street-incident data by area. Public case reads require no account, and advanced research uses prepaid credits. (<a href="https://github.com/nativ3ai/H1DR4" target="_blank" rel="noopener noreferrer">source</a>)  

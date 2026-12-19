@@ -19499,6 +19499,28 @@
     "license": "MIT"
   },
   {
+    "name": "gripui",
+    "url": "https://gripui.com",
+    "description": "Local CLI and stdio MCP server driving local Chrome (CDP) or Firefox (WebDriver BiDi) with numbered refs and mid-run human handoff for logins and 2FA. Paid ($129/yr Solo Dev, $499/yr Pro Runner; no free tier).",
+    "category": "browsers-search-and-web-automation",
+    "language": "Other",
+    "provider": "DOSAYGO",
+    "tags": [
+      "browser-automation",
+      "chrome",
+      "firefox",
+      "cdp",
+      "cli"
+    ],
+    "official": true,
+    "repository": "https://github.com/DO-SAY-GO/gripui",
+    "license": "proprietary",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ]
+  },
+  {
     "name": "RuleForge MCP",
     "url": "https://github.com/Dreamt-Deer-Waking-Fish/ruleforge-mcp",
     "description": "Local stdio MCP server and CI CLI that audits .cursor/rules, CLAUDE.md, AGENTS.md, and mcp.json for rule conflicts, token bloat, missing guardrails, and leaked secrets.",
