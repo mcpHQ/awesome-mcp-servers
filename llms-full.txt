@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1755 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1756 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -23962,6 +23962,24 @@ Official remote MCP server for Workspace369: manage CRM clients, proposals signe
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://mcp.workspace369.com/mcp
+
+### ZapToll
+
+Pay-per-call MCP server for web pages, market prices, SEC filings, economic data, and property risk, with prepaid credits.
+
+- URL: https://zaptoll.com
+- Language: JavaScript
+- Provider: Northwest Enterprises Inc
+- Official: yes
+- Tags: sec-filings, market-data, web-reading, pay-per-call, remote
+- Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/agrandrey-sys/zaptoll
+- License: MIT
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: api-key
+- Verified: 2026-12-19
+- Streamable HTTP endpoint: https://zaptoll.com/mcp
 
 ### ZeroAi MCP
 
