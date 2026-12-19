@@ -3687,18 +3687,20 @@ Read-only UK B2B technology provider directory (20,000+ cloud, MSP, cybersecurit
 
 ### computer-use-mini
 
-Single-binary Rust MCP server uniting cross-platform desktop accessibility control, signed-in Chrome MV3 automation with incremental ARIA+DOM diffs, shell/PTY, and filesystem tools in 21 tools.
+Open-source Rust MCP server and Chrome extension for background control of a signed-in Chrome browser, desktop apps, terminal PTYs, and the filesystem.
 
-- URL: https://github.com/joenayer/computer-use-mini
+- URL: https://joenayer.github.io/computer-use-mini/
 - Language: Rust
 - Provider: joenayer
 - Official: no
 - Tags: browser-automation, computer-use, chrome-extension, desktop-automation, rust
 - Category: Browsers, Search, and Web Automation
+- Repository: https://github.com/joenayer/computer-use-mini
 - License: MIT
 - Pricing: free
 - Transport: stdio, streamable-http
 - Auth: none
+- Verified: 2026-12-19
 
 ### ContHunt
 

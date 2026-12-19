@@ -108,7 +108,7 @@ Browse the web, scrape content, search, and automate browser interactions.
   `company` `social` `presence` `apify` `mamba-labs`
 - **<a href="https://github.com/danielctc/comparethecloud-mcp" target="_blank" rel="noopener noreferrer">Compare the Cloud</a>** `Official` `TypeScript` — Read-only UK B2B technology provider directory (20,000+ cloud, MSP, cybersecurity and AI vendors) with Compare the Cloud articles, news and expert opinion, through 10 search and lookup tools.  
   `directory` `b2b` `uk` `cloud` `remote`
-- **<a href="https://github.com/joenayer/computer-use-mini" target="_blank" rel="noopener noreferrer">computer-use-mini</a>** `Rust` — Single-binary Rust MCP server uniting cross-platform desktop accessibility control, signed-in Chrome MV3 automation with incremental ARIA+DOM diffs, shell/PTY, and filesystem tools in 21 tools.  
+- **<a href="https://joenayer.github.io/computer-use-mini/" target="_blank" rel="noopener noreferrer">computer-use-mini</a>** `Rust` — Open-source Rust MCP server and Chrome extension for background control of a signed-in Chrome browser, desktop apps, terminal PTYs, and the filesystem. (<a href="https://github.com/joenayer/computer-use-mini" target="_blank" rel="noopener noreferrer">source</a>)  
   `browser-automation` `computer-use` `chrome-extension` `desktop-automation` `rust`
 - **<a href="https://github.com/Synthenova/conthunt-mcp" target="_blank" rel="noopener noreferrer">ContHunt</a>** `Official` `Other` — Discover and research viral social content on TikTok, Instagram Reels, and YouTube Shorts.  
   `social` `content` `research` `tiktok`
