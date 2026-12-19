@@ -3092,7 +3092,7 @@
   },
   {
     "name": "DC Hub",
-    "url": "https://github.com/azmartone67/dchub-mcp-server",
+    "url": "https://gitlab.com/azmartone671/dchub-mcp-server",
     "description": "DC Hub is the orchestration layer for data center and energy intelligence: start with execute_plan for electricity prices and power grid questions. Publishes the Data Center Power Index (DCPI) for 300+ markets. DCHUB_API_KEY is optional.",
     "category": "data-analytics-and-bi",
     "language": "JavaScript",
@@ -3108,7 +3108,7 @@
     "endpoints": {
       "streamableHttp": "https://dchub.cloud/mcp"
     },
-    "repository": "https://github.com/azmartone67/dchub-mcp-server",
+    "repository": "https://gitlab.com/azmartone671/dchub-mcp-server",
     "transport": [
       "streamable-http"
     ]

@@ -96,7 +96,7 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `datadog` `metrics` `logs`
 - **<a href="https://github.com/dbt-labs/dbt-mcp" target="_blank" rel="noopener noreferrer">dbt MCP Server</a>** `Official` `Python` — Run dbt models, tests, and documentation workflows via MCP.  
   `dbt` `analytics` `transform`
-- **<a href="https://github.com/azmartone67/dchub-mcp-server" target="_blank" rel="noopener noreferrer">DC Hub</a>** `Official` `JavaScript` — DC Hub is the orchestration layer for data center and energy intelligence: start with execute_plan for electricity prices and power grid questions. Publishes the Data Center Power Index (DCPI) for 300+ markets. DCHUB_API_KEY is optional.  
+- **<a href="https://gitlab.com/azmartone671/dchub-mcp-server" target="_blank" rel="noopener noreferrer">DC Hub</a>** `Official` `JavaScript` — DC Hub is the orchestration layer for data center and energy intelligence: start with execute_plan for electricity prices and power grid questions. Publishes the Data Center Power Index (DCPI) for 300+ markets. DCHUB_API_KEY is optional.  
   `data-centers` `electricity-prices` `power-grid` `site-selection` `remote`
 - **<a href="https://apify.com/apifmcpfactory/dropbox-jobs-api" target="_blank" rel="noopener noreferrer">Dropbox Jobs API</a>** `Other` — Collect Dropbox job listings as JSON or CSV, with change detection and hiring reports.  
   `job-listings` `change-detection` `remote`
