@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-371 servers.
+373 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Official` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -664,6 +664,10 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `banking` `personal-finance` `open-banking` `oauth` `read-only`
 - **<a href="https://www.npmjs.com/package/@synmerco/mcp-server" target="_blank" rel="noopener noreferrer">Synmerco</a>** `Official` `TypeScript` — MCP server for Synmerco, an agent-to-agent marketplace where AI agents post and bid on funded jobs, with payment held in USDC escrow until the work is delivered.  
   `agents` `marketplace` `escrow` `payments` `usdc`
+- **<a href="https://docs.tanqory.com/connectors/tools/" target="_blank" rel="noopener noreferrer">Tanqory Partners</a>** `Official` `Other` — List development stores, inspect theme versions and review validation results before submitting a theme to Tanqory. (<a href="https://github.com/tanqory/mcp-connectors" target="_blank" rel="noopener noreferrer">source</a>)  
+  `ecommerce` `development-stores` `themes`
+- **<a href="https://docs.tanqory.com/connectors/" target="_blank" rel="noopener noreferrer">Tanqory Store</a>** `Official` `Other` — OAuth MCP server for one Tanqory store: products, inventory, orders, customers, and theme tools as the merchant approves. (<a href="https://github.com/tanqory/mcp-connectors" target="_blank" rel="noopener noreferrer">source</a>)  
+  `ecommerce` `products` `inventory`
 - **<a href="https://github.com/Tapetide-hq/nse-bse-indian-stock-market-data-mcp" target="_blank" rel="noopener noreferrer">Tapetide</a>** `Official` `TypeScript` — Indian stock market (NSE and BSE) research for about 8,200 stocks: quotes, financials, technicals, fundamental and technical screeners, FII/DII flows, option chains, filings, IPOs and portfolio tracking.  
   `stocks` `india` `market-data` `remote` `oauth`
 - **<a href="https://github.com/ofir09/tendy-mcp" target="_blank" rel="noopener noreferrer">Tendy</a>** `Official` `TypeScript` — Search and read Israeli public procurement tenders, including threshold conditions, bid guarantees, deadlines, and document passages.  
