@@ -4,7 +4,7 @@
 
 Analytics platforms, monitoring, and business intelligence tooling.
 
-216 servers.
+217 servers.
 
 - **<a href="https://github.com/10ml-com/perfume-finder-mcp" target="_blank" rel="noopener noreferrer">10ML Perfume Finder</a>** `Official` `Other` — Free perfume knowledge for AI assistants: notes, accords and families for 6,000+ perfumes, similar scents and decant prices. Remote, read-only, no key.  
   `perfume` `fragrance` `reference-data` `remote`
@@ -214,6 +214,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `reddit` `audience-research` `subreddits` `analytics` `remote`
 - **<a href="https://www.land-axis.com/conector-ia" target="_blank" rel="noopener noreferrer">LandAxis</a>** `Official` `TypeScript` — Hosted MCP server with zoning and lot data for Curitiba, Brazil: look up a lot by address or tax ID, its zoning parameters, outorga onerosa simulation, neighboring lots and average price per m².  
   `real-estate` `zoning` `urban-planning` `brazil` `remote`
+- **<a href="https://lansary.com/agents/" target="_blank" rel="noopener noreferrer">Lansary Company Intelligence</a>** `Official` `Other` — Hosted company intelligence on 328,886 companies across 29 sectors: dossiers, events, contracts, grants and subsidies, patents and IP, officers, filings and screening.  
+  `company-intelligence` `company-data` `due-diligence` `patents` `remote`
 - **<a href="https://leadli.me/en/guides/mcp-server" target="_blank" rel="noopener noreferrer">leadli.me</a>** `Official` `TypeScript` — Connects AI assistants to subscriber reports and Meta/TikTok ad attribution for Telegram channels and bots, with an organization API key.  
   `telegram` `ad-attribution` `analytics` `marketing` `remote`
 - **<a href="https://linkdr.com/docs/mcp" target="_blank" rel="noopener noreferrer">LinkDR</a>** `Official` `TypeScript` — Domain rating and backlink research, SERP and keyword analysis, AI search visibility checks, publisher site approvals, and managed backlink ordering. (<a href="https://github.com/Illyism/linkdr-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
