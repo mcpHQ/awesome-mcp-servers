@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1747 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1750 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and an official flag. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -380,6 +380,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [RecordHTML](https://recordhtml.com/mcp): Record public web pages or HTML5 creatives (banners, ads, animations) to MP4, WebM or GIF in a real browser and get a signed video link; remote Streamable HTTP with OAuth 2.1 or an API key. (TypeScript, official)
 - [Reddit Thread Evidence Review](https://apify.com/apifmcpfactory/reddit-thread-evidence-review): Find Reddit threads cited by Wikipedia or compare metrics in authorised dated datasets. (Other)
 - [RequestProduct](https://www.requestproduct.com/agents): Find software that fits a need from a community directory of product requests, ranked by how many real requests each product solved, and browse what people are asking for. (Other, official)
+- [Research Agent by Nova (CIVAI)](https://nova.civai.co/agent/research-agent): Hosted MCP server that runs multi-step web research on a question and turns the findings into a written report with sources. (Other, official)
 - [Rolês em SP](https://rolesemsp.com.br/connect.md): Curated São Paulo cultural outing discovery through a hosted MCP endpoint requiring OAuth. (JavaScript, official)
 - [Ruin Everything](https://github.com/yuki4266/ruin-everything): Inspects application verification prompts in local Chrome and retrieves saved Ashby submission receipts by job URL. (Python)
 - [Scrape.ly](https://scrape.ly/docs/mcp): Search 500+ ready-made web scrapers, run them in the cloud and read their structured results, logs and datasets. (Python, official)
@@ -473,6 +474,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Pagelive MCP Server](https://pagelive.io/mcp): Publish HTML that Claude builds as a private, view-tracked link, then update it, read views and answer comments. (TypeScript, official)
 - [PANO Design Inspiration MCP](https://pano.vasa.works/mcp): Search tagged design references from the PANO library and save them to moodboards from an AI assistant. (Python, official)
 - [PDF & Image to Markdown/Text (Apify Actors)](https://github.com/Skaarking/pdf-to-markdown-api): Converts public text-layer PDF URLs to Markdown with page markers and detected tables, and extracts text from images with English/Spanish OCR, via two hosted Apify Actors billed per document. (JavaScript)
+- [PDF Agent by Nova (CIVAI)](https://nova.civai.co/agent/pdf-agent): Hosted MCP server that turns markdown into a PDF: preview the document first, then generate a downloadable file. (Other, official)
 - [PDF MCP Server](https://github.com/jztan/pdf-mcp): Extract text and metadata from PDF documents for analysis. (Python)
 - [PDF Toolkit](https://apify.com/apifmcpfactory/pdf-toolkit): Merge, split, compress, convert, rotate and watermark PDFs, including batch jobs. (Other)
 - [pdf-table-pull-lite](https://github.com/tidybytetools/pdf-table-pull-lite): Pulls tables out of local text PDFs as CSV text or CSV files, with no OCR and no API key. (Python)
@@ -1779,6 +1781,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [RunningCompass](https://www.runningcompass.com/): Find running events by location, date or distance and look up public race and registration details in English or German. (TypeScript, official)
 - [Seat Viewpoint MCP](https://seatvp.com/): Offline read-only MCP server to search 269+ global stadiums, arenas, and domes in 12 languages and build direct 3D seat-view and side-by-side comparison links. (TypeScript)
 - [SlickTrip](https://github.com/sliktrip/slicktrip-mcp): Live flight, hotel and seat prices, cheapest-day calendars, and price-drop and seat alerts by email or text; hosted, with OAuth sign-in. (Python, official)
+- [Slidegen Agent by Nova (CIVAI)](https://nova.civai.co/agent/slidegen-agent): Hosted MCP server that generates single images, slide graphics and sets of matching graphics from a text prompt. (Other, official)
 - [Stadiq](https://github.com/snenenenenenene/stadiq-mcp-server): Road works, De Lijn transit disruptions, air quality and briefings for any point in Flanders and Brussels. (JavaScript)
 - [Stlify AI](https://stlify.ai/3d-printing-mcp): Remote MCP server that turns one photo or one sentence into a 3D model with STL, OBJ and GLB downloads, quoting the credit price before each model and searching a free STL library. (Other, official)
 - [Symlink Data](https://github.com/kimoribot/symlink-mcp): Hosted remote MCP server for the Symlink Data API: weather, ZIP lookup, geocoding, holidays, VIN decode, recalls, FX, and tides through a free bring-your-own API key. (Python, official)

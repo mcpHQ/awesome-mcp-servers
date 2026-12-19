@@ -4,7 +4,7 @@
 
 Helpful utilities, templates, and starter servers for learning MCP.
 
-113 servers.
+114 servers.
 
 - **<a href="https://www.npmjs.com/package/@500toolbox/mcp" target="_blank" rel="noopener noreferrer">500Toolbox</a>** `Official` `JavaScript` — Hosted MCP server exposing 30 tools for PDF and image processing, file and data conversion, web and SEO checks, text and developer utilities, and calculators.  
   `pdf` `image-processing` `file-conversion` `seo` `calculators`
@@ -186,6 +186,8 @@ Helpful utilities, templates, and starter servers for learning MCP.
   `stadiums` `arenas` `concerts` `3d` `seating-charts`
 - **<a href="https://github.com/sliktrip/slicktrip-mcp" target="_blank" rel="noopener noreferrer">SlickTrip</a>** `Official` `Python` — Live flight, hotel and seat prices, cheapest-day calendars, and price-drop and seat alerts by email or text; hosted, with OAuth sign-in.  
   `travel` `flights` `hotels` `price-alerts` `oauth`
+- **<a href="https://nova.civai.co/agent/slidegen-agent" target="_blank" rel="noopener noreferrer">Slidegen Agent by Nova (CIVAI)</a>** `Official` `Other` — Hosted MCP server that generates single images, slide graphics and sets of matching graphics from a text prompt. (<a href="https://github.com/civai-technologies/slidegen-agent-mcp-by-nova-civai" target="_blank" rel="noopener noreferrer">source</a>)  
+  `images` `slides` `graphics` `remote`
 - **<a href="https://github.com/snenenenenenene/stadiq-mcp-server" target="_blank" rel="noopener noreferrer">Stadiq</a>** `JavaScript` — Road works, De Lijn transit disruptions, air quality and briefings for any point in Flanders and Brussels.  
   `traffic` `air-quality` `belgium` `transit`
 - **<a href="https://stlify.ai/3d-printing-mcp" target="_blank" rel="noopener noreferrer">Stlify AI</a>** `Official` `Other` — Remote MCP server that turns one photo or one sentence into a 3D model with STL, OBJ and GLB downloads, quoting the credit price before each model and searching a free STL library.  
