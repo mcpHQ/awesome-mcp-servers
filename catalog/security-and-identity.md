@@ -4,7 +4,7 @@
 
 Secrets, vulnerability scanning, authentication, and security operations.
 
-78 servers.
+79 servers.
 
 - **<a href="https://www.1password.dev/environments/mcp-server" target="_blank" rel="noopener noreferrer">1Password MCP Server</a>** `Vendor` `Other` — Official 1Password server for Developer Environments, secret names, and local .env mounts.  
   `secrets` `passwords` `vault`
@@ -78,6 +78,8 @@ Secrets, vulnerability scanning, authentication, and security operations.
   `sandbox` `microvm` `code-execution` `zero-trust` `agents`
 - **<a href="https://lodestarstamp.com" target="_blank" rel="noopener noreferrer">Lodestar Stamp</a>** `Vendor` `TypeScript` — Agent trust layer: a dated receipt on a named entity. REST lookup plus MCP discovery card. We attest; we do not approve the booking.  
   `trust` `receipts` `agents` `security`
+- **<a href="https://github.com/xiaomo945/mcp-security-token-auditor" target="_blank" rel="noopener noreferrer">MCP Security Token Auditor</a>** `JavaScript` — Zero-trust MIT Node.js stdio and Apify remote MCP server auditing mcp.json least-privilege scopes, leaked API tokens (masked SHA-256 digests), ANSI/base64 tool-poisoning signals, and prompt-cache waste.  
+  `mcp-security` `secret-scanning` `least-privilege` `prompt-cache` `stdio`
 - **<a href="https://mcp-shield.psyverse.fun" target="_blank" rel="noopener noreferrer">MCP Shield x402</a>** `JavaScript` — Security scanner for Streamable HTTP MCP servers and tool manifests detecting prompt-injection, hidden Unicode, SSRF risks, and missing annotations. (<a href="https://github.com/gewenbo01-debug/mcp-shield-x402" target="_blank" rel="noopener noreferrer">source</a>)  
   `mcp` `security` `audit` `prompt-injection` `remote`
 - **<a href="https://github.com/nickgeorgeseo/mcp-gatehouse" target="_blank" rel="noopener noreferrer">mcp-gatehouse</a>** `Python` — Python library that adds permission tiers, fail-closed human approval gates and a secret-redacting JSONL audit log to MCP servers built on the official SDK.  

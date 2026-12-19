@@ -21301,6 +21301,37 @@
     "backing": "vendor"
   },
   {
+    "name": "MCP Security Token Auditor",
+    "url": "https://github.com/xiaomo945/mcp-security-token-auditor",
+    "description": "Zero-trust MIT Node.js stdio and Apify remote MCP server auditing mcp.json least-privilege scopes, leaked API tokens (masked SHA-256 digests), ANSI/base64 tool-poisoning signals, and prompt-cache waste.",
+    "category": "security-and-identity",
+    "language": "JavaScript",
+    "provider": "Hippo AI Operations",
+    "tags": [
+      "mcp-security",
+      "secret-scanning",
+      "least-privilege",
+      "prompt-cache",
+      "stdio"
+    ],
+    "repository": "https://github.com/xiaomo945/mcp-security-token-auditor",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "auth": [
+      "none",
+      "api-key"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com/?actors=flyinghippo/mcp-security-token-auditor"
+    },
+    "backing": "community",
+    "verified": "2026-12-19"
+  },
+  {
     "name": "Vlaander engine catalogue",
     "url": "https://www.vlaander.com/llms.txt",
     "description": "Read-only catalogue of Vlaander LTD's source-code engines: list engines, read prices, evidence and licence terms, and get a free 24-hour quote. No key needed.",
