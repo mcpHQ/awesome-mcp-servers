@@ -20375,6 +20375,28 @@
     "verified": "2026-12-19"
   },
   {
+    "name": "Moltskin Browser",
+    "url": "https://github.com/yushui2022/Moltskin-Browser",
+    "description": "Local MCP server that drives isolated Chromium profiles with separate sessions, cookies, and proxies.",
+    "category": "browsers-search-and-web-automation",
+    "language": "Python",
+    "provider": "Moltskin",
+    "tags": [
+      "browser",
+      "chromium",
+      "automation",
+      "testing"
+    ],
+    "official": true,
+    "repository": "https://github.com/yushui2022/Moltskin-Browser",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "verified": "2026-12-19"
+  },
+  {
     "name": "Velopact MCP",
     "url": "https://velopact.com/code-mode",
     "description": "Zero-knowledge e-signature MCP server for encrypted PDF signing, seal verification, and document tools, with a local stdio package and remote Code Mode endpoint.",
