@@ -20205,6 +20205,36 @@
     "verified": "2026-12-19"
   },
   {
+    "name": "Spaces",
+    "url": "https://www.spacesos.com/mcp",
+    "repository": "https://github.com/spacesOS-com/spaces-mcp",
+    "description": "Read and answer Instagram, WhatsApp, LinkedIn and Messenger chats, with pacing and recommended daily and hourly limits.",
+    "category": "communication-and-productivity",
+    "language": "Other",
+    "provider": "SpacesOS",
+    "tags": [
+      "whatsapp",
+      "instagram",
+      "linkedin",
+      "messenger",
+      "remote"
+    ],
+    "official": true,
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth",
+      "api-key"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.spacesos.com/mcp"
+    },
+    "license": "MIT",
+    "pricing": "freemium",
+    "verified": "2026-12-19"
+  },
+  {
     "name": "Apify MCP Servers (19 Data & Intelligence Actors)",
     "url": "https://github.com/bigidulka/apify-mcp-servers",
     "description": "19 hosted Streamable HTTP MCP servers and n8n workflows on Apify Store for Travel, Real Estate, ATS Jobs, SEO, Events, CVE Audit, Biopharma, KYB, Wellfound, Substack, Craigslist, and Google News.",

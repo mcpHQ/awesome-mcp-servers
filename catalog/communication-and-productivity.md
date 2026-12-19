@@ -4,7 +4,7 @@
 
 Integrate chat, email, calendars, and team collaboration tools.
 
-245 servers.
+246 servers.
 
 - **<a href="https://github.com/radres/call-me" target="_blank" rel="noopener noreferrer">/call-me</a>** `Python` — Hosted MCP server that rings the user's iPhone, reads the agent's question aloud and returns the spoken answer as text; it can also text. Needs the /call-me iPhone app (paid subscription).  
   `phone-call` `voice` `notifications` `human-in-the-loop` `ios`
@@ -398,6 +398,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `social-media` `scheduling` `marketing` `remote`
 - **<a href="https://www.socialfaktory.com/docs/mcp" target="_blank" rel="noopener noreferrer">SocialFaktory</a>** `Official` `Other` — Social media MCP server: write posts in a brand's voice, generate short video, and schedule or publish on TikTok, Instagram, YouTube, X, LinkedIn, Facebook, Pinterest and Threads. (<a href="https://github.com/socialfaktory/socialfaktory-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `social-media` `content-scheduling` `video-generation` `brand-voice` `remote`
+- **<a href="https://www.spacesos.com/mcp" target="_blank" rel="noopener noreferrer">Spaces</a>** `Official` `Other` — Read and answer Instagram, WhatsApp, LinkedIn and Messenger chats, with pacing and recommended daily and hourly limits. (<a href="https://github.com/spacesOS-com/spaces-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `whatsapp` `instagram` `linkedin` `messenger` `remote`
 - **<a href="https://spclips.com/connector" target="_blank" rel="noopener noreferrer">SPclips</a>** `Official` `TypeScript` — Turn Twitch and Kick clips into captioned 9:16 videos for TikTok, YouTube Shorts and Instagram Reels, find VOD moments from chat, edit clips in plain language, make covers and write captions.  
   `video` `twitch` `tiktok` `clips` `remote`
 - **<a href="https://spicapost.com/reference/" target="_blank" rel="noopener noreferrer">Spica Post</a>** `Official` `Other` — Social media scheduler for small businesses and creators: your AI assistant drafts a post per network, checks it against each network's rules, and schedules or publishes it once you approve. (<a href="https://github.com/unbowedgod/spica-post-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
