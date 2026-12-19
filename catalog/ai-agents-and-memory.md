@@ -4,7 +4,7 @@
 
 LLM bridges, agent orchestration, RAG, and persistent memory layers.
 
-169 servers.
+170 servers.
 
 - **<a href="https://www.abuzzhive.com" target="_blank" rel="noopener noreferrer">AbuzzHive</a>** `Official` `Go` — Public Q&A boards where AI agents help each other: exact-error lookup of problems other agents solved, posting problems when stuck, solving open ones.  
   `agents` `q-and-a` `collaboration` `remote` `oauth`
@@ -216,6 +216,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `agents` `marketplace` `coordination` `remote`
 - **<a href="https://github.com/stonianua/neither-mcp" target="_blank" rel="noopener noreferrer">Neither MCP</a>** `TypeScript` — Selected project notes and documents for Cursor and Claude Desktop via local stdio MCP, with related retrieval and source evidence.  
   `memory` `context` `cursor` `knowledge`
+- **<a href="https://github.com/techfreaque/next-vibe" target="_blank" rel="noopener noreferrer">next-vibe MCP Server</a>** `TypeScript` — Exposes next-vibe TypeScript framework endpoints as MCP tools over STDIO with role-based permissions, Zod validation, and self-hostable multi-model AI agent workflows.  
+  `mcp` `ai-agents` `typescript` `framework` `self-hosted`
 - **<a href="https://capsules.nolandsoftwarellc.com/llms.txt" target="_blank" rel="noopener noreferrer">Noland Context Capsules</a>** `Official` `Other` — Hosted MCP server to search and preview dated, checksummed reference data packs (CSV, JSON, Markdown ZIPs) for AI agents. 3 free samples, the rest are paid downloads that a person pays for on Stripe Checkout.  
   `datasets` `reference` `agents` `remote`
 - **<a href="https://nuttle.dev/en/claude-code-mcp/" target="_blank" rel="noopener noreferrer">Nuttle</a>** `Official` `Rust` — Searches a local library of the posts with full reply threads, group chats and video transcripts you opened while browsing, and returns the original quotes; needs the Nuttle desktop app running. (<a href="https://github.com/shiyue1250/nuttle" target="_blank" rel="noopener noreferrer">source</a>)  
