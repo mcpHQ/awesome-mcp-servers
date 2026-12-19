@@ -4,7 +4,7 @@
 
 Analytics platforms, monitoring, and business intelligence tooling.
 
-216 servers.
+217 servers.
 
 - **<a href="https://github.com/10ml-com/perfume-finder-mcp" target="_blank" rel="noopener noreferrer">10ML Perfume Finder</a>** `Official` `Other` — Free perfume knowledge for AI assistants: notes, accords and families for 6,000+ perfumes, similar scents and decant prices. Remote, read-only, no key.  
   `perfume` `fragrance` `reference-data` `remote`
@@ -272,6 +272,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `bci` `eeg` `datasets`
 - **<a href="https://github.com/nks-hub/rybbit-mcp" target="_blank" rel="noopener noreferrer">NKS Rybbit MCP</a>** `TypeScript` — Query Rybbit analytics stats, sessions, events, errors, funnels and goals, and create or configure sites, authenticating with an API key or with email and password.  
   `rybbit` `web-analytics` `self-hosted`
+- **<a href="https://offmedian.com/agent" target="_blank" rel="noopener noreferrer">OffMedian</a>** `Official` `Other` — Find English and Chinese posts on X that outperform each creator’s usual reach and compare when topics trend in each language. (<a href="https://github.com/offmedian/offmedian-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `analytics` `social-media` `trends` `twitter`
 - **<a href="https://ojodefuego.com/ia" target="_blank" rel="noopener noreferrer">Ojo de Fuego Radar</a>** `Official` `Python` — Read-only server for firefighter (bombero/SPEIS) public job calls in Spain: open calls, deadlines, official documents and approved posts not yet called; no account or API key.  
   `jobs` `spain` `government-data` `firefighters` `remote`
 - **<a href="https://github.com/OMOPHub/omophub-mcp" target="_blank" rel="noopener noreferrer">OMOPHub</a>** `Official` `TypeScript` — Search, map and navigate the OHDSI OMOP standardized vocabularies (11M+ concepts, including SNOMED CT, ICD-10, LOINC and RxNorm) from AI agents, with concept hierarchies and cross-vocabulary mappings.  

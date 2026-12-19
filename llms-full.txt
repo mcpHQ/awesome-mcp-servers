@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1688 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1689 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -15096,6 +15096,22 @@ Query Rybbit analytics stats, sessions, events, errors, funnels and goals, and c
 - Transport: stdio
 - Auth: api-key
 - Install: npx @nks-hub/rybbit-mcp
+
+### OffMedian
+
+Find English and Chinese posts on X that outperform each creator’s usual reach and compare when topics trend in each language.
+
+- URL: https://offmedian.com/agent
+- Language: Other
+- Provider: OffMedian
+- Official: yes
+- Tags: analytics, social-media, trends, twitter
+- Category: Data, Analytics, and BI
+- Repository: https://github.com/offmedian/offmedian-mcp
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: api-key
+- Streamable HTTP endpoint: https://offmedian.com/mcp
 
 ### Ojo de Fuego Radar
 
