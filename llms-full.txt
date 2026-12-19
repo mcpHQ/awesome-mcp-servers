@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1717 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1718 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -12320,6 +12320,21 @@ Selected project notes and documents for Cursor and Claude Desktop via local std
 - Tags: memory, context, cursor, knowledge
 - Category: AI, Agents, and Memory
 - Transport: stdio
+
+### next-vibe MCP Server
+
+Exposes next-vibe TypeScript framework endpoints as MCP tools over STDIO with role-based permissions, Zod validation, and self-hostable multi-model AI agent workflows.
+
+- URL: https://github.com/techfreaque/next-vibe
+- Language: TypeScript
+- Provider: techfreaque
+- Official: no
+- Tags: mcp, ai-agents, typescript, framework, self-hosted
+- Category: AI, Agents, and Memory
+- Pricing: free
+- Transport: stdio
+- Auth: none
+- Verified: 2026-12-19
 
 ### Noland Context Capsules
 

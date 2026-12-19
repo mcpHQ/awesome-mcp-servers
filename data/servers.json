@@ -19833,6 +19833,31 @@
     "verified": "2026-12-19"
   },
   {
+    "name": "next-vibe MCP Server",
+    "url": "https://github.com/techfreaque/next-vibe",
+    "description": "Exposes next-vibe TypeScript framework endpoints as MCP tools over STDIO with role-based permissions, Zod validation, and self-hostable multi-model AI agent workflows.",
+    "category": "ai-agents-and-memory",
+    "language": "TypeScript",
+    "provider": "techfreaque",
+    "tags": [
+      "mcp",
+      "ai-agents",
+      "typescript",
+      "framework",
+      "self-hosted"
+    ],
+    "official": false,
+    "repository": "https://github.com/techfreaque/next-vibe",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "none"
+    ],
+    "verified": "2026-12-19"
+  },
+  {
     "name": "Drug Patent Expiration Tracker by Ghost Reports",
     "url": "https://cliffs.ghostreports.com/api",
     "description": "Hosted MCP server and JSON API for US drug and biologic patent and exclusivity expiry dates, Paragraph IV certifications and a computed cliff date per FDA application, with source file dates and hashes.",
