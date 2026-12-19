@@ -20345,6 +20345,40 @@
     "verified": "2026-12-19"
   },
   {
+    "name": "Velopact MCP",
+    "url": "https://velopact.com/code-mode",
+    "description": "Zero-knowledge e-signature MCP server for encrypted PDF signing, seal verification, and document tools, with a local stdio package and remote Code Mode endpoint.",
+    "category": "security-and-identity",
+    "language": "JavaScript",
+    "provider": "Velopact",
+    "tags": [
+      "e-signature",
+      "security",
+      "compliance",
+      "code-mode",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/AliAdil55/velopact-mcp",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://velopact.com/mcp/code"
+    },
+    "auth": [
+      "none"
+    ],
+    "license": "MIT",
+    "pricing": "freemium",
+    "install": {
+      "command": "npx",
+      "package": "velopact-mcp"
+    },
+    "verified": "2026-12-19"
+  },
+  {
     "name": "RocketRide",
     "url": "https://docs.rocketride.ai",
     "description": "Build, test, and run AI agents and MCP tools from Python, TypeScript, a CLI, or the hosted RocketRide MCP server.",

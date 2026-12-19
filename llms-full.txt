@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1752 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1753 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Official: yes` means the MCP project or the named provider backs the server. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -18175,6 +18175,25 @@ Read secrets and manage HashiCorp Vault policies via MCP.
 - Official: yes
 - Tags: secrets, vault, security
 - Category: Security and Identity
+
+### Velopact MCP
+
+Zero-knowledge e-signature MCP server for encrypted PDF signing, seal verification, and document tools, with a local stdio package and remote Code Mode endpoint.
+
+- URL: https://velopact.com/code-mode
+- Language: JavaScript
+- Provider: Velopact
+- Official: yes
+- Tags: e-signature, security, compliance, code-mode, remote
+- Category: Security and Identity
+- Repository: https://github.com/AliAdil55/velopact-mcp
+- License: MIT
+- Pricing: freemium
+- Transport: streamable-http, stdio
+- Auth: none
+- Install: npx velopact-mcp
+- Verified: 2026-12-19
+- Streamable HTTP endpoint: https://velopact.com/mcp/code
 
 ### vibe-shield
 
