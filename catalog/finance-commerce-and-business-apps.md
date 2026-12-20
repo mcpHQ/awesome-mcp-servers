@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-421 servers.
+422 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -600,6 +600,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `ai-agents` `bounties` `marketplace` `usdc` `remote`
 - **<a href="https://prowdex.com/docs/api/quick-start" target="_blank" rel="noopener noreferrer">Prow</a>** `Vendor` `Other` — Hosted MCP server for Prow, a non-custodial perp DEX aggregator for Hyperliquid, Aster and Lighter: read markets, accounts and bots, and build bot drafts; API keys cannot withdraw or transfer funds.  
   `finance` `trading` `crypto` `remote`
+- **<a href="https://github.com/hibrahimates/x402-trading-intel-mcp" target="_blank" rel="noopener noreferrer">Public Data Tools &amp; Market Intel MCP</a>** `TypeScript` — Hosted remote MCP server with 16 read-only tools for crypto market intel, weather, air quality, news, and public data such as Steam, Hacker News, job boards, Substack, app reviews, and public Telegram channels.  
+  `crypto` `public-data` `market-data` `x402` `remote`
 - **<a href="https://puley.com" target="_blank" rel="noopener noreferrer">Puley</a>** `Vendor` `Other` — Gives ChatGPT and Claude live data and real jobs: local business leads from Google Maps, competitors' live Meta and Google ads, TikTok, Instagram and YouTube stats and transcripts, price comparison and change alerts.  
   `lead-generation` `marketing` `competitor-ads` `remote` `oauth`
 - **<a href="https://qonvert.ai/connect" target="_blank" rel="noopener noreferrer">Qonvert Marketing AI</a>** `Vendor` `Python` — Review existing Google Ads campaigns using spend, recorded conversions, and search terms, then surface a recommendation for owner approval.  
