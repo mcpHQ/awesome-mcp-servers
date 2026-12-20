@@ -22833,6 +22833,40 @@
     ]
   },
   {
+    "name": "Van Born Labs",
+    "url": "https://vanbornlabs.com/products/mcp/",
+    "description": "Pay-per-call data and safety APIs for AI agents: web and SEO audits, domain and email checks, sanctions and company screening, document OCR, prompt screening and on-chain safety, paid in x402 USDC or prepaid credits.",
+    "category": "browsers-search-and-web-automation",
+    "language": "JavaScript",
+    "provider": "Van Born Labs",
+    "tags": [
+      "x402",
+      "web-data",
+      "compliance",
+      "crypto-safety",
+      "remote"
+    ],
+    "repository": "https://github.com/arkaduush-code/vanbornlabs-mcp",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://vanbornlabs.com/mcp"
+    },
+    "install": {
+      "command": "npx",
+      "package": "@vanbornlabs/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Longevity World Cup",
     "url": "https://longevityworldcup.com/plugin/support",
     "description": "Explore public longevity competition standings, compare athletes and flag teams, and preview a rank from a signed age difference.",

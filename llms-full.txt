@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1921 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1922 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -5823,6 +5823,24 @@ Compare UK food venue samples and recheck a shortlist against official hygiene i
 - Transport: streamable-http
 - Auth: oauth, api-key
 - Streamable HTTP endpoint: https://mcp.apify.com?tools=apifmcpfactory/food-venue-review
+
+### Van Born Labs
+
+Pay-per-call data and safety APIs for AI agents: web and SEO audits, domain and email checks, sanctions and company screening, document OCR, prompt screening and on-chain safety, paid in x402 USDC or prepaid credits.
+
+- URL: https://vanbornlabs.com/products/mcp/
+- Language: JavaScript
+- Provider: Van Born Labs
+- Backing: vendor
+- Tags: x402, web-data, compliance, crypto-safety, remote
+- Category: Browsers, Search, and Web Automation
+- Repository: https://github.com/arkaduush-code/vanbornlabs-mcp
+- License: MIT
+- Pricing: paid
+- Transport: stdio, streamable-http
+- Auth: none, api-key
+- Install: npx @vanbornlabs/mcp
+- Streamable HTTP endpoint: https://vanbornlabs.com/mcp
 
 ### Visdenda Free
 
