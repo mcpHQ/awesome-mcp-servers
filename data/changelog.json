@@ -525,6 +525,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Indian Opinion",
+        "backing": "vendor"
+      },
+      {
         "name": "IndieCRM",
         "backing": "vendor"
       },

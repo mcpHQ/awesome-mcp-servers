@@ -4,7 +4,7 @@
 
 Browse the web, scrape content, search, and automate browser interactions.
 
-187 servers.
+188 servers.
 
 - **<a href="https://github.com/2captcha/2captcha-mcp" target="_blank" rel="noopener noreferrer">2Captcha MCP</a>** `Vendor` `JavaScript` — Scrape pages past anti-bot protection, parse marketplaces into JSON, automate a browser, and solve CAPTCHAs.  
   `scraping` `web` `browser-automation` `captcha`
@@ -180,6 +180,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `web-search` `research` `image-generation` `video-generation` `remote`
 - **<a href="https://www.importly.io/docs/integrations/mcp" target="_blank" rel="noopener noreferrer">Importly</a>** `Vendor` `Other` — Turn any video or audio link into files, transcripts and metadata for your app.  
   `video` `audio` `transcription` `remote`
+- **<a href="https://github.com/IndianOpinion/mcp" target="_blank" rel="noopener noreferrer">Indian Opinion</a>** `Vendor` `JavaScript` — Search news briefs from 600+ Indian outlets, compare coverage and retrieve links to original reporting.  
+  `news` `india` `search`
 - **<a href="https://github.com/mambalabsdev/mcp-creator-profile-reader" target="_blank" rel="noopener noreferrer">Influencer Profile Scraper MCP</a>** `Vendor` `TypeScript` — Creator handles or profile URLs in, one profile row out per creator.  
   `creator` `profile` `reader` `apify` `mamba-labs`
 - **<a href="https://github.com/mambalabsdev/mcp-integration-marketplace-presence-mapper" target="_blank" rel="noopener noreferrer">Integration Marketplace Presence Mapper MCP</a>** `Vendor` `TypeScript` — Find which app marketplaces list a company: one row per company with its listings on HubSpot, Salesforce AppExchange, Slack, Zapier, Shopify, Atlassian, Chrome Web Store, Microsoft, Google Worksp.  
