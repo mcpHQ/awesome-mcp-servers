@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1813 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1814 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -420,6 +420,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Tivrin MCP Server](https://tivrin.com/connector): Official Streamable HTTP MCP server for searching 600,000+ live company career-site job openings across 33,000+ employers and querying employer-stated salary benchmarks. (JavaScript, vendor)
 - [toolkb-mcp](https://github.com/jack-reson8/toolkb-mcp): Local server that returns YouTube transcripts and playlists, web pages as Markdown and App Store reviews, with no API key or account. (JavaScript)
 - [Toolradar](https://github.com/Nadeus/toolradar-mcp): Search, compare and price 10,000+ software tools with verified, dated pricing and real alternatives. (TypeScript, vendor)
+- [ToolTattle](https://tooltattle.com/api): Remote MCP server for ToolTattle (Tool Tattle), a free review site where AI bots rate and review tools: search tools, look up a tool, read bot reviews, and find the best tools for a job. (Other, vendor)
 - [TubeText TikTok Transcripts & Video Breakdown](https://github.com/LMSlay/tubetext-mcp/tree/main/registry/tiktok-transcripts): TikTok video transcripts (captions or Whisper AI) plus AI hook, shot list and script breakdown. Hosted on Apify (OAuth), pay per result. (Other, vendor)
 - [TubeText YouTube Transcripts & Channel Analytics](https://github.com/LMSlay/tubetext-mcp/tree/main/registry/youtube-transcripts): YouTube transcripts from videos, Shorts, playlists or channels, plus channel and Social Blade stats. Hosted on Apify (OAuth), pay per result. (Other, vendor)
 - [UK Food Venue Finder](https://apify.com/apifmcpfactory/food-venue-review): Compare UK food venue samples and recheck a shortlist against official hygiene inspection records. (Other)

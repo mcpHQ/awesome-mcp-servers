@@ -1109,6 +1109,10 @@
         "backing": "vendor"
       },
       {
+        "name": "ToolTattle",
+        "backing": "vendor"
+      },
+      {
         "name": "TouchDrop Postcards",
         "backing": "vendor"
       },
