@@ -4,7 +4,7 @@
 
 Integrate chat, email, calendars, and team collaboration tools.
 
-253 servers.
+254 servers.
 
 - **<a href="https://github.com/radres/call-me" target="_blank" rel="noopener noreferrer">/call-me</a>** `Python` — Hosted MCP server that rings the user's iPhone, reads the agent's question aloud and returns the spoken answer as text; it can also text. Needs the /call-me iPhone app (paid subscription).  
   `phone-call` `voice` `notifications` `human-in-the-loop` `ios`
@@ -250,6 +250,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `social-media` `publishing` `video` `remote` `oauth`
 - **<a href="https://github.com/tareq7/muslim-prayer-mcp" target="_blank" rel="noopener noreferrer">Muslim Prayer Reminder MCP</a>** `TypeScript` — Calculates Muslim prayer times by location and regional method, including next-prayer countdowns.  
   `prayer-times` `islamic` `location` `reminders`
+- **<a href="https://github.com/viftode4/my-tudelft-mcp" target="_blank" rel="noopener noreferrer">My TU Delft MCP</a>** `TypeScript` — Unofficial local MCP for TU Delft Brightspace courses, materials and timetables.  
+  `tu-delft` `brightspace` `timetable` `education`
 - **<a href="https://github.com/kasovy/neverapply-mcp" target="_blank" rel="noopener noreferrer">NeverApply</a>** `Vendor` `Other` — AI job-search agent: search and match jobs, tailor resumes, answer screening questions, and apply with your approval.  
   `jobs` `career` `resume` `oauth` `remote`
 - **<a href="https://github.com/NexRex-Dev/nexrex-mcp" target="_blank" rel="noopener noreferrer">NexRex</a>** `Vendor` `Python` — AI running coach for workouts, training plans, athlete progress, and team reviews.  

@@ -35036,6 +35036,31 @@
     "backing": "vendor"
   },
   {
+    "name": "My TU Delft MCP",
+    "url": "https://github.com/viftode4/my-tudelft-mcp",
+    "description": "Unofficial local MCP for TU Delft Brightspace courses, materials and timetables.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "Community",
+    "tags": [
+      "tu-delft",
+      "brightspace",
+      "timetable",
+      "education"
+    ],
+    "backing": "community",
+    "repository": "https://github.com/viftode4/my-tudelft-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "github:viftode4/my-tudelft-mcp"
+    }
+  },
+  {
     "name": "Local SEO Data",
     "url": "https://localseodata.com/docs/mcp-server",
     "description": "Local SEO data for agents: local pack and Maps rankings, Business Profile and reviews, citation audits, geogrid scans and AI visibility.",
