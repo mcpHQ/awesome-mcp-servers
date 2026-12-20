@@ -4,7 +4,7 @@
 
 Repositories, CI/CD, observability, and coding workflows for software teams.
 
-184 servers.
+185 servers.
 
 - **<a href="https://github.com/harness/mcp-server" target="_blank" rel="noopener noreferrer">Harness MCP Server</a>** `Vendor` `TypeScript` — Official Harness.io MCP server for CI/CD pipelines, deployments, GitOps, and platform engineering workflows.  
   `harness` `cicd` `devops`
@@ -358,6 +358,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `architecture` `code-quality` `ai-coding` `local`
 - **<a href="https://github.com/AishwaryShrivastav/vibe-testing" target="_blank" rel="noopener noreferrer">vibe-testing</a>** `TypeScript` — Scan web app routes and forms, run Playwright browser checks, and produce HTML QA reports through a local MCP server.  
   `testing` `browser` `playwright` `qa` `mcp`
+- **<a href="https://voltpass.techrelis.com/" target="_blank" rel="noopener noreferrer">VoltPass</a>** `Vendor` `Python` — Validate EU Battery Passports (Reg 2023/1542 & DIN DKE SPEC 99100), audit Annex XIII access tiers, and verify GS1 Digital Link QR codes via 6 deterministic MCP tools. (<a href="https://github.com/MikolajGolowski/voltpass" target="_blank" rel="noopener noreferrer">source</a>)  
+  `battery-passport` `eu-compliance` `gs1` `json-ld` `validation`
 - **<a href="https://apify.com/apifmcpfactory/tech-stack-detector" target="_blank" rel="noopener noreferrer">Website Technology Detector</a>** `Other` — Identify website technologies for lead qualification and competitor research.  
   `technology-detection` `web-research` `remote`
 - **<a href="https://whatsdownnow.com/developers" target="_blank" rel="noopener noreferrer">WhatsDownNow</a>** `Vendor` `TypeScript` — Live outage status, incident history, AI API fallback suggestions, and free alert stacks for 250 services. (<a href="https://github.com/jacobpmiller/whatsdownnow-mcp" target="_blank" rel="noopener noreferrer">source</a>)  

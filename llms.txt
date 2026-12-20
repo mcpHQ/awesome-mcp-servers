@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1819 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1820 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -244,6 +244,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [viaSocket](https://viasocket.com/): Infrastructure for building apps and AI agents, with integrations, automation and AI capabilities. (Other, vendor)
 - [Vibe Monitor](https://github.com/tubban1/vibe-monitor): Local architecture checkpoints for AI coding agents; read-only source analysis and practical advice (Node 22+; default-on pseudonymous telemetry, required for Free analysis). (JavaScript)
 - [vibe-testing](https://github.com/AishwaryShrivastav/vibe-testing): Scan web app routes and forms, run Playwright browser checks, and produce HTML QA reports through a local MCP server. (TypeScript)
+- [VoltPass](https://voltpass.techrelis.com/): Validate EU Battery Passports (Reg 2023/1542 & DIN DKE SPEC 99100), audit Annex XIII access tiers, and verify GS1 Digital Link QR codes via 6 deterministic MCP tools. (Python, vendor)
 - [Website Technology Detector](https://apify.com/apifmcpfactory/tech-stack-detector): Identify website technologies for lead qualification and competitor research. (Other)
 - [WhatsDownNow](https://whatsdownnow.com/developers): Live outage status, incident history, AI API fallback suggestions, and free alert stacks for 250 services. (TypeScript, vendor)
 - [Widejoin](https://widejoin.com/docs/connect/): WordPress MCP server with typed tools for page builders, WooCommerce and SEO plugins; every change is recorded and most can be undone. (PHP, vendor)
