@@ -213,6 +213,10 @@
         "backing": "vendor"
       },
       {
+        "name": "CastTranscript MCP",
+        "backing": "vendor"
+      },
+      {
         "name": "Cazimi",
         "backing": "vendor"
       },
