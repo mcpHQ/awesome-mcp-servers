@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1918 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1919 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1710,6 +1710,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [PixKit](https://github.com/victorvlr/pixkit): Generate, parse and validate Brazilian Pix Copia e Cola (BR Code) payloads and QR codes locally. CLI, library, and MCP tools. Not a PSP and does not move money. Install from GitHub; not on npm yet. (TypeScript)
 - [Plaid MCP Server](https://plaid.com/docs/resources/mcp/): Connect bank accounts and retrieve financial transaction data. (TypeScript, vendor)
 - [PlushSource MCP](https://github.com/quickman924/plushsource-mcp): Search, filter and compare custom plush toy manufacturers listed in the PlushSource directory; facts are recorded as stated by the manufacturers, and a listing is not an endorsement. (TypeScript)
+- [PNL](https://pnl.social/agents): Remote MCP server for crypto trader data: Hyperliquid perps and Solana memecoin traders with PnL and positions, trending memecoins, and Hyperliquid market stats. (Other, vendor)
 - [Pocket Drives](https://github.com/RevList/pocket-drives-mcp): Search, quote, and browse luxury, exotic, and EV rentals from independent hosts. Location autocomplete, availability, and airport/venue delivery. Booking finishes in the iOS app. (TypeScript)
 - [Polycool Polymarket MCP](https://polycoolapp.com/polymarket-mcp): Free read-only Polymarket data server run by Polycool: live market odds, top traders by category, trader profiles, smart money moves, whale trades and the profit leaderboard. It places no orders. (Other, vendor)
 - [Poptin](https://developers.poptin.com/docs/mcp): Create email campaigns, analyze email and popup performance, manage existing popups and forms, and build audience segments; requires a Poptin account and OAuth sign-in. (Other, vendor)
