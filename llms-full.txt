@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1813 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1814 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -5356,6 +5356,22 @@ Hosted MCP server that returns structured records from the live web for requests
 - Transport: streamable-http
 - Auth: oauth, api-key
 - Streamable HTTP endpoint: https://api.specstream.ai/mcp
+
+### SpideyData MCP Server
+
+Hosted SpideyData MCP server with two tools that discover and call 111 web, SERP, SEO, social media and Google Maps data capabilities.
+
+- URL: https://kieapi.com/api-docs/mcp
+- Language: Other
+- Provider: SpideyData
+- Backing: vendor
+- Tags: web-search, seo, serp, social-media, remote
+- Category: Browsers, Search, and Web Automation
+- Repository: https://github.com/spideydata/spideydata-mcp
+- License: MIT
+- Transport: streamable-http
+- Auth: api-key
+- Streamable HTTP endpoint: https://kieapi.com/mcp
 
 ### StaticBox Staging Checks
 

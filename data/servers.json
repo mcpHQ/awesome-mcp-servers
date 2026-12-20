@@ -10401,6 +10401,33 @@
     "backing": "vendor"
   },
   {
+    "name": "SpideyData MCP Server",
+    "url": "https://kieapi.com/api-docs/mcp",
+    "description": "Hosted SpideyData MCP server with two tools that discover and call 111 web, SERP, SEO, social media and Google Maps data capabilities.",
+    "category": "browsers-search-and-web-automation",
+    "language": "Other",
+    "provider": "SpideyData",
+    "tags": [
+      "web-search",
+      "seo",
+      "serp",
+      "social-media",
+      "remote"
+    ],
+    "repository": "https://github.com/spideydata/spideydata-mcp",
+    "license": "MIT",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://kieapi.com/mcp"
+    },
+    "auth": [
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "WeJob",
     "url": "https://github.com/WeJob-IT/WeJob-MCP",
     "description": "Public, read-only MCP server to search IT jobs, trainings and companies in Switzerland.",
