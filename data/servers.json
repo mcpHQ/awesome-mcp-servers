@@ -21385,6 +21385,35 @@
     }
   },
   {
+    "name": "VoltPass",
+    "url": "https://voltpass.techrelis.com/",
+    "description": "Validate EU Battery Passports (Reg 2023/1542 & DIN DKE SPEC 99100), audit Annex XIII access tiers, and verify GS1 Digital Link QR codes via 6 deterministic MCP tools.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Python",
+    "provider": "techrelis Sp. z o.o.",
+    "tags": [
+      "battery-passport",
+      "eu-compliance",
+      "gs1",
+      "json-ld",
+      "validation"
+    ],
+    "repository": "https://github.com/MikolajGolowski/voltpass",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://voltpass.techrelis.com/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "FundedThisWeek",
     "url": "https://fundedthisweek.com/",
     "description": "Zero-dependency Python MCP server exposing daily verified U.S. SEC EDGAR Form D operating startup raises with fund noise stripped and live ATS hiring counts.",

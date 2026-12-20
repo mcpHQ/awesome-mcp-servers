@@ -1165,6 +1165,10 @@
         "backing": "vendor"
       },
       {
+        "name": "VoltPass",
+        "backing": "vendor"
+      },
+      {
         "name": "Wcag Accessibility Audit MCP",
         "backing": "vendor"
       },
