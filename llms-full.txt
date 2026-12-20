@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1847 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1848 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -22132,6 +22132,23 @@ Multi-chain pay-per-call x402 v2 SuperRPC MCP server for Solana and 13 EVM chain
 - Transport: streamable-http
 - Auth: none
 - Streamable HTTP endpoint: https://holosol.xyz/mcp
+
+### HomeFairCost MCP
+
+Zero-dependency local MCP server and CLI for US home repair cost estimation (BLS May 2025 50-state wages), contractor quote auditing, and 8-provider 3-year home warranty vs. cash reserve math.
+
+- URL: https://homefaircost.com/
+- Language: JavaScript
+- Provider: HomeFairCost
+- Backing: vendor
+- Tags: home-repair, bls-wages, home-warranty, cost-estimator
+- Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/usoftglobal/homefaircost-mcp
+- License: MIT
+- Pricing: free
+- Transport: stdio
+- Auth: none
+- Install: npx homefaircost-mcp
 
 ### Homelo
 
