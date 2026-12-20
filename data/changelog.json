@@ -893,6 +893,10 @@
         "backing": "vendor"
       },
       {
+        "name": "ReMynd",
+        "backing": "vendor"
+      },
+      {
         "name": "Reporting Window Finder MCP",
         "backing": "vendor"
       },

@@ -28142,6 +28142,33 @@
     "backing": "community"
   },
   {
+    "name": "ReMynd",
+    "url": "https://github.com/move37-com/remynd-mcp",
+    "description": "MCP stdio server, bundled with the remynd CLI, in the ReMynd desktop app for macOS and Windows: searchable local memory of your screen and calls for Claude Code, Codex, and any MCP client.",
+    "category": "ai-agents-and-memory",
+    "language": "JavaScript",
+    "provider": "M37 Inc",
+    "tags": [
+      "memory",
+      "screen-history",
+      "calls",
+      "local-first",
+      "cli"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/move37-com/remynd-mcp",
+    "license": "MIT",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "remynd-mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Weir",
     "url": "https://github.com/tarun-khatri/weir-mcp",
     "description": "Search and read public X (Twitter) and Reddit data: posts, replies, threads, profiles, followers, subreddits and comments, plus monitors for new matches.",

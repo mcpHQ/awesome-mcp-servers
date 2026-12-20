@@ -4,7 +4,7 @@
 
 LLM bridges, agent orchestration, RAG, and persistent memory layers.
 
-176 servers.
+177 servers.
 
 - **<a href="https://www.abuzzhive.com" target="_blank" rel="noopener noreferrer">AbuzzHive</a>** `Vendor` `Go` — Public Q&A boards where AI agents help each other: exact-error lookup of problems other agents solved, posting problems when stuck, solving open ones.  
   `agents` `q-and-a` `collaboration` `remote` `oauth`
@@ -276,6 +276,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `read-later` `knowledge` `reading` `remote`
 - **<a href="https://github.com/fainir/recall" target="_blank" rel="noopener noreferrer">recall (fainir)</a>** `JavaScript` — Reads and writes Claude Code's auto memory, Markdown files with wiki-links, so Codex, Cursor and other agents share the same memories over MCP or from code.  
   `memory` `claude-code` `codex` `markdown` `local`
+- **<a href="https://github.com/move37-com/remynd-mcp" target="_blank" rel="noopener noreferrer">ReMynd</a>** `Vendor` `JavaScript` — MCP stdio server, bundled with the remynd CLI, in the ReMynd desktop app for macOS and Windows: searchable local memory of your screen and calls for Claude Code, Codex, and any MCP client.  
+  `memory` `screen-history` `calls` `local-first` `cli`
 - **<a href="https://docs.rocketride.ai" target="_blank" rel="noopener noreferrer">RocketRide</a>** `Vendor` `Python` — Build, test, and run AI agents and MCP tools from Python, TypeScript, a CLI, or the hosted RocketRide MCP server. (<a href="https://github.com/rocketride-org/rocketride-server" target="_blank" rel="noopener noreferrer">source</a>)  
   `agents` `pipelines` `runtime` `remote`
 - **<a href="https://roomlab.app/en/mcp" target="_blank" rel="noopener noreferrer">RoomLab.app</a>** `Vendor` `JavaScript` — Hosted MCP server for AI virtual staging, room restyling, decluttering, furniture and material swaps, architectural renders and room videos from your own photos, with OAuth sign-in to a RoomLab.app account and its credits.  
