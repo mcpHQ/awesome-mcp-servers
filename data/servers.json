@@ -24487,6 +24487,35 @@
     "backing": "vendor"
   },
   {
+    "name": "TranscriptFetch",
+    "url": "https://transcriptfetch.com/docs/mcp",
+    "description": "Timestamped transcripts of YouTube, TikTok and Instagram videos, video and channel search, channel and playlist listings and new-video monitors, through a hosted MCP server.",
+    "category": "browsers-search-and-web-automation",
+    "language": "Other",
+    "provider": "TranscriptFetch",
+    "tags": [
+      "youtube",
+      "tiktok",
+      "instagram",
+      "transcripts",
+      "remote"
+    ],
+    "repository": "https://github.com/TranscriptFetch/youtube-tiktok-instagram-transcript-mcp",
+    "endpoints": {
+      "streamableHttp": "https://transcriptfetch.com/mcp"
+    },
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth",
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Vlaander engine catalogue",
     "url": "https://www.vlaander.com/llms.txt",
     "description": "Read-only catalogue of Vlaander LTD's source-code engines: list engines, read prices, evidence and licence terms, and get a free 24-hour quote. No key needed.",
