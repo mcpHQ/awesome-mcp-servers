@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1860 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1861 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1827,6 +1827,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [FloorGen](https://floorgen.app/docs/mcp): Draw, edit, check and render 2D/3D floor plans from Claude, ChatGPT or Cursor: walls, rooms, doors, windows, furniture and stairs, with building-code checks and PDF, DXF and glTF export. (TypeScript, vendor)
 - [fotosize](https://fotosize.com/docs/mcp): Read-only lookup of passport, visa and ID photo specs (photo size, head height, background color) checked against official sources. (TypeScript, vendor)
 - [FoxAway](https://getfoxaway.com/developers/): Hosted MCP server for cheap flights worldwide: fares by date or month, price calendars, deals below usual prices and price alerts. (Other, vendor)
+- [FramingBlueprint](https://framingblueprint.com/mcp): Deterministic 2021 IRC and AWC DCA-6 carpentry and deck framing calculators with 5 read-only tools (stair stringer, rafter length, deck joist/beam spans, and lumber board feet); free, no auth. (TypeScript, vendor)
 - [Gaja Map](https://gajamap.com/developers/): Korea place search, geocoding, and transit, walking, and driving directions in Korean and English, from open data licensed for AI use. (Other, vendor)
 - [genealogy-mcp](https://github.com/igormel81/genealogy-mcp): Family history research with 79 archives and databases, name variants, historical calendars, evidence checks, GEDCOM audit, and archive-request drafts. Runs locally without API keys or network requests. (Python)
 - [GenesisCore Astrology](https://github.com/AETHER-CORE1219/genesis-astro-mcp): Remote MCP server for Western (tropical) and Vedic (sidereal, Lahiri) astrology calculations: signs, nakshatra, ascendant, retrogrades and ingresses. (Other)

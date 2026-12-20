@@ -4,7 +4,7 @@
 
 Helpful utilities, templates, and starter servers for learning MCP.
 
-120 servers.
+121 servers.
 
 - **<a href="https://www.npmjs.com/package/@500toolbox/mcp" target="_blank" rel="noopener noreferrer">500Toolbox</a>** `Vendor` `JavaScript` — Hosted MCP server exposing 30 tools for PDF and image processing, file and data conversion, web and SEO checks, text and developer utilities, and calculators.  
   `pdf` `image-processing` `file-conversion` `seo` `calculators`
@@ -74,6 +74,8 @@ Helpful utilities, templates, and starter servers for learning MCP.
   `photo-specs` `passport` `visa` `remote`
 - **<a href="https://getfoxaway.com/developers/" target="_blank" rel="noopener noreferrer">FoxAway</a>** `Vendor` `Other` — Hosted MCP server for cheap flights worldwide: fares by date or month, price calendars, deals below usual prices and price alerts.  
   `travel` `flights` `price-calendar` `remote`
+- **<a href="https://framingblueprint.com/mcp" target="_blank" rel="noopener noreferrer">FramingBlueprint</a>** `Vendor` `TypeScript` — Deterministic 2021 IRC and AWC DCA-6 carpentry and deck framing calculators with 5 read-only tools (stair stringer, rafter length, deck joist/beam spans, and lumber board feet); free, no auth.  
+  `carpentry` `construction` `framing` `irc` `remote`
 - **<a href="https://gajamap.com/developers/" target="_blank" rel="noopener noreferrer">Gaja Map</a>** `Vendor` `Other` — Korea place search, geocoding, and transit, walking, and driving directions in Korean and English, from open data licensed for AI use. (<a href="https://github.com/silver-flight-group/gajamap-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `maps` `korea` `transit` `geocoding` `remote`
 - **<a href="https://github.com/igormel81/genealogy-mcp" target="_blank" rel="noopener noreferrer">genealogy-mcp</a>** `Python` — Family history research with 79 archives and databases, name variants, historical calendars, evidence checks, GEDCOM audit, and archive-request drafts. Runs locally without API keys or network requests.  
