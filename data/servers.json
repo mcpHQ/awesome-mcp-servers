@@ -19737,6 +19737,34 @@
     "backing": "community"
   },
   {
+    "name": "PNL",
+    "url": "https://pnl.social/agents",
+    "description": "Remote, read-only MCP server for crypto trader data: Hyperliquid perps and Solana memecoin traders by name with PnL and positions, trending memecoins and Hyperliquid market stats.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "PNL",
+    "tags": [
+      "crypto",
+      "trading",
+      "hyperliquid",
+      "solana",
+      "market-data"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/0motionguy/pnl-trader-kit",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://pnl.meme/v1/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ]
+  },
+  {
     "name": "Kugu",
     "url": "https://kugu.ai/developers/mcp/",
     "description": "Generate coordinated 1320x2868 iPhone App Store screenshots from an App Store URL or three captures.",
