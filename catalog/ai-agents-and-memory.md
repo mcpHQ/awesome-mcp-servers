@@ -4,7 +4,7 @@
 
 LLM bridges, agent orchestration, RAG, and persistent memory layers.
 
-183 servers.
+184 servers.
 
 - **<a href="https://docs.60db.ai/mcp-server/introduction" target="_blank" rel="noopener noreferrer">60db MCP</a>** `Vendor` `TypeScript` — Text-to-speech, speech-to-text with speaker diarization, voice cloning, persistent agent memory with document upload, and usage tracking for the 60db voice AI platform. (<a href="https://github.com/60db-ai/mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `voice` `text-to-speech` `speech-to-text` `memory` `remote`
@@ -74,6 +74,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `image-generation` `video-generation` `voiceover` `music`
 - **<a href="https://app.celery.trade/agents/" target="_blank" rel="noopener noreferrer">Celery Agent</a>** `Vendor` `JavaScript` — Preview card draw costs, check Agent ID tasks and simulate moves in Celery, a pixel card game on BNB Chain. The local server can prepare unsigned transactions. (<a href="https://github.com/celery-pub/celery-agent" target="_blank" rel="noopener noreferrer">source</a>)  
   `card-game` `bnb-chain` `agent-id` `agents` `simulation`
+- **<a href="https://antofallea.github.io/ChronoWeave/" target="_blank" rel="noopener noreferrer">ChronoWeave</a>** `Python` — Zero-dependency Python vector index and stdio MCP server for agent memory combining hashed or custom embeddings, exponential recency, source-group-capped corroboration, and JSONL WAL persistence. (<a href="https://github.com/antofallea/ChronoWeave" target="_blank" rel="noopener noreferrer">source</a>)  
+  `agent-memory` `rag` `vector-search` `wal` `stdio`
 - **<a href="https://github.com/x0doit/claude-codex-mcp" target="_blank" rel="noopener noreferrer">Claude Codex MCP</a>** `JavaScript` — Local bridge from Claude Code and Claude Desktop to the OpenAI Codex desktop app for image generation and edits with verified transparency, GIF/APNG animations, second opinions, and delegated tasks through a ChatGPT account (no API key).  
   `codex` `image-generation` `animation` `claude-code` `second-opinion`
 - **<a href="https://github.com/ClickHouse/loom" target="_blank" rel="noopener noreferrer">ClickHouse Loom</a>** `Vendor` `Python` — Self-hosted MCP server that gives AI agents shared long-term memory, document search with citations and a code index (definitions, callers, change impact), stored in ClickHouse.  
