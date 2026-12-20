@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1881 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1882 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1801,6 +1801,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [WISEPIM Commerce Reference](https://github.com/lldiegon/wisepim-commerce-mcp): Look up HS headings, read marketplace listing requirements, and screen environmental claims in product copy offline. (TypeScript, vendor)
 - [Worklittle Jobs](https://github.com/worklittle/jobs-mcp): Search 7.5M+ open jobs from over 52,000 company career pages by title, location, salary and visa sponsorship, and apply to jobs for the user from their connected Worklittle account. (Other, vendor)
 - [Workspace369](https://workspace369.com/integrations/mcp/): Official remote MCP server for Workspace369: manage CRM clients, proposals signed online, invoices, payments, projects, time tracking, and shared inbox with approval-gated client sends. (TypeScript, vendor)
+- [XRechnung Pro](https://xrechnung-pro.de/ki-agenten): Hosted MCP server to create German e-invoices (XRechnung 3.0.2, ZUGFeRD EN 16931 as PDF/A-3), validate them with the KoSIT validator and check Leitweg-IDs; validation and 3 invoices a month free without a key. (Other, vendor)
 - [ZapToll](https://zaptoll.com): Pay-per-call MCP server for web pages, market prices, SEC filings, economic data, and property risk, with prepaid credits. (JavaScript, vendor)
 - [ZeroAi MCP](https://github.com/shaodianzuo-code/zeroai-mcp): Read-only stdio MCP server for the ZeroAi storefront: search AI membership and CDK products, check stock, get purchase links. No orders or payments, no API key. 质保订阅，不保封号. (TypeScript)
 - [ZeroLog Payment Monitor](https://payment-monitor.zerolog.ch/api-docs): Read-only MCP server for live status, incident timelines, and maintenance notices across Swiss and European payment rails including TWINT, SIC, PostFinance, SEPA, T2, and TIPS. (Other, vendor)
