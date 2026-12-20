@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1907 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1908 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1610,6 +1610,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [IndieCRM](https://indiecrm.app/plugin): Hosted OAuth MCP server to review CRM pipelines, find contacts and companies, update deals, and log activities in IndieCRM. (Other, vendor)
 - [inReels](https://github.com/inreels-ai/inreels-mcp): Generate video ads, UGC ads, static image ads, voiceover and faceless videos from an agent, with exact credit quotes before spending. (JavaScript, vendor)
 - [InStockFetch](https://instockfetch.com/target-mcp-server): Read-only Target US product search, store inventory by ZIP code, prices, reviews, and store lookup using an InStockFetch API key. (TypeScript, vendor)
+- [Inventory Management - ILP](https://ilovepurchasing.com/support): Inventory Management For SMBs — demand forecasting, deterministic buy lists, and native purchase orders across 79 verified ERP and inventory systems. (Other, vendor)
 - [Investboard](https://investboard.com/product/mcp): Analyze holdings, fund overlap, performance and portfolio changes against your investment plan, with two public tools and OAuth-protected account tools. (TypeScript, vendor)
 - [Invompt](https://github.com/Invompt/invompt-mcp): Turn AI-host work into invoices you review before send, with guest checkout or OAuth through the hosted MCP. (TypeScript, vendor)
 - [IPO Radar MCP](https://github.com/songiangvan40006-boop/ipo-radar-mcp): Free hosted MCP with live India IPO GMP, subscription, upcoming IPOs, and GMP accuracy for Claude/ChatGPT/Cursor. (TypeScript, vendor)

@@ -649,6 +649,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Inventory Management - ILP",
+        "backing": "vendor"
+      },
+      {
         "name": "ion7",
         "backing": "vendor"
       },
