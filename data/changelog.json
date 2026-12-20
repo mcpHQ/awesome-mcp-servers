@@ -1,0 +1,6065 @@
+[
+  {
+    "week": "2026-W51",
+    "start": "2026-12-14",
+    "end": "2026-12-20",
+    "added": [
+      {
+        "name": "60db MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Achadinho",
+        "backing": "vendor"
+      },
+      {
+        "name": "Acquill Canadian Tax",
+        "backing": "vendor"
+      },
+      {
+        "name": "AdCreator AI",
+        "backing": "vendor"
+      },
+      {
+        "name": "AdsCrawl",
+        "backing": "vendor"
+      },
+      {
+        "name": "Agent Accessibility Auditor MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "AgentsChat",
+        "backing": "vendor"
+      },
+      {
+        "name": "AgentsMCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Agnost AI",
+        "backing": "vendor"
+      },
+      {
+        "name": "AI K-Stock Data (aikstockdata)",
+        "backing": "vendor"
+      },
+      {
+        "name": "AI Lawyer",
+        "backing": "vendor"
+      },
+      {
+        "name": "AI Site Builder",
+        "backing": "vendor"
+      },
+      {
+        "name": "AI Tooling Detector MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "AI VERIFY",
+        "backing": "vendor"
+      },
+      {
+        "name": "AIreceptionists.cc",
+        "backing": "vendor"
+      },
+      {
+        "name": "Airmerce",
+        "backing": "vendor"
+      },
+      {
+        "name": "AMZ Downloader MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Apex Flow Web Scraper",
+        "backing": "vendor"
+      },
+      {
+        "name": "APIKO",
+        "backing": "vendor"
+      },
+      {
+        "name": "Apps66 Tools MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Askfirst",
+        "backing": "vendor"
+      },
+      {
+        "name": "Atto Marketplace",
+        "backing": "vendor"
+      },
+      {
+        "name": "Atto Wallet",
+        "backing": "vendor"
+      },
+      {
+        "name": "AU Compliance MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "AuroraOval",
+        "backing": "vendor"
+      },
+      {
+        "name": "Automata",
+        "backing": "vendor"
+      },
+      {
+        "name": "AwardClaw Points Data",
+        "backing": "vendor"
+      },
+      {
+        "name": "b2b-intel-mcp",
+        "backing": "vendor"
+      },
+      {
+        "name": "BabyShowerDress Storefront MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Backspin",
+        "backing": "vendor"
+      },
+      {
+        "name": "BadgeBeacon",
+        "backing": "vendor"
+      },
+      {
+        "name": "BaroWatch",
+        "backing": "vendor"
+      },
+      {
+        "name": "battle.training",
+        "backing": "vendor"
+      },
+      {
+        "name": "Best Cloud Computers",
+        "backing": "vendor"
+      },
+      {
+        "name": "BestEOR.co",
+        "backing": "vendor"
+      },
+      {
+        "name": "Bigger vs Measurements",
+        "backing": "vendor"
+      },
+      {
+        "name": "BlazarForce Polygon",
+        "backing": "vendor"
+      },
+      {
+        "name": "BlenderAPI",
+        "backing": "vendor"
+      },
+      {
+        "name": "BlitzGraph",
+        "backing": "vendor"
+      },
+      {
+        "name": "BookWithHuman",
+        "backing": "vendor"
+      },
+      {
+        "name": "Born Then",
+        "backing": "vendor"
+      },
+      {
+        "name": "Brand Sponsor Finder MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Bride To Be Finds",
+        "backing": "vendor"
+      },
+      {
+        "name": "BWiz ONE",
+        "backing": "vendor"
+      },
+      {
+        "name": "CADground",
+        "backing": "vendor"
+      },
+      {
+        "name": "CaffeineIQ",
+        "backing": "vendor"
+      },
+      {
+        "name": "CalculatorLib",
+        "backing": "vendor"
+      },
+      {
+        "name": "Can",
+        "backing": "vendor"
+      },
+      {
+        "name": "Card Weather",
+        "backing": "vendor"
+      },
+      {
+        "name": "Cazimi",
+        "backing": "vendor"
+      },
+      {
+        "name": "Celery Agent",
+        "backing": "vendor"
+      },
+      {
+        "name": "China Industry Intel",
+        "backing": "vendor"
+      },
+      {
+        "name": "Chroma Audio",
+        "backing": "vendor"
+      },
+      {
+        "name": "CircuitRecall",
+        "backing": "vendor"
+      },
+      {
+        "name": "Clay to Instantly Smartlead Push MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "ClockCC",
+        "backing": "vendor"
+      },
+      {
+        "name": "Coherta",
+        "backing": "vendor"
+      },
+      {
+        "name": "CollegeSportsAPI",
+        "backing": "vendor"
+      },
+      {
+        "name": "Company Identity Resolver MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Company Social Presence Mapper MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Contact Classifier MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "ContextNest MCP Server",
+        "backing": "vendor"
+      },
+      {
+        "name": "Cookie Consent Audit MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "CRAVigil",
+        "backing": "vendor"
+      },
+      {
+        "name": "Creative Studio: AI Video & Image",
+        "backing": "vendor"
+      },
+      {
+        "name": "Creditable",
+        "backing": "vendor"
+      },
+      {
+        "name": "crowllm-mcp",
+        "backing": "vendor"
+      },
+      {
+        "name": "Cublet",
+        "backing": "vendor"
+      },
+      {
+        "name": "Customermates",
+        "backing": "vendor"
+      },
+      {
+        "name": "cv.cm",
+        "backing": "vendor"
+      },
+      {
+        "name": "CyberStory AI",
+        "backing": "vendor"
+      },
+      {
+        "name": "DepositRefundKit",
+        "backing": "vendor"
+      },
+      {
+        "name": "DexTrading",
+        "backing": "vendor"
+      },
+      {
+        "name": "Does It Work In",
+        "backing": "vendor"
+      },
+      {
+        "name": "Domain Deliverability Checker MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Domain to LinkedIn URL Resolver MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "DoraFolio",
+        "backing": "vendor"
+      },
+      {
+        "name": "DOT Verdict",
+        "backing": "vendor"
+      },
+      {
+        "name": "Drug Patent Expiration Tracker by Ghost Reports",
+        "backing": "vendor"
+      },
+      {
+        "name": "Dryvn Pro",
+        "backing": "vendor"
+      },
+      {
+        "name": "Dutch Rental Listings MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "DutyMeter MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "EazyReader",
+        "backing": "vendor"
+      },
+      {
+        "name": "Edge Signals",
+        "backing": "vendor"
+      },
+      {
+        "name": "edrone",
+        "backing": "vendor"
+      },
+      {
+        "name": "Eikino",
+        "backing": "vendor"
+      },
+      {
+        "name": "email-validation.org",
+        "backing": "vendor"
+      },
+      {
+        "name": "EORMath MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "EuroInvoice Shield MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Event Presence Index MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "EVLease.net",
+        "backing": "vendor"
+      },
+      {
+        "name": "Exit Reality",
+        "backing": "vendor"
+      },
+      {
+        "name": "Fact-Check API for AI Agents by Ghost Reports",
+        "backing": "vendor"
+      },
+      {
+        "name": "FacturRail",
+        "backing": "vendor"
+      },
+      {
+        "name": "FaxDash",
+        "backing": "vendor"
+      },
+      {
+        "name": "Financial Sales Insider Tax Help",
+        "backing": "vendor"
+      },
+      {
+        "name": "FindMyBedding",
+        "backing": "vendor"
+      },
+      {
+        "name": "FineData MCP Server",
+        "backing": "vendor"
+      },
+      {
+        "name": "FloristDrop",
+        "backing": "vendor"
+      },
+      {
+        "name": "Foreclosure Data Hub MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Formgong",
+        "backing": "vendor"
+      },
+      {
+        "name": "FormGPT",
+        "backing": "vendor"
+      },
+      {
+        "name": "Forthcast Inventory",
+        "backing": "vendor"
+      },
+      {
+        "name": "ForthClear Wholesale Liquidation",
+        "backing": "vendor"
+      },
+      {
+        "name": "ForthMatch 3PL Directory",
+        "backing": "vendor"
+      },
+      {
+        "name": "ForthRoute Returns",
+        "backing": "vendor"
+      },
+      {
+        "name": "ForthSource Supplier Intel",
+        "backing": "vendor"
+      },
+      {
+        "name": "FoxAPIs",
+        "backing": "vendor"
+      },
+      {
+        "name": "FoxAway",
+        "backing": "vendor"
+      },
+      {
+        "name": "FramingBlueprint",
+        "backing": "vendor"
+      },
+      {
+        "name": "Fulcra Context",
+        "backing": "vendor"
+      },
+      {
+        "name": "FullEnrich",
+        "backing": "vendor"
+      },
+      {
+        "name": "FundedThisWeek",
+        "backing": "vendor"
+      },
+      {
+        "name": "Funding & Press Signal Scanner MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Gaja Map",
+        "backing": "vendor"
+      },
+      {
+        "name": "Geonode MCP Server",
+        "backing": "vendor"
+      },
+      {
+        "name": "getByte",
+        "backing": "vendor"
+      },
+      {
+        "name": "GetRealQuotes",
+        "backing": "vendor"
+      },
+      {
+        "name": "GiftAnalyzer",
+        "backing": "vendor"
+      },
+      {
+        "name": "GlobalPass eSIM",
+        "backing": "vendor"
+      },
+      {
+        "name": "Google Ads Transparency Monitor MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Google Trends Scraper MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Government Contract Award Monitor MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Green Jobs HQ",
+        "backing": "vendor"
+      },
+      {
+        "name": "GridRocket",
+        "backing": "vendor"
+      },
+      {
+        "name": "GridRocket Relay",
+        "backing": "vendor"
+      },
+      {
+        "name": "gripui",
+        "backing": "vendor"
+      },
+      {
+        "name": "GTM Signals Aggregator MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "HailBytes Security MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Health Vietnam",
+        "backing": "vendor"
+      },
+      {
+        "name": "HeightPair",
+        "backing": "vendor"
+      },
+      {
+        "name": "Hey Fonts",
+        "backing": "vendor"
+      },
+      {
+        "name": "Hire Overseas",
+        "backing": "vendor"
+      },
+      {
+        "name": "Hireex",
+        "backing": "vendor"
+      },
+      {
+        "name": "HomeFairCost MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Hotels and Pets",
+        "backing": "vendor"
+      },
+      {
+        "name": "Hourlore",
+        "backing": "vendor"
+      },
+      {
+        "name": "HumanCancel",
+        "backing": "vendor"
+      },
+      {
+        "name": "HUMANOIDS.ORG",
+        "backing": "vendor"
+      },
+      {
+        "name": "HumanSecretShop",
+        "backing": "vendor"
+      },
+      {
+        "name": "Hyperglove MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Hyperground (hg)",
+        "backing": "vendor"
+      },
+      {
+        "name": "ICP Fit Scorer MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "iGaming Tools",
+        "backing": "vendor"
+      },
+      {
+        "name": "iLook Face Analysis",
+        "backing": "vendor"
+      },
+      {
+        "name": "Importly",
+        "backing": "vendor"
+      },
+      {
+        "name": "Improvado MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "IncoDesk",
+        "backing": "vendor"
+      },
+      {
+        "name": "Indian Opinion",
+        "backing": "vendor"
+      },
+      {
+        "name": "IndieCRM",
+        "backing": "vendor"
+      },
+      {
+        "name": "Influence",
+        "backing": "vendor"
+      },
+      {
+        "name": "Influencer Change Monitor MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Influencer Finder MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Influencer Profile Scraper MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Influencer Talent Agency Lookup MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "InkCardHQ",
+        "backing": "vendor"
+      },
+      {
+        "name": "Instagram Facebook Brand Presence Mapper MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Instaseer MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Integration Marketplace Presence Mapper MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "ion7",
+        "backing": "vendor"
+      },
+      {
+        "name": "IQInsight MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Jobs Every Hour",
+        "backing": "vendor"
+      },
+      {
+        "name": "JotOak MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Journalist Media List Builder MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "JustBacked",
+        "backing": "vendor"
+      },
+      {
+        "name": "KiteTasks",
+        "backing": "vendor"
+      },
+      {
+        "name": "KK Capital A-share Limit-up Review",
+        "backing": "vendor"
+      },
+      {
+        "name": "KontragentPro MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "KreatorFlow",
+        "backing": "vendor"
+      },
+      {
+        "name": "Kugu",
+        "backing": "vendor"
+      },
+      {
+        "name": "Kusi Travel — Peru Guides",
+        "backing": "vendor"
+      },
+      {
+        "name": "LabSlope",
+        "backing": "vendor"
+      },
+      {
+        "name": "Lansary Company Intelligence",
+        "backing": "vendor"
+      },
+      {
+        "name": "Launch Directory List Builder MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Layer Guard",
+        "backing": "vendor"
+      },
+      {
+        "name": "Lead Scorer",
+        "backing": "vendor"
+      },
+      {
+        "name": "Leilão de Imóveis Brasil",
+        "backing": "vendor"
+      },
+      {
+        "name": "Linkedin Jobs Feed MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "LinkedIn Post Tracker and Comment Capture MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Live Face Swap",
+        "backing": "vendor"
+      },
+      {
+        "name": "Local Business Lead Builder MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Local Rank Map Pack Tracker MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Lodol",
+        "backing": "vendor"
+      },
+      {
+        "name": "Lookalike Company Finder MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "LyricsMove",
+        "backing": "vendor"
+      },
+      {
+        "name": "MacroDial",
+        "backing": "vendor"
+      },
+      {
+        "name": "MailProof",
+        "backing": "vendor"
+      },
+      {
+        "name": "MakersMCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Manufacturer Supplier Finder MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "MARBLE.SUPPLY",
+        "backing": "vendor"
+      },
+      {
+        "name": "MartLLM",
+        "backing": "vendor"
+      },
+      {
+        "name": "MCPMails",
+        "backing": "vendor"
+      },
+      {
+        "name": "Memos",
+        "backing": "vendor"
+      },
+      {
+        "name": "MentionFox",
+        "backing": "vendor"
+      },
+      {
+        "name": "Meta Ad Library Monitor MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Milk & Minutes Family Log",
+        "backing": "vendor"
+      },
+      {
+        "name": "Milk & Minutes Public Calculators",
+        "backing": "vendor"
+      },
+      {
+        "name": "Mimon",
+        "backing": "vendor"
+      },
+      {
+        "name": "Mini Glass Bottle — Cosmetic & Perfume Packaging MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Mobilebox",
+        "backing": "vendor"
+      },
+      {
+        "name": "Moltskin Browser",
+        "backing": "vendor"
+      },
+      {
+        "name": "Moordeck",
+        "backing": "vendor"
+      },
+      {
+        "name": "MyDramaDB",
+        "backing": "vendor"
+      },
+      {
+        "name": "Myrlin Studio",
+        "backing": "vendor"
+      },
+      {
+        "name": "Nameidea MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "NetAPI",
+        "backing": "vendor"
+      },
+      {
+        "name": "New Company Registrations Feed MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "New Hire Finder MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "News Media Mention Monitor MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Newsletter Sponsor Tracker MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "NKS-Web MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "NoctHost MCP server",
+        "backing": "vendor"
+      },
+      {
+        "name": "nophi.sh",
+        "backing": "vendor"
+      },
+      {
+        "name": "Nordtally",
+        "backing": "vendor"
+      },
+      {
+        "name": "Notifly",
+        "backing": "vendor"
+      },
+      {
+        "name": "NoviCheck",
+        "backing": "vendor"
+      },
+      {
+        "name": "Nuttle",
+        "backing": "vendor"
+      },
+      {
+        "name": "Nuzzle Baby Tracker",
+        "backing": "vendor"
+      },
+      {
+        "name": "Nyzuvi Anime 3D",
+        "backing": "vendor"
+      },
+      {
+        "name": "OffMedian",
+        "backing": "vendor"
+      },
+      {
+        "name": "okdata",
+        "backing": "vendor"
+      },
+      {
+        "name": "OLKOT",
+        "backing": "vendor"
+      },
+      {
+        "name": "OpenClips MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "OpeningsFirst",
+        "backing": "vendor"
+      },
+      {
+        "name": "Orla",
+        "backing": "vendor"
+      },
+      {
+        "name": "Overdrive Lab",
+        "backing": "vendor"
+      },
+      {
+        "name": "OverseasSalary",
+        "backing": "vendor"
+      },
+      {
+        "name": "PackOpt",
+        "backing": "vendor"
+      },
+      {
+        "name": "Page Finder and Extractor MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Pakish.NET Hosting MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "PANO Design Inspiration MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "papergarden",
+        "backing": "vendor"
+      },
+      {
+        "name": "ParcelPermit",
+        "backing": "vendor"
+      },
+      {
+        "name": "Pathmint",
+        "backing": "vendor"
+      },
+      {
+        "name": "PDF Agent by Nova (CIVAI)",
+        "backing": "vendor"
+      },
+      {
+        "name": "Person Linkedin URL Resolver MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Person Social Footprint Mapper MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "PersonaXpand",
+        "backing": "vendor"
+      },
+      {
+        "name": "Pinterest Brand Presence Mapper MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "PlayableNotes",
+        "backing": "vendor"
+      },
+      {
+        "name": "Pluribotica",
+        "backing": "vendor"
+      },
+      {
+        "name": "Podcast Guest Host Finder MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Polycool Polymarket MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Pool Care Calculators MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "PortalFiler",
+        "backing": "vendor"
+      },
+      {
+        "name": "posterly",
+        "backing": "vendor"
+      },
+      {
+        "name": "PostEscrow",
+        "backing": "vendor"
+      },
+      {
+        "name": "Postgres MCP Pro",
+        "backing": "vendor"
+      },
+      {
+        "name": "PQBlocks MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "PrintDropHQ",
+        "backing": "vendor"
+      },
+      {
+        "name": "Product Hunt Launches Feed MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Product Metrics",
+        "backing": "vendor"
+      },
+      {
+        "name": "Proofscene",
+        "backing": "vendor"
+      },
+      {
+        "name": "Property How Much",
+        "backing": "vendor"
+      },
+      {
+        "name": "Prosode",
+        "backing": "vendor"
+      },
+      {
+        "name": "Protext",
+        "backing": "vendor"
+      },
+      {
+        "name": "proxy.monster",
+        "backing": "vendor"
+      },
+      {
+        "name": "Publication Cadence Tracker MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "PugSoda",
+        "backing": "vendor"
+      },
+      {
+        "name": "Pulado Arcade Studio",
+        "backing": "vendor"
+      },
+      {
+        "name": "PulsePost",
+        "backing": "vendor"
+      },
+      {
+        "name": "Pulsix Home",
+        "backing": "vendor"
+      },
+      {
+        "name": "Pulsix Intelligence",
+        "backing": "vendor"
+      },
+      {
+        "name": "Pulsix Sequence",
+        "backing": "vendor"
+      },
+      {
+        "name": "Qonvert Marketing AI",
+        "backing": "vendor"
+      },
+      {
+        "name": "QRdx",
+        "backing": "vendor"
+      },
+      {
+        "name": "QuantDinger MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Quantus Cloud",
+        "backing": "vendor"
+      },
+      {
+        "name": "QuorumProof",
+        "backing": "vendor"
+      },
+      {
+        "name": "Raploom MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Realtimer MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "RealUserQA",
+        "backing": "vendor"
+      },
+      {
+        "name": "ReBrandOS",
+        "backing": "vendor"
+      },
+      {
+        "name": "Recent Funding Rounds Feed MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Reddit Brand Presence Mapper MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Refto",
+        "backing": "vendor"
+      },
+      {
+        "name": "Relay MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "RemoteCmd",
+        "backing": "vendor"
+      },
+      {
+        "name": "Reporting Window Finder MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "RequestProduct",
+        "backing": "vendor"
+      },
+      {
+        "name": "Research Agent by Nova (CIVAI)",
+        "backing": "vendor"
+      },
+      {
+        "name": "Research Topic Institutions Authors MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Review Platform Reputation Enricher MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "ReviewPromo",
+        "backing": "vendor"
+      },
+      {
+        "name": "Revyl",
+        "backing": "vendor"
+      },
+      {
+        "name": "Riemann Wiki",
+        "backing": "vendor"
+      },
+      {
+        "name": "Ringback",
+        "backing": "vendor"
+      },
+      {
+        "name": "RocketRide",
+        "backing": "vendor"
+      },
+      {
+        "name": "RPG AI Selfie",
+        "backing": "vendor"
+      },
+      {
+        "name": "RunningCompass",
+        "backing": "vendor"
+      },
+      {
+        "name": "Rush",
+        "backing": "vendor"
+      },
+      {
+        "name": "Scholarize",
+        "backing": "vendor"
+      },
+      {
+        "name": "Screenery",
+        "backing": "vendor"
+      },
+      {
+        "name": "Scriptsold",
+        "backing": "vendor"
+      },
+      {
+        "name": "SDSentry",
+        "backing": "vendor"
+      },
+      {
+        "name": "SearchApi",
+        "backing": "vendor"
+      },
+      {
+        "name": "SearchCon",
+        "backing": "vendor"
+      },
+      {
+        "name": "Sears William U.S. Healthcare Costs",
+        "backing": "vendor"
+      },
+      {
+        "name": "Semrush Domain Metrics MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Sendaro",
+        "backing": "vendor"
+      },
+      {
+        "name": "SendRealInk",
+        "backing": "vendor"
+      },
+      {
+        "name": "SeoByAgents",
+        "backing": "vendor"
+      },
+      {
+        "name": "Seventh Feed",
+        "backing": "vendor"
+      },
+      {
+        "name": "ShareMyReport",
+        "backing": "vendor"
+      },
+      {
+        "name": "ShipReady Metrics",
+        "backing": "vendor"
+      },
+      {
+        "name": "Shopify App Store Chrome Web Store Listings MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Shuffle",
+        "backing": "vendor"
+      },
+      {
+        "name": "Silkline",
+        "backing": "vendor"
+      },
+      {
+        "name": "Sipiteno agent pre-checks",
+        "backing": "vendor"
+      },
+      {
+        "name": "Siren Affiliates",
+        "backing": "vendor"
+      },
+      {
+        "name": "Slidegen Agent by Nova (CIVAI)",
+        "backing": "vendor"
+      },
+      {
+        "name": "Soho Houses Map",
+        "backing": "vendor"
+      },
+      {
+        "name": "SoldFetch",
+        "backing": "vendor"
+      },
+      {
+        "name": "Spaces",
+        "backing": "vendor"
+      },
+      {
+        "name": "Spacesheep",
+        "backing": "vendor"
+      },
+      {
+        "name": "StackTakt MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Stax Labs",
+        "backing": "vendor"
+      },
+      {
+        "name": "StayedLive",
+        "backing": "vendor"
+      },
+      {
+        "name": "Stenografista",
+        "backing": "vendor"
+      },
+      {
+        "name": "Stlify AI",
+        "backing": "vendor"
+      },
+      {
+        "name": "Stock Analysis by ValuEdge",
+        "backing": "vendor"
+      },
+      {
+        "name": "StoreMundi MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Strong Tower Consulting Freight & AI",
+        "backing": "vendor"
+      },
+      {
+        "name": "SubmitMyDir",
+        "backing": "vendor"
+      },
+      {
+        "name": "Substack Scraper MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Symlink Data",
+        "backing": "vendor"
+      },
+      {
+        "name": "TabGecko",
+        "backing": "vendor"
+      },
+      {
+        "name": "TalkPix MCP Server",
+        "backing": "vendor"
+      },
+      {
+        "name": "Tanqory Partners",
+        "backing": "vendor"
+      },
+      {
+        "name": "Tanqory Store",
+        "backing": "vendor"
+      },
+      {
+        "name": "tariffmonitor-mcp",
+        "backing": "vendor"
+      },
+      {
+        "name": "Taskade MCP Server",
+        "backing": "vendor"
+      },
+      {
+        "name": "Team Page People Extractor MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Telo",
+        "backing": "vendor"
+      },
+      {
+        "name": "Tendy",
+        "backing": "vendor"
+      },
+      {
+        "name": "Tennis Match Data MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "TestedPromos",
+        "backing": "vendor"
+      },
+      {
+        "name": "TestMu Embody",
+        "backing": "vendor"
+      },
+      {
+        "name": "textbee",
+        "backing": "vendor"
+      },
+      {
+        "name": "TextUnited MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "The Octopus Files Open Records",
+        "backing": "vendor"
+      },
+      {
+        "name": "TherapyMatched",
+        "backing": "vendor"
+      },
+      {
+        "name": "TiHub",
+        "backing": "vendor"
+      },
+      {
+        "name": "TouchDrop Postcards",
+        "backing": "vendor"
+      },
+      {
+        "name": "TovaHub VPS",
+        "backing": "vendor"
+      },
+      {
+        "name": "TraderMarketCap",
+        "backing": "vendor"
+      },
+      {
+        "name": "Transformer.gg",
+        "backing": "vendor"
+      },
+      {
+        "name": "traxy",
+        "backing": "vendor"
+      },
+      {
+        "name": "TreatmentsWise MCP Server",
+        "backing": "vendor"
+      },
+      {
+        "name": "TuneSizzle",
+        "backing": "vendor"
+      },
+      {
+        "name": "TwoCut Calculators",
+        "backing": "vendor"
+      },
+      {
+        "name": "TxGuard",
+        "backing": "vendor"
+      },
+      {
+        "name": "Typeza",
+        "backing": "vendor"
+      },
+      {
+        "name": "Velopact MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Vlaander engine catalogue",
+        "backing": "vendor"
+      },
+      {
+        "name": "Voicefinder",
+        "backing": "vendor"
+      },
+      {
+        "name": "VoltPass",
+        "backing": "vendor"
+      },
+      {
+        "name": "VOYGR: Local Business Leads",
+        "backing": "vendor"
+      },
+      {
+        "name": "Wcag Accessibility Audit MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "WearableEvents",
+        "backing": "vendor"
+      },
+      {
+        "name": "web-intel-cli",
+        "backing": "vendor"
+      },
+      {
+        "name": "Webin Studio x402 Intelligence Gateway",
+        "backing": "vendor"
+      },
+      {
+        "name": "WebResume",
+        "backing": "vendor"
+      },
+      {
+        "name": "Website Phrase Business Model Classifier MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Website Traffic Rank Estimator MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "WeJob",
+        "backing": "vendor"
+      },
+      {
+        "name": "WIMM.my",
+        "backing": "vendor"
+      },
+      {
+        "name": "WordSearchClub MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Workplace Program Detector MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "X Brand Presence Mapper MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "XFeedAPI",
+        "backing": "vendor"
+      },
+      {
+        "name": "XRechnung Pro",
+        "backing": "vendor"
+      },
+      {
+        "name": "YouTube Channel Stats Extractor MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "ZapToll",
+        "backing": "vendor"
+      },
+      {
+        "name": "Zhiming (知命)",
+        "backing": "vendor"
+      }
+    ],
+    "removed": [
+      {
+        "name": "Airport Delays FAA Status MCP",
+        "backing": "community"
+      },
+      {
+        "name": "Avalanche Forecast Danger Rating MCP",
+        "backing": "community"
+      },
+      {
+        "name": "booksy-mcp",
+        "backing": "community"
+      },
+      {
+        "name": "Border Wait Times Canada Mexico MCP",
+        "backing": "community"
+      },
+      {
+        "name": "COVID Flu RSV Wastewater Levels MCP",
+        "backing": "community"
+      },
+      {
+        "name": "Crypto Regime MCP",
+        "backing": "community"
+      },
+      {
+        "name": "Egg Prices and Grocery Prices MCP",
+        "backing": "community"
+      },
+      {
+        "name": "EverythingConnect Deconstructor",
+        "backing": "vendor"
+      },
+      {
+        "name": "Fair Value Calculator",
+        "backing": "vendor"
+      },
+      {
+        "name": "Flood Zone Lookup FEMA Flood Map MCP",
+        "backing": "community"
+      },
+      {
+        "name": "Fuel Economy Gas Mileage MPG MCP",
+        "backing": "community"
+      },
+      {
+        "name": "G Maps Crawl",
+        "backing": "vendor"
+      },
+      {
+        "name": "Google Drive MCP Server",
+        "backing": "protocol"
+      },
+      {
+        "name": "Google Maps MCP Server",
+        "backing": "protocol"
+      },
+      {
+        "name": "Home Health and Hospice Ratings MCP",
+        "backing": "community"
+      },
+      {
+        "name": "Hospital Ratings CMS Star Ratings MCP",
+        "backing": "community"
+      },
+      {
+        "name": "ichi-mcp",
+        "backing": "community"
+      },
+      {
+        "name": "Last Frost Date Hardiness Zone MCP",
+        "backing": "community"
+      },
+      {
+        "name": "Measles Cases by State Outbreak MCP",
+        "backing": "community"
+      },
+      {
+        "name": "myjoyu",
+        "backing": "vendor"
+      },
+      {
+        "name": "Nursing Home Ratings Care Compare MCP",
+        "backing": "community"
+      },
+      {
+        "name": "Open Agent API",
+        "backing": "community"
+      },
+      {
+        "name": "Powerball Mega Millions Winning Numbers MCP",
+        "backing": "community"
+      },
+      {
+        "name": "Prime Rate SOFR Fed Funds Rate Today MCP",
+        "backing": "community"
+      },
+      {
+        "name": "Restaurant Health Inspection Scores MCP",
+        "backing": "community"
+      },
+      {
+        "name": "Snow Depth Snowpack SNOTEL MCP",
+        "backing": "community"
+      },
+      {
+        "name": "Solderwright",
+        "backing": "vendor"
+      },
+      {
+        "name": "Tanod",
+        "backing": "vendor"
+      },
+      {
+        "name": "Toll",
+        "backing": "vendor"
+      },
+      {
+        "name": "UberLLM",
+        "backing": "vendor"
+      },
+      {
+        "name": "Zovo Invoice MCP",
+        "backing": "community"
+      }
+    ]
+  },
+  {
+    "week": "2026-W50",
+    "start": "2026-12-07",
+    "end": "2026-12-13",
+    "added": [
+      {
+        "name": "500Toolbox",
+        "backing": "vendor"
+      },
+      {
+        "name": "A7s.ai",
+        "backing": "vendor"
+      },
+      {
+        "name": "AgentScout",
+        "backing": "vendor"
+      },
+      {
+        "name": "AiSCent",
+        "backing": "vendor"
+      },
+      {
+        "name": "AllRatesToday Central Bank Rates",
+        "backing": "vendor"
+      },
+      {
+        "name": "AntiGravity Features",
+        "backing": "vendor"
+      },
+      {
+        "name": "Apogee",
+        "backing": "vendor"
+      },
+      {
+        "name": "App Store Tools by Volution Technology",
+        "backing": "vendor"
+      },
+      {
+        "name": "AppDev Atlas",
+        "backing": "vendor"
+      },
+      {
+        "name": "AppTierList",
+        "backing": "vendor"
+      },
+      {
+        "name": "Archcore",
+        "backing": "vendor"
+      },
+      {
+        "name": "ArtifactKit",
+        "backing": "vendor"
+      },
+      {
+        "name": "auttickn",
+        "backing": "vendor"
+      },
+      {
+        "name": "AxiVault Security & DeFi x402 MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Bazzly",
+        "backing": "vendor"
+      },
+      {
+        "name": "Black Flag Alert",
+        "backing": "vendor"
+      },
+      {
+        "name": "Brass Perch",
+        "backing": "vendor"
+      },
+      {
+        "name": "Browz",
+        "backing": "vendor"
+      },
+      {
+        "name": "Buhalteris.ai",
+        "backing": "vendor"
+      },
+      {
+        "name": "Calorie Cub",
+        "backing": "vendor"
+      },
+      {
+        "name": "Capgo",
+        "backing": "vendor"
+      },
+      {
+        "name": "CardMove BaZi, Qi Men, I Ching & Almanac",
+        "backing": "vendor"
+      },
+      {
+        "name": "CareerBoom",
+        "backing": "vendor"
+      },
+      {
+        "name": "CarrierShield MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "CarsXE",
+        "backing": "vendor"
+      },
+      {
+        "name": "Casa x Truth",
+        "backing": "vendor"
+      },
+      {
+        "name": "ChainIQ Crypto Cost Basis",
+        "backing": "vendor"
+      },
+      {
+        "name": "Chime Scheduler",
+        "backing": "vendor"
+      },
+      {
+        "name": "ClearProse",
+        "backing": "vendor"
+      },
+      {
+        "name": "Clinko",
+        "backing": "vendor"
+      },
+      {
+        "name": "cloudmail Email MCP Server",
+        "backing": "vendor"
+      },
+      {
+        "name": "cocoindex-code",
+        "backing": "vendor"
+      },
+      {
+        "name": "cocomem",
+        "backing": "vendor"
+      },
+      {
+        "name": "ColdMemory",
+        "backing": "vendor"
+      },
+      {
+        "name": "Company Signals MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Constructable",
+        "backing": "vendor"
+      },
+      {
+        "name": "Costory",
+        "backing": "vendor"
+      },
+      {
+        "name": "Crypto Swap No KYC",
+        "backing": "vendor"
+      },
+      {
+        "name": "DataXAPI MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Deep Blue Alpha",
+        "backing": "vendor"
+      },
+      {
+        "name": "Devplan (devplan.com)",
+        "backing": "vendor"
+      },
+      {
+        "name": "DiffCI",
+        "backing": "vendor"
+      },
+      {
+        "name": "Domain Contact & Tech Stack Enricher",
+        "backing": "vendor"
+      },
+      {
+        "name": "Dotslug",
+        "backing": "vendor"
+      },
+      {
+        "name": "DropSlop",
+        "backing": "vendor"
+      },
+      {
+        "name": "Ekamula",
+        "backing": "vendor"
+      },
+      {
+        "name": "Elsinore TikTok Shop Alerts",
+        "backing": "vendor"
+      },
+      {
+        "name": "EU C&I BESS Grid MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "EzSeller",
+        "backing": "vendor"
+      },
+      {
+        "name": "Firmkit",
+        "backing": "vendor"
+      },
+      {
+        "name": "Followop",
+        "backing": "vendor"
+      },
+      {
+        "name": "fone.me",
+        "backing": "vendor"
+      },
+      {
+        "name": "Food in Sight",
+        "backing": "vendor"
+      },
+      {
+        "name": "Fundedlytics",
+        "backing": "vendor"
+      },
+      {
+        "name": "G Maps Crawl",
+        "backing": "vendor"
+      },
+      {
+        "name": "GaugeDB",
+        "backing": "vendor"
+      },
+      {
+        "name": "GetLeads",
+        "backing": "vendor"
+      },
+      {
+        "name": "GlobalVisions Agent Data",
+        "backing": "vendor"
+      },
+      {
+        "name": "greenai.guide",
+        "backing": "vendor"
+      },
+      {
+        "name": "GrooveSheet",
+        "backing": "vendor"
+      },
+      {
+        "name": "Hàbil",
+        "backing": "vendor"
+      },
+      {
+        "name": "Hemmingway",
+        "backing": "vendor"
+      },
+      {
+        "name": "Hermes Labs Evidence Review",
+        "backing": "vendor"
+      },
+      {
+        "name": "Homelo",
+        "backing": "vendor"
+      },
+      {
+        "name": "Hostemi: AI Short-Term Rental Manager",
+        "backing": "vendor"
+      },
+      {
+        "name": "HyperFrames by HeyGen",
+        "backing": "vendor"
+      },
+      {
+        "name": "Impact Relay",
+        "backing": "vendor"
+      },
+      {
+        "name": "Indaga AI",
+        "backing": "vendor"
+      },
+      {
+        "name": "InStockFetch",
+        "backing": "vendor"
+      },
+      {
+        "name": "Invited",
+        "backing": "vendor"
+      },
+      {
+        "name": "Itsha",
+        "backing": "vendor"
+      },
+      {
+        "name": "JustRaised",
+        "backing": "vendor"
+      },
+      {
+        "name": "KDP Preflight MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Keiki",
+        "backing": "vendor"
+      },
+      {
+        "name": "Kleo",
+        "backing": "vendor"
+      },
+      {
+        "name": "Kreatix",
+        "backing": "vendor"
+      },
+      {
+        "name": "Kuotia",
+        "backing": "vendor"
+      },
+      {
+        "name": "LandAxis",
+        "backing": "vendor"
+      },
+      {
+        "name": "Ledgorithm",
+        "backing": "vendor"
+      },
+      {
+        "name": "Library of Alexandria",
+        "backing": "vendor"
+      },
+      {
+        "name": "Liliphant",
+        "backing": "vendor"
+      },
+      {
+        "name": "Lizard MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Lyravox",
+        "backing": "vendor"
+      },
+      {
+        "name": "Mailtrap MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "MapExporter",
+        "backing": "vendor"
+      },
+      {
+        "name": "Masjidbox",
+        "backing": "vendor"
+      },
+      {
+        "name": "MCPEmails",
+        "backing": "vendor"
+      },
+      {
+        "name": "MemoryRouter",
+        "backing": "vendor"
+      },
+      {
+        "name": "mireforma.net",
+        "backing": "vendor"
+      },
+      {
+        "name": "Mobile App Store Intel",
+        "backing": "vendor"
+      },
+      {
+        "name": "Movoa",
+        "backing": "vendor"
+      },
+      {
+        "name": "MSG91",
+        "backing": "vendor"
+      },
+      {
+        "name": "Multi-ATS Career Jobs MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Music Tutor",
+        "backing": "vendor"
+      },
+      {
+        "name": "myjoyu",
+        "backing": "vendor"
+      },
+      {
+        "name": "NeurLead AI CRM",
+        "backing": "vendor"
+      },
+      {
+        "name": "Neuro Home",
+        "backing": "vendor"
+      },
+      {
+        "name": "Nolvi",
+        "backing": "vendor"
+      },
+      {
+        "name": "Odile Direct",
+        "backing": "vendor"
+      },
+      {
+        "name": "Odile Gate",
+        "backing": "vendor"
+      },
+      {
+        "name": "Ojo de Fuego Radar",
+        "backing": "vendor"
+      },
+      {
+        "name": "OpenData Best Web Data",
+        "backing": "vendor"
+      },
+      {
+        "name": "Outrank",
+        "backing": "vendor"
+      },
+      {
+        "name": "Overhearly",
+        "backing": "vendor"
+      },
+      {
+        "name": "PeptideCompare.co",
+        "backing": "vendor"
+      },
+      {
+        "name": "Pinin",
+        "backing": "vendor"
+      },
+      {
+        "name": "Playbook MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Plot Party",
+        "backing": "vendor"
+      },
+      {
+        "name": "Podhoc",
+        "backing": "vendor"
+      },
+      {
+        "name": "Postemi: AI Social Media Scheduler",
+        "backing": "vendor"
+      },
+      {
+        "name": "Postgale",
+        "backing": "vendor"
+      },
+      {
+        "name": "PostSyncer",
+        "backing": "vendor"
+      },
+      {
+        "name": "PostWharf",
+        "backing": "vendor"
+      },
+      {
+        "name": "Prow",
+        "backing": "vendor"
+      },
+      {
+        "name": "ProWebLook",
+        "backing": "vendor"
+      },
+      {
+        "name": "Quarry — Fiction Writing & Worldbuilding",
+        "backing": "vendor"
+      },
+      {
+        "name": "QuoteMem",
+        "backing": "vendor"
+      },
+      {
+        "name": "reccd",
+        "backing": "vendor"
+      },
+      {
+        "name": "Referralmeter",
+        "backing": "vendor"
+      },
+      {
+        "name": "RepoForAI",
+        "backing": "vendor"
+      },
+      {
+        "name": "Rixl",
+        "backing": "vendor"
+      },
+      {
+        "name": "RouteMarket",
+        "backing": "vendor"
+      },
+      {
+        "name": "SafeToCall",
+        "backing": "vendor"
+      },
+      {
+        "name": "Scanify",
+        "backing": "vendor"
+      },
+      {
+        "name": "Scavenger Security Labs",
+        "backing": "vendor"
+      },
+      {
+        "name": "ScrapeAtlas",
+        "backing": "vendor"
+      },
+      {
+        "name": "search-console-mcp",
+        "backing": "vendor"
+      },
+      {
+        "name": "secuveri",
+        "backing": "vendor"
+      },
+      {
+        "name": "Send MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "SensAI GSC",
+        "backing": "vendor"
+      },
+      {
+        "name": "Shopify Store Intel",
+        "backing": "vendor"
+      },
+      {
+        "name": "Simafri Suite",
+        "backing": "vendor"
+      },
+      {
+        "name": "Slay Money",
+        "backing": "vendor"
+      },
+      {
+        "name": "SocialFaktory",
+        "backing": "vendor"
+      },
+      {
+        "name": "SocialTap",
+        "backing": "vendor"
+      },
+      {
+        "name": "Solderwright",
+        "backing": "vendor"
+      },
+      {
+        "name": "Solo Lemon MCP for Ukrainian Founder News",
+        "backing": "vendor"
+      },
+      {
+        "name": "Sovereign Verify MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Spatial Compiler",
+        "backing": "vendor"
+      },
+      {
+        "name": "Squad",
+        "backing": "vendor"
+      },
+      {
+        "name": "StaticBox Staging Checks",
+        "backing": "vendor"
+      },
+      {
+        "name": "Straitly MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "StructMint Automation MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Subnano",
+        "backing": "vendor"
+      },
+      {
+        "name": "supacrm",
+        "backing": "vendor"
+      },
+      {
+        "name": "Technical SEO & llms.txt AI Auditor",
+        "backing": "vendor"
+      },
+      {
+        "name": "Thred MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "TinyFish",
+        "backing": "vendor"
+      },
+      {
+        "name": "traceroot",
+        "backing": "vendor"
+      },
+      {
+        "name": "uberdesigner",
+        "backing": "vendor"
+      },
+      {
+        "name": "Ultra",
+        "backing": "vendor"
+      },
+      {
+        "name": "Unloopr",
+        "backing": "vendor"
+      },
+      {
+        "name": "Variafy",
+        "backing": "vendor"
+      },
+      {
+        "name": "Versabot",
+        "backing": "vendor"
+      },
+      {
+        "name": "Wall MCP for Independent Products",
+        "backing": "vendor"
+      },
+      {
+        "name": "Wattlas",
+        "backing": "vendor"
+      },
+      {
+        "name": "webfetch",
+        "backing": "vendor"
+      },
+      {
+        "name": "WikiDrive MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Workspace369",
+        "backing": "vendor"
+      },
+      {
+        "name": "Wunderlust",
+        "backing": "vendor"
+      },
+      {
+        "name": "Yirla",
+        "backing": "vendor"
+      },
+      {
+        "name": "Zebracat",
+        "backing": "vendor"
+      },
+      {
+        "name": "ZeroLog Firmware Index",
+        "backing": "vendor"
+      },
+      {
+        "name": "ZeroLog Infrastructure Reference",
+        "backing": "vendor"
+      },
+      {
+        "name": "ZeroLog Payment Monitor",
+        "backing": "vendor"
+      },
+      {
+        "name": "ZeroLog Public Records Observatory",
+        "backing": "vendor"
+      }
+    ],
+    "removed": []
+  },
+  {
+    "week": "2026-W49",
+    "start": "2026-11-30",
+    "end": "2026-12-06",
+    "added": [
+      {
+        "name": "agentsvc.io",
+        "backing": "vendor"
+      },
+      {
+        "name": "AI Training Pay",
+        "backing": "vendor"
+      },
+      {
+        "name": "AIPayGen",
+        "backing": "vendor"
+      },
+      {
+        "name": "Animate4Me",
+        "backing": "vendor"
+      },
+      {
+        "name": "AppScreenshots MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Arche",
+        "backing": "vendor"
+      },
+      {
+        "name": "Arteon Tools",
+        "backing": "vendor"
+      },
+      {
+        "name": "AssetFeed",
+        "backing": "vendor"
+      },
+      {
+        "name": "Autotouch AI",
+        "backing": "vendor"
+      },
+      {
+        "name": "Buildary",
+        "backing": "vendor"
+      },
+      {
+        "name": "China Snapshot",
+        "backing": "vendor"
+      },
+      {
+        "name": "ChordSI",
+        "backing": "vendor"
+      },
+      {
+        "name": "Cloudbrowser MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "CoinPaprika",
+        "backing": "vendor"
+      },
+      {
+        "name": "Construct Computer Free Tools",
+        "backing": "vendor"
+      },
+      {
+        "name": "Coronium Mobile Proxies",
+        "backing": "vendor"
+      },
+      {
+        "name": "CryptoKeyhole",
+        "backing": "vendor"
+      },
+      {
+        "name": "DankMachine",
+        "backing": "vendor"
+      },
+      {
+        "name": "DexPaprika",
+        "backing": "vendor"
+      },
+      {
+        "name": "DilutionScan",
+        "backing": "vendor"
+      },
+      {
+        "name": "doc.cheap",
+        "backing": "vendor"
+      },
+      {
+        "name": "DocStar",
+        "backing": "vendor"
+      },
+      {
+        "name": "DVERA",
+        "backing": "vendor"
+      },
+      {
+        "name": "editin-record",
+        "backing": "vendor"
+      },
+      {
+        "name": "EffectHub",
+        "backing": "vendor"
+      },
+      {
+        "name": "Embarko",
+        "backing": "vendor"
+      },
+      {
+        "name": "Emisar",
+        "backing": "vendor"
+      },
+      {
+        "name": "Estreat NDPA Reference MCP Server",
+        "backing": "vendor"
+      },
+      {
+        "name": "Eventtia",
+        "backing": "vendor"
+      },
+      {
+        "name": "EzStat",
+        "backing": "vendor"
+      },
+      {
+        "name": "FinHot",
+        "backing": "vendor"
+      },
+      {
+        "name": "Free LLM API Hub",
+        "backing": "vendor"
+      },
+      {
+        "name": "Genogram Symbols (GenogramAI)",
+        "backing": "vendor"
+      },
+      {
+        "name": "Genviral",
+        "backing": "vendor"
+      },
+      {
+        "name": "GimmePage",
+        "backing": "vendor"
+      },
+      {
+        "name": "gizmoanalytics-mcp",
+        "backing": "vendor"
+      },
+      {
+        "name": "gptenv x402 Service Catalog",
+        "backing": "vendor"
+      },
+      {
+        "name": "Graviola",
+        "backing": "vendor"
+      },
+      {
+        "name": "GWIX",
+        "backing": "vendor"
+      },
+      {
+        "name": "H1DR4",
+        "backing": "vendor"
+      },
+      {
+        "name": "HumanPen MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "ilolink",
+        "backing": "vendor"
+      },
+      {
+        "name": "IndieAPIs",
+        "backing": "vendor"
+      },
+      {
+        "name": "iTutorOnline",
+        "backing": "vendor"
+      },
+      {
+        "name": "Japan Ground Network",
+        "backing": "vendor"
+      },
+      {
+        "name": "Juncts",
+        "backing": "vendor"
+      },
+      {
+        "name": "Klar",
+        "backing": "vendor"
+      },
+      {
+        "name": "Knovum MCP Server",
+        "backing": "vendor"
+      },
+      {
+        "name": "Konverter Pro",
+        "backing": "vendor"
+      },
+      {
+        "name": "kosa8 Cloud MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Kunavo MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Launchry MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "LinkBunny Placement Checker",
+        "backing": "vendor"
+      },
+      {
+        "name": "Lissin",
+        "backing": "vendor"
+      },
+      {
+        "name": "Lordevo Shop",
+        "backing": "vendor"
+      },
+      {
+        "name": "Masonry",
+        "backing": "vendor"
+      },
+      {
+        "name": "Memoreal MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "MentionsAPI",
+        "backing": "vendor"
+      },
+      {
+        "name": "MimikFlow",
+        "backing": "vendor"
+      },
+      {
+        "name": "Minimo",
+        "backing": "vendor"
+      },
+      {
+        "name": "Modelflare",
+        "backing": "vendor"
+      },
+      {
+        "name": "NENE Video",
+        "backing": "vendor"
+      },
+      {
+        "name": "Noland Context Capsules",
+        "backing": "vendor"
+      },
+      {
+        "name": "NXTL eSIM",
+        "backing": "vendor"
+      },
+      {
+        "name": "OsmO AI Receptionist",
+        "backing": "vendor"
+      },
+      {
+        "name": "OursMeme MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "PapaHR",
+        "backing": "vendor"
+      },
+      {
+        "name": "Pear",
+        "backing": "vendor"
+      },
+      {
+        "name": "Perklo",
+        "backing": "vendor"
+      },
+      {
+        "name": "Prattle",
+        "backing": "vendor"
+      },
+      {
+        "name": "Present of AI",
+        "backing": "vendor"
+      },
+      {
+        "name": "Propheus Digital Atlas",
+        "backing": "vendor"
+      },
+      {
+        "name": "Publora",
+        "backing": "vendor"
+      },
+      {
+        "name": "ReleasePad",
+        "backing": "vendor"
+      },
+      {
+        "name": "Revenue Scout MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Rivalead",
+        "backing": "vendor"
+      },
+      {
+        "name": "RoamSEO MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "SaveSlot",
+        "backing": "vendor"
+      },
+      {
+        "name": "ScrapingRabbit MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Script.it",
+        "backing": "vendor"
+      },
+      {
+        "name": "Shortlist SaaS",
+        "backing": "vendor"
+      },
+      {
+        "name": "Signal8",
+        "backing": "vendor"
+      },
+      {
+        "name": "Sirenic",
+        "backing": "vendor"
+      },
+      {
+        "name": "Slidenaut",
+        "backing": "vendor"
+      },
+      {
+        "name": "SocialMediaScraper MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "SovSales Radar",
+        "backing": "vendor"
+      },
+      {
+        "name": "SPclips",
+        "backing": "vendor"
+      },
+      {
+        "name": "SpecGate",
+        "backing": "vendor"
+      },
+      {
+        "name": "SplitScanner",
+        "backing": "vendor"
+      },
+      {
+        "name": "Spreadcast",
+        "backing": "vendor"
+      },
+      {
+        "name": "Sprites Ads MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "SURESOFT CT",
+        "backing": "vendor"
+      },
+      {
+        "name": "Tekyous",
+        "backing": "vendor"
+      },
+      {
+        "name": "Tenmomo Consumer Fees",
+        "backing": "vendor"
+      },
+      {
+        "name": "The SEO Agent MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "threenative-asset-mcp",
+        "backing": "vendor"
+      },
+      {
+        "name": "threenative-sculpt-mcp",
+        "backing": "vendor"
+      },
+      {
+        "name": "Tivrin MCP Server",
+        "backing": "vendor"
+      },
+      {
+        "name": "TokPortal",
+        "backing": "vendor"
+      },
+      {
+        "name": "TradingAIHub directory",
+        "backing": "vendor"
+      },
+      {
+        "name": "TranscriptLab",
+        "backing": "vendor"
+      },
+      {
+        "name": "TruckerFetch",
+        "backing": "vendor"
+      },
+      {
+        "name": "UnHideA Wall Street Research MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "UniversalMCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "viaSocket",
+        "backing": "vendor"
+      },
+      {
+        "name": "Visdenda Free",
+        "backing": "vendor"
+      },
+      {
+        "name": "WattyEnergie",
+        "backing": "vendor"
+      },
+      {
+        "name": "Weeple Logistics Tools",
+        "backing": "vendor"
+      },
+      {
+        "name": "West Kite",
+        "backing": "vendor"
+      },
+      {
+        "name": "Widejoin",
+        "backing": "vendor"
+      },
+      {
+        "name": "Windsock",
+        "backing": "vendor"
+      },
+      {
+        "name": "Winly",
+        "backing": "vendor"
+      },
+      {
+        "name": "Xainvault",
+        "backing": "vendor"
+      },
+      {
+        "name": "ZeroBounce MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "ZUGFeRD-Bereit",
+        "backing": "vendor"
+      }
+    ],
+    "removed": [
+      {
+        "name": "Apidly Tools MCP Server",
+        "backing": "community"
+      },
+      {
+        "name": "HookSlides",
+        "backing": "vendor"
+      },
+      {
+        "name": "x402-mcp (Kopachelli API Fleet)",
+        "backing": "community"
+      }
+    ]
+  },
+  {
+    "week": "2026-W48",
+    "start": "2026-11-23",
+    "end": "2026-11-29",
+    "added": [
+      {
+        "name": "12happy",
+        "backing": "vendor"
+      },
+      {
+        "name": "A1 Gallery",
+        "backing": "vendor"
+      },
+      {
+        "name": "Aethel",
+        "backing": "vendor"
+      },
+      {
+        "name": "Agent Desk",
+        "backing": "vendor"
+      },
+      {
+        "name": "AllSwap MCP Server",
+        "backing": "vendor"
+      },
+      {
+        "name": "AlphaSift",
+        "backing": "vendor"
+      },
+      {
+        "name": "AppStruct Docs MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Atlas Verified",
+        "backing": "vendor"
+      },
+      {
+        "name": "AuditDeck",
+        "backing": "vendor"
+      },
+      {
+        "name": "Benchline",
+        "backing": "vendor"
+      },
+      {
+        "name": "BeReach",
+        "backing": "vendor"
+      },
+      {
+        "name": "Branching Story MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "CaptureBatch",
+        "backing": "vendor"
+      },
+      {
+        "name": "Chattee",
+        "backing": "vendor"
+      },
+      {
+        "name": "Check Engine SEO",
+        "backing": "vendor"
+      },
+      {
+        "name": "CheckLeaked MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Clema",
+        "backing": "vendor"
+      },
+      {
+        "name": "CodeDesign",
+        "backing": "vendor"
+      },
+      {
+        "name": "CrowdWisdom Trading",
+        "backing": "vendor"
+      },
+      {
+        "name": "Cueston",
+        "backing": "vendor"
+      },
+      {
+        "name": "Cygnix SEO MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Dock",
+        "backing": "vendor"
+      },
+      {
+        "name": "DROP File Transfer",
+        "backing": "vendor"
+      },
+      {
+        "name": "EasyMail Pro",
+        "backing": "vendor"
+      },
+      {
+        "name": "Emero",
+        "backing": "vendor"
+      },
+      {
+        "name": "eroq",
+        "backing": "vendor"
+      },
+      {
+        "name": "EverythingConnect Deconstructor",
+        "backing": "vendor"
+      },
+      {
+        "name": "Evidence",
+        "backing": "vendor"
+      },
+      {
+        "name": "EVP Public Data MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "ExpiryRegister",
+        "backing": "vendor"
+      },
+      {
+        "name": "FastScribe",
+        "backing": "vendor"
+      },
+      {
+        "name": "FeraTerra Arena Exchange MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "FineRx",
+        "backing": "vendor"
+      },
+      {
+        "name": "FiveSocket MT5",
+        "backing": "vendor"
+      },
+      {
+        "name": "Flypify",
+        "backing": "vendor"
+      },
+      {
+        "name": "Freepost",
+        "backing": "vendor"
+      },
+      {
+        "name": "Geekflare MCP Server",
+        "backing": "vendor"
+      },
+      {
+        "name": "Genaya Connect",
+        "backing": "vendor"
+      },
+      {
+        "name": "Get MCP Ads",
+        "backing": "vendor"
+      },
+      {
+        "name": "GhostPaw Codex",
+        "backing": "vendor"
+      },
+      {
+        "name": "Gradium",
+        "backing": "vendor"
+      },
+      {
+        "name": "Groundsocial",
+        "backing": "vendor"
+      },
+      {
+        "name": "Hermoso",
+        "backing": "vendor"
+      },
+      {
+        "name": "HookSlides",
+        "backing": "vendor"
+      },
+      {
+        "name": "HospitalAid",
+        "backing": "vendor"
+      },
+      {
+        "name": "Hydracept",
+        "backing": "vendor"
+      },
+      {
+        "name": "I2v.ai MCP Server",
+        "backing": "vendor"
+      },
+      {
+        "name": "Inkspira",
+        "backing": "vendor"
+      },
+      {
+        "name": "IQFluence MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "iQuota Hotels",
+        "backing": "vendor"
+      },
+      {
+        "name": "JustFill PDF Forms",
+        "backing": "vendor"
+      },
+      {
+        "name": "Kite",
+        "backing": "vendor"
+      },
+      {
+        "name": "last30days",
+        "backing": "vendor"
+      },
+      {
+        "name": "LeadMerlin",
+        "backing": "vendor"
+      },
+      {
+        "name": "maviapi",
+        "backing": "vendor"
+      },
+      {
+        "name": "MindPal",
+        "backing": "vendor"
+      },
+      {
+        "name": "Mint",
+        "backing": "vendor"
+      },
+      {
+        "name": "Moedux",
+        "backing": "vendor"
+      },
+      {
+        "name": "MotionVideo",
+        "backing": "vendor"
+      },
+      {
+        "name": "NameIO",
+        "backing": "vendor"
+      },
+      {
+        "name": "Nimbus BCI",
+        "backing": "vendor"
+      },
+      {
+        "name": "NodeRings",
+        "backing": "vendor"
+      },
+      {
+        "name": "OmniForge Launch Audit MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Outscraper MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Pandex",
+        "backing": "vendor"
+      },
+      {
+        "name": "Parlacall",
+        "backing": "vendor"
+      },
+      {
+        "name": "PromptBill",
+        "backing": "vendor"
+      },
+      {
+        "name": "Proxies.sx",
+        "backing": "vendor"
+      },
+      {
+        "name": "QRSteward",
+        "backing": "vendor"
+      },
+      {
+        "name": "RankBrain AI",
+        "backing": "vendor"
+      },
+      {
+        "name": "RZLT",
+        "backing": "vendor"
+      },
+      {
+        "name": "Sandscale",
+        "backing": "vendor"
+      },
+      {
+        "name": "ScanMalware",
+        "backing": "vendor"
+      },
+      {
+        "name": "Signatoro",
+        "backing": "vendor"
+      },
+      {
+        "name": "Silicon Teahouse",
+        "backing": "vendor"
+      },
+      {
+        "name": "SimOwl",
+        "backing": "vendor"
+      },
+      {
+        "name": "Skillbook",
+        "backing": "vendor"
+      },
+      {
+        "name": "Smarty Pants Network (smartypants.network)",
+        "backing": "vendor"
+      },
+      {
+        "name": "SONAR KYB",
+        "backing": "vendor"
+      },
+      {
+        "name": "Sortance",
+        "backing": "vendor"
+      },
+      {
+        "name": "SprutMonitor DLP",
+        "backing": "vendor"
+      },
+      {
+        "name": "StickerByVIN",
+        "backing": "vendor"
+      },
+      {
+        "name": "Taplio for LinkedIn",
+        "backing": "vendor"
+      },
+      {
+        "name": "Temp Mail Agency MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Tempboxy MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "The Network Tools",
+        "backing": "vendor"
+      },
+      {
+        "name": "Vadyu AI Video Ad Studio",
+        "backing": "vendor"
+      },
+      {
+        "name": "Vertov MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "ViralForge",
+        "backing": "vendor"
+      },
+      {
+        "name": "Wellness Project",
+        "backing": "vendor"
+      },
+      {
+        "name": "WhatsDownNow",
+        "backing": "vendor"
+      },
+      {
+        "name": "while.sh",
+        "backing": "vendor"
+      },
+      {
+        "name": "Whimbrel: Medtech Research",
+        "backing": "vendor"
+      },
+      {
+        "name": "XShots MCP",
+        "backing": "vendor"
+      }
+    ],
+    "removed": [
+      {
+        "name": "Oppi Digital Products MCP",
+        "backing": "community"
+      },
+      {
+        "name": "Shortform Kit",
+        "backing": "vendor"
+      },
+      {
+        "name": "Whimbrel MedTech Analyst",
+        "backing": "vendor"
+      }
+    ]
+  },
+  {
+    "week": "2026-W47",
+    "start": "2026-11-16",
+    "end": "2026-11-22",
+    "added": [
+      {
+        "name": "10ML Perfume Finder",
+        "backing": "vendor"
+      },
+      {
+        "name": "AcesAPI",
+        "backing": "vendor"
+      },
+      {
+        "name": "Agent Flights",
+        "backing": "vendor"
+      },
+      {
+        "name": "AgentMsgr",
+        "backing": "vendor"
+      },
+      {
+        "name": "Alloy MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Amendment",
+        "backing": "vendor"
+      },
+      {
+        "name": "AnyScribe",
+        "backing": "vendor"
+      },
+      {
+        "name": "AppStruct Social MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Appy Smart Links",
+        "backing": "vendor"
+      },
+      {
+        "name": "BeliefState",
+        "backing": "vendor"
+      },
+      {
+        "name": "BeYourCover",
+        "backing": "vendor"
+      },
+      {
+        "name": "BirdieAPI",
+        "backing": "vendor"
+      },
+      {
+        "name": "Cassette Game Finder",
+        "backing": "vendor"
+      },
+      {
+        "name": "CheapCarRent search",
+        "backing": "vendor"
+      },
+      {
+        "name": "CheaterBusting",
+        "backing": "vendor"
+      },
+      {
+        "name": "Christian Pure",
+        "backing": "vendor"
+      },
+      {
+        "name": "ClearFetch MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "ClickHouse Loom",
+        "backing": "vendor"
+      },
+      {
+        "name": "ClipperTask",
+        "backing": "vendor"
+      },
+      {
+        "name": "Common Room Booking Platform",
+        "backing": "vendor"
+      },
+      {
+        "name": "Connecty",
+        "backing": "vendor"
+      },
+      {
+        "name": "Contha",
+        "backing": "vendor"
+      },
+      {
+        "name": "Converter Studio",
+        "backing": "vendor"
+      },
+      {
+        "name": "CryptoExchangeIn",
+        "backing": "vendor"
+      },
+      {
+        "name": "DunkAPI",
+        "backing": "vendor"
+      },
+      {
+        "name": "easyrender",
+        "backing": "vendor"
+      },
+      {
+        "name": "EggAPI",
+        "backing": "vendor"
+      },
+      {
+        "name": "EndzoneAPI",
+        "backing": "vendor"
+      },
+      {
+        "name": "Fairquery EDGAR",
+        "backing": "vendor"
+      },
+      {
+        "name": "Fairquery Email Validator",
+        "backing": "vendor"
+      },
+      {
+        "name": "Fairquery Website Tech, SEO & AI-Readiness",
+        "backing": "vendor"
+      },
+      {
+        "name": "FairValid",
+        "backing": "vendor"
+      },
+      {
+        "name": "FastballAPI",
+        "backing": "vendor"
+      },
+      {
+        "name": "FighterAPI",
+        "backing": "vendor"
+      },
+      {
+        "name": "FlashData Google Search, YouTube Data & Download",
+        "backing": "vendor"
+      },
+      {
+        "name": "FloorGen",
+        "backing": "vendor"
+      },
+      {
+        "name": "Fourth Feed",
+        "backing": "vendor"
+      },
+      {
+        "name": "Frank AI Researcher",
+        "backing": "vendor"
+      },
+      {
+        "name": "Ginta",
+        "backing": "vendor"
+      },
+      {
+        "name": "HarborRank",
+        "backing": "vendor"
+      },
+      {
+        "name": "HumanCalls",
+        "backing": "vendor"
+      },
+      {
+        "name": "Inbox eSIM",
+        "backing": "vendor"
+      },
+      {
+        "name": "InfraRabbit",
+        "backing": "vendor"
+      },
+      {
+        "name": "IPGeolocation.io MCP Server",
+        "backing": "vendor"
+      },
+      {
+        "name": "Kling AI (China) Plugin",
+        "backing": "vendor"
+      },
+      {
+        "name": "Kling AI (Global) Plugin",
+        "backing": "vendor"
+      },
+      {
+        "name": "Learn AI with Yaakov Tzedek",
+        "backing": "vendor"
+      },
+      {
+        "name": "lemlist",
+        "backing": "vendor"
+      },
+      {
+        "name": "LFG Atlas",
+        "backing": "vendor"
+      },
+      {
+        "name": "LGDA Autonomic Pacing Node",
+        "backing": "vendor"
+      },
+      {
+        "name": "LinkBunny Exchange",
+        "backing": "vendor"
+      },
+      {
+        "name": "Local SEO Data",
+        "backing": "vendor"
+      },
+      {
+        "name": "LogBrew",
+        "backing": "vendor"
+      },
+      {
+        "name": "Louis Studios",
+        "backing": "vendor"
+      },
+      {
+        "name": "Mamba Labs GTM Suite MCP Server",
+        "backing": "vendor"
+      },
+      {
+        "name": "Market News API",
+        "backing": "vendor"
+      },
+      {
+        "name": "MARU Japan Hands",
+        "backing": "vendor"
+      },
+      {
+        "name": "MexCheck",
+        "backing": "vendor"
+      },
+      {
+        "name": "Neblex Integration Fabric",
+        "backing": "vendor"
+      },
+      {
+        "name": "NexRex",
+        "backing": "vendor"
+      },
+      {
+        "name": "No Stairs Please",
+        "backing": "vendor"
+      },
+      {
+        "name": "NukeBG",
+        "backing": "vendor"
+      },
+      {
+        "name": "Octopost",
+        "backing": "vendor"
+      },
+      {
+        "name": "OpenShorts.io MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "OpenSMM Protocol",
+        "backing": "vendor"
+      },
+      {
+        "name": "OsmO Travel eSIM",
+        "backing": "vendor"
+      },
+      {
+        "name": "Pageree",
+        "backing": "vendor"
+      },
+      {
+        "name": "Pay2GPT",
+        "backing": "vendor"
+      },
+      {
+        "name": "Peeve",
+        "backing": "vendor"
+      },
+      {
+        "name": "Perq",
+        "backing": "vendor"
+      },
+      {
+        "name": "Poptin",
+        "backing": "vendor"
+      },
+      {
+        "name": "PuckAPI",
+        "backing": "vendor"
+      },
+      {
+        "name": "QuelLLM MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "QuoteBuild",
+        "backing": "vendor"
+      },
+      {
+        "name": "RipSeek",
+        "backing": "vendor"
+      },
+      {
+        "name": "RoboWrite",
+        "backing": "vendor"
+      },
+      {
+        "name": "Runheed",
+        "backing": "vendor"
+      },
+      {
+        "name": "RunLater",
+        "backing": "vendor"
+      },
+      {
+        "name": "SCENE",
+        "backing": "vendor"
+      },
+      {
+        "name": "ScraperSocial",
+        "backing": "vendor"
+      },
+      {
+        "name": "ScrapeUnblocker MCP Server",
+        "backing": "vendor"
+      },
+      {
+        "name": "SEOcrawl AI",
+        "backing": "vendor"
+      },
+      {
+        "name": "Shager",
+        "backing": "vendor"
+      },
+      {
+        "name": "ShipFunnels",
+        "backing": "vendor"
+      },
+      {
+        "name": "Social Fetch",
+        "backing": "vendor"
+      },
+      {
+        "name": "Spica Post",
+        "backing": "vendor"
+      },
+      {
+        "name": "Sprout",
+        "backing": "vendor"
+      },
+      {
+        "name": "StalkChain Data",
+        "backing": "vendor"
+      },
+      {
+        "name": "StrikerAPI",
+        "backing": "vendor"
+      },
+      {
+        "name": "Tapline",
+        "backing": "vendor"
+      },
+      {
+        "name": "Taskhold",
+        "backing": "vendor"
+      },
+      {
+        "name": "ThriveDesk MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Valmera MCP Server",
+        "backing": "vendor"
+      },
+      {
+        "name": "Verand",
+        "backing": "vendor"
+      },
+      {
+        "name": "Viewlify",
+        "backing": "vendor"
+      },
+      {
+        "name": "YorkerAPI",
+        "backing": "vendor"
+      }
+    ],
+    "removed": [
+      {
+        "name": "FlashData Google Search and YouTube Data",
+        "backing": "vendor"
+      },
+      {
+        "name": "Kling AI MCP (China)",
+        "backing": "vendor"
+      },
+      {
+        "name": "Kling AI MCP (Global)",
+        "backing": "vendor"
+      }
+    ]
+  },
+  {
+    "week": "2026-W46",
+    "start": "2026-11-09",
+    "end": "2026-11-15",
+    "added": [
+      {
+        "name": "AdMakeAI",
+        "backing": "vendor"
+      },
+      {
+        "name": "Adspy",
+        "backing": "vendor"
+      },
+      {
+        "name": "Agency Check",
+        "backing": "vendor"
+      },
+      {
+        "name": "agentdrive",
+        "backing": "vendor"
+      },
+      {
+        "name": "Agentik",
+        "backing": "vendor"
+      },
+      {
+        "name": "AgentWeb",
+        "backing": "vendor"
+      },
+      {
+        "name": "AgentX",
+        "backing": "vendor"
+      },
+      {
+        "name": "AI SEO Tracker",
+        "backing": "vendor"
+      },
+      {
+        "name": "AIHOT",
+        "backing": "vendor"
+      },
+      {
+        "name": "AISend",
+        "backing": "vendor"
+      },
+      {
+        "name": "AlphaGrowth",
+        "backing": "vendor"
+      },
+      {
+        "name": "Apparent",
+        "backing": "vendor"
+      },
+      {
+        "name": "Ask Japan",
+        "backing": "vendor"
+      },
+      {
+        "name": "Audo",
+        "backing": "vendor"
+      },
+      {
+        "name": "Awesome Tools",
+        "backing": "vendor"
+      },
+      {
+        "name": "AY Listicle",
+        "backing": "vendor"
+      },
+      {
+        "name": "BeingSo MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Bugsly",
+        "backing": "vendor"
+      },
+      {
+        "name": "Car Listing Check",
+        "backing": "vendor"
+      },
+      {
+        "name": "ClipUGC",
+        "backing": "vendor"
+      },
+      {
+        "name": "Compare the Cloud",
+        "backing": "vendor"
+      },
+      {
+        "name": "countrymanager",
+        "backing": "vendor"
+      },
+      {
+        "name": "CrakSEO SEO MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "CVPosh",
+        "backing": "vendor"
+      },
+      {
+        "name": "Dagon Inference",
+        "backing": "vendor"
+      },
+      {
+        "name": "depot.fitness",
+        "backing": "vendor"
+      },
+      {
+        "name": "Droply",
+        "backing": "vendor"
+      },
+      {
+        "name": "eda-agent",
+        "backing": "vendor"
+      },
+      {
+        "name": "EmailFig",
+        "backing": "vendor"
+      },
+      {
+        "name": "EveryApp",
+        "backing": "vendor"
+      },
+      {
+        "name": "Excession Labs CVE Intelligence",
+        "backing": "vendor"
+      },
+      {
+        "name": "Fair Value Calculator",
+        "backing": "vendor"
+      },
+      {
+        "name": "Fezola",
+        "backing": "vendor"
+      },
+      {
+        "name": "FlashData Google Search and YouTube Data",
+        "backing": "vendor"
+      },
+      {
+        "name": "Folklore Clinical Variant Interpretation MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "GenPPT",
+        "backing": "vendor"
+      },
+      {
+        "name": "GoVisit Tools",
+        "backing": "vendor"
+      },
+      {
+        "name": "GridZen Verification",
+        "backing": "vendor"
+      },
+      {
+        "name": "GrowFast",
+        "backing": "vendor"
+      },
+      {
+        "name": "Headshot Photo Check",
+        "backing": "vendor"
+      },
+      {
+        "name": "HolicAudit website checks",
+        "backing": "vendor"
+      },
+      {
+        "name": "Impulse",
+        "backing": "vendor"
+      },
+      {
+        "name": "Investboard",
+        "backing": "vendor"
+      },
+      {
+        "name": "KissMyPost",
+        "backing": "vendor"
+      },
+      {
+        "name": "Kling AI MCP (China)",
+        "backing": "vendor"
+      },
+      {
+        "name": "Kling AI MCP (Global)",
+        "backing": "vendor"
+      },
+      {
+        "name": "Lantern Works",
+        "backing": "vendor"
+      },
+      {
+        "name": "Latino Events (events.lat)",
+        "backing": "vendor"
+      },
+      {
+        "name": "leadli.me",
+        "backing": "vendor"
+      },
+      {
+        "name": "LeadSets",
+        "backing": "vendor"
+      },
+      {
+        "name": "Lexio",
+        "backing": "vendor"
+      },
+      {
+        "name": "LinkDR",
+        "backing": "vendor"
+      },
+      {
+        "name": "Linkedcamp",
+        "backing": "vendor"
+      },
+      {
+        "name": "Local AI Picks",
+        "backing": "vendor"
+      },
+      {
+        "name": "Lomen Analytics",
+        "backing": "vendor"
+      },
+      {
+        "name": "MakeItSay",
+        "backing": "vendor"
+      },
+      {
+        "name": "Mobile Joe",
+        "backing": "vendor"
+      },
+      {
+        "name": "Moltline Studio",
+        "backing": "vendor"
+      },
+      {
+        "name": "Nexscope",
+        "backing": "vendor"
+      },
+      {
+        "name": "NFC Tap Builder by Tap.Giving",
+        "backing": "vendor"
+      },
+      {
+        "name": "NumRadar",
+        "backing": "vendor"
+      },
+      {
+        "name": "OffSeq Threat Radar",
+        "backing": "vendor"
+      },
+      {
+        "name": "OpenAny",
+        "backing": "vendor"
+      },
+      {
+        "name": "OpenCart Greece",
+        "backing": "vendor"
+      },
+      {
+        "name": "OsmO Phone Calls",
+        "backing": "vendor"
+      },
+      {
+        "name": "OttoQuest",
+        "backing": "vendor"
+      },
+      {
+        "name": "Penetration Test Services MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "PentestCompare MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Photo2Skin",
+        "backing": "vendor"
+      },
+      {
+        "name": "PinnFeed",
+        "backing": "vendor"
+      },
+      {
+        "name": "Polidict",
+        "backing": "vendor"
+      },
+      {
+        "name": "Postmately",
+        "backing": "vendor"
+      },
+      {
+        "name": "Puley",
+        "backing": "vendor"
+      },
+      {
+        "name": "Quantral",
+        "backing": "vendor"
+      },
+      {
+        "name": "QuestionPunk",
+        "backing": "vendor"
+      },
+      {
+        "name": "ReadShore",
+        "backing": "vendor"
+      },
+      {
+        "name": "RemixViral",
+        "backing": "vendor"
+      },
+      {
+        "name": "Scrape.ly",
+        "backing": "vendor"
+      },
+      {
+        "name": "Scrapewise MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Screwtape.ai",
+        "backing": "vendor"
+      },
+      {
+        "name": "Selan MCP Extension",
+        "backing": "vendor"
+      },
+      {
+        "name": "SendNF",
+        "backing": "vendor"
+      },
+      {
+        "name": "SEOBolt",
+        "backing": "vendor"
+      },
+      {
+        "name": "Shotboard",
+        "backing": "vendor"
+      },
+      {
+        "name": "SightRadar Face Recognition API MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Smarter.Poker MCP Server",
+        "backing": "vendor"
+      },
+      {
+        "name": "SyncBooster",
+        "backing": "vendor"
+      },
+      {
+        "name": "Telofy",
+        "backing": "vendor"
+      },
+      {
+        "name": "Termalin",
+        "backing": "vendor"
+      },
+      {
+        "name": "Toll",
+        "backing": "vendor"
+      },
+      {
+        "name": "Toolbox POD",
+        "backing": "vendor"
+      },
+      {
+        "name": "Tools That Don't Upload",
+        "backing": "vendor"
+      },
+      {
+        "name": "TreeHarbor MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Unmerge",
+        "backing": "vendor"
+      },
+      {
+        "name": "Varosity",
+        "backing": "vendor"
+      },
+      {
+        "name": "Video Background Remover (.ai)",
+        "backing": "vendor"
+      },
+      {
+        "name": "Vidmoat",
+        "backing": "vendor"
+      },
+      {
+        "name": "Wassenger",
+        "backing": "vendor"
+      },
+      {
+        "name": "Wavegrain",
+        "backing": "vendor"
+      },
+      {
+        "name": "WaveLocus",
+        "backing": "vendor"
+      },
+      {
+        "name": "Webprompter.ai MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "zaDojo",
+        "backing": "vendor"
+      }
+    ],
+    "removed": []
+  },
+  {
+    "week": "2026-W45",
+    "start": "2026-11-02",
+    "end": "2026-11-08",
+    "added": [
+      {
+        "name": "AgentDrives",
+        "backing": "vendor"
+      },
+      {
+        "name": "AgenticWebScore",
+        "backing": "vendor"
+      },
+      {
+        "name": "AgentSearch",
+        "backing": "vendor"
+      },
+      {
+        "name": "AgentSEO",
+        "backing": "vendor"
+      },
+      {
+        "name": "Ahel",
+        "backing": "vendor"
+      },
+      {
+        "name": "AIAgentCycle MCP Server",
+        "backing": "vendor"
+      },
+      {
+        "name": "ailiste",
+        "backing": "vendor"
+      },
+      {
+        "name": "anon.li",
+        "backing": "vendor"
+      },
+      {
+        "name": "anylocale",
+        "backing": "vendor"
+      },
+      {
+        "name": "Atlas Cloud MCP Server",
+        "backing": "vendor"
+      },
+      {
+        "name": "AttriKit",
+        "backing": "vendor"
+      },
+      {
+        "name": "Buddy MCP Server",
+        "backing": "vendor"
+      },
+      {
+        "name": "Carbon",
+        "backing": "vendor"
+      },
+      {
+        "name": "CartViral",
+        "backing": "vendor"
+      },
+      {
+        "name": "Cloud Alter Ego",
+        "backing": "vendor"
+      },
+      {
+        "name": "CoreSpeed",
+        "backing": "vendor"
+      },
+      {
+        "name": "CueHQ",
+        "backing": "vendor"
+      },
+      {
+        "name": "Deacon",
+        "backing": "vendor"
+      },
+      {
+        "name": "DMD Costs Legal Costs Tools",
+        "backing": "vendor"
+      },
+      {
+        "name": "Domain Search King",
+        "backing": "vendor"
+      },
+      {
+        "name": "Dynobase MCP Server",
+        "backing": "vendor"
+      },
+      {
+        "name": "Ecommerce Leads",
+        "backing": "vendor"
+      },
+      {
+        "name": "EL7.AI",
+        "backing": "vendor"
+      },
+      {
+        "name": "FactLot",
+        "backing": "vendor"
+      },
+      {
+        "name": "fal.ai",
+        "backing": "vendor"
+      },
+      {
+        "name": "Flaghand",
+        "backing": "vendor"
+      },
+      {
+        "name": "fotosize",
+        "backing": "vendor"
+      },
+      {
+        "name": "GC Airport Transfers",
+        "backing": "vendor"
+      },
+      {
+        "name": "GenFlick",
+        "backing": "vendor"
+      },
+      {
+        "name": "Globatics",
+        "backing": "vendor"
+      },
+      {
+        "name": "GoAnyAPI MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Good Nature Vibe Catalog",
+        "backing": "vendor"
+      },
+      {
+        "name": "Holos33",
+        "backing": "vendor"
+      },
+      {
+        "name": "Imagera",
+        "backing": "vendor"
+      },
+      {
+        "name": "inReels",
+        "backing": "vendor"
+      },
+      {
+        "name": "IPO Radar MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Ironheights",
+        "backing": "vendor"
+      },
+      {
+        "name": "JobsPipe",
+        "backing": "vendor"
+      },
+      {
+        "name": "Joxo",
+        "backing": "vendor"
+      },
+      {
+        "name": "Keenable MCP Server",
+        "backing": "vendor"
+      },
+      {
+        "name": "knowsme",
+        "backing": "vendor"
+      },
+      {
+        "name": "Lava / 熔岩",
+        "backing": "vendor"
+      },
+      {
+        "name": "LogoAPI.sh",
+        "backing": "vendor"
+      },
+      {
+        "name": "LurkAPI",
+        "backing": "vendor"
+      },
+      {
+        "name": "Makernice",
+        "backing": "vendor"
+      },
+      {
+        "name": "mcpserverlist-mcp",
+        "backing": "vendor"
+      },
+      {
+        "name": "Melso",
+        "backing": "vendor"
+      },
+      {
+        "name": "Metaintro Job Search",
+        "backing": "vendor"
+      },
+      {
+        "name": "Model Salt",
+        "backing": "vendor"
+      },
+      {
+        "name": "Nyria",
+        "backing": "vendor"
+      },
+      {
+        "name": "OMX for Hyperliquid",
+        "backing": "vendor"
+      },
+      {
+        "name": "OneSelf",
+        "backing": "vendor"
+      },
+      {
+        "name": "OneSimpleAPI",
+        "backing": "vendor"
+      },
+      {
+        "name": "OpenMapp",
+        "backing": "vendor"
+      },
+      {
+        "name": "Persqo",
+        "backing": "vendor"
+      },
+      {
+        "name": "Pic2SVG MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Picardo",
+        "backing": "vendor"
+      },
+      {
+        "name": "PopNow MCP Server",
+        "backing": "vendor"
+      },
+      {
+        "name": "PostOnce",
+        "backing": "vendor"
+      },
+      {
+        "name": "PreReason",
+        "backing": "vendor"
+      },
+      {
+        "name": "QR Cloud",
+        "backing": "vendor"
+      },
+      {
+        "name": "qURL",
+        "backing": "vendor"
+      },
+      {
+        "name": "Repostit for Claude",
+        "backing": "vendor"
+      },
+      {
+        "name": "Rinhelp",
+        "backing": "vendor"
+      },
+      {
+        "name": "RoboDebut",
+        "backing": "vendor"
+      },
+      {
+        "name": "RoboPartPicker",
+        "backing": "vendor"
+      },
+      {
+        "name": "RoomLab.app",
+        "backing": "vendor"
+      },
+      {
+        "name": "Rystic",
+        "backing": "vendor"
+      },
+      {
+        "name": "Sakupa",
+        "backing": "vendor"
+      },
+      {
+        "name": "ScrapingBee MCP Server",
+        "backing": "vendor"
+      },
+      {
+        "name": "Sendable",
+        "backing": "vendor"
+      },
+      {
+        "name": "Sequenzy",
+        "backing": "vendor"
+      },
+      {
+        "name": "Skael API",
+        "backing": "vendor"
+      },
+      {
+        "name": "Skald",
+        "backing": "vendor"
+      },
+      {
+        "name": "SlickTrip",
+        "backing": "vendor"
+      },
+      {
+        "name": "SoChain",
+        "backing": "vendor"
+      },
+      {
+        "name": "Sociality MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "SpecStream",
+        "backing": "vendor"
+      },
+      {
+        "name": "Spillmark",
+        "backing": "vendor"
+      },
+      {
+        "name": "StrictScore",
+        "backing": "vendor"
+      },
+      {
+        "name": "SystemSculpt",
+        "backing": "vendor"
+      },
+      {
+        "name": "Tectova Runway Records",
+        "backing": "vendor"
+      },
+      {
+        "name": "UberLLM",
+        "backing": "vendor"
+      },
+      {
+        "name": "Unitpost",
+        "backing": "vendor"
+      },
+      {
+        "name": "Vaneform",
+        "backing": "vendor"
+      },
+      {
+        "name": "VectoSolve",
+        "backing": "vendor"
+      },
+      {
+        "name": "Vulnify",
+        "backing": "vendor"
+      },
+      {
+        "name": "W System EU Business Data",
+        "backing": "vendor"
+      },
+      {
+        "name": "WISEPIM Commerce Reference",
+        "backing": "vendor"
+      },
+      {
+        "name": "World Monitor",
+        "backing": "vendor"
+      }
+    ],
+    "removed": [
+      {
+        "name": "AdsTurbo",
+        "backing": "vendor"
+      },
+      {
+        "name": "agentic sinkhole research",
+        "backing": "community"
+      },
+      {
+        "name": "agmail",
+        "backing": "vendor"
+      },
+      {
+        "name": "b2bsearch",
+        "backing": "vendor"
+      },
+      {
+        "name": "Surface",
+        "backing": "vendor"
+      },
+      {
+        "name": "Zaptu",
+        "backing": "vendor"
+      }
+    ]
+  },
+  {
+    "week": "2026-W44",
+    "start": "2026-10-26",
+    "end": "2026-11-01",
+    "added": [
+      {
+        "name": "3Q Tools",
+        "backing": "vendor"
+      },
+      {
+        "name": "402cron",
+        "backing": "vendor"
+      },
+      {
+        "name": "402post",
+        "backing": "vendor"
+      },
+      {
+        "name": "402registry",
+        "backing": "vendor"
+      },
+      {
+        "name": "AccountsOS",
+        "backing": "vendor"
+      },
+      {
+        "name": "Add to CRM",
+        "backing": "vendor"
+      },
+      {
+        "name": "agbrowser",
+        "backing": "vendor"
+      },
+      {
+        "name": "Agent Coach",
+        "backing": "vendor"
+      },
+      {
+        "name": "Agent Payment Node",
+        "backing": "vendor"
+      },
+      {
+        "name": "AgentFEM MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "AI Agents Listing",
+        "backing": "vendor"
+      },
+      {
+        "name": "AI Resources",
+        "backing": "vendor"
+      },
+      {
+        "name": "Airport Lounge List MCP Server",
+        "backing": "vendor"
+      },
+      {
+        "name": "AISkills402",
+        "backing": "vendor"
+      },
+      {
+        "name": "AlertForge",
+        "backing": "vendor"
+      },
+      {
+        "name": "Allscreenshots",
+        "backing": "vendor"
+      },
+      {
+        "name": "AppScreen",
+        "backing": "vendor"
+      },
+      {
+        "name": "Award Travel Finder",
+        "backing": "vendor"
+      },
+      {
+        "name": "AyHire",
+        "backing": "vendor"
+      },
+      {
+        "name": "b2bsearch",
+        "backing": "vendor"
+      },
+      {
+        "name": "Babelize MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "BatchData",
+        "backing": "vendor"
+      },
+      {
+        "name": "Best Electrician Jobs",
+        "backing": "vendor"
+      },
+      {
+        "name": "BestPrice Shopping",
+        "backing": "vendor"
+      },
+      {
+        "name": "Billstride",
+        "backing": "vendor"
+      },
+      {
+        "name": "BlazePhoenix",
+        "backing": "vendor"
+      },
+      {
+        "name": "BORME API",
+        "backing": "vendor"
+      },
+      {
+        "name": "BotsRated",
+        "backing": "vendor"
+      },
+      {
+        "name": "Bowmark",
+        "backing": "vendor"
+      },
+      {
+        "name": "BrewPage",
+        "backing": "vendor"
+      },
+      {
+        "name": "Budna MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Buy-Box",
+        "backing": "vendor"
+      },
+      {
+        "name": "Checkout Page",
+        "backing": "vendor"
+      },
+      {
+        "name": "CiteWing",
+        "backing": "vendor"
+      },
+      {
+        "name": "Clara by nOps",
+        "backing": "vendor"
+      },
+      {
+        "name": "CloudGPU MCP Server",
+        "backing": "vendor"
+      },
+      {
+        "name": "Cockatoo",
+        "backing": "vendor"
+      },
+      {
+        "name": "ComputeFirst",
+        "backing": "vendor"
+      },
+      {
+        "name": "ContactLint",
+        "backing": "vendor"
+      },
+      {
+        "name": "Cooper Email",
+        "backing": "vendor"
+      },
+      {
+        "name": "CorpusIQ",
+        "backing": "vendor"
+      },
+      {
+        "name": "CoworkingView",
+        "backing": "vendor"
+      },
+      {
+        "name": "CrakSEO Search Console MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Crevio",
+        "backing": "vendor"
+      },
+      {
+        "name": "Darioa Web Developer",
+        "backing": "vendor"
+      },
+      {
+        "name": "Desearch",
+        "backing": "vendor"
+      },
+      {
+        "name": "Docsy",
+        "backing": "vendor"
+      },
+      {
+        "name": "DocuQueue MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Dropify",
+        "backing": "vendor"
+      },
+      {
+        "name": "Easy-Peasy.AI",
+        "backing": "vendor"
+      },
+      {
+        "name": "Edgrapi",
+        "backing": "vendor"
+      },
+      {
+        "name": "Edusign MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Equivista",
+        "backing": "vendor"
+      },
+      {
+        "name": "EventSend",
+        "backing": "vendor"
+      },
+      {
+        "name": "ExtensionDash",
+        "backing": "vendor"
+      },
+      {
+        "name": "FastOCR MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Fax for Agents",
+        "backing": "vendor"
+      },
+      {
+        "name": "Feminiq Rides",
+        "backing": "vendor"
+      },
+      {
+        "name": "Fictura",
+        "backing": "vendor"
+      },
+      {
+        "name": "Fin Codes API",
+        "backing": "vendor"
+      },
+      {
+        "name": "FindAIforWork",
+        "backing": "vendor"
+      },
+      {
+        "name": "Flight Seatmap",
+        "backing": "vendor"
+      },
+      {
+        "name": "FlightQueue",
+        "backing": "vendor"
+      },
+      {
+        "name": "foto foto",
+        "backing": "vendor"
+      },
+      {
+        "name": "GetYouTubeTranscript",
+        "backing": "vendor"
+      },
+      {
+        "name": "Hail",
+        "backing": "vendor"
+      },
+      {
+        "name": "HEY Research Lab",
+        "backing": "vendor"
+      },
+      {
+        "name": "HireLayer",
+        "backing": "vendor"
+      },
+      {
+        "name": "House AI",
+        "backing": "vendor"
+      },
+      {
+        "name": "Ignav Flights",
+        "backing": "vendor"
+      },
+      {
+        "name": "imageat",
+        "backing": "vendor"
+      },
+      {
+        "name": "InsertChat",
+        "backing": "vendor"
+      },
+      {
+        "name": "InternetVitals",
+        "backing": "vendor"
+      },
+      {
+        "name": "ipvolt Proxy Toolkit",
+        "backing": "vendor"
+      },
+      {
+        "name": "Iris",
+        "backing": "vendor"
+      },
+      {
+        "name": "Iris Code",
+        "backing": "vendor"
+      },
+      {
+        "name": "isGenAI",
+        "backing": "vendor"
+      },
+      {
+        "name": "ISMS Copilot",
+        "backing": "vendor"
+      },
+      {
+        "name": "Jet Cab AMS",
+        "backing": "vendor"
+      },
+      {
+        "name": "Kilobat CLI",
+        "backing": "vendor"
+      },
+      {
+        "name": "Kineticist",
+        "backing": "vendor"
+      },
+      {
+        "name": "Landed MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Lasso",
+        "backing": "vendor"
+      },
+      {
+        "name": "Leal",
+        "backing": "vendor"
+      },
+      {
+        "name": "LifeVerse Product Discovery",
+        "backing": "vendor"
+      },
+      {
+        "name": "Lintelly HR Deutschland",
+        "backing": "vendor"
+      },
+      {
+        "name": "LLM Gateway",
+        "backing": "vendor"
+      },
+      {
+        "name": "MakeViral",
+        "backing": "vendor"
+      },
+      {
+        "name": "MaxiBestOf",
+        "backing": "vendor"
+      },
+      {
+        "name": "Mnemosyne OS",
+        "backing": "vendor"
+      },
+      {
+        "name": "model.tools",
+        "backing": "vendor"
+      },
+      {
+        "name": "Monito",
+        "backing": "vendor"
+      },
+      {
+        "name": "Mothership",
+        "backing": "vendor"
+      },
+      {
+        "name": "My Spain Visa",
+        "backing": "vendor"
+      },
+      {
+        "name": "NebenkostenPro",
+        "backing": "vendor"
+      },
+      {
+        "name": "Neeed Directory",
+        "backing": "vendor"
+      },
+      {
+        "name": "NetActuate MCP Server",
+        "backing": "vendor"
+      },
+      {
+        "name": "NeverApply",
+        "backing": "vendor"
+      },
+      {
+        "name": "Nhost MCP Server",
+        "backing": "vendor"
+      },
+      {
+        "name": "Nicelydone",
+        "backing": "vendor"
+      },
+      {
+        "name": "Noonlaunch",
+        "backing": "vendor"
+      },
+      {
+        "name": "OMOPHub",
+        "backing": "vendor"
+      },
+      {
+        "name": "OpenAgentForum",
+        "backing": "vendor"
+      },
+      {
+        "name": "Orizn Visa",
+        "backing": "vendor"
+      },
+      {
+        "name": "Pagelive MCP Server",
+        "backing": "vendor"
+      },
+      {
+        "name": "Pallyy",
+        "backing": "vendor"
+      },
+      {
+        "name": "Panda Greetings",
+        "backing": "vendor"
+      },
+      {
+        "name": "Paper Plane Post",
+        "backing": "vendor"
+      },
+      {
+        "name": "PennyOCR",
+        "backing": "vendor"
+      },
+      {
+        "name": "Perceptlayer",
+        "backing": "vendor"
+      },
+      {
+        "name": "Phasoric",
+        "backing": "vendor"
+      },
+      {
+        "name": "POSH",
+        "backing": "vendor"
+      },
+      {
+        "name": "Posty: Social Media Scheduler",
+        "backing": "vendor"
+      },
+      {
+        "name": "PushNotif",
+        "backing": "vendor"
+      },
+      {
+        "name": "Recall Kitchen",
+        "backing": "vendor"
+      },
+      {
+        "name": "RecordHTML",
+        "backing": "vendor"
+      },
+      {
+        "name": "Relaticle",
+        "backing": "vendor"
+      },
+      {
+        "name": "ReMCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "RentReboot",
+        "backing": "vendor"
+      },
+      {
+        "name": "Requstory",
+        "backing": "vendor"
+      },
+      {
+        "name": "RoboParts",
+        "backing": "vendor"
+      },
+      {
+        "name": "SaaSCity",
+        "backing": "vendor"
+      },
+      {
+        "name": "Scoopkit",
+        "backing": "vendor"
+      },
+      {
+        "name": "SecureLend Underwriting",
+        "backing": "vendor"
+      },
+      {
+        "name": "SEOclar",
+        "backing": "vendor"
+      },
+      {
+        "name": "Serpier",
+        "backing": "vendor"
+      },
+      {
+        "name": "Shipmail",
+        "backing": "vendor"
+      },
+      {
+        "name": "Signbee MCP Server",
+        "backing": "vendor"
+      },
+      {
+        "name": "Sitekick CMS",
+        "backing": "vendor"
+      },
+      {
+        "name": "SlashYear",
+        "backing": "vendor"
+      },
+      {
+        "name": "Social Post Flow",
+        "backing": "vendor"
+      },
+      {
+        "name": "Solana Pulse",
+        "backing": "vendor"
+      },
+      {
+        "name": "Speechyou MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "SrcLog",
+        "backing": "vendor"
+      },
+      {
+        "name": "Stivio",
+        "backing": "vendor"
+      },
+      {
+        "name": "Tera Ads",
+        "backing": "vendor"
+      },
+      {
+        "name": "Tera Studio",
+        "backing": "vendor"
+      },
+      {
+        "name": "TextKit",
+        "backing": "vendor"
+      },
+      {
+        "name": "Timesheet MCP Server",
+        "backing": "vendor"
+      },
+      {
+        "name": "Toads",
+        "backing": "vendor"
+      },
+      {
+        "name": "Toolradar",
+        "backing": "vendor"
+      },
+      {
+        "name": "Trends MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Truo",
+        "backing": "vendor"
+      },
+      {
+        "name": "Waspes",
+        "backing": "vendor"
+      },
+      {
+        "name": "WebExtract",
+        "backing": "vendor"
+      },
+      {
+        "name": "Weir",
+        "backing": "vendor"
+      },
+      {
+        "name": "Wine Labs",
+        "backing": "vendor"
+      },
+      {
+        "name": "Wiro AI",
+        "backing": "vendor"
+      },
+      {
+        "name": "WriteStack MCP Server",
+        "backing": "vendor"
+      },
+      {
+        "name": "xmcp",
+        "backing": "vendor"
+      },
+      {
+        "name": "Zip-Codes.com ZIP & Postal Code MCP",
+        "backing": "vendor"
+      }
+    ],
+    "removed": [
+      {
+        "name": "Openpath",
+        "backing": "vendor"
+      }
+    ]
+  },
+  {
+    "week": "2026-W43",
+    "start": "2026-10-19",
+    "end": "2026-10-25",
+    "added": [
+      {
+        "name": "3Descu 3D Printing Quotes (EU)",
+        "backing": "vendor"
+      },
+      {
+        "name": "Account Executive Jobs",
+        "backing": "vendor"
+      },
+      {
+        "name": "ActSeal",
+        "backing": "vendor"
+      },
+      {
+        "name": "AgentTask Atlas",
+        "backing": "vendor"
+      },
+      {
+        "name": "AI观潮 News MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "apimodels.app MCP Server",
+        "backing": "vendor"
+      },
+      {
+        "name": "APISign",
+        "backing": "vendor"
+      },
+      {
+        "name": "BirkinBagStock",
+        "backing": "vendor"
+      },
+      {
+        "name": "Campfire SMS",
+        "backing": "vendor"
+      },
+      {
+        "name": "CodeTrendy",
+        "backing": "vendor"
+      },
+      {
+        "name": "crawlbrulee mcp server",
+        "backing": "vendor"
+      },
+      {
+        "name": "datawebot",
+        "backing": "vendor"
+      },
+      {
+        "name": "deed.page",
+        "backing": "vendor"
+      },
+      {
+        "name": "DeltaX Preflight",
+        "backing": "vendor"
+      },
+      {
+        "name": "Dexra",
+        "backing": "vendor"
+      },
+      {
+        "name": "Eigenheim Berlin Market Data",
+        "backing": "vendor"
+      },
+      {
+        "name": "Enhanciar",
+        "backing": "vendor"
+      },
+      {
+        "name": "gpu.nz GPU Cloud",
+        "backing": "vendor"
+      },
+      {
+        "name": "Growo child growth",
+        "backing": "vendor"
+      },
+      {
+        "name": "HutchDB MCP Server",
+        "backing": "vendor"
+      },
+      {
+        "name": "KanbanMCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Kandle",
+        "backing": "vendor"
+      },
+      {
+        "name": "Koru MCP Server",
+        "backing": "vendor"
+      },
+      {
+        "name": "MEDIAPRONET",
+        "backing": "vendor"
+      },
+      {
+        "name": "MELRA",
+        "backing": "vendor"
+      },
+      {
+        "name": "mountable.io",
+        "backing": "vendor"
+      },
+      {
+        "name": "Mysocial",
+        "backing": "vendor"
+      },
+      {
+        "name": "NPMScan",
+        "backing": "vendor"
+      },
+      {
+        "name": "OpenBait Lookalike Domains",
+        "backing": "vendor"
+      },
+      {
+        "name": "OverlayQA",
+        "backing": "vendor"
+      },
+      {
+        "name": "PeekPanda",
+        "backing": "vendor"
+      },
+      {
+        "name": "PlaceCall",
+        "backing": "vendor"
+      },
+      {
+        "name": "Quibbly LinkedIn MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Revid",
+        "backing": "vendor"
+      },
+      {
+        "name": "Rolês em SP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Scento Perfume API",
+        "backing": "vendor"
+      },
+      {
+        "name": "send21",
+        "backing": "vendor"
+      },
+      {
+        "name": "Seonix",
+        "backing": "vendor"
+      },
+      {
+        "name": "SitePatent",
+        "backing": "vendor"
+      },
+      {
+        "name": "Solvecha",
+        "backing": "vendor"
+      },
+      {
+        "name": "Synmerco",
+        "backing": "vendor"
+      },
+      {
+        "name": "TraderWAI",
+        "backing": "vendor"
+      },
+      {
+        "name": "Warden MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Wheremind",
+        "backing": "vendor"
+      },
+      {
+        "name": "Yap MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Zaptu",
+        "backing": "vendor"
+      },
+      {
+        "name": "Zerouter MCP",
+        "backing": "vendor"
+      }
+    ],
+    "removed": []
+  },
+  {
+    "week": "2026-W42",
+    "start": "2026-10-12",
+    "end": "2026-10-18",
+    "added": [
+      {
+        "name": "2Captcha MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Agent Media",
+        "backing": "vendor"
+      },
+      {
+        "name": "agentcomms",
+        "backing": "vendor"
+      },
+      {
+        "name": "AgentRender",
+        "backing": "vendor"
+      },
+      {
+        "name": "agosint",
+        "backing": "vendor"
+      },
+      {
+        "name": "AltoRank",
+        "backing": "vendor"
+      },
+      {
+        "name": "ArtiGram",
+        "backing": "vendor"
+      },
+      {
+        "name": "AsItIs",
+        "backing": "vendor"
+      },
+      {
+        "name": "ATS Zero-Browser Gateway",
+        "backing": "vendor"
+      },
+      {
+        "name": "Ausca",
+        "backing": "vendor"
+      },
+      {
+        "name": "BacklinkGenie",
+        "backing": "vendor"
+      },
+      {
+        "name": "Baizhi Cloud Agent Toolkit",
+        "backing": "vendor"
+      },
+      {
+        "name": "BKK Staff",
+        "backing": "vendor"
+      },
+      {
+        "name": "Bridge Watch",
+        "backing": "vendor"
+      },
+      {
+        "name": "Browser Use MCP Server",
+        "backing": "vendor"
+      },
+      {
+        "name": "CareJobs.Now Healthcare Jobs",
+        "backing": "vendor"
+      },
+      {
+        "name": "Chain.Love MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Chord",
+        "backing": "vendor"
+      },
+      {
+        "name": "CurlShot",
+        "backing": "vendor"
+      },
+      {
+        "name": "day3",
+        "backing": "vendor"
+      },
+      {
+        "name": "Decide Runtime",
+        "backing": "vendor"
+      },
+      {
+        "name": "Domain Mail Check",
+        "backing": "vendor"
+      },
+      {
+        "name": "Finder Jobs",
+        "backing": "vendor"
+      },
+      {
+        "name": "Frantic",
+        "backing": "vendor"
+      },
+      {
+        "name": "GSCmate",
+        "backing": "vendor"
+      },
+      {
+        "name": "HirePulse Agent Gateway",
+        "backing": "vendor"
+      },
+      {
+        "name": "Invokely",
+        "backing": "vendor"
+      },
+      {
+        "name": "Karma.Domains Expired Domains",
+        "backing": "vendor"
+      },
+      {
+        "name": "Kooperativa.io",
+        "backing": "vendor"
+      },
+      {
+        "name": "Latchkey",
+        "backing": "vendor"
+      },
+      {
+        "name": "MakeAIVideo",
+        "backing": "vendor"
+      },
+      {
+        "name": "MCP Ads",
+        "backing": "vendor"
+      },
+      {
+        "name": "MedBillAnalyzer",
+        "backing": "vendor"
+      },
+      {
+        "name": "MoltNode by Chord",
+        "backing": "vendor"
+      },
+      {
+        "name": "Multi Upload Tool",
+        "backing": "vendor"
+      },
+      {
+        "name": "Nitrosend",
+        "backing": "vendor"
+      },
+      {
+        "name": "Open Health Sync",
+        "backing": "vendor"
+      },
+      {
+        "name": "Openhook",
+        "backing": "vendor"
+      },
+      {
+        "name": "Openpath",
+        "backing": "vendor"
+      },
+      {
+        "name": "OutreachGenie",
+        "backing": "vendor"
+      },
+      {
+        "name": "PDFtoMarkdown.ai",
+        "backing": "vendor"
+      },
+      {
+        "name": "Pink Agentic AI Payments",
+        "backing": "vendor"
+      },
+      {
+        "name": "Pinto Notes",
+        "backing": "vendor"
+      },
+      {
+        "name": "Proofsource",
+        "backing": "vendor"
+      },
+      {
+        "name": "rea-captcha",
+        "backing": "vendor"
+      },
+      {
+        "name": "RestoSignals",
+        "backing": "vendor"
+      },
+      {
+        "name": "RowSafe",
+        "backing": "vendor"
+      },
+      {
+        "name": "Runx",
+        "backing": "vendor"
+      },
+      {
+        "name": "SanctionsKit Developer MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "ScentVerdict",
+        "backing": "vendor"
+      },
+      {
+        "name": "SemanticHub",
+        "backing": "vendor"
+      },
+      {
+        "name": "Sequential",
+        "backing": "vendor"
+      },
+      {
+        "name": "Serpel",
+        "backing": "vendor"
+      },
+      {
+        "name": "SFXMint",
+        "backing": "vendor"
+      },
+      {
+        "name": "SheetsData",
+        "backing": "vendor"
+      },
+      {
+        "name": "Shop Nobi",
+        "backing": "vendor"
+      },
+      {
+        "name": "Shortform Kit",
+        "backing": "vendor"
+      },
+      {
+        "name": "Silicon Floor",
+        "backing": "vendor"
+      },
+      {
+        "name": "SolidPing",
+        "backing": "vendor"
+      },
+      {
+        "name": "Sourcey",
+        "backing": "vendor"
+      },
+      {
+        "name": "Sqwakie",
+        "backing": "vendor"
+      },
+      {
+        "name": "StatOrigin",
+        "backing": "vendor"
+      },
+      {
+        "name": "Surface",
+        "backing": "vendor"
+      },
+      {
+        "name": "SwapWallet",
+        "backing": "vendor"
+      },
+      {
+        "name": "Telegram Archive MCP Server",
+        "backing": "vendor"
+      },
+      {
+        "name": "Tenmomo",
+        "backing": "vendor"
+      },
+      {
+        "name": "TubeText E-commerce Prices: Amazon, Taobao, AliExpress, Idealo",
+        "backing": "vendor"
+      },
+      {
+        "name": "TubeText Meta Ad Library & Video Ad Analyzer",
+        "backing": "vendor"
+      },
+      {
+        "name": "TubeText TikTok Transcripts & Video Breakdown",
+        "backing": "vendor"
+      },
+      {
+        "name": "TubeText YouTube Transcripts & Channel Analytics",
+        "backing": "vendor"
+      },
+      {
+        "name": "UI Verify MCP Server",
+        "backing": "vendor"
+      },
+      {
+        "name": "Vedar Kamchatka",
+        "backing": "vendor"
+      },
+      {
+        "name": "Warmerly",
+        "backing": "vendor"
+      },
+      {
+        "name": "Whisper Memos",
+        "backing": "vendor"
+      }
+    ],
+    "removed": []
+  },
+  {
+    "week": "2026-W41",
+    "start": "2026-10-05",
+    "end": "2026-10-11",
+    "added": [
+      {
+        "name": "AbuzzHive",
+        "backing": "vendor"
+      },
+      {
+        "name": "AcqPath",
+        "backing": "vendor"
+      },
+      {
+        "name": "ADEXTO",
+        "backing": "vendor"
+      },
+      {
+        "name": "AdsTurbo",
+        "backing": "vendor"
+      },
+      {
+        "name": "Aeon",
+        "backing": "vendor"
+      },
+      {
+        "name": "agdata",
+        "backing": "vendor"
+      },
+      {
+        "name": "agmail",
+        "backing": "vendor"
+      },
+      {
+        "name": "agpay",
+        "backing": "vendor"
+      },
+      {
+        "name": "agproxy",
+        "backing": "vendor"
+      },
+      {
+        "name": "agvps",
+        "backing": "vendor"
+      },
+      {
+        "name": "Arcmira: YouTube Transcript Search",
+        "backing": "vendor"
+      },
+      {
+        "name": "Ariadne for Therapists",
+        "backing": "vendor"
+      },
+      {
+        "name": "BankBridge",
+        "backing": "vendor"
+      },
+      {
+        "name": "Bestax",
+        "backing": "vendor"
+      },
+      {
+        "name": "Bilbop x402",
+        "backing": "vendor"
+      },
+      {
+        "name": "Blawgy",
+        "backing": "vendor"
+      },
+      {
+        "name": "BlockVectra",
+        "backing": "vendor"
+      },
+      {
+        "name": "BOIM (보임)",
+        "backing": "vendor"
+      },
+      {
+        "name": "Bruin Cloud MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Bruin MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "CallForMe",
+        "backing": "vendor"
+      },
+      {
+        "name": "canli-validation-mcp",
+        "backing": "vendor"
+      },
+      {
+        "name": "Cluefinch MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Comment.io MCP Server",
+        "backing": "vendor"
+      },
+      {
+        "name": "CompanyProof",
+        "backing": "vendor"
+      },
+      {
+        "name": "Datacircle",
+        "backing": "vendor"
+      },
+      {
+        "name": "DC Hub",
+        "backing": "vendor"
+      },
+      {
+        "name": "DropTheHassle",
+        "backing": "vendor"
+      },
+      {
+        "name": "Elori",
+        "backing": "vendor"
+      },
+      {
+        "name": "Equibles",
+        "backing": "vendor"
+      },
+      {
+        "name": "ERIUS PHONE MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Fincept MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Flare",
+        "backing": "vendor"
+      },
+      {
+        "name": "FractalAI Agent Passport",
+        "backing": "vendor"
+      },
+      {
+        "name": "Global Database",
+        "backing": "vendor"
+      },
+      {
+        "name": "Glongus MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Grandpa's AI",
+        "backing": "vendor"
+      },
+      {
+        "name": "HANRIA Mandate Check",
+        "backing": "vendor"
+      },
+      {
+        "name": "Hoot Lens",
+        "backing": "vendor"
+      },
+      {
+        "name": "HumanEndpoint",
+        "backing": "vendor"
+      },
+      {
+        "name": "INAM Protocol",
+        "backing": "vendor"
+      },
+      {
+        "name": "IntlPull MCP Server",
+        "backing": "vendor"
+      },
+      {
+        "name": "Liminal",
+        "backing": "vendor"
+      },
+      {
+        "name": "looot",
+        "backing": "vendor"
+      },
+      {
+        "name": "LynxPrompt MCP Server",
+        "backing": "vendor"
+      },
+      {
+        "name": "Mailcoach",
+        "backing": "vendor"
+      },
+      {
+        "name": "Manifold MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "MAQAMI Travel",
+        "backing": "vendor"
+      },
+      {
+        "name": "MuAPI MCP Server",
+        "backing": "vendor"
+      },
+      {
+        "name": "MusedIn",
+        "backing": "vendor"
+      },
+      {
+        "name": "NAIF Gravity",
+        "backing": "vendor"
+      },
+      {
+        "name": "ORANO",
+        "backing": "vendor"
+      },
+      {
+        "name": "Prisma MCP Server",
+        "backing": "vendor"
+      },
+      {
+        "name": "QRX",
+        "backing": "vendor"
+      },
+      {
+        "name": "SEAL MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "SkillDB",
+        "backing": "vendor"
+      },
+      {
+        "name": "SkyAccess",
+        "backing": "vendor"
+      },
+      {
+        "name": "SpellBook Finance",
+        "backing": "vendor"
+      },
+      {
+        "name": "Symbioza",
+        "backing": "vendor"
+      },
+      {
+        "name": "Synci",
+        "backing": "vendor"
+      },
+      {
+        "name": "TableJourney",
+        "backing": "vendor"
+      },
+      {
+        "name": "Takibi Base",
+        "backing": "vendor"
+      },
+      {
+        "name": "Tale",
+        "backing": "vendor"
+      },
+      {
+        "name": "Tanod",
+        "backing": "vendor"
+      },
+      {
+        "name": "Tapetide",
+        "backing": "vendor"
+      },
+      {
+        "name": "There There",
+        "backing": "vendor"
+      },
+      {
+        "name": "TraderSpy",
+        "backing": "vendor"
+      },
+      {
+        "name": "TvojeLajky MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Unblockd",
+        "backing": "vendor"
+      },
+      {
+        "name": "Unsora",
+        "backing": "vendor"
+      },
+      {
+        "name": "Voidpay Marketplace MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Whimbrel MedTech Analyst",
+        "backing": "vendor"
+      }
+    ],
+    "removed": []
+  },
+  {
+    "week": "2026-W40",
+    "start": "2026-09-28",
+    "end": "2026-10-04",
+    "added": [
+      {
+        "name": "Aident Loadout",
+        "backing": "vendor"
+      },
+      {
+        "name": "BuyWhere MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "CloudBurn",
+        "backing": "vendor"
+      },
+      {
+        "name": "Communicate",
+        "backing": "vendor"
+      },
+      {
+        "name": "Darkmoon MCP Server",
+        "backing": "vendor"
+      },
+      {
+        "name": "FirstSales MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Invompt",
+        "backing": "vendor"
+      },
+      {
+        "name": "LogNorm",
+        "backing": "vendor"
+      },
+      {
+        "name": "MadeOnSol MCP Server",
+        "backing": "vendor"
+      },
+      {
+        "name": "Shipvela",
+        "backing": "vendor"
+      },
+      {
+        "name": "SwarmMemo",
+        "backing": "vendor"
+      },
+      {
+        "name": "VideoGen MCP",
+        "backing": "vendor"
+      }
+    ],
+    "removed": []
+  },
+  {
+    "week": "2026-W39",
+    "start": "2026-09-21",
+    "end": "2026-09-27",
+    "added": [
+      {
+        "name": "API.market MCP Gateway",
+        "backing": "vendor"
+      },
+      {
+        "name": "Astral Twin",
+        "backing": "vendor"
+      },
+      {
+        "name": "Clera",
+        "backing": "vendor"
+      },
+      {
+        "name": "ContHunt",
+        "backing": "vendor"
+      },
+      {
+        "name": "CrewAI Enterprise MCP Server",
+        "backing": "vendor"
+      },
+      {
+        "name": "Kleap",
+        "backing": "vendor"
+      },
+      {
+        "name": "LlamaParse MCP Server",
+        "backing": "vendor"
+      },
+      {
+        "name": "MotherDuck MCP Server",
+        "backing": "vendor"
+      },
+      {
+        "name": "Robot Speed",
+        "backing": "vendor"
+      },
+      {
+        "name": "Screenpipe",
+        "backing": "vendor"
+      },
+      {
+        "name": "Screpy SEO MCP",
+        "backing": "vendor"
+      }
+    ],
+    "removed": [
+      {
+        "name": "CrewAI MCP Server",
+        "backing": "vendor"
+      },
+      {
+        "name": "DuckDB MCP Server",
+        "backing": "vendor"
+      },
+      {
+        "name": "LlamaIndex MCP Server",
+        "backing": "vendor"
+      },
+      {
+        "name": "Solana Sniper Bot MCP",
+        "backing": "community"
+      }
+    ]
+  },
+  {
+    "week": "2026-W38",
+    "start": "2026-09-14",
+    "end": "2026-09-20",
+    "added": [
+      {
+        "name": "Scalekit MCP Server",
+        "backing": "vendor"
+      },
+      {
+        "name": "Statsnet",
+        "backing": "vendor"
+      }
+    ],
+    "removed": []
+  },
+  {
+    "week": "2026-W36",
+    "start": "2026-08-31",
+    "end": "2026-09-06",
+    "added": [
+      {
+        "name": "BulkPublish MCP Server",
+        "backing": "vendor"
+      },
+      {
+        "name": "ContextStream",
+        "backing": "vendor"
+      },
+      {
+        "name": "Magic Hour MCP Server",
+        "backing": "vendor"
+      },
+      {
+        "name": "Process Street MCP Server",
+        "backing": "vendor"
+      }
+    ],
+    "removed": []
+  },
+  {
+    "week": "2026-W35",
+    "start": "2026-08-24",
+    "end": "2026-08-30",
+    "added": [
+      {
+        "name": "eCourts India MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "SandBase CLI",
+        "backing": "vendor"
+      },
+      {
+        "name": "SandBase Harness",
+        "backing": "vendor"
+      }
+    ],
+    "removed": []
+  },
+  {
+    "week": "2026-W34",
+    "start": "2026-08-17",
+    "end": "2026-08-23",
+    "added": [
+      {
+        "name": "Agent QA",
+        "backing": "vendor"
+      },
+      {
+        "name": "Faceless",
+        "backing": "vendor"
+      },
+      {
+        "name": "Live Tennis API MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "OrkasVideoStudio",
+        "backing": "vendor"
+      },
+      {
+        "name": "Taskfolk",
+        "backing": "vendor"
+      }
+    ],
+    "removed": []
+  },
+  {
+    "week": "2026-W32",
+    "start": "2026-08-03",
+    "end": "2026-08-09",
+    "added": [
+      {
+        "name": "API Status Check MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "RunAPI MCP Server",
+        "backing": "vendor"
+      }
+    ],
+    "removed": []
+  },
+  {
+    "week": "2026-W28",
+    "start": "2026-07-06",
+    "end": "2026-07-12",
+    "added": [
+      {
+        "name": "LLM Pulse MCP Server",
+        "backing": "vendor"
+      }
+    ],
+    "removed": []
+  },
+  {
+    "week": "2026-W25",
+    "start": "2026-06-15",
+    "end": "2026-06-21",
+    "added": [
+      {
+        "name": "Agentage Memory",
+        "backing": "vendor"
+      }
+    ],
+    "removed": []
+  }
+]
