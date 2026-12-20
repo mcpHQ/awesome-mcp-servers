@@ -5,6 +5,10 @@
     "end": "2026-12-20",
     "added": [
       {
+        "name": "Acquill Canadian Tax",
+        "backing": "vendor"
+      },
+      {
         "name": "AdCreator AI",
         "backing": "vendor"
       },

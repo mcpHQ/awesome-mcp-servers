@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-407 servers.
+408 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -14,6 +14,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `jobs` `sales` `recruiting` `oauth` `remote`
 - **<a href="https://github.com/thriveventurelabs/accountsos-mcp-server" target="_blank" rel="noopener noreferrer">AccountsOS</a>** `Vendor` `TypeScript` — AI accounting MCP server: query your live AccountsOS books (balances, transactions, VAT, deadlines, invoices, documents) from any MCP client.  
   `accounting` `vat` `bookkeeping` `invoices`
+- **<a href="https://github.com/Etchedy/acquill-canadian-tax" target="_blank" rel="noopener noreferrer">Acquill Canadian Tax</a>** `Vendor` `JavaScript` — Canadian tax research: searches CRA guidance, reads Income Tax Act, Excise Tax Act and Regulations sections, finds court decisions, gives dated tax rates and runs 12 tax calculators.  
+  `tax` `canada` `accounting` `legal-research` `remote`
 - **<a href="https://adcreator-ai.com/" target="_blank" rel="noopener noreferrer">AdCreator AI</a>** `Vendor` `JavaScript` — Makes a finished 1080x1080 product ad image from a public product photo, or up to 10 ad headlines labelled by persuasion technique, for Shopify and online store owners.  
   `advertising` `shopify` `ecommerce` `ad-creative`
 - **<a href="https://github.com/crm-inputs/mcp" target="_blank" rel="noopener noreferrer">Add to CRM</a>** `Vendor` `Other` — Find work contact details and add people and companies to your own CRM from Claude, ChatGPT and other assistants. Checks for duplicates first and uses your field mapping and tags. Works with 29+ CRMs.  
