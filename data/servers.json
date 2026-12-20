@@ -22687,6 +22687,43 @@
     }
   },
   {
+    "name": "IP2Location.io MCP Server",
+    "url": "https://www.ip2location.io/mcp-server",
+    "description": "Look up IPv4 and IPv6 geolocation, ASN and network details for one or more addresses, with proxy and threat fields on eligible plans, through the hosted server or the local uvx package.",
+    "category": "security-and-identity",
+    "language": "Python",
+    "provider": "IP2Location.io",
+    "tags": [
+      "ip-geolocation",
+      "asn",
+      "proxy-detection",
+      "network-intelligence"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/ip2location/mcp-ip2location-io",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": {
+      "command": "uvx",
+      "package": "mcp-ip2location-io",
+      "env": {
+        "IP2LOCATION_API_KEY": "YOUR_API_KEY"
+      }
+    },
+    "endpoints": {
+      "streamableHttp": "https://mcp.ip2location.io/"
+    },
+    "auth": [
+      "none",
+      "api-key",
+      "oauth"
+    ]
+  },
+  {
     "name": "SpideyData MCP Server",
     "url": "https://kieapi.com/api-docs/mcp",
     "description": "Hosted SpideyData MCP server with two tools that discover and call web, SERP, SEO, social media and Google Maps data capabilities.",
