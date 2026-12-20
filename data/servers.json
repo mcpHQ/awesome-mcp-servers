@@ -22867,6 +22867,35 @@
     "backing": "vendor"
   },
   {
+    "name": "ChronoWeave",
+    "url": "https://antofallea.github.io/ChronoWeave/",
+    "description": "Zero-dependency Python vector index and stdio MCP server for agent memory combining hashed or custom embeddings, exponential recency, source-group-capped corroboration, and JSONL WAL persistence.",
+    "category": "ai-agents-and-memory",
+    "language": "Python",
+    "provider": "antofallea",
+    "tags": [
+      "agent-memory",
+      "rag",
+      "vector-search",
+      "wal",
+      "stdio"
+    ],
+    "backing": "community",
+    "repository": "https://github.com/antofallea/ChronoWeave",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "pip",
+      "package": "git+https://github.com/antofallea/ChronoWeave.git"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Appcanto",
     "url": "https://appcanto.com/en",
     "description": "Hosted MCP server for App Store Connect, Google Play, AdMob, AdSense, and GA4 analytics: query revenue, estimated payouts, 175-country chart ranks, ASO keywords, reviews, and subscriptions.",

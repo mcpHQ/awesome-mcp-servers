@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1923 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1924 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -12196,6 +12196,23 @@ Preview card draw costs, check Agent ID tasks and simulate moves in Celery, a pi
 - Transport: stdio
 - Auth: none
 - Install: npx https://github.com/celery-pub/celery-agent/archive/a484c8ec5e5cba8b5b0a5177d623fdfb711048d5.tar.gz
+
+### ChronoWeave
+
+Zero-dependency Python vector index and stdio MCP server for agent memory combining hashed or custom embeddings, exponential recency, source-group-capped corroboration, and JSONL WAL persistence.
+
+- URL: https://antofallea.github.io/ChronoWeave/
+- Language: Python
+- Provider: antofallea
+- Backing: community
+- Tags: agent-memory, rag, vector-search, wal, stdio
+- Category: AI, Agents, and Memory
+- Repository: https://github.com/antofallea/ChronoWeave
+- License: MIT
+- Pricing: free
+- Transport: stdio
+- Auth: none
+- Install: pip git+https://github.com/antofallea/ChronoWeave.git
 
 ### Claude Codex MCP
 
