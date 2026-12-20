@@ -17773,6 +17773,34 @@
     "backing": "vendor"
   },
   {
+    "name": "Is it dead? (Scriptsold)",
+    "url": "https://isitdead.scriptsold.com/",
+    "description": "Gives one verdict for an API, host, SDK, package or AI model id (dead with date and vendor notice, retiring on a date, deprecated, or not listed), lists upcoming retirements and the replacements on record; keyless remote server.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "JavaScript",
+    "provider": "Scriptsold",
+    "tags": [
+      "deprecation",
+      "api-lifecycle",
+      "model-retirement",
+      "read-only",
+      "remote"
+    ],
+    "repository": "https://github.com/OsakaSaul/sunset-watch",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://isitdead.scriptsold.com/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "verified": "2026-12-20",
+    "backing": "vendor"
+  },
+  {
     "name": "ent1-mcp",
     "url": "https://github.com/edouard-claude/ent1-mcp",
     "description": "Parent access to ENT ONE, the French primary-school digital workspace (Edifice): teacher messaging, liaison book, homework, news, calendar and documents.",
