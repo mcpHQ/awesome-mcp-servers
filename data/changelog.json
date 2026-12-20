@@ -217,6 +217,10 @@
         "backing": "vendor"
       },
       {
+        "name": "CanvasKeep MCP",
+        "backing": "vendor"
+      },
+      {
         "name": "Card Weather",
         "backing": "vendor"
       },
