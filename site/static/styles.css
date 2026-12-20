@@ -1829,6 +1829,74 @@ kbd {
   text-decoration: none;
 }
 
+.start-here {
+  padding: 8px 0 28px;
+}
+
+.start-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.start-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 16px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: inherit;
+  text-decoration: none;
+}
+
+.start-card b {
+  display: block;
+  font-size: 14px;
+}
+
+.start-card small {
+  display: block;
+  margin-top: 3px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.changelog-week ul {
+  margin: 0 0 16px;
+  padding-left: 18px;
+}
+
+.changelog-week li + li {
+  margin-top: 6px;
+}
+
+.changelog-names {
+  margin: 0 0 16px;
+  line-height: 1.6;
+}
+
+.changelog-names a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.changelog-more {
+  margin: 0 0 16px;
+}
+
+.changelog-more summary {
+  cursor: pointer;
+  font-weight: 650;
+}
+
+@media (max-width: 800px) {
+  .start-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 /* Stack page -------------------------------------------------------------- */
 
 .stack-empty {
