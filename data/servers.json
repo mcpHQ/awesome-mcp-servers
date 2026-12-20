@@ -22752,6 +22752,34 @@
     "pricing": "free"
   },
   {
+    "name": "CastTranscript MCP",
+    "url": "https://casttranscript.com/mcp",
+    "description": "Public Streamable HTTP MCP server resolving Apple Podcasts, Spotify, Castbox, iHeart, Acast, and RSS links into show metadata and ready-to-transcribe deep links.",
+    "category": "utilities-and-examples",
+    "language": "Other",
+    "provider": "CastTranscript",
+    "tags": [
+      "podcast",
+      "transcription",
+      "rss",
+      "remote",
+      "srt"
+    ],
+    "repository": "https://github.com/ACs-del/casttranscript-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://casttranscript.com/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "AI CAD Hub MCP",
     "url": "https://aicadhub.com/mcp",
     "description": "Local MCP server that generates watertight STL, STEP, SVG and DXF parts, plus a hosted endpoint for CAD math, Gridfinity sizing, fastener clearances, prompt parsing, and SVG-to-DXF conversion.",
