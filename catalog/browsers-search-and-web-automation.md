@@ -4,7 +4,7 @@
 
 Browse the web, scrape content, search, and automate browser interactions.
 
-187 servers.
+190 servers.
 
 - **<a href="https://github.com/2captcha/2captcha-mcp" target="_blank" rel="noopener noreferrer">2Captcha MCP</a>** `Vendor` `JavaScript` — Scrape pages past anti-bot protection, parse marketplaces into JSON, automate a browser, and solve CAPTCHAs.  
   `scraping` `web` `browser-automation` `captcha`
@@ -180,6 +180,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `web-search` `research` `image-generation` `video-generation` `remote`
 - **<a href="https://www.importly.io/docs/integrations/mcp" target="_blank" rel="noopener noreferrer">Importly</a>** `Vendor` `Other` — Turn any video or audio link into files, transcripts and metadata for your app.  
   `video` `audio` `transcription` `remote`
+- **<a href="https://github.com/IndianOpinion/mcp" target="_blank" rel="noopener noreferrer">Indian Opinion</a>** `Vendor` `JavaScript` — Search news briefs from 600+ Indian outlets, compare coverage and retrieve links to original reporting.  
+  `news` `india` `search`
 - **<a href="https://github.com/mambalabsdev/mcp-creator-profile-reader" target="_blank" rel="noopener noreferrer">Influencer Profile Scraper MCP</a>** `Vendor` `TypeScript` — Creator handles or profile URLs in, one profile row out per creator.  
   `creator` `profile` `reader` `apify` `mamba-labs`
 - **<a href="https://github.com/mambalabsdev/mcp-integration-marketplace-presence-mapper" target="_blank" rel="noopener noreferrer">Integration Marketplace Presence Mapper MCP</a>** `Vendor` `TypeScript` — Find which app marketplaces list a company: one row per company with its listings on HubSpot, Salesforce AppExchange, Slack, Zapier, Shopify, Atlassian, Chrome Web Store, Microsoft, Google Worksp.  
@@ -320,8 +322,12 @@ Browse the web, scrape content, search, and automate browser interactions.
   `procurement` `tenders` `germany` `dach` `remote`
 - **<a href="https://specstream.ai/docs/mcp" target="_blank" rel="noopener noreferrer">SpecStream</a>** `Vendor` `Python` — Hosted MCP server that returns structured records from the live web for requests in plain words, with the price shown before each run and billing per delivered row. (<a href="https://github.com/specstream/specstream-tools" target="_blank" rel="noopener noreferrer">source</a>)  
   `web-data` `structured-data` `enrichment` `remote`
+- **<a href="https://kieapi.com/api-docs/mcp" target="_blank" rel="noopener noreferrer">SpideyData MCP Server</a>** `Vendor` `Other` — Hosted SpideyData MCP server with two tools that discover and call web, SERP, SEO, social media and Google Maps data capabilities. (<a href="https://github.com/spideydata/spideydata-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `web-search` `seo` `serp` `social-media` `remote`
 - **<a href="https://staticbox.co/staging?ref=mcphq_staging" target="_blank" rel="noopener noreferrer">StaticBox Staging Checks</a>** `Vendor` `JavaScript` — Check verified staging pages in hosted Chrome for page errors, failed requests, and layout issues, with a report and screenshot. (<a href="https://github.com/staticbox-co/staticbox-staging-checks" target="_blank" rel="noopener noreferrer">source</a>)  
   `browser` `testing` `staging` `ci-cd`
+- **<a href="https://stayedlive.com/connect" target="_blank" rel="noopener noreferrer">StayedLive</a>** `Vendor` `Other` — 24/7 website, competitor change, restock, and backlink takedown monitor. (<a href="https://github.com/IRL-MCPs/stayed-live-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `monitoring` `change-detection` `alerts` `remote`
 - **<a href="https://github.com/mambalabsdev/mcp-substack-scraper" target="_blank" rel="noopener noreferrer">Substack Scraper MCP</a>** `Vendor` `TypeScript` — Read Substack publications and posts, or search Substack by keyword: subscriber counts, paid plan prices, and every post with date, paid flag, likes, comments, and restacks.  
   `substack` `scraper` `apify` `mamba-labs`
 - **<a href="https://tabgecko.com/documentation/mcp/" target="_blank" rel="noopener noreferrer">TabGecko</a>** `Vendor` `JavaScript` — Open test pages, manage tabs, and compare screenshots across separate Chromium and Firefox profiles in the TabGecko desktop app. (<a href="https://github.com/Sucukdeluxe/tabgecko-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
