@@ -4,7 +4,7 @@
 
 Helpful utilities, templates, and starter servers for learning MCP.
 
-121 servers.
+122 servers.
 
 - **<a href="https://www.npmjs.com/package/@500toolbox/mcp" target="_blank" rel="noopener noreferrer">500Toolbox</a>** `Vendor` `JavaScript` — Hosted MCP server exposing 30 tools for PDF and image processing, file and data conversion, web and SEO checks, text and developer utilities, and calculators.  
   `pdf` `image-processing` `file-conversion` `seo` `calculators`
@@ -216,6 +216,8 @@ Helpful utilities, templates, and starter servers for learning MCP.
   `3d-assets` `gltf` `game-dev` `textures` `audio`
 - **<a href="https://github.com/ThreeNativeHQ/threenative-sculpt-mcp" target="_blank" rel="noopener noreferrer">threenative-sculpt-mcp</a>** `Vendor` `TypeScript` — Twelve fail-closed MCP tools that turn a reference image into user-owned procedural Three.js source: plan, spec gate, compare and pass gate.  
   `three-js` `3d-modeling` `game-dev` `image-to-3d`
+- **<a href="https://github.com/xuejinwei97/tianji-ziwei-skill" target="_blank" rel="noopener noreferrer">Tianji Ziwei MCP</a>** `TypeScript` — Deterministic 3-layer Ziwei Doushu (Natal × Decadal × Yearly) lunisolar charts with China 1986–1991 DST warnings and Tianji Yangzhai 64-hexagram lookup.  
+  `ziwei-doushu` `lunisolar-calendar` `iching` `deterministic` `stdio`
 - **<a href="https://transcriptlab.dev/mcp" target="_blank" rel="noopener noreferrer">TranscriptLab</a>** `Vendor` `TypeScript` — Pull timestamped YouTube captions, transcribe public audio and video links, search saved transcripts, export TXT/JSON/SRT/VTT/Markdown, and run batch jobs. (<a href="https://github.com/hussamsi2040/transcriptlab-claude-plugin" target="_blank" rel="noopener noreferrer">source</a>)  
   `youtube` `transcription` `captions` `media` `remote`
 - **<a href="https://github.com/snenenenenenene/transita-mcp-server" target="_blank" rel="noopener noreferrer">Transita</a>** `JavaScript` — Matches a profile against 100+ immigration visa pathways in 16 countries and returns eligibility, costs, timelines and live intake status.  

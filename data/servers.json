@@ -21974,6 +21974,34 @@
     "license": "MIT"
   },
   {
+    "name": "Tianji Ziwei MCP",
+    "url": "https://github.com/xuejinwei97/tianji-ziwei-skill",
+    "description": "Deterministic 3-layer Ziwei Doushu (Natal × Decadal × Yearly) lunisolar charts with China 1986–1991 DST warnings and Tianji Yangzhai 64-hexagram lookup.",
+    "category": "utilities-and-examples",
+    "language": "TypeScript",
+    "provider": "xuejinwei97",
+    "tags": [
+      "ziwei-doushu",
+      "lunisolar-calendar",
+      "iching",
+      "deterministic",
+      "stdio"
+    ],
+    "repository": "https://github.com/xuejinwei97/tianji-ziwei-skill",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
+    "backing": "community",
+    "endpoints": {
+      "streamableHttp": "https://tianji-ziwei-a26.pages.dev/mcp"
+    }
+  },
+  {
     "name": "FramingBlueprint",
     "url": "https://framingblueprint.com/mcp",
     "description": "Deterministic 2021 IRC and AWC DCA-6 carpentry and deck framing calculators with 5 read-only tools (stair stringer, rafter length, deck joist/beam spans, and lumber board feet); free, no auth.",
