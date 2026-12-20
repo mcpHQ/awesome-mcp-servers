@@ -17773,6 +17773,33 @@
     "backing": "vendor"
   },
   {
+    "name": "FoxPlug free tools",
+    "url": "https://foxplug.com/tools/",
+    "description": "14 keyless tools for shipping software: changelog from a GitHub repo, changelog grader, Show HN title check, pre-launch site check, launch directories, churn and downtime math. Fixed rules.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "JavaScript",
+    "provider": "FoxPlug",
+    "tags": [
+      "changelog",
+      "launch",
+      "calculators",
+      "read-only",
+      "remote"
+    ],
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://foxplug.com/mcp/tools"
+    },
+    "auth": [
+      "none"
+    ],
+    "verified": "2026-12-20",
+    "backing": "vendor"
+  },
+  {
     "name": "ent1-mcp",
     "url": "https://github.com/edouard-claude/ent1-mcp",
     "description": "Parent access to ENT ONE, the French primary-school digital workspace (Edifice): teacher messaging, liaison book, homework, news, calendar and documents.",

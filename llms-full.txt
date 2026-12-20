@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1813 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1814 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -1268,6 +1268,22 @@ Investigate, resolve, snooze and assign errors, search logs, and find slow route
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://flareapp.io/mcp
+
+### FoxPlug free tools
+
+14 keyless tools for shipping software: changelog from a GitHub repo, changelog grader, Show HN title check, pre-launch site check, launch directories, churn and downtime math. Fixed rules.
+
+- URL: https://foxplug.com/tools/
+- Language: JavaScript
+- Provider: FoxPlug
+- Backing: vendor
+- Tags: changelog, launch, calculators, read-only, remote
+- Category: Developer Tools and Code Intelligence
+- Pricing: free
+- Transport: streamable-http
+- Auth: none
+- Verified: 2026-12-20
+- Streamable HTTP endpoint: https://foxplug.com/mcp/tools
 
 ### Free LLM API Hub
 

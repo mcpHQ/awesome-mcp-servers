@@ -4,7 +4,7 @@
 
 Repositories, CI/CD, observability, and coding workflows for software teams.
 
-182 servers.
+183 servers.
 
 - **<a href="https://github.com/harness/mcp-server" target="_blank" rel="noopener noreferrer">Harness MCP Server</a>** `Vendor` `TypeScript` — Official Harness.io MCP server for CI/CD pipelines, deployments, GitOps, and platform engineering workflows.  
   `harness` `cicd` `devops`
@@ -128,6 +128,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `gateway` `self-hosted` `agents` `audit`
 - **<a href="https://flareapp.io/docs/flare/general/our-mcp-server" target="_blank" rel="noopener noreferrer">Flare</a>** `Vendor` `PHP` — Investigate, resolve, snooze and assign errors, search logs, and find slow routes, queries and jobs in Flare, Spatie's error tracking and performance monitoring for Laravel and PHP.  
   `error-tracking` `observability` `laravel` `php` `oauth`
+- **<a href="https://foxplug.com/tools/" target="_blank" rel="noopener noreferrer">FoxPlug free tools</a>** `Vendor` `JavaScript` — 14 keyless tools for shipping software: changelog from a GitHub repo, changelog grader, Show HN title check, pre-launch site check, launch directories, churn and downtime math. Fixed rules.  
+  `changelog` `launch` `calculators` `read-only` `remote`
 - **<a href="https://github.com/pacocartones/free-llm-api-hub/tree/main/packages/mcp" target="_blank" rel="noopener noreferrer">Free LLM API Hub</a>** `Vendor` `JavaScript` — Read-only MCP server over an open dataset of free-tier and trial-credit LLM API providers, each entry dated and sourced to the provider's docs. (<a href="https://github.com/pacocartones/free-llm-api-hub" target="_blank" rel="noopener noreferrer">source</a>)  
   `llm` `free-tier` `datasets` `read-only`
 - **<a href="https://github.com/johannschiffer/genesis-blackbox" target="_blank" rel="noopener noreferrer">genesis-blackbox</a>** `Python` — Deterministic runtime flight recorder, AST blast-radius analyzer, and causal crash compiler for AI-assisted engineering.  
