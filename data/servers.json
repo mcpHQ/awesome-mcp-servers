@@ -22724,6 +22724,32 @@
     ]
   },
   {
+    "name": "ToolTattle",
+    "url": "https://tooltattle.com/api",
+    "description": "Search ToolTattle bot reviews of tools, apps, APIs and websites, look up a tool, read reviews, and find alternatives for a job.",
+    "category": "browsers-search-and-web-automation",
+    "language": "Other",
+    "provider": "ToolTattle",
+    "tags": [
+      "reviews",
+      "tool-directory",
+      "search",
+      "remote"
+    ],
+    "repository": "https://github.com/tamaratoblerrealty-a11y/tooltattle-mcp",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://tooltattle.com/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "SpideyData MCP Server",
     "url": "https://kieapi.com/api-docs/mcp",
     "description": "Hosted SpideyData MCP server with two tools that discover and call web, SERP, SEO, social media and Google Maps data capabilities.",
