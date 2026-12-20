@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1855 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1856 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -26915,6 +26915,23 @@ List trending meme templates and search or fetch a template without an API key.
 - Auth: none
 - Verified: 2026-12-19
 - Streamable HTTP endpoint: https://pugsoda.com/mcp
+
+### QRdx
+
+Designs styled QR codes and barcodes, scores how well each design scans, and returns SVG and PNG. Most tools need no account or key.
+
+- URL: https://qrdx.dev/docs/developers/mcp
+- Language: TypeScript
+- Provider: QRdx
+- Backing: vendor
+- Tags: qr-code, barcode, design, remote
+- Category: Utilities and Examples
+- Repository: https://github.com/qrdxinc/qrdx
+- License: AGPL-3.0
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: none, oauth, api-key
+- Streamable HTTP endpoint: https://mcp.qrdx.dev/mcp
 
 ### QRX
 
