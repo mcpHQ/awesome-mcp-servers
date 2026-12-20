@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1898 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1903 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -18447,6 +18447,23 @@ Spain's company registry gazette (BORME) as typed events: more than 9.6 million 
 - Auth: api-key, oauth
 - Streamable HTTP endpoint: https://mcp.bormeapi.com/mcp
 
+### BruneiLaws
+
+Hosted MCP server for Brunei Darussalam legislation (Constitution, Acts, Orders, subsidiary legislation) and Judiciary published judgments with official source links.
+
+- URL: https://bruneilaws.com/legal-ai
+- Language: Other
+- Provider: Aturio
+- Backing: vendor
+- Tags: legal, brunei, legislation, judgments, remote
+- Category: Legal and Court Data
+- Repository: https://github.com/Aturio/aturio-readers
+- License: AGPL-3.0
+- Pricing: free
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://bruneilaws.com/mcp
+
 ### Court Rules MCP
 
 Read U.S. federal and state court filing rules, local rules, judge standing orders, and court holiday calendars, with a citation back to the source document.
@@ -18550,6 +18567,23 @@ Look up US foreclosure resources by city and state: county sale schedules, notic
 - Transport: streamable-http
 - Streamable HTTP endpoint: https://foreclosurelistings.fyi/mcp
 
+### Laws.sg
+
+Hosted MCP server for Singapore legislation (Constitution, Acts, subsidiary legislation) and court judgments with section-level reads, statutory definitions, and official source links.
+
+- URL: https://laws.sg/legal-ai
+- Language: Other
+- Provider: Aturio
+- Backing: vendor
+- Tags: legal, singapore, legislation, judgments, remote
+- Category: Legal and Court Data
+- Repository: https://github.com/Aturio/aturio-readers
+- License: AGPL-3.0
+- Pricing: free
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://laws.sg/mcp
+
 ### Legal Entity Identity Review
 
 Review legal names and countries against LEI records, with ambiguity flags and dated evidence.
@@ -18591,6 +18625,23 @@ Spain visa rules for 2026, a Schengen 90/180 calculator and consulate processing
 - Transport: streamable-http
 - Streamable HTTP endpoint: https://myspainvisa.com/api/mcp
 
+### MyLaw.my
+
+Hosted MCP server for Malaysian federal and state legislation (English and Malay) and judgments with section-level reads, statutory definitions, and official source links.
+
+- URL: https://mylaw.my/legal-ai
+- Language: Other
+- Provider: Aturio
+- Backing: vendor
+- Tags: legal, malaysia, legislation, judgments, remote
+- Category: Legal and Court Data
+- Repository: https://github.com/Aturio/aturio-readers
+- License: AGPL-3.0
+- Pricing: free
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://mylaw.my/mcp
+
 ### Pandex
 
 Official legislation and case law for AI agents (EU, UK, DE, FR, ES, NL, AT, CH and more): every past version with dates, citations linked to the passage. Remote MCP, free tier.
@@ -18607,6 +18658,23 @@ Official legislation and case law for AI agents (EU, UK, DE, FR, ES, NL, AT, CH 
 - Transport: streamable-http
 - Auth: none
 - Streamable HTTP endpoint: https://api.pandex.io/mcp
+
+### Pasal.id
+
+Hosted MCP server for 200,000+ Indonesian national and regional regulations (4.2M+ articles) and Constitutional Court decisions with force status and official source links.
+
+- URL: https://pasal.id/en/hubungkan
+- Language: Python
+- Provider: Pasal.id
+- Backing: vendor
+- Tags: legal, indonesia, legislation, court-decisions, remote
+- Category: Legal and Court Data
+- Repository: https://github.com/Aturio/pasal-id-mcp
+- License: AGPL-3.0
+- Pricing: free
+- Transport: streamable-http
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://mcp.pasal.id/mcp
 
 ### Polish MCP Servers
 
@@ -18636,6 +18704,23 @@ Submit legacy web forms and business or civic portals with verified confirmation
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://portalfiler.com/mcp
+
+### SriLaws
+
+Hosted MCP server for Sri Lanka Acts of Parliament and Constitution in official English translation with section-level reads, definitions, and official source links.
+
+- URL: https://srilaws.com/legal-ai
+- Language: Other
+- Provider: Aturio
+- Backing: vendor
+- Tags: legal, sri-lanka, legislation, statutes, remote
+- Category: Legal and Court Data
+- Repository: https://github.com/Aturio/aturio-readers
+- License: AGPL-3.0
+- Pricing: free
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://srilaws.com/mcp
 
 ### The Octopus Files Open Records
 
