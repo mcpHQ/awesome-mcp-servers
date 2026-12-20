@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1888 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1889 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -19657,6 +19657,22 @@ Hosted read-only MCP server for DNS records, MX routing, SPF/DMARC email securit
 - Transport: streamable-http
 - Auth: none
 - Streamable HTTP endpoint: https://thenetworktools.com/mcp
+
+### TxGuard
+
+Pre-sign transaction, EIP-712 signature, address/contract, and token security firewall for AI agents across 6 EVM chains + Solana with EIP-191 signed verdicts.
+
+- URL: https://txguard.aiutino-sfida.workers.dev
+- Language: JavaScript
+- Provider: idioma
+- Backing: vendor
+- Tags: security, web3, evm, solana, x402
+- Category: Security and Identity
+- Repository: https://github.com/idioma/txguard
+- License: MIT
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: none
 
 ### Vault MCP Server
 
