@@ -161,6 +161,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Chroma Audio",
+        "backing": "vendor"
+      },
+      {
         "name": "CircuitRecall",
         "backing": "vendor"
       },
