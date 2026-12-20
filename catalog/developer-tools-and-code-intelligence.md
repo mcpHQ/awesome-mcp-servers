@@ -4,7 +4,7 @@
 
 Repositories, CI/CD, observability, and coding workflows for software teams.
 
-188 servers.
+189 servers.
 
 - **<a href="https://github.com/harness/mcp-server" target="_blank" rel="noopener noreferrer">Harness MCP Server</a>** `Vendor` `TypeScript` — Official Harness.io MCP server for CI/CD pipelines, deployments, GitOps, and platform engineering workflows.  
   `harness` `cicd` `devops`
@@ -274,6 +274,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `game-development` `html5` `arcade` `remote` `oauth`
 - **<a href="https://github.com/morluto/rea" target="_blank" rel="noopener noreferrer">REA</a>** `TypeScript` — Local CLI and MCP server for agent-assisted reverse engineering of native binaries, JavaScript/Electron apps, and .NET assemblies.  
   `reverse-engineering` `binary-analysis` `devtools`
+- **<a href="https://realuserqa.com/connect" target="_blank" rel="noopener noreferrer">RealUserQA</a>** `Vendor` `Other` — Real human QA testers test your URL, signup, or checkout flow and return a 3-minute bug video. (<a href="https://github.com/IRL-MCPs/real-user-qa-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `qa` `testing` `bug-reports` `remote`
 - **<a href="https://github.com/8itlab/reflex-computer-use" target="_blank" rel="noopener noreferrer">Reflex Computer Use</a>** `Python` — Control macOS and Windows desktops, including remote Windows over SSH, using accessibility trees and Jev for element selection and action verification.  
   `computer-use` `desktop-automation` `jev` `macos` `windows`
 - **<a href="https://github.com/getremcp/remcp" target="_blank" rel="noopener noreferrer">ReMCP</a>** `Vendor` `TypeScript` — Securely access computers explicitly paired to your account through a hosted OAuth MCP connection, including state-changing file, terminal, browser, and desktop tools.  

@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1864 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1880 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -2336,6 +2336,23 @@ Local CLI and MCP server for agent-assisted reverse engineering of native binari
 - Backing: community
 - Tags: reverse-engineering, binary-analysis, devtools
 - Category: Developer Tools and Code Intelligence
+
+### RealUserQA
+
+Real human QA testers test your URL, signup, or checkout flow and return a 3-minute bug video.
+
+- URL: https://realuserqa.com/connect
+- Language: Other
+- Provider: IRL-MCPs
+- Backing: vendor
+- Tags: qa, testing, bug-reports, remote
+- Category: Developer Tools and Code Intelligence
+- Repository: https://github.com/IRL-MCPs/real-user-qa-mcp
+- License: MIT
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://realuserqa.com/mcp
 
 ### Reflex Computer Use
 
@@ -5493,6 +5510,23 @@ Check verified staging pages in hosted Chrome for page errors, failed requests, 
 - Auth: oauth
 - Streamable HTTP endpoint: https://staticbox.co/staging/mcp
 
+### StayedLive
+
+24/7 website, competitor change, restock, and backlink takedown monitor.
+
+- URL: https://stayedlive.com/connect
+- Language: Other
+- Provider: IRL-MCPs
+- Backing: vendor
+- Tags: monitoring, change-detection, alerts, remote
+- Category: Browsers, Search, and Web Automation
+- Repository: https://github.com/IRL-MCPs/stayed-live-mcp
+- License: MIT
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://stayedlive.com/mcp
+
 ### Substack Scraper MCP
 
 Read Substack publications and posts, or search Substack by keyword: subscriber counts, paid plan prices, and every post with date, paid flag, likes, comments, and restacks.
@@ -6653,6 +6687,23 @@ Transfer large files and secrets between people and AI agents through client-sid
 - Backing: vendor
 - Tags: file-transfer, encryption, agents, handoff
 - Category: Filesystems and Documents
+
+### ShareMyReport
+
+Turn HTML reports, proposals, and styled Markdown documents into live tracked web pages.
+
+- URL: https://sharemyreport.com/connect
+- Language: Other
+- Provider: IRL-MCPs
+- Backing: vendor
+- Tags: reports, publishing, markdown, remote
+- Category: Filesystems and Documents
+- Repository: https://github.com/IRL-MCPs/share-my-report-mcp
+- License: MIT
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://sharemyreport.com/mcp
 
 ### Signbee MCP Server
 
@@ -7912,6 +7963,23 @@ Search animated greeting card designs, personalize messages, review previews, an
 - Auth: oauth
 - Streamable HTTP endpoint: https://www.beingso.com/api/mcp/index.php
 
+### BookWithHuman
+
+Real human assistants call venues that do not offer online booking and lock in your slot.
+
+- URL: https://bookwithhuman.com/connect
+- Language: Other
+- Provider: IRL-MCPs
+- Backing: vendor
+- Tags: booking, phone-calls, human-in-the-loop, remote
+- Category: Communication and Productivity
+- Repository: https://github.com/IRL-MCPs/book-with-human-mcp
+- License: MIT
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://bookwithhuman.com/mcp
+
 ### BulkPublish MCP Server
 
 MCP server for AI agents to plan, review, schedule, publish, and analyze social media content through BulkPublish.
@@ -8681,6 +8749,23 @@ Local MCP servers that let AI clients read and edit Apple Notes, Reminders, Cale
 - Transport: stdio
 - Auth: none
 
+### GetRealQuotes
+
+Real human operators call local vendors and return 3 itemized quotes.
+
+- URL: https://getrealquotes.com/connect
+- Language: Other
+- Provider: IRL-MCPs
+- Backing: vendor
+- Tags: quotes, vendors, procurement, remote
+- Category: Communication and Productivity
+- Repository: https://github.com/IRL-MCPs/get-real-quotes-mcp
+- License: MIT
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://getrealquotes.com/mcp
+
 ### Gmail MCP Server
 
 Search, read, and compose Gmail messages from MCP clients.
@@ -8810,6 +8895,23 @@ A real person phones a US or Canadian business for your agent, asks your questio
 - Auth: oauth, api-key
 - Streamable HTTP endpoint: https://humancalls.ai/mcp
 
+### HumanCancel
+
+Real human advocates sit on hold to cancel subscriptions and negotiate lower bills.
+
+- URL: https://humancancel.com/connect
+- Language: Other
+- Provider: IRL-MCPs
+- Backing: vendor
+- Tags: subscriptions, bills, negotiation, remote
+- Category: Communication and Productivity
+- Repository: https://github.com/IRL-MCPs/human-cancel-mcp
+- License: MIT
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://humancancel.com/mcp
+
 ### HumanPen MCP
 
 Academic document rewriting, translation, citation formatting, and condensation via a credit-based cloud service.
@@ -8902,6 +9004,23 @@ Create and edit social drafts, review posts, schedule approved posts, and check 
 - Pricing: paid
 - Transport: streamable-http
 - Verified: 2026-12-19
+
+### InkCardHQ
+
+Real pen-written cards and physical gift cards, mailed from our card desk.
+
+- URL: https://inkcardhq.com/connect
+- Language: Other
+- Provider: IRL-MCPs
+- Backing: vendor
+- Tags: handwritten-cards, gift-cards, mail, remote
+- Category: Communication and Productivity
+- Repository: https://github.com/IRL-MCPs/ink-card-mcp
+- License: MIT
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://inkcardhq.com/mcp
 
 ### InsertChat
 
@@ -10443,6 +10562,23 @@ Send transactional email and read message status through MCP, with a person appr
 - Install: npx sendaro-mcp
 - Verified: 2026-12-19
 - Streamable HTTP endpoint: https://sendaro.email/api/mcp
+
+### SendRealInk
+
+Send real handwritten letters on heavy stationery with real pen ink and postage stamps.
+
+- URL: https://sendrealink.com/connect
+- Language: Other
+- Provider: IRL-MCPs
+- Backing: vendor
+- Tags: handwritten-letters, mail, outreach, remote
+- Category: Communication and Productivity
+- Repository: https://github.com/IRL-MCPs/send-real-ink-mcp
+- License: MIT
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://sendrealink.com/mcp
 
 ### Sequenzy
 
@@ -15696,6 +15832,23 @@ Zero-auth remote MCP server for humanoid robotics research: 1,640 robotics compa
 - Auth: none
 - Streamable HTTP endpoint: https://humanoids.org/api/mcp
 
+### HumanSecretShop
+
+Authorized human QA callers test a business's own support or sales line and return written customer-experience findings.
+
+- URL: https://humansecretshop.com/connect
+- Language: Other
+- Provider: IRL-MCPs
+- Backing: vendor
+- Tags: mystery-shopping, competitive-intelligence, sales, remote
+- Category: Data, Analytics, and BI
+- Repository: https://github.com/IRL-MCPs/human-secret-shop-mcp
+- License: MIT
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://humansecretshop.com/mcp
+
 ### ICP Fit Scorer MCP
 
 Scores a company against your ideal customer profile with weighted signals via Apify.
@@ -18348,6 +18501,23 @@ Stdio server with 12 read-only tools for Polish law and public registers (Sejm E
 - Tags: legal, court-data, poland, public-registers, apify
 - Category: Legal and Court Data
 - Transport: stdio
+
+### PortalFiler
+
+Submit legacy web forms and business or civic portals with verified confirmation proof.
+
+- URL: https://portalfiler.com/connect
+- Language: Other
+- Provider: IRL-MCPs
+- Backing: vendor
+- Tags: filings, permits, compliance, remote
+- Category: Legal and Court Data
+- Repository: https://github.com/IRL-MCPs/file-it-mcp
+- License: MIT
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://portalfiler.com/mcp
 
 ### The Octopus Files Open Records
 
@@ -21831,6 +22001,23 @@ Seat maps, seat ratings, traveller reviews and seat alerts for 100+ airlines, as
 - Transport: streamable-http
 - Streamable HTTP endpoint: https://mcp.flightseatmap.com/mcp
 
+### FloristDrop
+
+Same-day local flower delivery arranged directly with top-rated neighborhood florists.
+
+- URL: https://floristdrop.com/connect
+- Language: Other
+- Provider: IRL-MCPs
+- Backing: vendor
+- Tags: flowers, delivery, commerce, remote
+- Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/IRL-MCPs/florist-drop-mcp
+- License: MIT
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://floristdrop.com/mcp
+
 ### Flypify
 
 Hosted MCP server for e-commerce: find TikTok Shop products that are already selling and their ads, match suppliers, build stores, run split tests and set up Meta ad campaigns. Paid plan required.
@@ -23553,6 +23740,23 @@ Find people on X who need your product right now, and get the reply or DM to sen
 - Auth: oauth
 - Streamable HTTP endpoint: https://overhearly.com/mcp
 
+### OverseasSalary
+
+Global 2026 offshore salary benchmark estimates and hiring plans.
+
+- URL: https://overseassalary.com/connect
+- Language: Other
+- Provider: IRL-MCPs
+- Backing: vendor
+- Tags: salaries, compensation, benchmarks, remote
+- Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/IRL-MCPs/overseas-salary-mcp
+- License: MIT
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://overseassalary.com/mcp
+
 ### Panda Greetings
 
 Finds ready-made greeting card designs for an occasion with your message placed inside, each linking to its page to order it printed and mailed in the US; free hosted server, no sign-in.
@@ -23796,6 +24000,23 @@ Create email campaigns, analyze email and popup performance, manage existing pop
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://mcp.popt.in/mcp
+
+### PostEscrow
+
+Direct-publisher guest posts backed by 12-month live escrow.
+
+- URL: https://postescrow.com/connect
+- Language: Other
+- Provider: IRL-MCPs
+- Backing: vendor
+- Tags: guest-posts, seo, escrow, remote
+- Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/IRL-MCPs/post-escrow-mcp
+- License: MIT
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://postescrow.com/mcp
 
 ### Product Metrics
 
@@ -24805,6 +25026,23 @@ Remote read-only server for finding human hair wigs on AliExpress with starting 
 - Transport: streamable-http
 - Auth: none
 - Streamable HTTP endpoint: https://stylevaultdeals.com/mcp
+
+### SubmitMyDir
+
+Launch your product across 50+ startup & AI directories.
+
+- URL: https://submitmydir.com/connect
+- Language: Other
+- Provider: IRL-MCPs
+- Backing: vendor
+- Tags: directories, launch, marketing, remote
+- Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/IRL-MCPs/submit-my-dir-mcp
+- License: MIT
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://submitmydir.com/mcp
 
 ### Subnano
 
@@ -27622,6 +27860,23 @@ Remote and local MCP server for WCO HS6 tariff lookup, China USCC supplier check
 - Verified: 2026-12-19
 - Streamable HTTP endpoint: https://incodesk.com/api/mcp
 
+### MailProof
+
+Send physical USPS First-Class and Certified Mail with Return Receipt directly from chat.
+
+- URL: https://uspsproof.com/connect
+- Language: Other
+- Provider: IRL-MCPs
+- Backing: vendor
+- Tags: usps, certified-mail, physical-mail, remote
+- Category: Logistics and Shipping
+- Repository: https://github.com/IRL-MCPs/usps-proof-mcp
+- License: MIT
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://uspsproof.com/mcp
+
 ### Mothership
 
 Mothership LTL, FTL & Local Freight: get quotes and track shipments.
@@ -27652,6 +27907,23 @@ Pure-Rust 3D cartonization, 2027 UPS/FedEx 50-lb DIM-weight rating, EU PPWR Art.
 - Transport: streamable-http
 - Auth: none, api-key
 - Streamable HTTP endpoint: https://packopt.xyz/mcp
+
+### PrintDropHQ
+
+Preflight, print, and ship menus, flyers, posters, stickers, business cards, and booklets.
+
+- URL: https://printdrophq.com/connect
+- Language: Other
+- Provider: IRL-MCPs
+- Backing: vendor
+- Tags: printing, fulfillment, shipping, remote
+- Category: Logistics and Shipping
+- Repository: https://github.com/IRL-MCPs/print-drop-mcp
+- License: MIT
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://printdrophq.com/mcp
 
 ### Strong Tower Consulting Freight & AI
 

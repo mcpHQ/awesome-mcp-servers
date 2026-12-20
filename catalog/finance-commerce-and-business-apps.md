@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-401 servers.
+405 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -300,6 +300,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `trading` `forex` `metatrader` `remote`
 - **<a href="https://flightseatmap.com/mcp" target="_blank" rel="noopener noreferrer">Flight Seatmap</a>** `Vendor` `Other` — Seat maps, seat ratings, traveller reviews and seat alerts for 100+ airlines, as a hosted remote MCP server.  
   `travel` `flights` `seat-map` `aviation`
+- **<a href="https://floristdrop.com/connect" target="_blank" rel="noopener noreferrer">FloristDrop</a>** `Vendor` `Other` — Same-day local flower delivery arranged directly with top-rated neighborhood florists. (<a href="https://github.com/IRL-MCPs/florist-drop-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `flowers` `delivery` `commerce` `remote`
 - **<a href="https://flypify.com/docs" target="_blank" rel="noopener noreferrer">Flypify</a>** `Vendor` `Python` — Hosted MCP server for e-commerce: find TikTok Shop products that are already selling and their ads, match suppliers, build stores, run split tests and set up Meta ad campaigns. Paid plan required.  
   `ecommerce` `dropshipping` `shopify` `product-research` `remote`
 - **<a href="https://github.com/foreclosuredatahub/foreclosuredatahub-mcp" target="_blank" rel="noopener noreferrer">Foreclosure Data Hub MCP</a>** `Vendor` `JavaScript` — Search and count U.S. foreclosure filings, trustee and sheriff auctions, tax sales, and tax delinquency records.  
@@ -528,6 +530,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `linkedin` `crm` `outreach` `remote` `oauth`
 - **<a href="https://overhearly.com/assistants" target="_blank" rel="noopener noreferrer">Overhearly</a>** `Vendor` `TypeScript` — Find people on X who need your product right now, and get the reply or DM to send them, in your own voice. You send every message yourself. (<a href="https://github.com/shken1/overhearly-claude-plugin" target="_blank" rel="noopener noreferrer">source</a>)  
   `lead-generation` `sales` `marketing` `x` `remote`
+- **<a href="https://overseassalary.com/connect" target="_blank" rel="noopener noreferrer">OverseasSalary</a>** `Vendor` `Other` — Global 2026 offshore salary benchmark estimates and hiring plans. (<a href="https://github.com/IRL-MCPs/overseas-salary-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `salaries` `compensation` `benchmarks` `remote`
 - **<a href="https://www.pandagreetings.com/ai-assistants" target="_blank" rel="noopener noreferrer">Panda Greetings</a>** `Vendor` `JavaScript` — Finds ready-made greeting card designs for an occasion with your message placed inside, each linking to its page to order it printed and mailed in the US; free hosted server, no sign-in.  
   `greeting-cards` `shopping` `printing` `read-only` `remote`
 - **<a href="https://github.com/D-Asce/pandastocksdk" target="_blank" rel="noopener noreferrer">PandaStock</a>** `Python` — A-share real-time market data MCP server with NATS-pushed quotes, Level2, DDX big orders, money flow and AI stock screening; 176 server-side endpoints, 22 open endpoints, free public test account.  
@@ -562,6 +566,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `prediction-markets` `polymarket` `smart-money` `finance` `remote`
 - **<a href="https://developers.poptin.com/docs/mcp" target="_blank" rel="noopener noreferrer">Poptin</a>** `Vendor` `Other` — Create email campaigns, analyze email and popup performance, manage existing popups and forms, and build audience segments; requires a Poptin account and OAuth sign-in. (<a href="https://github.com/Poptin-LTD/Poptin-MCP" target="_blank" rel="noopener noreferrer">source</a>)  
   `email-marketing` `popups` `analytics` `segmentation` `oauth`
+- **<a href="https://postescrow.com/connect" target="_blank" rel="noopener noreferrer">PostEscrow</a>** `Vendor` `Other` — Direct-publisher guest posts backed by 12-month live escrow. (<a href="https://github.com/IRL-MCPs/post-escrow-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `guest-posts` `seo` `escrow` `remote`
 - **<a href="https://www.productmetrics.io/docs/mcp/overview" target="_blank" rel="noopener noreferrer">Product Metrics</a>** `Vendor` `TypeScript` — Connect ecommerce stores and ad channels, check tracking, set up profit bidding, and manage product segmentation. (<a href="https://github.com/product-metrics/skills" target="_blank" rel="noopener noreferrer">source</a>)  
   `ecommerce` `advertising` `profit` `remote`
 - **<a href="https://prowdex.com/docs/api/quick-start" target="_blank" rel="noopener noreferrer">Prow</a>** `Vendor` `Other` — Hosted MCP server for Prow, a non-custodial perp DEX aggregator for Hyperliquid, Aster and Lighter: read markets, accounts and bots, and build bot drafts; API keys cannot withdraw or transfer funds.  
@@ -698,6 +704,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `payments` `billing` `fintech`
 - **<a href="https://stylevaultdeals.com/mcp" target="_blank" rel="noopener noreferrer">StyleVault</a>** `JavaScript` — Remote read-only server for finding human hair wigs on AliExpress with starting prices for the delivery country, plus search and full text of wig and hair loss guides in six languages. (<a href="https://github.com/skazi1976/stylevault-plugin" target="_blank" rel="noopener noreferrer">source</a>)  
   `wigs` `hair-loss` `shopping` `aliexpress` `multilingual`
+- **<a href="https://submitmydir.com/connect" target="_blank" rel="noopener noreferrer">SubmitMyDir</a>** `Vendor` `Other` — Launch your product across 50+ startup & AI directories. (<a href="https://github.com/IRL-MCPs/submit-my-dir-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `directories` `launch` `marketing` `remote`
 - **<a href="https://subnano.ai/mcp" target="_blank" rel="noopener noreferrer">Subnano</a>** `Vendor` `JavaScript` — Search free and paid digital work, datasets, templates, and open Requests on Subnano via keyless Streamable HTTP MCP or local stdio with Nano (XNO) and Base USDC (x402). (<a href="https://github.com/subnano-ai/hermes-plugin" target="_blank" rel="noopener noreferrer">source</a>)  
   `marketplace` `x402` `nano` `datasets` `remote`
 - **<a href="https://github.com/alexandre-sarfati/supacrm" target="_blank" rel="noopener noreferrer">supacrm</a>** `Vendor` `TypeScript` — Open-source CRM an AI assistant reads and writes: one row per person, everything said with them and the reminders you set, through two tools (ask and log); it never sends a message.  

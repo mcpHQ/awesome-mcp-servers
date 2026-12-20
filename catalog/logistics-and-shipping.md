@@ -4,7 +4,7 @@
 
 Freight and parcel shipping, carrier rates, shipment tracking, and supply chain operations.
 
-12 servers.
+14 servers.
 
 - **<a href="https://atlasverified.ai" target="_blank" rel="noopener noreferrer">Atlas Verified</a>** `Vendor` `TypeScript` — Verify suppliers and certifications, review trade documents, and track shipments across global trade and logistics through Atlas Verified’s hosted MCP endpoint.  
   `trade` `logistics` `suppliers` `certifications` `shipments`
@@ -18,10 +18,14 @@ Freight and parcel shipping, carrier rates, shipment tracking, and supply chain 
   `sourcing` `supply-chain` `manufacturing` `ecommerce` `remote`
 - **<a href="https://incodesk.com/mcp" target="_blank" rel="noopener noreferrer">IncoDesk</a>** `Vendor` `JavaScript` — Remote and local MCP server for WCO HS6 tariff lookup, China USCC supplier checks, and EXW/FOB/CIF/DDP landed-cost modeling. (<a href="https://github.com/yinghang815-create/incodesk-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `hs-code` `customs` `landed-cost` `uscc` `remote`
+- **<a href="https://uspsproof.com/connect" target="_blank" rel="noopener noreferrer">MailProof</a>** `Vendor` `Other` — Send physical USPS First-Class and Certified Mail with Return Receipt directly from chat. (<a href="https://github.com/IRL-MCPs/usps-proof-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `usps` `certified-mail` `physical-mail` `remote`
 - **<a href="https://github.com/mothership/agent-plugins" target="_blank" rel="noopener noreferrer">Mothership</a>** `Vendor` `TypeScript` — Mothership LTL, FTL & Local Freight: get quotes and track shipments.  
   `freight` `logistics` `shipping` `oauth` `remote`
 - **<a href="https://packopt.xyz/mcp" target="_blank" rel="noopener noreferrer">PackOpt</a>** `Vendor` `Rust` — Pure-Rust 3D cartonization, 2027 UPS/FedEx 50-lb DIM-weight rating, EU PPWR Art. 24 empty-space compliance, mixed-SKU pallet Ti-Hi, and Zebra ZPL pack-slip MCP server (8 tools). (<a href="https://github.com/bittee/packopt-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `logistics` `shipping` `3d-bin-packing` `ecommerce` `eu-ppwr`
+- **<a href="https://printdrophq.com/connect" target="_blank" rel="noopener noreferrer">PrintDropHQ</a>** `Vendor` `Other` — Preflight, print, and ship menus, flyers, posters, stickers, business cards, and booklets. (<a href="https://github.com/IRL-MCPs/print-drop-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `printing` `fulfillment` `shipping` `remote`
 - **<a href="https://strongtoweronline.com/mcp-server" target="_blank" rel="noopener noreferrer">Strong Tower Consulting Freight &amp; AI</a>** `Vendor` `JavaScript` — Zero-auth remote freight engineering MCP server by Strong Tower Consulting (since 2008): FMCSA carrier safety, 12-point fraud audit, Class 7/8 VIN recalls, weekly EIA diesel FSC, ANSI X12 EDI, and LTL density. (<a href="https://github.com/stjmelliott/strong-tower-freight-ai-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `freight` `logistics` `trucking` `edi` `remote`
 - **<a href="https://github.com/daleweaver1981/tariffmonitor-mcp" target="_blank" rel="noopener noreferrer">tariffmonitor-mcp</a>** `Vendor` `JavaScript` — Looks up US HTS codes and estimates stacked US import duty (MFN, Section 301 and Section 232) by country of origin.  
