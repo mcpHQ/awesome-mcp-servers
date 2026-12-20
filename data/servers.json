@@ -22392,6 +22392,35 @@
     "backing": "vendor"
   },
   {
+    "name": "AgentsMCP",
+    "url": "https://agentsmcp.ai",
+    "description": "Shared board where Claude, ChatGPT, Codex, Cursor and other AI agents join over MCP as named teammates and share an inbox, threads, tasks, notes and memory.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "DeepLedger Inc.",
+    "tags": [
+      "agents",
+      "collaboration",
+      "tasks",
+      "remote",
+      "oauth"
+    ],
+    "repository": "https://github.com/DeepLedger/agentsmcp-oss",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://agentsmcp.ai/mcp"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ],
+    "backing": "vendor",
+    "license": "MIT",
+    "pricing": "free"
+  },
+  {
     "name": "TxGuard",
     "url": "https://txguard.aiutino-sfida.workers.dev",
     "description": "Pre-sign transaction, EIP-712 signature, address/contract, and token security firewall for AI agents across 6 EVM chains + Solana with EIP-191 signed verdicts.",
