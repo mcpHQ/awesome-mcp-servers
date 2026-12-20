@@ -4,7 +4,7 @@
 
 Analytics platforms, monitoring, and business intelligence tooling.
 
-268 servers.
+269 servers.
 
 - **<a href="https://github.com/10ml-com/perfume-finder-mcp" target="_blank" rel="noopener noreferrer">10ML Perfume Finder</a>** `Vendor` `Other` — Free perfume knowledge for AI assistants: notes, accords and families for 6,000+ perfumes, similar scents and decant prices. Remote, read-only, no key.  
   `perfume` `fragrance` `reference-data` `remote`
@@ -48,6 +48,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `jobs` `recruiting` `greenhouse` `lever` `ashby`
 - **<a href="https://github.com/KamyarTaher/attrikit-mcp" target="_blank" rel="noopener noreferrer">AttriKit</a>** `Vendor` `TypeScript` — Web-to-app attribution for iOS and Android apps that buy ads: create campaign links, import ad spend, read each campaign's scale, cut or hold call, manage Meta, TikTok and RevenueCat connections, and export installs and events.  
   `attribution` `mobile-apps` `advertising` `marketing-analytics` `api-key`
+- **<a href="https://auroraoval.com/docs" target="_blank" rel="noopener noreferrer">AuroraOval</a>** `Vendor` `Other` — Free hosted read-only MCP server fusing 10 NOAA SWPC solar wind and Kp feeds with hourly cloud cover across 500+ Northern and Southern Lights viewing hubs. (<a href="https://github.com/StoicEnso/auroraoval-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `aurora` `space-weather` `noaa` `weather` `remote`
 - **<a href="https://github.com/tuonili/b2b-intel" target="_blank" rel="noopener noreferrer">b2b-intel-mcp</a>** `Vendor` `Python` — Zero-dependency Python MCP server for daily SEC Form D funded startups, UK/EU/US government tenders, and Chrome Web Store market signals with free public previews.  
   `b2b-intel` `sec-edgar` `gov-tenders` `market-intelligence` `stdio`
 - **<a href="https://apify.com/apifmcpfactory/bankofamerica-jobs-api" target="_blank" rel="noopener noreferrer">Bank of America Jobs API</a>** `Other` — Collect Bank of America job listings as JSON or CSV, with change detection and hiring reports.  

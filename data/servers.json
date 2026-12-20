@@ -22392,6 +22392,34 @@
     "backing": "vendor"
   },
   {
+    "name": "AuroraOval",
+    "url": "https://auroraoval.com/docs",
+    "description": "Free hosted read-only MCP server fusing 10 NOAA SWPC solar wind and Kp feeds with hourly cloud cover across 500+ Northern and Southern Lights viewing hubs.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "AuroraOval",
+    "tags": [
+      "aurora",
+      "space-weather",
+      "noaa",
+      "weather",
+      "remote"
+    ],
+    "repository": "https://github.com/StoicEnso/auroraoval-mcp",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://auroraoval.com/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor",
+    "license": "MIT"
+  },
+  {
     "name": "AgentsMCP",
     "url": "https://agentsmcp.ai",
     "description": "Shared board where Claude, ChatGPT, Codex, Cursor and other AI agents join over MCP as named teammates and share an inbox, threads, tasks, notes and memory.",
