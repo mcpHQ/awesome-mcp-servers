@@ -4,7 +4,7 @@
 
 Query, manage, and explore databases, vector stores, and data warehouses.
 
-21 servers.
+22 servers.
 
 - **<a href="https://github.com/chroma-core/chroma-mcp" target="_blank" rel="noopener noreferrer">Chroma MCP Server</a>** `Vendor` `Python` — Vector search and embedding storage with Chroma collections.  
   `vector` `embeddings` `rag`
@@ -46,5 +46,7 @@ Query, manage, and explore databases, vector stores, and data warehouses.
   `open-data` `government` `socrata` `soql` `public-datasets`
 - **<a href="https://github.com/ktanaka101/mcp-server-duckdb" target="_blank" rel="noopener noreferrer">SQLite MCP Server</a>** `Python` — Lightweight SQLite database access for local development workflows.  
   `sqlite` `local` `sql`
+- **<a href="https://stacktakt.com/docs/getting-started/connect-an-ai-agent/" target="_blank" rel="noopener noreferrer">StackTakt MCP</a>** `Vendor` `Other` — Inspect saved database diagrams and propose schema changes for human review in StackTakt.  
+  `data-modeling` `schema` `diagrams`
 - **<a href="https://github.com/supabase-community/supabase-mcp" target="_blank" rel="noopener noreferrer">Supabase MCP Server</a>** `TypeScript` — Community-maintained integration for Supabase projects, tables, and auth through MCP tools.  
   `postgres` `backend` `sql`
