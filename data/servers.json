@@ -11313,6 +11313,30 @@
     "backing": "vendor"
   },
   {
+    "name": "Wordstat Bridge",
+    "url": "https://github.com/kaicex/wordstat-bridge",
+    "description": "Compare Yandex Wordstat search volumes by region and season using a companion browser extension.",
+    "category": "data-analytics-and-bi",
+    "language": "JavaScript",
+    "provider": "Tentek",
+    "tags": [
+      "seo",
+      "keywords",
+      "yandex",
+      "wordstat"
+    ],
+    "backing": "vendor",
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "wordstat-bridge-mcp"
+    }
+  },
+  {
     "name": "xsi Google Ads Transparency",
     "url": "https://github.com/xsi-hq/google-ads-transparency-mcp",
     "description": "Remote MCP server on Apify that returns a website's or advertiser's Google ads from the Google Ads Transparency Center as flat rows: ad copy, winning, new and stopped ads, promo codes and EU impression data.",
@@ -16509,6 +16533,29 @@
     ],
     "repository": "https://github.com/pinecone-io/pinecone-mcp",
     "backing": "vendor"
+  },
+  {
+    "name": "Tentek Poster",
+    "url": "https://github.com/kaicex/tentek-poster-releases",
+    "description": "Draft, edit and publish posts on vc.ru, Habr and Dzen through a companion browser extension.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "Tentek",
+    "tags": [
+      "publishing",
+      "blogging",
+      "social-media"
+    ],
+    "backing": "vendor",
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "tentek-poster"
+    }
   },
   {
     "name": "okdata",
@@ -31313,6 +31360,30 @@
       "streamableHttp": "https://numradar.app/mcp"
     },
     "backing": "vendor"
+  },
+  {
+    "name": "Tentek Image Generator",
+    "url": "https://github.com/kaicex/tentek-image-releases",
+    "description": "Generate images and split icon sheets into separate PNG files using ChatGPT or Gemini through a browser extension.",
+    "category": "utilities-and-examples",
+    "language": "JavaScript",
+    "provider": "Tentek",
+    "tags": [
+      "images",
+      "icons",
+      "chatgpt",
+      "gemini"
+    ],
+    "backing": "vendor",
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "tentek-image"
+    }
   },
   {
     "name": "AppDev Atlas",

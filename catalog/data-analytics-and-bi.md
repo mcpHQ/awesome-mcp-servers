@@ -4,7 +4,7 @@
 
 Analytics platforms, monitoring, and business intelligence tooling.
 
-246 servers.
+247 servers.
 
 - **<a href="https://github.com/10ml-com/perfume-finder-mcp" target="_blank" rel="noopener noreferrer">10ML Perfume Finder</a>** `Vendor` `Other` — Free perfume knowledge for AI assistants: notes, accords and families for 6,000+ perfumes, similar scents and decant prices. Remote, read-only, no key.  
   `perfume` `fragrance` `reference-data` `remote`
@@ -478,6 +478,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `wikipedia` `exchange-rates` `treasury` `remote`
 - **<a href="https://apify.com/apifmcpfactory/wise-jobs-api" target="_blank" rel="noopener noreferrer">Wise Jobs API</a>** `Other` — Collect Wise job listings as JSON or CSV, with change detection and hiring reports.  
   `job-listings` `change-detection` `remote`
+- **<a href="https://github.com/kaicex/wordstat-bridge" target="_blank" rel="noopener noreferrer">Wordstat Bridge</a>** `Vendor` `JavaScript` — Compare Yandex Wordstat search volumes by region and season using a companion browser extension.  
+  `seo` `keywords` `yandex` `wordstat`
 - **<a href="https://apify.com/apifmcpfactory/workday-jobs-api" target="_blank" rel="noopener noreferrer">Workday Jobs API</a>** `Other` — Collect Workday careers listings as JSON or CSV, with change detection and hiring reports.  
   `job-listings` `change-detection` `remote`
 - **<a href="https://github.com/mambalabsdev/mcp-workplace-program-detector" target="_blank" rel="noopener noreferrer">Workplace Program Detector MCP</a>** `Vendor` `TypeScript` — Detects which people programs a company publishes: employee resource groups, DEI, wellbeing, learning, parental leave and volunteering.  

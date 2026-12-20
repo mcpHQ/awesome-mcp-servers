@@ -4,7 +4,7 @@
 
 Helpful utilities, templates, and starter servers for learning MCP.
 
-117 servers.
+118 servers.
 
 - **<a href="https://www.npmjs.com/package/@500toolbox/mcp" target="_blank" rel="noopener noreferrer">500Toolbox</a>** `Vendor` `JavaScript` — Hosted MCP server exposing 30 tools for PDF and image processing, file and data conversion, web and SEO checks, text and developer utilities, and calculators.  
   `pdf` `image-processing` `file-conversion` `seo` `calculators`
@@ -202,6 +202,8 @@ Helpful utilities, templates, and starter servers for learning MCP.
   `travel` `food` `restaurants` `festivals` `remote`
 - **<a href="https://telo.ferryman.app/" target="_blank" rel="noopener noreferrer">Telo</a>** `Vendor` `Python` — Answer questions about synced Apple Health sleep, workouts, daily readiness, and health log data the user has authorized.  
   `health` `apple-health` `sleep` `remote`
+- **<a href="https://github.com/kaicex/tentek-image-releases" target="_blank" rel="noopener noreferrer">Tentek Image Generator</a>** `Vendor` `JavaScript` — Generate images and split icon sheets into separate PNG files using ChatGPT or Gemini through a browser extension.  
+  `images` `icons` `chatgpt` `gemini`
 - **<a href="https://terastudio.co/ai-assistants/" target="_blank" rel="noopener noreferrer">Tera Studio</a>** `Vendor` `Python` — Find a song's key and tempo or move it up or down by up to 6 semitones, with the file processed in the user's browser and never uploaded, and get the steps to hear a song in the user's own voice.  
   `music` `audio` `singing` `remote`
 - **<a href="https://github.com/ThreeNativeHQ/threenative-asset-mcp" target="_blank" rel="noopener noreferrer">threenative-asset-mcp</a>** `Vendor` `TypeScript` — Search, inspect and download game-ready 3D models, textures, HDRIs, animations and audio from many sources; converts owned Unreal/Fab and Unity packs to GLB. Experimental.  
