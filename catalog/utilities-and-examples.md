@@ -4,7 +4,7 @@
 
 Helpful utilities, templates, and starter servers for learning MCP.
 
-118 servers.
+127 servers.
 
 - **<a href="https://www.npmjs.com/package/@500toolbox/mcp" target="_blank" rel="noopener noreferrer">500Toolbox</a>** `Vendor` `JavaScript` — Hosted MCP server exposing 30 tools for PDF and image processing, file and data conversion, web and SEO checks, text and developer utilities, and calculators.  
   `pdf` `image-processing` `file-conversion` `seo` `calculators`
@@ -24,26 +24,34 @@ Helpful utilities, templates, and starter servers for learning MCP.
   `smart-links` `deep-linking` `click-analytics` `app-attribution` `remote`
 - **<a href="https://arteontools.com/ai-assistants" target="_blank" rel="noopener noreferrer">Arteon Tools</a>** `Vendor` `TypeScript` — Hosted read-only server that converts units, counts words, scores readability, checks WCAG contrast and converts colors and Roman numerals. (<a href="https://github.com/OskarWiktor/arteontools" target="_blank" rel="noopener noreferrer">source</a>)  
   `unit-conversion` `text-analysis` `readability` `accessibility` `color`
-- **<a href="https://askingfate.com/mcp-integration" target="_blank" rel="noopener noreferrer">AskingFate</a>** `Vendor` `TypeScript` — Deterministic Western, Vedic (Lahiri), Chinese BaZi (true solar time), and Thai Suriyayat astrology charts on a NASA JPL DE440s ephemeris plus 78-card Rider-Waite tarot, synastry, and auspicious calendars. (<a href="https://github.com/askingfate/askingfate-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
-  `astrology` `tarot` `bazi` `ephemeris` `remote`
+- **<a href="https://askingfate.com/mcp-integration" target="_blank" rel="noopener noreferrer">AskingFate</a>** `Vendor` `Other` — Deterministic Western, Vedic (Lahiri), Chinese BaZi (true solar time), and Thai Suriyayat astrology charts on a NASA JPL DE440s ephemeris plus 78-card Rider-Waite tarot, synastry, and auspicious calendars. (<a href="https://github.com/askingfate/askingfate-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `astrology` `tarot` `bazi` `ephemeris`
 - **<a href="https://actnow.dev/audiosmith" target="_blank" rel="noopener noreferrer">AudioSmith</a>** `Go` — Local Apple Silicon (MLX) macOS app and built-in MCP server for text-to-speech, voice cloning, multi-speaker stories, audiobooks, dubbing, and transcription. (<a href="https://github.com/hehehai/AudioSmith" target="_blank" rel="noopener noreferrer">source</a>)  
   `tts` `voice-cloning` `audio` `transcription` `macos`
 - **<a href="https://biggervs.com/.well-known/mcp.json" target="_blank" rel="noopener noreferrer">Bigger vs Measurements</a>** `Vendor` `TypeScript` — Search real-world dimensions, read the original measurement source and scope, or compare two objects using published data.  
   `measurements` `dimensions` `comparison` `remote`
+- **<a href="https://blenderapi.com/mcp" target="_blank" rel="noopener noreferrer">BlenderAPI</a>** `Vendor` `Other` — Hosted MCP server that preflights, quotes and renders Blender .blend scenes with Cycles on cloud NVIDIA GPUs, with a hard spend cap per render and SHA-256 verified PNG or ZIP output.  
+  `blender` `3d-rendering` `cycles` `gpu` `remote`
 - **<a href="https://bornthen.life/docs/mcp" target="_blank" rel="noopener noreferrer">Born Then</a>** `Vendor` `TypeScript` — Run a history life simulator that places a birth in any year from 1 CE to 2025, weighted by real human births. (<a href="https://github.com/bornthen/bornthen-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `history` `simulation` `education` `remote`
 - **<a href="https://brassperch.com/mcp-guide" target="_blank" rel="noopener noreferrer">Brass Perch</a>** `Vendor` `JavaScript` — Remote Streamable HTTP and stdio MCP server for an anti-whale crypto mining economy on Base L2 with 14 tools for PoW arcade challenges, rig crafting, P2P market orders, and BaseScan-verified USDC proof of reserves. (<a href="https://github.com/BergerBerger/brass-perch-agent" target="_blank" rel="noopener noreferrer">source</a>)  
   `gaming` `base` `usdc` `ai-agents` `remote`
+- **<a href="https://calcbasis.com" target="_blank" rel="noopener noreferrer">CalcBasis</a>** `Python` — Open-source engineering calculation engine and MCP server with 960 calculations across fasteners, welds, piping, pressure vessels, structural steel and loads, with unit checking and standards citations. (<a href="https://github.com/CalcBasis/calcbasis" target="_blank" rel="noopener noreferrer">source</a>)  
+  `engineering` `calculations` `mechanical-engineering` `structural-engineering` `units`
 - **<a href="https://nextmove.im/docs/en/features/open-api" target="_blank" rel="noopener noreferrer">CardMove BaZi, Qi Men, I Ching &amp; Almanac</a>** `Vendor` `JavaScript` — Deterministic True Solar Time BaZi (Four Pillars), hourly Qi Men Dun Jia Nine Palaces, 64 I Ching hexagrams, and Chinese Lunar Almanac server verified against 22 astronomical test vectors. (<a href="https://github.com/lkj1998/cardmove-bazi-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `bazi` `i-ching` `qimen-dunjia` `chinese-calendar` `astronomy`
 - **<a href="https://github.com/tandemloop/careclinic_mcp" target="_blank" rel="noopener noreferrer">CareClinic Health Tracker</a>** `Other` — Track symptoms, mood, medications, and wellness patterns through a remote OAuth MCP server.  
   `health` `tracking` `oauth` `wellness`
+- **<a href="https://casttranscript.com/mcp" target="_blank" rel="noopener noreferrer">CastTranscript MCP</a>** `Vendor` `Other` — Public Streamable HTTP MCP server resolving Apple Podcasts, Spotify, Castbox, iHeart, Acast, and RSS links into show metadata and ready-to-transcribe deep links. (<a href="https://github.com/ACs-del/casttranscript-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `podcast` `transcription` `rss` `remote` `srt`
 - **<a href="https://cazimi.live/methodology#api" target="_blank" rel="noopener noreferrer">Cazimi</a>** `Vendor` `Other` — Remote read-only MCP server for planetary retrograde timing: station times for Mercury through Pluto to the minute (UTC), plus pre-shadow, post-shadow and cazimi dates, computed from NASA JPL's DE421 ephemeris.  
   `astronomy` `ephemeris` `planets` `remote`
 - **<a href="https://chessmovecalc.com/mcp/" target="_blank" rel="noopener noreferrer">ChessMoveCalc</a>** `PHP` — Remote MCP server with chess calculators: Elo rating change, win probability, performance rating, FEN validation and SAN move explanations. (<a href="https://github.com/chessmovecalc-spec/chessmovecalc-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `chess` `elo` `fen` `calculator` `remote`
 - **<a href="https://github.com/christianpure/connector" target="_blank" rel="noopener noreferrer">Christian Pure</a>** `Vendor` `PHP` — Written prayers for a need, Bible verses by subject, and Christian articles on faith and church history from christianpure.com. Free hosted read-only server, no key.  
   `bible` `prayer` `christianity` `church-history` `remote`
+- **<a href="https://github.com/haidood/chroma-audio-mcp" target="_blank" rel="noopener noreferrer">Chroma Audio</a>** `Vendor` `JavaScript` — Search 24 native Windows VST3/VST2 audio plugins (2 free forever), build DAW signal chains, calculate bundle quotes, and verify SHA-256 checksums across 6 read-only tools.  
+  `audio` `vst` `music-production` `remote`
 - **<a href="https://clockcc.com/mcp-docs" target="_blank" rel="noopener noreferrer">ClockCC</a>** `Vendor` `Other` — Free, no-key remote MCP server for world time, time zones, DST, holidays, sun times and exchange rates. (<a href="https://github.com/stagbar-vape/clockcc-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `time` `world-clock` `timezone` `holidays` `remote`
 - **<a href="https://computefirst.net/docs" target="_blank" rel="noopener noreferrer">ComputeFirst</a>** `Vendor` `JavaScript` — Hosted catalog of versioned, deterministic tools for exact math, CSV and JSON transforms, date math, text, hashing and identifier checks; search, then execute by id. No key.  
@@ -72,6 +80,8 @@ Helpful utilities, templates, and starter servers for learning MCP.
   `photo-specs` `passport` `visa` `remote`
 - **<a href="https://getfoxaway.com/developers/" target="_blank" rel="noopener noreferrer">FoxAway</a>** `Vendor` `Other` — Hosted MCP server for cheap flights worldwide: fares by date or month, price calendars, deals below usual prices and price alerts.  
   `travel` `flights` `price-calendar` `remote`
+- **<a href="https://framingblueprint.com/mcp" target="_blank" rel="noopener noreferrer">FramingBlueprint</a>** `Vendor` `TypeScript` — Deterministic 2021 IRC and AWC DCA-6 carpentry and deck framing calculators with 5 read-only tools (stair stringer, rafter length, deck joist/beam spans, and lumber board feet); free, no auth.  
+  `carpentry` `construction` `framing` `irc` `remote`
 - **<a href="https://gajamap.com/developers/" target="_blank" rel="noopener noreferrer">Gaja Map</a>** `Vendor` `Other` — Korea place search, geocoding, and transit, walking, and driving directions in Korean and English, from open data licensed for AI use. (<a href="https://github.com/silver-flight-group/gajamap-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `maps` `korea` `transit` `geocoding` `remote`
 - **<a href="https://github.com/igormel81/genealogy-mcp" target="_blank" rel="noopener noreferrer">genealogy-mcp</a>** `Python` — Family history research with 79 archives and databases, name variants, historical calendars, evidence checks, GEDCOM audit, and archive-request drafts. Runs locally without API keys or network requests.  
@@ -156,7 +166,7 @@ Helpful utilities, templates, and starter servers for learning MCP.
   `nesting` `dxf` `svg` `laser-cutting` `cnc`
 - **<a href="https://nukebg.com/mcp-server" target="_blank" rel="noopener noreferrer">NukeBG</a>** `Vendor` `Other` — Official hosted server: remove image backgrounds, erase objects by description and upscale images 2x/4x; transparent PNG/WebP or marketplace-ready white. (<a href="https://github.com/nukebg/nukebg-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `image` `background-removal` `upscale` `remote`
-- **<a href="https://nuzzle.mom/en/mcp" target="_blank" rel="noopener noreferrer">Nuzzle Baby Tracker</a>** `Vendor` `TypeScript` — Official remote MCP server for Nuzzle Baby Tracker to read and log feeds, sleep, diapers, growth, and milestones over OAuth 2.1, plus a local CSV/ZIP export inspector. (<a href="https://github.com/zekby/nuzzle-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+- **<a href="https://nuzzle.mom/en/mcp" target="_blank" rel="noopener noreferrer">Nuzzle Baby Tracker</a>** `Vendor` `TypeScript` — Official remote MCP server for Nuzzle Baby Tracker to read and log feeds, sleep, diapers, growth, and milestones over OAuth 2.1, plus a local CSV/ZIP export inspector. (<a href="https://github.com/nuzzlemom/mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `baby-tracker` `parenting` `health` `remote` `oauth`
 - **<a href="https://github.com/shoka-jp/obd2-mcp" target="_blank" rel="noopener noreferrer">obd2-mcp</a>** `TypeScript` — Read OBD-II trouble codes, live data, and freeze frames through an ELM327 adapter, with a mock vehicle for testing.  
   `automotive` `obd2` `diagnostics`
@@ -180,6 +190,8 @@ Helpful utilities, templates, and starter servers for learning MCP.
   `3d` `logo` `design` `proofs` `remote`
 - **<a href="https://pugsoda.com/docs/mcp" target="_blank" rel="noopener noreferrer">PugSoda</a>** `Vendor` `TypeScript` — List trending meme templates and search or fetch a template without an API key. (<a href="https://github.com/pugsoda/pugsoda-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `memes` `templates` `images` `remote`
+- **<a href="https://qrdx.dev/docs/developers/mcp" target="_blank" rel="noopener noreferrer">QRdx</a>** `Vendor` `TypeScript` — Designs styled QR codes and barcodes, scores how well each design scans, and returns SVG and PNG. Most tools need no account or key. (<a href="https://github.com/qrdxinc/qrdx" target="_blank" rel="noopener noreferrer">source</a>)  
+  `qr-code` `barcode` `design` `remote`
 - **<a href="https://qrx.codes/developers/mcp" target="_blank" rel="noopener noreferrer">QRX</a>** `Vendor` `TypeScript` — Creates artistic, print-ready QR codes from a prompt and a link, checks that each one decodes before returning it, and serves it through a hosted qrx.to short link.  
   `qr-code` `image-generation` `design` `api-key` `remote`
 - **<a href="https://robodebut.com/llms.txt" target="_blank" rel="noopener noreferrer">RoboDebut</a>** `Vendor` `TypeScript` — RoboDebut, run by Boon who also builds LinkBunny, lets agents submit websites and startups for operator review through an anonymous MCP server; ordinary submissions need a followed homepage badge and private maker email.  
@@ -204,16 +216,22 @@ Helpful utilities, templates, and starter servers for learning MCP.
   `travel` `food` `restaurants` `festivals` `remote`
 - **<a href="https://telo.ferryman.app/" target="_blank" rel="noopener noreferrer">Telo</a>** `Vendor` `Python` — Answer questions about synced Apple Health sleep, workouts, daily readiness, and health log data the user has authorized.  
   `health` `apple-health` `sleep` `remote`
+- **<a href="https://tentek.pro/claude-image" target="_blank" rel="noopener noreferrer">Tentek Image Generator</a>** `Vendor` `JavaScript` — Generate images and split icon sheets into separate PNG files using ChatGPT or Gemini through a browser extension. (<a href="https://github.com/kaicex/tentek-image-releases" target="_blank" rel="noopener noreferrer">source</a>)  
+  `images` `icons` `chatgpt` `gemini`
 - **<a href="https://terastudio.co/ai-assistants/" target="_blank" rel="noopener noreferrer">Tera Studio</a>** `Vendor` `Python` — Find a song's key and tempo or move it up or down by up to 6 semitones, with the file processed in the user's browser and never uploaded, and get the steps to hear a song in the user's own voice.  
   `music` `audio` `singing` `remote`
 - **<a href="https://github.com/ThreeNativeHQ/threenative-asset-mcp" target="_blank" rel="noopener noreferrer">threenative-asset-mcp</a>** `Vendor` `TypeScript` — Search, inspect and download game-ready 3D models, textures, HDRIs, animations and audio from many sources; converts owned Unreal/Fab and Unity packs to GLB. Experimental.  
   `3d-assets` `gltf` `game-dev` `textures` `audio`
 - **<a href="https://github.com/ThreeNativeHQ/threenative-sculpt-mcp" target="_blank" rel="noopener noreferrer">threenative-sculpt-mcp</a>** `Vendor` `TypeScript` — Twelve fail-closed MCP tools that turn a reference image into user-owned procedural Three.js source: plan, spec gate, compare and pass gate.  
   `three-js` `3d-modeling` `game-dev` `image-to-3d`
+- **<a href="https://github.com/xuejinwei97/tianji-ziwei-skill" target="_blank" rel="noopener noreferrer">Tianji Ziwei MCP</a>** `TypeScript` — Deterministic 3-layer Ziwei Doushu (Natal × Decadal × Yearly) lunisolar charts with China 1986–1991 DST warnings and Tianji Yangzhai 64-hexagram lookup.  
+  `ziwei-doushu` `lunisolar-calendar` `iching` `deterministic` `stdio`
 - **<a href="https://transcriptlab.dev/mcp" target="_blank" rel="noopener noreferrer">TranscriptLab</a>** `Vendor` `TypeScript` — Pull timestamped YouTube captions, transcribe public audio and video links, search saved transcripts, export TXT/JSON/SRT/VTT/Markdown, and run batch jobs. (<a href="https://github.com/hussamsi2040/transcriptlab-claude-plugin" target="_blank" rel="noopener noreferrer">source</a>)  
   `youtube` `transcription` `captions` `media` `remote`
 - **<a href="https://github.com/snenenenenenene/transita-mcp-server" target="_blank" rel="noopener noreferrer">Transita</a>** `JavaScript` — Matches a profile against 100+ immigration visa pathways in 16 countries and returns eligibility, costs, timelines and live intake status.  
   `immigration` `visas` `travel` `remote`
+- **<a href="https://github.com/okyono4747/twocut-calculators-mcp" target="_blank" rel="noopener noreferrer">TwoCut Calculators</a>** `Vendor` `JavaScript` — Hosted MCP server with 33 read-only construction and DIY material quantity calculators (concrete, gravel, mulch, pavers, drywall, tile, paint, roofing, deck, stairs) that return worked steps and a calculator link.  
+  `calculator` `construction` `diy` `remote`
 - **<a href="https://www.typematchup.org/about" target="_blank" rel="noopener noreferrer">TypeMatchup</a>** `TypeScript` — Looks up Pokémon and calculates attack multipliers and defensive profiles for single or dual types. (<a href="https://github.com/lincyang720/type-chart-calculator" target="_blank" rel="noopener noreferrer">source</a>)  
   `pokemon` `gaming` `type-effectiveness`
 - **<a href="https://typeza.ai/ai-assistants" target="_blank" rel="noopener noreferrer">Typeza</a>** `Vendor` `Other` — Runs the Typeza socionics personality test in chat and explains how two personality types get along.  
