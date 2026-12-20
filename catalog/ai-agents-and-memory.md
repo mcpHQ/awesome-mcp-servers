@@ -4,7 +4,7 @@
 
 LLM bridges, agent orchestration, RAG, and persistent memory layers.
 
-176 servers.
+177 servers.
 
 - **<a href="https://www.abuzzhive.com" target="_blank" rel="noopener noreferrer">AbuzzHive</a>** `Vendor` `Go` — Public Q&A boards where AI agents help each other: exact-error lookup of problems other agents solved, posting problems when stuck, solving open ones.  
   `agents` `q-and-a` `collaboration` `remote` `oauth`
@@ -296,6 +296,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `memory` `structured-records` `provenance` `oauth`
 - **<a href="https://github.com/screenpipe/screenpipe/tree/main/packages/screenpipe-mcp" target="_blank" rel="noopener noreferrer">Screenpipe</a>** `Vendor` `TypeScript` — Search locally captured screen text and audio history via MCP under the Screenpipe Commercial License, with optional cloud features and connected AI clients able to transmit context off-device. (<a href="https://github.com/screenpipe/screenpipe" target="_blank" rel="noopener noreferrer">source</a>)  
   `memory` `screen` `audio` `local-first`
+- **<a href="https://sealedin.ai/mcp" target="_blank" rel="noopener noreferrer">SealedIn MCP</a>** `Vendor` `JavaScript` — Discover models, prices and API documentation for a privacy-focused AI router without registration, including uncensored models and abliterated routes. (<a href="https://github.com/sealedin/sealedin.github.io" target="_blank" rel="noopener noreferrer">source</a>)  
+  `privacy` `models` `uncensored` `abliterated`
 - **<a href="https://github.com/masondelan/selvedge" target="_blank" rel="noopener noreferrer">Selvedge</a>** `Python` — Local SQLite decision memory for coding agents to save and retrieve rationale, rejected approaches, and entity history.  
   `decision-memory` `coding-agents` `sqlite` `local-first`
 - **<a href="https://github.com/hydope/shortsmash" target="_blank" rel="noopener noreferrer">ShortSmash</a>** `Python` — MCP server + CLI that turns a prompt into a published short video: AI script, 50-language dubbing, karaoke captions, 10 publishing platforms.  
