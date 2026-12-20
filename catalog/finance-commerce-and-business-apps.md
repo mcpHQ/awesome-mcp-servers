@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-421 servers.
+422 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -666,6 +666,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `sales-funnels` `marketing` `ecommerce` `remote` `oauth`
 - **<a href="https://nobi.ai/shop" target="_blank" rel="noopener noreferrer">Shop Nobi</a>** `Vendor` `Java` — Read-only product search across independent stores and exact-topic shopping page lookup; purchases happen on merchant sites, where some links may earn Nobi a commission.  
   `shopping` `product-search` `remote`
+- **<a href="https://shopbo.eu" target="_blank" rel="noopener noreferrer">Shopbo</a>** `Vendor` `Other` — Nightly-verified European webshop checkout road maps for AI agents with hidden discount discovery and zero payment custody. (<a href="https://github.com/borisbogaert-glitch/shopbo-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `ecommerce` `checkout` `europe` `remote` `browser-automation`
 - **<a href="https://apify.com/dheerajitbhu/shopify-app-store?utm_source=mcphq&amp;utm_medium=directory&amp;utm_campaign=shopify-app-store" target="_blank" rel="noopener noreferrer">Shopify App Store Search (Apify)</a>** `Other` — Hosted MCP (Apify) that searches the Shopify App Store by keyword, category, or app URL and returns typed rows: rating, review count, pricing label, developer.  
   `shopify` `app-store` `ecommerce` `market-research` `remote`
 - **<a href="https://github.com/GeLi2001/shopify-mcp" target="_blank" rel="noopener noreferrer">Shopify MCP Server</a>** `TypeScript` — Community-maintained integration for Shopify products, orders, and store operations.  

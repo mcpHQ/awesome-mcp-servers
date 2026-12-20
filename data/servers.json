@@ -23127,6 +23127,35 @@
     "backing": "vendor"
   },
   {
+    "name": "Shopbo",
+    "url": "https://shopbo.eu",
+    "description": "Nightly-verified European webshop checkout road maps for AI agents with hidden discount discovery and zero payment custody.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "Shopbo",
+    "tags": [
+      "ecommerce",
+      "checkout",
+      "europe",
+      "remote",
+      "browser-automation"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/borisbogaert-glitch/shopbo-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://staging.shopbo.eu/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ]
+  },
+  {
     "name": "Tentek Poster",
     "url": "https://tentekposter.ru",
     "description": "Draft, edit and publish posts on vc.ru, Habr and Dzen through a companion browser extension.",
