@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1813 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1814 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -380,6 +380,20 @@ Lightweight SQLite database access for local development workflows.
 - Backing: community
 - Tags: sqlite, local, sql
 - Category: Databases and Storage
+
+### StackTakt MCP
+
+Inspect saved database diagrams and propose schema changes for human review in StackTakt.
+
+- URL: https://stacktakt.com/docs/getting-started/connect-an-ai-agent/
+- Language: Other
+- Provider: StackTakt
+- Backing: vendor
+- Tags: data-modeling, schema, diagrams
+- Category: Databases and Storage
+- Transport: streamable-http
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://app.stacktakt.com/api/v1/mcp
 
 ### Supabase MCP Server
 
