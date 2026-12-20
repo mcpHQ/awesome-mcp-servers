@@ -18761,6 +18761,35 @@
     "backing": "vendor"
   },
   {
+    "name": "CPA Brain",
+    "url": "https://cpabrain.ai",
+    "description": "CPA Brain by DeepLedger, the living company brain for CPA firms: firm SOPs, client rules, month-end close and schedules in Claude on official accounting MCP servers.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "DeepLedger Inc",
+    "tags": [
+      "accounting",
+      "cpa",
+      "quickbooks",
+      "month-end-close",
+      "remote"
+    ],
+    "repository": "https://github.com/nagax-k/accounting-harness-plugin",
+    "license": "Apache-2.0",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://cpabrain.ai/api/mcp"
+    },
+    "auth": [
+      "api-key",
+      "oauth"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "SitePatent",
     "url": "https://sitepatent.com/mcp",
     "description": "Read-only MCP server for the SitePatent product discovery directory: search the websites, SaaS and AI tools listed there, read full listing profiles, find alternatives to a product and see what is trending; no API key, no account.",
