@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-421 servers.
+422 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -62,6 +62,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `crypto` `defi` `market-data` `funding` `read-only`
 - **<a href="https://alphasift.zhulinsen.tech/" target="_blank" rel="noopener noreferrer">AlphaSift</a>** `Vendor` `Python` — Multi-market quantitative stock screening and empirical pattern validation MCP server with purged walk-forward track records across 7 equity markets. (<a href="https://github.com/ZhuLinsen/alphasift" target="_blank" rel="noopener noreferrer">source</a>)  
   `finance` `quant` `stock-screening` `walk-forward` `equities`
+- **<a href="https://amply.tools" target="_blank" rel="noopener noreferrer">Amply</a>** `Vendor` `Other` — Create, target and launch in-app campaigns in mobile apps, read their statistics, and manage App Store and Google Play prices by country.  
+  `in-app-campaigns` `mobile-apps` `marketing` `app-pricing` `remote`
 - **<a href="https://amzdownloader.com/mcp-server" target="_blank" rel="noopener noreferrer">AMZ Downloader MCP</a>** `Vendor` `TypeScript` — Collect available Amazon product and variant images and listing videos, and check extraction job results. (<a href="https://github.com/ecom-crawl/amzdownloader-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `amazon` `images` `video` `remote`
 - **<a href="https://apisign.io/docs/api/mcp" target="_blank" rel="noopener noreferrer">APISign</a>** `Vendor` `TypeScript` — Hosted MCP server for legally binding e-signature: create contracts from Markdown templates or .docx, email them to signers, track views and signatures, and get signed PDFs with a SHA-256 seal and audit trail.  
