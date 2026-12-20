@@ -177,6 +177,10 @@
         "backing": "vendor"
       },
       {
+        "name": "BruneiLaws",
+        "backing": "vendor"
+      },
+      {
         "name": "BWiz ONE",
         "backing": "vendor"
       },
@@ -705,6 +709,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Laws.sg",
+        "backing": "vendor"
+      },
+      {
         "name": "Layer Guard",
         "backing": "vendor"
       },
@@ -825,6 +833,10 @@
         "backing": "vendor"
       },
       {
+        "name": "MyLaw.my",
+        "backing": "vendor"
+      },
+      {
         "name": "Myrlin Studio",
         "backing": "vendor"
       },
@@ -942,6 +954,10 @@
       },
       {
         "name": "ParcelPermit",
+        "backing": "vendor"
+      },
+      {
+        "name": "Pasal.id",
         "backing": "vendor"
       },
       {
@@ -1270,6 +1286,10 @@
       },
       {
         "name": "Spacesheep",
+        "backing": "vendor"
+      },
+      {
+        "name": "SriLaws",
         "backing": "vendor"
       },
       {
