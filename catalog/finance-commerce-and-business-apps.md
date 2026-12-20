@@ -66,7 +66,7 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `amazon` `e-commerce` `product-data`
 - **<a href="https://www.apogee.ad/developers/mcp/" target="_blank" rel="noopener noreferrer">Apogee</a>** `Vendor` `Other` — The agentic ad system: AI agents launch & scale Meta, TikTok, Snapchat ads in bulk. Pinterest stats. (<a href="https://github.com/ApogeeGIT/apogee-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `advertising` `meta-ads` `tiktok-ads` `snapchat-ads` `remote`
-- **<a href="https://docs.arche.fi/mcp/quickstart" target="_blank" rel="noopener noreferrer">Arche</a>** `Vendor` `Python` — Official hosted server for SEC EDGAR filings, XBRL facts and normalized financial statements of US public companies, point-in-time by filing acceptance. (<a href="https://github.com/arche-mcp-api/arche-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+- **<a href="https://docs.arche.fi/mcp/quickstart" target="_blank" rel="noopener noreferrer">Arche</a>** `Vendor` `Python` — Official hosted server for SEC EDGAR statements cited to each filing; 10 large companies need no key and a free account covers 25. (<a href="https://github.com/arche-mcp-api/arche-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `sec-edgar` `xbrl` `financial-statements` `remote` `oauth`
 - **<a href="https://github.com/bgrieco22/ariadne-mcp" target="_blank" rel="noopener noreferrer">Ariadne for Therapists</a>** `Vendor` `TypeScript` — Audit a therapy practice's Google Business Profile and website with prioritized fixes, and write a sample Google Business post in the therapist's voice; never recommends soliciting client reviews.  
   `marketing` `local-seo` `google-business-profile` `therapists`
