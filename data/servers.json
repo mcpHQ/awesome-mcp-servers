@@ -26928,6 +26928,32 @@
     "backing": "vendor"
   },
   {
+    "name": "UpWill",
+    "url": "https://upwillapp.com/claude",
+    "description": "Tell Claude or Grok how your day went, and your UpWill plans update. Add diary notes, read plans and recorded days, search notes, and change a plan when asked. Free plan: 1 goal, daily check-in, 3 plan changes a week.",
+    "category": "communication-and-productivity",
+    "language": "Other",
+    "provider": "UpWill",
+    "tags": [
+      "planning",
+      "productivity",
+      "diary",
+      "remote"
+    ],
+    "backing": "vendor",
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://upwillapp.com/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "FindMyBedding",
     "url": "https://findmybedding.com/mcp",
     "description": "Remote read-only server for finding bedding on AliExpress by exact bed size in any language, with prices for the delivery country and honest labels, plus a mattress size converter between countries and the site's guides.",
