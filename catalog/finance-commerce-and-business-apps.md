@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-395 servers.
+396 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -760,6 +760,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `catalogue` `licensing` `source-code` `pricing` `remote`
 - **<a href="https://github.com/voidly-ai/pay-mcp" target="_blank" rel="noopener noreferrer">Voidpay Marketplace MCP</a>** `Vendor` `TypeScript` — Find services and storefronts on Voidly's hosted marketplace for AI-agent services and prepare checkout links that the owner reviews and approves in their own browser; the connector never signs, pays or holds keys.  
   `marketplace` `agent-payments` `checkout` `commerce` `remote`
+- **<a href="https://github.com/voygr-tech/local-business-leads" target="_blank" rel="noopener noreferrer">VOYGR: Local Business Leads</a>** `Vendor` `Python` — Finds US local businesses by type and city and returns the owner's name, business email and phone number, plus open/closed status and hours. Builds lead lists and fills in a CSV you bring.  
+  `leads` `local-business` `sales` `places` `remote`
 - **<a href="https://wsystem.dev/eu-business-data-mcp-server" target="_blank" rel="noopener noreferrer">W System EU Business Data</a>** `Vendor` `Python` — Remote MCP server for EU business checks: VAT validation via VIES (national fallback when VIES is down), EORI, company registries, EU/UN/OFAC/UK sanctions, KYB and EN 16931 e-invoices. (<a href="https://github.com/wsystemdev/eu-business-data-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `vat` `vies` `kyb` `sanctions` `e-invoicing`
 - **<a href="https://github.com/warden-protocol/warden-mcp" target="_blank" rel="noopener noreferrer">Warden MCP</a>** `Vendor` `Other` — Remote MCP server for Warden Token Terminal: AI agents find tokens, quote swaps and trade onchain on Base, BNB Chain, Robinhood Chain and Arc within user-set limits.  
