@@ -33,6 +33,10 @@
         "backing": "vendor"
       },
       {
+        "name": "AgentsMCP",
+        "backing": "vendor"
+      },
+      {
         "name": "Agnost AI",
         "backing": "vendor"
       },
