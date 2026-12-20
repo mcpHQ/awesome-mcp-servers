@@ -4,7 +4,7 @@
 
 Browse the web, scrape content, search, and automate browser interactions.
 
-187 servers.
+188 servers.
 
 - **<a href="https://github.com/2captcha/2captcha-mcp" target="_blank" rel="noopener noreferrer">2Captcha MCP</a>** `Vendor` `JavaScript` — Scrape pages past anti-bot protection, parse marketplaces into JSON, automate a browser, and solve CAPTCHAs.  
   `scraping` `web` `browser-automation` `captcha`
@@ -366,6 +366,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `twitter` `reddit` `social-media` `remote` `oauth`
 - **<a href="https://apify.com/apifmcpfactory/x-post-evidence-review" target="_blank" rel="noopener noreferrer">X Post Evidence Review</a>** `Other` — Find cited links to X posts and check whether selected posts are available as embeds.  
   `social-media` `source-evidence` `remote`
+- **<a href="https://router-production-ab89.up.railway.app" target="_blank" rel="noopener noreferrer">X402 Router</a>** `Python` — Find, compare and preflight-check live x402 pay-per-call APIs (60,000+ live-verified endpoints across 7,200+ hosts) and route agents to the best match with backups. (<a href="https://github.com/camerxnduff/x402-router-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `x402` `payments` `search` `remote`
 - **<a href="https://github.com/nirholas/xactions" target="_blank" rel="noopener noreferrer">XActions</a>** `JavaScript` — X/Twitter toolkit with an MCP server, CLI and browser scripts to scrape profiles, followers and tweets, monitor analytics and automate engagement without API fees.  
   `twitter` `scraping` `social-data` `automation`
 - **<a href="https://xfeedapi.com/docs/hosted-mcp" target="_blank" rel="noopener noreferrer">XFeedAPI</a>** `Vendor` `TypeScript` — Public X (Twitter) data REST API and hosted Streamable HTTP MCP server for profiles, timelines, advanced search, batch tweets, replies, followers, trends, and lists. (<a href="https://github.com/xfeedapi/xfeedapi-mcp" target="_blank" rel="noopener noreferrer">source</a>)  

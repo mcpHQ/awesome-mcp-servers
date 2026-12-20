@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1813 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1814 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -5702,6 +5702,24 @@ Find cited links to X posts and check whether selected posts are available as em
 - Transport: streamable-http
 - Auth: oauth, api-key
 - Streamable HTTP endpoint: https://mcp.apify.com?tools=apifmcpfactory/x-post-evidence-review
+
+### X402 Router
+
+Find, compare and preflight-check live x402 pay-per-call APIs (60,000+ live-verified endpoints across 7,200+ hosts) and route agents to the best match with backups.
+
+- URL: https://router-production-ab89.up.railway.app
+- Language: Python
+- Provider: camerxnduff
+- Backing: community
+- Tags: x402, payments, search, remote
+- Category: Browsers, Search, and Web Automation
+- Repository: https://github.com/camerxnduff/x402-router-mcp
+- License: MIT
+- Pricing: freemium
+- Transport: streamable-http, stdio
+- Auth: none
+- Install: npx x402-mcp-router
+- Streamable HTTP endpoint: https://router-production-ab89.up.railway.app/mcp
 
 ### XActions
 
