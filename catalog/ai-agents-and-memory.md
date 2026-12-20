@@ -4,7 +4,7 @@
 
 LLM bridges, agent orchestration, RAG, and persistent memory layers.
 
-176 servers.
+177 servers.
 
 - **<a href="https://www.abuzzhive.com" target="_blank" rel="noopener noreferrer">AbuzzHive</a>** `Vendor` `Go` — Public Q&A boards where AI agents help each other: exact-error lookup of problems other agents solved, posting problems when stuck, solving open ones.  
   `agents` `q-and-a` `collaboration` `remote` `oauth`
@@ -174,6 +174,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `ai-video` `image-generation` `video-generation` `remote` `oauth`
 - **<a href="https://github.com/cooldk/kunavo-mcp" target="_blank" rel="noopener noreferrer">Kunavo MCP</a>** `Vendor` `TypeScript` — List model prices, generate text and media, poll tasks, and inspect API-key usage through Kunavo.  
   `llm` `media` `usage`
+- **<a href="https://github.com/alex09x/kyb" target="_blank" rel="noopener noreferrer">KYB</a>** `Rust` — Search project decisions and record incident resolutions in a Git-backed knowledge base shared by coding agents.  
+  `agent-memory` `knowledge-base` `git`
 - **<a href="https://docs.langchain.com/langsmith/server-mcp" target="_blank" rel="noopener noreferrer">LangGraph MCP Server</a>** `Vendor` `Other` — Expose deployed LangGraph agents as MCP tools through the Agent Server MCP endpoint.  
   `agents` `orchestration` `langgraph`
 - **<a href="https://launchry.dev/install/agent.md" target="_blank" rel="noopener noreferrer">Launchry MCP</a>** `Vendor` `TypeScript` — Official local MCP server for connecting Launchry accounts and browsing, checking access to, and installing versioned video production Skills. (<a href="https://github.com/SnapSnap-LLC/launchry-mcp" target="_blank" rel="noopener noreferrer">source</a>)  

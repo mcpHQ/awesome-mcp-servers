@@ -9184,6 +9184,30 @@
     "backing": "vendor"
   },
   {
+    "name": "XRef",
+    "url": "https://github.com/alex09x/xref",
+    "description": "Inspect a compiled binary and query cross-references through a local, read-only MCP server.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Rust",
+    "provider": "Alexander Panasenko",
+    "tags": [
+      "binary-analysis",
+      "cross-references",
+      "developer-tools"
+    ],
+    "backing": "community",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "xref",
+      "package": "mcp",
+      "env": {
+        "XREF_BIN": "/absolute/path/to/binary"
+      }
+    }
+  },
+  {
     "name": "BestPrice Shopping",
     "url": "https://github.com/TheBestCo/bestprice-mcp",
     "description": "Official read-only shopping MCP for Greece from BestPrice.gr: shopping recommendations, product search, store offers with delivered totals, and price history; no API key.",
@@ -13244,6 +13268,30 @@
       "streamableHttp": "https://nimbus-mcp.fly.dev/mcp"
     },
     "backing": "vendor"
+  },
+  {
+    "name": "prod-code",
+    "url": "https://github.com/alex09x/prod-code",
+    "description": "Navigate source code and run builds and tests on a remote development machine.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Rust",
+    "provider": "Alexander Panasenko",
+    "tags": [
+      "code-intelligence",
+      "remote-development",
+      "testing"
+    ],
+    "backing": "community",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "prod-code",
+      "package": "mcp",
+      "env": {
+        "PROD_CODE_REMOTE": "build-box:9400"
+      }
+    }
   },
   {
     "name": "Memoreal MCP",
@@ -17611,6 +17659,30 @@
       "oauth"
     ],
     "backing": "vendor"
+  },
+  {
+    "name": "KYB",
+    "url": "https://github.com/alex09x/kyb",
+    "description": "Search project decisions and record incident resolutions in a Git-backed knowledge base shared by coding agents.",
+    "category": "ai-agents-and-memory",
+    "language": "Rust",
+    "provider": "Alexander Panasenko",
+    "tags": [
+      "agent-memory",
+      "knowledge-base",
+      "git"
+    ],
+    "backing": "community",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "env",
+      "package": "kyb-mcp-stdio",
+      "env": {
+        "KYB_ADDR": "127.0.0.1:9310"
+      }
+    }
   },
   {
     "name": "Postbag MCP Server",
