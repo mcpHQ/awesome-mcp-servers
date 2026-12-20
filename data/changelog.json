@@ -5,6 +5,10 @@
     "end": "2026-12-20",
     "added": [
       {
+        "name": "60db MCP",
+        "backing": "vendor"
+      },
+      {
         "name": "Acquill Canadian Tax",
         "backing": "vendor"
       },

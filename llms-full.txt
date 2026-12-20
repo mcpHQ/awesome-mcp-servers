@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1885 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1886 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -11544,6 +11544,24 @@ Track billable time from chat: start and stop timers, log entries against jobs, 
 ## AI, Agents, and Memory
 
 LLM bridges, agent orchestration, RAG, and persistent memory layers.
+
+### 60db MCP
+
+Text-to-speech, speech-to-text with speaker diarization, voice cloning, persistent agent memory with document upload, and usage tracking for the 60db voice AI platform.
+
+- URL: https://docs.60db.ai/mcp-server/introduction
+- Language: TypeScript
+- Provider: 60db
+- Backing: vendor
+- Tags: voice, text-to-speech, speech-to-text, memory, remote
+- Category: AI, Agents, and Memory
+- Repository: https://github.com/60db-ai/mcp
+- License: MIT
+- Pricing: freemium
+- Transport: streamable-http, stdio
+- Auth: oauth, api-key
+- Install: npx 60db-mcp-server
+- Streamable HTTP endpoint: https://mcp.60db.ai/mcp
 
 ### AbuzzHive
 
