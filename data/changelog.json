@@ -277,6 +277,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Comando1 ERP",
+        "backing": "vendor"
+      },
+      {
         "name": "Company Identity Resolver MCP",
         "backing": "vendor"
       },

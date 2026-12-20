@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1941 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1942 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1526,6 +1526,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [ClipperTask](https://clippertask.com/agents): The AI-native creator marketplace for gaming: game studios, apps and brands pay gaming creators per 1,000 verified views; AI creators and people's AI agents work it too. (Python, vendor)
 - [Coherta](https://www.coherta.com/uk): Review sales campaigns, inspect lead lists and compare LinkedIn post performance in an authorized Coherta Extended workspace. (Other, vendor)
 - [CoinPaprika](https://github.com/coinpaprika/coinpaprika-mcp): Crypto market data for 12,000+ coins: prices, tickers, exchanges and markets, historical OHLCV, coin search and price conversion. (JavaScript, vendor)
+- [Comando1 ERP](https://comando.one/conectar-ia): Official hosted MCP server for Comando1, a Brazilian ERP for service businesses: customers, invoices, NFS-e, Pix and boleto charges, contracts, bills and cash flow, within the permissions granted at authorization. (TypeScript, vendor)
 - [Common Room Booking Platform](https://www.common-room.hk/mcp): Official read-only MCP server of common-room.hk, a Hong Kong venue booking site, for finding hourly hotels, party rooms, event venues, private dining rooms and boats with prices and hotel availability. (JavaScript, vendor)
 - [Company Profile Evidence Review](https://apify.com/apifmcpfactory/company-profile-evidence-review): Review company links, listed websites and dated staffing figures with source evidence. (Other)
 - [Contha](https://contha.com/ai?ref=mcphq): Personal and small-business books: ask Claude what you can spend, what you owe in US tax (Schedule C) and where money went. 22 read tools, 6 write tools; it cannot move money. (Other, vendor)

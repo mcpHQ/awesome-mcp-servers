@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1942 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -21747,6 +21747,22 @@ Crypto market data for 12,000+ coins: prices, tickers, exchanges and markets, hi
 - Install: npx @coinpaprika/mcp
 - Verified: 2026-12-04
 - Streamable HTTP endpoint: https://mcp.coinpaprika.com/streamable-http
+
+### Comando1 ERP
+
+Official hosted MCP server for Comando1, a Brazilian ERP for service businesses: customers, invoices, NFS-e, Pix and boleto charges, contracts, bills and cash flow, within the permissions granted at authorization.
+
+- URL: https://comando.one/conectar-ia
+- Language: TypeScript
+- Provider: Comando1
+- Backing: vendor
+- Tags: erp, brazil, nfse, invoicing, remote
+- Category: Finance, Commerce, and Business Apps
+- License: MIT
+- Transport: streamable-http, stdio
+- Auth: oauth, api-key
+- Install: npx @comando.one/mcp-server
+- Streamable HTTP endpoint: https://api.comando.one/mcp
 
 ### Common Room Booking Platform
 

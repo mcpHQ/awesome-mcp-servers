@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-421 servers.
+422 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -178,6 +178,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `sales` `marketing` `linkedin` `analytics`
 - **<a href="https://github.com/coinpaprika/coinpaprika-mcp" target="_blank" rel="noopener noreferrer">CoinPaprika</a>** `Vendor` `JavaScript` — Crypto market data for 12,000+ coins: prices, tickers, exchanges and markets, historical OHLCV, coin search and price conversion.  
   `crypto` `market-data` `prices` `ohlcv` `remote`
+- **<a href="https://comando.one/conectar-ia" target="_blank" rel="noopener noreferrer">Comando1 ERP</a>** `Vendor` `TypeScript` — Official hosted MCP server for Comando1, a Brazilian ERP for service businesses: customers, invoices, NFS-e, Pix and boleto charges, contracts, bills and cash flow, within the permissions granted at authorization.  
+  `erp` `brazil` `nfse` `invoicing` `remote`
 - **<a href="https://www.common-room.hk/mcp" target="_blank" rel="noopener noreferrer">Common Room Booking Platform</a>** `Vendor` `JavaScript` — Official read-only MCP server of common-room.hk, a Hong Kong venue booking site, for finding hourly hotels, party rooms, event venues, private dining rooms and boats with prices and hotel availability.  
   `hong-kong` `venues` `booking` `hotels` `travel`
 - **<a href="https://apify.com/apifmcpfactory/company-profile-evidence-review" target="_blank" rel="noopener noreferrer">Company Profile Evidence Review</a>** `Other` — Review company links, listed websites and dated staffing figures with source evidence.  
