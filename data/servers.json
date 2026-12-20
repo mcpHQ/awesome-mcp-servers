@@ -17937,6 +17937,33 @@
     "backing": "community"
   },
   {
+    "name": "Appcanto",
+    "url": "https://appcanto.com/en",
+    "description": "Hosted MCP server for App Store Connect, Google Play, AdMob, AdSense, and GA4 analytics: query revenue, estimated payouts, 175-country chart ranks, ASO keywords, reviews, and subscriptions.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "Appcanto",
+    "tags": [
+      "app-store",
+      "google-play",
+      "app-analytics",
+      "aso",
+      "remote"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/Younkyum/appcanto-mcp",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.appcanto.com/mcp"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
     "name": "Cazimi",
     "url": "https://cazimi.live/methodology#api",
     "description": "Remote read-only MCP server for planetary retrograde timing: station times for Mercury through Pluto to the minute (UTC), plus pre-shadow, post-shadow and cazimi dates, computed from NASA JPL's DE421 ephemeris.",
