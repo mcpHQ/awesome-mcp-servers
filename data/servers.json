@@ -23040,6 +23040,31 @@
     "backing": "community"
   },
   {
+    "name": "County X-Dates",
+    "url": "https://countyxdates.com",
+    "description": "Finds businesses whose insurance policy ends soon, with the current insurer and a call plan on every row, for commercial insurance agents.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "County X-Dates",
+    "tags": [
+      "insurance",
+      "sales",
+      "lead-generation",
+      "x-dates"
+    ],
+    "backing": "vendor",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://countyxdates.com/mcp/sample"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Adgent",
     "url": "https://adgent.app",
     "description": "Hosted MCP server for Google Ads and Meta Ads accounts: answers from Adgent's own record of decisions, brand memory, change history and metrics, and ad changes that run only after Adgent's approval question is answered.",
