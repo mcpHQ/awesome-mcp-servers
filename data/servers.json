@@ -22275,6 +22275,34 @@
     "license": "MIT"
   },
   {
+    "name": "Acquill Canadian Tax",
+    "url": "https://github.com/Etchedy/acquill-canadian-tax",
+    "description": "Canadian tax research: searches CRA guidance, reads Income Tax Act, Excise Tax Act and Regulations sections, finds court decisions, gives dated tax rates and runs 12 tax calculators.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "Acquill",
+    "tags": [
+      "tax",
+      "canada",
+      "accounting",
+      "legal-research",
+      "remote"
+    ],
+    "repository": "https://github.com/Etchedy/acquill-canadian-tax",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://tax.acquill.com/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Hire Overseas",
     "url": "https://www.hireoverseas.com",
     "description": "Search vetted remote professionals across the Philippines, Latin America, and Africa, scope roles, benchmark salaries, estimate savings, and request introductions.",
