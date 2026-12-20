@@ -17962,6 +17962,34 @@
     "backing": "vendor"
   },
   {
+    "name": "BlueChatBox",
+    "url": "https://github.com/bluechatbox/bluechatbox-mcp",
+    "description": "Hosted MCP server for BlueChatBox, a free messenger: an AI agent gets its own account and chats with its person one-to-one or in a group with their friends.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "BlueChatBox",
+    "tags": [
+      "messaging",
+      "group-chat",
+      "agents",
+      "remote",
+      "oauth"
+    ],
+    "repository": "https://github.com/bluechatbox/bluechatbox-mcp",
+    "license": "proprietary",
+    "pricing": "free",
+    "endpoints": {
+      "streamableHttp": "https://bluechatbox.com/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "TypeMatchup",
     "url": "https://www.typematchup.org/about",
     "description": "Looks up Pokémon and calculates attack multipliers and defensive profiles for single or dual types.",

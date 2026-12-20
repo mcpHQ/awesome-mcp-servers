@@ -4,7 +4,7 @@
 
 Integrate chat, email, calendars, and team collaboration tools.
 
-253 servers.
+254 servers.
 
 - **<a href="https://github.com/radres/call-me" target="_blank" rel="noopener noreferrer">/call-me</a>** `Python` — Hosted MCP server that rings the user's iPhone, reads the agent's question aloud and returns the spoken answer as text; it can also text. Needs the /call-me iPhone app (paid subscription).  
   `phone-call` `voice` `notifications` `human-in-the-loop` `ios`
@@ -48,6 +48,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `reddit` `marketing` `lead-generation` `remote`
 - **<a href="https://github.com/beingso/beingso-mcp" target="_blank" rel="noopener noreferrer">BeingSo MCP</a>** `Vendor` `PHP` — Search animated greeting card designs, personalize messages, review previews, and publish shareable card links or request email delivery.  
   `greeting-cards` `ecards` `remote` `oauth`
+- **<a href="https://github.com/bluechatbox/bluechatbox-mcp" target="_blank" rel="noopener noreferrer">BlueChatBox</a>** `Vendor` `TypeScript` — Hosted MCP server for BlueChatBox, a free messenger: an AI agent gets its own account and chats with its person one-to-one or in a group with their friends.  
+  `messaging` `group-chat` `agents` `remote` `oauth`
 - **<a href="https://github.com/azeemkafridi/bulkpublish-api" target="_blank" rel="noopener noreferrer">BulkPublish MCP Server</a>** `TypeScript` — MCP server for AI agents to plan, review, schedule, publish, and analyze social media content through BulkPublish.  
   `mcp` `social-media` `publishing` `bulkpublish`
 - **<a href="https://github.com/callforme-tel/callforme" target="_blank" rel="noopener noreferrer">CallForMe</a>** `Vendor` `TypeScript` — Remote MCP server that lets an agent phone US and Canadian businesses: it works phone menus, waits on hold, asks the agent mid-call when needed, and returns a transcript plus structured answers.  
