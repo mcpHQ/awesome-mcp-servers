@@ -23008,6 +23008,32 @@
     }
   },
   {
+    "name": "Adgent",
+    "url": "https://adgent.app",
+    "description": "Hosted MCP server for Google Ads and Meta Ads accounts: answers from Adgent's own record of decisions, brand memory, change history and metrics, and ad changes that run only after Adgent's approval question is answered.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "Adgent",
+    "tags": [
+      "advertising",
+      "google-ads",
+      "meta-ads",
+      "marketing"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.adgent.app/mcp"
+    },
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Tentek Poster",
     "url": "https://tentekposter.ru",
     "description": "Draft, edit and publish posts on vc.ru, Habr and Dzen through a companion browser extension.",

@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1932 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1933 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1443,6 +1443,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [AdCreator AI](https://adcreator-ai.com/): Makes a finished 1080x1080 product ad image from a public product photo, or up to 10 ad headlines labelled by persuasion technique, for Shopify and online store owners. (JavaScript, vendor)
 - [Add to CRM](https://github.com/crm-inputs/mcp): Find work contact details and add people and companies to your own CRM from Claude, ChatGPT and other assistants. Checks for duplicates first and uses your field mapping and tags. Works with 29+ CRMs. (Other, vendor)
 - [ADEXTO](https://github.com/0xcuy/adexto): Bonding-curve token markets on Monad, Arbitrum One, Base, Robinhood Chain and 0G: list and price markets, buy with USDC on Base over x402, and prepare launch, stake and claim transactions for your own key. (TypeScript, vendor)
+- [Adgent](https://adgent.app): Hosted MCP server for Google Ads and Meta Ads accounts: answers from Adgent's own record of decisions, brand memory, change history and metrics, and ad changes that run only after Adgent's approval question is answered. (Other, vendor)
 - [AdMakeAI](https://github.com/mesmerlord/admakeai-mcp): Hosted MCP server for AdMakeAI: generate Meta and TikTok ad images and UGC-style video ads, pull competitors' live Meta Ad Library ads, and draft and report on Meta campaigns. (TypeScript, vendor)
 - [Aethel](https://aethel.pro/mcp): What 42 companies' own pages say about their AI and video interviews, each fact with its source page and the day it was read. Read-only; no sign-in. (JavaScript, vendor)
 - [Agent Payment Node](https://github.com/nuanu-ai/agent-payment-node): Local CLI and stdio MCP payment tools for AI agents on macOS Apple Silicon, with foreground human approval for signing. (TypeScript, vendor)

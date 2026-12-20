@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-418 servers.
+419 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -24,6 +24,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `crm` `sales` `contact-enrichment` `remote` `oauth`
 - **<a href="https://github.com/0xcuy/adexto" target="_blank" rel="noopener noreferrer">ADEXTO</a>** `Vendor` `TypeScript` — Bonding-curve token markets on Monad, Arbitrum One, Base, Robinhood Chain and 0G: list and price markets, buy with USDC on Base over x402, and prepare launch, stake and claim transactions for your own key.  
   `crypto` `x402` `bonding-curve` `base` `remote`
+- **<a href="https://adgent.app" target="_blank" rel="noopener noreferrer">Adgent</a>** `Vendor` `Other` — Hosted MCP server for Google Ads and Meta Ads accounts: answers from Adgent's own record of decisions, brand memory, change history and metrics, and ad changes that run only after Adgent's approval question is answered.  
+  `advertising` `google-ads` `meta-ads` `marketing`
 - **<a href="https://github.com/mesmerlord/admakeai-mcp" target="_blank" rel="noopener noreferrer">AdMakeAI</a>** `Vendor` `TypeScript` — Hosted MCP server for AdMakeAI: generate Meta and TikTok ad images and UGC-style video ads, pull competitors' live Meta Ad Library ads, and draft and report on Meta campaigns.  
   `advertising` `ad-creative` `meta-ads` `remote` `oauth`
 - **<a href="https://aethel.pro/mcp" target="_blank" rel="noopener noreferrer">Aethel</a>** `Vendor` `JavaScript` — What 42 companies' own pages say about their AI and video interviews, each fact with its source page and the day it was read. Read-only; no sign-in.  
