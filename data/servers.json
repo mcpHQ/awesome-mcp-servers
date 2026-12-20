@@ -22282,6 +22282,35 @@
     "backing": "vendor"
   },
   {
+    "name": "SafeSlice",
+    "url": "https://vitalfew.dev",
+    "description": "Hosted Streamable-HTTP MCP server and stdio bridge for verbatim web/docs slicing, GitHub thread collapsing, CI log root-cause extraction, and prompt-injection screening.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "JavaScript",
+    "provider": "VitalFew",
+    "tags": [
+      "context-compression",
+      "prompt-injection",
+      "rerank",
+      "ci-logs",
+      "remote"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/riceharvest/safeslice-mcp",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.vitalfew.dev/mcp"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
     "name": "XRechnung Pro",
     "url": "https://xrechnung-pro.de/ki-agenten",
     "description": "Hosted MCP server to create German e-invoices (XRechnung 3.0.2, ZUGFeRD EN 16931 as PDF/A-3), validate them with the KoSIT validator and check Leitweg-IDs; validation and 3 invoices a month free without a key.",
