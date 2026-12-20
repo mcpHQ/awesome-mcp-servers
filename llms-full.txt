@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1854 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1855 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -10606,6 +10606,20 @@ Read and answer Instagram, WhatsApp, LinkedIn and Messenger chats, with pacing a
 - Auth: oauth, api-key
 - Verified: 2026-12-19
 - Streamable HTTP endpoint: https://api.spacesos.com/mcp
+
+### Spacesheep
+
+Publish pages your agent writes to a private, shareable URL, then read, comment on and update them.
+
+- URL: https://spacesheep.dev/setup
+- Language: Other
+- Provider: Spacesheep
+- Backing: vendor
+- Tags: publishing, pages, sharing, remote
+- Category: Communication and Productivity
+- Transport: streamable-http
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://mcp.spacesheep.dev/mcp
 
 ### SPclips
 
