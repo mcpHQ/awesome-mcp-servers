@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-405 servers.
+406 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -358,6 +358,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `payments` `nonprofit` `donations` `france` `ticketing`
 - **<a href="https://github.com/hermoso-ai/hermoso" target="_blank" rel="noopener noreferrer">Hermoso</a>** `Vendor` `JavaScript` — AI marketing agent: research competitor ads, make image and video ads, publish and schedule posts to your own social channels, and run and report on ad campaigns.  
   `marketing` `advertising` `social-media` `ads` `remote`
+- **<a href="https://www.hireoverseas.com" target="_blank" rel="noopener noreferrer">Hire Overseas</a>** `Vendor` `Other` — Search vetted remote professionals across the Philippines, Latin America, and Africa, scope roles, benchmark salaries, estimate savings, and request introductions. (<a href="https://github.com/Hire-Overseas/hire-overseas-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `recruiting` `hiring` `remote-talent` `salary-benchmarks` `remote`
 - **<a href="https://github.com/TokenNotIncluded/hireferry" target="_blank" rel="noopener noreferrer">HireFerry</a>** `Rust` — Self-hostable talent matching platform with read-only MCP search for public jobs and opt-in résumés, plus authenticated tools for hiring workflows.  
   `jobs` `recruiting` `resumes` `self-hosted`
 - **<a href="https://github.com/HireLayer/hirelayer-mcp" target="_blank" rel="noopener noreferrer">HireLayer</a>** `Vendor` `TypeScript` — Parse resumes and CVs into structured JSON, extract weighted criteria from a job description, match and rank candidates with per-criterion explanations, and normalize skills.  

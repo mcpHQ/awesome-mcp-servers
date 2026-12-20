@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1880 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1881 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -22443,6 +22443,23 @@ AI marketing agent: research competitor ads, make image and video ads, publish a
 - Auth: oauth, api-key
 - Install: npx hermoso
 - Streamable HTTP endpoint: https://app.hermoso.ai/mcp
+
+### Hire Overseas
+
+Search vetted remote professionals across the Philippines, Latin America, and Africa, scope roles, benchmark salaries, estimate savings, and request introductions.
+
+- URL: https://www.hireoverseas.com
+- Language: Other
+- Provider: Hire Overseas
+- Backing: vendor
+- Tags: recruiting, hiring, remote-talent, salary-benchmarks, remote
+- Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/Hire-Overseas/hire-overseas-mcp
+- License: MIT
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://api.hireoverseas.com/mcp
 
 ### HireFerry
 

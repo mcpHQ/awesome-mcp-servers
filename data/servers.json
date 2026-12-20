@@ -22246,6 +22246,34 @@
     "backing": "vendor"
   },
   {
+    "name": "Hire Overseas",
+    "url": "https://www.hireoverseas.com",
+    "description": "Search vetted remote professionals across the Philippines, Latin America, and Africa, scope roles, benchmark salaries, estimate savings, and request introductions.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "Hire Overseas",
+    "tags": [
+      "recruiting",
+      "hiring",
+      "remote-talent",
+      "salary-benchmarks",
+      "remote"
+    ],
+    "repository": "https://github.com/Hire-Overseas/hire-overseas-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.hireoverseas.com/mcp"
+    },
+    "backing": "vendor"
+  },
+  {
     "name": "BlenderAPI",
     "url": "https://blenderapi.com/mcp",
     "description": "Hosted MCP server that preflights, quotes and renders Blender .blend scenes with Cycles on cloud NVIDIA GPUs, with a hard spend cap per render and SHA-256 verified PNG or ZIP output.",
