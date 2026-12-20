@@ -13008,6 +13008,23 @@ Hosted remote MCP server (Streamable HTTP, OAuth 2.1) for generating AI videos a
 - Auth: oauth
 - Streamable HTTP endpoint: https://mcp.makernice.com/mcp
 
+### MartLLM
+
+Make and edit pictures, and make videos, music and speech from any agent with one prepaid MartLLM account: sign in or use an API key, list models with today's price, quote a request first, then start and follow jobs.
+
+- URL: https://martllm.com/docs/mcp
+- Language: Go
+- Provider: MartLLM
+- Backing: vendor
+- Tags: image-generation, video-generation, llm, remote
+- Category: AI, Agents, and Memory
+- Repository: https://github.com/PSA-Team-source/uberllm
+- License: proprietary
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://api.martllm.com/mcp/connect
+
 ### MELRA
 
 Local MCP runtime for agent tool calls that rechecks policy and scoped approvals, verifies declared outcomes, records redacted receipts, and parks interrupted writes for reconciliation.
@@ -13988,23 +14005,6 @@ Official remote MCP server for TuneSizzle: generate AI songs and music videos, s
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://tunesizzle.com/mcp
-
-### UberLLM
-
-Generate and edit images, start and follow video and music jobs, list models with their current price, quote a request before running it, and check balance through one prepaid UberLLM API key.
-
-- URL: https://uberllm.dev/docs/mcp
-- Language: Go
-- Provider: UberLLM
-- Backing: vendor
-- Tags: image-generation, video-generation, llm, remote
-- Category: AI, Agents, and Memory
-- Repository: https://github.com/PSA-Team-source/uberllm
-- License: proprietary
-- Pricing: paid
-- Transport: streamable-http
-- Auth: api-key
-- Streamable HTTP endpoint: https://api.uberllm.dev/mcp
 
 ### ValorBrain
 

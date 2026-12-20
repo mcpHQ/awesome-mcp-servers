@@ -733,6 +733,10 @@
         "backing": "vendor"
       },
       {
+        "name": "MartLLM",
+        "backing": "vendor"
+      },
+      {
         "name": "MCPMails",
         "backing": "vendor"
       },
@@ -1572,6 +1576,10 @@
       },
       {
         "name": "Toll",
+        "backing": "vendor"
+      },
+      {
+        "name": "UberLLM",
         "backing": "vendor"
       },
       {

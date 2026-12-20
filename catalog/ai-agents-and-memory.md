@@ -206,6 +206,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `ai-video` `image-generation` `audio-generation` `media-editing` `remote`
 - **<a href="https://makernice.com/mcp/" target="_blank" rel="noopener noreferrer">Makernice</a>** `Vendor` `Other` — Hosted remote MCP server (Streamable HTTP, OAuth 2.1) for generating AI videos and images with 17 models; every job is priced in USD before it runs. (<a href="https://github.com/makernice/makernice-plugin" target="_blank" rel="noopener noreferrer">source</a>)  
   `image-generation` `video-generation` `remote` `oauth`
+- **<a href="https://martllm.com/docs/mcp" target="_blank" rel="noopener noreferrer">MartLLM</a>** `Vendor` `Go` — Make and edit pictures, and make videos, music and speech from any agent with one prepaid MartLLM account: sign in or use an API key, list models with today's price, quote a request first, then start and follow jobs. (<a href="https://github.com/PSA-Team-source/uberllm" target="_blank" rel="noopener noreferrer">source</a>)  
+  `image-generation` `video-generation` `llm` `remote`
 - **<a href="https://github.com/XAGI-Lab/melra" target="_blank" rel="noopener noreferrer">MELRA</a>** `Vendor` `TypeScript` — Local MCP runtime for agent tool calls that rechecks policy and scoped approvals, verifies declared outcomes, records redacted receipts, and parks interrupted writes for reconciliation.  
   `agents` `mcp` `policy` `approvals` `recovery`
 - **<a href="https://docs.mem0.ai/platform/mem0-mcp" target="_blank" rel="noopener noreferrer">mem0 MCP Server</a>** `Vendor` `Other` — Hosted persistent memory layer for personalized agent interactions.  
@@ -342,8 +344,6 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `memory` `chat-history` `semantic-search` `local-first`
 - **<a href="https://tunesizzle.com/connect" target="_blank" rel="noopener noreferrer">TuneSizzle</a>** `Vendor` `Other` — Official remote MCP server for TuneSizzle: generate AI songs and music videos, search the public catalog, read lyrics and style tags, and manage your library; 100 free credits on signup, plans from $10/mo.  
   `music-generation` `audio` `music-video` `remote` `oauth`
-- **<a href="https://uberllm.dev/docs/mcp" target="_blank" rel="noopener noreferrer">UberLLM</a>** `Vendor` `Go` — Generate and edit images, start and follow video and music jobs, list models with their current price, quote a request before running it, and check balance through one prepaid UberLLM API key. (<a href="https://github.com/PSA-Team-source/uberllm" target="_blank" rel="noopener noreferrer">source</a>)  
-  `image-generation` `video-generation` `llm` `remote`
 - **<a href="https://github.com/ValorBrain/valorbrain-cli" target="_blank" rel="noopener noreferrer">ValorBrain</a>** `JavaScript` — Shared memory for AI agent teams over MCP: dated facts, handoffs and reusable context across agents.  
   `memory` `agent-memory` `team-memory` `handoff` `npx`
 - **<a href="https://varosity.ai/connect" target="_blank" rel="noopener noreferrer">Varosity</a>** `Vendor` `JavaScript` — Video, images, voice and music for AI agents from one account: 78 models at the provider's list price with zero markup, a daily spend cap, and no charge for failed renders. (<a href="https://github.com/varosity-ai/mcp-server" target="_blank" rel="noopener noreferrer">source</a>)  
