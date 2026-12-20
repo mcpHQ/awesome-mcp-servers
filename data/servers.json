@@ -21893,6 +21893,35 @@
     "backing": "vendor"
   },
   {
+    "name": "QRdx",
+    "url": "https://qrdx.dev/docs/developers/mcp",
+    "description": "Designs styled QR codes and barcodes, scores how well each design scans, and returns SVG and PNG. Most tools need no account or key.",
+    "category": "utilities-and-examples",
+    "language": "TypeScript",
+    "provider": "QRdx",
+    "tags": [
+      "qr-code",
+      "barcode",
+      "design",
+      "remote"
+    ],
+    "repository": "https://github.com/qrdxinc/qrdx",
+    "license": "AGPL-3.0",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.qrdx.dev/mcp"
+    },
+    "auth": [
+      "none",
+      "oauth",
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Spacesheep",
     "url": "https://spacesheep.dev/setup",
     "description": "Publish pages your agent writes to a private, shareable URL, then read, comment on and update them.",

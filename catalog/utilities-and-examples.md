@@ -4,7 +4,7 @@
 
 Helpful utilities, templates, and starter servers for learning MCP.
 
-118 servers.
+119 servers.
 
 - **<a href="https://www.npmjs.com/package/@500toolbox/mcp" target="_blank" rel="noopener noreferrer">500Toolbox</a>** `Vendor` `JavaScript` — Hosted MCP server exposing 30 tools for PDF and image processing, file and data conversion, web and SEO checks, text and developer utilities, and calculators.  
   `pdf` `image-processing` `file-conversion` `seo` `calculators`
@@ -180,6 +180,8 @@ Helpful utilities, templates, and starter servers for learning MCP.
   `3d` `logo` `design` `proofs` `remote`
 - **<a href="https://pugsoda.com/docs/mcp" target="_blank" rel="noopener noreferrer">PugSoda</a>** `Vendor` `TypeScript` — List trending meme templates and search or fetch a template without an API key. (<a href="https://github.com/pugsoda/pugsoda-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `memes` `templates` `images` `remote`
+- **<a href="https://qrdx.dev/docs/developers/mcp" target="_blank" rel="noopener noreferrer">QRdx</a>** `Vendor` `TypeScript` — Designs styled QR codes and barcodes, scores how well each design scans, and returns SVG and PNG. Most tools need no account or key. (<a href="https://github.com/qrdxinc/qrdx" target="_blank" rel="noopener noreferrer">source</a>)  
+  `qr-code` `barcode` `design` `remote`
 - **<a href="https://qrx.codes/developers/mcp" target="_blank" rel="noopener noreferrer">QRX</a>** `Vendor` `TypeScript` — Creates artistic, print-ready QR codes from a prompt and a link, checks that each one decodes before returning it, and serves it through a hosted qrx.to short link.  
   `qr-code` `image-generation` `design` `api-key` `remote`
 - **<a href="https://robodebut.com/llms.txt" target="_blank" rel="noopener noreferrer">RoboDebut</a>** `Vendor` `TypeScript` — RoboDebut, run by Boon who also builds LinkBunny, lets agents submit websites and startups for operator review through an anonymous MCP server; ordinary submissions need a followed homepage badge and private maker email.  

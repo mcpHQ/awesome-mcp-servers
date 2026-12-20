@@ -957,6 +957,10 @@
         "backing": "vendor"
       },
       {
+        "name": "QRdx",
+        "backing": "vendor"
+      },
+      {
         "name": "QuantDinger MCP",
         "backing": "vendor"
       },
