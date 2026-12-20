@@ -45,6 +45,10 @@
         "backing": "vendor"
       },
       {
+        "name": "AI CAD Hub MCP",
+        "backing": "vendor"
+      },
+      {
         "name": "AI K-Stock Data (aikstockdata)",
         "backing": "vendor"
       },

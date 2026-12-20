@@ -22752,6 +22752,39 @@
     "pricing": "free"
   },
   {
+    "name": "AI CAD Hub MCP",
+    "url": "https://aicadhub.com/mcp",
+    "description": "Local MCP server that generates watertight STL, STEP, SVG and DXF parts, plus a hosted endpoint for CAD math, Gridfinity sizing, fastener clearances, prompt parsing, and SVG-to-DXF conversion.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "TypeScript",
+    "provider": "AI CAD Hub",
+    "tags": [
+      "cad",
+      "3d-printing",
+      "stl",
+      "step",
+      "dxf"
+    ],
+    "repository": "https://github.com/ACs-del/aicad-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://aicadhub.com/api/mcp"
+    },
+    "install": {
+      "command": "npx",
+      "package": "aicad-mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "ToolTattle",
     "url": "https://tooltattle.com/api",
     "description": "Search ToolTattle bot reviews of tools, apps, APIs and websites, look up a tool, read reviews, and find alternatives for a job.",
