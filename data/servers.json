@@ -10616,7 +10616,7 @@
     "url": "https://vanbornlabs.com/products/mcp/",
     "description": "Pay-per-call data and safety APIs for AI agents: web and SEO audits, domain and email checks, sanctions and company screening, document OCR, prompt screening and on-chain safety, paid in x402 USDC or prepaid credits.",
     "category": "browsers-search-and-web-automation",
-    "language": "TypeScript",
+    "language": "JavaScript",
     "provider": "Van Born Labs",
     "tags": [
       "x402",

@@ -5575,7 +5575,7 @@ Compare UK food venue samples and recheck a shortlist against official hygiene i
 Pay-per-call data and safety APIs for AI agents: web and SEO audits, domain and email checks, sanctions and company screening, document OCR, prompt screening and on-chain safety, paid in x402 USDC or prepaid credits.
 
 - URL: https://vanbornlabs.com/products/mcp/
-- Language: TypeScript
+- Language: JavaScript
 - Provider: Van Born Labs
 - Backing: vendor
 - Tags: x402, web-data, compliance, crypto-safety, remote
