@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1846 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1847 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -25737,6 +25737,22 @@ Written prayers for a need, Bible verses by subject, and Christian articles on f
 - Auth: none
 - Verified: 2026-11-20
 - Streamable HTTP endpoint: https://christianpure.com/wp-json/christianpure-connector/v1/mcp
+
+### Chroma Audio
+
+Search 24 native Windows VST3/VST2 audio plugins (2 free forever), build DAW signal chains, calculate bundle quotes, and verify SHA-256 checksums across 6 read-only tools.
+
+- URL: https://github.com/haidood/chroma-audio-mcp
+- Language: JavaScript
+- Provider: Chroma Audio
+- Backing: vendor
+- Tags: audio, vst, music-production, remote
+- Category: Utilities and Examples
+- License: MIT
+- Pricing: freemium
+- Transport: streamable-http, stdio
+- Auth: none
+- Streamable HTTP endpoint: https://chroma-cdn.chromaaudio.workers.dev/mcp
 
 ### ClockCC
 
