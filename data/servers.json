@@ -21867,6 +21867,32 @@
     "backing": "community"
   },
   {
+    "name": "Indian Opinion",
+    "url": "https://github.com/IndianOpinion/mcp",
+    "description": "Search news briefs from 600+ Indian outlets, compare coverage and retrieve links to original reporting.",
+    "category": "browsers-search-and-web-automation",
+    "language": "JavaScript",
+    "provider": "Indian Opinion",
+    "tags": [
+      "news",
+      "india",
+      "search"
+    ],
+    "repository": "https://github.com/IndianOpinion/mcp",
+    "license": "MIT",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://indianopinion.org/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "BWiz ONE",
     "url": "https://one.bwiz.se/mcp-docs",
     "description": "Official hosted MCP server for BWiz ONE, a Swedish business system for small companies: bookkeeping, invoicing, payroll, projects/time reporting and CRM, with Bearer API key authentication.",
@@ -25382,31 +25408,6 @@
     ],
     "verified": "2026-12-19",
     "backing": "vendor"
-  },
-  {
-    "name": "Indian Opinion",
-    "url": "https://github.com/IndianOpinion/mcp",
-    "description": "Search news briefs from 600+ Indian outlets, compare coverage and retrieve links to original reporting.",
-    "category": "browsers-search-and-web-automation",
-    "language": "JavaScript",
-    "provider": "Indian Opinion",
-    "tags": [
-      "news",
-      "india",
-      "search"
-    ],
-    "official": true,
-    "repository": "https://github.com/IndianOpinion/mcp",
-    "license": "MIT",
-    "transport": [
-      "streamable-http"
-    ],
-    "endpoints": {
-      "streamableHttp": "https://indianopinion.org/mcp"
-    },
-    "auth": [
-      "none"
-    ]
   },
   {
     "name": "Semgrep MCP Server",
