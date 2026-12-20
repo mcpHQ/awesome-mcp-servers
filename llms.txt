@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1893 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1894 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1949,6 +1949,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 
 - [Atlas Verified](https://atlasverified.ai): Verify suppliers and certifications, review trade documents, and track shipments across global trade and logistics through Atlas Verified’s hosted MCP endpoint. (TypeScript, vendor)
 - [CarrierShield MCP](https://carriershield.velagridlabs.com): Verify U.S. DOT / FMCSA motor carriers, search by name or state, and batch-screen double-brokering risk signals from live FMCSA census, insurance, revocation, and crash data. (TypeScript, vendor)
+- [DOT Verdict](https://dotverdict.com/docs): Free hosted read-only MCP server for U.S. FMCSA motor carrier census and authority checks, DOL OSHA establishment citations, and USCG vessel documentation lookups. (Other, vendor)
 - [ForthMatch 3PL Directory](https://forthmatch.io/): Remote MCP server for searching a free 3PL fulfillment directory and requesting quotes across the US, Canada, the UK, Europe, and Australia. (Other, vendor)
 - [ForthRoute Returns](https://forthroute.io/): Shopify returns triage, exchange retention modeling, and multi-carrier return label diagnostics remote MCP server. (Other, vendor)
 - [ForthSource Supplier Intel](https://forthsource.io/): Factory sourcing, supplier risk verification, and landed-cost margin calculator remote MCP server for ecommerce brands. (Other, vendor)

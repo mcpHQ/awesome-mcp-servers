@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1893 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1894 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -28013,6 +28013,23 @@ Verify U.S. DOT / FMCSA motor carriers, search by name or state, and batch-scree
 - Pricing: free
 - Transport: stdio
 - Auth: none
+
+### DOT Verdict
+
+Free hosted read-only MCP server for U.S. FMCSA motor carrier census and authority checks, DOL OSHA establishment citations, and USCG vessel documentation lookups.
+
+- URL: https://dotverdict.com/docs
+- Language: Other
+- Provider: DOT Verdict
+- Backing: vendor
+- Tags: fmcsa, osha, uscg, compliance, remote
+- Category: Logistics and Shipping
+- Repository: https://github.com/StoicEnso/dotverdict-mcp
+- License: MIT
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: none, api-key
+- Streamable HTTP endpoint: https://dotverdict.com/mcp
 
 ### ForthMatch 3PL Directory
 

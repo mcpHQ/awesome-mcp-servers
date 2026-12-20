@@ -313,6 +313,10 @@
         "backing": "vendor"
       },
       {
+        "name": "DOT Verdict",
+        "backing": "vendor"
+      },
+      {
         "name": "Drug Patent Expiration Tracker by Ghost Reports",
         "backing": "vendor"
       },
