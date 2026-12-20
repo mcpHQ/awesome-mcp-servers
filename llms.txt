@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1813 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1814 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -956,6 +956,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Raploom MCP](https://raploom.com/llms.txt): List rap-video stages and examples, draft four lyric lines, and create or read unpaid original-character video orders. (TypeScript, vendor)
 - [ReadShore](https://readshore.app/connect-ai-assistants/): Search, read and save to your own ReadShore read-later library: summaries, analysis and original text with numbered passages for citation. Adds links only; cannot delete. (TypeScript, vendor)
 - [recall (fainir)](https://github.com/fainir/recall): Reads and writes Claude Code's auto memory, Markdown files with wiki-links, so Codex, Cursor and other agents share the same memories over MCP or from code. (JavaScript)
+- [Relational Identity Structure (RIS)](https://github.com/antofallea/relational-identity-structure): Local Python entity-resolution graph engine and stdio MCP server representing entity identity via deterministic weighted relational hash signatures for similarity search, comparison, and merging. (Python)
 - [RocketRide](https://docs.rocketride.ai): Build, test, and run AI agents and MCP tools from Python, TypeScript, a CLI, or the hosted RocketRide MCP server. (Python, vendor)
 - [RoomLab.app](https://roomlab.app/en/mcp): Hosted MCP server for AI virtual staging, room restyling, decluttering, furniture and material swaps, architectural renders and room videos from your own photos, with OAuth sign-in to a RoomLab.app account and its credits. (JavaScript, vendor)
 - [RPG AI Selfie](https://rpgaiselfie.com/connect): Official remote MCP server for RPG AI Selfie: generate face-locked fantasy RPG portraits across 39+ races, 30 classes, and 8 poses, manage selfie pools, and track jobs; free preview, gold packs from $19, plans from $6.99/mo. (Other, vendor)

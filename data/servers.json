@@ -26742,6 +26742,35 @@
     "backing": "vendor"
   },
   {
+    "name": "Relational Identity Structure (RIS)",
+    "url": "https://github.com/antofallea/relational-identity-structure",
+    "description": "Local Python entity-resolution graph engine and stdio MCP server representing entity identity via deterministic weighted relational hash signatures for similarity search, comparison, and merging.",
+    "category": "ai-agents-and-memory",
+    "language": "Python",
+    "provider": "antofallea",
+    "tags": [
+      "entity-resolution",
+      "knowledge-graph",
+      "deduplication",
+      "memory",
+      "stdio"
+    ],
+    "backing": "community",
+    "repository": "https://github.com/antofallea/relational-identity-structure",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "pip",
+      "package": "git+https://github.com/antofallea/relational-identity-structure.git"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "UI Verify MCP Server",
     "url": "https://uiverify.ai/docs/triage-with-your-agent",
     "description": "Review a pull request's visual diffs, read the AI judge's verdict on each change, and accept new baselines in UI Verify from a coding agent.",
