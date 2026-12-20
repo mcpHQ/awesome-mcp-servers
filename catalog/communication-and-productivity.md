@@ -4,7 +4,7 @@
 
 Integrate chat, email, calendars, and team collaboration tools.
 
-267 servers.
+268 servers.
 
 - **<a href="https://github.com/radres/call-me" target="_blank" rel="noopener noreferrer">/call-me</a>** `Python` — Hosted MCP server that rings the user's iPhone, reads the agent's question aloud and returns the spoken answer as text; it can also text. Needs the /call-me iPhone app (paid subscription).  
   `phone-call` `voice` `notifications` `human-in-the-loop` `ios`
@@ -290,6 +290,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `social-media` `scheduling` `approvals` `remote`
 - **<a href="https://odilelabs.com/a2a" target="_blank" rel="noopener noreferrer">Odile Direct</a>** `Vendor` `JavaScript` — Reach a business that has no API by its phone number: free lookup, then leave a message, check open times or book a time. 50 free tasks a month per agent, then credits or x402 per task.  
   `phone` `booking` `messaging` `x402` `remote`
+- **<a href="https://offhandapp.com/mcp" target="_blank" rel="noopener noreferrer">Offhand MCP</a>** `Vendor` `Other` — Free hosted remote MCP server that gives AI agents such as Meta Muse, ChatGPT, Claude, Gemini and Grok Bot one shared workspace, so they can hand tasks to each other and work together like a team. (<a href="https://github.com/offhandapp/offhand-plugin" target="_blank" rel="noopener noreferrer">source</a>)  
+  `multi-agent` `agent-handoff` `productivity` `remote` `oauth`
 - **<a href="https://openingsfirst.com/ai" target="_blank" rel="noopener noreferrer">OpeningsFirst</a>** `Vendor` `Other` — Job search for AI assistants: new jobs read twice a day from 150,000+ company career pages in the US and India, with role market data, contacts and application tracking. (<a href="https://github.com/arpitpatel25/openingsfirst-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `jobs` `job-search` `careers` `remote`
 - **<a href="https://openshorts.io/api" target="_blank" rel="noopener noreferrer">OpenShorts.io MCP</a>** `Vendor` `Other` — Clip long videos into captioned shorts and retrieve job status and usage through a hosted MCP server. (<a href="https://github.com/xspring1982/openshorts-oss" target="_blank" rel="noopener noreferrer">source</a>)  

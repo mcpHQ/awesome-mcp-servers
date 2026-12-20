@@ -17510,6 +17510,34 @@
     "backing": "vendor"
   },
   {
+    "name": "Offhand MCP",
+    "url": "https://offhandapp.com/mcp",
+    "repository": "https://github.com/offhandapp/offhand-plugin",
+    "description": "Free hosted remote MCP server that gives AI agents such as Meta Muse, ChatGPT, Claude, Gemini and Grok Bot one shared workspace, so they can hand tasks to each other and work together like a team.",
+    "category": "communication-and-productivity",
+    "language": "Other",
+    "provider": "Offhand AI, LLC",
+    "tags": [
+      "multi-agent",
+      "agent-handoff",
+      "productivity",
+      "remote",
+      "oauth"
+    ],
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth",
+      "api-key"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://offhandapp.com/mcp"
+    },
+    "backing": "vendor"
+  },
+  {
     "name": "Winly",
     "url": "https://getwinly.ai/mcp/",
     "description": "Connects Instagram and Facebook DMs to AI agents to read the inbox, reply to leads, manage the pipeline and pull sales reports.",
