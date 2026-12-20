@@ -10612,6 +10612,39 @@
     "backing": "vendor"
   },
   {
+    "name": "Van Born Labs",
+    "url": "https://vanbornlabs.com/products/mcp/",
+    "description": "Pay-per-call data and safety APIs for AI agents: web and SEO audits, domain and email checks, sanctions and company screening, document OCR, prompt screening and on-chain safety, paid in x402 USDC or prepaid credits.",
+    "category": "browsers-search-and-web-automation",
+    "language": "TypeScript",
+    "provider": "Van Born Labs",
+    "tags": [
+      "x402",
+      "web-data",
+      "compliance",
+      "crypto-safety",
+      "remote"
+    ],
+    "repository": "https://github.com/arkaduush-code/vanbornlabs-mcp",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://vanbornlabs.com/mcp"
+    },
+    "install": {
+      "command": "npx",
+      "package": "@vanbornlabs/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Domain Search King",
     "url": "https://github.com/johnsmalls22-rgb/domain-search-king-mcp",
     "description": "Suggests .com domain names and returns only those currently available to register, checked against the Verisign RDAP registry; hosted, no API key.",
