@@ -4,7 +4,7 @@
 
 Secrets, vulnerability scanning, authentication, and security operations.
 
-79 servers.
+84 servers.
 
 - **<a href="https://www.1password.dev/environments/mcp-server" target="_blank" rel="noopener noreferrer">1Password MCP Server</a>** `Vendor` `Other` — Official 1Password server for Developer Environments, secret names, and local .env mounts.  
   `secrets` `passwords` `vault`
@@ -66,6 +66,8 @@ Secrets, vulnerability scanning, authentication, and security operations.
   `reputation` `x402` `receipts` `identity` `remote`
 - **<a href="https://github.com/emirmrkaljevic/iotaudit" target="_blank" rel="noopener noreferrer">iotaudit</a>** `Python` — Local CLI and MCP server that audits IoT and smart-home devices on your own LAN: destinations, encryption, public DNS, DNS-over-TLS and DNS-over-HTTPS.  
   `security` `iot` `privacy` `dns`
+- **<a href="https://www.ip2location.io/mcp-server" target="_blank" rel="noopener noreferrer">IP2Location.io MCP Server</a>** `Vendor` `Python` — Look up IPv4 and IPv6 geolocation, ASN and network details for one or more addresses, with proxy and threat fields on eligible plans, through the hosted server or the local uvx package. (<a href="https://github.com/ip2location/mcp-ip2location-io" target="_blank" rel="noopener noreferrer">source</a>)  
+  `ip-geolocation` `asn` `proxy-detection` `network-intelligence`
 - **<a href="https://ipgeolocation.io/integrations/ipgeolocation-io-mcp" target="_blank" rel="noopener noreferrer">IPGeolocation.io MCP Server</a>** `Vendor` `TypeScript` — Look up IP geolocation, company information, ASN and network data, and security signals (VPN, proxy, Tor, bot, hosting and spam), or use tools for abuse contacts, time zones, astronomy, currency data and user-agent parsing. (<a href="https://github.com/IPGeolocation/ipgeolocation-io-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `ip-geolocation` `asn` `ip-security` `network-intelligence` `osint`
 - **<a href="https://iriscan.app/mcp" target="_blank" rel="noopener noreferrer">Iris</a>** `Vendor` `Rust` — Hosted on-chain investigations: wallet analysis, fund tracing through mixers, exchanges and instant swaps, and Solana token insiders, on Solana, EVM chains, Bitcoin and Tron. API key (10 free calls a day) or x402 per call.  
@@ -90,6 +92,8 @@ Secrets, vulnerability scanning, authentication, and security operations.
   `security` `proxy` `firewall` `optimization`
 - **<a href="https://mexcheck.com/docs/mcp" target="_blank" rel="noopener noreferrer">MexCheck</a>** `Vendor` `Elixir` — Hosted MCP server that checks Mexican RFCs (SAT, including the 69/69-B lists), CFDI invoices, CURPs (RENAPO) and INE voter IDs against the official registries.  
   `mexico` `kyc` `sat` `curp` `remote`
+- **<a href="https://netapi.com/help/mcp/" target="_blank" rel="noopener noreferrer">NetAPI</a>** `Vendor` `TypeScript` — Hosted domain and IP intelligence: checks against a compromised list, keyword search over domains registered in the last 7 days, Top 1M ranks, TLD and registrar figures, and registrar, dates and reverse IP with an account. (<a href="https://github.com/coderockers/netapi-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `domains` `threat-intelligence` `osint` `dns` `reverse-ip`
 - **<a href="https://nophi.sh/en/ai-agents" target="_blank" rel="noopener noreferrer">nophi.sh</a>** `Vendor` `Python` — Hosted MCP server for nophi.sh: run phishing simulations and security awareness training for SMBs, read results and security scores, assign courses, and check email domains and headers. (<a href="https://github.com/nophi-sh/nophish-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `phishing` `security-awareness` `email-security` `oauth` `remote`
 - **<a href="https://npmscan.com/docs/mcp" target="_blank" rel="noopener noreferrer">NPMScan</a>** `Vendor` `TypeScript` — Checks npm packages for malware, known vulnerabilities, typosquats, maintainer takeovers and risky install scripts, and audits lockfiles and SBOMs.  
@@ -116,6 +120,8 @@ Secrets, vulnerability scanning, authentication, and security operations.
   `access-links` `expiring-links` `localhost-sharing` `security`
 - **<a href="https://github.com/KhomDev/realism-gate" target="_blank" rel="noopener noreferrer">realism-gate</a>** `Rust` — Local stdio MCP and CLI that statically checks Foundry, Solana, and Move (Sui/Aptos) exploit PoC tests and binds claims to evidence. Offline; never runs the PoC.  
   `security` `static-analysis` `smart-contracts` `foundry` `solana`
+- **<a href="https://resyncsecrets.com/mcp" target="_blank" rel="noopener noreferrer">Resync</a>** `Vendor` `Other` — Official hosted MCP server for Resync team secrets on OpenBao: list projects, environments and key names, set or delete keys after a preview-and-confirm step, and read values you name.  
+  `secrets` `secrets-management` `openbao` `remote`
 - **<a href="https://safetocall.xyz" target="_blank" rel="noopener noreferrer">SafeToCall</a>** `Vendor` `Python` — Token and contract risk check for AI agents before a swap, approval or deposit: honeypot and rug-pull signals (simulated buy/sell, taxes, owner powers), recent proxy upgrades, queued timelock changes. Read-only. Not an audit. (<a href="https://github.com/AvrahamAdvisory/safetocall-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `crypto` `security` `honeypot` `rug-pull` `remote`
 - **<a href="https://github.com/scalekit-inc/scalekit-mcp-server" target="_blank" rel="noopener noreferrer">Scalekit MCP Server</a>** `Vendor` `TypeScript` — Manage Scalekit organizations, users, SSO connections, and MCP OAuth from an official hosted server.  
@@ -146,6 +152,8 @@ Secrets, vulnerability scanning, authentication, and security operations.
   `security` `prompt-injection` `scanner` `python`
 - **<a href="https://thenetworktools.com/docs/mcp" target="_blank" rel="noopener noreferrer">The Network Tools</a>** `Vendor` `TypeScript` — Hosted read-only MCP server for DNS records, MX routing, SPF/DMARC email security, HTTP security headers, and ICANN RDAP lookups.  
   `dns` `ssl` `dmarc` `security` `remote`
+- **<a href="https://txguard.aiutino-sfida.workers.dev" target="_blank" rel="noopener noreferrer">TxGuard</a>** `Vendor` `JavaScript` — Pre-sign transaction, EIP-712 signature, address/contract, and token security firewall for AI agents across 6 EVM chains + Solana with EIP-191 signed verdicts. (<a href="https://github.com/idioma/txguard" target="_blank" rel="noopener noreferrer">source</a>)  
+  `security` `web3` `evm` `solana` `x402`
 - **<a href="https://github.com/hashicorp/vault-mcp-server" target="_blank" rel="noopener noreferrer">Vault MCP Server</a>** `Vendor` `Go` — Read secrets and manage HashiCorp Vault policies via MCP.  
   `secrets` `vault` `security`
 - **<a href="https://velopact.com/code-mode" target="_blank" rel="noopener noreferrer">Velopact MCP</a>** `Vendor` `JavaScript` — Zero-knowledge e-signature MCP server for encrypted PDF signing, seal verification, and document tools, with a local stdio package and remote Code Mode endpoint. (<a href="https://github.com/AliAdil55/velopact-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
@@ -162,5 +170,7 @@ Secrets, vulnerability scanning, authentication, and security operations.
   `security` `x402` `osv` `dns-audit` `remote`
 - **<a href="https://www.wiz.io/blog/introducing-mcp-server-for-wiz" target="_blank" rel="noopener noreferrer">Wiz MCP Server</a>** `Vendor` `TypeScript` — Cloud security posture management and risk insights from Wiz.  
   `cloud-security` `cspm` `risk`
+- **<a href="https://atsp-protocol.github.io/x402-conformance/" target="_blank" rel="noopener noreferrer">x402 Conformance</a>** `Vendor` `TypeScript` — x402 payment safety checks for facilitators and paid APIs: validate a 402 answer before paying, and prove a resource server never serves content before settlement. (<a href="https://github.com/atsp-protocol/x402-conformance" target="_blank" rel="noopener noreferrer">source</a>)  
+  `x402` `payments` `security` `testing` `conformance`
 - **<a href="https://xainvault.com/docs/connect-agents" target="_blank" rel="noopener noreferrer">Xainvault</a>** `Vendor` `TypeScript` — Serves AI agent skills that were scanned, checked against company policy and approved by a person, so Claude, ChatGPT, Cursor and VS Code only load approved versions. (<a href="https://github.com/xainvault/xainvault-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `skills` `governance` `approval` `agents`

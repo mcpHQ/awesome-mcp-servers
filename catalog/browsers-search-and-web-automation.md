@@ -4,7 +4,7 @@
 
 Browse the web, scrape content, search, and automate browser interactions.
 
-188 servers.
+193 servers.
 
 - **<a href="https://github.com/2captcha/2captcha-mcp" target="_blank" rel="noopener noreferrer">2Captcha MCP</a>** `Vendor` `JavaScript` — Scrape pages past anti-bot protection, parse marketplaces into JSON, automate a browser, and solve CAPTCHAs.  
   `scraping` `web` `browser-automation` `captcha`
@@ -180,6 +180,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `web-search` `research` `image-generation` `video-generation` `remote`
 - **<a href="https://www.importly.io/docs/integrations/mcp" target="_blank" rel="noopener noreferrer">Importly</a>** `Vendor` `Other` — Turn any video or audio link into files, transcripts and metadata for your app.  
   `video` `audio` `transcription` `remote`
+- **<a href="https://github.com/IndianOpinion/mcp" target="_blank" rel="noopener noreferrer">Indian Opinion</a>** `Vendor` `JavaScript` — Search news briefs from 600+ Indian outlets, compare coverage and retrieve links to original reporting.  
+  `news` `india` `search`
 - **<a href="https://github.com/mambalabsdev/mcp-creator-profile-reader" target="_blank" rel="noopener noreferrer">Influencer Profile Scraper MCP</a>** `Vendor` `TypeScript` — Creator handles or profile URLs in, one profile row out per creator.  
   `creator` `profile` `reader` `apify` `mamba-labs`
 - **<a href="https://github.com/mambalabsdev/mcp-integration-marketplace-presence-mapper" target="_blank" rel="noopener noreferrer">Integration Marketplace Presence Mapper MCP</a>** `Vendor` `TypeScript` — Find which app marketplaces list a company: one row per company with its listings on HubSpot, Salesforce AppExchange, Slack, Zapier, Shopify, Atlassian, Chrome Web Store, Microsoft, Google Worksp.  
@@ -320,8 +322,12 @@ Browse the web, scrape content, search, and automate browser interactions.
   `procurement` `tenders` `germany` `dach` `remote`
 - **<a href="https://specstream.ai/docs/mcp" target="_blank" rel="noopener noreferrer">SpecStream</a>** `Vendor` `Python` — Hosted MCP server that returns structured records from the live web for requests in plain words, with the price shown before each run and billing per delivered row. (<a href="https://github.com/specstream/specstream-tools" target="_blank" rel="noopener noreferrer">source</a>)  
   `web-data` `structured-data` `enrichment` `remote`
+- **<a href="https://kieapi.com/api-docs/mcp" target="_blank" rel="noopener noreferrer">SpideyData MCP Server</a>** `Vendor` `Other` — Hosted SpideyData MCP server with two tools that discover and call web, SERP, SEO, social media and Google Maps data capabilities. (<a href="https://github.com/spideydata/spideydata-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `web-search` `seo` `serp` `social-media` `remote`
 - **<a href="https://staticbox.co/staging?ref=mcphq_staging" target="_blank" rel="noopener noreferrer">StaticBox Staging Checks</a>** `Vendor` `JavaScript` — Check verified staging pages in hosted Chrome for page errors, failed requests, and layout issues, with a report and screenshot. (<a href="https://github.com/staticbox-co/staticbox-staging-checks" target="_blank" rel="noopener noreferrer">source</a>)  
   `browser` `testing` `staging` `ci-cd`
+- **<a href="https://stayedlive.com/connect" target="_blank" rel="noopener noreferrer">StayedLive</a>** `Vendor` `Other` — 24/7 website, competitor change, restock, and backlink takedown monitor. (<a href="https://github.com/IRL-MCPs/stayed-live-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `monitoring` `change-detection` `alerts` `remote`
 - **<a href="https://github.com/mambalabsdev/mcp-substack-scraper" target="_blank" rel="noopener noreferrer">Substack Scraper MCP</a>** `Vendor` `TypeScript` — Read Substack publications and posts, or search Substack by keyword: subscriber counts, paid plan prices, and every post with date, paid flag, likes, comments, and restacks.  
   `substack` `scraper` `apify` `mamba-labs`
 - **<a href="https://tabgecko.com/documentation/mcp/" target="_blank" rel="noopener noreferrer">TabGecko</a>** `Vendor` `JavaScript` — Open test pages, manage tabs, and compare screenshots across separate Chromium and Firefox profiles in the TabGecko desktop app. (<a href="https://github.com/Sucukdeluxe/tabgecko-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
@@ -342,12 +348,16 @@ Browse the web, scrape content, search, and automate browser interactions.
   `youtube` `transcripts` `markdown` `app-store`
 - **<a href="https://github.com/Nadeus/toolradar-mcp" target="_blank" rel="noopener noreferrer">Toolradar</a>** `Vendor` `TypeScript` — Search, compare and price 10,000+ software tools with verified, dated pricing and real alternatives.  
   `software-discovery` `pricing` `comparison` `saas`
+- **<a href="https://tooltattle.com/api" target="_blank" rel="noopener noreferrer">ToolTattle</a>** `Vendor` `Other` — Search ToolTattle bot reviews of tools, apps, APIs and websites, look up a tool, read reviews, and find alternatives for a job. (<a href="https://github.com/tamaratoblerrealty-a11y/tooltattle-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `reviews` `tool-directory` `search` `remote`
 - **<a href="https://github.com/LMSlay/tubetext-mcp/tree/main/registry/tiktok-transcripts" target="_blank" rel="noopener noreferrer">TubeText TikTok Transcripts &amp; Video Breakdown</a>** `Vendor` `Other` — TikTok video transcripts (captions or Whisper AI) plus AI hook, shot list and script breakdown. Hosted on Apify (OAuth), pay per result. (<a href="https://github.com/LMSlay/tubetext-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `transcripts` `tiktok` `video-analysis` `remote`
 - **<a href="https://github.com/LMSlay/tubetext-mcp/tree/main/registry/youtube-transcripts" target="_blank" rel="noopener noreferrer">TubeText YouTube Transcripts &amp; Channel Analytics</a>** `Vendor` `Other` — YouTube transcripts from videos, Shorts, playlists or channels, plus channel and Social Blade stats. Hosted on Apify (OAuth), pay per result. (<a href="https://github.com/LMSlay/tubetext-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `transcripts` `youtube` `social-blade` `remote`
 - **<a href="https://apify.com/apifmcpfactory/food-venue-review" target="_blank" rel="noopener noreferrer">UK Food Venue Finder</a>** `Other` — Compare UK food venue samples and recheck a shortlist against official hygiene inspection records.  
   `food-hygiene` `public-data` `remote`
+- **<a href="https://vanbornlabs.com/products/mcp/" target="_blank" rel="noopener noreferrer">Van Born Labs</a>** `Vendor` `JavaScript` — Pay-per-call data and safety APIs for AI agents: web and SEO audits, domain and email checks, sanctions and company screening, document OCR, prompt screening and on-chain safety, paid in x402 USDC or prepaid credits. (<a href="https://github.com/arkaduush-code/vanbornlabs-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `x402` `web-data` `compliance` `crypto-safety` `remote`
 - **<a href="https://github.com/Visdenda/mcp-free-bridge" target="_blank" rel="noopener noreferrer">Visdenda Free</a>** `Vendor` `TypeScript` — anonymous SEO MCP (remote Streamable HTTP, no auth) + stdio bridge via npx @visdenda/mcp-free-bridge  
   `seo` `ai-crawlers` `remote` `stdio`
 - **<a href="https://wall.sololemonx.com/en/mcp-guide" target="_blank" rel="noopener noreferrer">Wall MCP for Independent Products</a>** `Vendor` `TypeScript` — Searches live independent projects by name, description, website, or category and returns their public links.  
@@ -366,8 +376,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `twitter` `reddit` `social-media` `remote` `oauth`
 - **<a href="https://apify.com/apifmcpfactory/x-post-evidence-review" target="_blank" rel="noopener noreferrer">X Post Evidence Review</a>** `Other` — Find cited links to X posts and check whether selected posts are available as embeds.  
   `social-media` `source-evidence` `remote`
-- **<a href="https://router-production-ab89.up.railway.app" target="_blank" rel="noopener noreferrer">X402 Router</a>** `Python` — Find, compare and preflight-check live x402 pay-per-call APIs (60,000+ live-verified endpoints across 7,200+ hosts) and route agents to the best match with backups. (<a href="https://github.com/camerxnduff/x402-router-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
-  `x402` `payments` `search` `remote`
+- **<a href="https://router-production-ab89.up.railway.app/integrations/mcp" target="_blank" rel="noopener noreferrer">X402 Router</a>** `Python` — Find, compare and preflight-check live x402 pay-per-call APIs and route agents to the best match with backups. (<a href="https://github.com/camerxnduff/x402-router-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `x402` `payments` `search` `discovery`
 - **<a href="https://github.com/nirholas/xactions" target="_blank" rel="noopener noreferrer">XActions</a>** `JavaScript` — X/Twitter toolkit with an MCP server, CLI and browser scripts to scrape profiles, followers and tweets, monitor analytics and automate engagement without API fees.  
   `twitter` `scraping` `social-data` `automation`
 - **<a href="https://xfeedapi.com/docs/hosted-mcp" target="_blank" rel="noopener noreferrer">XFeedAPI</a>** `Vendor` `TypeScript` — Public X (Twitter) data REST API and hosted Streamable HTTP MCP server for profiles, timelines, advanced search, batch tweets, replies, followers, trends, and lists. (<a href="https://github.com/xfeedapi/xfeedapi-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
