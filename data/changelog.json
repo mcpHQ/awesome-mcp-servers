@@ -5,6 +5,18 @@
     "end": "2026-12-20",
     "added": [
       {
+        "name": "60db MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Achadinho",
+        "backing": "vendor"
+      },
+      {
+        "name": "Acquill Canadian Tax",
+        "backing": "vendor"
+      },
+      {
         "name": "AdCreator AI",
         "backing": "vendor"
       },
@@ -17,11 +29,23 @@
         "backing": "vendor"
       },
       {
+        "name": "Agent Native (anc.dev)",
+        "backing": "vendor"
+      },
+      {
         "name": "AgentsChat",
         "backing": "vendor"
       },
       {
+        "name": "AgentsMCP",
+        "backing": "vendor"
+      },
+      {
         "name": "Agnost AI",
+        "backing": "vendor"
+      },
+      {
+        "name": "AI CAD Hub MCP",
         "backing": "vendor"
       },
       {
@@ -42,6 +66,10 @@
       },
       {
         "name": "AI VERIFY",
+        "backing": "vendor"
+      },
+      {
+        "name": "AIreceptionists.cc",
         "backing": "vendor"
       },
       {
@@ -81,6 +109,10 @@
         "backing": "vendor"
       },
       {
+        "name": "AuroraOval",
+        "backing": "vendor"
+      },
+      {
         "name": "Automata",
         "backing": "vendor"
       },
@@ -105,11 +137,19 @@
         "backing": "vendor"
       },
       {
+        "name": "BaroWatch",
+        "backing": "vendor"
+      },
+      {
         "name": "battle.training",
         "backing": "vendor"
       },
       {
         "name": "Best Cloud Computers",
+        "backing": "vendor"
+      },
+      {
+        "name": "BestEOR.co",
         "backing": "vendor"
       },
       {
@@ -121,11 +161,39 @@
         "backing": "vendor"
       },
       {
+        "name": "BlenderAPI",
+        "backing": "vendor"
+      },
+      {
+        "name": "BlitzGraph",
+        "backing": "vendor"
+      },
+      {
+        "name": "BlueChatBox",
+        "backing": "vendor"
+      },
+      {
+        "name": "BookWithHuman",
+        "backing": "vendor"
+      },
+      {
         "name": "Born Then",
         "backing": "vendor"
       },
       {
         "name": "Brand Sponsor Finder MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Bride To Be Finds",
+        "backing": "vendor"
+      },
+      {
+        "name": "BruneiLaws",
+        "backing": "vendor"
+      },
+      {
+        "name": "BWiz ONE",
         "backing": "vendor"
       },
       {
@@ -149,11 +217,23 @@
         "backing": "vendor"
       },
       {
+        "name": "CastTranscript MCP",
+        "backing": "vendor"
+      },
+      {
         "name": "Cazimi",
         "backing": "vendor"
       },
       {
+        "name": "Celery Agent",
+        "backing": "vendor"
+      },
+      {
         "name": "China Industry Intel",
+        "backing": "vendor"
+      },
+      {
+        "name": "Chroma Audio",
         "backing": "vendor"
       },
       {
@@ -190,6 +270,10 @@
       },
       {
         "name": "ContextNest MCP Server",
+        "backing": "vendor"
+      },
+      {
+        "name": "Cookie Consent Audit MCP",
         "backing": "vendor"
       },
       {
@@ -249,11 +333,19 @@
         "backing": "vendor"
       },
       {
+        "name": "DOT Verdict",
+        "backing": "vendor"
+      },
+      {
         "name": "Drug Patent Expiration Tracker by Ghost Reports",
         "backing": "vendor"
       },
       {
         "name": "Dryvn Pro",
+        "backing": "vendor"
+      },
+      {
+        "name": "Dutch Rental Listings MCP",
         "backing": "vendor"
       },
       {
@@ -278,6 +370,10 @@
       },
       {
         "name": "email-validation.org",
+        "backing": "vendor"
+      },
+      {
+        "name": "EORMath MCP",
         "backing": "vendor"
       },
       {
@@ -313,11 +409,19 @@
         "backing": "vendor"
       },
       {
+        "name": "FinancialDataAPIs",
+        "backing": "vendor"
+      },
+      {
         "name": "FindMyBedding",
         "backing": "vendor"
       },
       {
         "name": "FineData MCP Server",
+        "backing": "vendor"
+      },
+      {
+        "name": "FloristDrop",
         "backing": "vendor"
       },
       {
@@ -361,11 +465,23 @@
         "backing": "vendor"
       },
       {
+        "name": "FoxPlug free tools",
+        "backing": "vendor"
+      },
+      {
+        "name": "FramingBlueprint",
+        "backing": "vendor"
+      },
+      {
         "name": "Fulcra Context",
         "backing": "vendor"
       },
       {
         "name": "FullEnrich",
+        "backing": "vendor"
+      },
+      {
+        "name": "FundedThisWeek",
         "backing": "vendor"
       },
       {
@@ -385,6 +501,10 @@
         "backing": "vendor"
       },
       {
+        "name": "GetRealQuotes",
+        "backing": "vendor"
+      },
+      {
         "name": "GiftAnalyzer",
         "backing": "vendor"
       },
@@ -393,7 +513,19 @@
         "backing": "vendor"
       },
       {
+        "name": "Google Ads Transparency Monitor MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Google Trends Scraper MCP",
+        "backing": "vendor"
+      },
+      {
         "name": "Government Contract Award Monitor MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Gradually AI Benchmarks",
         "backing": "vendor"
       },
       {
@@ -433,7 +565,15 @@
         "backing": "vendor"
       },
       {
+        "name": "Hire Overseas",
+        "backing": "vendor"
+      },
+      {
         "name": "Hireex",
+        "backing": "vendor"
+      },
+      {
+        "name": "HomeFairCost MCP",
         "backing": "vendor"
       },
       {
@@ -445,7 +585,15 @@
         "backing": "vendor"
       },
       {
+        "name": "HumanCancel",
+        "backing": "vendor"
+      },
+      {
         "name": "HUMANOIDS.ORG",
+        "backing": "vendor"
+      },
+      {
+        "name": "HumanSecretShop",
         "backing": "vendor"
       },
       {
@@ -481,6 +629,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Indian Opinion",
+        "backing": "vendor"
+      },
+      {
         "name": "IndieCRM",
         "backing": "vendor"
       },
@@ -489,7 +641,23 @@
         "backing": "vendor"
       },
       {
+        "name": "Influencer Change Monitor MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Influencer Finder MCP",
+        "backing": "vendor"
+      },
+      {
         "name": "Influencer Profile Scraper MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Influencer Talent Agency Lookup MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "InkCardHQ",
         "backing": "vendor"
       },
       {
@@ -505,7 +673,15 @@
         "backing": "vendor"
       },
       {
+        "name": "Inventory Management - ILP",
+        "backing": "vendor"
+      },
+      {
         "name": "ion7",
+        "backing": "vendor"
+      },
+      {
+        "name": "IP2Location.io MCP Server",
         "backing": "vendor"
       },
       {
@@ -526,6 +702,10 @@
       },
       {
         "name": "JustBacked",
+        "backing": "vendor"
+      },
+      {
+        "name": "Keepall",
         "backing": "vendor"
       },
       {
@@ -561,11 +741,27 @@
         "backing": "vendor"
       },
       {
+        "name": "Launch Directory List Builder MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Laws.sg",
+        "backing": "vendor"
+      },
+      {
         "name": "Layer Guard",
         "backing": "vendor"
       },
       {
         "name": "Lead Scorer",
+        "backing": "vendor"
+      },
+      {
+        "name": "Leilão de Imóveis Brasil",
+        "backing": "vendor"
+      },
+      {
+        "name": "LevelPDF MCP",
         "backing": "vendor"
       },
       {
@@ -585,7 +781,19 @@
         "backing": "vendor"
       },
       {
+        "name": "Local Rank Map Pack Tracker MCP",
+        "backing": "vendor"
+      },
+      {
         "name": "Lodol",
+        "backing": "vendor"
+      },
+      {
+        "name": "Longevity World Cup",
+        "backing": "vendor"
+      },
+      {
+        "name": "Lookalike Company Finder MCP",
         "backing": "vendor"
       },
       {
@@ -597,11 +805,23 @@
         "backing": "vendor"
       },
       {
+        "name": "MailProof",
+        "backing": "vendor"
+      },
+      {
         "name": "MakersMCP",
         "backing": "vendor"
       },
       {
+        "name": "Manufacturer Supplier Finder MCP",
+        "backing": "vendor"
+      },
+      {
         "name": "MARBLE.SUPPLY",
+        "backing": "vendor"
+      },
+      {
+        "name": "MartLLM",
         "backing": "vendor"
       },
       {
@@ -629,6 +849,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Mimon",
+        "backing": "vendor"
+      },
+      {
         "name": "Mini Glass Bottle — Cosmetic & Perfume Packaging MCP",
         "backing": "vendor"
       },
@@ -649,6 +873,10 @@
         "backing": "vendor"
       },
       {
+        "name": "MyLaw.my",
+        "backing": "vendor"
+      },
+      {
         "name": "Myrlin Studio",
         "backing": "vendor"
       },
@@ -657,7 +885,23 @@
         "backing": "vendor"
       },
       {
+        "name": "NetAPI",
+        "backing": "vendor"
+      },
+      {
+        "name": "New Company Registrations Feed MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "New Hire Finder MCP",
+        "backing": "vendor"
+      },
+      {
         "name": "News Media Mention Monitor MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Newsletter Sponsor Tracker MCP",
         "backing": "vendor"
       },
       {
@@ -674,6 +918,10 @@
       },
       {
         "name": "Nordtally",
+        "backing": "vendor"
+      },
+      {
+        "name": "Notifly",
         "backing": "vendor"
       },
       {
@@ -705,6 +953,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Open Shop",
+        "backing": "vendor"
+      },
+      {
         "name": "OpenClips MCP",
         "backing": "vendor"
       },
@@ -718,6 +970,10 @@
       },
       {
         "name": "Overdrive Lab",
+        "backing": "vendor"
+      },
+      {
+        "name": "OverseasSalary",
         "backing": "vendor"
       },
       {
@@ -738,6 +994,14 @@
       },
       {
         "name": "papergarden",
+        "backing": "vendor"
+      },
+      {
+        "name": "ParcelPermit",
+        "backing": "vendor"
+      },
+      {
+        "name": "Pasal.id",
         "backing": "vendor"
       },
       {
@@ -773,6 +1037,10 @@
         "backing": "vendor"
       },
       {
+        "name": "PNL",
+        "backing": "vendor"
+      },
+      {
         "name": "Podcast Guest Host Finder MCP",
         "backing": "vendor"
       },
@@ -785,7 +1053,15 @@
         "backing": "vendor"
       },
       {
+        "name": "PortalFiler",
+        "backing": "vendor"
+      },
+      {
         "name": "posterly",
+        "backing": "vendor"
+      },
+      {
+        "name": "PostEscrow",
         "backing": "vendor"
       },
       {
@@ -797,11 +1073,19 @@
         "backing": "vendor"
       },
       {
+        "name": "PrintDropHQ",
+        "backing": "vendor"
+      },
+      {
         "name": "Product Hunt Launches Feed MCP",
         "backing": "vendor"
       },
       {
         "name": "Product Metrics",
+        "backing": "vendor"
+      },
+      {
+        "name": "promotedby.ai",
         "backing": "vendor"
       },
       {
@@ -857,6 +1141,10 @@
         "backing": "vendor"
       },
       {
+        "name": "QRdx",
+        "backing": "vendor"
+      },
+      {
         "name": "QuantDinger MCP",
         "backing": "vendor"
       },
@@ -877,7 +1165,19 @@
         "backing": "vendor"
       },
       {
+        "name": "RealUserQA",
+        "backing": "vendor"
+      },
+      {
         "name": "ReBrandOS",
+        "backing": "vendor"
+      },
+      {
+        "name": "Recent Funding Rounds Feed MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Reddit Brand Presence Mapper MCP",
         "backing": "vendor"
       },
       {
@@ -902,6 +1202,18 @@
       },
       {
         "name": "Research Agent by Nova (CIVAI)",
+        "backing": "vendor"
+      },
+      {
+        "name": "Research Topic Institutions Authors MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Resync",
+        "backing": "vendor"
+      },
+      {
+        "name": "Review Platform Reputation Enricher MCP",
         "backing": "vendor"
       },
       {
@@ -941,11 +1253,19 @@
         "backing": "vendor"
       },
       {
+        "name": "Screenery",
+        "backing": "vendor"
+      },
+      {
         "name": "Scriptsold",
         "backing": "vendor"
       },
       {
         "name": "SDSentry",
+        "backing": "vendor"
+      },
+      {
+        "name": "SealedIn MCP",
         "backing": "vendor"
       },
       {
@@ -961,7 +1281,15 @@
         "backing": "vendor"
       },
       {
+        "name": "Semrush Domain Metrics MCP",
+        "backing": "vendor"
+      },
+      {
         "name": "Sendaro",
+        "backing": "vendor"
+      },
+      {
+        "name": "SendRealInk",
         "backing": "vendor"
       },
       {
@@ -970,6 +1298,10 @@
       },
       {
         "name": "Seventh Feed",
+        "backing": "vendor"
+      },
+      {
+        "name": "ShareMyReport",
         "backing": "vendor"
       },
       {
@@ -1013,7 +1345,27 @@
         "backing": "vendor"
       },
       {
+        "name": "Spacesheep",
+        "backing": "vendor"
+      },
+      {
+        "name": "SpideyData MCP Server",
+        "backing": "vendor"
+      },
+      {
+        "name": "SriLaws",
+        "backing": "vendor"
+      },
+      {
+        "name": "StackTakt MCP",
+        "backing": "vendor"
+      },
+      {
         "name": "Stax Labs",
+        "backing": "vendor"
+      },
+      {
+        "name": "StayedLive",
         "backing": "vendor"
       },
       {
@@ -1034,6 +1386,10 @@
       },
       {
         "name": "Strong Tower Consulting Freight & AI",
+        "backing": "vendor"
+      },
+      {
+        "name": "SubmitMyDir",
         "backing": "vendor"
       },
       {
@@ -1081,6 +1437,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Tennis Match Data MCP",
+        "backing": "vendor"
+      },
+      {
         "name": "TestedPromos",
         "backing": "vendor"
       },
@@ -1106,6 +1466,10 @@
       },
       {
         "name": "TiHub",
+        "backing": "vendor"
+      },
+      {
+        "name": "ToolTattle",
         "backing": "vendor"
       },
       {
@@ -1137,6 +1501,18 @@
         "backing": "vendor"
       },
       {
+        "name": "Turbofy",
+        "backing": "vendor"
+      },
+      {
+        "name": "TwoCut Calculators",
+        "backing": "vendor"
+      },
+      {
+        "name": "TxGuard",
+        "backing": "vendor"
+      },
+      {
         "name": "Typeza",
         "backing": "vendor"
       },
@@ -1150,6 +1526,14 @@
       },
       {
         "name": "Voicefinder",
+        "backing": "vendor"
+      },
+      {
+        "name": "VoltPass",
+        "backing": "vendor"
+      },
+      {
+        "name": "VOYGR: Local Business Leads",
         "backing": "vendor"
       },
       {
@@ -1202,6 +1586,10 @@
       },
       {
         "name": "XFeedAPI",
+        "backing": "vendor"
+      },
+      {
+        "name": "XRechnung Pro",
         "backing": "vendor"
       },
       {
@@ -1332,6 +1720,10 @@
       },
       {
         "name": "Toll",
+        "backing": "vendor"
+      },
+      {
+        "name": "UberLLM",
         "backing": "vendor"
       },
       {
