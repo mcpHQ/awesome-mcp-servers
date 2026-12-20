@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-393 servers.
+394 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -310,6 +310,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `sales` `enrichment` `b2b` `contacts` `remote`
 - **<a href="https://fundedlytics.com/developers/mcp" target="_blank" rel="noopener noreferrer">Fundedlytics</a>** `Vendor` `TypeScript` — Read-only prop firm data: payouts counted from public blockchain transfers, firm rules side by side, a dated rule-change log and rule checks for a set of trades, each result with its source link.  
   `finance` `trading` `prop-firms` `payouts` `blockchain`
+- **<a href="https://fundedthisweek.com/" target="_blank" rel="noopener noreferrer">FundedThisWeek</a>** `Vendor` `Python` — Zero-dependency Python MCP server exposing daily verified U.S. SEC EDGAR Form D operating startup raises with fund noise stripped and live ATS hiring counts. (<a href="https://github.com/DPWonder/fundedthisweek-open-data" target="_blank" rel="noopener noreferrer">source</a>)  
+  `sec-edgar` `startup-funding` `form-d` `venture-capital` `stdio`
 - **<a href="https://gc-airporttransfers.com.au/ai-agent-gateway/" target="_blank" rel="noopener noreferrer">GC Airport Transfers</a>** `Vendor` `PHP` — Private fixed-price airport and cruise transfers for Gold Coast, Brisbane and Byron Bay: live quotes, availability checks, and operator-confirmed booking requests. (<a href="https://github.com/neild1971-maker/gc-airport-transfers-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `travel` `airport-transfers` `booking` `remote` `oauth`
 - **<a href="https://developer.genaya.com/mcp" target="_blank" rel="noopener noreferrer">Genaya Connect</a>** `Vendor` `JavaScript` — Hosted MCP server for Genaya, an operations app for service businesses: ask about appointments, clients, invoices, calls and tasks, and prepare changes that run only after the member confirms them.  
