@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1924 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1925 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -13803,6 +13803,22 @@ Reads and writes Claude Code's auto memory, Markdown files with wiki-links, so C
 - License: MIT
 - Transport: stdio
 - Install: npx @fainir/recall
+
+### Relational Identity Structure (RIS)
+
+Local Python entity-resolution graph engine and stdio MCP server representing entity identity via deterministic weighted relational hash signatures for similarity search, comparison, and merging.
+
+- URL: https://github.com/antofallea/relational-identity-structure
+- Language: Python
+- Provider: antofallea
+- Backing: community
+- Tags: entity-resolution, knowledge-graph, deduplication, memory, stdio
+- Category: AI, Agents, and Memory
+- License: MIT
+- Pricing: free
+- Transport: stdio
+- Auth: none
+- Install: pip git+https://github.com/antofallea/relational-identity-structure.git
 
 ### RocketRide
 

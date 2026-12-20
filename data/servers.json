@@ -22896,6 +22896,35 @@
     ]
   },
   {
+    "name": "Relational Identity Structure (RIS)",
+    "url": "https://github.com/antofallea/relational-identity-structure",
+    "description": "Local Python entity-resolution graph engine and stdio MCP server representing entity identity via deterministic weighted relational hash signatures for similarity search, comparison, and merging.",
+    "category": "ai-agents-and-memory",
+    "language": "Python",
+    "provider": "antofallea",
+    "tags": [
+      "entity-resolution",
+      "knowledge-graph",
+      "deduplication",
+      "memory",
+      "stdio"
+    ],
+    "backing": "community",
+    "repository": "https://github.com/antofallea/relational-identity-structure",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "pip",
+      "package": "git+https://github.com/antofallea/relational-identity-structure.git"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Appcanto",
     "url": "https://appcanto.com/en",
     "description": "Hosted MCP server for App Store Connect, Google Play, AdMob, AdSense, and GA4 analytics: query revenue, estimated payouts, 175-country chart ranks, ASO keywords, reviews, and subscriptions.",

@@ -4,7 +4,7 @@
 
 LLM bridges, agent orchestration, RAG, and persistent memory layers.
 
-184 servers.
+185 servers.
 
 - **<a href="https://docs.60db.ai/mcp-server/introduction" target="_blank" rel="noopener noreferrer">60db MCP</a>** `Vendor` `TypeScript` — Text-to-speech, speech-to-text with speaker diarization, voice cloning, persistent agent memory with document upload, and usage tracking for the 60db voice AI platform. (<a href="https://github.com/60db-ai/mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `voice` `text-to-speech` `speech-to-text` `memory` `remote`
@@ -292,6 +292,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `read-later` `knowledge` `reading` `remote`
 - **<a href="https://github.com/fainir/recall" target="_blank" rel="noopener noreferrer">recall (fainir)</a>** `JavaScript` — Reads and writes Claude Code's auto memory, Markdown files with wiki-links, so Codex, Cursor and other agents share the same memories over MCP or from code.  
   `memory` `claude-code` `codex` `markdown` `local`
+- **<a href="https://github.com/antofallea/relational-identity-structure" target="_blank" rel="noopener noreferrer">Relational Identity Structure (RIS)</a>** `Python` — Local Python entity-resolution graph engine and stdio MCP server representing entity identity via deterministic weighted relational hash signatures for similarity search, comparison, and merging.  
+  `entity-resolution` `knowledge-graph` `deduplication` `memory` `stdio`
 - **<a href="https://docs.rocketride.ai" target="_blank" rel="noopener noreferrer">RocketRide</a>** `Vendor` `Python` — Build, test, and run AI agents and MCP tools from Python, TypeScript, a CLI, or the hosted RocketRide MCP server. (<a href="https://github.com/rocketride-org/rocketride-server" target="_blank" rel="noopener noreferrer">source</a>)  
   `agents` `pipelines` `runtime` `remote`
 - **<a href="https://roomlab.app/en/mcp" target="_blank" rel="noopener noreferrer">RoomLab.app</a>** `Vendor` `JavaScript` — Hosted MCP server for AI virtual staging, room restyling, decluttering, furniture and material swaps, architectural renders and room videos from your own photos, with OAuth sign-in to a RoomLab.app account and its credits.  
