@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1886 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1888 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -19850,6 +19850,23 @@ AI accounting MCP server: query your live AccountsOS books (balances, transactio
 - Transport: streamable-http
 - Streamable HTTP endpoint: https://accounts-os.com/api/mcp/plugin
 
+### Achadinho
+
+Search and compare real products for sale in Brazil with checked, dated prices, store and official-store purchase link. Read-only, 11 tools.
+
+- URL: https://ofertasachadinhos.com.br/
+- Language: Other
+- Provider: Achadinho
+- Backing: vendor
+- Tags: shopping, price-comparison, brazil, ecommerce, search
+- Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/alexgurrao/achadinho-mcp
+- License: MIT
+- Pricing: free
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://ofertasachadinhos.com.br/mcp
+
 ### Acquill Canadian Tax
 
 Canadian tax research: searches CRA guidance, reads Income Tax Act, Excise Tax Act and Regulations sections, finds court decisions, gives dated tax rates and runs 12 tax calculators.
@@ -23127,6 +23144,23 @@ Remote MCP server for small business and rental accounting: ask about your books
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://ledgorithm.com/api/mcp
+
+### Leilão de Imóveis Brasil
+
+Search real properties up for auction across Brazil with current bid, appraisal, discount, closing date and official auctioneer or bank link. Read-only, 5 tools.
+
+- URL: https://leilaodeimoveisbr.com.br/
+- Language: Other
+- Provider: Leilão de Imóveis Brasil
+- Backing: vendor
+- Tags: real-estate, auctions, brazil, property, search
+- Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/alexgurrao/leilao-de-imoveis-brasil-mcp
+- License: MIT
+- Pricing: free
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://leilaodeimoveisbr.com.br/mcp
 
 ### Lexio
 

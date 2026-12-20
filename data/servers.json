@@ -22337,6 +22337,62 @@
     "pricing": "freemium"
   },
   {
+    "name": "Achadinho",
+    "url": "https://ofertasachadinhos.com.br/",
+    "description": "Search and compare real products for sale in Brazil with checked, dated prices, store and official-store purchase link. Read-only, 11 tools.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "Achadinho",
+    "tags": [
+      "shopping",
+      "price-comparison",
+      "brazil",
+      "ecommerce",
+      "search"
+    ],
+    "repository": "https://github.com/alexgurrao/achadinho-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://ofertasachadinhos.com.br/mcp"
+    },
+    "backing": "vendor"
+  },
+  {
+    "name": "Leilão de Imóveis Brasil",
+    "url": "https://leilaodeimoveisbr.com.br/",
+    "description": "Search real properties up for auction across Brazil with current bid, appraisal, discount, closing date and official auctioneer or bank link. Read-only, 5 tools.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "Leilão de Imóveis Brasil",
+    "tags": [
+      "real-estate",
+      "auctions",
+      "brazil",
+      "property",
+      "search"
+    ],
+    "repository": "https://github.com/alexgurrao/leilao-de-imoveis-brasil-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://leilaodeimoveisbr.com.br/mcp"
+    },
+    "backing": "vendor"
+  },
+  {
     "name": "Bride To Be Finds",
     "url": "https://bridetobefinds.com/mcp",
     "description": "Remote read-only server for finding bachelorette, hen party, bridal shower and wedding products on AliExpress in any language, with prices for the delivery country and honest labels, plus the site's wedding planning guides.",
