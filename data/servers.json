@@ -21893,6 +21893,31 @@
     "backing": "vendor"
   },
   {
+    "name": "Spacesheep",
+    "url": "https://spacesheep.dev/setup",
+    "description": "Publish pages your agent writes to a private, shareable URL, then read, comment on and update them.",
+    "category": "communication-and-productivity",
+    "language": "Other",
+    "provider": "Spacesheep",
+    "tags": [
+      "publishing",
+      "pages",
+      "sharing",
+      "remote"
+    ],
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.spacesheep.dev/mcp"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "BWiz ONE",
     "url": "https://one.bwiz.se/mcp-docs",
     "description": "Official hosted MCP server for BWiz ONE, a Swedish business system for small companies: bookkeeping, invoicing, payroll, projects/time reporting and CRM, with Bearer API key authentication.",

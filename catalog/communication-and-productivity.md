@@ -4,7 +4,7 @@
 
 Integrate chat, email, calendars, and team collaboration tools.
 
-255 servers.
+256 servers.
 
 - **<a href="https://github.com/radres/call-me" target="_blank" rel="noopener noreferrer">/call-me</a>** `Python` — Hosted MCP server that rings the user's iPhone, reads the agent's question aloud and returns the spoken answer as text; it can also text. Needs the /call-me iPhone app (paid subscription).  
   `phone-call` `voice` `notifications` `human-in-the-loop` `ios`
@@ -416,6 +416,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `social-media` `content-scheduling` `video-generation` `brand-voice` `remote`
 - **<a href="https://www.spacesos.com/mcp" target="_blank" rel="noopener noreferrer">Spaces</a>** `Vendor` `Other` — Read and answer Instagram, WhatsApp, LinkedIn and Messenger chats, with pacing and recommended daily and hourly limits. (<a href="https://github.com/spacesOS-com/spaces-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `whatsapp` `instagram` `linkedin` `messenger` `remote`
+- **<a href="https://spacesheep.dev/setup" target="_blank" rel="noopener noreferrer">Spacesheep</a>** `Vendor` `Other` — Publish pages your agent writes to a private, shareable URL, then read, comment on and update them.  
+  `publishing` `pages` `sharing` `remote`
 - **<a href="https://spclips.com/connector" target="_blank" rel="noopener noreferrer">SPclips</a>** `Vendor` `TypeScript` — Turn Twitch and Kick clips into captioned 9:16 videos for TikTok, YouTube Shorts and Instagram Reels, find VOD moments from chat, edit clips in plain language, make covers and write captions.  
   `video` `twitch` `tiktok` `clips` `remote`
 - **<a href="https://spicapost.com/reference/" target="_blank" rel="noopener noreferrer">Spica Post</a>** `Vendor` `Other` — Social media scheduler for small businesses and creators: your AI assistant drafts a post per network, checks it against each network's rules, and schedules or publishes it once you approve. (<a href="https://github.com/unbowedgod/spica-post-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
