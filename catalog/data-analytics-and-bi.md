@@ -4,7 +4,7 @@
 
 Analytics platforms, monitoring, and business intelligence tooling.
 
-246 servers.
+274 servers.
 
 - **<a href="https://github.com/10ml-com/perfume-finder-mcp" target="_blank" rel="noopener noreferrer">10ML Perfume Finder</a>** `Vendor` `Other` — Free perfume knowledge for AI assistants: notes, accords and families for 6,000+ perfumes, similar scents and decant prices. Remote, read-only, no key.  
   `perfume` `fragrance` `reference-data` `remote`
@@ -42,16 +42,22 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `app-store` `aso` `reviews` `keyword-rank`
 - **<a href="https://apparent.fyi/app-analytics-mcp" target="_blank" rel="noopener noreferrer">Apparent</a>** `Vendor` `TypeScript` — Read-only remote MCP server that lets an AI agent ask in plain words how your mobile apps are doing: app changes, timelines, topics and ad campaigns.  
   `mobile-apps` `app-analytics` `read-only` `remote`
+- **<a href="https://appcanto.com/en" target="_blank" rel="noopener noreferrer">Appcanto</a>** `Vendor` `Other` — Hosted MCP server for App Store Connect, Google Play, AdMob, AdSense, and GA4 analytics: query revenue, estimated payouts, 175-country chart ranks, ASO keywords, reviews, and subscriptions. (<a href="https://github.com/Younkyum/appcanto-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `app-store` `google-play` `app-analytics` `aso` `remote`
 - **<a href="https://little7-qaq.github.io/app-store-reviews-pain-analyzer/" target="_blank" rel="noopener noreferrer">Apple App Store Reviews Pain-Point Analyzer</a>** `JavaScript` — Scrape iOS App Store reviews across 150+ storefronts with deterministic 7-bucket pain-point tagging and per-version regression detection via Apify MCP. (<a href="https://github.com/little7-qaq/app-store-reviews-pain-analyzer" target="_blank" rel="noopener noreferrer">source</a>)  
   `app-store` `ios` `reviews` `product-analytics`
 - **<a href="https://github.com/benkrasin/ats-jobs-mcp" target="_blank" rel="noopener noreferrer">ats-jobs-mcp</a>** `JavaScript` — Zero-dependency stdio server and CLI that lists and filters a company's open jobs from its public Greenhouse, Lever or Ashby job board in one normalized shape, with no API keys.  
   `jobs` `recruiting` `greenhouse` `lever` `ashby`
 - **<a href="https://github.com/KamyarTaher/attrikit-mcp" target="_blank" rel="noopener noreferrer">AttriKit</a>** `Vendor` `TypeScript` — Web-to-app attribution for iOS and Android apps that buy ads: create campaign links, import ad spend, read each campaign's scale, cut or hold call, manage Meta, TikTok and RevenueCat connections, and export installs and events.  
   `attribution` `mobile-apps` `advertising` `marketing-analytics` `api-key`
+- **<a href="https://auroraoval.com/docs" target="_blank" rel="noopener noreferrer">AuroraOval</a>** `Vendor` `Other` — Free hosted read-only MCP server fusing 10 NOAA SWPC solar wind and Kp feeds with hourly cloud cover across 500+ Northern and Southern Lights viewing hubs. (<a href="https://github.com/StoicEnso/auroraoval-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `aurora` `space-weather` `noaa` `weather` `remote`
 - **<a href="https://github.com/tuonili/b2b-intel" target="_blank" rel="noopener noreferrer">b2b-intel-mcp</a>** `Vendor` `Python` — Zero-dependency Python MCP server for daily SEC Form D funded startups, UK/EU/US government tenders, and Chrome Web Store market signals with free public previews.  
   `b2b-intel` `sec-edgar` `gov-tenders` `market-intelligence` `stdio`
 - **<a href="https://apify.com/apifmcpfactory/bankofamerica-jobs-api" target="_blank" rel="noopener noreferrer">Bank of America Jobs API</a>** `Other` — Collect Bank of America job listings as JSON or CSV, with change detection and hiring reports.  
   `job-listings` `change-detection` `remote`
+- **<a href="https://barowatch.com/docs" target="_blank" rel="noopener noreferrer">BaroWatch</a>** `Vendor` `Other` — Free hosted read-only MCP server providing 96-hour barometric pressure-drop velocity telemetry for migraine weather risk windows and local atmospheric alerts. (<a href="https://github.com/StoicEnso/barowatch-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `weather` `barometric-pressure` `migraine` `health` `remote`
 - **<a href="https://github.com/Basedash/mcp" target="_blank" rel="noopener noreferrer">Basedash MCP Server</a>** `Vendor` `Other` — Governed BI MCP. Ask questions of live company data and list workspace sources via OAuth.  
   `bi` `dashboards` `sql`
 - **<a href="https://github.com/batchdataco/batchdata-mcp-server" target="_blank" rel="noopener noreferrer">BatchData</a>** `Vendor` `Other` — Hosted MCP server for U.S. property data: property search, comps, owner skip tracing, and phone and address verification. OAuth 2.1 or API token.  
@@ -60,8 +66,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `golf` `pga` `sports` `leaderboards` `remote`
 - **<a href="https://github.com/adamgusky/blawgy-mcp" target="_blank" rel="noopener noreferrer">Blawgy</a>** `Vendor` `JavaScript` — Hosted SEO blog server that researches keywords, manages the content plan, writes and refreshes articles, reads Search Console traffic, and publishes to WordPress, Shopify, Webflow, Wix, Framer, Ghost or Duda via OAuth or API key.  
   `seo` `blogging` `content` `wordpress` `remote`
-- **<a href="https://github.com/kikiyop1101/boim-mcp" target="_blank" rel="noopener noreferrer">BOIM (보임)</a>** `Vendor` `Other` — Hosted read-only MCP server for finding Korean businesses (2.7M, all industries), public-procurement vendors (75,000+) and open public bids; no auth, free tier returns 5 results per tool.  
-  `korea` `business-directory` `public-procurement` `public-bids` `read-only`
+- **<a href="https://github.com/kikiyop1101/boim-mcp" target="_blank" rel="noopener noreferrer">BOIM (보임)</a>** `Vendor` `Other` — Hosted read-only MCP server for finding Korean businesses (2.7M+, all industries), self-registered vendor cards and traditional markets; no auth, free tier returns 5 results per tool.  
+  `korea` `business-directory` `traditional-markets` `read-only`
 - **<a href="https://getbruin.com/docs/bruin/cloud/mcp-setup.html" target="_blank" rel="noopener noreferrer">Bruin Cloud MCP</a>** `Vendor` `Other` — Hosted MCP server for Bruin Cloud to list data pipelines, inspect runs, and trigger actions from Claude, Cursor, Claude Code, or Codex via OAuth or an access token.  
   `data-pipelines` `orchestration` `remote` `oauth`
 - **<a href="https://getbruin.com/docs/bruin/getting-started/bruin-mcp.html" target="_blank" rel="noopener noreferrer">Bruin MCP</a>** `Vendor` `Go` — Local MCP server in the open-source Bruin CLI that lets agents query databases, ingest data, compare tables, and build SQL and Python data pipelines.  
@@ -94,6 +100,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `ad-library` `google-ads` `linkedin-ads` `competitor-research` `remote`
 - **<a href="https://github.com/mambalabsdev/mcp-contact-classifier" target="_blank" rel="noopener noreferrer">Contact Classifier MCP</a>** `Vendor` `TypeScript` — Contact title in, department and seniority out, with an optional check on whether the person still holds the role.  
   `contact` `classifier` `apify` `mamba-labs`
+- **<a href="https://github.com/mambalabsdev/mcp-cookie-consent-audit" target="_blank" rel="noopener noreferrer">Cookie Consent Audit MCP</a>** `Vendor` `TypeScript` — Check a website's cookie consent behavior from an EU address: consent platform, reject on the first layer, cookies and trackers before consent and after reject, and Global Privacy Control response.  
+  `cookie` `consent` `audit` `apify` `mamba-labs`
 - **<a href="https://countrymanager.app/mcp" target="_blank" rel="noopener noreferrer">countrymanager</a>** `Vendor` `TypeScript` — Hosted OAuth MCP server for App Store and Google Play reviews: filter reviews by app, country and rating, read translations, insights and per-country ratings, and draft replies in the reviewer's language that a person sends.  
   `app-store` `google-play` `app-reviews` `remote`
 - **<a href="https://coworkingview.com/en/mcp" target="_blank" rel="noopener noreferrer">CoworkingView</a>** `Vendor` `Other` — Hosted, no-key, read-only MCP server for coworking spaces, private offices and city price medians in European and UAE cities.  
@@ -120,6 +128,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `drug-patents` `fda` `patent-data` `healthcare` `remote`
 - **<a href="https://dunkapi.com" target="_blank" rel="noopener noreferrer">DunkAPI</a>** `Vendor` `JavaScript` — NBA, WNBA and college basketball: play-by-play with shot locations, box scores, ratings and sportsbook odds and player prop history. (<a href="https://github.com/noahowsh/dunkapi-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `nba` `basketball` `sports` `shot-charts` `remote`
+- **<a href="https://github.com/mambalabsdev/mcp-dutch-rental-listings" target="_blank" rel="noopener noreferrer">Dutch Rental Listings MCP</a>** `Vendor` `TypeScript` — Kamernet, HousingAnywhere, and anti-squat agency listings in one list.  
+  `dutch` `rental` `listings` `apify` `mamba-labs`
 - **<a href="https://github.com/magicSEO/eigenheim-mcp" target="_blank" rel="noopener noreferrer">Eigenheim Berlin Market Data</a>** `Vendor` `TypeScript` — Hosted, no-key, read-only MCP for Berlin real estate data: prices per m², rental yield, official land values, forecasts and listings.  
   `real-estate` `berlin` `market-data` `remote`
 - **<a href="https://apify.com/apifmcpfactory/employer-job-change-monitor" target="_blank" rel="noopener noreferrer">Employer Job Change Monitor</a>** `Other` — Review public Lever jobs entering a saved search, changing or needing a source check.  
@@ -180,6 +190,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `web-analytics` `privacy` `remote` `api-key`
 - **<a href="https://goanyapi.com" target="_blank" rel="noopener noreferrer">GoAnyAPI MCP</a>** `Vendor` `Other` — Public SEO, website and ads data for agents: traffic, domain rating and history, backlinks, keywords, Google and Bing SERP, autocomplete, Google Trends, AdSense and Google Ads Transparency. (<a href="https://github.com/GoAnyAPI/goanyapi-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `seo` `serp` `backlinks` `remote` `oauth`
+- **<a href="https://github.com/mambalabsdev/mcp-google-ads-transparency-monitor" target="_blank" rel="noopener noreferrer">Google Ads Transparency Monitor MCP</a>** `Vendor` `TypeScript` — See every Google ad a company runs: one row per ad from the Ads Transparency Center with format, first and last shown dates, creative link, and permalink, plus a company summary row with the total ad count band.  
+  `google` `ads` `transparency` `apify` `mamba-labs`
 - **<a href="https://github.com/googleapis/genai-toolbox" target="_blank" rel="noopener noreferrer">Google GenAI Toolbox</a>** `Vendor` `Go` — Connect agents to BigQuery, Cloud SQL, Spanner, and other Google data sources.  
   `bigquery` `gcp` `data`
 - **<a href="https://apify.com/apifmcpfactory/google-search-position-review" target="_blank" rel="noopener noreferrer">Google Search Position Review</a>** `Other` — Compare domain positions and leading landing pages across two comparable Google Search samples.  
@@ -188,10 +200,14 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `google-sheets` `reconciliation` `remote`
 - **<a href="https://apify.com/apifmcpfactory/google-trends-history-review" target="_blank" rel="noopener noreferrer">Google Trends History Review</a>** `JavaScript` — Compares supplied Google Trends CSVs or licensed archives for leading terms, missing periods, and source values.  
   `google-trends` `analytics` `remote`
+- **<a href="https://github.com/mambalabsdev/mcp-google-trends-scraper" target="_blank" rel="noopener noreferrer">Google Trends Scraper MCP</a>** `Vendor` `TypeScript` — Interest over time, regions, metros, and related queries per search term, with up to 5 terms compared.  
+  `google` `trends` `scraper` `apify` `mamba-labs`
 - **<a href="https://github.com/GeminiGeorge22/gov-tenders-mcp" target="_blank" rel="noopener noreferrer">Gov Tenders MCP</a>** `JavaScript` — Public-sector tenders, grants and awards (SAM.gov, Grants.gov, USAspending, UK Find a Tender, EU TED) plus Legistar city council agendas and minutes, each with its official source link.  
   `government` `tenders` `procurement` `grants`
 - **<a href="https://github.com/mambalabsdev/mcp-public-award-monitor" target="_blank" rel="noopener noreferrer">Government Contract Award Monitor MCP</a>** `Vendor` `TypeScript` — Pick a public award register and a time window, get back the companies that won public work in it.  
   `public` `award` `monitor` `apify` `mamba-labs`
+- **<a href="https://www.gradually.ai/" target="_blank" rel="noopener noreferrer">Gradually AI Benchmarks</a>** `Vendor` `Other` — Look up the Gradually Meta-Score for language models and GraduallyBench results for image generation, decisions, speech to text and text to speech. (<a href="https://github.com/blogmojo/gradually-connectors" target="_blank" rel="noopener noreferrer">source</a>)  
+  `llm` `benchmarks` `leaderboard` `ai-models`
 - **<a href="https://github.com/grafana/mcp-grafana" target="_blank" rel="noopener noreferrer">Grafana MCP Server</a>** `Vendor` `Go` — Explore Grafana dashboards, alerts, and observability data.  
   `monitoring` `dashboards` `observability`
 - **<a href="https://usegrowo.com/mcp" target="_blank" rel="noopener noreferrer">Growo child growth</a>** `Vendor` `TypeScript` — Child growth reference tools for AI assistants: WHO and CDC percentiles, BMI-for-age, birth size for gestational age, corrected age and mid-parental height. Read-only and no auth; results carry no interpretation.  
@@ -218,12 +234,20 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `healthcare` `hospital-bills` `charity-care` `public-data` `remote`
 - **<a href="https://github.com/FlicLabs/humanoids-mcp" target="_blank" rel="noopener noreferrer">HUMANOIDS.ORG</a>** `Vendor` `Other` — Zero-auth remote MCP server for humanoid robotics research: 1,640 robotics companies, 66 humanoid dossiers, 1,619 datasheet-verified parts, actuator and battery sizing, BOM audits and fleet ROI.  
   `robotics` `humanoid-robots` `hardware` `remote`
+- **<a href="https://humansecretshop.com/connect" target="_blank" rel="noopener noreferrer">HumanSecretShop</a>** `Vendor` `Other` — Authorized human QA callers test a business's own support or sales line and return written customer-experience findings. (<a href="https://github.com/IRL-MCPs/human-secret-shop-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `mystery-shopping` `competitive-intelligence` `sales` `remote`
 - **<a href="https://github.com/mambalabsdev/mcp-icp-fit-scorer" target="_blank" rel="noopener noreferrer">ICP Fit Scorer MCP</a>** `Vendor` `TypeScript` — Scores a company against your ideal customer profile with weighted signals via Apify.  
   `icp` `fit` `scorer` `apify` `mamba-labs`
 - **<a href="https://i-gaming.tools/" target="_blank" rel="noopener noreferrer">iGaming Tools</a>** `Vendor` `Other` — Read online slot specs, slot provider profiles, gambling regulators, and iGaming industry news without an API key. (<a href="https://github.com/igamingtools/igaming-tools-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `igaming` `slots` `regulators` `remote`
 - **<a href="https://improvado.io/docs-section-topic/improvado-mcp" target="_blank" rel="noopener noreferrer">Improvado MCP</a>** `Vendor` `Other` — Hosted MCP server for comparing ad spend and conversions across connected marketing sources in an Improvado workspace. Requires an Improvado account and OAuth sign-in. (<a href="https://github.com/tekliner/improvado-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `marketing` `analytics` `remote`
+- **<a href="https://github.com/mambalabsdev/mcp-creator-change-monitor" target="_blank" rel="noopener noreferrer">Influencer Change Monitor MCP</a>** `Vendor` `TypeScript` — A named list of creator handles in, one row per change since the previous run out.  
+  `creator` `change` `monitor` `apify` `mamba-labs`
+- **<a href="https://github.com/mambalabsdev/mcp-creator-finder" target="_blank" rel="noopener noreferrer">Influencer Finder MCP</a>** `Vendor` `TypeScript` — Keywords or a curated niche in, influencer handles out, one flat row per creator per platform.  
+  `creator` `finder` `apify` `mamba-labs`
+- **<a href="https://github.com/mambalabsdev/mcp-talent-agency-lookup" target="_blank" rel="noopener noreferrer">Influencer Talent Agency Lookup MCP</a>** `Vendor` `TypeScript` — Creator handles in, the talent agency behind each one out, or an agency in, its public roster out.  
+  `talent` `agency` `lookup` `apify` `mamba-labs`
 - **<a href="https://apify.com/apifmcpfactory/htf-instagram-discovery" target="_blank" rel="noopener noreferrer">Instagram Content Test Planner</a>** `Other` — Compare two public Instagram feeds, plan format tests and review three post pairs after publishing.  
   `instagram` `content-testing` `remote`
 - **<a href="https://github.com/mambalabsdev/mcp-meta-brand-presence-mapper" target="_blank" rel="noopener noreferrer">Instagram Facebook Brand Presence Mapper MCP</a>** `Vendor` `TypeScript` — Resolve a company domain to its Instagram, Threads and Facebook accounts with follower and post counts.  
@@ -248,6 +272,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `real-estate` `zoning` `urban-planning` `brazil` `remote`
 - **<a href="https://lansary.com/agents/" target="_blank" rel="noopener noreferrer">Lansary Company Intelligence</a>** `Vendor` `Other` — Hosted company intelligence on 328,886 companies across 29 sectors: dossiers, events, contracts, grants and subsidies, patents and IP, officers, filings and screening.  
   `company-intelligence` `company-data` `due-diligence` `patents` `remote`
+- **<a href="https://github.com/mambalabsdev/mcp-launch-directory-list-builder" target="_blank" rel="noopener noreferrer">Launch Directory List Builder MCP</a>** `Vendor` `TypeScript` — Ranked, live checked list of startup directories, launch sites, newsletters, and communities to submit a product to.  
+  `launch` `directory` `list` `apify` `mamba-labs`
 - **<a href="https://leadli.me/en/guides/mcp-server" target="_blank" rel="noopener noreferrer">leadli.me</a>** `Vendor` `TypeScript` — Connects AI assistants to subscriber reports and Meta/TikTok ad attribution for Telegram channels and bots, with an organization API key.  
   `telegram` `ad-attribution` `analytics` `marketing` `remote`
 - **<a href="https://linkdr.com/docs/mcp" target="_blank" rel="noopener noreferrer">LinkDR</a>** `Vendor` `TypeScript` — Domain rating and backlink research, SERP and keyword analysis, AI search visibility checks, publisher site approvals, and managed backlink ordering. (<a href="https://github.com/Illyism/linkdr-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
@@ -258,12 +284,20 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `linkedin` `change-detection` `remote`
 - **<a href="https://github.com/LLM-Pulse/llmpulse-mcp" target="_blank" rel="noopener noreferrer">LLM Pulse MCP Server</a>** `Vendor` `JavaScript` — Analyze AI search visibility, citations, sentiment, share of voice, and AI traffic.  
   `ai-visibility` `analytics` `marketing`
+- **<a href="https://github.com/thanvantuan/llms-txt-seo-auditor" target="_blank" rel="noopener noreferrer">llms-txt-seo-auditor (vn-seller-nd117-xml-mcp)</a>** `JavaScript` — Zero-dependency Technical SEO and AI-search readiness auditor (llms.txt, JSON-LD, AI crawler robots.txt, sitemap.xml) with CI/CD GitHub Action and stateless Remote MCP tools for ND 117/2025 e-commerce compliance.  
+  `seo` `llms-txt` `audit` `remote` `github-actions`
+- **<a href="https://github.com/mambalabsdev/mcp-local-rank-map-pack-tracker" target="_blank" rel="noopener noreferrer">Local Rank Map Pack Tracker MCP</a>** `Vendor` `TypeScript` — Google organic position, map pack position, and local finder position of a business for each keyword and location, searched from the location itself, with ratings, competitors, and rank change.  
+  `local` `rank` `map` `apify` `mamba-labs`
 - **<a href="https://localseodata.com/docs/mcp-server" target="_blank" rel="noopener noreferrer">Local SEO Data</a>** `Vendor` `TypeScript` — Local SEO data for agents: local pack and Maps rankings, Business Profile and reviews, citation audits, geogrid scans and AI visibility. (<a href="https://github.com/localseodata/mcp-server" target="_blank" rel="noopener noreferrer">source</a>)  
   `local-seo` `seo` `google-maps` `reviews` `geogrid`
 - **<a href="https://github.com/lognorm/lognorm-mcp" target="_blank" rel="noopener noreferrer">LogNorm</a>** `Vendor` `Other` — Hosted MCP server that hands a site's SEO/GEO growth backlog (audits, fixes, content, AI-visibility tracking) to Claude Code, Codex and Cursor via OAuth.  
   `seo` `geo` `marketing` `remote` `oauth`
 - **<a href="https://lomenanalytics.com/docs" target="_blank" rel="noopener noreferrer">Lomen Analytics</a>** `Vendor` `TypeScript` — Read-only remote MCP server for Lomen, a cookie-free website analytics service in public beta: list your sites, read 30-day traffic, top pages and sources, and ask why one day differed from usual. OAuth sign-in.  
   `web-analytics` `privacy` `remote` `oauth`
+- **<a href="https://longevityworldcup.com/plugin/support" target="_blank" rel="noopener noreferrer">Longevity World Cup</a>** `Vendor` `C#` — Explore public longevity competition standings, compare athletes and flag teams, and preview a rank from a signed age difference. (<a href="https://github.com/nopara73/LongevityWorldCup" target="_blank" rel="noopener noreferrer">source</a>)  
+  `sports` `longevity` `rankings` `open-data`
+- **<a href="https://github.com/mambalabsdev/mcp-lookalike-company-finder" target="_blank" rel="noopener noreferrer">Lookalike Company Finder MCP</a>** `Vendor` `TypeScript` — Find companies similar to your best customers or a competitor, ranked by a 0 to 100 similarity score with the evidence behind it.  
+  `lookalike` `company` `finder` `apify` `mamba-labs`
 - **<a href="https://apify.com/apifmcpfactory/lowes-jobs-api" target="_blank" rel="noopener noreferrer">Lowe's Jobs API</a>** `Other` — Collect Lowe's job listings as JSON or CSV, with change detection and hiring reports.  
   `job-listings` `change-detection` `remote`
 - **<a href="https://github.com/MadeOnSol/mcp-server-madeonsol" target="_blank" rel="noopener noreferrer">MadeOnSol MCP Server</a>** `Vendor` `TypeScript` — Solana KOL trades, wallet analytics, token and deployer intelligence, and DEX data via an API key or keyless x402 pay-per-call in USDC.  
@@ -272,6 +306,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `sales-research` `lead-enrichment` `firmographics` `apify` `local`
 - **<a href="https://www.manifoldmcp.com" target="_blank" rel="noopener noreferrer">Manifold MCP</a>** `Vendor` `Other` — An MCP for marketers that gives agents tools for SEO, AEO, socials and ads data, from keywords, backlinks and Search Console to AI answer visibility, ad libraries and social platforms, with a generous free tier.  
   `marketing` `seo` `aeo` `social-media` `remote`
+- **<a href="https://github.com/mambalabsdev/mcp-manufacturer-supplier-finder" target="_blank" rel="noopener noreferrer">Manufacturer Supplier Finder MCP</a>** `Vendor` `TypeScript` — Find manufacturers, wholesalers, and distributors for any product in 20 countries, each checked on its own website, with quoted evidence, domain, and a confidence score.  
+  `manufacturer` `supplier` `finder` `apify` `mamba-labs`
 - **<a href="https://marchesdumaroc.com/mcp" target="_blank" rel="noopener noreferrer">Marchés du Maroc</a>** `Other` — Hosted read-only MCP server for Moroccan public procurement: tenders, purchase orders, buyers, winning companies and price benchmarks. (<a href="https://github.com/walidboulanouar/marches-du-maroc-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `morocco` `public-procurement` `tenders` `public-data` `remote`
 - **<a href="https://maviapi.com/docs#mcp" target="_blank" rel="noopener noreferrer">maviapi</a>** `Vendor` `TypeScript` — The unofficial API for any website, as MCP tools: search ready site APIs, read their endpoints, call them for live structured JSON, or have a new one built. Data only; it never acts on the target sites. (<a href="https://github.com/kuzenlabs/maviapi-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
@@ -300,8 +336,14 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `germany` `real-estate` `utility-costs` `property-tax` `remote`
 - **<a href="https://github.com/netdata/netdata" target="_blank" rel="noopener noreferrer">Netdata MCP Server</a>** `Vendor` `C` — Real-time infrastructure monitoring and health metrics via MCP.  
   `monitoring` `infra` `metrics`
+- **<a href="https://github.com/mambalabsdev/mcp-new-company-registrations-feed" target="_blank" rel="noopener noreferrer">New Company Registrations Feed MCP</a>** `Vendor` `TypeScript` — Find companies newly registered in UK Companies House, Norway Brreg, Finland PRH, and France BODACC, filtered by date, industry code, activity, name, and place: one row per company with number, type, address, and industry.  
+  `new` `company` `registrations` `apify` `mamba-labs`
+- **<a href="https://github.com/mambalabsdev/mcp-new-hire-finder" target="_blank" rel="noopener noreferrer">New Hire Finder MCP</a>** `Vendor` `TypeScript` — Find the people who started a role at a company in the last few months.  
+  `new` `hire` `finder` `apify` `mamba-labs`
 - **<a href="https://github.com/GeminiGeorge22/ats-jobs-mcp" target="_blank" rel="noopener noreferrer">New Job Postings MCP (Ashby, Greenhouse, Lever, SmartRecruiters)</a>** `JavaScript` — New job postings since any date or window (24h, 7d, 30d) from Ashby, Greenhouse, Lever and SmartRecruiters job boards.  
   `jobs` `recruiting` `ats` `greenhouse`
+- **<a href="https://github.com/mambalabsdev/mcp-newsletter-sponsor-tracker" target="_blank" rel="noopener noreferrer">Newsletter Sponsor Tracker MCP</a>** `Vendor` `TypeScript` — Find who sponsors a newsletter, or which newsletters a brand sponsors, from public Substack, beehiiv, and RSS archives: sponsor, domain, placements, and issue links.  
+  `newsletter` `sponsor` `tracker` `apify` `mamba-labs`
 - **<a href="https://nichepulse.psyverse.fun" target="_blank" rel="noopener noreferrer">NichePulse x402</a>** `JavaScript` — Zero-key market demand and saturation validator scanning App Store ratings, Hacker News discussions, and npm supply for micro-SaaS opportunities. (<a href="https://github.com/gewenbo01-debug/nichepulse-x402" target="_blank" rel="noopener noreferrer">source</a>)  
   `market-research` `demand` `saas` `analytics` `remote`
 - **<a href="https://www.nimbusbci.com/mcp" target="_blank" rel="noopener noreferrer">Nimbus BCI</a>** `Vendor` `Python` — Lets AI agents build, validate, train and analyze BCI/EEG pipelines on public MOABB/BNCI datasets, with plots, BIDS export and a leaderboard. (<a href="https://github.com/nimbusbci/nimbus-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
@@ -326,6 +368,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `seo` `content` `google-search-console` `backlinks` `remote`
 - **<a href="https://github.com/pandadad0214/panda-research-tools" target="_blank" rel="noopener noreferrer">Panda Research Tools</a>** `Python` — Check citations for fake or retracted papers, format references, search OpenAlex and PubMed, find academic experts, and extract PDF tables.  
   `research` `citations` `pubmed` `openalex` `stdio`
+- **<a href="https://parcelpermit.com/docs" target="_blank" rel="noopener noreferrer">ParcelPermit</a>** `Vendor` `Other` — Free hosted read-only MCP server for public US municipal building permit lookups, contractor filing histories, and zoning summaries across major US metros. (<a href="https://github.com/StoicEnso/parcelpermit-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `building-permits` `real-estate` `open-data` `zoning` `remote`
 - **<a href="https://github.com/fdarkaou/peekpanda-mcp" target="_blank" rel="noopener noreferrer">PeekPanda</a>** `Vendor` `Other` — Hosted competitor intelligence for iOS apps: see the Meta ads an app keeps paying for, the App Store searches it ranks for and the organic posts that went viral.  
   `ios` `app-store` `aso` `ads` `remote`
 - **<a href="https://pinnfeed.io/docs/mcp" target="_blank" rel="noopener noreferrer">PinnFeed</a>** `Vendor` `Other` — Hosted Streamable HTTP MCP for live and prematch Pinnacle odds, no-vig fair prices, drops and closing lines, with a free plan. (<a href="https://github.com/pinnfeed/pinnfeed-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
@@ -358,8 +402,16 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `seo` `schema` `marketing` `remote`
 - **<a href="https://github.com/Recall-Kitchen/rk-mcp" target="_blank" rel="noopener noreferrer">Recall Kitchen</a>** `Vendor` `Go` — Hosted MCP server that searches government product recall notices from CPSC, FDA, USDA, NHTSA and Health Canada by keyword, UPC, product name or vehicle, and fetches a full notice; free API key or anonymous x402 pay-per-call.  
   `recalls` `product-safety` `government-data` `remote`
+- **<a href="https://github.com/mambalabsdev/mcp-recent-funding-rounds-feed" target="_blank" rel="noopener noreferrer">Recent Funding Rounds Feed MCP</a>** `Vendor` `TypeScript` — Find US companies that just raised private funding, from SEC Form D filings: company, domain, amount raised and offered, securities, investors count, executives and directors, address, and phone, filtered by date.  
+  `recent` `funding` `rounds` `apify` `mamba-labs`
+- **<a href="https://github.com/mambalabsdev/mcp-reddit-brand-presence-mapper" target="_blank" rel="noopener noreferrer">Reddit Brand Presence Mapper MCP</a>** `Vendor` `TypeScript` — Resolve a company domain to its subreddit and sample public mentions of the brand.  
+  `reddit` `brand` `presence` `apify` `mamba-labs`
 - **<a href="https://github.com/mambalabsdev/mcp-public-company-reporting-window-finder" target="_blank" rel="noopener noreferrer">Reporting Window Finder MCP</a>** `Vendor` `TypeScript` — A domain, ticker, ISIN, LEI or CIK in, and out comes fiscal year end, reporting cadence, the next reporting date, days to event and the open and close of an outreach window.  
   `public` `company` `reporting` `apify` `mamba-labs`
+- **<a href="https://github.com/mambalabsdev/mcp-research-topic-institutions-authors" target="_blank" rel="noopener noreferrer">Research Topic Institutions Authors MCP</a>** `Vendor` `TypeScript` — Turn a research topic into ranked institutions and authors from OpenAlex, with newest papers.  
+  `research` `topic` `institutions` `apify` `mamba-labs`
+- **<a href="https://github.com/mambalabsdev/mcp-review-platform-reputation-enricher" target="_blank" rel="noopener noreferrer">Review Platform Reputation Enricher MCP</a>** `Vendor` `TypeScript` — Resolve a company domain to its Trustpilot rating, review count and claimed status.  
+  `review` `platform` `reputation` `apify` `mamba-labs`
 - **<a href="https://riemann.wiki/about" target="_blank" rel="noopener noreferrer">Riemann Wiki</a>** `Vendor` `TypeScript` — Track claimed Riemann Hypothesis proof status, independent verifications, mathematician reactions, and daily updates. (<a href="https://github.com/RiemannWiki/riemannwiki-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `mathematics` `research` `tracker` `remote`
 - **<a href="https://rivalead.com/integrations/mcp-server" target="_blank" rel="noopener noreferrer">Rivalead</a>** `Vendor` `Python` — Track competitor pricing and product changes, compare positioning, and prepare sales battlecards with a Rivalead workspace token. (<a href="https://github.com/imiraoui/rivalead-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
@@ -380,6 +432,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `seo` `analytics` `search-console` `remote`
 - **<a href="https://github.com/searswilliam/healthcare-costs-mcp" target="_blank" rel="noopener noreferrer">Sears William U.S. Healthcare Costs</a>** `Vendor` `Other` — Read-only MCP server for published U.S. healthcare costs, including drug prices, Medicare procedure costs, hospital profiles, Marketplace networks, and denial rates.  
   `healthcare` `drug-prices` `medicare` `hospitals` `remote`
+- **<a href="https://github.com/mambalabsdev/mcp-semrush-domain-metrics" target="_blank" rel="noopener noreferrer">Semrush Domain Metrics MCP</a>** `Vendor` `TypeScript` — Return public Semrush traffic and authority metrics for a domain as rows.  
+  `semrush` `domain` `metrics` `apify` `mamba-labs`
 - **<a href="https://sensai.io/gsc/" target="_blank" rel="noopener noreferrer">SensAI GSC</a>** `Vendor` `TypeScript` — Free MCP server and CLI for read-only access to Google Search Console: list properties, query search performance, export CSV, check sitemaps and inspect indexed URLs. (<a href="https://github.com/sensai-academy/sensai-gsc" target="_blank" rel="noopener noreferrer">source</a>)  
   `google-search-console` `seo` `search-analytics` `stdio`
 - **<a href="https://github.com/CancelYourSaas/seo-mcp" target="_blank" rel="noopener noreferrer">seo-mcp</a>** `TypeScript` — SEO and AI-search ranking server: Google Search Console, GA4, Bing Webmaster and IndexNow, plus site crawling, page speed, and AI-visibility checks for ChatGPT, Claude and Perplexity.  
@@ -432,6 +486,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `fashion` `runway` `fashion-week` `models`
 - **<a href="https://apify.com/apifmcpfactory/teleperformancebenelux-jobs-api" target="_blank" rel="noopener noreferrer">Teleperformance Jobs API</a>** `Other` — Collect Teleperformance roles across Benelux and Suriname, with change detection and hiring reports.  
   `job-listings` `change-detection` `remote`
+- **<a href="https://github.com/mambalabsdev/mcp-tennis-match-data" target="_blank" rel="noopener noreferrer">Tennis Match Data MCP</a>** `Vendor` `TypeScript` — ATP and WTA results, schedules, and rankings by date as flat rows.  
+  `tennis` `match` `data` `apify` `mamba-labs`
 - **<a href="https://apify.com/apifmcpfactory/tiktok-comment-question-review" target="_blank" rel="noopener noreferrer">TikTok Comment Question Review</a>** `Other` — Rank questions found in permitted saved TikTok comments for content planning.  
   `tiktok` `content-planning` `remote`
 - **<a href="https://apify.com/apifmcpfactory/tiktok-discovery-review" target="_blank" rel="noopener noreferrer">TikTok Discovery Change Review</a>** `Other` — Compare two dated TikTok samples, with engagement changes and original source links.  
