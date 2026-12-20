@@ -22477,6 +22477,33 @@
     "backing": "vendor"
   },
   {
+    "name": "Adgent",
+    "url": "https://adgent.app/features",
+    "description": "Hosted MCP server for Google Ads and Meta Ads accounts: answers from Adgent's own record of decisions, brand memory, change history and metrics, and ad changes that run only after Adgent's approval question is answered.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "Adgent",
+    "tags": [
+      "advertising",
+      "google-ads",
+      "meta-ads",
+      "marketing",
+      "remote"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.adgent.app/mcp"
+    },
+    "license": "proprietary",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "TreatmentsWise MCP Server",
     "url": "https://mcp.treatmentswise.com/",
     "description": "Read-only comparison of US telehealth providers (weight loss/GLP-1, ED, TRT/HRT, hair loss) from TreatmentsWise's independent reviews: prices, billing cycles, cancellation and refund terms, methodology.",
