@@ -22687,6 +22687,34 @@
     }
   },
   {
+    "name": "SpideyData MCP Server",
+    "url": "https://kieapi.com/api-docs/mcp",
+    "description": "Hosted SpideyData MCP server with two tools that discover and call web, SERP, SEO, social media and Google Maps data capabilities.",
+    "category": "browsers-search-and-web-automation",
+    "language": "Other",
+    "provider": "SpideyData",
+    "tags": [
+      "web-search",
+      "seo",
+      "serp",
+      "social-media",
+      "remote"
+    ],
+    "repository": "https://github.com/spideydata/spideydata-mcp",
+    "license": "MIT",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://kieapi.com/mcp"
+    },
+    "auth": [
+      "api-key"
+    ],
+    "backing": "vendor",
+    "pricing": "freemium"
+  },
+  {
     "name": "Open Shop",
     "url": "https://buyopenshop.com/for-agents",
     "description": "Remote MCP server for the Open Shop online store for replacement parts. Lets an agent find parts matched to a specific car, garage door opener or device, check fit, quote an order, create a checkout link and check order status.",

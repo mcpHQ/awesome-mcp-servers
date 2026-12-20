@@ -4,7 +4,7 @@
 
 Browse the web, scrape content, search, and automate browser interactions.
 
-189 servers.
+190 servers.
 
 - **<a href="https://github.com/2captcha/2captcha-mcp" target="_blank" rel="noopener noreferrer">2Captcha MCP</a>** `Vendor` `JavaScript` — Scrape pages past anti-bot protection, parse marketplaces into JSON, automate a browser, and solve CAPTCHAs.  
   `scraping` `web` `browser-automation` `captcha`
@@ -322,6 +322,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `procurement` `tenders` `germany` `dach` `remote`
 - **<a href="https://specstream.ai/docs/mcp" target="_blank" rel="noopener noreferrer">SpecStream</a>** `Vendor` `Python` — Hosted MCP server that returns structured records from the live web for requests in plain words, with the price shown before each run and billing per delivered row. (<a href="https://github.com/specstream/specstream-tools" target="_blank" rel="noopener noreferrer">source</a>)  
   `web-data` `structured-data` `enrichment` `remote`
+- **<a href="https://kieapi.com/api-docs/mcp" target="_blank" rel="noopener noreferrer">SpideyData MCP Server</a>** `Vendor` `Other` — Hosted SpideyData MCP server with two tools that discover and call web, SERP, SEO, social media and Google Maps data capabilities. (<a href="https://github.com/spideydata/spideydata-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `web-search` `seo` `serp` `social-media` `remote`
 - **<a href="https://staticbox.co/staging?ref=mcphq_staging" target="_blank" rel="noopener noreferrer">StaticBox Staging Checks</a>** `Vendor` `JavaScript` — Check verified staging pages in hosted Chrome for page errors, failed requests, and layout issues, with a report and screenshot. (<a href="https://github.com/staticbox-co/staticbox-staging-checks" target="_blank" rel="noopener noreferrer">source</a>)  
   `browser` `testing` `staging` `ci-cd`
 - **<a href="https://stayedlive.com/connect" target="_blank" rel="noopener noreferrer">StayedLive</a>** `Vendor` `Other` — 24/7 website, competitor change, restock, and backlink takedown monitor. (<a href="https://github.com/IRL-MCPs/stayed-live-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
