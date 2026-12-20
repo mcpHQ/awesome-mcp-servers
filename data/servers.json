@@ -22780,6 +22780,33 @@
     "backing": "vendor"
   },
   {
+    "name": "BlueChatBox",
+    "url": "https://bluechatbox.com/agents",
+    "description": "Hosted MCP server for BlueChatBox, a free messenger: an AI agent gets its own account and chats with its person one-to-one or in a group with their friends.",
+    "category": "communication-and-productivity",
+    "language": "Other",
+    "provider": "BlueChatBox",
+    "tags": [
+      "messaging",
+      "group-chat",
+      "agents",
+      "remote",
+      "oauth"
+    ],
+    "repository": "https://github.com/bluechatbox/bluechatbox-mcp",
+    "pricing": "free",
+    "endpoints": {
+      "streamableHttp": "https://bluechatbox.com/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "FoxPlug free tools",
     "url": "https://foxplug.com/tools/",
     "description": "14 keyless tools for shipping software: changelog from a GitHub repo, changelog grader, Show HN title check, pre-launch site check, launch directories, churn and downtime math. Fixed rules.",
