@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-406 servers.
+407 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -808,6 +808,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `jobs` `recruiting` `remote` `oauth`
 - **<a href="https://workspace369.com/integrations/mcp/" target="_blank" rel="noopener noreferrer">Workspace369</a>** `Vendor` `TypeScript` — Official remote MCP server for Workspace369: manage CRM clients, proposals signed online, invoices, payments, projects, time tracking, and shared inbox with approval-gated client sends. (<a href="https://github.com/Workspace369-LLC/workspace369-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `crm` `invoicing` `proposals` `remote` `oauth`
+- **<a href="https://xrechnung-pro.de/ki-agenten" target="_blank" rel="noopener noreferrer">XRechnung Pro</a>** `Vendor` `Other` — Hosted MCP server to create German e-invoices (XRechnung 3.0.2, ZUGFeRD EN 16931 as PDF/A-3), validate them with the KoSIT validator and check Leitweg-IDs; validation and 3 invoices a month free without a key. (<a href="https://github.com/xrechnung-pro/xrechnung-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `e-invoicing` `xrechnung` `zugferd` `germany` `remote`
 - **<a href="https://zaptoll.com" target="_blank" rel="noopener noreferrer">ZapToll</a>** `Vendor` `JavaScript` — Pay-per-call MCP server for web pages, market prices, SEC filings, economic data, and property risk, with prepaid credits. (<a href="https://github.com/agrandrey-sys/zaptoll" target="_blank" rel="noopener noreferrer">source</a>)  
   `sec-filings` `market-data` `web-reading` `pay-per-call` `remote`
 - **<a href="https://github.com/shaodianzuo-code/zeroai-mcp" target="_blank" rel="noopener noreferrer">ZeroAi MCP</a>** `TypeScript` — Read-only stdio MCP server for the ZeroAi storefront: search AI membership and CDK products, check stock, get purchase links. No orders or payments, no API key. 质保订阅，不保封号.  

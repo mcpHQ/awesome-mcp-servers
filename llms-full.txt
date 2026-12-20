@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1881 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1882 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -25824,6 +25824,23 @@ Official remote MCP server for Workspace369: manage CRM clients, proposals signe
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://mcp.workspace369.com/mcp
+
+### XRechnung Pro
+
+Hosted MCP server to create German e-invoices (XRechnung 3.0.2, ZUGFeRD EN 16931 as PDF/A-3), validate them with the KoSIT validator and check Leitweg-IDs; validation and 3 invoices a month free without a key.
+
+- URL: https://xrechnung-pro.de/ki-agenten
+- Language: Other
+- Provider: XRechnung Pro
+- Backing: vendor
+- Tags: e-invoicing, xrechnung, zugferd, germany, remote
+- Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/xrechnung-pro/xrechnung-mcp
+- License: MIT
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: none, api-key
+- Streamable HTTP endpoint: https://xrechnung-pro.de/mcp
 
 ### ZapToll
 
