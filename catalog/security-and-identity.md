@@ -4,7 +4,7 @@
 
 Secrets, vulnerability scanning, authentication, and security operations.
 
-83 servers.
+84 servers.
 
 - **<a href="https://www.1password.dev/environments/mcp-server" target="_blank" rel="noopener noreferrer">1Password MCP Server</a>** `Vendor` `Other` — Official 1Password server for Developer Environments, secret names, and local .env mounts.  
   `secrets` `passwords` `vault`
@@ -170,5 +170,7 @@ Secrets, vulnerability scanning, authentication, and security operations.
   `security` `x402` `osv` `dns-audit` `remote`
 - **<a href="https://www.wiz.io/blog/introducing-mcp-server-for-wiz" target="_blank" rel="noopener noreferrer">Wiz MCP Server</a>** `Vendor` `TypeScript` — Cloud security posture management and risk insights from Wiz.  
   `cloud-security` `cspm` `risk`
+- **<a href="https://atsp-protocol.github.io/x402-conformance/" target="_blank" rel="noopener noreferrer">x402 Conformance</a>** `Vendor` `TypeScript` — x402 payment safety checks for facilitators and paid APIs: validate a 402 answer before paying, and prove a resource server never serves content before settlement. (<a href="https://github.com/atsp-protocol/x402-conformance" target="_blank" rel="noopener noreferrer">source</a>)  
+  `x402` `payments` `security` `testing` `conformance`
 - **<a href="https://xainvault.com/docs/connect-agents" target="_blank" rel="noopener noreferrer">Xainvault</a>** `Vendor` `TypeScript` — Serves AI agent skills that were scanned, checked against company policy and approved by a person, so Claude, ChatGPT, Cursor and VS Code only load approved versions. (<a href="https://github.com/xainvault/xainvault-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `skills` `governance` `approval` `agents`

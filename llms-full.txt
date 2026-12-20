@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1927 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1928 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -20261,6 +20261,23 @@ Cloud security posture management and risk insights from Wiz.
 - Backing: vendor
 - Tags: cloud-security, cspm, risk
 - Category: Security and Identity
+
+### x402 Conformance
+
+x402 payment safety checks for facilitators and paid APIs: validate a 402 answer before paying, and prove a resource server never serves content before settlement.
+
+- URL: https://atsp-protocol.github.io/x402-conformance/
+- Language: TypeScript
+- Provider: Optitransfer
+- Backing: vendor
+- Tags: x402, payments, security, testing, conformance
+- Category: Security and Identity
+- Repository: https://github.com/atsp-protocol/x402-conformance
+- License: Apache-2.0
+- Pricing: free
+- Transport: stdio
+- Auth: none
+- Install: npx x402-conformance-mcp
 
 ### Xainvault
 
