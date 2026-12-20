@@ -21332,6 +21332,52 @@
     "verified": "2026-12-19"
   },
   {
+    "name": "XRef",
+    "url": "https://xrefcode.com/",
+    "description": "Inspect a compiled binary and query cross-references through a local, read-only MCP server.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Rust",
+    "provider": "Alexander Panasenko",
+    "tags": [
+      "binary-analysis",
+      "cross-references",
+      "developer-tools"
+    ],
+    "backing": "community",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "cargo",
+      "package": "xref-code"
+    },
+    "repository": "https://github.com/alex09x/xref"
+  },
+  {
+    "name": "prod-code",
+    "url": "https://prod.codes/prod-code/",
+    "description": "Navigate source code and run builds and tests on a remote development machine.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Rust",
+    "provider": "Alexander Panasenko",
+    "tags": [
+      "code-intelligence",
+      "remote-development",
+      "testing"
+    ],
+    "backing": "community",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "prod-code",
+      "env": {
+        "PROD_CODE_REMOTE": "build-box:9400"
+      }
+    },
+    "repository": "https://github.com/alex09x/prod-code"
+  },
+  {
     "name": "Vlaander engine catalogue",
     "url": "https://www.vlaander.com/llms.txt",
     "description": "Read-only catalogue of Vlaander LTD's source-code engines: list engines, read prices, evidence and licence terms, and get a free 24-hour quote. No key needed.",
@@ -21358,6 +21404,29 @@
     ],
     "verified": "2026-12-19",
     "backing": "vendor"
+  },
+  {
+    "name": "KYB",
+    "url": "https://kybmemory.com/",
+    "description": "Search project decisions and record incident resolutions in a Git-backed knowledge base shared by coding agents.",
+    "category": "ai-agents-and-memory",
+    "language": "Rust",
+    "provider": "Alexander Panasenko",
+    "tags": [
+      "agent-memory",
+      "knowledge-base",
+      "git"
+    ],
+    "backing": "community",
+    "transport": [
+      "streamable-http"
+    ],
+    "install": {
+      "command": "cargo",
+      "package": "knowyourbusiness"
+    },
+    "repository": "https://github.com/alex09x/kyb",
+    "license": "MIT"
   },
   {
     "name": "Dryvn Pro",
