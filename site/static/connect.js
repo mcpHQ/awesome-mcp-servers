@@ -25,21 +25,71 @@ export function transportOf(endpoints) {
 
 /** Args a local client should pass for a catalog install record. */
 export function installArgs(install) {
+  const envFlags = Object.keys(install.env ?? {}).flatMap((name) => ["-e", name]);
   if (install.command === "npx") return ["-y", install.package];
-  if (install.command === "docker") return ["run", "-i", "--rm", install.package];
-  return [install.package];
+  if (install.command === "docker") {
+    return ["run", "-i", "--rm", ...envFlags, install.package];
+  }
+  return install.package ? [install.package] : [];
 }
 
 export function installCommand(install) {
   return [install.command, ...installArgs(install)].join(" ");
 }
 
+function localServer(install) {
+  const server = { command: install.command, args: installArgs(install) };
+  if (install.env) {
+    server.env = install.env;
+  }
+  return server;
+}
+
 export function localConfig(key, install) {
-  return JSON.stringify(
-    { mcpServers: { [key]: { command: install.command, args: installArgs(install) } } },
-    null,
-    2
-  );
+  return localConfigFor("cursor", key, install);
+}
+
+/**
+ * @param {string} clientId
+ * @param {string} key
+ * @param {{ command: string, package?: string, env?: Record<string, string> }} install
+ */
+export function localConfigFor(clientId, key, install) {
+  const server = localServer(install);
+  switch (clientId) {
+    case "cursor":
+    case "claude-desktop":
+      return json({ mcpServers: { [key]: server } });
+    case "vscode":
+      return json({
+        servers: {
+          [key]: { type: "stdio", command: server.command, args: server.args, ...(server.env ? { env: server.env } : {}) },
+        },
+      });
+    case "claude-code": {
+      const envFlags = Object.entries(install.env ?? {})
+        .map(([name, value]) => `-e ${name}=${value}`)
+        .join(" ");
+      const args = server.args.join(" ");
+      return `claude mcp add ${key}${envFlags ? ` ${envFlags}` : ""} -- ${server.command}${args ? ` ${args}` : ""}`;
+    }
+    case "codex": {
+      const lines = [
+        `[mcp_servers.${key}]`,
+        `command = ${tomlString(server.command)}`,
+        `args = [${server.args.map(tomlString).join(", ")}]`,
+      ];
+      if (server.env) {
+        lines.push(`[mcp_servers.${key}.env]`);
+        for (const [name, value] of Object.entries(server.env)) {
+          lines.push(`${name} = ${tomlString(value)}`);
+        }
+      }
+      return lines.join("\n");
+    }
+    default:
+      throw new Error(`Unknown client: ${clientId}`);
+  }
 }
 
 function mcpRemote(url) {
