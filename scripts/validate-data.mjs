@@ -1,5 +1,6 @@
 #!/usr/bin/env node
 
+import { spawnSync } from "node:child_process";
 import { readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -113,8 +114,10 @@ if (!Array.isArray(servers)) {
       );
     }
 
-    if (typeof server.official !== "boolean") {
-      errors.push(`${label}: "official" must be a boolean`);
+    if (!["protocol", "vendor", "community"].includes(server.backing)) {
+      errors.push(
+        `${label}: "backing" must be protocol, vendor, or community`
+      );
     }
 
     validateDescription(server.description, `${label}.description`);
@@ -173,6 +176,8 @@ if (!Array.isArray(servers)) {
       `expected at least ${minimumServers} servers, found ${servers.length}`
     );
   }
+
+  validateNewListings(servers);
 }
 
 function isNonEmptyString(value) {
@@ -322,9 +327,19 @@ function validateInstall(value, label) {
       errors.push(`${label}: install missing "${field}"`);
     }
   }
-  const commands = new Set(schema.properties.command.enum);
-  if (value.command !== undefined && !commands.has(value.command)) {
+  const commandPattern = new RegExp(schema.properties.command.pattern);
+  if (
+    value.command !== undefined &&
+    (typeof value.command !== "string" ||
+      value.command.length < schema.properties.command.minLength ||
+      value.command.length > schema.properties.command.maxLength ||
+      !commandPattern.test(value.command))
+  ) {
     errors.push(`${label}: unsupported install command "${value.command}"`);
+  }
+  const packageManagers = new Set(["npx", "uvx", "docker", "pip", "uv", "cargo", "go"]);
+  if (packageManagers.has(value.command) && value.package === undefined) {
+    errors.push(`${label}: install command "${value.command}" requires a package`);
   }
   const packagePattern = new RegExp(schema.properties.package.pattern);
   if (
@@ -337,6 +352,69 @@ function validateInstall(value, label) {
     errors.push(
       `${label}: install package must be a single token, 1–200 characters`
     );
+  }
+  if (value.env !== undefined) {
+    validateInstallEnv(value.env, label);
+  }
+}
+
+function validateInstallEnv(env, label) {
+  if (!env || typeof env !== "object" || Array.isArray(env)) {
+    errors.push(`${label}: install.env must be an object`);
+    return;
+  }
+  const names = Object.keys(env);
+  if (names.length === 0) {
+    errors.push(`${label}: install.env must not be empty`);
+  }
+  for (const [name, value] of Object.entries(env)) {
+    if (!/^[A-Z][A-Z0-9_]*$/.test(name)) {
+      errors.push(`${label}: install.env key "${name}" must be an env var name`);
+    }
+    if (typeof value !== "string" || value.length < 1 || value.length > 200) {
+      errors.push(`${label}: install.env.${name} must be a 1–200 character string`);
+    }
+  }
+}
+
+function hasRunnablePath(server) {
+  return Boolean(server.install || server.endpoints?.streamableHttp || server.endpoints?.sse);
+}
+
+function validateNewListings(servers) {
+  const base = process.env.VALIDATE_BASE;
+  if (!base) {
+    return;
+  }
+  const shown = spawnSync("git", ["show", `${base}:data/servers.json`], {
+    maxBuffer: 64 * 1024 * 1024,
+    cwd: root,
+    encoding: "utf8",
+  });
+  if (shown.status !== 0) {
+    errors.push(`VALIDATE_BASE: unable to read data/servers.json at ${base}`);
+    return;
+  }
+  let previous;
+  try {
+    previous = JSON.parse(shown.stdout);
+  } catch {
+    errors.push(`VALIDATE_BASE: data/servers.json at ${base} is not valid JSON`);
+    return;
+  }
+  const previousNames = new Set(
+    previous.map((server) => String(server.name).trim().toLowerCase())
+  );
+  for (const server of servers) {
+    const normalizedName = String(server.name).trim().toLowerCase();
+    if (previousNames.has(normalizedName)) {
+      continue;
+    }
+    if (!hasRunnablePath(server)) {
+      errors.push(
+        `servers (${server.name}): new listings need an install command or a remote endpoint`
+      );
+    }
   }
 }
 
