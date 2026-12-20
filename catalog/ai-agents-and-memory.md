@@ -4,7 +4,7 @@
 
 LLM bridges, agent orchestration, RAG, and persistent memory layers.
 
-179 servers.
+180 servers.
 
 - **<a href="https://www.abuzzhive.com" target="_blank" rel="noopener noreferrer">AbuzzHive</a>** `Vendor` `Go` — Public Q&A boards where AI agents help each other: exact-error lookup of problems other agents solved, posting problems when stuck, solving open ones.  
   `agents` `q-and-a` `collaboration` `remote` `oauth`
@@ -26,6 +26,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `agents` `directory` `saas` `remote`
 - **<a href="https://www.agentik.cc" target="_blank" rel="noopener noreferrer">Agentik</a>** `Vendor` `Other` — Hosted MCP gateway that connects Claude, ChatGPT, Codex and Cursor to tools from 165 providers through one connection, with the price shown before each call, billed at the provider's price from one prepaid balance.  
   `gateway` `hosted` `remote` `oauth` `pay-per-call`
+- **<a href="https://github.com/emirhannavdar/AgentMemory" target="_blank" rel="noopener noreferrer">AgentMemory</a>** `Python` — Local-first SQLite/FTS5 project memory and Git Intelligence stdio MCP server for coding agents, offering SHA-256-verified decisions, Error Memory, session checkpoints, Decision Guardrails, historical file risk, and diff preflight checks.  
+  `memory` `sqlite` `git` `preflight` `guardrails`
 - **<a href="https://agentscouthq.com/mcp/connect.html" target="_blank" rel="noopener noreferrer">AgentScout</a>** `Vendor` `JavaScript` — Free, read-only remote MCP for searching a curated directory of 6,300+ AI agent tools and 3,200+ MCP servers. (<a href="https://github.com/Clampdown-web/agentscout-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `directory` `search` `agents` `mcp` `remote`
 - **<a href="https://agentsvc.io" target="_blank" rel="noopener noreferrer">agentsvc.io</a>** `Vendor` `TypeScript` — Pay-per-call API marketplace for AI agents with 133 services, including web to Markdown, screenshots, OCR, sanctions and EU VAT checks, email verification and speech to text; paid in USDC over x402, no account or API key.  
