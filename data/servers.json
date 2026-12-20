@@ -22569,6 +22569,37 @@
     "license": "AGPL-3.0"
   },
   {
+    "name": "Keepall",
+    "url": "https://github.com/MedLines/keepall/tree/main/packages/mcp",
+    "description": "Search, read and organize a local-first Keepall library of links, notes, images, videos and PDFs that stays in the browser, through an end-to-end encrypted relay.",
+    "category": "ai-agents-and-memory",
+    "language": "TypeScript",
+    "provider": "Keepall",
+    "tags": [
+      "bookmarks",
+      "knowledge",
+      "local-first",
+      "notes"
+    ],
+    "repository": "https://github.com/MedLines/keepall",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@keepall/mcp",
+      "env": {
+        "KEEPALL_CODE": "<setup code>"
+      }
+    },
+    "auth": [
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Gradually AI Benchmarks",
     "url": "https://www.gradually.ai/",
     "description": "Look up the Gradually Meta-Score for language models and GraduallyBench results for image generation, decisions, speech to text and text to speech.",

@@ -4,7 +4,7 @@
 
 LLM bridges, agent orchestration, RAG, and persistent memory layers.
 
-181 servers.
+182 servers.
 
 - **<a href="https://docs.60db.ai/mcp-server/introduction" target="_blank" rel="noopener noreferrer">60db MCP</a>** `Vendor` `TypeScript` — Text-to-speech, speech-to-text with speaker diarization, voice cloning, persistent agent memory with document upload, and usage tracking for the 60db voice AI platform. (<a href="https://github.com/60db-ai/mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `voice` `text-to-speech` `speech-to-text` `memory` `remote`
@@ -168,6 +168,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `judgment` `classification` `grading` `remote`
 - **<a href="https://joxo.ai" target="_blank" rel="noopener noreferrer">Joxo</a>** `Vendor` `TypeScript` — Shared team project for coding agents: read and claim board tasks, post handoffs and decisions, and message teammates and their agents.  
   `agents` `collaboration` `tasks` `remote` `oauth`
+- **<a href="https://github.com/MedLines/keepall/tree/main/packages/mcp" target="_blank" rel="noopener noreferrer">Keepall</a>** `Vendor` `TypeScript` — Search, read and organize a local-first Keepall library of links, notes, images, videos and PDFs that stays in the browser, through an end-to-end encrypted relay. (<a href="https://github.com/MedLines/keepall" target="_blank" rel="noopener noreferrer">source</a>)  
+  `bookmarks` `knowledge` `local-first` `notes`
 - **<a href="https://kleooai.com/video-generation-mcp/" target="_blank" rel="noopener noreferrer">Kleo</a>** `Vendor` `Other` — Hosted MCP server for making videos (Seedance 2.5, Kling 4.0, Wan 3.0), pictures (Nano Banana Pro, GPT Image 2.5, FLUX 3), voiceovers, music and narrated films; each generation first returns its credit price.  
   `video-generation` `image-generation` `ai-video` `remote` `oauth`
 - **<a href="https://github.com/klingai-tech/claude-plugin-cn" target="_blank" rel="noopener noreferrer">Kling AI (China) Plugin</a>** `Vendor` `Other` — Official China Kling MCP via OAuth; credits are region-specific. [Guide](https://klingai.com/app/mcp/guide) · [Plugin](https://www.npmjs.com/package/@klingai/plugin-cn) · [CLI](https://www.npmjs.com/package/@klingai/cli-cn).  
