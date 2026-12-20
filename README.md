@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-<a href="#catalog"><img src="https://img.shields.io/badge/servers-1813-brightgreen" alt="Servers"></a>
+<a href="#catalog"><img src="https://img.shields.io/badge/servers-1916-brightgreen" alt="Servers"></a>
 <a href="https://github.com/mcpHQ/awesome-mcp-servers" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github" alt="GitHub stars"></a>
 <a href="https://github.com/mcpHQ/awesome-mcp-servers/commits/main" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers" alt="Last commit"></a>
 <a href="https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml" target="_blank" rel="noopener noreferrer"><img src="https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg" alt="Link check"></a>
@@ -42,22 +42,22 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 
 ## Catalog
 
-1813 servers across 14 categories. Open a category for the full list, or search the <a href="https://mcphq.org/" target="_blank" rel="noopener noreferrer">mcpHQ directory</a>.
+1916 servers across 14 categories. Open a category for the full list, or search the <a href="https://mcphq.org/" target="_blank" rel="noopener noreferrer">mcpHQ directory</a>.
 
 - <a id="official-and-reference"></a>🛡️ <a href="catalog/official-and-reference.md" target="_blank" rel="noopener noreferrer">Official and Reference Servers</a> (11)
-- <a id="databases-and-storage"></a>🗄️ <a href="catalog/databases-and-storage.md" target="_blank" rel="noopener noreferrer">Databases and Storage</a> (21)
-- <a id="developer-tools-and-code-intelligence"></a>🛠️ <a href="catalog/developer-tools-and-code-intelligence.md" target="_blank" rel="noopener noreferrer">Developer Tools and Code Intelligence</a> (182)
-- <a id="browsers-search-and-web-automation"></a>🌐 <a href="catalog/browsers-search-and-web-automation.md" target="_blank" rel="noopener noreferrer">Browsers, Search, and Web Automation</a> (187)
-- <a id="filesystems-and-documents"></a>📁 <a href="catalog/filesystems-and-documents.md" target="_blank" rel="noopener noreferrer">Filesystems and Documents</a> (56)
+- <a id="databases-and-storage"></a>🗄️ <a href="catalog/databases-and-storage.md" target="_blank" rel="noopener noreferrer">Databases and Storage</a> (22)
+- <a id="developer-tools-and-code-intelligence"></a>🛠️ <a href="catalog/developer-tools-and-code-intelligence.md" target="_blank" rel="noopener noreferrer">Developer Tools and Code Intelligence</a> (192)
+- <a id="browsers-search-and-web-automation"></a>🌐 <a href="catalog/browsers-search-and-web-automation.md" target="_blank" rel="noopener noreferrer">Browsers, Search, and Web Automation</a> (191)
+- <a id="filesystems-and-documents"></a>📁 <a href="catalog/filesystems-and-documents.md" target="_blank" rel="noopener noreferrer">Filesystems and Documents</a> (58)
 - <a id="cloud-and-infrastructure"></a>☁️ <a href="catalog/cloud-and-infrastructure.md" target="_blank" rel="noopener noreferrer">Cloud and Infrastructure</a> (61)
-- <a id="communication-and-productivity"></a>💬 <a href="catalog/communication-and-productivity.md" target="_blank" rel="noopener noreferrer">Communication and Productivity</a> (253)
-- <a id="ai-agents-and-memory"></a>🤖 <a href="catalog/ai-agents-and-memory.md" target="_blank" rel="noopener noreferrer">AI, Agents, and Memory</a> (176)
-- <a id="data-analytics-and-bi"></a>📊 <a href="catalog/data-analytics-and-bi.md" target="_blank" rel="noopener noreferrer">Data, Analytics, and BI</a> (246)
-- <a id="legal-and-court-data"></a>⚖️ <a href="catalog/legal-and-court-data.md" target="_blank" rel="noopener noreferrer">Legal and Court Data</a> (19)
-- <a id="security-and-identity"></a>🔒 <a href="catalog/security-and-identity.md" target="_blank" rel="noopener noreferrer">Security and Identity</a> (79)
-- <a id="finance-commerce-and-business-apps"></a>💳 <a href="catalog/finance-commerce-and-business-apps.md" target="_blank" rel="noopener noreferrer">Finance, Commerce, and Business Apps</a> (393)
-- <a id="utilities-and-examples"></a>🧰 <a href="catalog/utilities-and-examples.md" target="_blank" rel="noopener noreferrer">Utilities and Examples</a> (117)
-- <a id="logistics-and-shipping"></a>🚚 <a href="catalog/logistics-and-shipping.md" target="_blank" rel="noopener noreferrer">Logistics and Shipping</a> (12)
+- <a id="communication-and-productivity"></a>💬 <a href="catalog/communication-and-productivity.md" target="_blank" rel="noopener noreferrer">Communication and Productivity</a> (262)
+- <a id="ai-agents-and-memory"></a>🤖 <a href="catalog/ai-agents-and-memory.md" target="_blank" rel="noopener noreferrer">AI, Agents, and Memory</a> (183)
+- <a id="data-analytics-and-bi"></a>📊 <a href="catalog/data-analytics-and-bi.md" target="_blank" rel="noopener noreferrer">Data, Analytics, and BI</a> (272)
+- <a id="legal-and-court-data"></a>⚖️ <a href="catalog/legal-and-court-data.md" target="_blank" rel="noopener noreferrer">Legal and Court Data</a> (25)
+- <a id="security-and-identity"></a>🔒 <a href="catalog/security-and-identity.md" target="_blank" rel="noopener noreferrer">Security and Identity</a> (83)
+- <a id="finance-commerce-and-business-apps"></a>💳 <a href="catalog/finance-commerce-and-business-apps.md" target="_blank" rel="noopener noreferrer">Finance, Commerce, and Business Apps</a> (416)
+- <a id="utilities-and-examples"></a>🧰 <a href="catalog/utilities-and-examples.md" target="_blank" rel="noopener noreferrer">Utilities and Examples</a> (125)
+- <a id="logistics-and-shipping"></a>🚚 <a href="catalog/logistics-and-shipping.md" target="_blank" rel="noopener noreferrer">Logistics and Shipping</a> (15)
 
 ## Use the Data
 
