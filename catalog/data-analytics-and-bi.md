@@ -4,7 +4,7 @@
 
 Analytics platforms, monitoring, and business intelligence tooling.
 
-270 servers.
+271 servers.
 
 - **<a href="https://github.com/10ml-com/perfume-finder-mcp" target="_blank" rel="noopener noreferrer">10ML Perfume Finder</a>** `Vendor` `Other` — Free perfume knowledge for AI assistants: notes, accords and families for 6,000+ perfumes, similar scents and decant prices. Remote, read-only, no key.  
   `perfume` `fragrance` `reference-data` `remote`
@@ -362,6 +362,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `seo` `content` `google-search-console` `backlinks` `remote`
 - **<a href="https://github.com/pandadad0214/panda-research-tools" target="_blank" rel="noopener noreferrer">Panda Research Tools</a>** `Python` — Check citations for fake or retracted papers, format references, search OpenAlex and PubMed, find academic experts, and extract PDF tables.  
   `research` `citations` `pubmed` `openalex` `stdio`
+- **<a href="https://parcelpermit.com/docs" target="_blank" rel="noopener noreferrer">ParcelPermit</a>** `Vendor` `Other` — Free hosted read-only MCP server for public US municipal building permit lookups, contractor filing histories, and zoning summaries across major US metros. (<a href="https://github.com/StoicEnso/parcelpermit-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `building-permits` `real-estate` `open-data` `zoning` `remote`
 - **<a href="https://github.com/fdarkaou/peekpanda-mcp" target="_blank" rel="noopener noreferrer">PeekPanda</a>** `Vendor` `Other` — Hosted competitor intelligence for iOS apps: see the Meta ads an app keeps paying for, the App Store searches it ranks for and the organic posts that went viral.  
   `ios` `app-store` `aso` `ads` `remote`
 - **<a href="https://pinnfeed.io/docs/mcp" target="_blank" rel="noopener noreferrer">PinnFeed</a>** `Vendor` `Other` — Hosted Streamable HTTP MCP for live and prematch Pinnacle odds, no-vig fair prices, drops and closing lines, with a free plan. (<a href="https://github.com/pinnfeed/pinnfeed-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
