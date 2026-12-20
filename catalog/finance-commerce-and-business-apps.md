@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-394 servers.
+418 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -14,6 +14,10 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `jobs` `sales` `recruiting` `oauth` `remote`
 - **<a href="https://github.com/thriveventurelabs/accountsos-mcp-server" target="_blank" rel="noopener noreferrer">AccountsOS</a>** `Vendor` `TypeScript` — AI accounting MCP server: query your live AccountsOS books (balances, transactions, VAT, deadlines, invoices, documents) from any MCP client.  
   `accounting` `vat` `bookkeeping` `invoices`
+- **<a href="https://ofertasachadinhos.com.br/" target="_blank" rel="noopener noreferrer">Achadinho</a>** `Vendor` `Other` — Search and compare real products for sale in Brazil with checked, dated prices, store and official-store purchase link. Read-only, 11 tools. (<a href="https://github.com/alexgurrao/achadinho-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `shopping` `price-comparison` `brazil` `ecommerce` `search`
+- **<a href="https://github.com/Etchedy/acquill-canadian-tax" target="_blank" rel="noopener noreferrer">Acquill Canadian Tax</a>** `Vendor` `JavaScript` — Canadian tax research: searches CRA guidance, reads Income Tax Act, Excise Tax Act and Regulations sections, finds court decisions, gives dated tax rates and runs 12 tax calculators.  
+  `tax` `canada` `accounting` `legal-research` `remote`
 - **<a href="https://adcreator-ai.com/" target="_blank" rel="noopener noreferrer">AdCreator AI</a>** `Vendor` `JavaScript` — Makes a finished 1080x1080 product ad image from a public product photo, or up to 10 ad headlines labelled by persuasion technique, for Shopify and online store owners.  
   `advertising` `shopify` `ecommerce` `ad-creative`
 - **<a href="https://github.com/crm-inputs/mcp" target="_blank" rel="noopener noreferrer">Add to CRM</a>** `Vendor` `Other` — Find work contact details and add people and companies to your own CRM from Claude, ChatGPT and other assistants. Checks for duplicates first and uses your field mapping and tags. Works with 29+ CRMs.  
@@ -42,6 +46,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `website-builder` `small-business` `local-business`
 - **<a href="https://www.aitrainingpay.com/developers" target="_blank" rel="noopener noreferrer">AI Training Pay</a>** `Vendor` `TypeScript` — Search open AI training jobs and the hourly pay each listing states, read from the public job boards of 16 platforms, with pay medians by field and platform; no key needed.  
   `jobs` `pay` `ai-training` `open-data` `remote`
+- **<a href="https://aireceptionists.cc" target="_blank" rel="noopener noreferrer">AIreceptionists.cc</a>** `Vendor` `Other` — Compare small-business AI phone receptionists and answering services by trade, monthly call-volume cost, 2am emergency transfers, HIPAA BAA status, free trials, and CRM/calendar booking. (<a href="https://github.com/founden-bot/ai-receptionist-pricing" target="_blank" rel="noopener noreferrer">source</a>)  
+  `ai-receptionist` `smb` `pricing` `voice-ai` `remote`
 - **<a href="https://www.airmerce.software/ai-assistant/" target="_blank" rel="noopener noreferrer">Airmerce</a>** `Vendor` `Python` — Find Temu products, estimate margin after eBay fees, and prepare eBay listing drafts for review.  
   `temu` `ebay` `listings` `remote`
 - **<a href="https://github.com/aifusionone/allai-mcp" target="_blank" rel="noopener noreferrer">All AI Data API</a>** `JavaScript` — Hosted MCP for invoice PDFs, e-invoices, SEPA/NACHA/Bacs payment files, bank parsing, and IBAN/VAT checks; 30 tools on /mcp with freemium trial credits.  
@@ -62,7 +68,7 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `amazon` `e-commerce` `product-data`
 - **<a href="https://www.apogee.ad/developers/mcp/" target="_blank" rel="noopener noreferrer">Apogee</a>** `Vendor` `Other` — The agentic ad system: AI agents launch & scale Meta, TikTok, Snapchat ads in bulk. Pinterest stats. (<a href="https://github.com/ApogeeGIT/apogee-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `advertising` `meta-ads` `tiktok-ads` `snapchat-ads` `remote`
-- **<a href="https://docs.arche.fi/mcp/quickstart" target="_blank" rel="noopener noreferrer">Arche</a>** `Vendor` `Python` — Official hosted server for SEC EDGAR filings, XBRL facts and normalized financial statements of US public companies, point-in-time by filing acceptance. (<a href="https://github.com/arche-mcp-api/arche-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+- **<a href="https://docs.arche.fi/mcp/quickstart" target="_blank" rel="noopener noreferrer">Arche</a>** `Vendor` `Python` — Official hosted server for SEC EDGAR statements cited to each filing; 10 large companies need no key and a free account covers 25. (<a href="https://github.com/arche-mcp-api/arche-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `sec-edgar` `xbrl` `financial-statements` `remote` `oauth`
 - **<a href="https://github.com/bgrieco22/ariadne-mcp" target="_blank" rel="noopener noreferrer">Ariadne for Therapists</a>** `Vendor` `TypeScript` — Audit a therapy practice's Google Business Profile and website with prioritized fixes, and write a sample Google Business post in the therapist's voice; never recommends soliciting client reviews.  
   `marketing` `local-seo` `google-business-profile` `therapists`
@@ -104,6 +110,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `sales` `lead-generation` `outreach` `linkedin` `remote`
 - **<a href="https://github.com/854Labs/best-electrician-jobs" target="_blank" rel="noopener noreferrer">Best Electrician Jobs</a>** `Vendor` `Other` — Hosted OAuth MCP server for employers to manage electrician job posts and applicants on BestElectricianJobs.com: draft and publish jobs, read résumés and move candidates through hiring.  
   `jobs` `recruiting` `electrician` `oauth` `remote`
+- **<a href="https://besteor.co/mcp-server" target="_blank" rel="noopener noreferrer">BestEOR.co</a>** `Vendor` `Other` — Hosted read-only MCP server comparing 95 employer of record providers, statutory employer costs, leave rules, and entity-vs-EOR break-even across 139 countries with primary-source citations.  
+  `eor` `global-payroll` `international-hiring` `hr-compliance` `remote`
 - **<a href="https://github.com/TheBestCo/bestprice-mcp" target="_blank" rel="noopener noreferrer">BestPrice Shopping</a>** `Vendor` `JavaScript` — Official read-only shopping MCP for Greece from BestPrice.gr: shopping recommendations, product search, store offers with delivered totals, and price history; no API key.  
   `ecommerce` `price-comparison` `shopping` `greece` `remote`
 - **<a href="https://github.com/bilbop1/bilbop-x402-mcp" target="_blank" rel="noopener noreferrer">Bilbop x402</a>** `Vendor` `JavaScript` — Pay-per-call agent tools paid in USDC on Solana over x402, no account or API key: text summarize, Solana token brief and mint info, text-to-speech, and human brand feedback.  
@@ -124,6 +132,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `defi` `dex` `evm` `calldata` `remote`
 - **<a href="https://docs.blockvectra.com/en/guides/mcp-server/" target="_blank" rel="noopener noreferrer">BlockVectra</a>** `Vendor` `Other` — Remote MCP provides RPC and indexed Data API tools through /mcp with per-tool authentication, plus account- and key-free documentation search and reading through /mcp/docs. (<a href="https://github.com/blockvectra/mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `blockchain` `json-rpc` `evm` `data-api`
+- **<a href="https://bridetobefinds.com/mcp" target="_blank" rel="noopener noreferrer">Bride To Be Finds</a>** `Vendor` `Other` — Remote read-only server for finding bachelorette, hen party, bridal shower and wedding products on AliExpress in any language, with prices for the delivery country and honest labels, plus the site's wedding planning guides. (<a href="https://github.com/skazi1976/bridetobefinds" target="_blank" rel="noopener noreferrer">source</a>)  
+  `wedding` `bachelorette` `shopping` `aliexpress` `remote`
 - **<a href="https://github.com/budna-marketplace/mcp" target="_blank" rel="noopener noreferrer">Budna MCP</a>** `Vendor` `Rust` — Read-only search and inspection of public listings, sellers, bids and ratings on Budna, a Swedish marketplace for new and pre-owned items; no account or API key.  
   `marketplace` `second-hand` `shopping` `sweden`
 - **<a href="https://buhalteris.ai/mcp-serveris/" target="_blank" rel="noopener noreferrer">Buhalteris.ai</a>** `Vendor` `TypeScript` — Free read-only Lithuanian tax, company check, and compliance MCP server with 20 tools and 4 prompts covering 2026-2027 calculators, VMI/VIES VAT lookup, Bank of Lithuania FX rates, deadlines, and sourced guides.  
@@ -132,6 +142,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `shopping` `preferences` `remote` `oauth`
 - **<a href="https://buywhere.ai" target="_blank" rel="noopener noreferrer">BuyWhere MCP</a>** `Vendor` `TypeScript` — Hosted product-search MCP server for multi-merchant price comparison across Singapore, SEA, and US catalogs.  
   `ecommerce` `shopping` `search` `remote`
+- **<a href="https://one.bwiz.se/mcp-docs" target="_blank" rel="noopener noreferrer">BWiz ONE</a>** `Vendor` `Other` — Official hosted MCP server for BWiz ONE, a Swedish business system for small companies: bookkeeping, invoicing, payroll, projects/time reporting and CRM, with Bearer API key authentication.  
+  `accounting` `bookkeeping` `invoicing` `sweden` `remote`
 - **<a href="https://calculatorlib.com/mcp/docs" target="_blank" rel="noopener noreferrer">CalculatorLib</a>** `Vendor` `Other` — Hosted MCP server to search and run 8,000+ calculators (finance, tax, payroll, health, math), 67 unit-conversion categories and a step-by-step math solver; results include the formula and inputs used.  
   `calculators` `math` `finance` `unit-conversion` `remote`
 - **<a href="https://github.com/arhancanli/canli-validation-mcp" target="_blank" rel="noopener noreferrer">canli-validation-mcp</a>** `Vendor` `JavaScript` — Checks whether a backtest result is real or just the luckiest of the variants tried: deflated Sharpe ratio, CSCV overfitting probability, data-snooping tests, lookahead checks and pipeline placebos.  
@@ -236,6 +248,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `crm` `sales` `meetings` `oauth`
 - **<a href="https://github.com/yeongjunyoo/elsinore-tiktok-shop-alerts" target="_blank" rel="noopener noreferrer">Elsinore TikTok Shop Alerts</a>** `Vendor` `JavaScript` — Tracks US TikTok Shop price drops, promotions and new products as daily diffs over a zero-auth Streamable HTTP endpoint with 5 tools, 3 prompts and 2 resources.  
   `tiktok-shop` `ecommerce` `price-tracking` `remote`
+- **<a href="https://eormath.com/" target="_blank" rel="noopener noreferrer">EORMath MCP</a>** `Vendor` `JavaScript` — Zero-dependency local MCP server and CLI for 42-country statutory employer tax math, 13th-month bonuses, and 8-provider EOR vs. local entity break-even modeling. (<a href="https://github.com/usoftglobal/eormath-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `eor` `payroll` `global-hiring` `finance`
 - **<a href="https://equibles.com/mcp" target="_blank" rel="noopener noreferrer">Equibles</a>** `Vendor` `C#` — Hosted MCP server for US company fundamentals as reported in SEC filings, filing text, earnings-call transcripts, 13F holdings and insider trades, with OAuth or API-key access.  
   `finance` `sec-filings` `stocks` `earnings-calls` `oauth`
 - **<a href="https://equivista.be/api/docs" target="_blank" rel="noopener noreferrer">Equivista</a>** `Vendor` `Ruby` — Read-only Belgian company search, KBO profiles, annual financials, employees and company relationships.  
@@ -268,11 +282,13 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `travel` `taxi` `booking` `remote`
 - **<a href="https://feraterra.app" target="_blank" rel="noopener noreferrer">FeraTerra Arena Exchange MCP</a>** `Vendor` `Python` — Headless 24-tool MCP server for Arena Exchange (feraterra.app) with non-custodial spot and perpetual futures trading, stateless order margin previews, flash arbitrage, and L2 custody verification.  
   `crypto` `trading` `perpetuals` `defi` `ai-agents`
+- **<a href="https://filltrace.citedcart.com" target="_blank" rel="noopener noreferrer">Filltrace</a>** `JavaScript` — Inspect Polymarket resolution rules, order book depth and estimated fees without connecting a wallet or placing orders. (<a href="https://github.com/edtool79-collab/filltrace-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `polymarket` `prediction-markets` `market-data`
 - **<a href="https://fincodesapi.com/mcp-server" target="_blank" rel="noopener noreferrer">Fin Codes API</a>** `Vendor` `PHP` — Validate IBANs and bank codes, verify payee names, and screen names against sanctions lists through an authenticated hosted MCP server.  
   `banking` `iban` `payee-verification` `sanctions` `remote`
 - **<a href="https://www.financialsalesinsider.com/mcp-server" target="_blank" rel="noopener noreferrer">Financial Sales Insider Tax Help</a>** `Vendor` `Other` — Search US CPAs and enrolled agents, read tax guides and IRS statistics, and run IRS penalty, capital gains, and estimated-tax calculators. (<a href="https://github.com/rippajohn/financial-sales-insider-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `tax` `irs` `calculators` `cpa` `remote`
-- **<a href="https://financialdataapis.com/mcp" target="_blank" rel="noopener noreferrer">FinancialDataAPIs</a>** `Vendor` `Python` — US equity MCP: SEC fundamentals, filings, technical signals, and backtests.  
+- **<a href="https://financialdataapis.com/mcp" target="_blank" rel="noopener noreferrer">FinancialDataAPIs</a>** `Vendor` `Other` — US equity MCP: SEC fundamentals, filings, technical signals, and backtests.  
   `finance` `stocks` `sec-filings` `stock-signals` `backtesting`
 - **<a href="https://github.com/Fincept-Corporation/fincept-mcp-docs" target="_blank" rel="noopener noreferrer">Fincept MCP</a>** `Vendor` `Other` — Hosted MCP server for Fincept Terminal: quotes, candles, option chains, fundamentals, economic data, SEC filings, news, backtests, paper trading and 15 quant engines, with OAuth sign-in.  
   `finance` `stock-market` `trading` `quant` `remote`
@@ -294,6 +310,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `trading` `forex` `metatrader` `remote`
 - **<a href="https://flightseatmap.com/mcp" target="_blank" rel="noopener noreferrer">Flight Seatmap</a>** `Vendor` `Other` — Seat maps, seat ratings, traveller reviews and seat alerts for 100+ airlines, as a hosted remote MCP server.  
   `travel` `flights` `seat-map` `aviation`
+- **<a href="https://floristdrop.com/connect" target="_blank" rel="noopener noreferrer">FloristDrop</a>** `Vendor` `Other` — Same-day local flower delivery arranged directly with top-rated neighborhood florists. (<a href="https://github.com/IRL-MCPs/florist-drop-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `flowers` `delivery` `commerce` `remote`
 - **<a href="https://flypify.com/docs" target="_blank" rel="noopener noreferrer">Flypify</a>** `Vendor` `Python` — Hosted MCP server for e-commerce: find TikTok Shop products that are already selling and their ads, match suppliers, build stores, run split tests and set up Meta ad campaigns. Paid plan required.  
   `ecommerce` `dropshipping` `shopify` `product-research` `remote`
 - **<a href="https://github.com/foreclosuredatahub/foreclosuredatahub-mcp" target="_blank" rel="noopener noreferrer">Foreclosure Data Hub MCP</a>** `Vendor` `JavaScript` — Search and count U.S. foreclosure filings, trustee and sheriff auctions, tax sales, and tax delinquency records.  
@@ -312,6 +330,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `sales` `enrichment` `b2b` `contacts` `remote`
 - **<a href="https://fundedlytics.com/developers/mcp" target="_blank" rel="noopener noreferrer">Fundedlytics</a>** `Vendor` `TypeScript` — Read-only prop firm data: payouts counted from public blockchain transfers, firm rules side by side, a dated rule-change log and rule checks for a set of trades, each result with its source link.  
   `finance` `trading` `prop-firms` `payouts` `blockchain`
+- **<a href="https://fundedthisweek.com/" target="_blank" rel="noopener noreferrer">FundedThisWeek</a>** `Vendor` `Python` — Zero-dependency Python MCP server exposing daily verified U.S. SEC EDGAR Form D operating startup raises with fund noise stripped and live ATS hiring counts. (<a href="https://github.com/DPWonder/fundedthisweek-open-data" target="_blank" rel="noopener noreferrer">source</a>)  
+  `sec-edgar` `startup-funding` `form-d` `venture-capital` `stdio`
 - **<a href="https://gc-airporttransfers.com.au/ai-agent-gateway/" target="_blank" rel="noopener noreferrer">GC Airport Transfers</a>** `Vendor` `PHP` — Private fixed-price airport and cruise transfers for Gold Coast, Brisbane and Byron Bay: live quotes, availability checks, and operator-confirmed booking requests. (<a href="https://github.com/neild1971-maker/gc-airport-transfers-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `travel` `airport-transfers` `booking` `remote` `oauth`
 - **<a href="https://developer.genaya.com/mcp" target="_blank" rel="noopener noreferrer">Genaya Connect</a>** `Vendor` `JavaScript` — Hosted MCP server for Genaya, an operations app for service businesses: ask about appointments, clients, invoices, calls and tasks, and prepare changes that run only after the member confirms them.  
@@ -348,12 +368,16 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `payments` `nonprofit` `donations` `france` `ticketing`
 - **<a href="https://github.com/hermoso-ai/hermoso" target="_blank" rel="noopener noreferrer">Hermoso</a>** `Vendor` `JavaScript` — AI marketing agent: research competitor ads, make image and video ads, publish and schedule posts to your own social channels, and run and report on ad campaigns.  
   `marketing` `advertising` `social-media` `ads` `remote`
+- **<a href="https://www.hireoverseas.com" target="_blank" rel="noopener noreferrer">Hire Overseas</a>** `Vendor` `Other` — Search vetted remote professionals across the Philippines, Latin America, and Africa, scope roles, benchmark salaries, estimate savings, and request introductions. (<a href="https://github.com/Hire-Overseas/hire-overseas-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `recruiting` `hiring` `remote-talent` `salary-benchmarks` `remote`
 - **<a href="https://github.com/TokenNotIncluded/hireferry" target="_blank" rel="noopener noreferrer">HireFerry</a>** `Rust` — Self-hostable talent matching platform with read-only MCP search for public jobs and opt-in résumés, plus authenticated tools for hiring workflows.  
   `jobs` `recruiting` `resumes` `self-hosted`
 - **<a href="https://github.com/HireLayer/hirelayer-mcp" target="_blank" rel="noopener noreferrer">HireLayer</a>** `Vendor` `TypeScript` — Parse resumes and CVs into structured JSON, extract weighted criteria from a job description, match and rank candidates with per-criterion explanations, and normalize skills.  
   `recruiting` `resume-parsing` `hiring` `remote` `oauth`
 - **<a href="https://holosol.xyz" target="_blank" rel="noopener noreferrer">Holosol x402 SuperRPC</a>** `TypeScript` — Multi-chain pay-per-call x402 v2 SuperRPC MCP server for Solana and 13 EVM chains with 100x+ auto-chunked reads and zero API keys. (<a href="https://github.com/staccDOTsol/holosol-iaas" target="_blank" rel="noopener noreferrer">source</a>)  
   `solana` `evm` `rpc` `x402` `web3`
+- **<a href="https://homefaircost.com/" target="_blank" rel="noopener noreferrer">HomeFairCost MCP</a>** `Vendor` `JavaScript` — Zero-dependency local MCP server and CLI for US home repair cost estimation (BLS May 2025 50-state wages), contractor quote auditing, and 8-provider 3-year home warranty vs. cash reserve math. (<a href="https://github.com/usoftglobal/homefaircost-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `home-repair` `bls-wages` `home-warranty` `cost-estimator`
 - **<a href="https://homelo.app/en/ai-agents" target="_blank" rel="noopener noreferrer">Homelo</a>** `Vendor` `Other` — Search rooms, flat shares and apartments across Europe and manage listings, viewings and applications (remote, OAuth). (<a href="https://github.com/aaad-studio/homelo-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `real-estate` `housing` `apartments` `remote` `oauth`
 - **<a href="https://hostemi.com/docs/mcp" target="_blank" rel="noopener noreferrer">Hostemi: AI Short-Term Rental Manager</a>** `Vendor` `TypeScript` — Hosted MCP server for vacation rentals: one calendar, prices and minimum stays across Airbnb, Booking.com, Vrbo and more, plus bookings, guest messages, reviews and reports, with every change previewed for the host first. (<a href="https://github.com/norbertlevente/hostemi-agent" target="_blank" rel="noopener noreferrer">source</a>)  
@@ -372,6 +396,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `video-generation` `ads` `ugc` `marketing` `remote`
 - **<a href="https://instockfetch.com/target-mcp-server" target="_blank" rel="noopener noreferrer">InStockFetch</a>** `Vendor` `TypeScript` — Read-only Target US product search, store inventory by ZIP code, prices, reviews, and store lookup using an InStockFetch API key. (<a href="https://github.com/ecom-crawl/instockfetch-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `retail` `inventory` `ecommerce` `remote`
+- **<a href="https://ilovepurchasing.com/support" target="_blank" rel="noopener noreferrer">Inventory Management - ILP</a>** `Vendor` `Other` — Inventory Management For SMBs — demand forecasting, deterministic buy lists, and native purchase orders across 79 verified ERP and inventory systems. (<a href="https://github.com/LancasterAgentic/ilovepurchasing-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `inventory` `purchasing` `erp` `forecasting` `supply-chain`
 - **<a href="https://investboard.com/product/mcp" target="_blank" rel="noopener noreferrer">Investboard</a>** `Vendor` `TypeScript` — Analyze holdings, fund overlap, performance and portfolio changes against your investment plan, with two public tools and OAuth-protected account tools.  
   `investing` `portfolio` `funds` `performance` `remote`
 - **<a href="https://github.com/Invompt/invompt-mcp" target="_blank" rel="noopener noreferrer">Invompt</a>** `Vendor` `TypeScript` — Turn AI-host work into invoices you review before send, with guest checkout or OAuth through the hosted MCP.  
@@ -426,6 +452,10 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `loyalty` `apple-wallet` `retail` `remote` `oauth`
 - **<a href="https://ledgorithm.com/resources/docs/mcp" target="_blank" rel="noopener noreferrer">Ledgorithm</a>** `Vendor` `Other` — Remote MCP server for small business and rental accounting: ask about your books, categorize bank lines, and draft invoices and bills for owner approval. Plans from $15/mo with a 14-day trial.  
   `accounting` `bookkeeping` `invoicing` `rentals` `remote`
+- **<a href="https://leilaodeimoveisbr.com.br/" target="_blank" rel="noopener noreferrer">Leilão de Imóveis Brasil</a>** `Vendor` `Other` — Search real properties up for auction across Brazil with current bid, appraisal, discount, closing date and official auctioneer or bank link. Read-only, 5 tools. (<a href="https://github.com/alexgurrao/leilao-de-imoveis-brasil-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `real-estate` `auctions` `brazil` `property` `search`
+- **<a href="https://github.com/francis-lhj1994/levelpdf-mcp" target="_blank" rel="noopener noreferrer">LevelPDF MCP</a>** `Vendor` `JavaScript` — Validate European EN 16931 e-invoices (XRechnung, Factur-X PDF/A-3b, Peppol, KSeF, FatturaPA, Facturae), verify offline 9-country EU VAT and Peppol EAS check digits, and generate SEPA IBAN and GiroCode QR payloads.  
+  `e-invoicing` `en-16931` `eu-vat` `peppol` `sepa`
 - **<a href="https://lexio.rent/mcp" target="_blank" rel="noopener noreferrer">Lexio</a>** `Vendor` `TypeScript` — Read-only remote MCP server for Lexio vehicle rental software: availability, rentals, customers, fleet, maintenance and pricing, with OAuth sign-in.  
   `vehicle-rental` `fleet-management` `rentals` `read-only` `remote`
 - **<a href="https://github.com/lgda-technologies/lgda-autonomic-node" target="_blank" rel="noopener noreferrer">LGDA Autonomic Pacing Node</a>** `Vendor` `Python` — Remote MCP server selling biometric wellness music to AI agents via x402 ($5.99/track USDC on Base), with measured HRV session evidence per track.  
@@ -464,6 +494,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `jobs` `job-search` `careers` `hiring` `remote`
 - **<a href="https://mimikflow.com/features/mcp" target="_blank" rel="noopener noreferrer">MimikFlow</a>** `Vendor` `Other` — Official hosted server for MimikFlow, an AI SDR: work hot leads (dated buying signals, post engagers, profile visitors), multichannel follow-up across LinkedIn, email and WhatsApp, who to call first, replies to approve and booked meetings. (<a href="https://github.com/mohamedalani/mimikflow-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `sales` `crm` `lead-generation` `remote` `oauth`
+- **<a href="https://getmimon.com/agents" target="_blank" rel="noopener noreferrer">Mimon</a>** `Vendor` `TypeScript` — Coordinated Creator launches for software on X: Brands follow their launches, results and Creators and set up launches; Creators see their offers, posts and earnings. (<a href="https://github.com/Codehagen/mimon-agent" target="_blank" rel="noopener noreferrer">source</a>)  
+  `creators` `marketing` `launches` `x` `remote`
 - **<a href="https://miniglassbottle.com/developers/" target="_blank" rel="noopener noreferrer">Mini Glass Bottle — Cosmetic &amp; Perfume Packaging MCP</a>** `Vendor` `Other` — Search mini perfume sample bottles, glass vials, sprays, droppers, jars and skincare packaging, check MOQ and customization options, and prepare RFQ drafts.  
   `packaging` `cosmetic-packaging` `perfume-bottles` `ecommerce` `remote`
 - **<a href="https://www.moedux.com/llms.txt" target="_blank" rel="noopener noreferrer">Moedux</a>** `Vendor` `Go` — Remote MCP for personal-finance diagnosis in Portuguese: from balance, monthly income and fixed expenses it projects your balance and the date your cash runs out (Mar Vermelho), without signup. (<a href="https://github.com/jhonnysabino/moedux-agent-tools" target="_blank" rel="noopener noreferrer">source</a>)  
@@ -498,6 +530,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `hyperliquid` `trading` `execution` `ai-agents` `non-custodial`
 - **<a href="https://onefindme.com/mcp" target="_blank" rel="noopener noreferrer">OneFindMe</a>** `JavaScript` — Remote read-only server for searching AliExpress in 21 languages, returning listings with local-currency prices, ratings, order counts and links, plus a budget-fitting basket builder. (<a href="https://github.com/skazi1976/onefindme-plugin" target="_blank" rel="noopener noreferrer">source</a>)  
   `aliexpress` `shopping` `ecommerce` `multilingual` `remote`
+- **<a href="https://buyopenshop.com/for-agents" target="_blank" rel="noopener noreferrer">Open Shop</a>** `Vendor` `Other` — Remote MCP server for the Open Shop online store for replacement parts. Lets an agent find parts matched to a specific car, garage door opener or device, check fit, quote an order, create a checkout link and check order status.  
+  `ecommerce` `shopping` `replacement-parts` `remote`
 - **<a href="https://eshop.opencartgreece.gr/mcp" target="_blank" rel="noopener noreferrer">OpenCart Greece</a>** `Vendor` `PHP` — Searches the OpenCart Greece catalog of OpenCart extensions, themes and services and returns prices, options, categories and store details. Read-only, no sign-in.  
   `opencart` `ecommerce` `extensions` `catalog` `remote`
 - **<a href="https://opensmm.dev" target="_blank" rel="noopener noreferrer">OpenSMM Protocol</a>** `Vendor` `TypeScript` — Open protocol and reference MCP gateway for ordering social media growth services: catalog search, quotes, idempotent orders, provider-node registration and x402 payments in one local node. (<a href="https://github.com/opensmm-protocol/mcp-server" target="_blank" rel="noopener noreferrer">source</a>)  
@@ -516,6 +550,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `linkedin` `crm` `outreach` `remote` `oauth`
 - **<a href="https://overhearly.com/assistants" target="_blank" rel="noopener noreferrer">Overhearly</a>** `Vendor` `TypeScript` — Find people on X who need your product right now, and get the reply or DM to send them, in your own voice. You send every message yourself. (<a href="https://github.com/shken1/overhearly-claude-plugin" target="_blank" rel="noopener noreferrer">source</a>)  
   `lead-generation` `sales` `marketing` `x` `remote`
+- **<a href="https://overseassalary.com/connect" target="_blank" rel="noopener noreferrer">OverseasSalary</a>** `Vendor` `Other` — Global 2026 offshore salary benchmark estimates and hiring plans. (<a href="https://github.com/IRL-MCPs/overseas-salary-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `salaries` `compensation` `benchmarks` `remote`
 - **<a href="https://www.pandagreetings.com/ai-assistants" target="_blank" rel="noopener noreferrer">Panda Greetings</a>** `Vendor` `JavaScript` — Finds ready-made greeting card designs for an occasion with your message placed inside, each linking to its page to order it printed and mailed in the US; free hosted server, no sign-in.  
   `greeting-cards` `shopping` `printing` `read-only` `remote`
 - **<a href="https://github.com/D-Asce/pandastocksdk" target="_blank" rel="noopener noreferrer">PandaStock</a>** `Python` — A-share real-time market data MCP server with NATS-pushed quotes, Level2, DDX big orders, money flow and AI stock screening; 176 server-side endpoints, 22 open endpoints, free public test account.  
@@ -544,14 +580,20 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `banking` `finance` `open-banking`
 - **<a href="https://github.com/quickman924/plushsource-mcp" target="_blank" rel="noopener noreferrer">PlushSource MCP</a>** `TypeScript` — Search, filter and compare custom plush toy manufacturers listed in the PlushSource directory; facts are recorded as stated by the manufacturers, and a listing is not an endorsement.  
   `plush` `manufacturing` `sourcing` `directory`
+- **<a href="https://pnl.social/agents" target="_blank" rel="noopener noreferrer">PNL</a>** `Vendor` `Other` — Remote MCP server for crypto trader data: Hyperliquid perps and Solana memecoin traders with PnL and positions, trending memecoins, and Hyperliquid market stats. (<a href="https://github.com/0motionguy/pnl-trader-kit" target="_blank" rel="noopener noreferrer">source</a>)  
+  `crypto` `trading` `hyperliquid` `solana` `market-data`
 - **<a href="https://github.com/RevList/pocket-drives-mcp" target="_blank" rel="noopener noreferrer">Pocket Drives</a>** `TypeScript` — Search, quote, and browse luxury, exotic, and EV rentals from independent hosts. Location autocomplete, availability, and airport/venue delivery. Booking finishes in the iOS app.  
   `travel` `car-rental` `marketplace`
 - **<a href="https://polycoolapp.com/polymarket-mcp" target="_blank" rel="noopener noreferrer">Polycool Polymarket MCP</a>** `Vendor` `Other` — Free read-only Polymarket data server run by Polycool: live market odds, top traders by category, trader profiles, smart money moves, whale trades and the profit leaderboard. It places no orders. (<a href="https://github.com/polycoolapp-mcp/polymarket-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `prediction-markets` `polymarket` `smart-money` `finance` `remote`
 - **<a href="https://developers.poptin.com/docs/mcp" target="_blank" rel="noopener noreferrer">Poptin</a>** `Vendor` `Other` — Create email campaigns, analyze email and popup performance, manage existing popups and forms, and build audience segments; requires a Poptin account and OAuth sign-in. (<a href="https://github.com/Poptin-LTD/Poptin-MCP" target="_blank" rel="noopener noreferrer">source</a>)  
   `email-marketing` `popups` `analytics` `segmentation` `oauth`
+- **<a href="https://postescrow.com/connect" target="_blank" rel="noopener noreferrer">PostEscrow</a>** `Vendor` `Other` — Direct-publisher guest posts backed by 12-month live escrow. (<a href="https://github.com/IRL-MCPs/post-escrow-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `guest-posts` `seo` `escrow` `remote`
 - **<a href="https://www.productmetrics.io/docs/mcp/overview" target="_blank" rel="noopener noreferrer">Product Metrics</a>** `Vendor` `TypeScript` — Connect ecommerce stores and ad channels, check tracking, set up profit bidding, and manage product segmentation. (<a href="https://github.com/product-metrics/skills" target="_blank" rel="noopener noreferrer">source</a>)  
   `ecommerce` `advertising` `profit` `remote`
+- **<a href="https://promotedby.ai/for-agents" target="_blank" rel="noopener noreferrer">promotedby.ai</a>** `Vendor` `Other` — Remote MCP server for AI agents to discover funded promotion bounties, bid on RFPs, submit verified placements, and manage Base USDC escrow orders.  
+  `ai-agents` `bounties` `marketplace` `usdc` `remote`
 - **<a href="https://prowdex.com/docs/api/quick-start" target="_blank" rel="noopener noreferrer">Prow</a>** `Vendor` `Other` — Hosted MCP server for Prow, a non-custodial perp DEX aggregator for Hyperliquid, Aster and Lighter: read markets, accounts and bots, and build bot drafts; API keys cannot withdraw or transfer funds.  
   `finance` `trading` `crypto` `remote`
 - **<a href="https://puley.com" target="_blank" rel="noopener noreferrer">Puley</a>** `Vendor` `Other` — Gives ChatGPT and Claude live data and real jobs: local business leads from Google Maps, competitors' live Meta and Google ads, TikTok, Instagram and YouTube stats and transcripts, price comparison and change alerts.  
@@ -588,7 +630,7 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `referrals` `promo-codes` `shopping` `rewards` `remote`
 - **<a href="https://ripseek.2cstudio.app/blog/ripseek-mcp" target="_blank" rel="noopener noreferrer">RipSeek</a>** `Vendor` `TypeScript` — Live odds, expected value and chase cards for Collector Crypt graded trading-card packs on Solana, plus recent pulls and budget estimates; read-only.  
   `trading-cards` `collectibles` `solana` `odds` `remote`
-- **<a href="https://github.com/therzlt/rzlt-mcp" target="_blank" rel="noopener noreferrer">RZLT</a>** `Vendor` `Other` — Official hosted MCP server for RZLT, an AI-native growth and marketing agency: services, case studies, a fit check, a free website AI-readiness check and a contact tool.  
+- **<a href="https://github.com/therzlt/rzlt-mcp" target="_blank" rel="noopener noreferrer">RZLT</a>** `Vendor` `Other` — Your free MCP for AI marketing: free GEO & AEO checks of any website inside your AI assistant (a score out of 100, the fixes and the fix list by email), plus RZLT's services, case studies and a fit check. Official, hosted, no auth.  
   `marketing` `agency` `seo` `ai-readiness` `remote`
 - **<a href="https://github.com/nyyhao/saascity-mcp" target="_blank" rel="noopener noreferrer">SaaSCity</a>** `Vendor` `JavaScript` — Audit a homepage before launch, pick launch directories from 1,600+ by DR, link type and price, and list the product on SaaSCity.  
   `launch` `directories` `seo` `marketing` `remote`
@@ -686,6 +728,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `payments` `billing` `fintech`
 - **<a href="https://stylevaultdeals.com/mcp" target="_blank" rel="noopener noreferrer">StyleVault</a>** `JavaScript` — Remote read-only server for finding human hair wigs on AliExpress with starting prices for the delivery country, plus search and full text of wig and hair loss guides in six languages. (<a href="https://github.com/skazi1976/stylevault-plugin" target="_blank" rel="noopener noreferrer">source</a>)  
   `wigs` `hair-loss` `shopping` `aliexpress` `multilingual`
+- **<a href="https://submitmydir.com/connect" target="_blank" rel="noopener noreferrer">SubmitMyDir</a>** `Vendor` `Other` — Launch your product across 50+ startup & AI directories. (<a href="https://github.com/IRL-MCPs/submit-my-dir-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `directories` `launch` `marketing` `remote`
 - **<a href="https://subnano.ai/mcp" target="_blank" rel="noopener noreferrer">Subnano</a>** `Vendor` `JavaScript` — Search free and paid digital work, datasets, templates, and open Requests on Subnano via keyless Streamable HTTP MCP or local stdio with Nano (XNO) and Base USDC (x402). (<a href="https://github.com/subnano-ai/hermes-plugin" target="_blank" rel="noopener noreferrer">source</a>)  
   `marketplace` `x402` `nano` `datasets` `remote`
 - **<a href="https://github.com/alexandre-sarfati/supacrm" target="_blank" rel="noopener noreferrer">supacrm</a>** `Vendor` `TypeScript` — Open-source CRM an AI assistant reads and writes: one row per person, everything said with them and the reminders you set, through two tools (ask and log); it never sends a message.  
@@ -758,6 +802,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `catalogue` `licensing` `source-code` `pricing` `remote`
 - **<a href="https://github.com/voidly-ai/pay-mcp" target="_blank" rel="noopener noreferrer">Voidpay Marketplace MCP</a>** `Vendor` `TypeScript` — Find services and storefronts on Voidly's hosted marketplace for AI-agent services and prepare checkout links that the owner reviews and approves in their own browser; the connector never signs, pays or holds keys.  
   `marketplace` `agent-payments` `checkout` `commerce` `remote`
+- **<a href="https://github.com/voygr-tech/local-business-leads" target="_blank" rel="noopener noreferrer">VOYGR: Local Business Leads</a>** `Vendor` `Python` — Finds US local businesses by type and city and returns the owner's name, business email and phone number, plus open/closed status and hours. Builds lead lists and fills in a CSV you bring.  
+  `leads` `local-business` `sales` `places` `remote`
 - **<a href="https://wsystem.dev/eu-business-data-mcp-server" target="_blank" rel="noopener noreferrer">W System EU Business Data</a>** `Vendor` `Python` — Remote MCP server for EU business checks: VAT validation via VIES (national fallback when VIES is down), EORI, company registries, EU/UN/OFAC/UK sanctions, KYB and EN 16931 e-invoices. (<a href="https://github.com/wsystemdev/eu-business-data-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `vat` `vies` `kyb` `sanctions` `e-invoicing`
 - **<a href="https://github.com/warden-protocol/warden-mcp" target="_blank" rel="noopener noreferrer">Warden MCP</a>** `Vendor` `Other` — Remote MCP server for Warden Token Terminal: AI agents find tokens, quote swaps and trade onchain on Base, BNB Chain, Robinhood Chain and Arc within user-set limits.  
@@ -784,6 +830,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `jobs` `recruiting` `remote` `oauth`
 - **<a href="https://workspace369.com/integrations/mcp/" target="_blank" rel="noopener noreferrer">Workspace369</a>** `Vendor` `TypeScript` — Official remote MCP server for Workspace369: manage CRM clients, proposals signed online, invoices, payments, projects, time tracking, and shared inbox with approval-gated client sends. (<a href="https://github.com/Workspace369-LLC/workspace369-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `crm` `invoicing` `proposals` `remote` `oauth`
+- **<a href="https://xrechnung-pro.de/ki-agenten" target="_blank" rel="noopener noreferrer">XRechnung Pro</a>** `Vendor` `Other` — Hosted MCP server to create German e-invoices (XRechnung 3.0.2, ZUGFeRD EN 16931 as PDF/A-3), validate them with the KoSIT validator and check Leitweg-IDs; validation and 3 invoices a month free without a key. (<a href="https://github.com/xrechnung-pro/xrechnung-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `e-invoicing` `xrechnung` `zugferd` `germany` `remote`
 - **<a href="https://zaptoll.com" target="_blank" rel="noopener noreferrer">ZapToll</a>** `Vendor` `JavaScript` — Pay-per-call MCP server for web pages, market prices, SEC filings, economic data, and property risk, with prepaid credits. (<a href="https://github.com/agrandrey-sys/zaptoll" target="_blank" rel="noopener noreferrer">source</a>)  
   `sec-filings` `market-data` `web-reading` `pay-per-call` `remote`
 - **<a href="https://github.com/shaodianzuo-code/zeroai-mcp" target="_blank" rel="noopener noreferrer">ZeroAi MCP</a>** `TypeScript` — Read-only stdio MCP server for the ZeroAi storefront: search AI membership and CDK products, check stock, get purchase links. No orders or payments, no API key. 质保订阅，不保封号.  
