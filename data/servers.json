@@ -21400,7 +21400,7 @@
     ],
     "backing": "vendor",
     "repository": "https://github.com/DPWonder/fundedthisweek-open-data",
-    "pricing": "free",
+    "pricing": "freemium",
     "transport": [
       "stdio"
     ],

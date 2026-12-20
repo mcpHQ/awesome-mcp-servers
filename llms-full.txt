@@ -21410,7 +21410,7 @@ Zero-dependency Python MCP server exposing daily verified U.S. SEC EDGAR Form D 
 - Category: Finance, Commerce, and Business Apps
 - Repository: https://github.com/DPWonder/fundedthisweek-open-data
 - License: MIT
-- Pricing: free
+- Pricing: freemium
 - Transport: stdio
 - Auth: none
 - Install: uvx git+https://github.com/DPWonder/fundedthisweek-open-data
