@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-400 servers.
+401 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -106,6 +106,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `sales` `lead-generation` `outreach` `linkedin` `remote`
 - **<a href="https://github.com/854Labs/best-electrician-jobs" target="_blank" rel="noopener noreferrer">Best Electrician Jobs</a>** `Vendor` `Other` — Hosted OAuth MCP server for employers to manage electrician job posts and applicants on BestElectricianJobs.com: draft and publish jobs, read résumés and move candidates through hiring.  
   `jobs` `recruiting` `electrician` `oauth` `remote`
+- **<a href="https://besteor.co/mcp-server" target="_blank" rel="noopener noreferrer">BestEOR.co</a>** `Vendor` `Other` — Hosted read-only MCP server comparing 95 employer of record providers, statutory employer costs, leave rules, and entity-vs-EOR break-even across 139 countries with primary-source citations.  
+  `eor` `global-payroll` `international-hiring` `hr-compliance` `remote`
 - **<a href="https://github.com/TheBestCo/bestprice-mcp" target="_blank" rel="noopener noreferrer">BestPrice Shopping</a>** `Vendor` `JavaScript` — Official read-only shopping MCP for Greece from BestPrice.gr: shopping recommendations, product search, store offers with delivered totals, and price history; no API key.  
   `ecommerce` `price-comparison` `shopping` `greece` `remote`
 - **<a href="https://github.com/bilbop1/bilbop-x402-mcp" target="_blank" rel="noopener noreferrer">Bilbop x402</a>** `Vendor` `JavaScript` — Pay-per-call agent tools paid in USDC on Solana over x402, no account or API key: text summarize, Solana token brief and mint info, text-to-speech, and human brand feedback.  
