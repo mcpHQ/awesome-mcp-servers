@@ -3742,7 +3742,7 @@
   {
     "name": "FirstSales MCP",
     "url": "https://developer.firstsales.io/agents/mcp-server",
-    "description": "Retrieve CRM contacts, deals, lists and workflows, and create contacts in approved workspaces via hosted OAuth MCP; requires an eligible paid FirstSales plan.",
+    "description": "Read-only access to CRM contacts, deals, lists and workflows via hosted OAuth MCP (writes go through the FirstSales CLI and API); requires an eligible paid FirstSales plan.",
     "category": "finance-commerce-and-business-apps",
     "language": "TypeScript",
     "provider": "FirstSales",

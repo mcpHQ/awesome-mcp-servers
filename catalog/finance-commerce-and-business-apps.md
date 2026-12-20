@@ -308,7 +308,7 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `finance` `market-news` `china` `bilingual` `remote`
 - **<a href="https://firmkit.cc/docs" target="_blank" rel="noopener noreferrer">Firmkit</a>** `Vendor` `TypeScript` — Hosted MCP server where your AI starts and runs a company with you: website and app hosting, own domain, company email, Stripe payments, analytics and Git repos. (<a href="https://github.com/janwilmake/openpolsia" target="_blank" rel="noopener noreferrer">source</a>)  
   `business` `hosting` `email` `payments` `remote`
-- **<a href="https://developer.firstsales.io/agents/mcp-server" target="_blank" rel="noopener noreferrer">FirstSales MCP</a>** `Vendor` `TypeScript` — Retrieve CRM contacts, deals, lists and workflows, and create contacts in approved workspaces via hosted OAuth MCP; requires an eligible paid FirstSales plan.  
+- **<a href="https://developer.firstsales.io/agents/mcp-server" target="_blank" rel="noopener noreferrer">FirstSales MCP</a>** `Vendor` `TypeScript` — Read-only access to CRM contacts, deals, lists and workflows via hosted OAuth MCP (writes go through the FirstSales CLI and API); requires an eligible paid FirstSales plan.  
   `crm` `contacts` `sales` `oauth` `remote`
 - **<a href="https://fivesocket.com/mcp" target="_blank" rel="noopener noreferrer">FiveSocket MT5</a>** `Vendor` `TypeScript` — Hosted MetaTrader 5 MCP server and REST API: read balances, positions, history and candles on any MT5 broker, place orders (opt-in), no Windows needed. Read-only endpoint available. (<a href="https://github.com/fivesocket/mt5-mcp-server" target="_blank" rel="noopener noreferrer">source</a>)  
   `trading` `forex` `metatrader` `remote`
