@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1942 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -20862,6 +20862,20 @@ Multi-market quantitative stock screening and empirical pattern validation MCP s
 - Auth: none
 - Install: pip alphasift
 - Verified: 2026-11-25
+
+### Amply
+
+Create, target and launch in-app campaigns in mobile apps, read their statistics, and manage App Store and Google Play prices by country.
+
+- URL: https://amply.tools
+- Language: Other
+- Provider: Amply
+- Backing: vendor
+- Tags: in-app-campaigns, mobile-apps, marketing, app-pricing, remote
+- Category: Finance, Commerce, and Business Apps
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://api.amply.tools/mcp
 
 ### AMZ Downloader MCP
 

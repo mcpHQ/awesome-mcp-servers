@@ -24125,6 +24125,31 @@
     "backing": "vendor"
   },
   {
+    "name": "Amply",
+    "url": "https://amply.tools",
+    "description": "Create, target and launch in-app campaigns in mobile apps, read their statistics, and manage App Store and Google Play prices by country.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "Amply",
+    "tags": [
+      "in-app-campaigns",
+      "mobile-apps",
+      "marketing",
+      "app-pricing",
+      "remote"
+    ],
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.amply.tools/mcp"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "StayedLive",
     "url": "https://stayedlive.com/connect",
     "description": "24/7 website, competitor change, restock, and backlink takedown monitor.",
