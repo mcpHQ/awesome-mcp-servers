@@ -1,6 +1,6 @@
 # Contributing to Awesome MCP Servers
 
-Thanks for helping improve this catalog. This project keeps a curated list of MCP servers in `data/servers.json` and generates the README, `llms.txt`, `llms-full.txt`, and the [website](https://mcphq.org) from that file.
+Thanks for helping improve this catalog. This project keeps a curated list of MCP servers in `data/servers.json` and generates the README, the category lists in [`catalog/`](catalog/), `llms.txt`, `llms-full.txt`, and the [website](https://mcphq.org) from that file.
 
 ## What belongs here
 
@@ -32,7 +32,7 @@ Add servers that are:
   "language": "TypeScript",
   "provider": "Example Inc",
   "tags": ["github", "devtools"],
-  "official": false,
+  "backing": "community",
   "repository": "<your GitHub repository URL>",
   "license": "MIT",
   "pricing": "free",
@@ -50,7 +50,7 @@ Omit any optional field you cannot verify. Do not guess a license, a price, an i
 > same end of the file cause merge conflicts with each other. Instead, insert
 > your entry at a **random position in the middle** of the array, between two
 > existing entries. Ordering does not matter — the generators sort entries
-> when building the README and `llms*.txt` files. Apply the same rule to any
+> when building the README, `catalog/*.md`, and `llms*.txt` files. Apply the same rule to any
 > other file you edit by hand.
 
 ### Field guidelines
@@ -64,12 +64,12 @@ Omit any optional field you cannot verify. Do not guess a license, a price, an i
 | `language` | Yes | Primary implementation language |
 | `provider` | Yes | Company, org, or `Community` |
 | `tags` | Yes | 2–5 lowercase keywords |
-| `official` | Yes | Boolean; use `true` only for official MCP or vendor-backed servers |
+| `backing` | Yes | `protocol` for MCP project servers, `vendor` when the named provider maintains it, otherwise `community` |
 | `repository` | No | Source repository. Required in practice when `url` is a docs or marketing page. GitHub values must be `github.com/owner/name`, not a `/tree/` or `/blob/` path |
 | `license` | No | SPDX id (`MIT`, `Apache-2.0`, `BSD-2-Clause`, `BSD-3-Clause`, `ISC`, `MPL-2.0`, `GPL-3.0`, `AGPL-3.0`, `Unlicense`) or `source-available` / `proprietary` |
 | `pricing` | No | `free`, `freemium`, or `paid`. How much it costs to use, not the repo license |
 | `transport` | No | One or more of `stdio`, `streamable-http`, `sse`. If you set `endpoints`, include the matching transport |
-| `install` | No | `{ "command": "npx" \| "uvx" \| "docker" \| "pip" \| "uv" \| "cargo" \| "go", "package": "name" }` |
+| `install` | New listings | `{ "command": "npx", "package": "@example/mcp-server" }`. Package managers need a package. A standalone binary can omit `package`. Optional `env` records required variables with placeholder values. New listings need `install` or a remote endpoint. |
 | `auth` | No | One or more of `none`, `api-key`, `oauth`. `none` means a client can connect with no credential |
 | `verified` | No | `YYYY-MM-DD` UTC date a reviewer last confirmed the server is still maintained |
 
@@ -94,7 +94,8 @@ PRs are reviewed and merged on **Sunday, Wednesday, and Friday**. A PR opened on
 - [ ] No duplicate names or URLs
 - [ ] Description is accurate and concise
 - [ ] Category and tags are appropriate
-- [ ] `official` accurately reflects whether the provider backs the server
+- [ ] `backing` is `protocol`, `vendor`, or `community`
+- [ ] New listings include an `install` command or a remote endpoint
 - [ ] Optional `repository`, `license`, `pricing`, `transport`, `install`, `auth`, and `verified` are set only when you can verify them
 - [ ] Ran `npm run validate`
 - [ ] Ran `npm run generate`
