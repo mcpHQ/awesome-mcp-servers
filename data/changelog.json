@@ -1029,6 +1029,10 @@
         "backing": "vendor"
       },
       {
+        "name": "PNL",
+        "backing": "vendor"
+      },
+      {
         "name": "Podcast Guest Host Finder MCP",
         "backing": "vendor"
       },
