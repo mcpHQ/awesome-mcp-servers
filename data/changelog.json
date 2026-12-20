@@ -293,6 +293,10 @@
         "backing": "vendor"
       },
       {
+        "name": "County X-Dates",
+        "backing": "vendor"
+      },
+      {
         "name": "CRAVigil",
         "backing": "vendor"
       },
