@@ -1229,6 +1229,10 @@
         "backing": "vendor"
       },
       {
+        "name": "SealedIn MCP",
+        "backing": "vendor"
+      },
+      {
         "name": "SearchApi",
         "backing": "vendor"
       },
