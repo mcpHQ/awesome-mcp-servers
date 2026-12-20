@@ -21922,6 +21922,33 @@
     "backing": "vendor"
   },
   {
+    "name": "Screenery",
+    "url": "https://screeneryui.com/docs",
+    "description": "Search UI templates, components and animations, then fetch their HTML, CSS and JavaScript source code.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Other",
+    "provider": "Screenery",
+    "tags": [
+      "frontend",
+      "ui-design",
+      "templates",
+      "components",
+      "animations"
+    ],
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://screeneryui.com/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Spacesheep",
     "url": "https://spacesheep.dev/setup",
     "description": "Publish pages your agent writes to a private, shareable URL, then read, comment on and update them.",

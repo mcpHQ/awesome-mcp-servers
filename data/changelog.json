@@ -1061,6 +1061,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Screenery",
+        "backing": "vendor"
+      },
+      {
         "name": "Scriptsold",
         "backing": "vendor"
       },
