@@ -21,6 +21,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Adgent",
+        "backing": "vendor"
+      },
+      {
         "name": "AdsCrawl",
         "backing": "vendor"
       },
