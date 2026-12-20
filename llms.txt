@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1910 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1911 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -419,6 +419,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Solvecha](https://solvecha.com/mcp-captcha-solver): Solves reCAPTCHA v2 image grids, text captchas, GeeTest sliders and FunCAPTCHA for AI agents over a hosted MCP endpoint; free tier included. (Go, vendor)
 - [SovSales Radar](https://sovereignsalesswarm.de/verbinden/): Read German public tenders and available evidence for your SovSales Radar profile. (Other, vendor)
 - [SpecStream](https://specstream.ai/docs/mcp): Hosted MCP server that returns structured records from the live web for requests in plain words, with the price shown before each run and billing per delivered row. (Python, vendor)
+- [SpideyData MCP Server](https://kieapi.com/api-docs/mcp): Hosted SpideyData MCP server with two tools that discover and call web, SERP, SEO, social media and Google Maps data capabilities. (Other, vendor)
 - [StaticBox Staging Checks](https://staticbox.co/staging?ref=mcphq_staging): Check verified staging pages in hosted Chrome for page errors, failed requests, and layout issues, with a report and screenshot. (JavaScript, vendor)
 - [StayedLive](https://stayedlive.com/connect): 24/7 website, competitor change, restock, and backlink takedown monitor. (Other, vendor)
 - [Substack Scraper MCP](https://github.com/mambalabsdev/mcp-substack-scraper): Read Substack publications and posts, or search Substack by keyword: subscriber counts, paid plan prices, and every post with date, paid flag, likes, comments, and restacks. (TypeScript, vendor)
