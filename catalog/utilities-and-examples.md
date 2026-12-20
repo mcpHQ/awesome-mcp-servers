@@ -4,7 +4,7 @@
 
 Helpful utilities, templates, and starter servers for learning MCP.
 
-117 servers.
+120 servers.
 
 - **<a href="https://www.npmjs.com/package/@500toolbox/mcp" target="_blank" rel="noopener noreferrer">500Toolbox</a>** `Vendor` `JavaScript` — Hosted MCP server exposing 30 tools for PDF and image processing, file and data conversion, web and SEO checks, text and developer utilities, and calculators.  
   `pdf` `image-processing` `file-conversion` `seo` `calculators`
@@ -28,6 +28,8 @@ Helpful utilities, templates, and starter servers for learning MCP.
   `tts` `voice-cloning` `audio` `transcription` `macos`
 - **<a href="https://biggervs.com/.well-known/mcp.json" target="_blank" rel="noopener noreferrer">Bigger vs Measurements</a>** `Vendor` `TypeScript` — Search real-world dimensions, read the original measurement source and scope, or compare two objects using published data.  
   `measurements` `dimensions` `comparison` `remote`
+- **<a href="https://blenderapi.com/mcp" target="_blank" rel="noopener noreferrer">BlenderAPI</a>** `Vendor` `Other` — Hosted MCP server that preflights, quotes and renders Blender .blend scenes with Cycles on cloud NVIDIA GPUs, with a hard spend cap per render and SHA-256 verified PNG or ZIP output.  
+  `blender` `3d-rendering` `cycles` `gpu` `remote`
 - **<a href="https://bornthen.life/docs/mcp" target="_blank" rel="noopener noreferrer">Born Then</a>** `Vendor` `TypeScript` — Run a history life simulator that places a birth in any year from 1 CE to 2025, weighted by real human births. (<a href="https://github.com/bornthen/bornthen-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `history` `simulation` `education` `remote`
 - **<a href="https://brassperch.com/mcp-guide" target="_blank" rel="noopener noreferrer">Brass Perch</a>** `Vendor` `JavaScript` — Remote Streamable HTTP and stdio MCP server for an anti-whale crypto mining economy on Base L2 with 14 tools for PoW arcade challenges, rig crafting, P2P market orders, and BaseScan-verified USDC proof of reserves. (<a href="https://github.com/BergerBerger/brass-perch-agent" target="_blank" rel="noopener noreferrer">source</a>)  
@@ -42,6 +44,8 @@ Helpful utilities, templates, and starter servers for learning MCP.
   `chess` `elo` `fen` `calculator` `remote`
 - **<a href="https://github.com/christianpure/connector" target="_blank" rel="noopener noreferrer">Christian Pure</a>** `Vendor` `PHP` — Written prayers for a need, Bible verses by subject, and Christian articles on faith and church history from christianpure.com. Free hosted read-only server, no key.  
   `bible` `prayer` `christianity` `church-history` `remote`
+- **<a href="https://github.com/haidood/chroma-audio-mcp" target="_blank" rel="noopener noreferrer">Chroma Audio</a>** `Vendor` `JavaScript` — Search 24 native Windows VST3/VST2 audio plugins (2 free forever), build DAW signal chains, calculate bundle quotes, and verify SHA-256 checksums across 6 read-only tools.  
+  `audio` `vst` `music-production` `remote`
 - **<a href="https://clockcc.com/mcp-docs" target="_blank" rel="noopener noreferrer">ClockCC</a>** `Vendor` `Other` — Free, no-key remote MCP server for world time, time zones, DST, holidays, sun times and exchange rates. (<a href="https://github.com/stagbar-vape/clockcc-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `time` `world-clock` `timezone` `holidays` `remote`
 - **<a href="https://computefirst.net/docs" target="_blank" rel="noopener noreferrer">ComputeFirst</a>** `Vendor` `JavaScript` — Hosted catalog of versioned, deterministic tools for exact math, CSV and JSON transforms, date math, text, hashing and identifier checks; search, then execute by id. No key.  
@@ -178,6 +182,8 @@ Helpful utilities, templates, and starter servers for learning MCP.
   `3d` `logo` `design` `proofs` `remote`
 - **<a href="https://pugsoda.com/docs/mcp" target="_blank" rel="noopener noreferrer">PugSoda</a>** `Vendor` `TypeScript` — List trending meme templates and search or fetch a template without an API key. (<a href="https://github.com/pugsoda/pugsoda-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `memes` `templates` `images` `remote`
+- **<a href="https://qrdx.dev/docs/developers/mcp" target="_blank" rel="noopener noreferrer">QRdx</a>** `Vendor` `TypeScript` — Designs styled QR codes and barcodes, scores how well each design scans, and returns SVG and PNG. Most tools need no account or key. (<a href="https://github.com/qrdxinc/qrdx" target="_blank" rel="noopener noreferrer">source</a>)  
+  `qr-code` `barcode` `design` `remote`
 - **<a href="https://qrx.codes/developers/mcp" target="_blank" rel="noopener noreferrer">QRX</a>** `Vendor` `TypeScript` — Creates artistic, print-ready QR codes from a prompt and a link, checks that each one decodes before returning it, and serves it through a hosted qrx.to short link.  
   `qr-code` `image-generation` `design` `api-key` `remote`
 - **<a href="https://robodebut.com/llms.txt" target="_blank" rel="noopener noreferrer">RoboDebut</a>** `Vendor` `TypeScript` — RoboDebut, run by Boon who also builds LinkBunny, lets agents submit websites and startups for operator review through an anonymous MCP server; ordinary submissions need a followed homepage badge and private maker email.  

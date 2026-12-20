@@ -4,7 +4,7 @@
 
 Repositories, CI/CD, observability, and coding workflows for software teams.
 
-183 servers.
+187 servers.
 
 - **<a href="https://github.com/harness/mcp-server" target="_blank" rel="noopener noreferrer">Harness MCP Server</a>** `Vendor` `TypeScript` — Official Harness.io MCP server for CI/CD pipelines, deployments, GitOps, and platform engineering workflows.  
   `harness` `cicd` `devops`
@@ -264,6 +264,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `ruby` `rails` `documentation` `local` `stdio`
 - **<a href="https://github.com/postmanlabs/postman-mcp-server" target="_blank" rel="noopener noreferrer">Postman MCP Server</a>** `Vendor` `TypeScript` — Explore and run Postman collections and API workflows from AI clients.  
   `api` `testing` `http`
+- **<a href="https://prod.codes/prod-code/" target="_blank" rel="noopener noreferrer">prod-code</a>** `Rust` — Navigate source code and run builds and tests on a remote development machine. (<a href="https://github.com/alex09x/prod-code" target="_blank" rel="noopener noreferrer">source</a>)  
+  `code-intelligence` `remote-development` `testing`
 - **<a href="https://github.com/danielneuron/promptbill" target="_blank" rel="noopener noreferrer">PromptBill</a>** `Vendor` `TypeScript` — Local-first AI coding cost attribution and client PDF/Xero/QuickBooks invoice generator for Claude Code, Codex CLI, Gemini CLI, Cline, and Roo Code logs.  
   `claude-code` `cost-tracking` `invoicing` `local-first` `pdf`
 - **<a href="https://proweblook.com/mcp" target="_blank" rel="noopener noreferrer">ProWebLook</a>** `Vendor` `TypeScript` — Remote Streamable HTTP MCP server exposing 19 real-time tools for phone, WhatsApp, email, caller ID, sub-10ms edge IP geolocation, blacklist checks, social scraping, Google SERP, and AI visibility auditing.  
@@ -298,6 +300,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `api` `documentation` `sanctions` `sandbox`
 - **<a href="https://sandscale.dev/sandboxes/mcp" target="_blank" rel="noopener noreferrer">Sandscale</a>** `Vendor` `Other` — Hosted MCP server that lets an agent create a Firecracker microVM sandbox, run commands in it, move files in and out, and stop it, with every call recorded in an audit log.  
   `sandbox` `microvm` `code-execution` `remote`
+- **<a href="https://screeneryui.com/docs" target="_blank" rel="noopener noreferrer">Screenery</a>** `Vendor` `Other` — Search UI templates, components and animations, then fetch their HTML, CSS and JavaScript source code.  
+  `frontend` `ui-design` `templates` `components` `animations`
 - **<a href="https://scriptsold.com/scan/" target="_blank" rel="noopener noreferrer">Scriptsold</a>** `Vendor` `JavaScript` — Checks whether a third-party API has shut down, is scheduled to end, moved or is deprecated, with the date and the vendor notice, and lists replacements and rewrites dead calls; keyless remote server. (<a href="https://github.com/OsakaSaul/sunset-watch" target="_blank" rel="noopener noreferrer">source</a>)  
   `deprecation` `api-lifecycle` `dependencies` `read-only` `remote`
 - **<a href="https://github.com/semgrep/semgrep/tree/develop/cli/src/semgrep/mcp" target="_blank" rel="noopener noreferrer">Semgrep MCP Server</a>** `Vendor` `Python` — Run static analysis and security scans on codebases via Semgrep. (<a href="https://github.com/semgrep/semgrep" target="_blank" rel="noopener noreferrer">source</a>)  
@@ -358,6 +362,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `architecture` `code-quality` `ai-coding` `local`
 - **<a href="https://github.com/AishwaryShrivastav/vibe-testing" target="_blank" rel="noopener noreferrer">vibe-testing</a>** `TypeScript` — Scan web app routes and forms, run Playwright browser checks, and produce HTML QA reports through a local MCP server.  
   `testing` `browser` `playwright` `qa` `mcp`
+- **<a href="https://voltpass.techrelis.com/" target="_blank" rel="noopener noreferrer">VoltPass</a>** `Vendor` `Python` — Validate EU Battery Passports (Reg 2023/1542 & DIN DKE SPEC 99100), audit Annex XIII access tiers, and verify GS1 Digital Link QR codes via 6 deterministic MCP tools. (<a href="https://github.com/MikolajGolowski/voltpass" target="_blank" rel="noopener noreferrer">source</a>)  
+  `battery-passport` `eu-compliance` `gs1` `json-ld` `validation`
 - **<a href="https://apify.com/apifmcpfactory/tech-stack-detector" target="_blank" rel="noopener noreferrer">Website Technology Detector</a>** `Other` — Identify website technologies for lead qualification and competitor research.  
   `technology-detection` `web-research` `remote`
 - **<a href="https://whatsdownnow.com/developers" target="_blank" rel="noopener noreferrer">WhatsDownNow</a>** `Vendor` `TypeScript` — Live outage status, incident history, AI API fallback suggestions, and free alert stacks for 250 services. (<a href="https://github.com/jacobpmiller/whatsdownnow-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
@@ -372,3 +378,5 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `xbox` `gdk` `playfab` `gamedev` `code-mode`
 - **<a href="https://xmcp.dev" target="_blank" rel="noopener noreferrer">xmcp</a>** `Vendor` `TypeScript` — Search the xmcp TypeScript MCP framework documentation through a public read-only MCP server.  
   `documentation` `search` `typescript`
+- **<a href="https://xrefcode.com/" target="_blank" rel="noopener noreferrer">XRef</a>** `Rust` — Inspect a compiled binary and query cross-references through a local, read-only MCP server. (<a href="https://github.com/alex09x/xref" target="_blank" rel="noopener noreferrer">source</a>)  
+  `binary-analysis` `cross-references` `developer-tools`

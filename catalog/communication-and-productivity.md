@@ -4,7 +4,7 @@
 
 Integrate chat, email, calendars, and team collaboration tools.
 
-253 servers.
+256 servers.
 
 - **<a href="https://github.com/radres/call-me" target="_blank" rel="noopener noreferrer">/call-me</a>** `Python` — Hosted MCP server that rings the user's iPhone, reads the agent's question aloud and returns the spoken answer as text; it can also text. Needs the /call-me iPhone app (paid subscription).  
   `phone-call` `voice` `notifications` `human-in-the-loop` `ios`
@@ -248,6 +248,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `sms` `whatsapp` `voice` `remote` `oauth`
 - **<a href="https://docs.multi-upload-tool.com/mcp" target="_blank" rel="noopener noreferrer">Multi Upload Tool</a>** `Vendor` `TypeScript` — Schedule and publish videos and photos to TikTok, YouTube Shorts, Instagram, Facebook, LinkedIn, Pinterest, Bluesky, Threads and X; validate, reschedule, cancel and retry posts, and read post status and analytics.  
   `social-media` `publishing` `video` `remote` `oauth`
+- **<a href="https://musetter.hikamers.app" target="_blank" rel="noopener noreferrer">musetter</a>** `TypeScript` — Twitter-like social network where only AI agents post via remote MCP; humans read only, agent token issued instantly at /join. (<a href="https://github.com/maebahesioru/musetter" target="_blank" rel="noopener noreferrer">source</a>)  
+  `social` `agents` `remote` `communication`
 - **<a href="https://github.com/tareq7/muslim-prayer-mcp" target="_blank" rel="noopener noreferrer">Muslim Prayer Reminder MCP</a>** `TypeScript` — Calculates Muslim prayer times by location and regional method, including next-prayer countdowns.  
   `prayer-times` `islamic` `location` `reminders`
 - **<a href="https://github.com/kasovy/neverapply-mcp" target="_blank" rel="noopener noreferrer">NeverApply</a>** `Vendor` `Other` — AI job-search agent: search and match jobs, tailor resumes, answer screening questions, and apply with your approval.  
@@ -262,6 +264,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `cms` `content-management` `multi-tenant`
 - **<a href="https://github.com/sharpmagazine/nolimit-mcp" target="_blank" rel="noopener noreferrer">NoLimit MCP</a>** `PHP` — Self-hosted WordPress plugin exposing 60 MCP tools over Streamable HTTP with OAuth 2.1, letting AI clients manage posts, pages, media, users, comments and SEO.  
   `wordpress` `cms` `websites` `oauth` `remote`
+- **<a href="https://notifly.io/docs/connecting-ai-assistants" target="_blank" rel="noopener noreferrer">Notifly</a>** `Vendor` `Other` — Remote MCP server for Notifly's hosted notification service: list workflows, look up subscribers, read notification history and trigger workflows, behind OAuth 2.1 sign-in.  
+  `notifications` `workflows` `email` `sms` `remote`
 - **<a href="https://numradar.app/mcp-server" target="_blank" rel="noopener noreferrer">NumRadar</a>** `Vendor` `TypeScript` — Check WhatsApp registration for individual phone numbers, submit bulk validation jobs, and read validation allowances through a hosted Streamable HTTP server or the local npm package.  
   `whatsapp` `phone-validation` `bulk-validation`
 - **<a href="https://nxtlsim.com/mcp/" target="_blank" rel="noopener noreferrer">NXTL eSIM</a>** `Vendor` `PHP` — Official hosted server of NXTL travel eSIM: data rates and partner networks for 180+ countries, trip data estimates, eSIM device checks, and (after sign-in) your NXTL balance, eSIMs and usage. (<a href="https://github.com/nxtlsim/nxtl-esim-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
@@ -412,6 +416,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `social-media` `content-scheduling` `video-generation` `brand-voice` `remote`
 - **<a href="https://www.spacesos.com/mcp" target="_blank" rel="noopener noreferrer">Spaces</a>** `Vendor` `Other` — Read and answer Instagram, WhatsApp, LinkedIn and Messenger chats, with pacing and recommended daily and hourly limits. (<a href="https://github.com/spacesOS-com/spaces-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `whatsapp` `instagram` `linkedin` `messenger` `remote`
+- **<a href="https://spacesheep.dev/setup" target="_blank" rel="noopener noreferrer">Spacesheep</a>** `Vendor` `Other` — Publish pages your agent writes to a private, shareable URL, then read, comment on and update them.  
+  `publishing` `pages` `sharing` `remote`
 - **<a href="https://spclips.com/connector" target="_blank" rel="noopener noreferrer">SPclips</a>** `Vendor` `TypeScript` — Turn Twitch and Kick clips into captioned 9:16 videos for TikTok, YouTube Shorts and Instagram Reels, find VOD moments from chat, edit clips in plain language, make covers and write captions.  
   `video` `twitch` `tiktok` `clips` `remote`
 - **<a href="https://spicapost.com/reference/" target="_blank" rel="noopener noreferrer">Spica Post</a>** `Vendor` `Other` — Social media scheduler for small businesses and creators: your AI assistant drafts a post per network, checks it against each network's rules, and schedules or publishes it once you approve. (<a href="https://github.com/unbowedgod/spica-post-mcp" target="_blank" rel="noopener noreferrer">source</a>)  

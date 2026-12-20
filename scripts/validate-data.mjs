@@ -387,9 +387,9 @@ function validateNewListings(servers) {
     return;
   }
   const shown = spawnSync("git", ["show", `${base}:data/servers.json`], {
+    maxBuffer: 64 * 1024 * 1024,
     cwd: root,
     encoding: "utf8",
-    maxBuffer: 64 * 1024 * 1024,
   });
   if (shown.status !== 0) {
     errors.push(`VALIDATE_BASE: unable to read data/servers.json at ${base}`);
