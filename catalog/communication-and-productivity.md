@@ -4,7 +4,7 @@
 
 Integrate chat, email, calendars, and team collaboration tools.
 
-263 servers.
+264 servers.
 
 - **<a href="https://github.com/radres/call-me" target="_blank" rel="noopener noreferrer">/call-me</a>** `Python` — Hosted MCP server that rings the user's iPhone, reads the agent's question aloud and returns the spoken answer as text; it can also text. Needs the /call-me iPhone app (paid subscription).  
   `phone-call` `voice` `notifications` `human-in-the-loop` `ios`
@@ -64,6 +64,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `sms` `notifications` `human-in-the-loop` `coding-agents`
 - **<a href="https://can.zeeland.studio/mcp" target="_blank" rel="noopener noreferrer">Can</a>** `Vendor` `TypeScript` — Local-first infinite canvas for macOS and web with an official MCP server for creating boards, reading selected cards, editing notes, and building mind maps and flowcharts.  
   `canvas` `mind-map` `notes` `local-first` `stdio`
+- **<a href="https://canvaskeep.com/mcp" target="_blank" rel="noopener noreferrer">CanvasKeep MCP</a>** `Vendor` `TypeScript` — Generates Excalidraw diagrams from nodes and edges with auto-layout and reads, edits and saves them in a CanvasKeep workspace. (<a href="https://github.com/CanvasKeep/canvaskeep-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `excalidraw` `diagrams` `whiteboard`
 - **<a href="https://github.com/CarbonDataSolutions/carbon-mcp" target="_blank" rel="noopener noreferrer">Carbon</a>** `Vendor` `Other` — Hire skills-assessed data professionals from any MCP host. Post your role free. Hosted Streamable HTTP server with OAuth.  
   `hiring` `talent` `data` `remote` `oauth`
 - **<a href="https://careerboom.ai/en/us/features/mcp-connect" target="_blank" rel="noopener noreferrer">CareerBoom</a>** `Vendor` `TypeScript` — Job search workspace exposing 93 tools for job search, ATS resume and cover letter tailoring, application tracking, interview calendars, job-search mailbox, and Auto Apply.  

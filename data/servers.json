@@ -22896,6 +22896,37 @@
     ]
   },
   {
+    "name": "CanvasKeep MCP",
+    "url": "https://canvaskeep.com/mcp",
+    "description": "Generates Excalidraw diagrams from nodes and edges with auto-layout and reads, edits and saves them in a CanvasKeep workspace.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "CanvasKeep",
+    "tags": [
+      "excalidraw",
+      "diagrams",
+      "whiteboard"
+    ],
+    "repository": "https://github.com/CanvasKeep/canvaskeep-mcp",
+    "license": "MIT",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "canvaskeep-mcp",
+      "env": {
+        "CANVASKEEP_API_KEY": "YOUR_CANVASKEEP_API_KEY",
+        "CANVASKEEP_MASTER_KEY": "YOUR_CANVASKEEP_MASTER_KEY"
+      }
+    },
+    "auth": [
+      "api-key"
+    ],
+    "backing": "vendor",
+    "pricing": "free"
+  },
+  {
     "name": "Relational Identity Structure (RIS)",
     "url": "https://github.com/antofallea/relational-identity-structure",
     "description": "Local Python entity-resolution graph engine and stdio MCP server representing entity identity via deterministic weighted relational hash signatures for similarity search, comparison, and merging.",
