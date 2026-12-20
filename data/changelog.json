@@ -301,6 +301,10 @@
         "backing": "vendor"
       },
       {
+        "name": "CPA Brain",
+        "backing": "vendor"
+      },
+      {
         "name": "CRAVigil",
         "backing": "vendor"
       },

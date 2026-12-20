@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1942 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -21823,6 +21823,23 @@ Finds businesses whose insurance policy ends soon, with the current insurer and 
 - Transport: streamable-http
 - Auth: none
 - Streamable HTTP endpoint: https://countyxdates.com/mcp/sample
+
+### CPA Brain
+
+CPA Brain by DeepLedger, the living company brain for CPA firms: firm SOPs, client rules, month-end close and schedules in Claude on official accounting MCP servers.
+
+- URL: https://cpabrain.ai
+- Language: Other
+- Provider: DeepLedger Inc
+- Backing: vendor
+- Tags: accounting, cpa, quickbooks, month-end-close, remote
+- Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/nagax-k/accounting-harness-plugin
+- License: Apache-2.0
+- Pricing: paid
+- Transport: streamable-http
+- Auth: api-key, oauth
+- Streamable HTTP endpoint: https://cpabrain.ai/api/mcp
 
 ### Creditable
 
