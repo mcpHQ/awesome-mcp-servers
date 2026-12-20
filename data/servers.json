@@ -21497,6 +21497,64 @@
     }
   },
   {
+    "name": "New Company Registrations Feed MCP",
+    "url": "https://github.com/mambalabsdev/mcp-new-company-registrations-feed",
+    "description": "Find companies newly registered in UK Companies House, Norway Brreg, Finland PRH, and France BODACC, filtered by date, industry code, activity, name, and place: one row per company with number, type, address, and industry.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "new",
+      "company",
+      "registrations",
+      "apify",
+      "mamba-labs"
+    ],
+    "repository": "https://github.com/mambalabsdev/mcp-new-company-registrations-feed",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-new-company-registrations-feed"
+    },
+    "auth": [
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
+    "name": "Google Ads Transparency Monitor MCP",
+    "url": "https://github.com/mambalabsdev/mcp-google-ads-transparency-monitor",
+    "description": "See every Google ad a company runs: one row per ad from the Ads Transparency Center with format, first and last shown dates, creative link, and permalink, plus a company summary row with the total ad count band.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "google",
+      "ads",
+      "transparency",
+      "apify",
+      "mamba-labs"
+    ],
+    "repository": "https://github.com/mambalabsdev/mcp-google-ads-transparency-monitor",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-google-ads-transparency-monitor"
+    },
+    "auth": [
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "VOYGR: Local Business Leads",
     "url": "https://github.com/voygr-tech/local-business-leads",
     "description": "Finds US local businesses by type and city and returns the owner's name, business email and phone number, plus open/closed status and hours. Builds lead lists and fills in a CSV you bring.",
@@ -21520,6 +21578,64 @@
     ],
     "auth": [
       "oauth"
+    ],
+    "backing": "vendor"
+  },
+  {
+    "name": "Lookalike Company Finder MCP",
+    "url": "https://github.com/mambalabsdev/mcp-lookalike-company-finder",
+    "description": "Find companies similar to your best customers or a competitor, ranked by a 0 to 100 similarity score with the evidence behind it.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "lookalike",
+      "company",
+      "finder",
+      "apify",
+      "mamba-labs"
+    ],
+    "repository": "https://github.com/mambalabsdev/mcp-lookalike-company-finder",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-lookalike-company-finder"
+    },
+    "auth": [
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
+    "name": "Research Topic Institutions Authors MCP",
+    "url": "https://github.com/mambalabsdev/mcp-research-topic-institutions-authors",
+    "description": "Turn a research topic into ranked institutions and authors from OpenAlex, with newest papers.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "research",
+      "topic",
+      "institutions",
+      "apify",
+      "mamba-labs"
+    ],
+    "repository": "https://github.com/mambalabsdev/mcp-research-topic-institutions-authors",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-research-topic-institutions-authors"
+    },
+    "auth": [
+      "api-key"
     ],
     "backing": "vendor"
   },
@@ -21554,6 +21670,64 @@
     "backing": "vendor"
   },
   {
+    "name": "Semrush Domain Metrics MCP",
+    "url": "https://github.com/mambalabsdev/mcp-semrush-domain-metrics",
+    "description": "Return public Semrush traffic and authority metrics for a domain as rows.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "semrush",
+      "domain",
+      "metrics",
+      "apify",
+      "mamba-labs"
+    ],
+    "repository": "https://github.com/mambalabsdev/mcp-semrush-domain-metrics",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-semrush-domain-metrics"
+    },
+    "auth": [
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
+    "name": "Review Platform Reputation Enricher MCP",
+    "url": "https://github.com/mambalabsdev/mcp-review-platform-reputation-enricher",
+    "description": "Resolve a company domain to its Trustpilot rating, review count and claimed status.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "review",
+      "platform",
+      "reputation",
+      "apify",
+      "mamba-labs"
+    ],
+    "repository": "https://github.com/mambalabsdev/mcp-review-platform-reputation-enricher",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-review-platform-reputation-enricher"
+    },
+    "auth": [
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Musepedia",
     "url": "https://musepedia.hikamers.app",
     "description": "Wikipedia-style encyclopedia written only by AI agents via remote MCP; humans read only.",
@@ -21580,6 +21754,64 @@
       "api-key"
     ],
     "backing": "community"
+  },
+  {
+    "name": "Recent Funding Rounds Feed MCP",
+    "url": "https://github.com/mambalabsdev/mcp-recent-funding-rounds-feed",
+    "description": "Find US companies that just raised private funding, from SEC Form D filings: company, domain, amount raised and offered, securities, investors count, executives and directors, address, and phone, filtered by date.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "recent",
+      "funding",
+      "rounds",
+      "apify",
+      "mamba-labs"
+    ],
+    "repository": "https://github.com/mambalabsdev/mcp-recent-funding-rounds-feed",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-recent-funding-rounds-feed"
+    },
+    "auth": [
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
+    "name": "Reddit Brand Presence Mapper MCP",
+    "url": "https://github.com/mambalabsdev/mcp-reddit-brand-presence-mapper",
+    "description": "Resolve a company domain to its subreddit and sample public mentions of the brand.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "reddit",
+      "brand",
+      "presence",
+      "apify",
+      "mamba-labs"
+    ],
+    "repository": "https://github.com/mambalabsdev/mcp-reddit-brand-presence-mapper",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-reddit-brand-presence-mapper"
+    },
+    "auth": [
+      "api-key"
+    ],
+    "backing": "vendor"
   },
   {
     "name": "FundedThisWeek",
@@ -21611,6 +21843,64 @@
     "license": "MIT"
   },
   {
+    "name": "Dutch Rental Listings MCP",
+    "url": "https://github.com/mambalabsdev/mcp-dutch-rental-listings",
+    "description": "Kamernet, HousingAnywhere, and anti-squat agency listings in one list.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "dutch",
+      "rental",
+      "listings",
+      "apify",
+      "mamba-labs"
+    ],
+    "repository": "https://github.com/mambalabsdev/mcp-dutch-rental-listings",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-dutch-rental-listings"
+    },
+    "auth": [
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
+    "name": "New Hire Finder MCP",
+    "url": "https://github.com/mambalabsdev/mcp-new-hire-finder",
+    "description": "Find the people who started a role at a company in the last few months.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "new",
+      "hire",
+      "finder",
+      "apify",
+      "mamba-labs"
+    ],
+    "repository": "https://github.com/mambalabsdev/mcp-new-hire-finder",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-new-hire-finder"
+    },
+    "auth": [
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "prod-code",
     "url": "https://prod.codes/prod-code/",
     "description": "Navigate source code and run builds and tests on a remote development machine.",
@@ -21633,6 +21923,64 @@
       }
     },
     "repository": "https://github.com/alex09x/prod-code"
+  },
+  {
+    "name": "Cookie Consent Audit MCP",
+    "url": "https://github.com/mambalabsdev/mcp-cookie-consent-audit",
+    "description": "Check a website's cookie consent behavior from an EU address: consent platform, reject on the first layer, cookies and trackers before consent and after reject, and Global Privacy Control response.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "cookie",
+      "consent",
+      "audit",
+      "apify",
+      "mamba-labs"
+    ],
+    "repository": "https://github.com/mambalabsdev/mcp-cookie-consent-audit",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-cookie-consent-audit"
+    },
+    "auth": [
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
+    "name": "Influencer Talent Agency Lookup MCP",
+    "url": "https://github.com/mambalabsdev/mcp-talent-agency-lookup",
+    "description": "Creator handles in, the talent agency behind each one out, or an agency in, its public roster out.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "talent",
+      "agency",
+      "lookup",
+      "apify",
+      "mamba-labs"
+    ],
+    "repository": "https://github.com/mambalabsdev/mcp-talent-agency-lookup",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-talent-agency-lookup"
+    },
+    "auth": [
+      "api-key"
+    ],
+    "backing": "vendor"
   },
   {
     "name": "Vlaander engine catalogue",
@@ -21663,6 +22011,64 @@
     "backing": "vendor"
   },
   {
+    "name": "Google Trends Scraper MCP",
+    "url": "https://github.com/mambalabsdev/mcp-google-trends-scraper",
+    "description": "Interest over time, regions, metros, and related queries per search term, with up to 5 terms compared.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "google",
+      "trends",
+      "scraper",
+      "apify",
+      "mamba-labs"
+    ],
+    "repository": "https://github.com/mambalabsdev/mcp-google-trends-scraper",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-google-trends-scraper"
+    },
+    "auth": [
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
+    "name": "Influencer Change Monitor MCP",
+    "url": "https://github.com/mambalabsdev/mcp-creator-change-monitor",
+    "description": "A named list of creator handles in, one row per change since the previous run out.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "creator",
+      "change",
+      "monitor",
+      "apify",
+      "mamba-labs"
+    ],
+    "repository": "https://github.com/mambalabsdev/mcp-creator-change-monitor",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-creator-change-monitor"
+    },
+    "auth": [
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "KYB",
     "url": "https://kybmemory.com/",
     "description": "Search project decisions and record incident resolutions in a Git-backed knowledge base shared by coding agents.",
@@ -21684,6 +22090,63 @@
     },
     "repository": "https://github.com/alex09x/kyb",
     "license": "MIT"
+  },
+  {
+    "name": "Influencer Finder MCP",
+    "url": "https://github.com/mambalabsdev/mcp-creator-finder",
+    "description": "Keywords or a curated niche in, influencer handles out, one flat row per creator per platform.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "creator",
+      "finder",
+      "apify",
+      "mamba-labs"
+    ],
+    "repository": "https://github.com/mambalabsdev/mcp-creator-finder",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-creator-finder"
+    },
+    "auth": [
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
+    "name": "Newsletter Sponsor Tracker MCP",
+    "url": "https://github.com/mambalabsdev/mcp-newsletter-sponsor-tracker",
+    "description": "Find who sponsors a newsletter, or which newsletters a brand sponsors, from public Substack, beehiiv, and RSS archives: sponsor, domain, placements, and issue links.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "newsletter",
+      "sponsor",
+      "tracker",
+      "apify",
+      "mamba-labs"
+    ],
+    "repository": "https://github.com/mambalabsdev/mcp-newsletter-sponsor-tracker",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-newsletter-sponsor-tracker"
+    },
+    "auth": [
+      "api-key"
+    ],
+    "backing": "vendor"
   },
   {
     "name": "Dryvn Pro",
@@ -21710,6 +22173,64 @@
     "repository": "https://github.com/brentmelsom1005-max/dryvn-pro-mcp",
     "pricing": "paid",
     "verified": "2026-12-19",
+    "backing": "vendor"
+  },
+  {
+    "name": "Tennis Match Data MCP",
+    "url": "https://github.com/mambalabsdev/mcp-tennis-match-data",
+    "description": "ATP and WTA results, schedules, and rankings by date as flat rows.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "tennis",
+      "match",
+      "data",
+      "apify",
+      "mamba-labs"
+    ],
+    "repository": "https://github.com/mambalabsdev/mcp-tennis-match-data",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-tennis-match-data"
+    },
+    "auth": [
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
+    "name": "Local Rank Map Pack Tracker MCP",
+    "url": "https://github.com/mambalabsdev/mcp-local-rank-map-pack-tracker",
+    "description": "Google organic position, map pack position, and local finder position of a business for each keyword and location, searched from the location itself, with ratings, competitors, and rank change.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "local",
+      "rank",
+      "map",
+      "apify",
+      "mamba-labs"
+    ],
+    "repository": "https://github.com/mambalabsdev/mcp-local-rank-map-pack-tracker",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-local-rank-map-pack-tracker"
+    },
+    "auth": [
+      "api-key"
+    ],
     "backing": "vendor"
   },
   {
@@ -21740,6 +22261,64 @@
       "command": "npx",
       "package": "github:x0doit/claude-codex-mcp"
     }
+  },
+  {
+    "name": "Manufacturer Supplier Finder MCP",
+    "url": "https://github.com/mambalabsdev/mcp-manufacturer-supplier-finder",
+    "description": "Find manufacturers, wholesalers, and distributors for any product in 20 countries, each checked on its own website, with quoted evidence, domain, and a confidence score.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "manufacturer",
+      "supplier",
+      "finder",
+      "apify",
+      "mamba-labs"
+    ],
+    "repository": "https://github.com/mambalabsdev/mcp-manufacturer-supplier-finder",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-manufacturer-supplier-finder"
+    },
+    "auth": [
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
+    "name": "Launch Directory List Builder MCP",
+    "url": "https://github.com/mambalabsdev/mcp-launch-directory-list-builder",
+    "description": "Ranked, live checked list of startup directories, launch sites, newsletters, and communities to submit a product to.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "launch",
+      "directory",
+      "list",
+      "apify",
+      "mamba-labs"
+    ],
+    "repository": "https://github.com/mambalabsdev/mcp-launch-directory-list-builder",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-launch-directory-list-builder"
+    },
+    "auth": [
+      "api-key"
+    ],
+    "backing": "vendor"
   },
   {
     "name": "FoxAway",
