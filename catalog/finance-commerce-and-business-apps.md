@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-412 servers.
+413 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -282,6 +282,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `travel` `taxi` `booking` `remote`
 - **<a href="https://feraterra.app" target="_blank" rel="noopener noreferrer">FeraTerra Arena Exchange MCP</a>** `Vendor` `Python` — Headless 24-tool MCP server for Arena Exchange (feraterra.app) with non-custodial spot and perpetual futures trading, stateless order margin previews, flash arbitrage, and L2 custody verification.  
   `crypto` `trading` `perpetuals` `defi` `ai-agents`
+- **<a href="https://filltrace.citedcart.com" target="_blank" rel="noopener noreferrer">Filltrace</a>** `JavaScript` — Inspect Polymarket resolution rules, order book depth and estimated fees without connecting a wallet or placing orders. (<a href="https://github.com/edtool79-collab/filltrace-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `polymarket` `prediction-markets` `market-data`
 - **<a href="https://fincodesapi.com/mcp-server" target="_blank" rel="noopener noreferrer">Fin Codes API</a>** `Vendor` `PHP` — Validate IBANs and bank codes, verify payee names, and screen names against sanctions lists through an authenticated hosted MCP server.  
   `banking` `iban` `payee-verification` `sanctions` `remote`
 - **<a href="https://www.financialsalesinsider.com/mcp-server" target="_blank" rel="noopener noreferrer">Financial Sales Insider Tax Help</a>** `Vendor` `Other` — Search US CPAs and enrolled agents, read tax guides and IRS statistics, and run IRS penalty, capital gains, and estimated-tax calculators. (<a href="https://github.com/rippajohn/financial-sales-insider-mcp" target="_blank" rel="noopener noreferrer">source</a>)  

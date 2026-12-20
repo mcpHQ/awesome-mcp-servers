@@ -22482,6 +22482,36 @@
     "backing": "vendor"
   },
   {
+    "name": "Filltrace",
+    "url": "https://filltrace.citedcart.com",
+    "description": "Inspect Polymarket resolution rules, order book depth and estimated fees without connecting a wallet or placing orders.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "Filltrace",
+    "tags": [
+      "polymarket",
+      "prediction-markets",
+      "market-data"
+    ],
+    "backing": "community",
+    "repository": "https://github.com/edtool79-collab/filltrace-mcp",
+    "pricing": "free",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "filltrace-mcp"
+    },
+    "endpoints": {
+      "streamableHttp": "https://filltrace.citedcart.com/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Gradually AI Benchmarks",
     "url": "https://www.gradually.ai/",
     "description": "Look up the Gradually Meta-Score for language models and GraduallyBench results for image generation, decisions, speech to text and text to speech.",
