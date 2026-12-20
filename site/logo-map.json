@@ -41,7 +41,7 @@
   "Semgrep MCP Server": "github-semgrep.svg",
   "E2B MCP Server": "domain-e2b-dev.svg",
   "Sourcegraph Cody MCP": "domain-sourcegraph-com.svg",
-  "Playwright MCP": "github-microsoft.svg",
+  "Playwright MCP": "playwright.svg",
   "Browserbase MCP Server": "github-browserbase.svg",
   "Browser MCP": "googlechrome.svg",
   "Firecrawl MCP Server": "github-mendableai.svg",
@@ -75,7 +75,7 @@
   "Port MCP Server": "github-port-labs.svg",
   "Pulumi MCP Server": "pulumi.svg",
   "Global Database": "domain-api-globaldatabase-com.svg",
-  "Slack MCP Server": "modelcontextprotocol.svg",
+  "Slack MCP Server": "slack-mcp-server.svg",
   "Discord MCP Server": "github-saseq.svg",
   "Gmail MCP Server": "github-gongrzhe.svg",
   "Symbioza": "domain-symbioza-dev.svg",
@@ -211,5 +211,6 @@
   "Runx": "runx.svg",
   "Sourcey": "sourcey.svg",
   "Frantic": "frantic.svg",
-  "Ausca": "ausca.svg"
+  "Ausca": "ausca.svg",
+  "Rixl": "rixl.svg"
 }
