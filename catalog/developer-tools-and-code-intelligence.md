@@ -4,12 +4,14 @@
 
 Repositories, CI/CD, observability, and coding workflows for software teams.
 
-190 servers.
+191 servers.
 
 - **<a href="https://github.com/harness/mcp-server" target="_blank" rel="noopener noreferrer">Harness MCP Server</a>** `Vendor` `TypeScript` — Official Harness.io MCP server for CI/CD pipelines, deployments, GitOps, and platform engineering workflows.  
   `harness` `cicd` `devops`
 - **<a href="https://www.a1.gallery/mcp" target="_blank" rel="noopener noreferrer">A1 Gallery</a>** `Vendor` `TypeScript` — Search a hand-picked gallery of real live websites for design references: sections, full pages, fonts, font pairings, and colours, type sizes, and spacing measured off each live page. (<a href="https://github.com/a1-gallery/a1-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `design` `ui` `websites` `fonts` `remote`
+- **<a href="https://anc.dev/mcp-skill" target="_blank" rel="noopener noreferrer">Agent Native (anc.dev)</a>** `Vendor` `TypeScript` — Score websites and CLI tools against the agent-native standard, read stored scorecards, and browse principles, spec sections, and leaderboards. (<a href="https://github.com/brettdavies/agentnative-site" target="_blank" rel="noopener noreferrer">source</a>)  
+  `agent-native` `website-audit` `cli` `scorecards` `developer-tools`
 - **<a href="https://github.com/vostride/agent-qa" target="_blank" rel="noopener noreferrer">Agent QA</a>** `Vendor` `TypeScript` — Run natural-language web and mobile regression tests with persistent test memory through CLI and MCP interfaces.  
   `testing` `regression` `browser` `mobile` `mcp`
 - **<a href="https://github.com/elfovo/agent-chain-doctor" target="_blank" rel="noopener noreferrer">agent-chain-doctor</a>** `Python` — Read-only diagnostic that inspects the scheduler config (launchd, cron, systemd) and trace files of a scheduled AI agent and reports which of 30 silent-failure modes it is exposed to.  

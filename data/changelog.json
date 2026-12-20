@@ -29,6 +29,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Agent Native (anc.dev)",
+        "backing": "vendor"
+      },
+      {
         "name": "AgentsChat",
         "backing": "vendor"
       },
