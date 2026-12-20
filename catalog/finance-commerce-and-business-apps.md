@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-409 servers.
+411 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -14,6 +14,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `jobs` `sales` `recruiting` `oauth` `remote`
 - **<a href="https://github.com/thriveventurelabs/accountsos-mcp-server" target="_blank" rel="noopener noreferrer">AccountsOS</a>** `Vendor` `TypeScript` — AI accounting MCP server: query your live AccountsOS books (balances, transactions, VAT, deadlines, invoices, documents) from any MCP client.  
   `accounting` `vat` `bookkeeping` `invoices`
+- **<a href="https://ofertasachadinhos.com.br/" target="_blank" rel="noopener noreferrer">Achadinho</a>** `Vendor` `Other` — Search and compare real products for sale in Brazil with checked, dated prices, store and official-store purchase link. Read-only, 11 tools. (<a href="https://github.com/alexgurrao/achadinho-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `shopping` `price-comparison` `brazil` `ecommerce` `search`
 - **<a href="https://github.com/Etchedy/acquill-canadian-tax" target="_blank" rel="noopener noreferrer">Acquill Canadian Tax</a>** `Vendor` `JavaScript` — Canadian tax research: searches CRA guidance, reads Income Tax Act, Excise Tax Act and Regulations sections, finds court decisions, gives dated tax rates and runs 12 tax calculators.  
   `tax` `canada` `accounting` `legal-research` `remote`
 - **<a href="https://adcreator-ai.com/" target="_blank" rel="noopener noreferrer">AdCreator AI</a>** `Vendor` `JavaScript` — Makes a finished 1080x1080 product ad image from a public product photo, or up to 10 ad headlines labelled by persuasion technique, for Shopify and online store owners.  
@@ -444,6 +446,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `loyalty` `apple-wallet` `retail` `remote` `oauth`
 - **<a href="https://ledgorithm.com/resources/docs/mcp" target="_blank" rel="noopener noreferrer">Ledgorithm</a>** `Vendor` `Other` — Remote MCP server for small business and rental accounting: ask about your books, categorize bank lines, and draft invoices and bills for owner approval. Plans from $15/mo with a 14-day trial.  
   `accounting` `bookkeeping` `invoicing` `rentals` `remote`
+- **<a href="https://leilaodeimoveisbr.com.br/" target="_blank" rel="noopener noreferrer">Leilão de Imóveis Brasil</a>** `Vendor` `Other` — Search real properties up for auction across Brazil with current bid, appraisal, discount, closing date and official auctioneer or bank link. Read-only, 5 tools. (<a href="https://github.com/alexgurrao/leilao-de-imoveis-brasil-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `real-estate` `auctions` `brazil` `property` `search`
 - **<a href="https://lexio.rent/mcp" target="_blank" rel="noopener noreferrer">Lexio</a>** `Vendor` `TypeScript` — Read-only remote MCP server for Lexio vehicle rental software: availability, rentals, customers, fleet, maintenance and pricing, with OAuth sign-in.  
   `vehicle-rental` `fleet-management` `rentals` `read-only` `remote`
 - **<a href="https://github.com/lgda-technologies/lgda-autonomic-node" target="_blank" rel="noopener noreferrer">LGDA Autonomic Pacing Node</a>** `Vendor` `Python` — Remote MCP server selling biometric wellness music to AI agents via x402 ($5.99/track USDC on Base), with measured HRV session evidence per track.  
