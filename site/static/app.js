@@ -245,6 +245,7 @@ let lastFocus = null;
 const PAGES = [
   { label: "Explore all servers", path: "/", hint: "Page" },
   { label: "Browse categories", path: "/categories/", hint: "Page" },
+  { label: "Weekly changelog", path: "/changelog/", hint: "Page" },
   { label: "Stack builder", path: "/stack/", hint: "Page" },
   { label: "API & llms.txt", path: "/developers/", hint: "Page" },
 ];
@@ -299,7 +300,7 @@ function renderPalette() {
       sub: `${item.provider} · ${item.categoryName}`,
       path: `/servers/${item.slug}/`,
       logo: logoHtml(item, "sm"),
-      hint: item.remote ? "Remote" : item.official ? "Official" : "",
+      hint: item.remote ? "Remote" : item.backing && item.backing !== "community" ? item.backing : "",
     }));
 
   const categoryMap = new Map(catalog.map((item) => [item.category, item.categoryName]));
@@ -416,6 +417,7 @@ function initExplorer() {
     cat: element.dataset.cat,
     lang: element.dataset.lang,
     official: element.dataset.official === "1",
+    backing: element.dataset.backing,
     remote: element.dataset.remote === "1",
     pricing: element.dataset.pricing,
     auth: element.dataset.auth ? element.dataset.auth.split(" ") : [],
@@ -439,7 +441,7 @@ function initExplorer() {
   const facetNames = {
     cat: (value) => $(`[data-facet="cat"][data-value="${CSS.escape(value)}"] .facet-label`, explorer)?.textContent ?? value,
     lang: (value) => value,
-    type: (value) => (value === "official" ? "Official" : "Community"),
+    type: (value) => ({ official: "Official", protocol: "Protocol", vendor: "Vendor", community: "Community" })[value] ?? value,
     transport: (value) => (value === "remote" ? "Remote" : "Local"),
     auth: (value) => ({ none: "No auth", "api-key": "API key", oauth: "OAuth" })[value] ?? value,
     pricing: (value) => ({ free: "Free", freemium: "Freemium", paid: "Paid" })[value] ?? value,
@@ -449,7 +451,9 @@ function initExplorer() {
     if (filters.cat && record.cat !== filters.cat) return false;
     if (filters.lang && record.lang !== filters.lang) return false;
     if (filters.type === "official" && !record.official) return false;
-    if (filters.type === "community" && record.official) return false;
+    if (filters.type === "protocol" && record.backing !== "protocol") return false;
+    if (filters.type === "vendor" && record.backing !== "vendor") return false;
+    if (filters.type === "community" && record.backing !== "community") return false;
     if (filters.transport === "remote" && !record.remote) return false;
     if (filters.transport === "local" && record.remote) return false;
     if (filters.auth && !record.auth.includes(filters.auth)) return false;
