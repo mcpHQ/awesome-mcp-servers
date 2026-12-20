@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1813 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1814 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -414,6 +414,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [TabGecko](https://tabgecko.com/documentation/mcp/): Open test pages, manage tabs, and compare screenshots across separate Chromium and Firefox profiles in the TabGecko desktop app. (JavaScript, vendor)
 - [Tapline](https://tapline.sh/docs/mcp): Structured JSON from YouTube, Airbnb, TikTok, Instagram, Facebook, LinkedIn, Zillow and Google Maps. (Other, vendor)
 - [Tavily MCP Server](https://github.com/tavily-ai/tavily-mcp): AI-native search and content extraction for research agents. (Python, vendor)
+- [Tentek Maps](https://github.com/kaicex/tentek-maps): Export business listings from 2GIS and Yandex Maps to Excel or CSV using paired Tentek browser extensions (beta). (JavaScript, vendor)
 - [The SEO Agent MCP](https://www.theseoagent.ai/connect/mcp): Technical SEO site audits, keyword planning, article generation, and CMS publishing workflows for AI assistants. (TypeScript, vendor)
 - [TinyFish](https://docs.tinyfish.ai/mcp-integration): Hosted MCP server for live web search, reading pages as Markdown, and a web agent that runs multi-step tasks in a real browser. (TypeScript, vendor)
 - [TinyRex MCP](https://github.com/emirmrkaljevic/tinyrex-mcp): Stdio MCP server that lists and runs public TinyRex Apify Store actors (remote jobs, store catalogs, company registers, tenders) with your own APIFY_TOKEN. (Python)

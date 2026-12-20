@@ -21245,6 +21245,31 @@
     "backing": "vendor"
   },
   {
+    "name": "Tentek Maps",
+    "url": "https://github.com/kaicex/tentek-maps",
+    "description": "Export business listings from 2GIS and Yandex Maps to Excel or CSV using paired Tentek browser extensions (beta).",
+    "category": "browsers-search-and-web-automation",
+    "language": "JavaScript",
+    "provider": "Tentek",
+    "tags": [
+      "maps",
+      "2gis",
+      "yandex",
+      "csv",
+      "excel"
+    ],
+    "backing": "vendor",
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "https://github.com/kaicex/tentek-maps/releases/download/v0.1.0/tentek-maps-mcp-0.1.0.tgz"
+    }
+  },
+  {
     "name": "Mini Glass Bottle — Cosmetic & Perfume Packaging MCP",
     "url": "https://miniglassbottle.com/developers/",
     "description": "Search mini perfume sample bottles, glass vials, sprays, droppers, jars and skincare packaging, check MOQ and customization options, and prepare RFQ drafts.",
