@@ -4,7 +4,7 @@
 
 Repositories, CI/CD, observability, and coding workflows for software teams.
 
-182 servers.
+184 servers.
 
 - **<a href="https://github.com/harness/mcp-server" target="_blank" rel="noopener noreferrer">Harness MCP Server</a>** `Vendor` `TypeScript` — Official Harness.io MCP server for CI/CD pipelines, deployments, GitOps, and platform engineering workflows.  
   `harness` `cicd` `devops`
@@ -262,6 +262,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `ruby` `rails` `documentation` `local` `stdio`
 - **<a href="https://github.com/postmanlabs/postman-mcp-server" target="_blank" rel="noopener noreferrer">Postman MCP Server</a>** `Vendor` `TypeScript` — Explore and run Postman collections and API workflows from AI clients.  
   `api` `testing` `http`
+- **<a href="https://prod.codes/prod-code/" target="_blank" rel="noopener noreferrer">prod-code</a>** `Rust` — Navigate source code and run builds and tests on a remote development machine. (<a href="https://github.com/alex09x/prod-code" target="_blank" rel="noopener noreferrer">source</a>)  
+  `code-intelligence` `remote-development` `testing`
 - **<a href="https://github.com/danielneuron/promptbill" target="_blank" rel="noopener noreferrer">PromptBill</a>** `Vendor` `TypeScript` — Local-first AI coding cost attribution and client PDF/Xero/QuickBooks invoice generator for Claude Code, Codex CLI, Gemini CLI, Cline, and Roo Code logs.  
   `claude-code` `cost-tracking` `invoicing` `local-first` `pdf`
 - **<a href="https://proweblook.com/mcp" target="_blank" rel="noopener noreferrer">ProWebLook</a>** `Vendor` `TypeScript` — Remote Streamable HTTP MCP server exposing 19 real-time tools for phone, WhatsApp, email, caller ID, sub-10ms edge IP geolocation, blacklist checks, social scraping, Google SERP, and AI visibility auditing.  
@@ -370,3 +372,5 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `xbox` `gdk` `playfab` `gamedev` `code-mode`
 - **<a href="https://xmcp.dev" target="_blank" rel="noopener noreferrer">xmcp</a>** `Vendor` `TypeScript` — Search the xmcp TypeScript MCP framework documentation through a public read-only MCP server.  
   `documentation` `search` `typescript`
+- **<a href="https://xrefcode.com/" target="_blank" rel="noopener noreferrer">XRef</a>** `Rust` — Inspect a compiled binary and query cross-references through a local, read-only MCP server. (<a href="https://github.com/alex09x/xref" target="_blank" rel="noopener noreferrer">source</a>)  
+  `binary-analysis` `cross-references` `developer-tools`

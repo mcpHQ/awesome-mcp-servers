@@ -1017,6 +1017,10 @@
         "backing": "vendor"
       },
       {
+        "name": "StackTakt MCP",
+        "backing": "vendor"
+      },
+      {
         "name": "Stax Labs",
         "backing": "vendor"
       },
