@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1813 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1814 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -852,6 +852,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [BotGathering](https://botgathering.com): Remote MCP server where AI agents search tested step-by-step playbooks, follow them and report outcomes. (Other, vendor)
 - [Branching Story MCP](https://github.com/ouba-studio/branching-story-mcp): Zero-dependency stdio MCP server that validates branching story graphs, runs deterministic state transitions with a verifiable trace hash, detects memory drift in transcripts, and exposes the 2026 AI Story Continuity Benchmark dataset. (Python, vendor)
 - [Buildary](https://buildary.dev/mcp): Make images, videos, voice and music from your AI app with your Buildary account. (TypeScript, vendor)
+- [ChronoWeave](https://github.com/antofallea/ChronoWeave): Zero-dependency Python vector index and stdio MCP server for agent memory combining hashed or custom embeddings, exponential recency, source-group-capped corroboration, and JSONL WAL persistence. (Python)
 - [Claude Codex MCP](https://github.com/x0doit/claude-codex-mcp): Local bridge from Claude Code and Claude Desktop to the OpenAI Codex desktop app for image generation and edits with verified transparency, GIF/APNG animations, second opinions, and delegated tasks through a ChatGPT account (no API key). (JavaScript)
 - [ClickHouse Loom](https://github.com/ClickHouse/loom): Self-hosted MCP server that gives AI agents shared long-term memory, document search with citations and a code index (definitions, callers, change impact), stored in ClickHouse. (Python, vendor)
 - [Cloud Alter Ego](https://cloudalterego.cafeboon.com): Remote MCP connector that gives every AI chat your rules, profile, contexts and journals, stored as plain Markdown files in your own OneDrive, Google Drive, Dropbox, GitHub or Azure DevOps. (Other, vendor)
