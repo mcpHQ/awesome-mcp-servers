@@ -26883,6 +26883,33 @@
     "backing": "vendor"
   },
   {
+    "name": "Longevity World Cup",
+    "url": "https://longevityworldcup.com/plugin/support",
+    "description": "Explore public longevity competition standings, compare athletes and flag teams, and preview a rank from a signed age difference.",
+    "category": "data-analytics-and-bi",
+    "language": "C#",
+    "provider": "Longevity World Cup",
+    "tags": [
+      "sports",
+      "longevity",
+      "rankings",
+      "open-data"
+    ],
+    "repository": "https://github.com/nopara73/LongevityWorldCup",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://longevityworldcup.com/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "US Code MCP",
     "url": "https://github.com/lrehmann/uscode-mcp",
     "description": "Read-only U.S. Code search, section retrieval, and title browsing with citations linked to uscode.ecfr.io and published OLRC release metadata; independent OLRC corpus mirror, not a government service.",

@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1813 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1814 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1129,6 +1129,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Local SEO Data](https://localseodata.com/docs/mcp-server): Local SEO data for agents: local pack and Maps rankings, Business Profile and reviews, citation audits, geogrid scans and AI visibility. (TypeScript, vendor)
 - [LogNorm](https://github.com/lognorm/lognorm-mcp): Hosted MCP server that hands a site's SEO/GEO growth backlog (audits, fixes, content, AI-visibility tracking) to Claude Code, Codex and Cursor via OAuth. (Other, vendor)
 - [Lomen Analytics](https://lomenanalytics.com/docs): Read-only remote MCP server for Lomen, a cookie-free website analytics service in public beta: list your sites, read 30-day traffic, top pages and sources, and ask why one day differed from usual. OAuth sign-in. (TypeScript, vendor)
+- [Longevity World Cup](https://longevityworldcup.com/plugin/support): Explore public longevity competition standings, compare athletes and flag teams, and preview a rank from a signed age difference. (C#, vendor)
 - [Lowe's Jobs API](https://apify.com/apifmcpfactory/lowes-jobs-api): Collect Lowe's job listings as JSON or CSV, with change detection and hiring reports. (Other)
 - [MadeOnSol MCP Server](https://github.com/MadeOnSol/mcp-server-madeonsol): Solana KOL trades, wallet analytics, token and deployer intelligence, and DEX data via an API key or keyless x402 pay-per-call in USDC. (TypeScript, vendor)
 - [Mamba Labs GTM Suite MCP Server](https://github.com/mambalabsdev/mcp-gtm-suite): 21 account intelligence tools for sales research: company identity, firmographics, hiring, tech stack, funding signals and ICP scoring, with Clay-ready JSON output. (TypeScript, vendor)

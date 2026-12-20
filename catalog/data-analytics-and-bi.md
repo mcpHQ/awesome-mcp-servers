@@ -4,7 +4,7 @@
 
 Analytics platforms, monitoring, and business intelligence tooling.
 
-246 servers.
+247 servers.
 
 - **<a href="https://github.com/10ml-com/perfume-finder-mcp" target="_blank" rel="noopener noreferrer">10ML Perfume Finder</a>** `Vendor` `Other` — Free perfume knowledge for AI assistants: notes, accords and families for 6,000+ perfumes, similar scents and decant prices. Remote, read-only, no key.  
   `perfume` `fragrance` `reference-data` `remote`
@@ -264,6 +264,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `seo` `geo` `marketing` `remote` `oauth`
 - **<a href="https://lomenanalytics.com/docs" target="_blank" rel="noopener noreferrer">Lomen Analytics</a>** `Vendor` `TypeScript` — Read-only remote MCP server for Lomen, a cookie-free website analytics service in public beta: list your sites, read 30-day traffic, top pages and sources, and ask why one day differed from usual. OAuth sign-in.  
   `web-analytics` `privacy` `remote` `oauth`
+- **<a href="https://longevityworldcup.com/plugin/support" target="_blank" rel="noopener noreferrer">Longevity World Cup</a>** `Vendor` `C#` — Explore public longevity competition standings, compare athletes and flag teams, and preview a rank from a signed age difference. (<a href="https://github.com/nopara73/LongevityWorldCup" target="_blank" rel="noopener noreferrer">source</a>)  
+  `sports` `longevity` `rankings` `open-data`
 - **<a href="https://apify.com/apifmcpfactory/lowes-jobs-api" target="_blank" rel="noopener noreferrer">Lowe's Jobs API</a>** `Other` — Collect Lowe's job listings as JSON or CSV, with change detection and hiring reports.  
   `job-listings` `change-detection` `remote`
 - **<a href="https://github.com/MadeOnSol/mcp-server-madeonsol" target="_blank" rel="noopener noreferrer">MadeOnSol MCP Server</a>** `Vendor` `TypeScript` — Solana KOL trades, wallet analytics, token and deployer intelligence, and DEX data via an API key or keyless x402 pay-per-call in USDC.  
