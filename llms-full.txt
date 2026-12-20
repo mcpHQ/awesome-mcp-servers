@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1883 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1884 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -6232,6 +6232,22 @@ Send selected files, collect client uploads through file requests, and share app
 - Transport: streamable-http
 - Auth: api-key
 - Streamable HTTP endpoint: https://drop.space/mcp
+
+### Editorial Doc MCP
+
+Generate 300 DPI CJK/Latin editorial charts, 16:9 PPTX decks, executive DOCX reports, and formula-driven XLSX workbooks via MCP stdio.
+
+- URL: https://taibaosen.github.io/editorial-doc-mcp/
+- Language: Python
+- Provider: taibaosen
+- Backing: community
+- Tags: pptx, docx, xlsx, charts, documents
+- Category: Filesystems and Documents
+- Repository: https://github.com/taibaosen/editorial-doc-mcp
+- License: MIT
+- Transport: stdio
+- Auth: none
+- Install: uvx git+https://github.com/taibaosen/editorial-doc-mcp.git
 
 ### FastOCR MCP
 

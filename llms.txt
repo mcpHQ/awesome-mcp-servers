@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1883 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1884 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -470,6 +470,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [docs-rag-mcp](https://github.com/Ahmed-Manai/docs-rag-mcp): Local RAG over your own Markdown, text, HTML, Word and PDF files: indexes a folder into one SQLite file with Ollama, OpenAI or Azure OpenAI embeddings and serves hybrid search with file and heading citations. (C#)
 - [DocuQueue MCP](https://github.com/docuqueue/docuqueue-mcp): Generate PDFs from templates, fill existing PDF forms, and batch-create invoices, contracts, and certificates through a hosted MCP server with a free tier. (TypeScript, vendor)
 - [DROP File Transfer](https://drop.space/en/agent-file-transfer/#desktop-or-remote-mcp): Send selected files, collect client uploads through file requests, and share approved results from an agent with expiring download links. (TypeScript, vendor)
+- [Editorial Doc MCP](https://taibaosen.github.io/editorial-doc-mcp/): Generate 300 DPI CJK/Latin editorial charts, 16:9 PPTX decks, executive DOCX reports, and formula-driven XLSX workbooks via MCP stdio. (Python)
 - [FastOCR MCP](https://github.com/fastocr-org/fastocr-mcp): OCR local PDF files through the FastOCR API and check API balance from MCP clients. (Python, vendor)
 - [GenPPT](https://genppt.com): Generate AI slide decks and pitch decks from a prompt and export native PowerPoint (.pptx) and PDF files. (TypeScript, vendor)
 - [Grandpa's AI](https://github.com/wescorp/grandpasai-mcp): Search and retrieve a curated research corpus on longevity, robotics, AI, and space colonization. (JavaScript, vendor)

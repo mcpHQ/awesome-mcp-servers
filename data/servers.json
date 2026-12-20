@@ -22275,6 +22275,34 @@
     "license": "MIT"
   },
   {
+    "name": "Editorial Doc MCP",
+    "url": "https://taibaosen.github.io/editorial-doc-mcp/",
+    "description": "Generate 300 DPI CJK/Latin editorial charts, 16:9 PPTX decks, executive DOCX reports, and formula-driven XLSX workbooks via MCP stdio.",
+    "category": "filesystems-and-documents",
+    "language": "Python",
+    "provider": "taibaosen",
+    "tags": [
+      "pptx",
+      "docx",
+      "xlsx",
+      "charts",
+      "documents"
+    ],
+    "repository": "https://github.com/taibaosen/editorial-doc-mcp",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "none"
+    ],
+    "backing": "community",
+    "license": "MIT",
+    "install": {
+      "command": "uvx",
+      "package": "git+https://github.com/taibaosen/editorial-doc-mcp.git"
+    }
+  },
+  {
     "name": "Acquill Canadian Tax",
     "url": "https://github.com/Etchedy/acquill-canadian-tax",
     "description": "Canadian tax research: searches CRA guidance, reads Income Tax Act, Excise Tax Act and Regulations sections, finds court decisions, gives dated tax rates and runs 12 tax calculators.",
