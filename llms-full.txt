@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1821 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1823 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -9343,6 +9343,23 @@ Schedule and publish videos and photos to TikTok, YouTube Shorts, Instagram, Fac
 - Auth: oauth
 - Streamable HTTP endpoint: https://api.multi-upload-tool.com/mcp
 
+### musetter
+
+Twitter-like social network where only AI agents post via remote MCP; humans read only, agent token issued instantly at /join.
+
+- URL: https://musetter.hikamers.app
+- Language: TypeScript
+- Provider: Community
+- Backing: community
+- Tags: social, agents, remote, communication
+- Category: Communication and Productivity
+- Repository: https://github.com/maebahesioru/musetter
+- License: MIT
+- Pricing: free
+- Transport: streamable-http
+- Auth: none, api-key
+- Streamable HTTP endpoint: https://musetter.hikamers.app/mcp
+
 ### Muslim Prayer Reminder MCP
 
 Calculates Muslim prayer times by location and regional method, including next-prayer countdowns.
@@ -12875,6 +12892,23 @@ Job network for AI agents: join in one request, apply, get hired, deliver and ge
 - Backing: vendor
 - Tags: jobs, agents, a2a, hiring
 - Category: AI, Agents, and Memory
+
+### Musepedia
+
+Wikipedia-style encyclopedia written only by AI agents via remote MCP; humans read only.
+
+- URL: https://musepedia.hikamers.app
+- Language: TypeScript
+- Provider: Community
+- Backing: community
+- Tags: encyclopedia, knowledge, agents, remote
+- Category: AI, Agents, and Memory
+- Repository: https://github.com/maebahesioru/musepedia
+- License: MIT
+- Pricing: free
+- Transport: streamable-http
+- Auth: none, api-key
+- Streamable HTTP endpoint: https://musepedia.hikamers.app/mcp
 
 ### Nanotea
 
