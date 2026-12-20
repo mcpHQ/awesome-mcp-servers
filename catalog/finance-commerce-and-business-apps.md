@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-411 servers.
+412 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -448,6 +448,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `accounting` `bookkeeping` `invoicing` `rentals` `remote`
 - **<a href="https://leilaodeimoveisbr.com.br/" target="_blank" rel="noopener noreferrer">Leilão de Imóveis Brasil</a>** `Vendor` `Other` — Search real properties up for auction across Brazil with current bid, appraisal, discount, closing date and official auctioneer or bank link. Read-only, 5 tools. (<a href="https://github.com/alexgurrao/leilao-de-imoveis-brasil-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `real-estate` `auctions` `brazil` `property` `search`
+- **<a href="https://github.com/francis-lhj1994/levelpdf-mcp" target="_blank" rel="noopener noreferrer">LevelPDF MCP</a>** `Vendor` `JavaScript` — Validate European EN 16931 e-invoices (XRechnung, Factur-X PDF/A-3b, Peppol, KSeF, FatturaPA, Facturae), verify offline 9-country EU VAT and Peppol EAS check digits, and generate SEPA IBAN and GiroCode QR payloads.  
+  `e-invoicing` `en-16931` `eu-vat` `peppol` `sepa`
 - **<a href="https://lexio.rent/mcp" target="_blank" rel="noopener noreferrer">Lexio</a>** `Vendor` `TypeScript` — Read-only remote MCP server for Lexio vehicle rental software: availability, rentals, customers, fleet, maintenance and pricing, with OAuth sign-in.  
   `vehicle-rental` `fleet-management` `rentals` `read-only` `remote`
 - **<a href="https://github.com/lgda-technologies/lgda-autonomic-node" target="_blank" rel="noopener noreferrer">LGDA Autonomic Pacing Node</a>** `Vendor` `Python` — Remote MCP server selling biometric wellness music to AI agents via x402 ($5.99/track USDC on Base), with measured HRV session evidence per track.  
