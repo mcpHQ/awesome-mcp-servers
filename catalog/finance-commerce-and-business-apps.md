@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-397 servers.
+398 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -356,6 +356,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `recruiting` `resume-parsing` `hiring` `remote` `oauth`
 - **<a href="https://holosol.xyz" target="_blank" rel="noopener noreferrer">Holosol x402 SuperRPC</a>** `TypeScript` — Multi-chain pay-per-call x402 v2 SuperRPC MCP server for Solana and 13 EVM chains with 100x+ auto-chunked reads and zero API keys. (<a href="https://github.com/staccDOTsol/holosol-iaas" target="_blank" rel="noopener noreferrer">source</a>)  
   `solana` `evm` `rpc` `x402` `web3`
+- **<a href="https://homefaircost.com/" target="_blank" rel="noopener noreferrer">HomeFairCost MCP</a>** `Vendor` `JavaScript` — Zero-dependency local MCP server and CLI for US home repair cost estimation (BLS May 2025 50-state wages), contractor quote auditing, and 8-provider 3-year home warranty vs. cash reserve math. (<a href="https://github.com/usoftglobal/homefaircost-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `home-repair` `bls-wages` `home-warranty` `cost-estimator`
 - **<a href="https://homelo.app/en/ai-agents" target="_blank" rel="noopener noreferrer">Homelo</a>** `Vendor` `Other` — Search rooms, flat shares and apartments across Europe and manage listings, viewings and applications (remote, OAuth). (<a href="https://github.com/aaad-studio/homelo-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `real-estate` `housing` `apartments` `remote` `oauth`
 - **<a href="https://hostemi.com/docs/mcp" target="_blank" rel="noopener noreferrer">Hostemi: AI Short-Term Rental Manager</a>** `Vendor` `TypeScript` — Hosted MCP server for vacation rentals: one calendar, prices and minimum stays across Airbnb, Booking.com, Vrbo and more, plus bookings, guest messages, reviews and reports, with every change previewed for the host first. (<a href="https://github.com/norbertlevente/hostemi-agent" target="_blank" rel="noopener noreferrer">source</a>)  

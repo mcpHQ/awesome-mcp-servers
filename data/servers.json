@@ -21785,6 +21785,34 @@
     "backing": "vendor"
   },
   {
+    "name": "HomeFairCost MCP",
+    "url": "https://homefaircost.com/",
+    "description": "Zero-dependency local MCP server and CLI for US home repair cost estimation (BLS May 2025 50-state wages), contractor quote auditing, and 8-provider 3-year home warranty vs. cash reserve math.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "HomeFairCost",
+    "tags": [
+      "home-repair",
+      "bls-wages",
+      "home-warranty",
+      "cost-estimator"
+    ],
+    "repository": "https://github.com/usoftglobal/homefaircost-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor",
+    "install": {
+      "command": "npx",
+      "package": "homefaircost-mcp"
+    }
+  },
+  {
     "name": "Chroma Audio",
     "url": "https://github.com/haidood/chroma-audio-mcp",
     "description": "Search 24 native Windows VST3/VST2 audio plugins (2 free forever), build DAW signal chains, calculate bundle quotes, and verify SHA-256 checksums across 6 read-only tools.",
