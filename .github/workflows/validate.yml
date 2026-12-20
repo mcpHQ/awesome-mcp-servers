@@ -8,6 +8,7 @@ on:
       - "data/**"
       - "scripts/**"
       - "site/**"
+      - "catalog/**"
       - "*.md"
       - "llms.txt"
       - "llms-full.txt"
@@ -31,9 +32,11 @@ jobs:
           node-version: 22
 
       - name: Validate catalog data
+        env:
+          VALIDATE_BASE: ${{ github.event.pull_request.base.sha }}
         run: npm run validate
 
-      - name: Verify generated README
+      - name: Verify generated README and category lists
         run: npm run check-generated
 
       - name: Build website
