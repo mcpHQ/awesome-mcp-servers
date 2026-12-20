@@ -21332,6 +21332,34 @@
     "verified": "2026-12-19"
   },
   {
+    "name": "CastTranscript MCP",
+    "url": "https://casttranscript.com/mcp",
+    "description": "Public Streamable HTTP MCP server resolving Apple Podcasts, Spotify, Castbox, iHeart, Acast, and RSS links into show metadata and ready-to-transcribe deep links.",
+    "category": "utilities-and-examples",
+    "language": "TypeScript",
+    "provider": "CastTranscript",
+    "tags": [
+      "podcast",
+      "transcription",
+      "rss",
+      "remote",
+      "srt"
+    ],
+    "repository": "https://github.com/ACs-del/casttranscript-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://casttranscript.com/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Vlaander engine catalogue",
     "url": "https://www.vlaander.com/llms.txt",
     "description": "Read-only catalogue of Vlaander LTD's source-code engines: list engines, read prices, evidence and licence terms, and get a free 24-hour quote. No key needed.",
