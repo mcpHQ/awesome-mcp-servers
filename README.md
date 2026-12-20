@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-<a href="#catalog"><img src="https://img.shields.io/badge/servers-1752-brightgreen" alt="Servers"></a>
+<a href="#catalog"><img src="https://img.shields.io/badge/servers-1896-brightgreen" alt="Servers"></a>
 <a href="https://github.com/mcpHQ/awesome-mcp-servers" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github" alt="GitHub stars"></a>
 <a href="https://github.com/mcpHQ/awesome-mcp-servers/commits/main" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers" alt="Last commit"></a>
 <a href="https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml" target="_blank" rel="noopener noreferrer"><img src="https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg" alt="Link check"></a>
@@ -21,8 +21,8 @@ MCP is an open protocol that lets AI applications connect to external tools and 
 
 - **Curated, not scraped.** Every entry is reviewed against the [quality criteria](#quality-criteria). Spam, impersonators, and abandoned forks are rejected.
 - **No dead links.** Every link is checked on each pull request and again every week. Broken entries get fixed or removed.
-- **Structured data.** Every server has a category, language, provider, tags, and an official/community flag in <a href="data/servers.json" target="_blank" rel="noopener noreferrer">data/servers.json</a>. Repository, license, pricing, transport, auth, install command, and a verified date are recorded when known. The README, category lists in <a href="catalog/" target="_blank" rel="noopener noreferrer">catalog/</a>, <a href="llms.txt" target="_blank" rel="noopener noreferrer">llms.txt</a>, <a href="llms-full.txt" target="_blank" rel="noopener noreferrer">llms-full.txt</a>, and the website are generated from that file.
-- **Ready to plug in.** Every server has its own page on the website. Hosted servers come with one-click install links and configs for Cursor, VS Code, Claude Code, Claude Desktop, and Codex, and you can merge several into one config with the stack builder.
+- **Structured data.** Every server has a category, language, provider, tags, and a protocol, vendor, or community backing in <a href="data/servers.json" target="_blank" rel="noopener noreferrer">data/servers.json</a>. Repository, license, pricing, transport, auth, install command, and a verified date are recorded when known. The README, category lists in <a href="catalog/" target="_blank" rel="noopener noreferrer">catalog/</a>, <a href="llms.txt" target="_blank" rel="noopener noreferrer">llms.txt</a>, <a href="llms-full.txt" target="_blank" rel="noopener noreferrer">llms-full.txt</a>, and the website are generated from that file.
+- **Ready to plug in.** Every server has its own page on the website with configs for Cursor, VS Code, Claude Code, Claude Desktop, and Codex, plus a last-checked date when a reviewer has recorded one. Hosted servers also get one-click install links, and you can merge several into one config with the stack builder.
 - **Built to be reused.** You can pull the whole catalog as JSON into your own tools, agents, or dashboards.
 
 If this list saves you time, please ⭐ star the repo. It helps other people find it.
@@ -30,6 +30,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 ## Quick Links
 
 - <a href="https://mcphq.org/" target="_blank" rel="noopener noreferrer">mcpHQ directory</a>: search, filter, and install servers
+- <a href="https://mcphq.org/changelog/" target="_blank" rel="noopener noreferrer">Weekly changelog</a>: new protocol and vendor servers, plus removals
 - <a href="https://mcphq.org/stack/" target="_blank" rel="noopener noreferrer">Stack builder</a>: merge several servers into one client config
 - [Use the data](#use-the-data): JSON API and LLM catalog files
 - <a href="https://mcphq.org/llms.txt" target="_blank" rel="noopener noreferrer">LLM index</a>: short catalog index for agents
@@ -41,22 +42,22 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 
 ## Catalog
 
-1752 servers across 14 categories. Open a category for the full list, or search the <a href="https://mcphq.org/" target="_blank" rel="noopener noreferrer">mcpHQ directory</a>.
+1896 servers across 14 categories. Open a category for the full list, or search the <a href="https://mcphq.org/" target="_blank" rel="noopener noreferrer">mcpHQ directory</a>.
 
 - <a id="official-and-reference"></a>🛡️ <a href="catalog/official-and-reference.md" target="_blank" rel="noopener noreferrer">Official and Reference Servers</a> (11)
-- <a id="databases-and-storage"></a>🗄️ <a href="catalog/databases-and-storage.md" target="_blank" rel="noopener noreferrer">Databases and Storage</a> (21)
-- <a id="developer-tools-and-code-intelligence"></a>🛠️ <a href="catalog/developer-tools-and-code-intelligence.md" target="_blank" rel="noopener noreferrer">Developer Tools and Code Intelligence</a> (179)
-- <a id="browsers-search-and-web-automation"></a>🌐 <a href="catalog/browsers-search-and-web-automation.md" target="_blank" rel="noopener noreferrer">Browsers, Search, and Web Automation</a> (184)
-- <a id="filesystems-and-documents"></a>📁 <a href="catalog/filesystems-and-documents.md" target="_blank" rel="noopener noreferrer">Filesystems and Documents</a> (56)
+- <a id="databases-and-storage"></a>🗄️ <a href="catalog/databases-and-storage.md" target="_blank" rel="noopener noreferrer">Databases and Storage</a> (22)
+- <a id="developer-tools-and-code-intelligence"></a>🛠️ <a href="catalog/developer-tools-and-code-intelligence.md" target="_blank" rel="noopener noreferrer">Developer Tools and Code Intelligence</a> (189)
+- <a id="browsers-search-and-web-automation"></a>🌐 <a href="catalog/browsers-search-and-web-automation.md" target="_blank" rel="noopener noreferrer">Browsers, Search, and Web Automation</a> (189)
+- <a id="filesystems-and-documents"></a>📁 <a href="catalog/filesystems-and-documents.md" target="_blank" rel="noopener noreferrer">Filesystems and Documents</a> (58)
 - <a id="cloud-and-infrastructure"></a>☁️ <a href="catalog/cloud-and-infrastructure.md" target="_blank" rel="noopener noreferrer">Cloud and Infrastructure</a> (61)
-- <a id="communication-and-productivity"></a>💬 <a href="catalog/communication-and-productivity.md" target="_blank" rel="noopener noreferrer">Communication and Productivity</a> (247)
-- <a id="ai-agents-and-memory"></a>🤖 <a href="catalog/ai-agents-and-memory.md" target="_blank" rel="noopener noreferrer">AI, Agents, and Memory</a> (173)
-- <a id="data-analytics-and-bi"></a>📊 <a href="catalog/data-analytics-and-bi.md" target="_blank" rel="noopener noreferrer">Data, Analytics, and BI</a> (222)
-- <a id="legal-and-court-data"></a>⚖️ <a href="catalog/legal-and-court-data.md" target="_blank" rel="noopener noreferrer">Legal and Court Data</a> (19)
-- <a id="security-and-identity"></a>🔒 <a href="catalog/security-and-identity.md" target="_blank" rel="noopener noreferrer">Security and Identity</a> (77)
-- <a id="finance-commerce-and-business-apps"></a>💳 <a href="catalog/finance-commerce-and-business-apps.md" target="_blank" rel="noopener noreferrer">Finance, Commerce, and Business Apps</a> (379)
-- <a id="utilities-and-examples"></a>🧰 <a href="catalog/utilities-and-examples.md" target="_blank" rel="noopener noreferrer">Utilities and Examples</a> (114)
-- <a id="logistics-and-shipping"></a>🚚 <a href="catalog/logistics-and-shipping.md" target="_blank" rel="noopener noreferrer">Logistics and Shipping</a> (9)
+- <a id="communication-and-productivity"></a>💬 <a href="catalog/communication-and-productivity.md" target="_blank" rel="noopener noreferrer">Communication and Productivity</a> (262)
+- <a id="ai-agents-and-memory"></a>🤖 <a href="catalog/ai-agents-and-memory.md" target="_blank" rel="noopener noreferrer">AI, Agents, and Memory</a> (181)
+- <a id="data-analytics-and-bi"></a>📊 <a href="catalog/data-analytics-and-bi.md" target="_blank" rel="noopener noreferrer">Data, Analytics, and BI</a> (271)
+- <a id="legal-and-court-data"></a>⚖️ <a href="catalog/legal-and-court-data.md" target="_blank" rel="noopener noreferrer">Legal and Court Data</a> (20)
+- <a id="security-and-identity"></a>🔒 <a href="catalog/security-and-identity.md" target="_blank" rel="noopener noreferrer">Security and Identity</a> (81)
+- <a id="finance-commerce-and-business-apps"></a>💳 <a href="catalog/finance-commerce-and-business-apps.md" target="_blank" rel="noopener noreferrer">Finance, Commerce, and Business Apps</a> (412)
+- <a id="utilities-and-examples"></a>🧰 <a href="catalog/utilities-and-examples.md" target="_blank" rel="noopener noreferrer">Utilities and Examples</a> (124)
+- <a id="logistics-and-shipping"></a>🚚 <a href="catalog/logistics-and-shipping.md" target="_blank" rel="noopener noreferrer">Logistics and Shipping</a> (15)
 
 ## Use the Data
 
@@ -70,7 +71,7 @@ The full catalog is published with every website deploy:
 | LLM full catalog | <a href="https://mcphq.org/llms-full.txt" target="_blank" rel="noopener noreferrer">https://mcphq.org/llms-full.txt</a> |
 
 ```bash
-curl -s https://mcphq.org/api/servers.json | jq '.[] | select(.official) | .name'
+curl -s https://mcphq.org/api/servers.json | jq '.[] | select(.backing != "community") | .name'
 ```
 
 The fields are described in <a href="data/servers.schema.json" target="_blank" rel="noopener noreferrer">data/servers.schema.json</a>. Please link back to this repo if you build on the data.
