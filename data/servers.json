@@ -22627,6 +22627,34 @@
     "backing": "vendor"
   },
   {
+    "name": "Inventory Management - ILP",
+    "url": "https://ilovepurchasing.com/support",
+    "description": "Inventory Management For SMBs — demand forecasting, deterministic buy lists, and native purchase orders across 79 verified ERP and inventory systems.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "Lancaster Agentic LLC",
+    "tags": [
+      "inventory",
+      "purchasing",
+      "erp",
+      "forecasting",
+      "supply-chain"
+    ],
+    "repository": "https://github.com/LancasterAgentic/ilovepurchasing-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.ilovepurchasing.com/mcp"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Turbofy",
     "url": "https://docs.turbofy.com/en/mcp",
     "description": "Hosted MCP server for building and editing internal tools, client portals and other business apps in a Turbofy workspace.",

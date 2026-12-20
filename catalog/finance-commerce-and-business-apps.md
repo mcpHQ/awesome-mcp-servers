@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-414 servers.
+415 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -394,6 +394,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `video-generation` `ads` `ugc` `marketing` `remote`
 - **<a href="https://instockfetch.com/target-mcp-server" target="_blank" rel="noopener noreferrer">InStockFetch</a>** `Vendor` `TypeScript` — Read-only Target US product search, store inventory by ZIP code, prices, reviews, and store lookup using an InStockFetch API key. (<a href="https://github.com/ecom-crawl/instockfetch-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `retail` `inventory` `ecommerce` `remote`
+- **<a href="https://ilovepurchasing.com/support" target="_blank" rel="noopener noreferrer">Inventory Management - ILP</a>** `Vendor` `Other` — Inventory Management For SMBs — demand forecasting, deterministic buy lists, and native purchase orders across 79 verified ERP and inventory systems. (<a href="https://github.com/LancasterAgentic/ilovepurchasing-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `inventory` `purchasing` `erp` `forecasting` `supply-chain`
 - **<a href="https://investboard.com/product/mcp" target="_blank" rel="noopener noreferrer">Investboard</a>** `Vendor` `TypeScript` — Analyze holdings, fund overlap, performance and portfolio changes against your investment plan, with two public tools and OAuth-protected account tools.  
   `investing` `portfolio` `funds` `performance` `remote`
 - **<a href="https://github.com/Invompt/invompt-mcp" target="_blank" rel="noopener noreferrer">Invompt</a>** `Vendor` `TypeScript` — Turn AI-host work into invoices you review before send, with guest checkout or OAuth through the hosted MCP.  
