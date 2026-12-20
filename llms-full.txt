@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1884 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1885 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -20712,6 +20712,23 @@ Remote MCP provides RPC and indexed Data API tools through /mcp with per-tool au
 - Transport: streamable-http
 - Auth: none
 - Streamable HTTP endpoint: https://docs.blockvectra.com/mcp
+
+### Bride To Be Finds
+
+Remote read-only server for finding bachelorette, hen party, bridal shower and wedding products on AliExpress in any language, with prices for the delivery country and honest labels, plus the site's wedding planning guides.
+
+- URL: https://bridetobefinds.com/mcp
+- Language: Other
+- Provider: Bride To Be Finds
+- Backing: vendor
+- Tags: wedding, bachelorette, shopping, aliexpress, remote
+- Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/skazi1976/bridetobefinds
+- License: MIT
+- Pricing: free
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://bridetobefinds.com/mcp
 
 ### Budna MCP
 
