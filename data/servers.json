@@ -22927,6 +22927,35 @@
     "pricing": "free"
   },
   {
+    "name": "x402 Conformance",
+    "url": "https://atsp-protocol.github.io/x402-conformance/",
+    "description": "x402 payment safety checks for facilitators and paid APIs: validate a 402 answer before paying, and prove a resource server never serves content before settlement.",
+    "category": "security-and-identity",
+    "language": "TypeScript",
+    "provider": "Optitransfer",
+    "tags": [
+      "x402",
+      "payments",
+      "security",
+      "testing",
+      "conformance"
+    ],
+    "repository": "https://github.com/atsp-protocol/x402-conformance",
+    "license": "Apache-2.0",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "x402-conformance-mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "My TU Delft MCP",
     "url": "https://github.com/viftode4/my-tudelft-mcp",
     "description": "Unofficial local MCP for TU Delft Brightspace courses, materials and timetables.",
