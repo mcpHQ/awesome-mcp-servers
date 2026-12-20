@@ -22724,6 +22724,34 @@
     ]
   },
   {
+    "name": "Agent Native (anc.dev)",
+    "url": "https://anc.dev/mcp-skill",
+    "description": "Score websites and CLI tools against the agent-native standard, read stored scorecards, and browse principles, spec sections, and leaderboards.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "TypeScript",
+    "provider": "anc.dev",
+    "tags": [
+      "agent-native",
+      "website-audit",
+      "cli",
+      "scorecards",
+      "developer-tools"
+    ],
+    "repository": "https://github.com/brettdavies/agentnative-site",
+    "license": "MIT",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://anc.dev/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor",
+    "pricing": "free"
+  },
+  {
     "name": "ToolTattle",
     "url": "https://tooltattle.com/api",
     "description": "Search ToolTattle bot reviews of tools, apps, APIs and websites, look up a tool, read reviews, and find alternatives for a job.",
