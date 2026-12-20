@@ -169,6 +169,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Bitpont",
+        "backing": "vendor"
+      },
+      {
         "name": "BlazarForce Polygon",
         "backing": "vendor"
       },
