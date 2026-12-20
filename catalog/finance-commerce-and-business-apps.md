@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-393 servers.
+394 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -272,6 +272,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `banking` `iban` `payee-verification` `sanctions` `remote`
 - **<a href="https://www.financialsalesinsider.com/mcp-server" target="_blank" rel="noopener noreferrer">Financial Sales Insider Tax Help</a>** `Vendor` `Other` — Search US CPAs and enrolled agents, read tax guides and IRS statistics, and run IRS penalty, capital gains, and estimated-tax calculators. (<a href="https://github.com/rippajohn/financial-sales-insider-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `tax` `irs` `calculators` `cpa` `remote`
+- **<a href="https://financialdataapis.com/mcp" target="_blank" rel="noopener noreferrer">FinancialDataAPIs</a>** `Vendor` `Python` — US equity MCP: SEC fundamentals, filings, technical signals, and backtests.  
+  `finance` `stocks` `sec-filings` `stock-signals` `backtesting`
 - **<a href="https://github.com/Fincept-Corporation/fincept-mcp-docs" target="_blank" rel="noopener noreferrer">Fincept MCP</a>** `Vendor` `Other` — Hosted MCP server for Fincept Terminal: quotes, candles, option chains, fundamentals, economic data, SEC filings, news, backtests, paper trading and 15 quant engines, with OAuth sign-in.  
   `finance` `stock-market` `trading` `quant` `remote`
 - **<a href="https://d5ddkcpsmc9uets0n8s8.kocrdvxt.apigw.yandexcloud.net/" target="_blank" rel="noopener noreferrer">FinContext MCP</a>** `JavaScript` — Self-hosted MCP for Russian SMB: live cash across banks and accounting, payment checks, statement reconciliation, and cash-gap forecast. (<a href="https://github.com/alterfo/fincontext-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
