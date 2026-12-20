@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1813 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1814 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -18266,6 +18266,24 @@ Local CLI and MCP server that audits IoT and smart-home devices on your own LAN:
 - Transport: stdio
 - Auth: none
 - Install: pip iotaudit
+
+### IP2Location.io MCP Server
+
+Look up IPv4 and IPv6 geolocation, ASN and network details for one or more addresses, with proxy and threat fields on eligible plans, through the hosted server or the local uvx package.
+
+- URL: https://www.ip2location.io/mcp-server
+- Language: Python
+- Provider: IP2Location.io
+- Backing: vendor
+- Tags: ip-geolocation, asn, proxy-detection, network-intelligence
+- Category: Security and Identity
+- Repository: https://github.com/ip2location/mcp-ip2location-io
+- License: MIT
+- Pricing: freemium
+- Transport: stdio, streamable-http
+- Auth: api-key, none
+- Install: uvx mcp-ip2location-io
+- Streamable HTTP endpoint: https://mcp.ip2location.io/
 
 ### IPGeolocation.io MCP Server
 

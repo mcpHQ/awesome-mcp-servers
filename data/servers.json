@@ -25356,6 +25356,42 @@
     "backing": "community"
   },
   {
+    "name": "IP2Location.io MCP Server",
+    "url": "https://www.ip2location.io/mcp-server",
+    "description": "Look up IPv4 and IPv6 geolocation, ASN and network details for one or more addresses, with proxy and threat fields on eligible plans, through the hosted server or the local uvx package.",
+    "category": "security-and-identity",
+    "language": "Python",
+    "provider": "IP2Location.io",
+    "tags": [
+      "ip-geolocation",
+      "asn",
+      "proxy-detection",
+      "network-intelligence"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/ip2location/mcp-ip2location-io",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": {
+      "command": "uvx",
+      "package": "mcp-ip2location-io",
+      "env": {
+        "IP2LOCATION_API_KEY": "YOUR_API_KEY"
+      }
+    },
+    "endpoints": {
+      "streamableHttp": "https://mcp.ip2location.io/"
+    },
+    "auth": [
+      "api-key",
+      "none"
+    ]
+  },
+  {
     "name": "AI VERIFY",
     "url": "https://github.com/norihisa5/ai-verify",
     "description": "Check selected quotations, numbers, and dates against supplied public or fictional source text without judging truth or authenticity.",

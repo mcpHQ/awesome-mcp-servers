@@ -4,7 +4,7 @@
 
 Secrets, vulnerability scanning, authentication, and security operations.
 
-79 servers.
+80 servers.
 
 - **<a href="https://www.1password.dev/environments/mcp-server" target="_blank" rel="noopener noreferrer">1Password MCP Server</a>** `Vendor` `Other` — Official 1Password server for Developer Environments, secret names, and local .env mounts.  
   `secrets` `passwords` `vault`
@@ -66,6 +66,8 @@ Secrets, vulnerability scanning, authentication, and security operations.
   `reputation` `x402` `receipts` `identity` `remote`
 - **<a href="https://github.com/emirmrkaljevic/iotaudit" target="_blank" rel="noopener noreferrer">iotaudit</a>** `Python` — Local CLI and MCP server that audits IoT and smart-home devices on your own LAN: destinations, encryption, public DNS, DNS-over-TLS and DNS-over-HTTPS.  
   `security` `iot` `privacy` `dns`
+- **<a href="https://www.ip2location.io/mcp-server" target="_blank" rel="noopener noreferrer">IP2Location.io MCP Server</a>** `Vendor` `Python` — Look up IPv4 and IPv6 geolocation, ASN and network details for one or more addresses, with proxy and threat fields on eligible plans, through the hosted server or the local uvx package. (<a href="https://github.com/ip2location/mcp-ip2location-io" target="_blank" rel="noopener noreferrer">source</a>)  
+  `ip-geolocation` `asn` `proxy-detection` `network-intelligence`
 - **<a href="https://ipgeolocation.io/integrations/ipgeolocation-io-mcp" target="_blank" rel="noopener noreferrer">IPGeolocation.io MCP Server</a>** `Vendor` `TypeScript` — Look up IP geolocation, company information, ASN and network data, and security signals (VPN, proxy, Tor, bot, hosting and spam), or use tools for abuse contacts, time zones, astronomy, currency data and user-agent parsing. (<a href="https://github.com/IPGeolocation/ipgeolocation-io-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `ip-geolocation` `asn` `ip-security` `network-intelligence` `osint`
 - **<a href="https://iriscan.app/mcp" target="_blank" rel="noopener noreferrer">Iris</a>** `Vendor` `Rust` — Hosted on-chain investigations: wallet analysis, fund tracing through mixers, exchanges and instant swaps, and Solana token insiders, on Solana, EVM chains, Bitcoin and Tron. API key (10 free calls a day) or x402 per call.  

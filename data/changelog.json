@@ -509,6 +509,10 @@
         "backing": "vendor"
       },
       {
+        "name": "IP2Location.io MCP Server",
+        "backing": "vendor"
+      },
+      {
         "name": "IQInsight MCP",
         "backing": "vendor"
       },
