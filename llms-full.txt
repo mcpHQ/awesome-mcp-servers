@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1813 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1814 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -25779,6 +25779,24 @@ Company logos for agents: get a logo by domain, search brands by name, or fetch 
 - Category: Utilities and Examples
 - Transport: streamable-http
 - Streamable HTTP endpoint: https://logoapi.sh/mcp
+
+### Luroa Character Sheet MCP
+
+Zero-dependency stdio MCP server for multi-view AI character turnaround prompts, 300-DPI panel grids, shell-safe FFmpeg crops, and native-audio animation cues.
+
+- URL: https://luroa.ai/
+- Language: JavaScript
+- Provider: Luroa Studio
+- Backing: vendor
+- Tags: character-sheet, ai-image, ai-video, ffmpeg
+- Category: Utilities and Examples
+- Repository: https://github.com/ck1387/luroa-character-sheet-mcp
+- License: MIT
+- Pricing: free
+- Transport: stdio
+- Auth: none
+- Install: npx luroa-mcp
+- Verified: 2026-12-20
 
 ### MakeItSay
 

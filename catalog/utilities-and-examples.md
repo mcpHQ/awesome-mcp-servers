@@ -4,7 +4,7 @@
 
 Helpful utilities, templates, and starter servers for learning MCP.
 
-117 servers.
+118 servers.
 
 - **<a href="https://www.npmjs.com/package/@500toolbox/mcp" target="_blank" rel="noopener noreferrer">500Toolbox</a>** `Vendor` `JavaScript` — Hosted MCP server exposing 30 tools for PDF and image processing, file and data conversion, web and SEO checks, text and developer utilities, and calculators.  
   `pdf` `image-processing` `file-conversion` `seo` `calculators`
@@ -116,6 +116,8 @@ Helpful utilities, templates, and starter servers for learning MCP.
   `podcast` `audio` `text-to-speech` `remote`
 - **<a href="https://logoapi.sh/docs/mcp" target="_blank" rel="noopener noreferrer">LogoAPI.sh</a>** `Vendor` `JavaScript` — Company logos for agents: get a logo by domain, search brands by name, or fetch a favicon, as SVG or PNG URLs. Free, no API key.  
   `logos` `branding` `images` `remote`
+- **<a href="https://luroa.ai/" target="_blank" rel="noopener noreferrer">Luroa Character Sheet MCP</a>** `Vendor` `JavaScript` — Zero-dependency stdio MCP server for multi-view AI character turnaround prompts, 300-DPI panel grids, shell-safe FFmpeg crops, and native-audio animation cues. (<a href="https://github.com/ck1387/luroa-character-sheet-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `character-sheet` `ai-image` `ai-video` `ffmpeg`
 - **<a href="https://makeitsay.com/docs/mcp" target="_blank" rel="noopener noreferrer">MakeItSay</a>** `Vendor` `TypeScript` — Change the words in a screenshot or photo and keep the original font and layout, through a remote MCP server. (<a href="https://github.com/makeitsay/makeitsay-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `image-editing` `screenshots` `ai-images` `remote`
 - **<a href="https://makersmcp.com" target="_blank" rel="noopener noreferrer">MakersMCP</a>** `Vendor` `JavaScript` — Local stdio MCP for maker kits covering brand, fonts, screenshots, launch films, reframes, captions, music, and voiceover. A hosted OAuth endpoint is also available. (<a href="https://github.com/MakersMCP/makersmcp" target="_blank" rel="noopener noreferrer">source</a>)  

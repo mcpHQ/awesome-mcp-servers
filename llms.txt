@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1813 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1814 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1804,6 +1804,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Library of Alexandria](https://github.com/ltvspot/library-of-alexandria-mcp): Search 200,000+ classic books in 25 languages to read and listen to, with a free preview of every book and a free trial; no key needed. (Other, vendor)
 - [Lissin](https://github.com/lissin-audio-mcp/lissin-mcp): Hosted MCP server that creates podcasts and spoken audio shows from any topic, question or source: it researches, writes and voices the episode. (Other, vendor)
 - [LogoAPI.sh](https://logoapi.sh/docs/mcp): Company logos for agents: get a logo by domain, search brands by name, or fetch a favicon, as SVG or PNG URLs. Free, no API key. (JavaScript, vendor)
+- [Luroa Character Sheet MCP](https://luroa.ai/): Zero-dependency stdio MCP server for multi-view AI character turnaround prompts, 300-DPI panel grids, shell-safe FFmpeg crops, and native-audio animation cues. (JavaScript, vendor)
 - [MakeItSay](https://makeitsay.com/docs/mcp): Change the words in a screenshot or photo and keep the original font and layout, through a remote MCP server. (TypeScript, vendor)
 - [MakersMCP](https://makersmcp.com): Local stdio MCP for maker kits covering brand, fonts, screenshots, launch films, reframes, captions, music, and voiceover. A hosted OAuth endpoint is also available. (JavaScript, vendor)
 - [Masonry](https://masonry.so/mcp-server): Hosted MCP server that makes AI videos, reels, voiceovers, music and images in the user's own Masonry workspace, and joins clips, narration, music and captions into one finished video. (Other, vendor)

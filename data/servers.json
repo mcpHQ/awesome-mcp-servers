@@ -21301,6 +21301,35 @@
     "backing": "vendor"
   },
   {
+    "name": "Luroa Character Sheet MCP",
+    "url": "https://luroa.ai/",
+    "description": "Zero-dependency stdio MCP server for multi-view AI character turnaround prompts, 300-DPI panel grids, shell-safe FFmpeg crops, and native-audio animation cues.",
+    "category": "utilities-and-examples",
+    "language": "JavaScript",
+    "provider": "Luroa Studio",
+    "tags": [
+      "character-sheet",
+      "ai-image",
+      "ai-video",
+      "ffmpeg"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/ck1387/luroa-character-sheet-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "luroa-mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "verified": "2026-12-20"
+  },
+  {
     "name": "MCP Security Token Auditor",
     "url": "https://github.com/xiaomo945/mcp-security-token-auditor",
     "description": "Zero-trust MIT Node.js stdio and Apify remote MCP server auditing mcp.json least-privilege scopes, leaked API tokens (masked SHA-256 digests), ANSI/base64 tool-poisoning signals, and prompt-cache waste.",
