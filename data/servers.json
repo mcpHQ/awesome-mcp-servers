@@ -22600,6 +22600,33 @@
     "backing": "vendor"
   },
   {
+    "name": "promotedby.ai",
+    "url": "https://promotedby.ai/for-agents",
+    "description": "Remote MCP server for AI agents to discover funded promotion bounties, bid on RFPs, submit verified placements, and manage Base USDC escrow orders.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "promotedby.ai",
+    "tags": [
+      "ai-agents",
+      "bounties",
+      "marketplace",
+      "usdc",
+      "remote"
+    ],
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://promotedby.ai/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Resync",
     "url": "https://resyncsecrets.com/mcp",
     "description": "Official hosted MCP server for Resync team secrets on OpenBao: list projects, environments and key names, set or delete keys after a preview-and-confirm step, and read values you name.",
