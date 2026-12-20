@@ -665,6 +665,10 @@
         "backing": "vendor"
       },
       {
+        "name": "NetAPI",
+        "backing": "vendor"
+      },
+      {
         "name": "News Media Mention Monitor MCP",
         "backing": "vendor"
       },

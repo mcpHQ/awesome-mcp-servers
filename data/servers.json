@@ -21414,6 +21414,36 @@
     "backing": "vendor"
   },
   {
+    "name": "NetAPI",
+    "url": "https://netapi.com/help/mcp/",
+    "description": "Hosted domain and IP intelligence: checks against a compromised list, keyword search over domains registered in the last 7 days, Top 1M ranks, TLD and registrar figures, and registrar, dates and reverse IP with an account.",
+    "category": "security-and-identity",
+    "language": "TypeScript",
+    "provider": "NetAPI",
+    "tags": [
+      "domains",
+      "threat-intelligence",
+      "osint",
+      "dns",
+      "reverse-ip"
+    ],
+    "repository": "https://github.com/coderockers/netapi-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.netapi.com/mcp/public"
+    },
+    "auth": [
+      "none",
+      "oauth",
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "FundedThisWeek",
     "url": "https://fundedthisweek.com/",
     "description": "Zero-dependency Python MCP server exposing daily verified U.S. SEC EDGAR Form D operating startup raises with fund noise stripped and live ATS hiring counts.",
