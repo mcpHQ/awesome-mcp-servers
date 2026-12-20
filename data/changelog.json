@@ -713,6 +713,10 @@
         "backing": "vendor"
       },
       {
+        "name": "LevelPDF MCP",
+        "backing": "vendor"
+      },
+      {
         "name": "Linkedin Jobs Feed MCP",
         "backing": "vendor"
       },
