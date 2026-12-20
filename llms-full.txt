@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1931 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1932 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -26794,6 +26794,23 @@ Hosted read-only server that converts units, counts words, scores readability, c
 - Transport: streamable-http
 - Auth: none
 - Streamable HTTP endpoint: https://arteontools.com/mcp
+
+### AskingFate
+
+Deterministic Western, Vedic (Lahiri), Chinese BaZi (true solar time), and Thai Suriyayat astrology charts on a NASA JPL DE440s ephemeris plus 78-card Rider-Waite tarot, synastry, and auspicious calendars.
+
+- URL: https://askingfate.com/mcp-integration
+- Language: Other
+- Provider: AskingFate
+- Backing: vendor
+- Tags: astrology, tarot, bazi, ephemeris
+- Category: Utilities and Examples
+- Repository: https://github.com/askingfate/askingfate-mcp
+- License: MIT
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://mcp.askingfate.com/mcp
 
 ### AudioSmith
 

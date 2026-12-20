@@ -101,6 +101,10 @@
         "backing": "vendor"
       },
       {
+        "name": "AskingFate",
+        "backing": "vendor"
+      },
+      {
         "name": "Atto Marketplace",
         "backing": "vendor"
       },

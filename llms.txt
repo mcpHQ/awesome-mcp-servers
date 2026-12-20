@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1931 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1932 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1864,6 +1864,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Anyquery](https://github.com/julien040/anyquery): Query 40+ apps and databases with SQL from a single local binary. (Go)
 - [Appy Smart Links](https://appy.to/docs/mcp): Create and edit device-aware smart links and inspect click analytics from MCP clients; install attribution requires an Enterprise plan. (Go, vendor)
 - [Arteon Tools](https://arteontools.com/ai-assistants): Hosted read-only server that converts units, counts words, scores readability, checks WCAG contrast and converts colors and Roman numerals. (TypeScript, vendor)
+- [AskingFate](https://askingfate.com/mcp-integration): Deterministic Western, Vedic (Lahiri), Chinese BaZi (true solar time), and Thai Suriyayat astrology charts on a NASA JPL DE440s ephemeris plus 78-card Rider-Waite tarot, synastry, and auspicious calendars. (Other, vendor)
 - [AudioSmith](https://actnow.dev/audiosmith): Local Apple Silicon (MLX) macOS app and built-in MCP server for text-to-speech, voice cloning, multi-speaker stories, audiobooks, dubbing, and transcription. (Go)
 - [Bigger vs Measurements](https://biggervs.com/.well-known/mcp.json): Search real-world dimensions, read the original measurement source and scope, or compare two objects using published data. (TypeScript, vendor)
 - [BlenderAPI](https://blenderapi.com/mcp): Hosted MCP server that preflights, quotes and renders Blender .blend scenes with Cycles on cloud NVIDIA GPUs, with a hard spend cap per render and SHA-256 verified PNG or ZIP output. (Other, vendor)
