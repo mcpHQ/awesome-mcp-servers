@@ -12249,7 +12249,7 @@
   {
     "name": "RZLT",
     "url": "https://github.com/therzlt/rzlt-mcp",
-    "description": "Official hosted MCP server for RZLT, an AI-native growth and marketing agency: services, case studies, a fit check, a free website AI-readiness check and a contact tool.",
+    "description": "Your free MCP for AI marketing: free GEO & AEO checks of any website inside your AI assistant (a score out of 100, the fixes and the fix list by email), plus RZLT's services, case studies and a fit check. Official, hosted, no auth.",
     "category": "finance-commerce-and-business-apps",
     "language": "Other",
     "provider": "RZLT",
