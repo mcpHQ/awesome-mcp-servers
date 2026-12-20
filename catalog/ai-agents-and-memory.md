@@ -4,7 +4,7 @@
 
 LLM bridges, agent orchestration, RAG, and persistent memory layers.
 
-182 servers.
+183 servers.
 
 - **<a href="https://docs.60db.ai/mcp-server/introduction" target="_blank" rel="noopener noreferrer">60db MCP</a>** `Vendor` `TypeScript` — Text-to-speech, speech-to-text with speaker diarization, voice cloning, persistent agent memory with document upload, and usage tracking for the 60db voice AI platform. (<a href="https://github.com/60db-ai/mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `voice` `text-to-speech` `speech-to-text` `memory` `remote`
@@ -310,6 +310,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `memory` `structured-records` `provenance` `oauth`
 - **<a href="https://github.com/screenpipe/screenpipe/tree/main/packages/screenpipe-mcp" target="_blank" rel="noopener noreferrer">Screenpipe</a>** `Vendor` `TypeScript` — Search locally captured screen text and audio history via MCP under the Screenpipe Commercial License, with optional cloud features and connected AI clients able to transmit context off-device. (<a href="https://github.com/screenpipe/screenpipe" target="_blank" rel="noopener noreferrer">source</a>)  
   `memory` `screen` `audio` `local-first`
+- **<a href="https://sealedin.ai/mcp" target="_blank" rel="noopener noreferrer">SealedIn MCP</a>** `Vendor` `JavaScript` — Discover models, prices and API documentation for a privacy-focused AI router without registration, including uncensored models and abliterated routes. (<a href="https://github.com/sealedin/sealedin.github.io" target="_blank" rel="noopener noreferrer">source</a>)  
+  `privacy` `models` `uncensored` `abliterated`
 - **<a href="https://github.com/masondelan/selvedge" target="_blank" rel="noopener noreferrer">Selvedge</a>** `Python` — Local SQLite decision memory for coding agents to save and retrieve rationale, rejected approaches, and entity history.  
   `decision-memory` `coding-agents` `sqlite` `local-first`
 - **<a href="https://github.com/hydope/shortsmash" target="_blank" rel="noopener noreferrer">ShortSmash</a>** `Python` — MCP server + CLI that turns a prompt into a published short video: AI script, 50-language dubbing, karaoke captions, 10 publishing platforms.  

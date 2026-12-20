@@ -22655,6 +22655,38 @@
     "backing": "vendor"
   },
   {
+    "name": "SealedIn MCP",
+    "url": "https://sealedin.ai/mcp",
+    "description": "Discover models, prices and API documentation for a privacy-focused AI router without registration, including uncensored models and abliterated routes.",
+    "category": "ai-agents-and-memory",
+    "language": "JavaScript",
+    "provider": "SealedIn",
+    "tags": [
+      "privacy",
+      "models",
+      "uncensored",
+      "abliterated"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/sealedin/sealedin.github.io",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "sealedin-mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://sealedin-mcp.vercel.app/mcp"
+    }
+  },
+  {
     "name": "Open Shop",
     "url": "https://buyopenshop.com/for-agents",
     "description": "Remote MCP server for the Open Shop online store for replacement parts. Lets an agent find parts matched to a specific car, garage door opener or device, check fit, quote an order, create a checkout link and check order status.",
