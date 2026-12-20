@@ -22002,6 +22002,35 @@
     }
   },
   {
+    "name": "CalcBasis",
+    "url": "https://calcbasis.com",
+    "description": "Open-source engineering calculation engine and MCP server with 960 calculations across fasteners, welds, piping, pressure vessels, structural steel and loads, with unit checking and standards citations.",
+    "category": "utilities-and-examples",
+    "language": "Python",
+    "provider": "CalcBasis",
+    "tags": [
+      "engineering",
+      "calculations",
+      "mechanical-engineering",
+      "structural-engineering",
+      "units"
+    ],
+    "repository": "https://github.com/CalcBasis/calcbasis",
+    "license": "AGPL-3.0",
+    "pricing": "free",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "auth": [
+      "none"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.calcbasis.com/mcp"
+    },
+    "backing": "community"
+  },
+  {
     "name": "FramingBlueprint",
     "url": "https://framingblueprint.com/mcp",
     "description": "Deterministic 2021 IRC and AWC DCA-6 carpentry and deck framing calculators with 5 read-only tools (stair stringer, rafter length, deck joist/beam spans, and lumber board feet); free, no auth.",
