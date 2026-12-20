@@ -26024,6 +26024,33 @@
     "backing": "vendor"
   },
   {
+    "name": "Agent Native (anc.dev)",
+    "url": "https://anc.dev/mcp-skill",
+    "description": "Scores websites and CLIs against the agent-native standard; auth: none, no account or API key.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "TypeScript",
+    "provider": "anc.dev",
+    "tags": [
+      "agent-native",
+      "website-audit",
+      "cli",
+      "scorecards",
+      "developer-tools"
+    ],
+    "repository": "https://github.com/brettdavies/agentnative-site",
+    "license": "MIT",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://anc.dev/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Formgong",
     "url": "https://formgong.com/en/docs/mcp/",
     "description": "Create contact forms on Formgong, get HTML, React, or Next.js snippets, and read recent submissions.",
