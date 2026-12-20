@@ -26928,6 +26928,31 @@
     "backing": "vendor"
   },
   {
+    "name": "Owbase",
+    "url": "https://docs.owbase.dev/get-started/chat-mcp/",
+    "description": "Official hosted MCP server for Owbase: operate projects from an AI chat, including database tables and rows, users, storage, functions, sites, custom domains, redirects, protection and professional email.",
+    "category": "cloud-and-infrastructure",
+    "language": "TypeScript",
+    "provider": "Owbase",
+    "tags": [
+      "baas",
+      "database",
+      "hosting",
+      "remote"
+    ],
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.owbase.dev/mcp"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "FindMyBedding",
     "url": "https://findmybedding.com/mcp",
     "description": "Remote read-only server for finding bedding on AliExpress by exact bed size in any language, with prices for the delivery country and honest labels, plus a mattress size converter between countries and the site's guides.",

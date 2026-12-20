@@ -4,7 +4,7 @@
 
 Manage cloud resources, deploy services, and operate infrastructure.
 
-61 servers.
+62 servers.
 
 - **<a href="https://www.12hpy.com/mcp?utm_source=mcphq&amp;utm_medium=list&amp;utm_campaign=listings-2026-11" target="_blank" rel="noopener noreferrer">12happy</a>** `Vendor` `TypeScript` — Manage 12happy uptime monitoring from an AI assistant: create monitors, read incidents, uptime and response times, and open maintenance windows. (<a href="https://github.com/12happyhq/12happy-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `uptime` `monitoring` `status` `incidents`
@@ -84,6 +84,8 @@ Manage cloud resources, deploy services, and operate infrastructure.
   `cloud` `infrastructure` `hosting` `mcp`
 - **<a href="https://github.com/SalyyS1/omnivm" target="_blank" rel="noopener noreferrer">omnivm</a>** `Go` — MCP server for provisioning hardware-isolated scale-to-zero Linux microVMs on Cloud Hypervisor and KVM, with single-file JSON configuration, snapshot-based fast boot, cgroup v2 quotas, and ephemeral AI sandbox lifecycle.  
   `kvm` `microvm` `sandbox` `cloud-hypervisor` `scale-to-zero`
+- **<a href="https://docs.owbase.dev/get-started/chat-mcp/" target="_blank" rel="noopener noreferrer">Owbase</a>** `Vendor` `TypeScript` — Official hosted MCP server for Owbase: operate projects from an AI chat, including database tables and rows, users, storage, functions, sites, custom domains, redirects, protection and professional email.  
+  `baas` `database` `hosting` `remote`
 - **<a href="https://pakish.net/for-agents" target="_blank" rel="noopener noreferrer">Pakish.NET Hosting MCP</a>** `Vendor` `TypeScript` — Compare Pakish.NET shared hosting plans and renewal terms, and prepare nonbinding inquiries or quotes with customer consent.  
   `hosting` `plans` `quotes` `remote`
 - **<a href="https://github.com/port-labs/port-mcp-server" target="_blank" rel="noopener noreferrer">Port MCP Server</a>** `Vendor` `TypeScript` — Manage software catalog, scorecards, and actions in Port.io.  
