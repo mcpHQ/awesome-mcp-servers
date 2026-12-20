@@ -1161,6 +1161,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Resync",
+        "backing": "vendor"
+      },
+      {
         "name": "Review Platform Reputation Enricher MCP",
         "backing": "vendor"
       },

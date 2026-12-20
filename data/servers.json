@@ -22600,6 +22600,31 @@
     "backing": "vendor"
   },
   {
+    "name": "Resync",
+    "url": "https://resyncsecrets.com/mcp",
+    "description": "Official hosted MCP server for Resync team secrets on OpenBao: list projects, environments and key names, set or delete keys after a preview-and-confirm step, and read values you name.",
+    "category": "security-and-identity",
+    "language": "Other",
+    "provider": "Devino",
+    "tags": [
+      "secrets",
+      "secrets-management",
+      "openbao",
+      "remote"
+    ],
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://app.resyncsecrets.com/api/mcp"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Gradually AI Benchmarks",
     "url": "https://www.gradually.ai/",
     "description": "Look up the Gradually Meta-Score for language models and GraduallyBench results for image generation, decisions, speech to text and text to speech.",
