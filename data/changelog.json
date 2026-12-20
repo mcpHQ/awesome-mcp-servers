@@ -373,6 +373,10 @@
         "backing": "vendor"
       },
       {
+        "name": "FundedThisWeek",
+        "backing": "vendor"
+      },
+      {
         "name": "Funding & Press Signal Scanner MCP",
         "backing": "vendor"
       },

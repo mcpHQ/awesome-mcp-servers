@@ -21385,6 +21385,35 @@
     }
   },
   {
+    "name": "FundedThisWeek",
+    "url": "https://fundedthisweek.com/",
+    "description": "Zero-dependency Python MCP server exposing daily verified U.S. SEC EDGAR Form D operating startup raises with fund noise stripped and live ATS hiring counts.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Python",
+    "provider": "FundedThisWeek",
+    "tags": [
+      "sec-edgar",
+      "startup-funding",
+      "form-d",
+      "venture-capital",
+      "stdio"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/DPWonder/fundedthisweek-open-data",
+    "pricing": "freemium",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "uvx",
+      "package": "git+https://github.com/DPWonder/fundedthisweek-open-data"
+    },
+    "auth": [
+      "none"
+    ],
+    "license": "MIT"
+  },
+  {
     "name": "prod-code",
     "url": "https://prod.codes/prod-code/",
     "description": "Navigate source code and run builds and tests on a remote development machine.",
