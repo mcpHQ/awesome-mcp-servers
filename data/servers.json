@@ -22627,6 +22627,32 @@
     "backing": "vendor"
   },
   {
+    "name": "Turbofy",
+    "url": "https://docs.turbofy.com/en/mcp",
+    "description": "Hosted MCP server for building and editing internal tools, client portals and other business apps in a Turbofy workspace.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Other",
+    "provider": "GraphApi.io GmbH",
+    "tags": [
+      "app-builder",
+      "no-code",
+      "internal-tools",
+      "remote"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/turbofy-ai/turbofy-ai-plugin",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.turbofy.com/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "Resync",
     "url": "https://resyncsecrets.com/mcp",
     "description": "Official hosted MCP server for Resync team secrets on OpenBao: list projects, environments and key names, set or delete keys after a preview-and-confirm step, and read values you name.",

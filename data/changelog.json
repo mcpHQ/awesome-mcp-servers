@@ -1445,6 +1445,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Turbofy",
+        "backing": "vendor"
+      },
+      {
         "name": "TwoCut Calculators",
         "backing": "vendor"
       },
