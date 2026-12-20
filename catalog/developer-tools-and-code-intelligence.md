@@ -4,7 +4,7 @@
 
 Repositories, CI/CD, observability, and coding workflows for software teams.
 
-186 servers.
+187 servers.
 
 - **<a href="https://github.com/harness/mcp-server" target="_blank" rel="noopener noreferrer">Harness MCP Server</a>** `Vendor` `TypeScript` — Official Harness.io MCP server for CI/CD pipelines, deployments, GitOps, and platform engineering workflows.  
   `harness` `cicd` `devops`
@@ -66,6 +66,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `developer-tools` `json` `pdf` `jwt` `dns`
 - **<a href="https://github.com/allxsmith/bestax/tree/main/bestax-mcp" target="_blank" rel="noopener noreferrer">Bestax</a>** `Vendor` `TypeScript` — Build Bulma v1 React apps with Bestax using an offline index of its component props, examples, CSS variables and Agent Skills. (<a href="https://github.com/allxsmith/bestax" target="_blank" rel="noopener noreferrer">source</a>)  
   `bulma` `react` `typescript` `components` `local`
+- **<a href="https://blitzgraph.com/docs" target="_blank" rel="noopener noreferrer">BlitzGraph</a>** `Vendor` `TypeScript` — Build and host apps from your AI agent with a managed graph database, a frontend, authentication and automated workflows. (<a href="https://github.com/Blitzapps/agent-plugins" target="_blank" rel="noopener noreferrer">source</a>)  
+  `app-builder` `graph-database` `workflows` `hosting`
 - **<a href="https://buddy.works/docs/ai-agents/mcp" target="_blank" rel="noopener noreferrer">Buddy MCP Server</a>** `Vendor` `Other` — Official remote MCP server for Buddy: run and monitor pipelines, manage sandboxes, environments, artifacts, domains, and Git repositories from AI agents.  
   `sandbox` `pipelines` `deployments` `git` `remote`
 - **<a href="https://bugsly.dev" target="_blank" rel="noopener noreferrer">Bugsly</a>** `Vendor` `Other` — List, read and resolve Bugsly error-tracking issues and check monitors.  
