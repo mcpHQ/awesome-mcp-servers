@@ -4,12 +4,14 @@
 
 Freight and parcel shipping, carrier rates, shipment tracking, and supply chain operations.
 
-14 servers.
+15 servers.
 
 - **<a href="https://atlasverified.ai" target="_blank" rel="noopener noreferrer">Atlas Verified</a>** `Vendor` `TypeScript` — Verify suppliers and certifications, review trade documents, and track shipments across global trade and logistics through Atlas Verified’s hosted MCP endpoint.  
   `trade` `logistics` `suppliers` `certifications` `shipments`
 - **<a href="https://carriershield.velagridlabs.com" target="_blank" rel="noopener noreferrer">CarrierShield MCP</a>** `Vendor` `TypeScript` — Verify U.S. DOT / FMCSA motor carriers, search by name or state, and batch-screen double-brokering risk signals from live FMCSA census, insurance, revocation, and crash data. (<a href="https://github.com/velagridlabs/carriershield-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `logistics` `freight` `fmcsa` `usdot` `compliance`
+- **<a href="https://dotverdict.com/docs" target="_blank" rel="noopener noreferrer">DOT Verdict</a>** `Vendor` `Other` — Free hosted read-only MCP server for U.S. FMCSA motor carrier census and authority checks, DOL OSHA establishment citations, and USCG vessel documentation lookups. (<a href="https://github.com/StoicEnso/dotverdict-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `fmcsa` `osha` `uscg` `compliance` `remote`
 - **<a href="https://forthmatch.io/" target="_blank" rel="noopener noreferrer">ForthMatch 3PL Directory</a>** `Vendor` `Other` — Remote MCP server for searching a free 3PL fulfillment directory and requesting quotes across the US, Canada, the UK, Europe, and Australia. (<a href="https://github.com/Reits0/forth-agent-skills" target="_blank" rel="noopener noreferrer">source</a>)  
   `3pl` `fulfillment` `logistics` `warehousing` `remote`
 - **<a href="https://forthroute.io/" target="_blank" rel="noopener noreferrer">ForthRoute Returns</a>** `Vendor` `Other` — Shopify returns triage, exchange retention modeling, and multi-carrier return label diagnostics remote MCP server. (<a href="https://github.com/Reits0/forth-agent-skills" target="_blank" rel="noopener noreferrer">source</a>)  

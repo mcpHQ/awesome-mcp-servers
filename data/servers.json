@@ -22420,6 +22420,35 @@
     "license": "MIT"
   },
   {
+    "name": "DOT Verdict",
+    "url": "https://dotverdict.com/docs",
+    "description": "Free hosted read-only MCP server for U.S. FMCSA motor carrier census and authority checks, DOL OSHA establishment citations, and USCG vessel documentation lookups.",
+    "category": "logistics-and-shipping",
+    "language": "Other",
+    "provider": "DOT Verdict",
+    "tags": [
+      "fmcsa",
+      "osha",
+      "uscg",
+      "compliance",
+      "remote"
+    ],
+    "repository": "https://github.com/StoicEnso/dotverdict-mcp",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://dotverdict.com/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ],
+    "backing": "vendor",
+    "license": "MIT"
+  },
+  {
     "name": "BaroWatch",
     "url": "https://barowatch.com/docs",
     "description": "Free hosted read-only MCP server providing 96-hour barometric pressure-drop velocity telemetry for migraine weather risk windows and local atmospheric alerts.",
