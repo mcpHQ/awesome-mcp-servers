@@ -174,7 +174,7 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `ai-video` `image-generation` `video-generation` `remote` `oauth`
 - **<a href="https://github.com/cooldk/kunavo-mcp" target="_blank" rel="noopener noreferrer">Kunavo MCP</a>** `Vendor` `TypeScript` — List model prices, generate text and media, poll tasks, and inspect API-key usage through Kunavo.  
   `llm` `media` `usage`
-- **<a href="https://github.com/alex09x/kyb" target="_blank" rel="noopener noreferrer">KYB</a>** `Rust` — Search project decisions and record incident resolutions in a Git-backed knowledge base shared by coding agents.  
+- **<a href="https://kybmemory.com/" target="_blank" rel="noopener noreferrer">KYB</a>** `Rust` — Search project decisions and record incident resolutions in a Git-backed knowledge base shared by coding agents. (<a href="https://github.com/alex09x/kyb" target="_blank" rel="noopener noreferrer">source</a>)  
   `agent-memory` `knowledge-base` `git`
 - **<a href="https://docs.langchain.com/langsmith/server-mcp" target="_blank" rel="noopener noreferrer">LangGraph MCP Server</a>** `Vendor` `Other` — Expose deployed LangGraph agents as MCP tools through the Agent Server MCP endpoint.  
   `agents` `orchestration` `langgraph`

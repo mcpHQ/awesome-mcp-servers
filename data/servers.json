@@ -9184,30 +9184,6 @@
     "backing": "vendor"
   },
   {
-    "name": "XRef",
-    "url": "https://github.com/alex09x/xref",
-    "description": "Inspect a compiled binary and query cross-references through a local, read-only MCP server.",
-    "category": "developer-tools-and-code-intelligence",
-    "language": "Rust",
-    "provider": "Alexander Panasenko",
-    "tags": [
-      "binary-analysis",
-      "cross-references",
-      "developer-tools"
-    ],
-    "backing": "community",
-    "transport": [
-      "stdio"
-    ],
-    "install": {
-      "command": "xref",
-      "package": "mcp",
-      "env": {
-        "XREF_BIN": "/absolute/path/to/binary"
-      }
-    }
-  },
-  {
     "name": "BestPrice Shopping",
     "url": "https://github.com/TheBestCo/bestprice-mcp",
     "description": "Official read-only shopping MCP for Greece from BestPrice.gr: shopping recommendations, product search, store offers with delivered totals, and price history; no API key.",
@@ -13268,30 +13244,6 @@
       "streamableHttp": "https://nimbus-mcp.fly.dev/mcp"
     },
     "backing": "vendor"
-  },
-  {
-    "name": "prod-code",
-    "url": "https://github.com/alex09x/prod-code",
-    "description": "Navigate source code and run builds and tests on a remote development machine.",
-    "category": "developer-tools-and-code-intelligence",
-    "language": "Rust",
-    "provider": "Alexander Panasenko",
-    "tags": [
-      "code-intelligence",
-      "remote-development",
-      "testing"
-    ],
-    "backing": "community",
-    "transport": [
-      "stdio"
-    ],
-    "install": {
-      "command": "prod-code",
-      "package": "mcp",
-      "env": {
-        "PROD_CODE_REMOTE": "build-box:9400"
-      }
-    }
   },
   {
     "name": "Memoreal MCP",
@@ -17661,30 +17613,6 @@
     "backing": "vendor"
   },
   {
-    "name": "KYB",
-    "url": "https://github.com/alex09x/kyb",
-    "description": "Search project decisions and record incident resolutions in a Git-backed knowledge base shared by coding agents.",
-    "category": "ai-agents-and-memory",
-    "language": "Rust",
-    "provider": "Alexander Panasenko",
-    "tags": [
-      "agent-memory",
-      "knowledge-base",
-      "git"
-    ],
-    "backing": "community",
-    "transport": [
-      "stdio"
-    ],
-    "install": {
-      "command": "env",
-      "package": "kyb-mcp-stdio",
-      "env": {
-        "KYB_ADDR": "127.0.0.1:9310"
-      }
-    }
-  },
-  {
     "name": "Postbag MCP Server",
     "url": "https://github.com/faahim/postbag",
     "description": "Open-source agent-native form backend that receives contact-form POSTs, stores submissions with status, and delivers to email, Telegram, or webhooks.",
@@ -21404,6 +21332,52 @@
     "verified": "2026-12-19"
   },
   {
+    "name": "XRef",
+    "url": "https://xrefcode.com/",
+    "description": "Inspect a compiled binary and query cross-references through a local, read-only MCP server.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Rust",
+    "provider": "Alexander Panasenko",
+    "tags": [
+      "binary-analysis",
+      "cross-references",
+      "developer-tools"
+    ],
+    "backing": "community",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "cargo",
+      "package": "xref-code"
+    },
+    "repository": "https://github.com/alex09x/xref"
+  },
+  {
+    "name": "prod-code",
+    "url": "https://prod.codes/prod-code/",
+    "description": "Navigate source code and run builds and tests on a remote development machine.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Rust",
+    "provider": "Alexander Panasenko",
+    "tags": [
+      "code-intelligence",
+      "remote-development",
+      "testing"
+    ],
+    "backing": "community",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "prod-code",
+      "env": {
+        "PROD_CODE_REMOTE": "build-box:9400"
+      }
+    },
+    "repository": "https://github.com/alex09x/prod-code"
+  },
+  {
     "name": "Vlaander engine catalogue",
     "url": "https://www.vlaander.com/llms.txt",
     "description": "Read-only catalogue of Vlaander LTD's source-code engines: list engines, read prices, evidence and licence terms, and get a free 24-hour quote. No key needed.",
@@ -21430,6 +21404,29 @@
     ],
     "verified": "2026-12-19",
     "backing": "vendor"
+  },
+  {
+    "name": "KYB",
+    "url": "https://kybmemory.com/",
+    "description": "Search project decisions and record incident resolutions in a Git-backed knowledge base shared by coding agents.",
+    "category": "ai-agents-and-memory",
+    "language": "Rust",
+    "provider": "Alexander Panasenko",
+    "tags": [
+      "agent-memory",
+      "knowledge-base",
+      "git"
+    ],
+    "backing": "community",
+    "transport": [
+      "streamable-http"
+    ],
+    "install": {
+      "command": "cargo",
+      "package": "knowyourbusiness"
+    },
+    "repository": "https://github.com/alex09x/kyb",
+    "license": "MIT"
   },
   {
     "name": "Dryvn Pro",
@@ -30036,6 +30033,30 @@
     ],
     "verified": "2026-11-06",
     "backing": "community"
+  },
+  {
+    "name": "StackTakt MCP",
+    "url": "https://stacktakt.com/docs/getting-started/connect-an-ai-agent/",
+    "description": "Inspect saved database diagrams and propose schema changes for human review in StackTakt.",
+    "category": "databases-and-storage",
+    "language": "Other",
+    "provider": "StackTakt",
+    "tags": [
+      "data-modeling",
+      "schema",
+      "diagrams"
+    ],
+    "backing": "vendor",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://app.stacktakt.com/api/v1/mcp"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
   },
   {
     "name": "countrymanager",
