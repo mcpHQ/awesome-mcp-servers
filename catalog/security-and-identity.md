@@ -4,7 +4,7 @@
 
 Secrets, vulnerability scanning, authentication, and security operations.
 
-81 servers.
+82 servers.
 
 - **<a href="https://www.1password.dev/environments/mcp-server" target="_blank" rel="noopener noreferrer">1Password MCP Server</a>** `Vendor` `Other` — Official 1Password server for Developer Environments, secret names, and local .env mounts.  
   `secrets` `passwords` `vault`
@@ -118,6 +118,8 @@ Secrets, vulnerability scanning, authentication, and security operations.
   `access-links` `expiring-links` `localhost-sharing` `security`
 - **<a href="https://github.com/KhomDev/realism-gate" target="_blank" rel="noopener noreferrer">realism-gate</a>** `Rust` — Local stdio MCP and CLI that statically checks Foundry, Solana, and Move (Sui/Aptos) exploit PoC tests and binds claims to evidence. Offline; never runs the PoC.  
   `security` `static-analysis` `smart-contracts` `foundry` `solana`
+- **<a href="https://resyncsecrets.com/mcp" target="_blank" rel="noopener noreferrer">Resync</a>** `Vendor` `Other` — Official hosted MCP server for Resync team secrets on OpenBao: list projects, environments and key names, set or delete keys after a preview-and-confirm step, and read values you name.  
+  `secrets` `secrets-management` `openbao` `remote`
 - **<a href="https://safetocall.xyz" target="_blank" rel="noopener noreferrer">SafeToCall</a>** `Vendor` `Python` — Token and contract risk check for AI agents before a swap, approval or deposit: honeypot and rug-pull signals (simulated buy/sell, taxes, owner powers), recent proxy upgrades, queued timelock changes. Read-only. Not an audit. (<a href="https://github.com/AvrahamAdvisory/safetocall-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `crypto` `security` `honeypot` `rug-pull` `remote`
 - **<a href="https://github.com/scalekit-inc/scalekit-mcp-server" target="_blank" rel="noopener noreferrer">Scalekit MCP Server</a>** `Vendor` `TypeScript` — Manage Scalekit organizations, users, SSO connections, and MCP OAuth from an official hosted server.  
