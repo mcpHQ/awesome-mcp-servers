@@ -141,6 +141,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Backify",
+        "backing": "vendor"
+      },
+      {
         "name": "Backspin",
         "backing": "vendor"
       },

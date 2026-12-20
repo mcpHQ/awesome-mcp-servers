@@ -4,7 +4,7 @@
 
 Manage cloud resources, deploy services, and operate infrastructure.
 
-61 servers.
+62 servers.
 
 - **<a href="https://www.12hpy.com/mcp?utm_source=mcphq&amp;utm_medium=list&amp;utm_campaign=listings-2026-11" target="_blank" rel="noopener noreferrer">12happy</a>** `Vendor` `TypeScript` — Manage 12happy uptime monitoring from an AI assistant: create monitors, read incidents, uptime and response times, and open maintenance windows. (<a href="https://github.com/12happyhq/12happy-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `uptime` `monitoring` `status` `incidents`
@@ -22,6 +22,8 @@ Manage cloud resources, deploy services, and operate infrastructure.
   `aws` `cloud` `cli`
 - **<a href="https://github.com/microsoft/mcp/tree/main/servers/Azure.Mcp.Server" target="_blank" rel="noopener noreferrer">Azure MCP Server</a>** `Vendor` `C#` — Manage Azure resources and services through MCP tools. (<a href="https://github.com/microsoft/mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `azure` `cloud` `infra`
+- **<a href="https://backify.app/docs/mcp" target="_blank" rel="noopener noreferrer">Backify</a>** `Vendor` `TypeScript` — Official hosted MCP server for Backify: list backup jobs, executions and snapshots, run or pause backups, test connections and, with the right permission level, create, edit and restore backups.  
+  `backup` `restore` `database` `remote`
 - **<a href="https://github.com/bestcloudcomputersbenchmarks/bcc-mcp" target="_blank" rel="noopener noreferrer">Best Cloud Computers</a>** `Vendor` `JavaScript` — Find a cloud server or VPS for an AI agent by CPU, RAM, disk, budget, and region, with sourced prices and test results.  
   `vps` `cloud` `benchmarks` `remote`
 - **<a href="https://github.com/nops-io/clara-mcp" target="_blank" rel="noopener noreferrer">Clara by nOps</a>** `Vendor` `Other` — Official nOps FinOps assistant: query AWS, GCP and Azure cost and usage, Reserved Instance and Savings Plan performance, budgets, reports and anomalies over OAuth.  
