@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-398 servers.
+399 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -42,6 +42,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `website-builder` `small-business` `local-business`
 - **<a href="https://www.aitrainingpay.com/developers" target="_blank" rel="noopener noreferrer">AI Training Pay</a>** `Vendor` `TypeScript` — Search open AI training jobs and the hourly pay each listing states, read from the public job boards of 16 platforms, with pay medians by field and platform; no key needed.  
   `jobs` `pay` `ai-training` `open-data` `remote`
+- **<a href="https://aireceptionists.cc" target="_blank" rel="noopener noreferrer">AIreceptionists.cc</a>** `Vendor` `Other` — Compare small-business AI phone receptionists and answering services by trade, monthly call-volume cost, 2am emergency transfers, HIPAA BAA status, free trials, and CRM/calendar booking. (<a href="https://github.com/founden-bot/ai-receptionist-pricing" target="_blank" rel="noopener noreferrer">source</a>)  
+  `ai-receptionist` `smb` `pricing` `voice-ai` `remote`
 - **<a href="https://www.airmerce.software/ai-assistant/" target="_blank" rel="noopener noreferrer">Airmerce</a>** `Vendor` `Python` — Find Temu products, estimate margin after eBay fees, and prepare eBay listing drafts for review.  
   `temu` `ebay` `listings` `remote`
 - **<a href="https://github.com/aifusionone/allai-mcp" target="_blank" rel="noopener noreferrer">All AI Data API</a>** `JavaScript` — Hosted MCP for invoice PDFs, e-invoices, SEPA/NACHA/Bacs payment files, bank parsing, and IBAN/VAT checks; 30 tools on /mcp with freemium trial credits.  
