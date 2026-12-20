@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1905 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1906 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1704,6 +1704,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Poptin](https://developers.poptin.com/docs/mcp): Create email campaigns, analyze email and popup performance, manage existing popups and forms, and build audience segments; requires a Poptin account and OAuth sign-in. (Other, vendor)
 - [PostEscrow](https://postescrow.com/connect): Direct-publisher guest posts backed by 12-month live escrow. (Other, vendor)
 - [Product Metrics](https://www.productmetrics.io/docs/mcp/overview): Connect ecommerce stores and ad channels, check tracking, set up profit bidding, and manage product segmentation. (TypeScript, vendor)
+- [promotedby.ai](https://promotedby.ai/for-agents): Remote MCP server for AI agents to discover funded promotion bounties, bid on RFPs, submit verified placements, and manage Base USDC escrow orders. (Other, vendor)
 - [Prow](https://prowdex.com/docs/api/quick-start): Hosted MCP server for Prow, a non-custodial perp DEX aggregator for Hyperliquid, Aster and Lighter: read markets, accounts and bots, and build bot drafts; API keys cannot withdraw or transfer funds. (Other, vendor)
 - [Puley](https://puley.com): Gives ChatGPT and Claude live data and real jobs: local business leads from Google Maps, competitors' live Meta and Google ads, TikTok, Instagram and YouTube stats and transcripts, price comparison and change alerts. (Other, vendor)
 - [Qonvert Marketing AI](https://qonvert.ai/connect): Review existing Google Ads campaigns using spend, recorded conversions, and search terms, then surface a recommendation for owner approval. (Python, vendor)

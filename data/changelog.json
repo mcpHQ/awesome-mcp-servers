@@ -1041,6 +1041,10 @@
         "backing": "vendor"
       },
       {
+        "name": "promotedby.ai",
+        "backing": "vendor"
+      },
+      {
         "name": "Proofscene",
         "backing": "vendor"
       },
