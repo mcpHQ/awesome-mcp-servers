@@ -4,7 +4,7 @@
 
 Integrate chat, email, calendars, and team collaboration tools.
 
-254 servers.
+255 servers.
 
 - **<a href="https://github.com/radres/call-me" target="_blank" rel="noopener noreferrer">/call-me</a>** `Python` — Hosted MCP server that rings the user's iPhone, reads the agent's question aloud and returns the spoken answer as text; it can also text. Needs the /call-me iPhone app (paid subscription).  
   `phone-call` `voice` `notifications` `human-in-the-loop` `ios`
@@ -264,6 +264,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `cms` `content-management` `multi-tenant`
 - **<a href="https://github.com/sharpmagazine/nolimit-mcp" target="_blank" rel="noopener noreferrer">NoLimit MCP</a>** `PHP` — Self-hosted WordPress plugin exposing 60 MCP tools over Streamable HTTP with OAuth 2.1, letting AI clients manage posts, pages, media, users, comments and SEO.  
   `wordpress` `cms` `websites` `oauth` `remote`
+- **<a href="https://notifly.io/docs/connecting-ai-assistants" target="_blank" rel="noopener noreferrer">Notifly</a>** `Vendor` `Other` — Remote MCP server for Notifly's hosted notification service: list workflows, look up subscribers, read notification history and trigger workflows, behind OAuth 2.1 sign-in.  
+  `notifications` `workflows` `email` `sms` `remote`
 - **<a href="https://numradar.app/mcp-server" target="_blank" rel="noopener noreferrer">NumRadar</a>** `Vendor` `TypeScript` — Check WhatsApp registration for individual phone numbers, submit bulk validation jobs, and read validation allowances through a hosted Streamable HTTP server or the local npm package.  
   `whatsapp` `phone-validation` `bulk-validation`
 - **<a href="https://nxtlsim.com/mcp/" target="_blank" rel="noopener noreferrer">NXTL eSIM</a>** `Vendor` `PHP` — Official hosted server of NXTL travel eSIM: data rates and partner networks for 180+ countries, trip data estimates, eSIM device checks, and (after sign-in) your NXTL balance, eSIMs and usage. (<a href="https://github.com/nxtlsim/nxtl-esim-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
