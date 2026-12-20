@@ -22780,6 +22780,33 @@
     "backing": "vendor"
   },
   {
+    "name": "FoxPlug free tools",
+    "url": "https://foxplug.com/tools/",
+    "description": "14 keyless tools for shipping software: changelog from a GitHub repo, changelog grader, Show HN title check, pre-launch site check, launch directories, churn and downtime math. Fixed rules.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Other",
+    "provider": "FoxPlug",
+    "tags": [
+      "changelog",
+      "launch",
+      "calculators",
+      "read-only",
+      "remote"
+    ],
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://foxplug.com/mcp/tools"
+    },
+    "auth": [
+      "none"
+    ],
+    "verified": "2026-12-20",
+    "backing": "vendor"
+  },
+  {
     "name": "AI CAD Hub MCP",
     "url": "https://aicadhub.com/mcp",
     "description": "Local MCP server that generates watertight STL, STEP, SVG and DXF parts, plus a hosted endpoint for CAD math, Gridfinity sizing, fastener clearances, prompt parsing, and SVG-to-DXF conversion.",

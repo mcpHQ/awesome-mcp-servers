@@ -457,6 +457,10 @@
         "backing": "vendor"
       },
       {
+        "name": "FoxPlug free tools",
+        "backing": "vendor"
+      },
+      {
         "name": "FramingBlueprint",
         "backing": "vendor"
       },
