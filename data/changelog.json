@@ -921,6 +921,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Open Shop",
+        "backing": "vendor"
+      },
+      {
         "name": "OpenClips MCP",
         "backing": "vendor"
       },
