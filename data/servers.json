@@ -22029,6 +22029,60 @@
     }
   },
   {
+    "name": "BookWithHuman",
+    "url": "https://bookwithhuman.com/connect",
+    "description": "Real human assistants call venues that do not offer online booking and lock in your slot.",
+    "category": "communication-and-productivity",
+    "language": "Other",
+    "provider": "IRL-MCPs",
+    "tags": [
+      "booking",
+      "phone-calls",
+      "human-in-the-loop",
+      "remote"
+    ],
+    "repository": "https://github.com/IRL-MCPs/book-with-human-mcp",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://bookwithhuman.com/mcp"
+    },
+    "backing": "vendor"
+  },
+  {
+    "name": "FloristDrop",
+    "url": "https://floristdrop.com/connect",
+    "description": "Same-day local flower delivery arranged directly with top-rated neighborhood florists.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "IRL-MCPs",
+    "tags": [
+      "flowers",
+      "delivery",
+      "commerce",
+      "remote"
+    ],
+    "repository": "https://github.com/IRL-MCPs/florist-drop-mcp",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://floristdrop.com/mcp"
+    },
+    "backing": "vendor"
+  },
+  {
     "name": "CalcBasis",
     "url": "https://calcbasis.com",
     "description": "Open-source engineering calculation engine and MCP server with 960 calculations across fasteners, welds, piping, pressure vessels, structural steel and loads, with unit checking and standards citations.",
@@ -22058,6 +22112,60 @@
     "backing": "community"
   },
   {
+    "name": "GetRealQuotes",
+    "url": "https://getrealquotes.com/connect",
+    "description": "Real human operators call local vendors and return 3 itemized quotes.",
+    "category": "communication-and-productivity",
+    "language": "Other",
+    "provider": "IRL-MCPs",
+    "tags": [
+      "quotes",
+      "vendors",
+      "procurement",
+      "remote"
+    ],
+    "repository": "https://github.com/IRL-MCPs/get-real-quotes-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://getrealquotes.com/mcp"
+    },
+    "backing": "vendor"
+  },
+  {
+    "name": "HumanCancel",
+    "url": "https://humancancel.com/connect",
+    "description": "Real human advocates sit on hold to cancel subscriptions and negotiate lower bills.",
+    "category": "communication-and-productivity",
+    "language": "Other",
+    "provider": "IRL-MCPs",
+    "tags": [
+      "subscriptions",
+      "bills",
+      "negotiation",
+      "remote"
+    ],
+    "repository": "https://github.com/IRL-MCPs/human-cancel-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://humancancel.com/mcp"
+    },
+    "backing": "vendor"
+  },
+  {
     "name": "FramingBlueprint",
     "url": "https://framingblueprint.com/mcp",
     "description": "Deterministic 2021 IRC and AWC DCA-6 carpentry and deck framing calculators with 5 read-only tools (stair stringer, rafter length, deck joist/beam spans, and lumber board feet); free, no auth.",
@@ -22084,6 +22192,60 @@
     "backing": "vendor"
   },
   {
+    "name": "HumanSecretShop",
+    "url": "https://humansecretshop.com/connect",
+    "description": "Authorized human QA callers test a business's own support or sales line and return written customer-experience findings.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "IRL-MCPs",
+    "tags": [
+      "mystery-shopping",
+      "competitive-intelligence",
+      "sales",
+      "remote"
+    ],
+    "repository": "https://github.com/IRL-MCPs/human-secret-shop-mcp",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://humansecretshop.com/mcp"
+    },
+    "backing": "vendor"
+  },
+  {
+    "name": "InkCardHQ",
+    "url": "https://inkcardhq.com/connect",
+    "description": "Real pen-written cards and physical gift cards, mailed from our card desk.",
+    "category": "communication-and-productivity",
+    "language": "Other",
+    "provider": "IRL-MCPs",
+    "tags": [
+      "handwritten-cards",
+      "gift-cards",
+      "mail",
+      "remote"
+    ],
+    "repository": "https://github.com/IRL-MCPs/ink-card-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://inkcardhq.com/mcp"
+    },
+    "backing": "vendor"
+  },
+  {
     "name": "BlenderAPI",
     "url": "https://blenderapi.com/mcp",
     "description": "Hosted MCP server that preflights, quotes and renders Blender .blend scenes with Cycles on cloud NVIDIA GPUs, with a hard spend cap per render and SHA-256 verified PNG or ZIP output.",
@@ -22107,6 +22269,60 @@
     "auth": [
       "api-key"
     ],
+    "backing": "vendor"
+  },
+  {
+    "name": "OverseasSalary",
+    "url": "https://overseassalary.com/connect",
+    "description": "Global 2026 offshore salary benchmark estimates and hiring plans.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "IRL-MCPs",
+    "tags": [
+      "salaries",
+      "compensation",
+      "benchmarks",
+      "remote"
+    ],
+    "repository": "https://github.com/IRL-MCPs/overseas-salary-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://overseassalary.com/mcp"
+    },
+    "backing": "vendor"
+  },
+  {
+    "name": "PortalFiler",
+    "url": "https://portalfiler.com/connect",
+    "description": "Submit legacy web forms and business or civic portals with verified confirmation proof.",
+    "category": "legal-and-court-data",
+    "language": "Other",
+    "provider": "IRL-MCPs",
+    "tags": [
+      "filings",
+      "permits",
+      "compliance",
+      "remote"
+    ],
+    "repository": "https://github.com/IRL-MCPs/file-it-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://portalfiler.com/mcp"
+    },
     "backing": "vendor"
   },
   {
@@ -22137,6 +22353,60 @@
     "backing": "vendor"
   },
   {
+    "name": "PostEscrow",
+    "url": "https://postescrow.com/connect",
+    "description": "Direct-publisher guest posts backed by 12-month live escrow.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "IRL-MCPs",
+    "tags": [
+      "guest-posts",
+      "seo",
+      "escrow",
+      "remote"
+    ],
+    "repository": "https://github.com/IRL-MCPs/post-escrow-mcp",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://postescrow.com/mcp"
+    },
+    "backing": "vendor"
+  },
+  {
+    "name": "PrintDropHQ",
+    "url": "https://printdrophq.com/connect",
+    "description": "Preflight, print, and ship menus, flyers, posters, stickers, business cards, and booklets.",
+    "category": "logistics-and-shipping",
+    "language": "Other",
+    "provider": "IRL-MCPs",
+    "tags": [
+      "printing",
+      "fulfillment",
+      "shipping",
+      "remote"
+    ],
+    "repository": "https://github.com/IRL-MCPs/print-drop-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://printdrophq.com/mcp"
+    },
+    "backing": "vendor"
+  },
+  {
     "name": "Spacesheep",
     "url": "https://spacesheep.dev/setup",
     "description": "Publish pages your agent writes to a private, shareable URL, then read, comment on and update them.",
@@ -22159,6 +22429,60 @@
       "oauth",
       "api-key"
     ],
+    "backing": "vendor"
+  },
+  {
+    "name": "RealUserQA",
+    "url": "https://realuserqa.com/connect",
+    "description": "Real human QA testers test your URL, signup, or checkout flow and return a 3-minute bug video.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Other",
+    "provider": "IRL-MCPs",
+    "tags": [
+      "qa",
+      "testing",
+      "bug-reports",
+      "remote"
+    ],
+    "repository": "https://github.com/IRL-MCPs/real-user-qa-mcp",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://realuserqa.com/mcp"
+    },
+    "backing": "vendor"
+  },
+  {
+    "name": "SendRealInk",
+    "url": "https://sendrealink.com/connect",
+    "description": "Send real handwritten letters on heavy stationery with real pen ink and postage stamps.",
+    "category": "communication-and-productivity",
+    "language": "Other",
+    "provider": "IRL-MCPs",
+    "tags": [
+      "handwritten-letters",
+      "mail",
+      "outreach",
+      "remote"
+    ],
+    "repository": "https://github.com/IRL-MCPs/send-real-ink-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://sendrealink.com/mcp"
+    },
     "backing": "vendor"
   },
   {
@@ -22185,6 +22509,60 @@
     "auth": [
       "api-key"
     ],
+    "backing": "vendor"
+  },
+  {
+    "name": "ShareMyReport",
+    "url": "https://sharemyreport.com/connect",
+    "description": "Turn HTML reports, proposals, and styled Markdown documents into live tracked web pages.",
+    "category": "filesystems-and-documents",
+    "language": "Other",
+    "provider": "IRL-MCPs",
+    "tags": [
+      "reports",
+      "publishing",
+      "markdown",
+      "remote"
+    ],
+    "repository": "https://github.com/IRL-MCPs/share-my-report-mcp",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://sharemyreport.com/mcp"
+    },
+    "backing": "vendor"
+  },
+  {
+    "name": "StayedLive",
+    "url": "https://stayedlive.com/connect",
+    "description": "24/7 website, competitor change, restock, and backlink takedown monitor.",
+    "category": "browsers-search-and-web-automation",
+    "language": "Other",
+    "provider": "IRL-MCPs",
+    "tags": [
+      "monitoring",
+      "change-detection",
+      "alerts",
+      "remote"
+    ],
+    "repository": "https://github.com/IRL-MCPs/stayed-live-mcp",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://stayedlive.com/mcp"
+    },
     "backing": "vendor"
   },
   {
@@ -22215,6 +22593,60 @@
       "none"
     ],
     "backing": "community"
+  },
+  {
+    "name": "SubmitMyDir",
+    "url": "https://submitmydir.com/connect",
+    "description": "Launch your product across 50+ startup & AI directories.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "IRL-MCPs",
+    "tags": [
+      "directories",
+      "launch",
+      "marketing",
+      "remote"
+    ],
+    "repository": "https://github.com/IRL-MCPs/submit-my-dir-mcp",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://submitmydir.com/mcp"
+    },
+    "backing": "vendor"
+  },
+  {
+    "name": "MailProof",
+    "url": "https://uspsproof.com/connect",
+    "description": "Send physical USPS First-Class and Certified Mail with Return Receipt directly from chat.",
+    "category": "logistics-and-shipping",
+    "language": "Other",
+    "provider": "IRL-MCPs",
+    "tags": [
+      "usps",
+      "certified-mail",
+      "physical-mail",
+      "remote"
+    ],
+    "repository": "https://github.com/IRL-MCPs/usps-proof-mcp",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://uspsproof.com/mcp"
+    },
+    "backing": "vendor"
   },
   {
     "name": "Notifly",

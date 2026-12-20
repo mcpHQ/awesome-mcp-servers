@@ -137,6 +137,10 @@
         "backing": "vendor"
       },
       {
+        "name": "BookWithHuman",
+        "backing": "vendor"
+      },
+      {
         "name": "Born Then",
         "backing": "vendor"
       },
@@ -361,6 +365,10 @@
         "backing": "vendor"
       },
       {
+        "name": "FloristDrop",
+        "backing": "vendor"
+      },
+      {
         "name": "Foreclosure Data Hub MCP",
         "backing": "vendor"
       },
@@ -430,6 +438,10 @@
       },
       {
         "name": "getByte",
+        "backing": "vendor"
+      },
+      {
+        "name": "GetRealQuotes",
         "backing": "vendor"
       },
       {
@@ -505,7 +517,15 @@
         "backing": "vendor"
       },
       {
+        "name": "HumanCancel",
+        "backing": "vendor"
+      },
+      {
         "name": "HUMANOIDS.ORG",
+        "backing": "vendor"
+      },
+      {
+        "name": "HumanSecretShop",
         "backing": "vendor"
       },
       {
@@ -566,6 +586,10 @@
       },
       {
         "name": "Influencer Talent Agency Lookup MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "InkCardHQ",
         "backing": "vendor"
       },
       {
@@ -682,6 +706,10 @@
       },
       {
         "name": "MacroDial",
+        "backing": "vendor"
+      },
+      {
+        "name": "MailProof",
         "backing": "vendor"
       },
       {
@@ -837,6 +865,10 @@
         "backing": "vendor"
       },
       {
+        "name": "OverseasSalary",
+        "backing": "vendor"
+      },
+      {
         "name": "PackOpt",
         "backing": "vendor"
       },
@@ -901,7 +933,15 @@
         "backing": "vendor"
       },
       {
+        "name": "PortalFiler",
+        "backing": "vendor"
+      },
+      {
         "name": "posterly",
+        "backing": "vendor"
+      },
+      {
+        "name": "PostEscrow",
         "backing": "vendor"
       },
       {
@@ -910,6 +950,10 @@
       },
       {
         "name": "PQBlocks MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "PrintDropHQ",
         "backing": "vendor"
       },
       {
@@ -994,6 +1038,10 @@
       },
       {
         "name": "Realtimer MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "RealUserQA",
         "backing": "vendor"
       },
       {
@@ -1109,11 +1157,19 @@
         "backing": "vendor"
       },
       {
+        "name": "SendRealInk",
+        "backing": "vendor"
+      },
+      {
         "name": "SeoByAgents",
         "backing": "vendor"
       },
       {
         "name": "Seventh Feed",
+        "backing": "vendor"
+      },
+      {
+        "name": "ShareMyReport",
         "backing": "vendor"
       },
       {
@@ -1169,6 +1225,10 @@
         "backing": "vendor"
       },
       {
+        "name": "StayedLive",
+        "backing": "vendor"
+      },
+      {
         "name": "Stenografista",
         "backing": "vendor"
       },
@@ -1186,6 +1246,10 @@
       },
       {
         "name": "Strong Tower Consulting Freight & AI",
+        "backing": "vendor"
+      },
+      {
+        "name": "SubmitMyDir",
         "backing": "vendor"
       },
       {

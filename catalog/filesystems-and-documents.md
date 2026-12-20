@@ -4,7 +4,7 @@
 
 Read and write files, convert documents, and connect to knowledge bases.
 
-56 servers.
+57 servers.
 
 - **<a href="https://getwold.com" target="_blank" rel="noopener noreferrer">3Q Tools</a>** `Vendor` `JavaScript` — Buy-once Windows PDF and Excel tools with no subscription: 36 offline PDF commands and 8 auto-calculating spreadsheet templates, each with a direct checkout link.  
   `pdf` `excel` `documents` `offline` `remote`
@@ -106,6 +106,8 @@ Read and write files, convert documents, and connect to knowledge bases.
   `obsidian` `notes` `markdown` `remote`
 - **<a href="https://seal.net/docs/mcp" target="_blank" rel="noopener noreferrer">SEAL MCP</a>** `Vendor` `TypeScript` — Transfer large files and secrets between people and AI agents through client-side encrypted, expiring handoffs.  
   `file-transfer` `encryption` `agents` `handoff`
+- **<a href="https://sharemyreport.com/connect" target="_blank" rel="noopener noreferrer">ShareMyReport</a>** `Vendor` `Other` — Turn HTML reports, proposals, and styled Markdown documents into live tracked web pages. (<a href="https://github.com/IRL-MCPs/share-my-report-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `reports` `publishing` `markdown` `remote`
 - **<a href="https://github.com/signbee/mcp" target="_blank" rel="noopener noreferrer">Signbee MCP Server</a>** `Vendor` `TypeScript` — Send Markdown or PDF documents for two-party electronic signing with SHA-256 cryptographic audit certificates and OTP verification.  
   `documents` `esignature` `contracts` `legal` `pdf`
 - **<a href="https://smartdrugs.com.br/desenvolvedores/" target="_blank" rel="noopener noreferrer">SmartDrugs</a>** `Other` — Independent evidence-based information platform on nootropics in Brazilian Portuguese, with public read-only access and optional community tools after Google sign-in, always with confirmation in the chat. (<a href="https://github.com/smartdrugs-org/mcp" target="_blank" rel="noopener noreferrer">source</a>)  

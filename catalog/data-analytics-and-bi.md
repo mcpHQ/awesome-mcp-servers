@@ -4,7 +4,7 @@
 
 Analytics platforms, monitoring, and business intelligence tooling.
 
-267 servers.
+268 servers.
 
 - **<a href="https://github.com/10ml-com/perfume-finder-mcp" target="_blank" rel="noopener noreferrer">10ML Perfume Finder</a>** `Vendor` `Other` — Free perfume knowledge for AI assistants: notes, accords and families for 6,000+ perfumes, similar scents and decant prices. Remote, read-only, no key.  
   `perfume` `fragrance` `reference-data` `remote`
@@ -226,6 +226,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `healthcare` `hospital-bills` `charity-care` `public-data` `remote`
 - **<a href="https://github.com/FlicLabs/humanoids-mcp" target="_blank" rel="noopener noreferrer">HUMANOIDS.ORG</a>** `Vendor` `Other` — Zero-auth remote MCP server for humanoid robotics research: 1,640 robotics companies, 66 humanoid dossiers, 1,619 datasheet-verified parts, actuator and battery sizing, BOM audits and fleet ROI.  
   `robotics` `humanoid-robots` `hardware` `remote`
+- **<a href="https://humansecretshop.com/connect" target="_blank" rel="noopener noreferrer">HumanSecretShop</a>** `Vendor` `Other` — Authorized human QA callers test a business's own support or sales line and return written customer-experience findings. (<a href="https://github.com/IRL-MCPs/human-secret-shop-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `mystery-shopping` `competitive-intelligence` `sales` `remote`
 - **<a href="https://github.com/mambalabsdev/mcp-icp-fit-scorer" target="_blank" rel="noopener noreferrer">ICP Fit Scorer MCP</a>** `Vendor` `TypeScript` — Scores a company against your ideal customer profile with weighted signals via Apify.  
   `icp` `fit` `scorer` `apify` `mamba-labs`
 - **<a href="https://i-gaming.tools/" target="_blank" rel="noopener noreferrer">iGaming Tools</a>** `Vendor` `Other` — Read online slot specs, slot provider profiles, gambling regulators, and iGaming industry news without an API key. (<a href="https://github.com/igamingtools/igaming-tools-mcp" target="_blank" rel="noopener noreferrer">source</a>)  

@@ -4,7 +4,7 @@
 
 Court records, legal research, case search, and judicial workflow data.
 
-19 servers.
+20 servers.
 
 - **<a href="https://yellowstake.com/tools/agent-desk" target="_blank" rel="noopener noreferrer">Agent Desk</a>** `Vendor` `JavaScript` — Checks whether a US insurance lead can be called, autodialed or texted now, citing TCPA, Do Not Call and state calling-hours rules. (<a href="https://github.com/yellowstake/agent-desk" target="_blank" rel="noopener noreferrer">source</a>)  
   `tcpa` `compliance` `insurance` `telemarketing` `remote`
@@ -38,6 +38,8 @@ Court records, legal research, case search, and judicial workflow data.
   `legal` `legislation` `case-law` `citations` `streamable-http`
 - **<a href="https://github.com/kamilkaczmareksolutions/polish-mcp-servers" target="_blank" rel="noopener noreferrer">Polish MCP Servers</a>** `TypeScript` — Stdio server with 12 read-only tools for Polish law and public registers (Sejm ELI acts, SAOS judgments, tenders, building permits, land parcels and zoning), each running a public Apify Actor billed to your Apify account.  
   `legal` `court-data` `poland` `public-registers` `apify`
+- **<a href="https://portalfiler.com/connect" target="_blank" rel="noopener noreferrer">PortalFiler</a>** `Vendor` `Other` — Submit legacy web forms and business or civic portals with verified confirmation proof. (<a href="https://github.com/IRL-MCPs/file-it-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `filings` `permits` `compliance` `remote`
 - **<a href="https://mcp.theoctopusfiles.com/" target="_blank" rel="noopener noreferrer">The Octopus Files Open Records</a>** `Vendor` `JavaScript` — Search declassified government records and return the source PDF and page for every hit.  
   `archives` `foia` `records` `remote`
 - **<a href="https://github.com/lrehmann/uscode-mcp" target="_blank" rel="noopener noreferrer">US Code MCP</a>** `TypeScript` — Read-only U.S. Code search, section retrieval, and title browsing with citations linked to uscode.ecfr.io and published OLRC release metadata; independent OLRC corpus mirror, not a government service.  
