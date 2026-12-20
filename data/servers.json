@@ -22867,6 +22867,34 @@
     "backing": "vendor"
   },
   {
+    "name": "Appcanto",
+    "url": "https://appcanto.com/en",
+    "description": "Hosted MCP server for App Store Connect, Google Play, AdMob, AdSense, and GA4 analytics: query revenue, estimated payouts, 175-country chart ranks, ASO keywords, reviews, and subscriptions.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "Appcanto",
+    "tags": [
+      "app-store",
+      "google-play",
+      "app-analytics",
+      "aso",
+      "remote"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/Younkyum/appcanto-mcp",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.appcanto.com/mcp"
+    },
+    "auth": [
+      "api-key"
+    ],
+    "license": "MIT"
+  },
+  {
     "name": "Longevity World Cup",
     "url": "https://longevityworldcup.com/plugin/support",
     "description": "Explore public longevity competition standings, compare athletes and flag teams, and preview a rank from a signed age difference.",

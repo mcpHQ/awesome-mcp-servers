@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1922 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1923 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -14653,6 +14653,23 @@ Read-only remote MCP server that lets an AI agent ask in plain words how your mo
 - Transport: streamable-http
 - Auth: api-key
 - Streamable HTTP endpoint: https://app.apparent.fyi/mcp
+
+### Appcanto
+
+Hosted MCP server for App Store Connect, Google Play, AdMob, AdSense, and GA4 analytics: query revenue, estimated payouts, 175-country chart ranks, ASO keywords, reviews, and subscriptions.
+
+- URL: https://appcanto.com/en
+- Language: Other
+- Provider: Appcanto
+- Backing: vendor
+- Tags: app-store, google-play, app-analytics, aso, remote
+- Category: Data, Analytics, and BI
+- Repository: https://github.com/Younkyum/appcanto-mcp
+- License: MIT
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: api-key
+- Streamable HTTP endpoint: https://api.appcanto.com/mcp
 
 ### Apple App Store Reviews Pain-Point Analyzer
 

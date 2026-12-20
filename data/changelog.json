@@ -89,6 +89,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Appcanto",
+        "backing": "vendor"
+      },
+      {
         "name": "Apps66 Tools MCP",
         "backing": "vendor"
       },
