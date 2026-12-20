@@ -22981,6 +22981,33 @@
     "repository": "https://github.com/kaicex/wordstat-bridge"
   },
   {
+    "name": "AskingFate",
+    "url": "https://askingfate.com/mcp-integration",
+    "description": "Deterministic Western, Vedic (Lahiri), Chinese BaZi (true solar time), and Thai Suriyayat astrology charts on a NASA JPL DE440s ephemeris plus 78-card Rider-Waite tarot, synastry, and auspicious calendars.",
+    "category": "utilities-and-examples",
+    "language": "Other",
+    "provider": "AskingFate",
+    "tags": [
+      "astrology",
+      "tarot",
+      "bazi",
+      "ephemeris"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/askingfate/askingfate-mcp",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "license": "MIT",
+    "endpoints": {
+      "streamableHttp": "https://mcp.askingfate.com/mcp"
+    }
+  },
+  {
     "name": "Tentek Poster",
     "url": "https://tentekposter.ru",
     "description": "Draft, edit and publish posts on vc.ru, Habr and Dzen through a companion browser extension.",
