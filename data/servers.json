@@ -19248,6 +19248,37 @@
     "backing": "vendor"
   },
   {
+    "name": "ERP Sidecar",
+    "url": "https://github.com/asleugim/erp-sidecar",
+    "description": "Unofficial multi-ERP gateway and MCP server (23 tools) for Brazilian Bling v3 and Olist/Tiny ERPs, with local BI, Mercado Livre stock drift, Mercado Pago, WhatsApp and Tax Reform simulation.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "asleugim",
+    "tags": [
+      "erp",
+      "brazil",
+      "ecommerce",
+      "bi",
+      "bling"
+    ],
+    "backing": "community",
+    "repository": "https://github.com/asleugim/erp-sidecar",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "erp-sidecar"
+    },
+    "auth": [
+      "none",
+      "oauth"
+    ]
+  },
+  {
     "name": "MakersMCP",
     "url": "https://makersmcp.com",
     "description": "Local stdio MCP for maker kits covering brand, fonts, screenshots, launch films, reframes, captions, music, and voiceover. A hosted OAuth endpoint is also available.",

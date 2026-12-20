@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1942 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -22361,6 +22361,22 @@ Read-only Belgian company search, KBO profiles, annual financials, employees and
 - Category: Finance, Commerce, and Business Apps
 - Transport: streamable-http
 - Streamable HTTP endpoint: https://equivista.be/mcp
+
+### ERP Sidecar
+
+Unofficial multi-ERP gateway and MCP server (23 tools) for Brazilian Bling v3 and Olist/Tiny ERPs, with local BI, Mercado Livre stock drift, Mercado Pago, WhatsApp and Tax Reform simulation.
+
+- URL: https://github.com/asleugim/erp-sidecar
+- Language: TypeScript
+- Provider: asleugim
+- Backing: community
+- Tags: erp, brazil, ecommerce, bi, bling
+- Category: Finance, Commerce, and Business Apps
+- License: MIT
+- Pricing: free
+- Transport: stdio, streamable-http
+- Auth: none, oauth
+- Install: npx erp-sidecar
 
 ### Etsy Search & Shop Sales MCP
 
