@@ -22867,6 +22867,331 @@
     "backing": "vendor"
   },
   {
+    "name": "ChronoWeave",
+    "url": "https://antofallea.github.io/ChronoWeave/",
+    "description": "Zero-dependency Python vector index and stdio MCP server for agent memory combining hashed or custom embeddings, exponential recency, source-group-capped corroboration, and JSONL WAL persistence.",
+    "category": "ai-agents-and-memory",
+    "language": "Python",
+    "provider": "antofallea",
+    "tags": [
+      "agent-memory",
+      "rag",
+      "vector-search",
+      "wal",
+      "stdio"
+    ],
+    "backing": "community",
+    "repository": "https://github.com/antofallea/ChronoWeave",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "pip",
+      "package": "git+https://github.com/antofallea/ChronoWeave.git"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
+    "name": "CanvasKeep MCP",
+    "url": "https://canvaskeep.com/mcp",
+    "description": "Generates Excalidraw diagrams from nodes and edges with auto-layout and reads, edits and saves them in a CanvasKeep workspace.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "CanvasKeep",
+    "tags": [
+      "excalidraw",
+      "diagrams",
+      "whiteboard"
+    ],
+    "repository": "https://github.com/CanvasKeep/canvaskeep-mcp",
+    "license": "MIT",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "canvaskeep-mcp",
+      "env": {
+        "CANVASKEEP_API_KEY": "YOUR_CANVASKEEP_API_KEY",
+        "CANVASKEEP_MASTER_KEY": "YOUR_CANVASKEEP_MASTER_KEY"
+      }
+    },
+    "auth": [
+      "api-key"
+    ],
+    "backing": "vendor",
+    "pricing": "free"
+  },
+  {
+    "name": "x402 Conformance",
+    "url": "https://atsp-protocol.github.io/x402-conformance/",
+    "description": "x402 payment safety checks for facilitators and paid APIs: validate a 402 answer before paying, and prove a resource server never serves content before settlement.",
+    "category": "security-and-identity",
+    "language": "TypeScript",
+    "provider": "Optitransfer",
+    "tags": [
+      "x402",
+      "payments",
+      "security",
+      "testing",
+      "conformance"
+    ],
+    "repository": "https://github.com/atsp-protocol/x402-conformance",
+    "license": "Apache-2.0",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "x402-conformance-mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
+    "name": "Wordstat Bridge",
+    "url": "https://tentek.pro/wordstat",
+    "description": "Compare Yandex Wordstat search volumes by region and season using a companion browser extension.",
+    "category": "data-analytics-and-bi",
+    "language": "JavaScript",
+    "provider": "Tentek",
+    "tags": [
+      "seo",
+      "keywords",
+      "yandex",
+      "wordstat"
+    ],
+    "backing": "vendor",
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "wordstat-bridge-mcp"
+    },
+    "repository": "https://github.com/kaicex/wordstat-bridge"
+  },
+  {
+    "name": "AskingFate",
+    "url": "https://askingfate.com/mcp-integration",
+    "description": "Deterministic Western, Vedic (Lahiri), Chinese BaZi (true solar time), and Thai Suriyayat astrology charts on a NASA JPL DE440s ephemeris plus 78-card Rider-Waite tarot, synastry, and auspicious calendars.",
+    "category": "utilities-and-examples",
+    "language": "Other",
+    "provider": "AskingFate",
+    "tags": [
+      "astrology",
+      "tarot",
+      "bazi",
+      "ephemeris"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/askingfate/askingfate-mcp",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "license": "MIT",
+    "endpoints": {
+      "streamableHttp": "https://mcp.askingfate.com/mcp"
+    }
+  },
+  {
+    "name": "X402 Router",
+    "url": "https://router-production-ab89.up.railway.app/integrations/mcp",
+    "description": "Find, compare and preflight-check live x402 pay-per-call APIs and route agents to the best match with backups.",
+    "category": "browsers-search-and-web-automation",
+    "language": "Python",
+    "provider": "camerxnduff",
+    "tags": [
+      "x402",
+      "payments",
+      "search",
+      "discovery"
+    ],
+    "repository": "https://github.com/camerxnduff/x402-router-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "x402-mcp-router"
+    },
+    "endpoints": {
+      "streamableHttp": "https://router-production-ab89.up.railway.app/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "community"
+  },
+  {
+    "name": "County X-Dates",
+    "url": "https://countyxdates.com",
+    "description": "Finds businesses whose insurance policy ends soon, with the current insurer and a call plan on every row, for commercial insurance agents.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "County X-Dates",
+    "tags": [
+      "insurance",
+      "sales",
+      "lead-generation",
+      "x-dates"
+    ],
+    "backing": "vendor",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://countyxdates.com/mcp/sample"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
+    "name": "Adgent",
+    "url": "https://adgent.app",
+    "description": "Hosted MCP server for Google Ads and Meta Ads accounts: answers from Adgent's own record of decisions, brand memory, change history and metrics, and ad changes that run only after Adgent's approval question is answered.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "Adgent",
+    "tags": [
+      "advertising",
+      "google-ads",
+      "meta-ads",
+      "marketing"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.adgent.app/mcp"
+    },
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "backing": "vendor"
+  },
+  {
+    "name": "Tentek Poster",
+    "url": "https://tentekposter.ru",
+    "description": "Draft, edit and publish posts on vc.ru, Habr and Dzen through a companion browser extension.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "Tentek",
+    "tags": [
+      "publishing",
+      "blogging",
+      "social-media"
+    ],
+    "backing": "vendor",
+    "pricing": "freemium",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "tentek-poster"
+    },
+    "repository": "https://github.com/kaicex/tentek-poster-releases"
+  },
+  {
+    "name": "My TU Delft MCP",
+    "url": "https://github.com/viftode4/my-tudelft-mcp",
+    "description": "Unofficial local MCP for TU Delft Brightspace courses, materials and timetables.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "Community",
+    "tags": [
+      "tu-delft",
+      "brightspace",
+      "timetable",
+      "education"
+    ],
+    "backing": "community",
+    "repository": "https://github.com/viftode4/my-tudelft-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "github:viftode4/my-tudelft-mcp"
+    }
+  },
+  {
+    "name": "Tentek Image Generator",
+    "url": "https://tentek.pro/claude-image",
+    "description": "Generate images and split icon sheets into separate PNG files using ChatGPT or Gemini through a browser extension.",
+    "category": "utilities-and-examples",
+    "language": "JavaScript",
+    "provider": "Tentek",
+    "tags": [
+      "images",
+      "icons",
+      "chatgpt",
+      "gemini"
+    ],
+    "backing": "vendor",
+    "pricing": "freemium",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "tentek-image"
+    },
+    "repository": "https://github.com/kaicex/tentek-image-releases"
+  },
+  {
+    "name": "Relational Identity Structure (RIS)",
+    "url": "https://github.com/antofallea/relational-identity-structure",
+    "description": "Local Python entity-resolution graph engine and stdio MCP server representing entity identity via deterministic weighted relational hash signatures for similarity search, comparison, and merging.",
+    "category": "ai-agents-and-memory",
+    "language": "Python",
+    "provider": "antofallea",
+    "tags": [
+      "entity-resolution",
+      "knowledge-graph",
+      "deduplication",
+      "memory",
+      "stdio"
+    ],
+    "backing": "community",
+    "repository": "https://github.com/antofallea/relational-identity-structure",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "pip",
+      "package": "git+https://github.com/antofallea/relational-identity-structure.git"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Appcanto",
     "url": "https://appcanto.com/en",
     "description": "Hosted MCP server for App Store Connect, Google Play, AdMob, AdSense, and GA4 analytics: query revenue, estimated payouts, 175-country chart ranks, ASO keywords, reviews, and subscriptions.",

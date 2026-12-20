@@ -21,6 +21,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Adgent",
+        "backing": "vendor"
+      },
+      {
         "name": "AdsCrawl",
         "backing": "vendor"
       },
@@ -98,6 +102,10 @@
       },
       {
         "name": "Askfirst",
+        "backing": "vendor"
+      },
+      {
+        "name": "AskingFate",
         "backing": "vendor"
       },
       {
@@ -217,6 +225,10 @@
         "backing": "vendor"
       },
       {
+        "name": "CanvasKeep MCP",
+        "backing": "vendor"
+      },
+      {
         "name": "Card Weather",
         "backing": "vendor"
       },
@@ -278,6 +290,10 @@
       },
       {
         "name": "Cookie Consent Audit MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "County X-Dates",
         "backing": "vendor"
       },
       {
@@ -1445,6 +1461,14 @@
         "backing": "vendor"
       },
       {
+        "name": "Tentek Image Generator",
+        "backing": "vendor"
+      },
+      {
+        "name": "Tentek Poster",
+        "backing": "vendor"
+      },
+      {
         "name": "TestedPromos",
         "backing": "vendor"
       },
@@ -1585,11 +1609,19 @@
         "backing": "vendor"
       },
       {
+        "name": "Wordstat Bridge",
+        "backing": "vendor"
+      },
+      {
         "name": "Workplace Program Detector MCP",
         "backing": "vendor"
       },
       {
         "name": "X Brand Presence Mapper MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "x402 Conformance",
         "backing": "vendor"
       },
       {

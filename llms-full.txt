@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1923 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1935 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -5975,6 +5975,24 @@ Find cited links to X posts and check whether selected posts are available as em
 - Auth: oauth, api-key
 - Streamable HTTP endpoint: https://mcp.apify.com?tools=apifmcpfactory/x-post-evidence-review
 
+### X402 Router
+
+Find, compare and preflight-check live x402 pay-per-call APIs and route agents to the best match with backups.
+
+- URL: https://router-production-ab89.up.railway.app/integrations/mcp
+- Language: Python
+- Provider: camerxnduff
+- Backing: community
+- Tags: x402, payments, search, discovery
+- Category: Browsers, Search, and Web Automation
+- Repository: https://github.com/camerxnduff/x402-router-mcp
+- License: MIT
+- Pricing: freemium
+- Transport: streamable-http, stdio
+- Auth: none
+- Install: npx x402-mcp-router
+- Streamable HTTP endpoint: https://router-production-ab89.up.railway.app/mcp
+
 ### XActions
 
 X/Twitter toolkit with an MCP server, CLI and browser scripts to scrape profiles, followers and tweets, monitor analytics and automate engagement without API fees.
@@ -8214,6 +8232,23 @@ Local-first infinite canvas for macOS and web with an official MCP server for cr
 - Transport: stdio
 - Auth: none
 
+### CanvasKeep MCP
+
+Generates Excalidraw diagrams from nodes and edges with auto-layout and reads, edits and saves them in a CanvasKeep workspace.
+
+- URL: https://canvaskeep.com/mcp
+- Language: TypeScript
+- Provider: CanvasKeep
+- Backing: vendor
+- Tags: excalidraw, diagrams, whiteboard
+- Category: Communication and Productivity
+- Repository: https://github.com/CanvasKeep/canvaskeep-mcp
+- License: MIT
+- Pricing: free
+- Transport: stdio
+- Auth: api-key
+- Install: npx canvaskeep-mcp
+
 ### Carbon
 
 Hire skills-assessed data professionals from any MCP host. Post your role free. Hosted Streamable HTTP server with OAuth.
@@ -9717,6 +9752,21 @@ Calculates Muslim prayer times by location and regional method, including next-p
 - Backing: community
 - Tags: prayer-times, islamic, location, reminders
 - Category: Communication and Productivity
+
+### My TU Delft MCP
+
+Unofficial local MCP for TU Delft Brightspace courses, materials and timetables.
+
+- URL: https://github.com/viftode4/my-tudelft-mcp
+- Language: TypeScript
+- Provider: Community
+- Backing: community
+- Tags: tu-delft, brightspace, timetable, education
+- Category: Communication and Productivity
+- License: MIT
+- Pricing: free
+- Transport: stdio
+- Install: npx github:viftode4/my-tudelft-mcp
 
 ### NeverApply
 
@@ -11246,6 +11296,21 @@ Git-native personal task board and exchange hub with escrowed credits and an app
 - Transport: stdio
 - Auth: none
 
+### Tentek Poster
+
+Draft, edit and publish posts on vc.ru, Habr and Dzen through a companion browser extension.
+
+- URL: https://tentekposter.ru
+- Language: TypeScript
+- Provider: Tentek
+- Backing: vendor
+- Tags: publishing, blogging, social-media
+- Category: Communication and Productivity
+- Repository: https://github.com/kaicex/tentek-poster-releases
+- Pricing: freemium
+- Transport: stdio
+- Install: npx tentek-poster
+
 ### textbee
 
 Send and read SMS through your own Android phone and number, check delivery status, answer conversations and use saved message templates.
@@ -12196,6 +12261,23 @@ Preview card draw costs, check Agent ID tasks and simulate moves in Celery, a pi
 - Transport: stdio
 - Auth: none
 - Install: npx https://github.com/celery-pub/celery-agent/archive/a484c8ec5e5cba8b5b0a5177d623fdfb711048d5.tar.gz
+
+### ChronoWeave
+
+Zero-dependency Python vector index and stdio MCP server for agent memory combining hashed or custom embeddings, exponential recency, source-group-capped corroboration, and JSONL WAL persistence.
+
+- URL: https://antofallea.github.io/ChronoWeave/
+- Language: Python
+- Provider: antofallea
+- Backing: community
+- Tags: agent-memory, rag, vector-search, wal, stdio
+- Category: AI, Agents, and Memory
+- Repository: https://github.com/antofallea/ChronoWeave
+- License: MIT
+- Pricing: free
+- Transport: stdio
+- Auth: none
+- Install: pip git+https://github.com/antofallea/ChronoWeave.git
 
 ### Claude Codex MCP
 
@@ -13786,6 +13868,22 @@ Reads and writes Claude Code's auto memory, Markdown files with wiki-links, so C
 - License: MIT
 - Transport: stdio
 - Install: npx @fainir/recall
+
+### Relational Identity Structure (RIS)
+
+Local Python entity-resolution graph engine and stdio MCP server representing entity identity via deterministic weighted relational hash signatures for similarity search, comparison, and merging.
+
+- URL: https://github.com/antofallea/relational-identity-structure
+- Language: Python
+- Provider: antofallea
+- Backing: community
+- Tags: entity-resolution, knowledge-graph, deduplication, memory, stdio
+- Category: AI, Agents, and Memory
+- License: MIT
+- Pricing: free
+- Transport: stdio
+- Auth: none
+- Install: pip git+https://github.com/antofallea/relational-identity-structure.git
 
 ### RocketRide
 
@@ -18426,6 +18524,22 @@ Collect Wise job listings as JSON or CSV, with change detection and hiring repor
 - Auth: oauth, api-key
 - Streamable HTTP endpoint: https://mcp.apify.com?tools=apifmcpfactory/wise-jobs-api
 
+### Wordstat Bridge
+
+Compare Yandex Wordstat search volumes by region and season using a companion browser extension.
+
+- URL: https://tentek.pro/wordstat
+- Language: JavaScript
+- Provider: Tentek
+- Backing: vendor
+- Tags: seo, keywords, yandex, wordstat
+- Category: Data, Analytics, and BI
+- Repository: https://github.com/kaicex/wordstat-bridge
+- License: proprietary
+- Pricing: freemium
+- Transport: stdio
+- Install: npx wordstat-bridge-mcp
+
 ### Workday Jobs API
 
 Collect Workday careers listings as JSON or CSV, with change detection and hiring reports.
@@ -20197,6 +20311,23 @@ Cloud security posture management and risk insights from Wiz.
 - Tags: cloud-security, cspm, risk
 - Category: Security and Identity
 
+### x402 Conformance
+
+x402 payment safety checks for facilitators and paid APIs: validate a 402 answer before paying, and prove a resource server never serves content before settlement.
+
+- URL: https://atsp-protocol.github.io/x402-conformance/
+- Language: TypeScript
+- Provider: Optitransfer
+- Backing: vendor
+- Tags: x402, payments, security, testing, conformance
+- Category: Security and Identity
+- Repository: https://github.com/atsp-protocol/x402-conformance
+- License: Apache-2.0
+- Pricing: free
+- Transport: stdio
+- Auth: none
+- Install: npx x402-conformance-mcp
+
 ### Xainvault
 
 Serves AI agent skills that were scanned, checked against company policy and approved by a person, so Claude, ChatGPT, Cursor and VS Code only load approved versions.
@@ -20347,6 +20478,22 @@ Bonding-curve token markets on Monad, Arbitrum One, Base, Robinhood Chain and 0G
 - Pricing: paid
 - Transport: streamable-http
 - Streamable HTTP endpoint: https://adexto.xyz/api/mcp
+
+### Adgent
+
+Hosted MCP server for Google Ads and Meta Ads accounts: answers from Adgent's own record of decisions, brand memory, change history and metrics, and ad changes that run only after Adgent's approval question is answered.
+
+- URL: https://adgent.app
+- Language: Other
+- Provider: Adgent
+- Backing: vendor
+- Tags: advertising, google-ads, meta-ads, marketing
+- Category: Finance, Commerce, and Business Apps
+- License: proprietary
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://mcp.adgent.app/mcp
 
 ### AdMakeAI
 
@@ -21569,6 +21716,21 @@ Remote MCP server for live business data: read-only retrieval across 40+ connect
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://mcp2.corpusiq.io/mcp
+
+### County X-Dates
+
+Finds businesses whose insurance policy ends soon, with the current insurer and a call plan on every row, for commercial insurance agents.
+
+- URL: https://countyxdates.com
+- Language: Other
+- Provider: County X-Dates
+- Backing: vendor
+- Tags: insurance, sales, lead-generation, x-dates
+- Category: Finance, Commerce, and Business Apps
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://countyxdates.com/mcp/sample
 
 ### Creditable
 
@@ -26682,6 +26844,23 @@ Hosted read-only server that converts units, counts words, scores readability, c
 - Auth: none
 - Streamable HTTP endpoint: https://arteontools.com/mcp
 
+### AskingFate
+
+Deterministic Western, Vedic (Lahiri), Chinese BaZi (true solar time), and Thai Suriyayat astrology charts on a NASA JPL DE440s ephemeris plus 78-card Rider-Waite tarot, synastry, and auspicious calendars.
+
+- URL: https://askingfate.com/mcp-integration
+- Language: Other
+- Provider: AskingFate
+- Backing: vendor
+- Tags: astrology, tarot, bazi, ephemeris
+- Category: Utilities and Examples
+- Repository: https://github.com/askingfate/askingfate-mcp
+- License: MIT
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://mcp.askingfate.com/mcp
+
 ### AudioSmith
 
 Local Apple Silicon (MLX) macOS app and built-in MCP server for text-to-speech, voice cloning, multi-speaker stories, audiobooks, dubbing, and transcription.
@@ -28142,6 +28321,21 @@ Answer questions about synced Apple Health sleep, workouts, daily readiness, and
 - Auth: oauth
 - Verified: 2026-12-19
 - Streamable HTTP endpoint: https://api.incubator.blynkai.app/v1/health/mcp
+
+### Tentek Image Generator
+
+Generate images and split icon sheets into separate PNG files using ChatGPT or Gemini through a browser extension.
+
+- URL: https://tentek.pro/claude-image
+- Language: JavaScript
+- Provider: Tentek
+- Backing: vendor
+- Tags: images, icons, chatgpt, gemini
+- Category: Utilities and Examples
+- Repository: https://github.com/kaicex/tentek-image-releases
+- Pricing: freemium
+- Transport: stdio
+- Install: npx tentek-image
 
 ### Tera Studio
 

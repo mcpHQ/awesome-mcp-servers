@@ -4,7 +4,7 @@
 
 Helpful utilities, templates, and starter servers for learning MCP.
 
-125 servers.
+127 servers.
 
 - **<a href="https://www.npmjs.com/package/@500toolbox/mcp" target="_blank" rel="noopener noreferrer">500Toolbox</a>** `Vendor` `JavaScript` — Hosted MCP server exposing 30 tools for PDF and image processing, file and data conversion, web and SEO checks, text and developer utilities, and calculators.  
   `pdf` `image-processing` `file-conversion` `seo` `calculators`
@@ -24,6 +24,8 @@ Helpful utilities, templates, and starter servers for learning MCP.
   `smart-links` `deep-linking` `click-analytics` `app-attribution` `remote`
 - **<a href="https://arteontools.com/ai-assistants" target="_blank" rel="noopener noreferrer">Arteon Tools</a>** `Vendor` `TypeScript` — Hosted read-only server that converts units, counts words, scores readability, checks WCAG contrast and converts colors and Roman numerals. (<a href="https://github.com/OskarWiktor/arteontools" target="_blank" rel="noopener noreferrer">source</a>)  
   `unit-conversion` `text-analysis` `readability` `accessibility` `color`
+- **<a href="https://askingfate.com/mcp-integration" target="_blank" rel="noopener noreferrer">AskingFate</a>** `Vendor` `Other` — Deterministic Western, Vedic (Lahiri), Chinese BaZi (true solar time), and Thai Suriyayat astrology charts on a NASA JPL DE440s ephemeris plus 78-card Rider-Waite tarot, synastry, and auspicious calendars. (<a href="https://github.com/askingfate/askingfate-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `astrology` `tarot` `bazi` `ephemeris`
 - **<a href="https://actnow.dev/audiosmith" target="_blank" rel="noopener noreferrer">AudioSmith</a>** `Go` — Local Apple Silicon (MLX) macOS app and built-in MCP server for text-to-speech, voice cloning, multi-speaker stories, audiobooks, dubbing, and transcription. (<a href="https://github.com/hehehai/AudioSmith" target="_blank" rel="noopener noreferrer">source</a>)  
   `tts` `voice-cloning` `audio` `transcription` `macos`
 - **<a href="https://biggervs.com/.well-known/mcp.json" target="_blank" rel="noopener noreferrer">Bigger vs Measurements</a>** `Vendor` `TypeScript` — Search real-world dimensions, read the original measurement source and scope, or compare two objects using published data.  
@@ -214,6 +216,8 @@ Helpful utilities, templates, and starter servers for learning MCP.
   `travel` `food` `restaurants` `festivals` `remote`
 - **<a href="https://telo.ferryman.app/" target="_blank" rel="noopener noreferrer">Telo</a>** `Vendor` `Python` — Answer questions about synced Apple Health sleep, workouts, daily readiness, and health log data the user has authorized.  
   `health` `apple-health` `sleep` `remote`
+- **<a href="https://tentek.pro/claude-image" target="_blank" rel="noopener noreferrer">Tentek Image Generator</a>** `Vendor` `JavaScript` — Generate images and split icon sheets into separate PNG files using ChatGPT or Gemini through a browser extension. (<a href="https://github.com/kaicex/tentek-image-releases" target="_blank" rel="noopener noreferrer">source</a>)  
+  `images` `icons` `chatgpt` `gemini`
 - **<a href="https://terastudio.co/ai-assistants/" target="_blank" rel="noopener noreferrer">Tera Studio</a>** `Vendor` `Python` — Find a song's key and tempo or move it up or down by up to 6 semitones, with the file processed in the user's browser and never uploaded, and get the steps to hear a song in the user's own voice.  
   `music` `audio` `singing` `remote`
 - **<a href="https://github.com/ThreeNativeHQ/threenative-asset-mcp" target="_blank" rel="noopener noreferrer">threenative-asset-mcp</a>** `Vendor` `TypeScript` — Search, inspect and download game-ready 3D models, textures, HDRIs, animations and audio from many sources; converts owned Unreal/Fab and Unity packs to GLB. Experimental.  
