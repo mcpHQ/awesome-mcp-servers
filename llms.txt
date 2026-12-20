@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1851 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1852 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1144,6 +1144,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [LinkedIn Profile Evidence Review](https://apify.com/apifmcpfactory/linkedin-profile-evidence-review): Review supplied professional records with source references, dates and date warnings. (Other)
 - [LinkedIn Profile Post Timeline Review](https://apify.com/apifmcpfactory/linkedin-post-timeline-review): Compare authorised LinkedIn post snapshots for new posts, text changes and available counts. (Other)
 - [LLM Pulse MCP Server](https://github.com/LLM-Pulse/llmpulse-mcp): Analyze AI search visibility, citations, sentiment, share of voice, and AI traffic. (JavaScript, vendor)
+- [llms-txt-seo-auditor (vn-seller-nd117-xml-mcp)](https://github.com/thanvantuan/llms-txt-seo-auditor): Zero-dependency Technical SEO and AI-search readiness auditor (llms.txt, JSON-LD, AI crawler robots.txt, sitemap.xml) with CI/CD GitHub Action and stateless Remote MCP tools for ND 117/2025 e-commerce compliance. (JavaScript)
 - [Local Rank Map Pack Tracker MCP](https://github.com/mambalabsdev/mcp-local-rank-map-pack-tracker): Google organic position, map pack position, and local finder position of a business for each keyword and location, searched from the location itself, with ratings, competitors, and rank change. (TypeScript, vendor)
 - [Local SEO Data](https://localseodata.com/docs/mcp-server): Local SEO data for agents: local pack and Maps rankings, Business Profile and reviews, citation audits, geogrid scans and AI visibility. (TypeScript, vendor)
 - [LogNorm](https://github.com/lognorm/lognorm-mcp): Hosted MCP server that hands a site's SEO/GEO growth backlog (audits, fixes, content, AI-visibility tracking) to Claude Code, Codex and Cursor via OAuth. (Other, vendor)
