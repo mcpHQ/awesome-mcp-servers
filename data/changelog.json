@@ -1517,6 +1517,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Van Born Labs",
+        "backing": "vendor"
+      },
+      {
         "name": "Velopact MCP",
         "backing": "vendor"
       },
