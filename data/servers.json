@@ -30308,6 +30308,32 @@
     "backing": "vendor"
   },
   {
+    "name": "County X-Dates",
+    "url": "https://countyxdates.com",
+    "description": "Finds businesses whose insurance policy ends soon, with the current insurer and a call plan on every row, for commercial insurance agents.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "County X-Dates",
+    "tags": [
+      "insurance",
+      "sales",
+      "lead-generation",
+      "remote"
+    ],
+    "backing": "vendor",
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://countyxdates.com/mcp/sample"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "FineData MCP Server",
     "url": "https://finedata.ai/mcp/",
     "description": "Scrape pages with JavaScript rendering and residential proxies, run batch jobs, and return structured Google Search results.",
