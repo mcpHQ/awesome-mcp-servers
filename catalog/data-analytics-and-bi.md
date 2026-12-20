@@ -4,7 +4,7 @@
 
 Analytics platforms, monitoring, and business intelligence tooling.
 
-271 servers.
+272 servers.
 
 - **<a href="https://github.com/10ml-com/perfume-finder-mcp" target="_blank" rel="noopener noreferrer">10ML Perfume Finder</a>** `Vendor` `Other` — Free perfume knowledge for AI assistants: notes, accords and families for 6,000+ perfumes, similar scents and decant prices. Remote, read-only, no key.  
   `perfume` `fragrance` `reference-data` `remote`
@@ -204,6 +204,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `government` `tenders` `procurement` `grants`
 - **<a href="https://github.com/mambalabsdev/mcp-public-award-monitor" target="_blank" rel="noopener noreferrer">Government Contract Award Monitor MCP</a>** `Vendor` `TypeScript` — Pick a public award register and a time window, get back the companies that won public work in it.  
   `public` `award` `monitor` `apify` `mamba-labs`
+- **<a href="https://www.gradually.ai/" target="_blank" rel="noopener noreferrer">Gradually AI Benchmarks</a>** `Vendor` `Other` — Look up the Gradually Meta-Score for language models and GraduallyBench results for image generation, decisions, speech to text and text to speech. (<a href="https://github.com/blogmojo/gradually-connectors" target="_blank" rel="noopener noreferrer">source</a>)  
+  `llm` `benchmarks` `leaderboard` `ai-models`
 - **<a href="https://github.com/grafana/mcp-grafana" target="_blank" rel="noopener noreferrer">Grafana MCP Server</a>** `Vendor` `Go` — Explore Grafana dashboards, alerts, and observability data.  
   `monitoring` `dashboards` `observability`
 - **<a href="https://usegrowo.com/mcp" target="_blank" rel="noopener noreferrer">Growo child growth</a>** `Vendor` `TypeScript` — Child growth reference tools for AI assistants: WHO and CDC percentiles, BMI-for-age, birth size for gestational age, corrected age and mid-parental height. Read-only and no auth; results carry no interpretation.  
