@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1817 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1818 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -11719,6 +11719,22 @@ Make images, videos, voice and music from your AI app with your Buildary account
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://mcp.buildary.dev/mcp
+
+### Celery Agent
+
+Preview card draw costs, check Agent ID tasks and simulate moves in Celery, a pixel card game on BNB Chain. The local server can prepare unsigned transactions.
+
+- URL: https://app.celery.trade/agents/
+- Language: JavaScript
+- Provider: Celery
+- Backing: vendor
+- Tags: card-game, bnb-chain, agent-id, agents, simulation
+- Category: AI, Agents, and Memory
+- Repository: https://github.com/celery-pub/celery-agent
+- License: MIT
+- Transport: stdio
+- Auth: none
+- Install: npx https://github.com/celery-pub/celery-agent/archive/a484c8ec5e5cba8b5b0a5177d623fdfb711048d5.tar.gz
 
 ### Claude Codex MCP
 

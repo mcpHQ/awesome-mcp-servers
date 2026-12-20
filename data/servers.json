@@ -21354,6 +21354,37 @@
     "repository": "https://github.com/alex09x/xref"
   },
   {
+    "name": "Celery Agent",
+    "url": "https://app.celery.trade/agents/",
+    "description": "Preview card draw costs, check Agent ID tasks and simulate moves in Celery, a pixel card game on BNB Chain. The local server can prepare unsigned transactions.",
+    "category": "ai-agents-and-memory",
+    "language": "JavaScript",
+    "provider": "Celery",
+    "tags": [
+      "card-game",
+      "bnb-chain",
+      "agent-id",
+      "agents",
+      "simulation"
+    ],
+    "repository": "https://github.com/celery-pub/celery-agent",
+    "license": "MIT",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor",
+    "install": {
+      "command": "npx",
+      "package": "https://github.com/celery-pub/celery-agent/archive/a484c8ec5e5cba8b5b0a5177d623fdfb711048d5.tar.gz",
+      "env": {
+        "CELERY_BASE_URL": "https://app.celery.trade"
+      }
+    }
+  },
+  {
     "name": "prod-code",
     "url": "https://prod.codes/prod-code/",
     "description": "Navigate source code and run builds and tests on a remote development machine.",

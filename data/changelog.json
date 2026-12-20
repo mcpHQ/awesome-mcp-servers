@@ -153,6 +153,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Celery Agent",
+        "backing": "vendor"
+      },
+      {
         "name": "China Industry Intel",
         "backing": "vendor"
       },
