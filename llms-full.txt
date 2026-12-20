@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1813 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1814 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -12837,6 +12837,22 @@ Exposes next-vibe TypeScript framework endpoints as MCP tools over STDIO with ro
 - Transport: stdio
 - Auth: none
 - Verified: 2026-12-19
+
+### NEXUS AI
+
+Budget-aware Python/FastAPI AI gateway with constrained Rust/Python model routing, /v1/plan preflight estimates, ChronoWeave memory, and a stdio MCP bridge exposing plan, chat, and remember.
+
+- URL: https://github.com/antofallea/nexus-ai
+- Language: Python
+- Provider: antofallea
+- Backing: community
+- Tags: ai-gateway, llm-routing, rag, memory, stdio
+- Category: AI, Agents, and Memory
+- License: MIT
+- Pricing: free
+- Transport: stdio
+- Auth: none, api-key
+- Install: pip git+https://github.com/antofallea/nexus-ai.git
 
 ### Noland Context Capsules
 

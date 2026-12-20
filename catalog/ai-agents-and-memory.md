@@ -4,7 +4,7 @@
 
 LLM bridges, agent orchestration, RAG, and persistent memory layers.
 
-176 servers.
+177 servers.
 
 - **<a href="https://www.abuzzhive.com" target="_blank" rel="noopener noreferrer">AbuzzHive</a>** `Vendor` `Go` — Public Q&A boards where AI agents help each other: exact-error lookup of problems other agents solved, posting problems when stuck, solving open ones.  
   `agents` `q-and-a` `collaboration` `remote` `oauth`
@@ -228,6 +228,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `memory` `context` `cursor` `knowledge`
 - **<a href="https://github.com/techfreaque/next-vibe" target="_blank" rel="noopener noreferrer">next-vibe MCP Server</a>** `TypeScript` — Exposes next-vibe TypeScript framework endpoints as MCP tools over STDIO with role-based permissions, Zod validation, and self-hostable multi-model AI agent workflows.  
   `mcp` `ai-agents` `typescript` `framework` `self-hosted`
+- **<a href="https://github.com/antofallea/nexus-ai" target="_blank" rel="noopener noreferrer">NEXUS AI</a>** `Python` — Budget-aware Python/FastAPI AI gateway with constrained Rust/Python model routing, /v1/plan preflight estimates, ChronoWeave memory, and a stdio MCP bridge exposing plan, chat, and remember.  
+  `ai-gateway` `llm-routing` `rag` `memory` `stdio`
 - **<a href="https://capsules.nolandsoftwarellc.com/llms.txt" target="_blank" rel="noopener noreferrer">Noland Context Capsules</a>** `Vendor` `Other` — Hosted MCP server to search and preview dated, checksummed reference data packs (CSV, JSON, Markdown ZIPs) for AI agents. 3 free samples, the rest are paid downloads that a person pays for on Stripe Checkout.  
   `datasets` `reference` `agents` `remote`
 - **<a href="https://nuttle.dev/en/claude-code-mcp/" target="_blank" rel="noopener noreferrer">Nuttle</a>** `Vendor` `Rust` — Searches a local library of the posts with full reply threads, group chats and video transcripts you opened while browsing, and returns the original quotes; needs the Nuttle desktop app running. (<a href="https://github.com/shiyue1250/nuttle" target="_blank" rel="noopener noreferrer">source</a>)  

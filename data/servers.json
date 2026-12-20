@@ -21607,6 +21607,36 @@
     "backing": "vendor"
   },
   {
+    "name": "NEXUS AI",
+    "url": "https://github.com/antofallea/nexus-ai",
+    "description": "Budget-aware Python/FastAPI AI gateway with constrained Rust/Python model routing, /v1/plan preflight estimates, ChronoWeave memory, and a stdio MCP bridge exposing plan, chat, and remember.",
+    "category": "ai-agents-and-memory",
+    "language": "Python",
+    "provider": "antofallea",
+    "tags": [
+      "ai-gateway",
+      "llm-routing",
+      "rag",
+      "memory",
+      "stdio"
+    ],
+    "backing": "community",
+    "repository": "https://github.com/antofallea/nexus-ai",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "pip",
+      "package": "git+https://github.com/antofallea/nexus-ai.git"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ]
+  },
+  {
     "name": "Company Identity Resolver MCP",
     "url": "https://github.com/mambalabsdev/mcp-company-identity-resolver",
     "description": "Resolve any combination of company name, domain, or LinkedIn URL into one canonical identity tuple with per-field and overall confidence scores, returned as flat Clay-ready JSON.",
