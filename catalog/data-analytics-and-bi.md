@@ -4,7 +4,7 @@
 
 Analytics platforms, monitoring, and business intelligence tooling.
 
-266 servers.
+267 servers.
 
 - **<a href="https://github.com/10ml-com/perfume-finder-mcp" target="_blank" rel="noopener noreferrer">10ML Perfume Finder</a>** `Vendor` `Other` — Free perfume knowledge for AI assistants: notes, accords and families for 6,000+ perfumes, similar scents and decant prices. Remote, read-only, no key.  
   `perfume` `fragrance` `reference-data` `remote`
@@ -274,6 +274,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `linkedin` `change-detection` `remote`
 - **<a href="https://github.com/LLM-Pulse/llmpulse-mcp" target="_blank" rel="noopener noreferrer">LLM Pulse MCP Server</a>** `Vendor` `JavaScript` — Analyze AI search visibility, citations, sentiment, share of voice, and AI traffic.  
   `ai-visibility` `analytics` `marketing`
+- **<a href="https://github.com/thanvantuan/llms-txt-seo-auditor" target="_blank" rel="noopener noreferrer">llms-txt-seo-auditor (vn-seller-nd117-xml-mcp)</a>** `JavaScript` — Zero-dependency Technical SEO and AI-search readiness auditor (llms.txt, JSON-LD, AI crawler robots.txt, sitemap.xml) with CI/CD GitHub Action and stateless Remote MCP tools for ND 117/2025 e-commerce compliance.  
+  `seo` `llms-txt` `audit` `remote` `github-actions`
 - **<a href="https://github.com/mambalabsdev/mcp-local-rank-map-pack-tracker" target="_blank" rel="noopener noreferrer">Local Rank Map Pack Tracker MCP</a>** `Vendor` `TypeScript` — Google organic position, map pack position, and local finder position of a business for each keyword and location, searched from the location itself, with ratings, competitors, and rank change.  
   `local` `rank` `map` `apify` `mamba-labs`
 - **<a href="https://localseodata.com/docs/mcp-server" target="_blank" rel="noopener noreferrer">Local SEO Data</a>** `Vendor` `TypeScript` — Local SEO data for agents: local pack and Maps rankings, Business Profile and reviews, citation audits, geogrid scans and AI visibility. (<a href="https://github.com/localseodata/mcp-server" target="_blank" rel="noopener noreferrer">source</a>)  

@@ -21839,6 +21839,34 @@
     "backing": "vendor"
   },
   {
+    "name": "llms-txt-seo-auditor (vn-seller-nd117-xml-mcp)",
+    "url": "https://github.com/thanvantuan/llms-txt-seo-auditor",
+    "description": "Zero-dependency Technical SEO and AI-search readiness auditor (llms.txt, JSON-LD, AI crawler robots.txt, sitemap.xml) with CI/CD GitHub Action and stateless Remote MCP tools for ND 117/2025 e-commerce compliance.",
+    "category": "data-analytics-and-bi",
+    "language": "JavaScript",
+    "provider": "Community",
+    "tags": [
+      "seo",
+      "llms-txt",
+      "audit",
+      "remote",
+      "github-actions"
+    ],
+    "repository": "https://github.com/thanvantuan/llms-txt-seo-auditor",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://radar-day-gia.radardaygia.workers.dev/mcp"
+    },
+    "backing": "community"
+  },
+  {
     "name": "AgentMemory",
     "url": "https://github.com/emirhannavdar/AgentMemory",
     "description": "Local-first SQLite/FTS5 project memory and Git Intelligence stdio MCP server for coding agents, offering SHA-256-verified decisions, Error Memory, session checkpoints, Decision Guardrails, historical file risk, and diff preflight checks.",

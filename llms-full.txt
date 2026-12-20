@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1851 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1852 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -15993,6 +15993,22 @@ Analyze AI search visibility, citations, sentiment, share of voice, and AI traff
 - Backing: vendor
 - Tags: ai-visibility, analytics, marketing
 - Category: Data, Analytics, and BI
+
+### llms-txt-seo-auditor (vn-seller-nd117-xml-mcp)
+
+Zero-dependency Technical SEO and AI-search readiness auditor (llms.txt, JSON-LD, AI crawler robots.txt, sitemap.xml) with CI/CD GitHub Action and stateless Remote MCP tools for ND 117/2025 e-commerce compliance.
+
+- URL: https://github.com/thanvantuan/llms-txt-seo-auditor
+- Language: JavaScript
+- Provider: Community
+- Backing: community
+- Tags: seo, llms-txt, audit, remote, github-actions
+- Category: Data, Analytics, and BI
+- License: MIT
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://radar-day-gia.radardaygia.workers.dev/mcp
 
 ### Local Rank Map Pack Tracker MCP
 
