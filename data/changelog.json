@@ -133,6 +133,10 @@
         "backing": "vendor"
       },
       {
+        "name": "BlitzGraph",
+        "backing": "vendor"
+      },
+      {
         "name": "Born Then",
         "backing": "vendor"
       },

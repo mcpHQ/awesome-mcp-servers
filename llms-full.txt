@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1859 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1860 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -839,6 +839,22 @@ Build Bulma v1 React apps with Bestax using an offline index of its component pr
 - Tags: bulma, react, typescript, components, local
 - Category: Developer Tools and Code Intelligence
 - Repository: https://github.com/allxsmith/bestax
+
+### BlitzGraph
+
+Build and host apps from your AI agent with a managed graph database, a frontend, authentication and automated workflows.
+
+- URL: https://blitzgraph.com/docs
+- Language: TypeScript
+- Provider: Blitz
+- Backing: vendor
+- Tags: app-builder, graph-database, workflows, hosting
+- Category: Developer Tools and Code Intelligence
+- Repository: https://github.com/Blitzapps/agent-plugins
+- License: MIT
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://blitzgraph.com/mcp
 
 ### Buddy MCP Server
 
