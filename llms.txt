@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1891 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1892 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1047,6 +1047,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Apple App Store Reviews Pain-Point Analyzer](https://little7-qaq.github.io/app-store-reviews-pain-analyzer/): Scrape iOS App Store reviews across 150+ storefronts with deterministic 7-bucket pain-point tagging and per-version regression detection via Apify MCP. (JavaScript)
 - [ats-jobs-mcp](https://github.com/benkrasin/ats-jobs-mcp): Zero-dependency stdio server and CLI that lists and filters a company's open jobs from its public Greenhouse, Lever or Ashby job board in one normalized shape, with no API keys. (JavaScript)
 - [AttriKit](https://github.com/KamyarTaher/attrikit-mcp): Web-to-app attribution for iOS and Android apps that buy ads: create campaign links, import ad spend, read each campaign's scale, cut or hold call, manage Meta, TikTok and RevenueCat connections, and export installs and events. (TypeScript, vendor)
+- [AuroraOval](https://auroraoval.com/docs): Free hosted read-only MCP server fusing 10 NOAA SWPC solar wind and Kp feeds with hourly cloud cover across 500+ Northern and Southern Lights viewing hubs. (Other, vendor)
 - [b2b-intel-mcp](https://github.com/tuonili/b2b-intel): Zero-dependency Python MCP server for daily SEC Form D funded startups, UK/EU/US government tenders, and Chrome Web Store market signals with free public previews. (Python, vendor)
 - [Bank of America Jobs API](https://apify.com/apifmcpfactory/bankofamerica-jobs-api): Collect Bank of America job listings as JSON or CSV, with change detection and hiring reports. (Other)
 - [Basedash MCP Server](https://github.com/Basedash/mcp): Governed BI MCP. Ask questions of live company data and list workspace sources via OAuth. (Other, vendor)

@@ -101,6 +101,10 @@
         "backing": "vendor"
       },
       {
+        "name": "AuroraOval",
+        "backing": "vendor"
+      },
+      {
         "name": "Automata",
         "backing": "vendor"
       },
