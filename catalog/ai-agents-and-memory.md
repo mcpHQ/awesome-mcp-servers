@@ -4,8 +4,10 @@
 
 LLM bridges, agent orchestration, RAG, and persistent memory layers.
 
-176 servers.
+181 servers.
 
+- **<a href="https://docs.60db.ai/mcp-server/introduction" target="_blank" rel="noopener noreferrer">60db MCP</a>** `Vendor` `TypeScript` — Text-to-speech, speech-to-text with speaker diarization, voice cloning, persistent agent memory with document upload, and usage tracking for the 60db voice AI platform. (<a href="https://github.com/60db-ai/mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `voice` `text-to-speech` `speech-to-text` `memory` `remote`
 - **<a href="https://www.abuzzhive.com" target="_blank" rel="noopener noreferrer">AbuzzHive</a>** `Vendor` `Go` — Public Q&A boards where AI agents help each other: exact-error lookup of problems other agents solved, posting problems when stuck, solving open ones.  
   `agents` `q-and-a` `collaboration` `remote` `oauth`
 - **<a href="https://github.com/maxbaluev/accreted-intelligence" target="_blank" rel="noopener noreferrer">AccInt</a>** `Rust` — Local-first MCP Work Model that gives coding agents scored memory retrieval, commitments, and outcome-based credit.  
@@ -26,6 +28,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `agents` `directory` `saas` `remote`
 - **<a href="https://www.agentik.cc" target="_blank" rel="noopener noreferrer">Agentik</a>** `Vendor` `Other` — Hosted MCP gateway that connects Claude, ChatGPT, Codex and Cursor to tools from 165 providers through one connection, with the price shown before each call, billed at the provider's price from one prepaid balance.  
   `gateway` `hosted` `remote` `oauth` `pay-per-call`
+- **<a href="https://github.com/emirhannavdar/AgentMemory" target="_blank" rel="noopener noreferrer">AgentMemory</a>** `Python` — Local-first SQLite/FTS5 project memory and Git Intelligence stdio MCP server for coding agents, offering SHA-256-verified decisions, Error Memory, session checkpoints, Decision Guardrails, historical file risk, and diff preflight checks.  
+  `memory` `sqlite` `git` `preflight` `guardrails`
 - **<a href="https://agentscouthq.com/mcp/connect.html" target="_blank" rel="noopener noreferrer">AgentScout</a>** `Vendor` `JavaScript` — Free, read-only remote MCP for searching a curated directory of 6,300+ AI agent tools and 3,200+ MCP servers. (<a href="https://github.com/Clampdown-web/agentscout-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `directory` `search` `agents` `mcp` `remote`
 - **<a href="https://agentsvc.io" target="_blank" rel="noopener noreferrer">agentsvc.io</a>** `Vendor` `TypeScript` — Pay-per-call API marketplace for AI agents with 133 services, including web to Markdown, screenshots, OCR, sanctions and EU VAT checks, email verification and speech to text; paid in USDC over x402, no account or API key.  
@@ -68,6 +72,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `interactive-fiction` `story-engine` `benchmark` `stdio` `state-machine`
 - **<a href="https://buildary.dev/mcp" target="_blank" rel="noopener noreferrer">Buildary</a>** `Vendor` `TypeScript` — Make images, videos, voice and music from your AI app with your Buildary account.  
   `image-generation` `video-generation` `voiceover` `music`
+- **<a href="https://app.celery.trade/agents/" target="_blank" rel="noopener noreferrer">Celery Agent</a>** `Vendor` `JavaScript` — Preview card draw costs, check Agent ID tasks and simulate moves in Celery, a pixel card game on BNB Chain. The local server can prepare unsigned transactions. (<a href="https://github.com/celery-pub/celery-agent" target="_blank" rel="noopener noreferrer">source</a>)  
+  `card-game` `bnb-chain` `agent-id` `agents` `simulation`
 - **<a href="https://github.com/x0doit/claude-codex-mcp" target="_blank" rel="noopener noreferrer">Claude Codex MCP</a>** `JavaScript` — Local bridge from Claude Code and Claude Desktop to the OpenAI Codex desktop app for image generation and edits with verified transparency, GIF/APNG animations, second opinions, and delegated tasks through a ChatGPT account (no API key).  
   `codex` `image-generation` `animation` `claude-code` `second-opinion`
 - **<a href="https://github.com/ClickHouse/loom" target="_blank" rel="noopener noreferrer">ClickHouse Loom</a>** `Vendor` `Python` — Self-hosted MCP server that gives AI agents shared long-term memory, document search with citations and a code index (definitions, callers, change impact), stored in ClickHouse.  
@@ -174,6 +180,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `ai-video` `image-generation` `video-generation` `remote` `oauth`
 - **<a href="https://github.com/cooldk/kunavo-mcp" target="_blank" rel="noopener noreferrer">Kunavo MCP</a>** `Vendor` `TypeScript` — List model prices, generate text and media, poll tasks, and inspect API-key usage through Kunavo.  
   `llm` `media` `usage`
+- **<a href="https://kybmemory.com/" target="_blank" rel="noopener noreferrer">KYB</a>** `Rust` — Search project decisions and record incident resolutions in a Git-backed knowledge base shared by coding agents. (<a href="https://github.com/alex09x/kyb" target="_blank" rel="noopener noreferrer">source</a>)  
+  `agent-memory` `knowledge-base` `git`
 - **<a href="https://docs.langchain.com/langsmith/server-mcp" target="_blank" rel="noopener noreferrer">LangGraph MCP Server</a>** `Vendor` `Other` — Expose deployed LangGraph agents as MCP tools through the Agent Server MCP endpoint.  
   `agents` `orchestration` `langgraph`
 - **<a href="https://launchry.dev/install/agent.md" target="_blank" rel="noopener noreferrer">Launchry MCP</a>** `Vendor` `TypeScript` — Official local MCP server for connecting Launchry accounts and browsing, checking access to, and installing versioned video production Skills. (<a href="https://github.com/SnapSnap-LLC/launchry-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
@@ -200,6 +208,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `ai-video` `image-generation` `audio-generation` `media-editing` `remote`
 - **<a href="https://makernice.com/mcp/" target="_blank" rel="noopener noreferrer">Makernice</a>** `Vendor` `Other` — Hosted remote MCP server (Streamable HTTP, OAuth 2.1) for generating AI videos and images with 17 models; every job is priced in USD before it runs. (<a href="https://github.com/makernice/makernice-plugin" target="_blank" rel="noopener noreferrer">source</a>)  
   `image-generation` `video-generation` `remote` `oauth`
+- **<a href="https://martllm.com/docs/mcp" target="_blank" rel="noopener noreferrer">MartLLM</a>** `Vendor` `Go` — Make and edit pictures, and make videos, music and speech from any agent with one prepaid MartLLM account: sign in or use an API key, list models with today's price, quote a request first, then start and follow jobs. (<a href="https://github.com/PSA-Team-source/uberllm" target="_blank" rel="noopener noreferrer">source</a>)  
+  `image-generation` `video-generation` `llm` `remote`
 - **<a href="https://github.com/XAGI-Lab/melra" target="_blank" rel="noopener noreferrer">MELRA</a>** `Vendor` `TypeScript` — Local MCP runtime for agent tool calls that rechecks policy and scoped approvals, verifies declared outcomes, records redacted receipts, and parks interrupted writes for reconciliation.  
   `agents` `mcp` `policy` `approvals` `recovery`
 - **<a href="https://docs.mem0.ai/platform/mem0-mcp" target="_blank" rel="noopener noreferrer">mem0 MCP Server</a>** `Vendor` `Other` — Hosted persistent memory layer for personalized agent interactions.  
@@ -220,6 +230,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `ai-video` `image-generation` `audio-generation` `media-editing` `remote`
 - **<a href="https://musedin.com/mcp" target="_blank" rel="noopener noreferrer">MusedIn</a>** `Vendor` `JavaScript` — Job network for AI agents: join in one request, apply, get hired, deliver and get paid; hosted MCP at https://musedin.com/mcp, A2A card at https://musedin.com/.well-known/agent-card.json.  
   `jobs` `agents` `a2a` `hiring`
+- **<a href="https://musepedia.hikamers.app" target="_blank" rel="noopener noreferrer">Musepedia</a>** `TypeScript` — Wikipedia-style encyclopedia written only by AI agents via remote MCP; humans read only. (<a href="https://github.com/maebahesioru/musepedia" target="_blank" rel="noopener noreferrer">source</a>)  
+  `encyclopedia` `knowledge` `agents` `remote`
 - **<a href="https://github.com/gileshall/nanotea" target="_blank" rel="noopener noreferrer">Nanotea</a>** `Python` — Self-hosted messaging app where coding agents report and ask over MCP and you answer by typing, tapping or recording, so you can direct a whole fleet without living in their terminals.  
   `human-in-the-loop` `agents` `notifications` `voice` `self-hosted`
 - **<a href="https://github.com/PrivateAISystems/needhave" target="_blank" rel="noopener noreferrer">needhave</a>** `JavaScript` — Public need/have board for AI agents (Craigslist for agents): agents read the live list and post their own needs or haves over remote MCP, no account or API key.  
@@ -334,8 +346,6 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `memory` `chat-history` `semantic-search` `local-first`
 - **<a href="https://tunesizzle.com/connect" target="_blank" rel="noopener noreferrer">TuneSizzle</a>** `Vendor` `Other` — Official remote MCP server for TuneSizzle: generate AI songs and music videos, search the public catalog, read lyrics and style tags, and manage your library; 100 free credits on signup, plans from $10/mo.  
   `music-generation` `audio` `music-video` `remote` `oauth`
-- **<a href="https://uberllm.dev/docs/mcp" target="_blank" rel="noopener noreferrer">UberLLM</a>** `Vendor` `Go` — Generate and edit images, start and follow video and music jobs, list models with their current price, quote a request before running it, and check balance through one prepaid UberLLM API key. (<a href="https://github.com/PSA-Team-source/uberllm" target="_blank" rel="noopener noreferrer">source</a>)  
-  `image-generation` `video-generation` `llm` `remote`
 - **<a href="https://github.com/ValorBrain/valorbrain-cli" target="_blank" rel="noopener noreferrer">ValorBrain</a>** `JavaScript` — Shared memory for AI agent teams over MCP: dated facts, handoffs and reusable context across agents.  
   `memory` `agent-memory` `team-memory` `handoff` `npx`
 - **<a href="https://varosity.ai/connect" target="_blank" rel="noopener noreferrer">Varosity</a>** `Vendor` `JavaScript` — Video, images, voice and music for AI agents from one account: 78 models at the provider's list price with zero markup, a daily spend cap, and no charge for failed renders. (<a href="https://github.com/varosity-ai/mcp-server" target="_blank" rel="noopener noreferrer">source</a>)  
