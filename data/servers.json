@@ -22449,6 +22449,34 @@
     "license": "MIT"
   },
   {
+    "name": "ParcelPermit",
+    "url": "https://parcelpermit.com/docs",
+    "description": "Free hosted read-only MCP server for public US municipal building permit lookups, contractor filing histories, and zoning summaries across major US metros.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "ParcelPermit",
+    "tags": [
+      "building-permits",
+      "real-estate",
+      "open-data",
+      "zoning",
+      "remote"
+    ],
+    "repository": "https://github.com/StoicEnso/parcelpermit-mcp",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://parcelpermit.com/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor",
+    "license": "MIT"
+  },
+  {
     "name": "BaroWatch",
     "url": "https://barowatch.com/docs",
     "description": "Free hosted read-only MCP server providing 96-hour barometric pressure-drop velocity telemetry for migraine weather risk windows and local atmospheric alerts.",

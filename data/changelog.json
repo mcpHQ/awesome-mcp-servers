@@ -933,6 +933,10 @@
         "backing": "vendor"
       },
       {
+        "name": "ParcelPermit",
+        "backing": "vendor"
+      },
+      {
         "name": "Pathmint",
         "backing": "vendor"
       },

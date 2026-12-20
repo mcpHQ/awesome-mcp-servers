@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1894 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1895 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -16922,6 +16922,23 @@ Check citations for fake or retracted papers, format references, search OpenAlex
 - Transport: stdio
 - Auth: api-key
 - Install: uvx panda-research-tools
+
+### ParcelPermit
+
+Free hosted read-only MCP server for public US municipal building permit lookups, contractor filing histories, and zoning summaries across major US metros.
+
+- URL: https://parcelpermit.com/docs
+- Language: Other
+- Provider: ParcelPermit
+- Backing: vendor
+- Tags: building-permits, real-estate, open-data, zoning, remote
+- Category: Data, Analytics, and BI
+- Repository: https://github.com/StoicEnso/parcelpermit-mcp
+- License: MIT
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://parcelpermit.com/mcp
 
 ### PeekPanda
 
