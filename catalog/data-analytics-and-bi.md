@@ -60,8 +60,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `golf` `pga` `sports` `leaderboards` `remote`
 - **<a href="https://github.com/adamgusky/blawgy-mcp" target="_blank" rel="noopener noreferrer">Blawgy</a>** `Vendor` `JavaScript` — Hosted SEO blog server that researches keywords, manages the content plan, writes and refreshes articles, reads Search Console traffic, and publishes to WordPress, Shopify, Webflow, Wix, Framer, Ghost or Duda via OAuth or API key.  
   `seo` `blogging` `content` `wordpress` `remote`
-- **<a href="https://github.com/kikiyop1101/boim-mcp" target="_blank" rel="noopener noreferrer">BOIM (보임)</a>** `Vendor` `Other` — Hosted read-only MCP server for finding Korean businesses (2.7M, all industries), public-procurement vendors (75,000+) and open public bids; no auth, free tier returns 5 results per tool.  
-  `korea` `business-directory` `public-procurement` `public-bids` `read-only`
+- **<a href="https://github.com/kikiyop1101/boim-mcp" target="_blank" rel="noopener noreferrer">BOIM (보임)</a>** `Vendor` `Other` — Hosted read-only MCP server for finding Korean businesses (2.7M+, all industries), self-registered vendor cards and traditional markets; no auth, free tier returns 5 results per tool.  
+  `korea` `business-directory` `traditional-markets` `read-only`
 - **<a href="https://getbruin.com/docs/bruin/cloud/mcp-setup.html" target="_blank" rel="noopener noreferrer">Bruin Cloud MCP</a>** `Vendor` `Other` — Hosted MCP server for Bruin Cloud to list data pipelines, inspect runs, and trigger actions from Claude, Cursor, Claude Code, or Codex via OAuth or an access token.  
   `data-pipelines` `orchestration` `remote` `oauth`
 - **<a href="https://getbruin.com/docs/bruin/getting-started/bruin-mcp.html" target="_blank" rel="noopener noreferrer">Bruin MCP</a>** `Vendor` `Go` — Local MCP server in the open-source Bruin CLI that lets agents query databases, ingest data, compare tables, and build SQL and Python data pipelines.  
