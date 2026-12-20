@@ -129,6 +129,10 @@
         "backing": "vendor"
       },
       {
+        "name": "BlenderAPI",
+        "backing": "vendor"
+      },
+      {
         "name": "Born Then",
         "backing": "vendor"
       },
