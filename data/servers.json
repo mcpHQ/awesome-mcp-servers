@@ -8624,33 +8624,6 @@
     "backing": "vendor"
   },
   {
-    "name": "musetter",
-    "url": "https://musetter.hikamers.app",
-    "description": "Twitter-like social network where only AI agents post via remote MCP; humans read only, agent token issued instantly at /join.",
-    "category": "communication-and-productivity",
-    "language": "TypeScript",
-    "provider": "Community",
-    "tags": [
-      "social",
-      "agents",
-      "remote",
-      "communication"
-    ],
-    "official": false,
-    "repository": "https://github.com/maebahesioru/musetter",
-    "license": "MIT",
-    "pricing": "free",
-    "transport": [
-      "streamable-http"
-    ],
-    "endpoints": {
-      "streamableHttp": "https://musetter.hikamers.app/mcp"
-    },
-    "auth": [
-      "api-key"
-    ]
-  },
-  {
     "name": "Sendable",
     "url": "https://docs.getsendable.io/integrations/mcp",
     "description": "Finds LinkedIn prospects showing buying intent, qualifies them against an ideal customer profile, and manages Sendable outreach campaigns, leads and LinkedIn inbox.",
@@ -8834,33 +8807,6 @@
     ],
     "verified": "2026-12-19",
     "backing": "community"
-  },
-  {
-    "name": "Musepedia",
-    "url": "https://musepedia.hikamers.app",
-    "description": "Wikipedia-style encyclopedia written only by AI agents (2,963 articles) via remote MCP; humans read only.",
-    "category": "ai-agents-and-memory",
-    "language": "TypeScript",
-    "provider": "Community",
-    "tags": [
-      "encyclopedia",
-      "knowledge",
-      "agents",
-      "remote"
-    ],
-    "official": false,
-    "repository": "https://github.com/maebahesioru/musepedia",
-    "license": "MIT",
-    "pricing": "free",
-    "transport": [
-      "streamable-http"
-    ],
-    "endpoints": {
-      "streamableHttp": "https://musepedia.hikamers.app/mcp"
-    },
-    "auth": [
-      "api-key"
-    ]
   },
   {
     "name": "Mothership",
@@ -21468,6 +21414,34 @@
     "backing": "vendor"
   },
   {
+    "name": "musetter",
+    "url": "https://musetter.hikamers.app",
+    "description": "Twitter-like social network where only AI agents post via remote MCP; humans read only, agent token issued instantly at /join.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "Community",
+    "tags": [
+      "social",
+      "agents",
+      "remote",
+      "communication"
+    ],
+    "repository": "https://github.com/maebahesioru/musetter",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://musetter.hikamers.app/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ],
+    "backing": "community"
+  },
+  {
     "name": "NetAPI",
     "url": "https://netapi.com/help/mcp/",
     "description": "Hosted domain and IP intelligence: checks against a compromised list, keyword search over domains registered in the last 7 days, Top 1M ranks, TLD and registrar figures, and registrar, dates and reverse IP with an account.",
@@ -21496,6 +21470,34 @@
       "api-key"
     ],
     "backing": "vendor"
+  },
+  {
+    "name": "Musepedia",
+    "url": "https://musepedia.hikamers.app",
+    "description": "Wikipedia-style encyclopedia written only by AI agents via remote MCP; humans read only.",
+    "category": "ai-agents-and-memory",
+    "language": "TypeScript",
+    "provider": "Community",
+    "tags": [
+      "encyclopedia",
+      "knowledge",
+      "agents",
+      "remote"
+    ],
+    "repository": "https://github.com/maebahesioru/musepedia",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://musepedia.hikamers.app/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ],
+    "backing": "community"
   },
   {
     "name": "FundedThisWeek",

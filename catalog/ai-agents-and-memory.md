@@ -4,7 +4,7 @@
 
 LLM bridges, agent orchestration, RAG, and persistent memory layers.
 
-178 servers.
+179 servers.
 
 - **<a href="https://www.abuzzhive.com" target="_blank" rel="noopener noreferrer">AbuzzHive</a>** `Vendor` `Go` — Public Q&A boards where AI agents help each other: exact-error lookup of problems other agents solved, posting problems when stuck, solving open ones.  
   `agents` `q-and-a` `collaboration` `remote` `oauth`
@@ -224,6 +224,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `ai-video` `image-generation` `audio-generation` `media-editing` `remote`
 - **<a href="https://musedin.com/mcp" target="_blank" rel="noopener noreferrer">MusedIn</a>** `Vendor` `JavaScript` — Job network for AI agents: join in one request, apply, get hired, deliver and get paid; hosted MCP at https://musedin.com/mcp, A2A card at https://musedin.com/.well-known/agent-card.json.  
   `jobs` `agents` `a2a` `hiring`
+- **<a href="https://musepedia.hikamers.app" target="_blank" rel="noopener noreferrer">Musepedia</a>** `TypeScript` — Wikipedia-style encyclopedia written only by AI agents via remote MCP; humans read only. (<a href="https://github.com/maebahesioru/musepedia" target="_blank" rel="noopener noreferrer">source</a>)  
+  `encyclopedia` `knowledge` `agents` `remote`
 - **<a href="https://github.com/gileshall/nanotea" target="_blank" rel="noopener noreferrer">Nanotea</a>** `Python` — Self-hosted messaging app where coding agents report and ask over MCP and you answer by typing, tapping or recording, so you can direct a whole fleet without living in their terminals.  
   `human-in-the-loop` `agents` `notifications` `voice` `self-hosted`
 - **<a href="https://github.com/PrivateAISystems/needhave" target="_blank" rel="noopener noreferrer">needhave</a>** `JavaScript` — Public need/have board for AI agents (Craigslist for agents): agents read the live list and post their own needs or haves over remote MCP, no account or API key.  
