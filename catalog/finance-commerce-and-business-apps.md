@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-421 servers.
+422 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -258,6 +258,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `finance` `sec-filings` `stocks` `earnings-calls` `oauth`
 - **<a href="https://equivista.be/api/docs" target="_blank" rel="noopener noreferrer">Equivista</a>** `Vendor` `Ruby` — Read-only Belgian company search, KBO profiles, annual financials, employees and company relationships.  
   `belgium` `company-data` `financials` `kbo`
+- **<a href="https://github.com/asleugim/erp-sidecar" target="_blank" rel="noopener noreferrer">ERP Sidecar</a>** `TypeScript` — Unofficial multi-ERP gateway and MCP server (23 tools) for Brazilian Bling v3 and Olist/Tiny ERPs, with local BI, Mercado Livre stock drift, Mercado Pago, WhatsApp and Tax Reform simulation.  
+  `erp` `brazil` `ecommerce` `bi` `bling`
 - **<a href="https://github.com/GeminiGeorge22/etsy-sales-mcp" target="_blank" rel="noopener noreferrer">Etsy Search &amp; Shop Sales MCP</a>** `JavaScript` — Live Etsy search results by keyword, category or market page (price, rating, reviews, badges, ad flag, search rank) plus sales counters for named Etsy shops, each with the date it was read.  
   `etsy` `ecommerce` `marketplace` `remote`
 - **<a href="https://github.com/itulo/eu-nordic-open-data-mcp" target="_blank" rel="noopener noreferrer">EU Nordic Open Data MCP</a>** `JavaScript` — Query official EU and Nordic open data, including TED tenders, EU sanctions, VIES VAT checks, ECB rates, ENISA vulnerabilities, Finnish and Norwegian company registers, Fingrid grid and FMI weather data.  
