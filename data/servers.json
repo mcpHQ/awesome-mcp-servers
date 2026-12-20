@@ -22002,6 +22002,33 @@
     }
   },
   {
+    "name": "seo-audit-skill",
+    "url": "https://github.com/lalawgwg99/seo-audit-skill",
+    "description": "Audits a website's SEO, design and passive security with evidence-backed scores and a prioritized fix list, in Traditional Chinese and English.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "JavaScript",
+    "provider": "Community",
+    "tags": [
+      "seo",
+      "website-audit",
+      "security",
+      "design"
+    ],
+    "repository": "https://github.com/lalawgwg99/seo-audit-skill",
+    "license": "MIT",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "none"
+    ],
+    "backing": "community",
+    "install": {
+      "command": "npx",
+      "package": "seo-audit-skill"
+    }
+  },
+  {
     "name": "CalcBasis",
     "url": "https://calcbasis.com",
     "description": "Open-source engineering calculation engine and MCP server with 960 calculations across fasteners, welds, piping, pressure vessels, structural steel and loads, with unit checking and standards citations.",
