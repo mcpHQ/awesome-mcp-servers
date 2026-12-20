@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-396 servers.
+397 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -236,6 +236,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `crm` `sales` `meetings` `oauth`
 - **<a href="https://github.com/yeongjunyoo/elsinore-tiktok-shop-alerts" target="_blank" rel="noopener noreferrer">Elsinore TikTok Shop Alerts</a>** `Vendor` `JavaScript` — Tracks US TikTok Shop price drops, promotions and new products as daily diffs over a zero-auth Streamable HTTP endpoint with 5 tools, 3 prompts and 2 resources.  
   `tiktok-shop` `ecommerce` `price-tracking` `remote`
+- **<a href="https://eormath.com/" target="_blank" rel="noopener noreferrer">EORMath MCP</a>** `Vendor` `JavaScript` — Zero-dependency local MCP server and CLI for 42-country statutory employer tax math, 13th-month bonuses, and 8-provider EOR vs. local entity break-even modeling. (<a href="https://github.com/usoftglobal/eormath-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `eor` `payroll` `global-hiring` `finance`
 - **<a href="https://equibles.com/mcp" target="_blank" rel="noopener noreferrer">Equibles</a>** `Vendor` `C#` — Hosted MCP server for US company fundamentals as reported in SEC filings, filing text, earnings-call transcripts, 13F holdings and insider trades, with OAuth or API-key access.  
   `finance` `sec-filings` `stocks` `earnings-calls` `oauth`
 - **<a href="https://equivista.be/api/docs" target="_blank" rel="noopener noreferrer">Equivista</a>** `Vendor` `Ruby` — Read-only Belgian company search, KBO profiles, annual financials, employees and company relationships.  
