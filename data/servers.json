@@ -22365,6 +22365,31 @@
     "backing": "vendor"
   },
   {
+    "name": "TxGuard",
+    "url": "https://txguard.aiutino-sfida.workers.dev",
+    "description": "Pre-sign transaction, EIP-712 signature, address/contract, and token security firewall for AI agents across 6 EVM chains + Solana with EIP-191 signed verdicts.",
+    "category": "security-and-identity",
+    "language": "JavaScript",
+    "tags": [
+      "security",
+      "web3",
+      "evm",
+      "solana",
+      "x402"
+    ],
+    "repository": "https://github.com/idioma/txguard",
+    "provider": "idioma",
+    "backing": "vendor",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Leilão de Imóveis Brasil",
     "url": "https://leilaodeimoveisbr.com.br/",
     "description": "Search real properties up for auction across Brazil with current bid, appraisal, discount, closing date and official auctioneer or bank link. Read-only, 5 tools.",

@@ -1385,6 +1385,10 @@
         "backing": "vendor"
       },
       {
+        "name": "TxGuard",
+        "backing": "vendor"
+      },
+      {
         "name": "Typeza",
         "backing": "vendor"
       },
