@@ -21867,6 +21867,32 @@
     "backing": "community"
   },
   {
+    "name": "BWiz ONE",
+    "url": "https://one.bwiz.se/mcp-docs",
+    "description": "Official hosted MCP server for BWiz ONE, a Swedish business system for small companies: bookkeeping, invoicing, payroll, projects/time reporting and CRM, with Bearer API key authentication.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "BWiz AB",
+    "tags": [
+      "accounting",
+      "bookkeeping",
+      "invoicing",
+      "sweden",
+      "remote"
+    ],
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://one.bwiz.se/mcp"
+    },
+    "auth": [
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "AgentMemory",
     "url": "https://github.com/emirhannavdar/AgentMemory",
     "description": "Local-first SQLite/FTS5 project memory and Git Intelligence stdio MCP server for coding agents, offering SHA-256-verified decisions, Error Memory, session checkpoints, Decision Guardrails, historical file risk, and diff preflight checks.",

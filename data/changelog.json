@@ -133,6 +133,10 @@
         "backing": "vendor"
       },
       {
+        "name": "BWiz ONE",
+        "backing": "vendor"
+      },
+      {
         "name": "CADground",
         "backing": "vendor"
       },
