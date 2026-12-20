@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1942 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -2578,6 +2578,23 @@ Start, seed, clock, inspect and diff local stateful simulators of real APIs such
 - Backing: vendor
 - Tags: testing, simulators, api-mocking, agents
 - Category: Developer Tools and Code Intelligence
+
+### SafeSlice
+
+Hosted Streamable-HTTP MCP server and stdio bridge for verbatim web/docs slicing, GitHub thread collapsing, CI log root-cause extraction, and prompt-injection screening.
+
+- URL: https://vitalfew.dev
+- Language: JavaScript
+- Provider: VitalFew
+- Backing: vendor
+- Tags: context-compression, prompt-injection, rerank, ci-logs, remote
+- Category: Developer Tools and Code Intelligence
+- Repository: https://github.com/riceharvest/safeslice-mcp
+- License: MIT
+- Pricing: paid
+- Transport: streamable-http, stdio
+- Auth: api-key
+- Streamable HTTP endpoint: https://api.vitalfew.dev/mcp
 
 ### SanctionsKit Developer MCP
 
