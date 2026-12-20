@@ -21948,6 +21948,32 @@
     "backing": "vendor"
   },
   {
+    "name": "BlenderAPI",
+    "url": "https://blenderapi.com/mcp",
+    "description": "Hosted MCP server that preflights, quotes and renders Blender .blend scenes with Cycles on cloud NVIDIA GPUs, with a hard spend cap per render and SHA-256 verified PNG or ZIP output.",
+    "category": "utilities-and-examples",
+    "language": "Other",
+    "provider": "BlenderAPI",
+    "tags": [
+      "blender",
+      "3d-rendering",
+      "cycles",
+      "gpu",
+      "remote"
+    ],
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://blenderapi.com/mcp"
+    },
+    "auth": [
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Screenery",
     "url": "https://screeneryui.com/docs",
     "description": "Search UI templates, components and animations, then fetch their HTML, CSS and JavaScript source code.",
