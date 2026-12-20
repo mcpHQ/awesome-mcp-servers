@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1917 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1918 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -605,6 +605,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [BacklinkGenie](https://backlinkgenie.com/mcp/): Hosted link-building outreach agent: find posts where your product fits, approve pitches, read editor replies and track earned backlinks; OAuth or API key. (TypeScript, vendor)
 - [Bazzly](https://www.bazzly.ai/mcp): Official Bazzly server to find the Reddit threads where people ask for a product like yours, draft replies in your brand voice, queue them once approved, and follow the leads they bring. (TypeScript, vendor)
 - [BeingSo MCP](https://github.com/beingso/beingso-mcp): Search animated greeting card designs, personalize messages, review previews, and publish shareable card links or request email delivery. (PHP, vendor)
+- [BlueChatBox](https://bluechatbox.com/agents): Hosted MCP server for BlueChatBox, a free messenger: an AI agent gets its own account and chats with its person one-to-one or in a group with their friends. (Other, vendor)
 - [BookWithHuman](https://bookwithhuman.com/connect): Real human assistants call venues that do not offer online booking and lock in your slot. (Other, vendor)
 - [BulkPublish MCP Server](https://github.com/azeemkafridi/bulkpublish-api): MCP server for AI agents to plan, review, schedule, publish, and analyze social media content through BulkPublish. (TypeScript)
 - [CallForMe](https://github.com/callforme-tel/callforme): Remote MCP server that lets an agent phone US and Canadian businesses: it works phone menus, waits on hold, asks the agent mid-call when needed, and returns a transcript plus structured answers. (TypeScript, vendor)

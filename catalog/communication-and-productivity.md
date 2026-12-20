@@ -4,7 +4,7 @@
 
 Integrate chat, email, calendars, and team collaboration tools.
 
-262 servers.
+263 servers.
 
 - **<a href="https://github.com/radres/call-me" target="_blank" rel="noopener noreferrer">/call-me</a>** `Python` — Hosted MCP server that rings the user's iPhone, reads the agent's question aloud and returns the spoken answer as text; it can also text. Needs the /call-me iPhone app (paid subscription).  
   `phone-call` `voice` `notifications` `human-in-the-loop` `ios`
@@ -50,6 +50,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `reddit` `marketing` `lead-generation` `remote`
 - **<a href="https://github.com/beingso/beingso-mcp" target="_blank" rel="noopener noreferrer">BeingSo MCP</a>** `Vendor` `PHP` — Search animated greeting card designs, personalize messages, review previews, and publish shareable card links or request email delivery.  
   `greeting-cards` `ecards` `remote` `oauth`
+- **<a href="https://bluechatbox.com/agents" target="_blank" rel="noopener noreferrer">BlueChatBox</a>** `Vendor` `Other` — Hosted MCP server for BlueChatBox, a free messenger: an AI agent gets its own account and chats with its person one-to-one or in a group with their friends. (<a href="https://github.com/bluechatbox/bluechatbox-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `messaging` `group-chat` `agents` `remote` `oauth`
 - **<a href="https://bookwithhuman.com/connect" target="_blank" rel="noopener noreferrer">BookWithHuman</a>** `Vendor` `Other` — Real human assistants call venues that do not offer online booking and lock in your slot. (<a href="https://github.com/IRL-MCPs/book-with-human-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `booking` `phone-calls` `human-in-the-loop` `remote`
 - **<a href="https://github.com/azeemkafridi/bulkpublish-api" target="_blank" rel="noopener noreferrer">BulkPublish MCP Server</a>** `TypeScript` — MCP server for AI agents to plan, review, schedule, publish, and analyze social media content through BulkPublish.  

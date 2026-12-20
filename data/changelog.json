@@ -169,6 +169,10 @@
         "backing": "vendor"
       },
       {
+        "name": "BlueChatBox",
+        "backing": "vendor"
+      },
+      {
         "name": "BookWithHuman",
         "backing": "vendor"
       },
