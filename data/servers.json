@@ -21301,35 +21301,6 @@
     "backing": "vendor"
   },
   {
-    "name": "FundedThisWeek",
-    "url": "https://fundedthisweek.com",
-    "description": "Zero-dependency Python MCP server exposing daily verified U.S. SEC EDGAR Form D operating startup raises with fund noise stripped and live ATS hiring counts.",
-    "category": "finance-commerce-and-business-apps",
-    "language": "Python",
-    "provider": "FundedThisWeek",
-    "tags": [
-      "sec-edgar",
-      "startup-funding",
-      "form-d",
-      "venture-capital",
-      "stdio"
-    ],
-    "backing": "vendor",
-    "repository": "https://github.com/DPWonder/fundedthisweek-open-data",
-    "pricing": "free",
-    "transport": [
-      "stdio"
-    ],
-    "install": {
-      "command": "uvx",
-      "package": "git+https://github.com/DPWonder/fundedthisweek-open-data"
-    },
-    "auth": [
-      "none"
-    ],
-    "verified": "2026-12-19"
-  },
-  {
     "name": "MCP Security Token Auditor",
     "url": "https://github.com/xiaomo945/mcp-security-token-auditor",
     "description": "Zero-trust MIT Node.js stdio and Apify remote MCP server auditing mcp.json least-privilege scopes, leaked API tokens (masked SHA-256 digests), ANSI/base64 tool-poisoning signals, and prompt-cache waste.",
@@ -21361,6 +21332,112 @@
     "verified": "2026-12-19"
   },
   {
+    "name": "XRef",
+    "url": "https://xrefcode.com/",
+    "description": "Inspect a compiled binary and query cross-references through a local, read-only MCP server.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Rust",
+    "provider": "Alexander Panasenko",
+    "tags": [
+      "binary-analysis",
+      "cross-references",
+      "developer-tools"
+    ],
+    "backing": "community",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "cargo",
+      "package": "xref-code"
+    },
+    "repository": "https://github.com/alex09x/xref"
+  },
+  {
+    "name": "Celery Agent",
+    "url": "https://app.celery.trade/agents/",
+    "description": "Preview card draw costs, check Agent ID tasks and simulate moves in Celery, a pixel card game on BNB Chain. The local server can prepare unsigned transactions.",
+    "category": "ai-agents-and-memory",
+    "language": "JavaScript",
+    "provider": "Celery",
+    "tags": [
+      "card-game",
+      "bnb-chain",
+      "agent-id",
+      "agents",
+      "simulation"
+    ],
+    "repository": "https://github.com/celery-pub/celery-agent",
+    "license": "MIT",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor",
+    "install": {
+      "command": "npx",
+      "package": "https://github.com/celery-pub/celery-agent/archive/a484c8ec5e5cba8b5b0a5177d623fdfb711048d5.tar.gz",
+      "env": {
+        "CELERY_BASE_URL": "https://app.celery.trade"
+      }
+    }
+  },
+  {
+    "name": "FundedThisWeek",
+    "url": "https://fundedthisweek.com/",
+    "description": "Zero-dependency Python MCP server exposing daily verified U.S. SEC EDGAR Form D operating startup raises with fund noise stripped and live ATS hiring counts.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Python",
+    "provider": "FundedThisWeek",
+    "tags": [
+      "sec-edgar",
+      "startup-funding",
+      "form-d",
+      "venture-capital",
+      "stdio"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/DPWonder/fundedthisweek-open-data",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "uvx",
+      "package": "git+https://github.com/DPWonder/fundedthisweek-open-data"
+    },
+    "auth": [
+      "none"
+    ],
+    "license": "MIT"
+  },
+  {
+    "name": "prod-code",
+    "url": "https://prod.codes/prod-code/",
+    "description": "Navigate source code and run builds and tests on a remote development machine.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Rust",
+    "provider": "Alexander Panasenko",
+    "tags": [
+      "code-intelligence",
+      "remote-development",
+      "testing"
+    ],
+    "backing": "community",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "prod-code",
+      "env": {
+        "PROD_CODE_REMOTE": "build-box:9400"
+      }
+    },
+    "repository": "https://github.com/alex09x/prod-code"
+  },
+  {
     "name": "Vlaander engine catalogue",
     "url": "https://www.vlaander.com/llms.txt",
     "description": "Read-only catalogue of Vlaander LTD's source-code engines: list engines, read prices, evidence and licence terms, and get a free 24-hour quote. No key needed.",
@@ -21387,6 +21464,29 @@
     ],
     "verified": "2026-12-19",
     "backing": "vendor"
+  },
+  {
+    "name": "KYB",
+    "url": "https://kybmemory.com/",
+    "description": "Search project decisions and record incident resolutions in a Git-backed knowledge base shared by coding agents.",
+    "category": "ai-agents-and-memory",
+    "language": "Rust",
+    "provider": "Alexander Panasenko",
+    "tags": [
+      "agent-memory",
+      "knowledge-base",
+      "git"
+    ],
+    "backing": "community",
+    "transport": [
+      "streamable-http"
+    ],
+    "install": {
+      "command": "cargo",
+      "package": "knowyourbusiness"
+    },
+    "repository": "https://github.com/alex09x/kyb",
+    "license": "MIT"
   },
   {
     "name": "Dryvn Pro",
@@ -29993,6 +30093,30 @@
     ],
     "verified": "2026-11-06",
     "backing": "community"
+  },
+  {
+    "name": "StackTakt MCP",
+    "url": "https://stacktakt.com/docs/getting-started/connect-an-ai-agent/",
+    "description": "Inspect saved database diagrams and propose schema changes for human review in StackTakt.",
+    "category": "databases-and-storage",
+    "language": "Other",
+    "provider": "StackTakt",
+    "tags": [
+      "data-modeling",
+      "schema",
+      "diagrams"
+    ],
+    "backing": "vendor",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://app.stacktakt.com/api/v1/mcp"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
   },
   {
     "name": "countrymanager",

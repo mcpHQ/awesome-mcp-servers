@@ -4,7 +4,7 @@
 
 LLM bridges, agent orchestration, RAG, and persistent memory layers.
 
-176 servers.
+178 servers.
 
 - **<a href="https://www.abuzzhive.com" target="_blank" rel="noopener noreferrer">AbuzzHive</a>** `Vendor` `Go` — Public Q&A boards where AI agents help each other: exact-error lookup of problems other agents solved, posting problems when stuck, solving open ones.  
   `agents` `q-and-a` `collaboration` `remote` `oauth`
@@ -68,6 +68,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `interactive-fiction` `story-engine` `benchmark` `stdio` `state-machine`
 - **<a href="https://buildary.dev/mcp" target="_blank" rel="noopener noreferrer">Buildary</a>** `Vendor` `TypeScript` — Make images, videos, voice and music from your AI app with your Buildary account.  
   `image-generation` `video-generation` `voiceover` `music`
+- **<a href="https://app.celery.trade/agents/" target="_blank" rel="noopener noreferrer">Celery Agent</a>** `Vendor` `JavaScript` — Preview card draw costs, check Agent ID tasks and simulate moves in Celery, a pixel card game on BNB Chain. The local server can prepare unsigned transactions. (<a href="https://github.com/celery-pub/celery-agent" target="_blank" rel="noopener noreferrer">source</a>)  
+  `card-game` `bnb-chain` `agent-id` `agents` `simulation`
 - **<a href="https://github.com/x0doit/claude-codex-mcp" target="_blank" rel="noopener noreferrer">Claude Codex MCP</a>** `JavaScript` — Local bridge from Claude Code and Claude Desktop to the OpenAI Codex desktop app for image generation and edits with verified transparency, GIF/APNG animations, second opinions, and delegated tasks through a ChatGPT account (no API key).  
   `codex` `image-generation` `animation` `claude-code` `second-opinion`
 - **<a href="https://github.com/ClickHouse/loom" target="_blank" rel="noopener noreferrer">ClickHouse Loom</a>** `Vendor` `Python` — Self-hosted MCP server that gives AI agents shared long-term memory, document search with citations and a code index (definitions, callers, change impact), stored in ClickHouse.  
@@ -174,6 +176,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `ai-video` `image-generation` `video-generation` `remote` `oauth`
 - **<a href="https://github.com/cooldk/kunavo-mcp" target="_blank" rel="noopener noreferrer">Kunavo MCP</a>** `Vendor` `TypeScript` — List model prices, generate text and media, poll tasks, and inspect API-key usage through Kunavo.  
   `llm` `media` `usage`
+- **<a href="https://kybmemory.com/" target="_blank" rel="noopener noreferrer">KYB</a>** `Rust` — Search project decisions and record incident resolutions in a Git-backed knowledge base shared by coding agents. (<a href="https://github.com/alex09x/kyb" target="_blank" rel="noopener noreferrer">source</a>)  
+  `agent-memory` `knowledge-base` `git`
 - **<a href="https://docs.langchain.com/langsmith/server-mcp" target="_blank" rel="noopener noreferrer">LangGraph MCP Server</a>** `Vendor` `Other` — Expose deployed LangGraph agents as MCP tools through the Agent Server MCP endpoint.  
   `agents` `orchestration` `langgraph`
 - **<a href="https://launchry.dev/install/agent.md" target="_blank" rel="noopener noreferrer">Launchry MCP</a>** `Vendor` `TypeScript` — Official local MCP server for connecting Launchry accounts and browsing, checking access to, and installing versioned video production Skills. (<a href="https://github.com/SnapSnap-LLC/launchry-mcp" target="_blank" rel="noopener noreferrer">source</a>)  

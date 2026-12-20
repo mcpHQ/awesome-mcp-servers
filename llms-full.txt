@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1814 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1819 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -380,6 +380,20 @@ Lightweight SQLite database access for local development workflows.
 - Backing: community
 - Tags: sqlite, local, sql
 - Category: Databases and Storage
+
+### StackTakt MCP
+
+Inspect saved database diagrams and propose schema changes for human review in StackTakt.
+
+- URL: https://stacktakt.com/docs/getting-started/connect-an-ai-agent/
+- Language: Other
+- Provider: StackTakt
+- Backing: vendor
+- Tags: data-modeling, schema, diagrams
+- Category: Databases and Storage
+- Transport: streamable-http
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://app.stacktakt.com/api/v1/mcp
 
 ### Supabase MCP Server
 
@@ -2235,6 +2249,20 @@ Explore and run Postman collections and API workflows from AI clients.
 - Tags: api, testing, http
 - Category: Developer Tools and Code Intelligence
 
+### prod-code
+
+Navigate source code and run builds and tests on a remote development machine.
+
+- URL: https://prod.codes/prod-code/
+- Language: Rust
+- Provider: Alexander Panasenko
+- Backing: community
+- Tags: code-intelligence, remote-development, testing
+- Category: Developer Tools and Code Intelligence
+- Repository: https://github.com/alex09x/prod-code
+- Transport: stdio
+- Install: prod-code undefined
+
 ### PromptBill
 
 Local-first AI coding cost attribution and client PDF/Xero/QuickBooks invoice generator for Claude Code, Codex CLI, Gemini CLI, Cline, and Roo Code logs.
@@ -3014,6 +3042,20 @@ Search the xmcp TypeScript MCP framework documentation through a public read-onl
 - Category: Developer Tools and Code Intelligence
 - Transport: streamable-http
 - Streamable HTTP endpoint: https://xmcp.dev/mcp
+
+### XRef
+
+Inspect a compiled binary and query cross-references through a local, read-only MCP server.
+
+- URL: https://xrefcode.com/
+- Language: Rust
+- Provider: Alexander Panasenko
+- Backing: community
+- Tags: binary-analysis, cross-references, developer-tools
+- Category: Developer Tools and Code Intelligence
+- Repository: https://github.com/alex09x/xref
+- Transport: stdio
+- Install: cargo xref-code
 
 ## Browsers, Search, and Web Automation
 
@@ -11678,6 +11720,22 @@ Make images, videos, voice and music from your AI app with your Buildary account
 - Auth: oauth
 - Streamable HTTP endpoint: https://mcp.buildary.dev/mcp
 
+### Celery Agent
+
+Preview card draw costs, check Agent ID tasks and simulate moves in Celery, a pixel card game on BNB Chain. The local server can prepare unsigned transactions.
+
+- URL: https://app.celery.trade/agents/
+- Language: JavaScript
+- Provider: Celery
+- Backing: vendor
+- Tags: card-game, bnb-chain, agent-id, agents, simulation
+- Category: AI, Agents, and Memory
+- Repository: https://github.com/celery-pub/celery-agent
+- License: MIT
+- Transport: stdio
+- Auth: none
+- Install: npx https://github.com/celery-pub/celery-agent/archive/a484c8ec5e5cba8b5b0a5177d623fdfb711048d5.tar.gz
+
 ### Claude Codex MCP
 
 Local bridge from Claude Code and Claude Desktop to the OpenAI Codex desktop app for image generation and edits with verified transparency, GIF/APNG animations, second opinions, and delegated tasks through a ChatGPT account (no API key).
@@ -12452,6 +12510,21 @@ List model prices, generate text and media, poll tasks, and inspect API-key usag
 - Pricing: paid
 - Transport: stdio, streamable-http
 - Auth: api-key
+
+### KYB
+
+Search project decisions and record incident resolutions in a Git-backed knowledge base shared by coding agents.
+
+- URL: https://kybmemory.com/
+- Language: Rust
+- Provider: Alexander Panasenko
+- Backing: community
+- Tags: agent-memory, knowledge-base, git
+- Category: AI, Agents, and Memory
+- Repository: https://github.com/alex09x/kyb
+- License: MIT
+- Transport: streamable-http
+- Install: cargo knowyourbusiness
 
 ### LangGraph MCP Server
 
@@ -21329,18 +21402,18 @@ Read-only prop firm data: payouts counted from public blockchain transfers, firm
 
 Zero-dependency Python MCP server exposing daily verified U.S. SEC EDGAR Form D operating startup raises with fund noise stripped and live ATS hiring counts.
 
-- URL: https://fundedthisweek.com
+- URL: https://fundedthisweek.com/
 - Language: Python
 - Provider: FundedThisWeek
 - Backing: vendor
 - Tags: sec-edgar, startup-funding, form-d, venture-capital, stdio
 - Category: Finance, Commerce, and Business Apps
 - Repository: https://github.com/DPWonder/fundedthisweek-open-data
+- License: MIT
 - Pricing: free
 - Transport: stdio
 - Auth: none
 - Install: uvx git+https://github.com/DPWonder/fundedthisweek-open-data
-- Verified: 2026-12-19
 
 ### GC Airport Transfers
 

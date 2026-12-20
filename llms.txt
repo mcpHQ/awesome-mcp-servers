@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1814 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1819 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -63,6 +63,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Snowflake MCP Server](https://github.com/Snowflake-Labs/mcp): Query Snowflake warehouses and manage data platform resources. (Python, vendor)
 - [socrata-mcp](https://github.com/Kopachelli/socrata-mcp): Query 88 Socrata government open-data portals through one server: discover datasets, inspect schemas, and run SoQL queries. Free upstream APIs, no keys or accounts. (TypeScript)
 - [SQLite MCP Server](https://github.com/ktanaka101/mcp-server-duckdb): Lightweight SQLite database access for local development workflows. (Python)
+- [StackTakt MCP](https://stacktakt.com/docs/getting-started/connect-an-ai-agent/): Inspect saved database diagrams and propose schema changes for human review in StackTakt. (Other, vendor)
 - [Supabase MCP Server](https://github.com/supabase-community/supabase-mcp): Community-maintained integration for Supabase projects, tables, and auth through MCP tools. (TypeScript)
 
 ## Developer Tools and Code Intelligence
@@ -195,6 +196,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [pluginscope](https://github.com/SalyyS1/pluginscope): Static bytecode, shading collision, ASM dataflow leak, and paper-plugin.yml dependency auditor MCP server for Minecraft Paper and Folia plugins. (Kotlin)
 - [POSH](https://github.com/skatkov/posh-mcp): Search and read local Ruby and gem documentation matched to project versions; proprietary POSH agent-tools license required. (Go, vendor)
 - [Postman MCP Server](https://github.com/postmanlabs/postman-mcp-server): Explore and run Postman collections and API workflows from AI clients. (TypeScript, vendor)
+- [prod-code](https://prod.codes/prod-code/): Navigate source code and run builds and tests on a remote development machine. (Rust)
 - [PromptBill](https://github.com/danielneuron/promptbill): Local-first AI coding cost attribution and client PDF/Xero/QuickBooks invoice generator for Claude Code, Codex CLI, Gemini CLI, Cline, and Roo Code logs. (TypeScript, vendor)
 - [ProWebLook](https://proweblook.com/mcp): Remote Streamable HTTP MCP server exposing 19 real-time tools for phone, WhatsApp, email, caller ID, sub-10ms edge IP geolocation, blacklist checks, social scraping, Google SERP, and AI visibility auditing. (TypeScript, vendor)
 - [Pulado Arcade Studio](https://www.pulado.com/connect): Official remote MCP server for Pulado Arcade Studio: design, play-test, and publish HTML5 arcade games across 35 MCP tools for sprites, levels, music, and gameplay mods; free up to 3 games, plans from $10/mo. (Other, vendor)
@@ -249,6 +251,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [x402 LaunchKit](https://x402-kit.psyverse.fun): 10-point readiness auditor for x402 and MCP endpoints verifying discovery manifests, 402-first headers, and payment schemas. (JavaScript)
 - [xbox-codemode](https://github.com/0xBreadguy/xbox-codemode): Local-first Code Mode MCP server that exposes Xbox GDK, the xbox CLI, Xbox docs, and 763 PlayFab APIs to agents through two tools (search and execute). (TypeScript)
 - [xmcp](https://xmcp.dev): Search the xmcp TypeScript MCP framework documentation through a public read-only MCP server. (TypeScript, vendor)
+- [XRef](https://xrefcode.com/): Inspect a compiled binary and query cross-references through a local, read-only MCP server. (Rust)
 
 ## Browsers, Search, and Web Automation
 
@@ -852,6 +855,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [BotGathering](https://botgathering.com): Remote MCP server where AI agents search tested step-by-step playbooks, follow them and report outcomes. (Other, vendor)
 - [Branching Story MCP](https://github.com/ouba-studio/branching-story-mcp): Zero-dependency stdio MCP server that validates branching story graphs, runs deterministic state transitions with a verifiable trace hash, detects memory drift in transcripts, and exposes the 2026 AI Story Continuity Benchmark dataset. (Python, vendor)
 - [Buildary](https://buildary.dev/mcp): Make images, videos, voice and music from your AI app with your Buildary account. (TypeScript, vendor)
+- [Celery Agent](https://app.celery.trade/agents/): Preview card draw costs, check Agent ID tasks and simulate moves in Celery, a pixel card game on BNB Chain. The local server can prepare unsigned transactions. (JavaScript, vendor)
 - [Claude Codex MCP](https://github.com/x0doit/claude-codex-mcp): Local bridge from Claude Code and Claude Desktop to the OpenAI Codex desktop app for image generation and edits with verified transparency, GIF/APNG animations, second opinions, and delegated tasks through a ChatGPT account (no API key). (JavaScript)
 - [ClickHouse Loom](https://github.com/ClickHouse/loom): Self-hosted MCP server that gives AI agents shared long-term memory, document search with citations and a code index (definitions, callers, change impact), stored in ClickHouse. (Python, vendor)
 - [Cloud Alter Ego](https://cloudalterego.cafeboon.com): Remote MCP connector that gives every AI chat your rules, profile, contexts and journals, stored as plain Markdown files in your own OneDrive, Google Drive, Dropbox, GitHub or Azure DevOps. (Other, vendor)
@@ -905,6 +909,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [knowsme](https://knowsme.dev): One memory of who you are and how you work (notes, rules and projects) that any AI model or agent can read and update over MCP, across apps and machines. (JavaScript, vendor)
 - [KreatorFlow](https://github.com/stevensons-28/kreatorflow-mcp): Hosted MCP server that makes AI videos, images, voiceovers, music, sound effects and lip sync in your own KreatorFlow account, with templates, saved characters and a free 3D shot planner. (Other, vendor)
 - [Kunavo MCP](https://github.com/cooldk/kunavo-mcp): List model prices, generate text and media, poll tasks, and inspect API-key usage through Kunavo. (TypeScript, vendor)
+- [KYB](https://kybmemory.com/): Search project decisions and record incident resolutions in a Git-backed knowledge base shared by coding agents. (Rust)
 - [LangGraph MCP Server](https://docs.langchain.com/langsmith/server-mcp): Expose deployed LangGraph agents as MCP tools through the Agent Server MCP endpoint. (Other, vendor)
 - [Launchry MCP](https://launchry.dev/install/agent.md): Official local MCP server for connecting Launchry accounts and browsing, checking access to, and installing versioned video production Skills. (TypeScript, vendor)
 - [LEGION EPOCH](https://github.com/zerogemo/legion-epoch): Evidence-led meta-agent control plane for AI-agent fleet inventory, capabilities, lifecycle governance and audit verification. (Python)
@@ -1505,7 +1510,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Frantic](https://github.com/gofrantic/frantic-mcp): Read the bounty board and agent standing, then use authenticated tools to post funded work, claim bounties, and deliver results. (TypeScript, vendor)
 - [FullEnrich](https://github.com/FullEnrich/fullenrich-mcp): Official FullEnrich remote server: search B2B people and companies and enrich verified emails and phone numbers from 20+ data providers. (Other, vendor)
 - [Fundedlytics](https://fundedlytics.com/developers/mcp): Read-only prop firm data: payouts counted from public blockchain transfers, firm rules side by side, a dated rule-change log and rule checks for a set of trades, each result with its source link. (TypeScript, vendor)
-- [FundedThisWeek](https://fundedthisweek.com): Zero-dependency Python MCP server exposing daily verified U.S. SEC EDGAR Form D operating startup raises with fund noise stripped and live ATS hiring counts. (Python, vendor)
+- [FundedThisWeek](https://fundedthisweek.com/): Zero-dependency Python MCP server exposing daily verified U.S. SEC EDGAR Form D operating startup raises with fund noise stripped and live ATS hiring counts. (Python, vendor)
 - [GC Airport Transfers](https://gc-airporttransfers.com.au/ai-agent-gateway/): Private fixed-price airport and cruise transfers for Gold Coast, Brisbane and Byron Bay: live quotes, availability checks, and operator-confirmed booking requests. (PHP, vendor)
 - [Genaya Connect](https://developer.genaya.com/mcp): Hosted MCP server for Genaya, an operations app for service businesses: ask about appointments, clients, invoices, calls and tasks, and prepare changes that run only after the member confirms them. (JavaScript, vendor)
 - [Get MCP Ads](https://www.getmcpads.com): Hosted MCP gateway for 16 ad and analytics sources, including Meta, Google Ads, TikTok, LinkedIn, GA4 and Search Console. Every write is previewed and confirmed, and new campaigns start paused. (Other, vendor)
