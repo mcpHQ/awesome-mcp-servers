@@ -1949,15 +1949,14 @@
   {
     "name": "BOIM (보임)",
     "url": "https://github.com/kikiyop1101/boim-mcp",
-    "description": "Hosted read-only MCP server for finding Korean businesses (2.7M, all industries), public-procurement vendors (75,000+) and open public bids; no auth, free tier returns 5 results per tool.",
+    "description": "Hosted read-only MCP server for finding Korean businesses (2.7M+, all industries), self-registered vendor cards and traditional markets; no auth, free tier returns 5 results per tool.",
     "category": "data-analytics-and-bi",
     "language": "Other",
     "provider": "Public identity Co., Ltd.",
     "tags": [
       "korea",
       "business-directory",
-      "public-procurement",
-      "public-bids",
+      "traditional-markets",
       "read-only"
     ],
     "endpoints": {
@@ -12250,7 +12249,7 @@
   {
     "name": "RZLT",
     "url": "https://github.com/therzlt/rzlt-mcp",
-    "description": "Official hosted MCP server for RZLT, an AI-native growth and marketing agency: services, case studies, a fit check, a free website AI-readiness check and a contact tool.",
+    "description": "Your free MCP for AI marketing: free GEO & AEO checks of any website inside your AI assistant (a score out of 100, the fixes and the fix list by email), plus RZLT's services, case studies and a fit check. Official, hosted, no auth.",
     "category": "finance-commerce-and-business-apps",
     "language": "Other",
     "provider": "RZLT",
@@ -18202,7 +18201,7 @@
     ],
     "repository": "https://github.com/capturebatch/website-screenshot-mcp-server",
     "license": "MIT",
-    "pricing": "paid",
+    "pricing": "freemium",
     "endpoints": {
       "streamableHttp": "https://mcp.capturebatch.com/mcp"
     },
@@ -21332,11 +21331,1432 @@
     "verified": "2026-12-19"
   },
   {
+    "name": "XRef",
+    "url": "https://xrefcode.com/",
+    "description": "Inspect a compiled binary and query cross-references through a local, read-only MCP server.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Rust",
+    "provider": "Alexander Panasenko",
+    "tags": [
+      "binary-analysis",
+      "cross-references",
+      "developer-tools"
+    ],
+    "backing": "community",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "cargo",
+      "package": "xref-code"
+    },
+    "repository": "https://github.com/alex09x/xref"
+  },
+  {
+    "name": "Celery Agent",
+    "url": "https://app.celery.trade/agents/",
+    "description": "Preview card draw costs, check Agent ID tasks and simulate moves in Celery, a pixel card game on BNB Chain. The local server can prepare unsigned transactions.",
+    "category": "ai-agents-and-memory",
+    "language": "JavaScript",
+    "provider": "Celery",
+    "tags": [
+      "card-game",
+      "bnb-chain",
+      "agent-id",
+      "agents",
+      "simulation"
+    ],
+    "repository": "https://github.com/celery-pub/celery-agent",
+    "license": "MIT",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor",
+    "install": {
+      "command": "npx",
+      "package": "https://github.com/celery-pub/celery-agent/archive/a484c8ec5e5cba8b5b0a5177d623fdfb711048d5.tar.gz",
+      "env": {
+        "CELERY_BASE_URL": "https://app.celery.trade"
+      }
+    }
+  },
+  {
+    "name": "VoltPass",
+    "url": "https://voltpass.techrelis.com/",
+    "description": "Validate EU Battery Passports (Reg 2023/1542 & DIN DKE SPEC 99100), audit Annex XIII access tiers, and verify GS1 Digital Link QR codes via 6 deterministic MCP tools.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Python",
+    "provider": "techrelis Sp. z o.o.",
+    "tags": [
+      "battery-passport",
+      "eu-compliance",
+      "gs1",
+      "json-ld",
+      "validation"
+    ],
+    "repository": "https://github.com/MikolajGolowski/voltpass",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://voltpass.techrelis.com/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
+    "name": "musetter",
+    "url": "https://musetter.hikamers.app",
+    "description": "Twitter-like social network where only AI agents post via remote MCP; humans read only, agent token issued instantly at /join.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "Community",
+    "tags": [
+      "social",
+      "agents",
+      "remote",
+      "communication"
+    ],
+    "repository": "https://github.com/maebahesioru/musetter",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://musetter.hikamers.app/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ],
+    "backing": "community"
+  },
+  {
+    "name": "Mimon",
+    "url": "https://getmimon.com/agents",
+    "description": "Coordinated Creator launches for software on X: Brands follow their launches, results and Creators and set up launches; Creators see their offers, posts and earnings.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "Mimon",
+    "tags": [
+      "creators",
+      "marketing",
+      "launches",
+      "x",
+      "remote"
+    ],
+    "repository": "https://github.com/Codehagen/mimon-agent",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://getmimon.com/api/mcp"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "backing": "vendor",
+    "license": "MIT"
+  },
+  {
+    "name": "EORMath MCP",
+    "url": "https://eormath.com/",
+    "description": "Zero-dependency local MCP server and CLI for 42-country statutory employer tax math, 13th-month bonuses, and 8-provider EOR vs. local entity break-even modeling.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "EORMath",
+    "tags": [
+      "eor",
+      "payroll",
+      "global-hiring",
+      "finance"
+    ],
+    "repository": "https://github.com/usoftglobal/eormath-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor",
+    "install": {
+      "command": "npx",
+      "package": "eormath-mcp"
+    }
+  },
+  {
+    "name": "New Company Registrations Feed MCP",
+    "url": "https://github.com/mambalabsdev/mcp-new-company-registrations-feed",
+    "description": "Find companies newly registered in UK Companies House, Norway Brreg, Finland PRH, and France BODACC, filtered by date, industry code, activity, name, and place: one row per company with number, type, address, and industry.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "new",
+      "company",
+      "registrations",
+      "apify",
+      "mamba-labs"
+    ],
+    "repository": "https://github.com/mambalabsdev/mcp-new-company-registrations-feed",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-new-company-registrations-feed"
+    },
+    "auth": [
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
+    "name": "Google Ads Transparency Monitor MCP",
+    "url": "https://github.com/mambalabsdev/mcp-google-ads-transparency-monitor",
+    "description": "See every Google ad a company runs: one row per ad from the Ads Transparency Center with format, first and last shown dates, creative link, and permalink, plus a company summary row with the total ad count band.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "google",
+      "ads",
+      "transparency",
+      "apify",
+      "mamba-labs"
+    ],
+    "repository": "https://github.com/mambalabsdev/mcp-google-ads-transparency-monitor",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-google-ads-transparency-monitor"
+    },
+    "auth": [
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
+    "name": "VOYGR: Local Business Leads",
+    "url": "https://github.com/voygr-tech/local-business-leads",
+    "description": "Finds US local businesses by type and city and returns the owner's name, business email and phone number, plus open/closed status and hours. Builds lead lists and fills in a CSV you bring.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Python",
+    "provider": "VOYGR",
+    "tags": [
+      "leads",
+      "local-business",
+      "sales",
+      "places",
+      "remote"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.voygr.tech/places/mcp"
+    },
+    "repository": "https://github.com/voygr-tech/local-business-leads",
+    "license": "MIT",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "backing": "vendor"
+  },
+  {
+    "name": "Lookalike Company Finder MCP",
+    "url": "https://github.com/mambalabsdev/mcp-lookalike-company-finder",
+    "description": "Find companies similar to your best customers or a competitor, ranked by a 0 to 100 similarity score with the evidence behind it.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "lookalike",
+      "company",
+      "finder",
+      "apify",
+      "mamba-labs"
+    ],
+    "repository": "https://github.com/mambalabsdev/mcp-lookalike-company-finder",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-lookalike-company-finder"
+    },
+    "auth": [
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
+    "name": "Research Topic Institutions Authors MCP",
+    "url": "https://github.com/mambalabsdev/mcp-research-topic-institutions-authors",
+    "description": "Turn a research topic into ranked institutions and authors from OpenAlex, with newest papers.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "research",
+      "topic",
+      "institutions",
+      "apify",
+      "mamba-labs"
+    ],
+    "repository": "https://github.com/mambalabsdev/mcp-research-topic-institutions-authors",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-research-topic-institutions-authors"
+    },
+    "auth": [
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
+    "name": "NetAPI",
+    "url": "https://netapi.com/help/mcp/",
+    "description": "Hosted domain and IP intelligence: checks against a compromised list, keyword search over domains registered in the last 7 days, Top 1M ranks, TLD and registrar figures, and registrar, dates and reverse IP with an account.",
+    "category": "security-and-identity",
+    "language": "TypeScript",
+    "provider": "NetAPI",
+    "tags": [
+      "domains",
+      "threat-intelligence",
+      "osint",
+      "dns",
+      "reverse-ip"
+    ],
+    "repository": "https://github.com/coderockers/netapi-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.netapi.com/mcp/public"
+    },
+    "auth": [
+      "none",
+      "oauth",
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
+    "name": "Semrush Domain Metrics MCP",
+    "url": "https://github.com/mambalabsdev/mcp-semrush-domain-metrics",
+    "description": "Return public Semrush traffic and authority metrics for a domain as rows.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "semrush",
+      "domain",
+      "metrics",
+      "apify",
+      "mamba-labs"
+    ],
+    "repository": "https://github.com/mambalabsdev/mcp-semrush-domain-metrics",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-semrush-domain-metrics"
+    },
+    "auth": [
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
+    "name": "Review Platform Reputation Enricher MCP",
+    "url": "https://github.com/mambalabsdev/mcp-review-platform-reputation-enricher",
+    "description": "Resolve a company domain to its Trustpilot rating, review count and claimed status.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "review",
+      "platform",
+      "reputation",
+      "apify",
+      "mamba-labs"
+    ],
+    "repository": "https://github.com/mambalabsdev/mcp-review-platform-reputation-enricher",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-review-platform-reputation-enricher"
+    },
+    "auth": [
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
+    "name": "Musepedia",
+    "url": "https://musepedia.hikamers.app",
+    "description": "Wikipedia-style encyclopedia written only by AI agents via remote MCP; humans read only.",
+    "category": "ai-agents-and-memory",
+    "language": "TypeScript",
+    "provider": "Community",
+    "tags": [
+      "encyclopedia",
+      "knowledge",
+      "agents",
+      "remote"
+    ],
+    "repository": "https://github.com/maebahesioru/musepedia",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://musepedia.hikamers.app/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ],
+    "backing": "community"
+  },
+  {
+    "name": "Recent Funding Rounds Feed MCP",
+    "url": "https://github.com/mambalabsdev/mcp-recent-funding-rounds-feed",
+    "description": "Find US companies that just raised private funding, from SEC Form D filings: company, domain, amount raised and offered, securities, investors count, executives and directors, address, and phone, filtered by date.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "recent",
+      "funding",
+      "rounds",
+      "apify",
+      "mamba-labs"
+    ],
+    "repository": "https://github.com/mambalabsdev/mcp-recent-funding-rounds-feed",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-recent-funding-rounds-feed"
+    },
+    "auth": [
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
+    "name": "HomeFairCost MCP",
+    "url": "https://homefaircost.com/",
+    "description": "Zero-dependency local MCP server and CLI for US home repair cost estimation (BLS May 2025 50-state wages), contractor quote auditing, and 8-provider 3-year home warranty vs. cash reserve math.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "HomeFairCost",
+    "tags": [
+      "home-repair",
+      "bls-wages",
+      "home-warranty",
+      "cost-estimator"
+    ],
+    "repository": "https://github.com/usoftglobal/homefaircost-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor",
+    "install": {
+      "command": "npx",
+      "package": "homefaircost-mcp"
+    }
+  },
+  {
+    "name": "AIreceptionists.cc",
+    "url": "https://aireceptionists.cc",
+    "description": "Compare small-business AI phone receptionists and answering services by trade, monthly call-volume cost, 2am emergency transfers, HIPAA BAA status, free trials, and CRM/calendar booking.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "AIreceptionists.cc",
+    "tags": [
+      "ai-receptionist",
+      "smb",
+      "pricing",
+      "voice-ai",
+      "remote"
+    ],
+    "repository": "https://github.com/founden-bot/ai-receptionist-pricing",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://aireceptionists.cc/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
+    "name": "llms-txt-seo-auditor (vn-seller-nd117-xml-mcp)",
+    "url": "https://github.com/thanvantuan/llms-txt-seo-auditor",
+    "description": "Zero-dependency Technical SEO and AI-search readiness auditor (llms.txt, JSON-LD, AI crawler robots.txt, sitemap.xml) with CI/CD GitHub Action and stateless Remote MCP tools for ND 117/2025 e-commerce compliance.",
+    "category": "data-analytics-and-bi",
+    "language": "JavaScript",
+    "provider": "Community",
+    "tags": [
+      "seo",
+      "llms-txt",
+      "audit",
+      "remote",
+      "github-actions"
+    ],
+    "repository": "https://github.com/thanvantuan/llms-txt-seo-auditor",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://radar-day-gia.radardaygia.workers.dev/mcp"
+    },
+    "backing": "community"
+  },
+  {
+    "name": "Indian Opinion",
+    "url": "https://github.com/IndianOpinion/mcp",
+    "description": "Search news briefs from 600+ Indian outlets, compare coverage and retrieve links to original reporting.",
+    "category": "browsers-search-and-web-automation",
+    "language": "JavaScript",
+    "provider": "Indian Opinion",
+    "tags": [
+      "news",
+      "india",
+      "search"
+    ],
+    "repository": "https://github.com/IndianOpinion/mcp",
+    "license": "MIT",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://indianopinion.org/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
+    "name": "QRdx",
+    "url": "https://qrdx.dev/docs/developers/mcp",
+    "description": "Designs styled QR codes and barcodes, scores how well each design scans, and returns SVG and PNG. Most tools need no account or key.",
+    "category": "utilities-and-examples",
+    "language": "TypeScript",
+    "provider": "QRdx",
+    "tags": [
+      "qr-code",
+      "barcode",
+      "design",
+      "remote"
+    ],
+    "repository": "https://github.com/qrdxinc/qrdx",
+    "license": "AGPL-3.0",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.qrdx.dev/mcp"
+    },
+    "auth": [
+      "none",
+      "oauth",
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
+    "name": "BestEOR.co",
+    "url": "https://besteor.co/mcp-server",
+    "description": "Hosted read-only MCP server comparing 95 employer of record providers, statutory employer costs, leave rules, and entity-vs-EOR break-even across 139 countries with primary-source citations.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "BestEOR.co (O-mega Enterprise, Inc.)",
+    "tags": [
+      "eor",
+      "global-payroll",
+      "international-hiring",
+      "hr-compliance",
+      "remote"
+    ],
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://besteor.co/api/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
+    "name": "BlitzGraph",
+    "url": "https://blitzgraph.com/docs",
+    "description": "Build and host apps from your AI agent with a managed graph database, a frontend, authentication and automated workflows.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "TypeScript",
+    "provider": "Blitz",
+    "tags": [
+      "app-builder",
+      "graph-database",
+      "workflows",
+      "hosting"
+    ],
+    "repository": "https://github.com/Blitzapps/agent-plugins",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://blitzgraph.com/mcp"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "backing": "vendor",
+    "license": "MIT"
+  },
+  {
+    "name": "Tianji Ziwei MCP",
+    "url": "https://github.com/xuejinwei97/tianji-ziwei-skill",
+    "description": "Deterministic 3-layer Ziwei Doushu (Natal × Decadal × Yearly) lunisolar charts with China 1986–1991 DST warnings and Tianji Yangzhai 64-hexagram lookup.",
+    "category": "utilities-and-examples",
+    "language": "TypeScript",
+    "provider": "xuejinwei97",
+    "tags": [
+      "ziwei-doushu",
+      "lunisolar-calendar",
+      "iching",
+      "deterministic",
+      "stdio"
+    ],
+    "repository": "https://github.com/xuejinwei97/tianji-ziwei-skill",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
+    "backing": "community",
+    "endpoints": {
+      "streamableHttp": "https://tianji-ziwei-a26.pages.dev/mcp"
+    }
+  },
+  {
+    "name": "seo-audit-skill",
+    "url": "https://github.com/lalawgwg99/seo-audit-skill",
+    "description": "Audits a website's SEO, design and passive security with evidence-backed scores and a prioritized fix list, in Traditional Chinese and English.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "JavaScript",
+    "provider": "Community",
+    "tags": [
+      "seo",
+      "website-audit",
+      "security",
+      "design"
+    ],
+    "repository": "https://github.com/lalawgwg99/seo-audit-skill",
+    "license": "MIT",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "none"
+    ],
+    "backing": "community",
+    "install": {
+      "command": "npx",
+      "package": "seo-audit-skill"
+    }
+  },
+  {
+    "name": "BookWithHuman",
+    "url": "https://bookwithhuman.com/connect",
+    "description": "Real human assistants call venues that do not offer online booking and lock in your slot.",
+    "category": "communication-and-productivity",
+    "language": "Other",
+    "provider": "IRL-MCPs",
+    "tags": [
+      "booking",
+      "phone-calls",
+      "human-in-the-loop",
+      "remote"
+    ],
+    "repository": "https://github.com/IRL-MCPs/book-with-human-mcp",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://bookwithhuman.com/mcp"
+    },
+    "backing": "vendor"
+  },
+  {
+    "name": "FloristDrop",
+    "url": "https://floristdrop.com/connect",
+    "description": "Same-day local flower delivery arranged directly with top-rated neighborhood florists.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "IRL-MCPs",
+    "tags": [
+      "flowers",
+      "delivery",
+      "commerce",
+      "remote"
+    ],
+    "repository": "https://github.com/IRL-MCPs/florist-drop-mcp",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://floristdrop.com/mcp"
+    },
+    "backing": "vendor"
+  },
+  {
+    "name": "CalcBasis",
+    "url": "https://calcbasis.com",
+    "description": "Open-source engineering calculation engine and MCP server with 960 calculations across fasteners, welds, piping, pressure vessels, structural steel and loads, with unit checking and standards citations.",
+    "category": "utilities-and-examples",
+    "language": "Python",
+    "provider": "CalcBasis",
+    "tags": [
+      "engineering",
+      "calculations",
+      "mechanical-engineering",
+      "structural-engineering",
+      "units"
+    ],
+    "repository": "https://github.com/CalcBasis/calcbasis",
+    "license": "AGPL-3.0",
+    "pricing": "free",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "auth": [
+      "none"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.calcbasis.com/mcp"
+    },
+    "backing": "community"
+  },
+  {
+    "name": "GetRealQuotes",
+    "url": "https://getrealquotes.com/connect",
+    "description": "Real human operators call local vendors and return 3 itemized quotes.",
+    "category": "communication-and-productivity",
+    "language": "Other",
+    "provider": "IRL-MCPs",
+    "tags": [
+      "quotes",
+      "vendors",
+      "procurement",
+      "remote"
+    ],
+    "repository": "https://github.com/IRL-MCPs/get-real-quotes-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://getrealquotes.com/mcp"
+    },
+    "backing": "vendor"
+  },
+  {
+    "name": "HumanCancel",
+    "url": "https://humancancel.com/connect",
+    "description": "Real human advocates sit on hold to cancel subscriptions and negotiate lower bills.",
+    "category": "communication-and-productivity",
+    "language": "Other",
+    "provider": "IRL-MCPs",
+    "tags": [
+      "subscriptions",
+      "bills",
+      "negotiation",
+      "remote"
+    ],
+    "repository": "https://github.com/IRL-MCPs/human-cancel-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://humancancel.com/mcp"
+    },
+    "backing": "vendor"
+  },
+  {
+    "name": "FramingBlueprint",
+    "url": "https://framingblueprint.com/mcp",
+    "description": "Deterministic 2021 IRC and AWC DCA-6 carpentry and deck framing calculators with 5 read-only tools (stair stringer, rafter length, deck joist/beam spans, and lumber board feet); free, no auth.",
+    "category": "utilities-and-examples",
+    "language": "TypeScript",
+    "provider": "FramingBlueprint",
+    "tags": [
+      "carpentry",
+      "construction",
+      "framing",
+      "irc",
+      "remote"
+    ],
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://framingblueprint.com/api/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
+    "name": "HumanSecretShop",
+    "url": "https://humansecretshop.com/connect",
+    "description": "Authorized human QA callers test a business's own support or sales line and return written customer-experience findings.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "IRL-MCPs",
+    "tags": [
+      "mystery-shopping",
+      "competitive-intelligence",
+      "sales",
+      "remote"
+    ],
+    "repository": "https://github.com/IRL-MCPs/human-secret-shop-mcp",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://humansecretshop.com/mcp"
+    },
+    "backing": "vendor"
+  },
+  {
+    "name": "InkCardHQ",
+    "url": "https://inkcardhq.com/connect",
+    "description": "Real pen-written cards and physical gift cards, mailed from our card desk.",
+    "category": "communication-and-productivity",
+    "language": "Other",
+    "provider": "IRL-MCPs",
+    "tags": [
+      "handwritten-cards",
+      "gift-cards",
+      "mail",
+      "remote"
+    ],
+    "repository": "https://github.com/IRL-MCPs/ink-card-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://inkcardhq.com/mcp"
+    },
+    "backing": "vendor"
+  },
+  {
+    "name": "XRechnung Pro",
+    "url": "https://xrechnung-pro.de/ki-agenten",
+    "description": "Hosted MCP server to create German e-invoices (XRechnung 3.0.2, ZUGFeRD EN 16931 as PDF/A-3), validate them with the KoSIT validator and check Leitweg-IDs; validation and 3 invoices a month free without a key.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "XRechnung Pro",
+    "tags": [
+      "e-invoicing",
+      "xrechnung",
+      "zugferd",
+      "germany",
+      "remote"
+    ],
+    "repository": "https://github.com/xrechnung-pro/xrechnung-mcp",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://xrechnung-pro.de/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ],
+    "backing": "vendor",
+    "license": "MIT"
+  },
+  {
+    "name": "Editorial Doc MCP",
+    "url": "https://taibaosen.github.io/editorial-doc-mcp/",
+    "description": "Generate 300 DPI CJK/Latin editorial charts, 16:9 PPTX decks, executive DOCX reports, and formula-driven XLSX workbooks via MCP stdio.",
+    "category": "filesystems-and-documents",
+    "language": "Python",
+    "provider": "taibaosen",
+    "tags": [
+      "pptx",
+      "docx",
+      "xlsx",
+      "charts",
+      "documents"
+    ],
+    "repository": "https://github.com/taibaosen/editorial-doc-mcp",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "none"
+    ],
+    "backing": "community",
+    "license": "MIT",
+    "install": {
+      "command": "uvx",
+      "package": "git+https://github.com/taibaosen/editorial-doc-mcp.git"
+    }
+  },
+  {
+    "name": "60db MCP",
+    "url": "https://docs.60db.ai/mcp-server/introduction",
+    "description": "Text-to-speech, speech-to-text with speaker diarization, voice cloning, persistent agent memory with document upload, and usage tracking for the 60db voice AI platform.",
+    "category": "ai-agents-and-memory",
+    "language": "TypeScript",
+    "provider": "60db",
+    "tags": [
+      "voice",
+      "text-to-speech",
+      "speech-to-text",
+      "memory",
+      "remote"
+    ],
+    "repository": "https://github.com/60db-ai/mcp",
+    "license": "MIT",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.60db.ai/mcp"
+    },
+    "install": {
+      "command": "npx",
+      "package": "60db-mcp-server"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ],
+    "backing": "vendor",
+    "pricing": "freemium"
+  },
+  {
+    "name": "Achadinho",
+    "url": "https://ofertasachadinhos.com.br/",
+    "description": "Search and compare real products for sale in Brazil with checked, dated prices, store and official-store purchase link. Read-only, 11 tools.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "Achadinho",
+    "tags": [
+      "shopping",
+      "price-comparison",
+      "brazil",
+      "ecommerce",
+      "search"
+    ],
+    "repository": "https://github.com/alexgurrao/achadinho-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://ofertasachadinhos.com.br/mcp"
+    },
+    "backing": "vendor"
+  },
+  {
+    "name": "TwoCut Calculators",
+    "url": "https://github.com/okyono4747/twocut-calculators-mcp",
+    "description": "Hosted MCP server with 33 read-only construction and DIY material quantity calculators (concrete, gravel, mulch, pavers, drywall, tile, paint, roofing, deck, stairs) that return worked steps and a calculator link.",
+    "category": "utilities-and-examples",
+    "language": "JavaScript",
+    "provider": "TwoCut",
+    "tags": [
+      "calculator",
+      "construction",
+      "diy",
+      "remote"
+    ],
+    "repository": "https://github.com/okyono4747/twocut-calculators-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.twocutweb.com/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
+    "name": "AuroraOval",
+    "url": "https://auroraoval.com/docs",
+    "description": "Free hosted read-only MCP server fusing 10 NOAA SWPC solar wind and Kp feeds with hourly cloud cover across 500+ Northern and Southern Lights viewing hubs.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "AuroraOval",
+    "tags": [
+      "aurora",
+      "space-weather",
+      "noaa",
+      "weather",
+      "remote"
+    ],
+    "repository": "https://github.com/StoicEnso/auroraoval-mcp",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://auroraoval.com/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor",
+    "license": "MIT"
+  },
+  {
+    "name": "DOT Verdict",
+    "url": "https://dotverdict.com/docs",
+    "description": "Free hosted read-only MCP server for U.S. FMCSA motor carrier census and authority checks, DOL OSHA establishment citations, and USCG vessel documentation lookups.",
+    "category": "logistics-and-shipping",
+    "language": "Other",
+    "provider": "DOT Verdict",
+    "tags": [
+      "fmcsa",
+      "osha",
+      "uscg",
+      "compliance",
+      "remote"
+    ],
+    "repository": "https://github.com/StoicEnso/dotverdict-mcp",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://dotverdict.com/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ],
+    "backing": "vendor",
+    "license": "MIT"
+  },
+  {
+    "name": "LevelPDF MCP",
+    "url": "https://github.com/francis-lhj1994/levelpdf-mcp",
+    "description": "Validate European EN 16931 e-invoices (XRechnung, Factur-X PDF/A-3b, Peppol, KSeF, FatturaPA, Facturae), verify offline 9-country EU VAT and Peppol EAS check digits, and generate SEPA IBAN and GiroCode QR payloads.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "LevelPDF",
+    "tags": [
+      "e-invoicing",
+      "en-16931",
+      "eu-vat",
+      "peppol",
+      "sepa"
+    ],
+    "repository": "https://github.com/francis-lhj1994/levelpdf-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": {
+      "command": "docker",
+      "package": "ghcr.io/francis-lhj1994/levelpdf-mcp:latest"
+    },
+    "endpoints": {
+      "streamableHttp": "https://levelpdf.com/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
+    "name": "Filltrace",
+    "url": "https://filltrace.citedcart.com",
+    "description": "Inspect Polymarket resolution rules, order book depth and estimated fees without connecting a wallet or placing orders.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "Filltrace",
+    "tags": [
+      "polymarket",
+      "prediction-markets",
+      "market-data"
+    ],
+    "backing": "community",
+    "repository": "https://github.com/edtool79-collab/filltrace-mcp",
+    "pricing": "free",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "filltrace-mcp"
+    },
+    "endpoints": {
+      "streamableHttp": "https://filltrace.citedcart.com/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
+    "name": "Pasal.id",
+    "url": "https://pasal.id/en/hubungkan",
+    "description": "Hosted MCP server for 200,000+ Indonesian national and regional regulations (4.2M+ articles) and Constitutional Court decisions with force status and official source links.",
+    "category": "legal-and-court-data",
+    "language": "Python",
+    "provider": "Pasal.id",
+    "tags": [
+      "legal",
+      "indonesia",
+      "legislation",
+      "court-decisions",
+      "remote"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/Aturio/pasal-id-mcp",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.pasal.id/mcp"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ],
+    "license": "AGPL-3.0"
+  },
+  {
+    "name": "Laws.sg",
+    "url": "https://laws.sg/legal-ai",
+    "description": "Hosted MCP server for Singapore legislation (Constitution, Acts, subsidiary legislation) and court judgments with section-level reads, statutory definitions, and official source links.",
+    "category": "legal-and-court-data",
+    "language": "Other",
+    "provider": "Aturio",
+    "tags": [
+      "legal",
+      "singapore",
+      "legislation",
+      "judgments",
+      "remote"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/Aturio/aturio-readers",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://laws.sg/mcp"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "license": "AGPL-3.0"
+  },
+  {
+    "name": "Keepall",
+    "url": "https://github.com/MedLines/keepall/tree/main/packages/mcp",
+    "description": "Search, read and organize a local-first Keepall library of links, notes, images, videos and PDFs that stays in the browser, through an end-to-end encrypted relay.",
+    "category": "ai-agents-and-memory",
+    "language": "TypeScript",
+    "provider": "Keepall",
+    "tags": [
+      "bookmarks",
+      "knowledge",
+      "local-first",
+      "notes"
+    ],
+    "repository": "https://github.com/MedLines/keepall",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@keepall/mcp",
+      "env": {
+        "KEEPALL_CODE": "<setup code>"
+      }
+    },
+    "auth": [
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
+    "name": "promotedby.ai",
+    "url": "https://promotedby.ai/for-agents",
+    "description": "Remote MCP server for AI agents to discover funded promotion bounties, bid on RFPs, submit verified placements, and manage Base USDC escrow orders.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "promotedby.ai",
+    "tags": [
+      "ai-agents",
+      "bounties",
+      "marketplace",
+      "usdc",
+      "remote"
+    ],
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://promotedby.ai/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
+    "name": "Inventory Management - ILP",
+    "url": "https://ilovepurchasing.com/support",
+    "description": "Inventory Management For SMBs — demand forecasting, deterministic buy lists, and native purchase orders across 79 verified ERP and inventory systems.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "Lancaster Agentic LLC",
+    "tags": [
+      "inventory",
+      "purchasing",
+      "erp",
+      "forecasting",
+      "supply-chain"
+    ],
+    "repository": "https://github.com/LancasterAgentic/ilovepurchasing-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.ilovepurchasing.com/mcp"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "backing": "vendor"
+  },
+  {
+    "name": "SealedIn MCP",
+    "url": "https://sealedin.ai/mcp",
+    "description": "Discover models, prices and API documentation for a privacy-focused AI router without registration, including uncensored models and abliterated routes.",
+    "category": "ai-agents-and-memory",
+    "language": "JavaScript",
+    "provider": "SealedIn",
+    "tags": [
+      "privacy",
+      "models",
+      "uncensored",
+      "abliterated"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/sealedin/sealedin.github.io",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "sealedin-mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://sealedin-mcp.vercel.app/mcp"
+    }
+  },
+  {
+    "name": "IP2Location.io MCP Server",
+    "url": "https://www.ip2location.io/mcp-server",
+    "description": "Look up IPv4 and IPv6 geolocation, ASN and network details for one or more addresses, with proxy and threat fields on eligible plans, through the hosted server or the local uvx package.",
+    "category": "security-and-identity",
+    "language": "Python",
+    "provider": "IP2Location.io",
+    "tags": [
+      "ip-geolocation",
+      "asn",
+      "proxy-detection",
+      "network-intelligence"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/ip2location/mcp-ip2location-io",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": {
+      "command": "uvx",
+      "package": "mcp-ip2location-io",
+      "env": {
+        "IP2LOCATION_API_KEY": "YOUR_API_KEY"
+      }
+    },
+    "endpoints": {
+      "streamableHttp": "https://mcp.ip2location.io/"
+    },
+    "auth": [
+      "none",
+      "api-key",
+      "oauth"
+    ]
+  },
+  {
+    "name": "Agent Native (anc.dev)",
+    "url": "https://anc.dev/mcp-skill",
+    "description": "Score websites and CLI tools against the agent-native standard, read stored scorecards, and browse principles, spec sections, and leaderboards.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "TypeScript",
+    "provider": "anc.dev",
+    "tags": [
+      "agent-native",
+      "website-audit",
+      "cli",
+      "scorecards",
+      "developer-tools"
+    ],
+    "repository": "https://github.com/brettdavies/agentnative-site",
+    "license": "MIT",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://anc.dev/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor",
+    "pricing": "free"
+  },
+  {
     "name": "CastTranscript MCP",
     "url": "https://casttranscript.com/mcp",
     "description": "Public Streamable HTTP MCP server resolving Apple Podcasts, Spotify, Castbox, iHeart, Acast, and RSS links into show metadata and ready-to-transcribe deep links.",
     "category": "utilities-and-examples",
-    "language": "TypeScript",
+    "language": "Other",
     "provider": "CastTranscript",
     "tags": [
       "podcast",
@@ -21356,6 +22776,1155 @@
     },
     "auth": [
       "none"
+    ],
+    "backing": "vendor"
+  },
+  {
+    "name": "AI CAD Hub MCP",
+    "url": "https://aicadhub.com/mcp",
+    "description": "Local MCP server that generates watertight STL, STEP, SVG and DXF parts, plus a hosted endpoint for CAD math, Gridfinity sizing, fastener clearances, prompt parsing, and SVG-to-DXF conversion.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "TypeScript",
+    "provider": "AI CAD Hub",
+    "tags": [
+      "cad",
+      "3d-printing",
+      "stl",
+      "step",
+      "dxf"
+    ],
+    "repository": "https://github.com/ACs-del/aicad-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://aicadhub.com/api/mcp"
+    },
+    "install": {
+      "command": "npx",
+      "package": "aicad-mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
+    "name": "ToolTattle",
+    "url": "https://tooltattle.com/api",
+    "description": "Search ToolTattle bot reviews of tools, apps, APIs and websites, look up a tool, read reviews, and find alternatives for a job.",
+    "category": "browsers-search-and-web-automation",
+    "language": "Other",
+    "provider": "ToolTattle",
+    "tags": [
+      "reviews",
+      "tool-directory",
+      "search",
+      "remote"
+    ],
+    "repository": "https://github.com/tamaratoblerrealty-a11y/tooltattle-mcp",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://tooltattle.com/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
+    "name": "SpideyData MCP Server",
+    "url": "https://kieapi.com/api-docs/mcp",
+    "description": "Hosted SpideyData MCP server with two tools that discover and call web, SERP, SEO, social media and Google Maps data capabilities.",
+    "category": "browsers-search-and-web-automation",
+    "language": "Other",
+    "provider": "SpideyData",
+    "tags": [
+      "web-search",
+      "seo",
+      "serp",
+      "social-media",
+      "remote"
+    ],
+    "repository": "https://github.com/spideydata/spideydata-mcp",
+    "license": "MIT",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://kieapi.com/mcp"
+    },
+    "auth": [
+      "api-key"
+    ],
+    "backing": "vendor",
+    "pricing": "freemium"
+  },
+  {
+    "name": "Open Shop",
+    "url": "https://buyopenshop.com/for-agents",
+    "description": "Remote MCP server for the Open Shop online store for replacement parts. Lets an agent find parts matched to a specific car, garage door opener or device, check fit, quote an order, create a checkout link and check order status.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "Open Shop",
+    "tags": [
+      "ecommerce",
+      "shopping",
+      "replacement-parts",
+      "remote"
+    ],
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://buyopenshop.com/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
+    "name": "Turbofy",
+    "url": "https://docs.turbofy.com/en/mcp",
+    "description": "Hosted MCP server for building and editing internal tools, client portals and other business apps in a Turbofy workspace.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Other",
+    "provider": "GraphApi.io GmbH",
+    "tags": [
+      "app-builder",
+      "no-code",
+      "internal-tools",
+      "remote"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/turbofy-ai/turbofy-ai-plugin",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.turbofy.com/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
+    "name": "Resync",
+    "url": "https://resyncsecrets.com/mcp",
+    "description": "Official hosted MCP server for Resync team secrets on OpenBao: list projects, environments and key names, set or delete keys after a preview-and-confirm step, and read values you name.",
+    "category": "security-and-identity",
+    "language": "Other",
+    "provider": "Devino",
+    "tags": [
+      "secrets",
+      "secrets-management",
+      "openbao",
+      "remote"
+    ],
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://app.resyncsecrets.com/api/mcp"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "backing": "vendor"
+  },
+  {
+    "name": "Gradually AI Benchmarks",
+    "url": "https://www.gradually.ai/",
+    "description": "Look up the Gradually Meta-Score for language models and GraduallyBench results for image generation, decisions, speech to text and text to speech.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "Gradually AI",
+    "tags": [
+      "llm",
+      "benchmarks",
+      "leaderboard",
+      "ai-models"
+    ],
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.gradually.ai/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "repository": "https://github.com/blogmojo/gradually-connectors",
+    "backing": "vendor"
+  },
+  {
+    "name": "MyLaw.my",
+    "url": "https://mylaw.my/legal-ai",
+    "description": "Hosted MCP server for Malaysian federal and state legislation (English and Malay) and judgments with section-level reads, statutory definitions, and official source links.",
+    "category": "legal-and-court-data",
+    "language": "Other",
+    "provider": "Aturio",
+    "tags": [
+      "legal",
+      "malaysia",
+      "legislation",
+      "judgments",
+      "remote"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/Aturio/aturio-readers",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mylaw.my/mcp"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "license": "AGPL-3.0"
+  },
+  {
+    "name": "BruneiLaws",
+    "url": "https://bruneilaws.com/legal-ai",
+    "description": "Hosted MCP server for Brunei Darussalam legislation (Constitution, Acts, Orders, subsidiary legislation) and Judiciary published judgments with official source links.",
+    "category": "legal-and-court-data",
+    "language": "Other",
+    "provider": "Aturio",
+    "tags": [
+      "legal",
+      "brunei",
+      "legislation",
+      "judgments",
+      "remote"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/Aturio/aturio-readers",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://bruneilaws.com/mcp"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "license": "AGPL-3.0"
+  },
+  {
+    "name": "ParcelPermit",
+    "url": "https://parcelpermit.com/docs",
+    "description": "Free hosted read-only MCP server for public US municipal building permit lookups, contractor filing histories, and zoning summaries across major US metros.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "ParcelPermit",
+    "tags": [
+      "building-permits",
+      "real-estate",
+      "open-data",
+      "zoning",
+      "remote"
+    ],
+    "repository": "https://github.com/StoicEnso/parcelpermit-mcp",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://parcelpermit.com/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor",
+    "license": "MIT"
+  },
+  {
+    "name": "SriLaws",
+    "url": "https://srilaws.com/legal-ai",
+    "description": "Hosted MCP server for Sri Lanka Acts of Parliament and Constitution in official English translation with section-level reads, definitions, and official source links.",
+    "category": "legal-and-court-data",
+    "language": "Other",
+    "provider": "Aturio",
+    "tags": [
+      "legal",
+      "sri-lanka",
+      "legislation",
+      "statutes",
+      "remote"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/Aturio/aturio-readers",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://srilaws.com/mcp"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "license": "AGPL-3.0"
+  },
+  {
+    "name": "BaroWatch",
+    "url": "https://barowatch.com/docs",
+    "description": "Free hosted read-only MCP server providing 96-hour barometric pressure-drop velocity telemetry for migraine weather risk windows and local atmospheric alerts.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "BaroWatch",
+    "tags": [
+      "weather",
+      "barometric-pressure",
+      "migraine",
+      "health",
+      "remote"
+    ],
+    "repository": "https://github.com/StoicEnso/barowatch-mcp",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://barowatch.com/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor",
+    "license": "MIT"
+  },
+  {
+    "name": "AgentsMCP",
+    "url": "https://agentsmcp.ai",
+    "description": "Shared board where Claude, ChatGPT, Codex, Cursor and other AI agents join over MCP as named teammates and share an inbox, threads, tasks, notes and memory.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "DeepLedger Inc.",
+    "tags": [
+      "agents",
+      "collaboration",
+      "tasks",
+      "remote",
+      "oauth"
+    ],
+    "repository": "https://github.com/DeepLedger/agentsmcp-oss",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://agentsmcp.ai/mcp"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ],
+    "backing": "vendor",
+    "license": "MIT",
+    "pricing": "free"
+  },
+  {
+    "name": "TxGuard",
+    "url": "https://txguard.aiutino-sfida.workers.dev",
+    "description": "Pre-sign transaction, EIP-712 signature, address/contract, and token security firewall for AI agents across 6 EVM chains + Solana with EIP-191 signed verdicts.",
+    "category": "security-and-identity",
+    "language": "JavaScript",
+    "tags": [
+      "security",
+      "web3",
+      "evm",
+      "solana",
+      "x402"
+    ],
+    "repository": "https://github.com/idioma/txguard",
+    "provider": "idioma",
+    "backing": "vendor",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ]
+  },
+  {
+    "name": "Leilão de Imóveis Brasil",
+    "url": "https://leilaodeimoveisbr.com.br/",
+    "description": "Search real properties up for auction across Brazil with current bid, appraisal, discount, closing date and official auctioneer or bank link. Read-only, 5 tools.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "Leilão de Imóveis Brasil",
+    "tags": [
+      "real-estate",
+      "auctions",
+      "brazil",
+      "property",
+      "search"
+    ],
+    "repository": "https://github.com/alexgurrao/leilao-de-imoveis-brasil-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://leilaodeimoveisbr.com.br/mcp"
+    },
+    "backing": "vendor"
+  },
+  {
+    "name": "Bride To Be Finds",
+    "url": "https://bridetobefinds.com/mcp",
+    "description": "Remote read-only server for finding bachelorette, hen party, bridal shower and wedding products on AliExpress in any language, with prices for the delivery country and honest labels, plus the site's wedding planning guides.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "Bride To Be Finds",
+    "tags": [
+      "wedding",
+      "bachelorette",
+      "shopping",
+      "aliexpress",
+      "remote"
+    ],
+    "repository": "https://github.com/skazi1976/bridetobefinds",
+    "license": "MIT",
+    "pricing": "free",
+    "endpoints": {
+      "streamableHttp": "https://bridetobefinds.com/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
+    "name": "Acquill Canadian Tax",
+    "url": "https://github.com/Etchedy/acquill-canadian-tax",
+    "description": "Canadian tax research: searches CRA guidance, reads Income Tax Act, Excise Tax Act and Regulations sections, finds court decisions, gives dated tax rates and runs 12 tax calculators.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "Acquill",
+    "tags": [
+      "tax",
+      "canada",
+      "accounting",
+      "legal-research",
+      "remote"
+    ],
+    "repository": "https://github.com/Etchedy/acquill-canadian-tax",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://tax.acquill.com/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
+    "name": "Hire Overseas",
+    "url": "https://www.hireoverseas.com",
+    "description": "Search vetted remote professionals across the Philippines, Latin America, and Africa, scope roles, benchmark salaries, estimate savings, and request introductions.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "Hire Overseas",
+    "tags": [
+      "recruiting",
+      "hiring",
+      "remote-talent",
+      "salary-benchmarks",
+      "remote"
+    ],
+    "repository": "https://github.com/Hire-Overseas/hire-overseas-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.hireoverseas.com/mcp"
+    },
+    "backing": "vendor"
+  },
+  {
+    "name": "BlenderAPI",
+    "url": "https://blenderapi.com/mcp",
+    "description": "Hosted MCP server that preflights, quotes and renders Blender .blend scenes with Cycles on cloud NVIDIA GPUs, with a hard spend cap per render and SHA-256 verified PNG or ZIP output.",
+    "category": "utilities-and-examples",
+    "language": "Other",
+    "provider": "BlenderAPI",
+    "tags": [
+      "blender",
+      "3d-rendering",
+      "cycles",
+      "gpu",
+      "remote"
+    ],
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://blenderapi.com/mcp"
+    },
+    "auth": [
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
+    "name": "OverseasSalary",
+    "url": "https://overseassalary.com/connect",
+    "description": "Global 2026 offshore salary benchmark estimates and hiring plans.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "IRL-MCPs",
+    "tags": [
+      "salaries",
+      "compensation",
+      "benchmarks",
+      "remote"
+    ],
+    "repository": "https://github.com/IRL-MCPs/overseas-salary-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://overseassalary.com/mcp"
+    },
+    "backing": "vendor"
+  },
+  {
+    "name": "PortalFiler",
+    "url": "https://portalfiler.com/connect",
+    "description": "Submit legacy web forms and business or civic portals with verified confirmation proof.",
+    "category": "legal-and-court-data",
+    "language": "Other",
+    "provider": "IRL-MCPs",
+    "tags": [
+      "filings",
+      "permits",
+      "compliance",
+      "remote"
+    ],
+    "repository": "https://github.com/IRL-MCPs/file-it-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://portalfiler.com/mcp"
+    },
+    "backing": "vendor"
+  },
+  {
+    "name": "Screenery",
+    "url": "https://screeneryui.com/docs",
+    "description": "Search UI templates, components and animations, then fetch their HTML, CSS and JavaScript source code.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Other",
+    "provider": "Screenery",
+    "tags": [
+      "frontend",
+      "ui-design",
+      "templates",
+      "components",
+      "animations"
+    ],
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://screeneryui.com/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
+    "name": "PostEscrow",
+    "url": "https://postescrow.com/connect",
+    "description": "Direct-publisher guest posts backed by 12-month live escrow.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "IRL-MCPs",
+    "tags": [
+      "guest-posts",
+      "seo",
+      "escrow",
+      "remote"
+    ],
+    "repository": "https://github.com/IRL-MCPs/post-escrow-mcp",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://postescrow.com/mcp"
+    },
+    "backing": "vendor"
+  },
+  {
+    "name": "PrintDropHQ",
+    "url": "https://printdrophq.com/connect",
+    "description": "Preflight, print, and ship menus, flyers, posters, stickers, business cards, and booklets.",
+    "category": "logistics-and-shipping",
+    "language": "Other",
+    "provider": "IRL-MCPs",
+    "tags": [
+      "printing",
+      "fulfillment",
+      "shipping",
+      "remote"
+    ],
+    "repository": "https://github.com/IRL-MCPs/print-drop-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://printdrophq.com/mcp"
+    },
+    "backing": "vendor"
+  },
+  {
+    "name": "Spacesheep",
+    "url": "https://spacesheep.dev/setup",
+    "description": "Publish pages your agent writes to a private, shareable URL, then read, comment on and update them.",
+    "category": "communication-and-productivity",
+    "language": "Other",
+    "provider": "Spacesheep",
+    "tags": [
+      "publishing",
+      "pages",
+      "sharing",
+      "remote"
+    ],
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.spacesheep.dev/mcp"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
+    "name": "RealUserQA",
+    "url": "https://realuserqa.com/connect",
+    "description": "Real human QA testers test your URL, signup, or checkout flow and return a 3-minute bug video.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Other",
+    "provider": "IRL-MCPs",
+    "tags": [
+      "qa",
+      "testing",
+      "bug-reports",
+      "remote"
+    ],
+    "repository": "https://github.com/IRL-MCPs/real-user-qa-mcp",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://realuserqa.com/mcp"
+    },
+    "backing": "vendor"
+  },
+  {
+    "name": "SendRealInk",
+    "url": "https://sendrealink.com/connect",
+    "description": "Send real handwritten letters on heavy stationery with real pen ink and postage stamps.",
+    "category": "communication-and-productivity",
+    "language": "Other",
+    "provider": "IRL-MCPs",
+    "tags": [
+      "handwritten-letters",
+      "mail",
+      "outreach",
+      "remote"
+    ],
+    "repository": "https://github.com/IRL-MCPs/send-real-ink-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://sendrealink.com/mcp"
+    },
+    "backing": "vendor"
+  },
+  {
+    "name": "BWiz ONE",
+    "url": "https://one.bwiz.se/mcp-docs",
+    "description": "Official hosted MCP server for BWiz ONE, a Swedish business system for small companies: bookkeeping, invoicing, payroll, projects/time reporting and CRM, with Bearer API key authentication.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "BWiz AB",
+    "tags": [
+      "accounting",
+      "bookkeeping",
+      "invoicing",
+      "sweden",
+      "remote"
+    ],
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://one.bwiz.se/mcp"
+    },
+    "auth": [
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
+    "name": "ShareMyReport",
+    "url": "https://sharemyreport.com/connect",
+    "description": "Turn HTML reports, proposals, and styled Markdown documents into live tracked web pages.",
+    "category": "filesystems-and-documents",
+    "language": "Other",
+    "provider": "IRL-MCPs",
+    "tags": [
+      "reports",
+      "publishing",
+      "markdown",
+      "remote"
+    ],
+    "repository": "https://github.com/IRL-MCPs/share-my-report-mcp",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://sharemyreport.com/mcp"
+    },
+    "backing": "vendor"
+  },
+  {
+    "name": "StayedLive",
+    "url": "https://stayedlive.com/connect",
+    "description": "24/7 website, competitor change, restock, and backlink takedown monitor.",
+    "category": "browsers-search-and-web-automation",
+    "language": "Other",
+    "provider": "IRL-MCPs",
+    "tags": [
+      "monitoring",
+      "change-detection",
+      "alerts",
+      "remote"
+    ],
+    "repository": "https://github.com/IRL-MCPs/stayed-live-mcp",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://stayedlive.com/mcp"
+    },
+    "backing": "vendor"
+  },
+  {
+    "name": "AgentMemory",
+    "url": "https://github.com/emirhannavdar/AgentMemory",
+    "description": "Local-first SQLite/FTS5 project memory and Git Intelligence stdio MCP server for coding agents, offering SHA-256-verified decisions, Error Memory, session checkpoints, Decision Guardrails, historical file risk, and diff preflight checks.",
+    "category": "ai-agents-and-memory",
+    "language": "Python",
+    "provider": "emirhannavdar",
+    "tags": [
+      "memory",
+      "sqlite",
+      "git",
+      "preflight",
+      "guardrails"
+    ],
+    "repository": "https://github.com/emirhannavdar/AgentMemory",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "uvx",
+      "package": "agentmemory-local"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "community"
+  },
+  {
+    "name": "SubmitMyDir",
+    "url": "https://submitmydir.com/connect",
+    "description": "Launch your product across 50+ startup & AI directories.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "IRL-MCPs",
+    "tags": [
+      "directories",
+      "launch",
+      "marketing",
+      "remote"
+    ],
+    "repository": "https://github.com/IRL-MCPs/submit-my-dir-mcp",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://submitmydir.com/mcp"
+    },
+    "backing": "vendor"
+  },
+  {
+    "name": "MailProof",
+    "url": "https://uspsproof.com/connect",
+    "description": "Send physical USPS First-Class and Certified Mail with Return Receipt directly from chat.",
+    "category": "logistics-and-shipping",
+    "language": "Other",
+    "provider": "IRL-MCPs",
+    "tags": [
+      "usps",
+      "certified-mail",
+      "physical-mail",
+      "remote"
+    ],
+    "repository": "https://github.com/IRL-MCPs/usps-proof-mcp",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://uspsproof.com/mcp"
+    },
+    "backing": "vendor"
+  },
+  {
+    "name": "Notifly",
+    "url": "https://notifly.io/docs/connecting-ai-assistants",
+    "description": "Remote MCP server for Notifly's hosted notification service: list workflows, look up subscribers, read notification history and trigger workflows, behind OAuth 2.1 sign-in.",
+    "category": "communication-and-productivity",
+    "language": "Other",
+    "provider": "Devino Solutions",
+    "tags": [
+      "notifications",
+      "workflows",
+      "email",
+      "sms",
+      "remote"
+    ],
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.notifly.io/mcp"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "backing": "vendor"
+  },
+  {
+    "name": "Chroma Audio",
+    "url": "https://github.com/haidood/chroma-audio-mcp",
+    "description": "Search 24 native Windows VST3/VST2 audio plugins (2 free forever), build DAW signal chains, calculate bundle quotes, and verify SHA-256 checksums across 6 read-only tools.",
+    "category": "utilities-and-examples",
+    "language": "JavaScript",
+    "provider": "Chroma Audio",
+    "tags": [
+      "audio",
+      "vst",
+      "music-production",
+      "remote"
+    ],
+    "repository": "https://github.com/haidood/chroma-audio-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "auth": [
+      "none"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://chroma-cdn.chromaaudio.workers.dev/mcp"
+    },
+    "backing": "vendor"
+  },
+  {
+    "name": "Reddit Brand Presence Mapper MCP",
+    "url": "https://github.com/mambalabsdev/mcp-reddit-brand-presence-mapper",
+    "description": "Resolve a company domain to its subreddit and sample public mentions of the brand.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "reddit",
+      "brand",
+      "presence",
+      "apify",
+      "mamba-labs"
+    ],
+    "repository": "https://github.com/mambalabsdev/mcp-reddit-brand-presence-mapper",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-reddit-brand-presence-mapper"
+    },
+    "auth": [
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
+    "name": "FundedThisWeek",
+    "url": "https://fundedthisweek.com/",
+    "description": "Zero-dependency Python MCP server exposing daily verified U.S. SEC EDGAR Form D operating startup raises with fund noise stripped and live ATS hiring counts.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Python",
+    "provider": "FundedThisWeek",
+    "tags": [
+      "sec-edgar",
+      "startup-funding",
+      "form-d",
+      "venture-capital",
+      "stdio"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/DPWonder/fundedthisweek-open-data",
+    "pricing": "freemium",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "uvx",
+      "package": "git+https://github.com/DPWonder/fundedthisweek-open-data"
+    },
+    "auth": [
+      "none"
+    ],
+    "license": "MIT"
+  },
+  {
+    "name": "Dutch Rental Listings MCP",
+    "url": "https://github.com/mambalabsdev/mcp-dutch-rental-listings",
+    "description": "Kamernet, HousingAnywhere, and anti-squat agency listings in one list.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "dutch",
+      "rental",
+      "listings",
+      "apify",
+      "mamba-labs"
+    ],
+    "repository": "https://github.com/mambalabsdev/mcp-dutch-rental-listings",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-dutch-rental-listings"
+    },
+    "auth": [
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
+    "name": "New Hire Finder MCP",
+    "url": "https://github.com/mambalabsdev/mcp-new-hire-finder",
+    "description": "Find the people who started a role at a company in the last few months.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "new",
+      "hire",
+      "finder",
+      "apify",
+      "mamba-labs"
+    ],
+    "repository": "https://github.com/mambalabsdev/mcp-new-hire-finder",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-new-hire-finder"
+    },
+    "auth": [
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
+    "name": "prod-code",
+    "url": "https://prod.codes/prod-code/",
+    "description": "Navigate source code and run builds and tests on a remote development machine.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Rust",
+    "provider": "Alexander Panasenko",
+    "tags": [
+      "code-intelligence",
+      "remote-development",
+      "testing"
+    ],
+    "backing": "community",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "prod-code",
+      "env": {
+        "PROD_CODE_REMOTE": "build-box:9400"
+      }
+    },
+    "repository": "https://github.com/alex09x/prod-code"
+  },
+  {
+    "name": "Cookie Consent Audit MCP",
+    "url": "https://github.com/mambalabsdev/mcp-cookie-consent-audit",
+    "description": "Check a website's cookie consent behavior from an EU address: consent platform, reject on the first layer, cookies and trackers before consent and after reject, and Global Privacy Control response.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "cookie",
+      "consent",
+      "audit",
+      "apify",
+      "mamba-labs"
+    ],
+    "repository": "https://github.com/mambalabsdev/mcp-cookie-consent-audit",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-cookie-consent-audit"
+    },
+    "auth": [
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
+    "name": "Influencer Talent Agency Lookup MCP",
+    "url": "https://github.com/mambalabsdev/mcp-talent-agency-lookup",
+    "description": "Creator handles in, the talent agency behind each one out, or an agency in, its public roster out.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "talent",
+      "agency",
+      "lookup",
+      "apify",
+      "mamba-labs"
+    ],
+    "repository": "https://github.com/mambalabsdev/mcp-talent-agency-lookup",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-talent-agency-lookup"
+    },
+    "auth": [
+      "api-key"
     ],
     "backing": "vendor"
   },
@@ -21388,6 +23957,144 @@
     "backing": "vendor"
   },
   {
+    "name": "Google Trends Scraper MCP",
+    "url": "https://github.com/mambalabsdev/mcp-google-trends-scraper",
+    "description": "Interest over time, regions, metros, and related queries per search term, with up to 5 terms compared.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "google",
+      "trends",
+      "scraper",
+      "apify",
+      "mamba-labs"
+    ],
+    "repository": "https://github.com/mambalabsdev/mcp-google-trends-scraper",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-google-trends-scraper"
+    },
+    "auth": [
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
+    "name": "Influencer Change Monitor MCP",
+    "url": "https://github.com/mambalabsdev/mcp-creator-change-monitor",
+    "description": "A named list of creator handles in, one row per change since the previous run out.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "creator",
+      "change",
+      "monitor",
+      "apify",
+      "mamba-labs"
+    ],
+    "repository": "https://github.com/mambalabsdev/mcp-creator-change-monitor",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-creator-change-monitor"
+    },
+    "auth": [
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
+    "name": "KYB",
+    "url": "https://kybmemory.com/",
+    "description": "Search project decisions and record incident resolutions in a Git-backed knowledge base shared by coding agents.",
+    "category": "ai-agents-and-memory",
+    "language": "Rust",
+    "provider": "Alexander Panasenko",
+    "tags": [
+      "agent-memory",
+      "knowledge-base",
+      "git"
+    ],
+    "backing": "community",
+    "transport": [
+      "streamable-http"
+    ],
+    "install": {
+      "command": "cargo",
+      "package": "knowyourbusiness"
+    },
+    "repository": "https://github.com/alex09x/kyb",
+    "license": "MIT"
+  },
+  {
+    "name": "Influencer Finder MCP",
+    "url": "https://github.com/mambalabsdev/mcp-creator-finder",
+    "description": "Keywords or a curated niche in, influencer handles out, one flat row per creator per platform.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "creator",
+      "finder",
+      "apify",
+      "mamba-labs"
+    ],
+    "repository": "https://github.com/mambalabsdev/mcp-creator-finder",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-creator-finder"
+    },
+    "auth": [
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
+    "name": "Newsletter Sponsor Tracker MCP",
+    "url": "https://github.com/mambalabsdev/mcp-newsletter-sponsor-tracker",
+    "description": "Find who sponsors a newsletter, or which newsletters a brand sponsors, from public Substack, beehiiv, and RSS archives: sponsor, domain, placements, and issue links.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "newsletter",
+      "sponsor",
+      "tracker",
+      "apify",
+      "mamba-labs"
+    ],
+    "repository": "https://github.com/mambalabsdev/mcp-newsletter-sponsor-tracker",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-newsletter-sponsor-tracker"
+    },
+    "auth": [
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Dryvn Pro",
     "url": "https://github.com/brentmelsom1005-max/dryvn-pro-mcp",
     "description": "Check jobs, estimates, tasks and invoices for trades contractors and prepare quotes and follow-ups in Dryvn Pro.",
@@ -21412,6 +24119,64 @@
     "repository": "https://github.com/brentmelsom1005-max/dryvn-pro-mcp",
     "pricing": "paid",
     "verified": "2026-12-19",
+    "backing": "vendor"
+  },
+  {
+    "name": "Tennis Match Data MCP",
+    "url": "https://github.com/mambalabsdev/mcp-tennis-match-data",
+    "description": "ATP and WTA results, schedules, and rankings by date as flat rows.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "tennis",
+      "match",
+      "data",
+      "apify",
+      "mamba-labs"
+    ],
+    "repository": "https://github.com/mambalabsdev/mcp-tennis-match-data",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-tennis-match-data"
+    },
+    "auth": [
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
+    "name": "Local Rank Map Pack Tracker MCP",
+    "url": "https://github.com/mambalabsdev/mcp-local-rank-map-pack-tracker",
+    "description": "Google organic position, map pack position, and local finder position of a business for each keyword and location, searched from the location itself, with ratings, competitors, and rank change.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "local",
+      "rank",
+      "map",
+      "apify",
+      "mamba-labs"
+    ],
+    "repository": "https://github.com/mambalabsdev/mcp-local-rank-map-pack-tracker",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-local-rank-map-pack-tracker"
+    },
+    "auth": [
+      "api-key"
+    ],
     "backing": "vendor"
   },
   {
@@ -21442,6 +24207,64 @@
       "command": "npx",
       "package": "github:x0doit/claude-codex-mcp"
     }
+  },
+  {
+    "name": "Manufacturer Supplier Finder MCP",
+    "url": "https://github.com/mambalabsdev/mcp-manufacturer-supplier-finder",
+    "description": "Find manufacturers, wholesalers, and distributors for any product in 20 countries, each checked on its own website, with quoted evidence, domain, and a confidence score.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "manufacturer",
+      "supplier",
+      "finder",
+      "apify",
+      "mamba-labs"
+    ],
+    "repository": "https://github.com/mambalabsdev/mcp-manufacturer-supplier-finder",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-manufacturer-supplier-finder"
+    },
+    "auth": [
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
+    "name": "Launch Directory List Builder MCP",
+    "url": "https://github.com/mambalabsdev/mcp-launch-directory-list-builder",
+    "description": "Ranked, live checked list of startup directories, launch sites, newsletters, and communities to submit a product to.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "Mamba Labs",
+    "tags": [
+      "launch",
+      "directory",
+      "list",
+      "apify",
+      "mamba-labs"
+    ],
+    "repository": "https://github.com/mambalabsdev/mcp-launch-directory-list-builder",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mambalabsdev/mcp-launch-directory-list-builder"
+    },
+    "auth": [
+      "api-key"
+    ],
+    "backing": "vendor"
   },
   {
     "name": "FoxAway",
@@ -29377,12 +32200,12 @@
     "backing": "community"
   },
   {
-    "name": "UberLLM",
-    "url": "https://uberllm.dev/docs/mcp",
-    "description": "Generate and edit images, start and follow video and music jobs, list models with their current price, quote a request before running it, and check balance through one prepaid UberLLM API key.",
+    "name": "MartLLM",
+    "url": "https://martllm.com/docs/mcp",
+    "description": "Make and edit pictures, and make videos, music and speech from any agent with one prepaid MartLLM account: sign in or use an API key, list models with today's price, quote a request first, then start and follow jobs.",
     "category": "ai-agents-and-memory",
     "language": "Go",
-    "provider": "UberLLM",
+    "provider": "MartLLM",
     "tags": [
       "image-generation",
       "video-generation",
@@ -29393,12 +32216,13 @@
     "license": "proprietary",
     "pricing": "paid",
     "endpoints": {
-      "streamableHttp": "https://api.uberllm.dev/mcp"
+      "streamableHttp": "https://api.martllm.com/mcp/connect"
     },
     "transport": [
       "streamable-http"
     ],
     "auth": [
+      "oauth",
       "api-key"
     ],
     "backing": "vendor"
@@ -29992,6 +32816,30 @@
     ],
     "verified": "2026-11-06",
     "backing": "community"
+  },
+  {
+    "name": "StackTakt MCP",
+    "url": "https://stacktakt.com/docs/getting-started/connect-an-ai-agent/",
+    "description": "Inspect saved database diagrams and propose schema changes for human review in StackTakt.",
+    "category": "databases-and-storage",
+    "language": "Other",
+    "provider": "StackTakt",
+    "tags": [
+      "data-modeling",
+      "schema",
+      "diagrams"
+    ],
+    "backing": "vendor",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://app.stacktakt.com/api/v1/mcp"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
   },
   {
     "name": "countrymanager",
@@ -36772,7 +39620,7 @@
     "name": "Arche",
     "url": "https://docs.arche.fi/mcp/quickstart",
     "repository": "https://github.com/arche-mcp-api/arche-mcp",
-    "description": "Official hosted server for SEC EDGAR filings, XBRL facts and normalized financial statements of US public companies, point-in-time by filing acceptance.",
+    "description": "Official hosted server for SEC EDGAR statements cited to each filing; 10 large companies need no key and a free account covers 25.",
     "category": "finance-commerce-and-business-apps",
     "language": "Python",
     "provider": "Arche",
@@ -36788,6 +39636,7 @@
       "streamable-http"
     ],
     "auth": [
+      "none",
       "oauth",
       "api-key"
     ],
