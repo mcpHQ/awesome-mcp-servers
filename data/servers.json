@@ -22956,6 +22956,54 @@
     "backing": "vendor"
   },
   {
+    "name": "Wordstat Bridge",
+    "url": "https://tentek.pro/wordstat",
+    "description": "Compare Yandex Wordstat search volumes by region and season using a companion browser extension.",
+    "category": "data-analytics-and-bi",
+    "language": "JavaScript",
+    "provider": "Tentek",
+    "tags": [
+      "seo",
+      "keywords",
+      "yandex",
+      "wordstat"
+    ],
+    "backing": "vendor",
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "wordstat-bridge-mcp"
+    },
+    "repository": "https://github.com/kaicex/wordstat-bridge"
+  },
+  {
+    "name": "Tentek Poster",
+    "url": "https://tentekposter.ru",
+    "description": "Draft, edit and publish posts on vc.ru, Habr and Dzen through a companion browser extension.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "Tentek",
+    "tags": [
+      "publishing",
+      "blogging",
+      "social-media"
+    ],
+    "backing": "vendor",
+    "pricing": "freemium",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "tentek-poster"
+    },
+    "repository": "https://github.com/kaicex/tentek-poster-releases"
+  },
+  {
     "name": "My TU Delft MCP",
     "url": "https://github.com/viftode4/my-tudelft-mcp",
     "description": "Unofficial local MCP for TU Delft Brightspace courses, materials and timetables.",
@@ -22979,6 +23027,30 @@
       "command": "npx",
       "package": "github:viftode4/my-tudelft-mcp"
     }
+  },
+  {
+    "name": "Tentek Image Generator",
+    "url": "https://tentek.pro/claude-image",
+    "description": "Generate images and split icon sheets into separate PNG files using ChatGPT or Gemini through a browser extension.",
+    "category": "utilities-and-examples",
+    "language": "JavaScript",
+    "provider": "Tentek",
+    "tags": [
+      "images",
+      "icons",
+      "chatgpt",
+      "gemini"
+    ],
+    "backing": "vendor",
+    "pricing": "freemium",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "tentek-image"
+    },
+    "repository": "https://github.com/kaicex/tentek-image-releases"
   },
   {
     "name": "Relational Identity Structure (RIS)",

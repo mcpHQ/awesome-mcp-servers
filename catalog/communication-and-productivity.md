@@ -4,7 +4,7 @@
 
 Integrate chat, email, calendars, and team collaboration tools.
 
-265 servers.
+266 servers.
 
 - **<a href="https://github.com/radres/call-me" target="_blank" rel="noopener noreferrer">/call-me</a>** `Python` — Hosted MCP server that rings the user's iPhone, reads the agent's question aloud and returns the spoken answer as text; it can also text. Needs the /call-me iPhone app (paid subscription).  
   `phone-call` `voice` `notifications` `human-in-the-loop` `ios`
@@ -474,6 +474,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `email` `temporary-email` `otp` `mcp`
 - **<a href="https://github.com/rescue888/temple-protocol" target="_blank" rel="noopener noreferrer">Temple Board</a>** `Python` — Git-native personal task board and exchange hub with escrowed credits and an append-only hash-chained ledger. Stdio MCP server with 10 tools for agents; run `python mcp_server.py --root /path/to/board` (Python 3.9+, stdlib only).  
   `task-board` `git` `credits` `ai-agents`
+- **<a href="https://tentekposter.ru" target="_blank" rel="noopener noreferrer">Tentek Poster</a>** `Vendor` `TypeScript` — Draft, edit and publish posts on vc.ru, Habr and Dzen through a companion browser extension. (<a href="https://github.com/kaicex/tentek-poster-releases" target="_blank" rel="noopener noreferrer">source</a>)  
+  `publishing` `blogging` `social-media`
 - **<a href="https://textbee.dev/docs/agents/mcp" target="_blank" rel="noopener noreferrer">textbee</a>** `Vendor` `TypeScript` — Send and read SMS through your own Android phone and number, check delivery status, answer conversations and use saved message templates. (<a href="https://github.com/textbee/textbee-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `sms` `android` `messaging` `remote` `oauth`
 - **<a href="https://jointextkit.com/docs/mcp" target="_blank" rel="noopener noreferrer">TextKit</a>** `Vendor` `TypeScript` — Hosted MCP server to send and receive SMS, verify phone numbers, buy US and Canada numbers, and manage contacts, segments, broadcasts and automations.  

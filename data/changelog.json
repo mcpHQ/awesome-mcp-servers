@@ -1449,6 +1449,14 @@
         "backing": "vendor"
       },
       {
+        "name": "Tentek Image Generator",
+        "backing": "vendor"
+      },
+      {
+        "name": "Tentek Poster",
+        "backing": "vendor"
+      },
+      {
         "name": "TestedPromos",
         "backing": "vendor"
       },
@@ -1586,6 +1594,10 @@
       },
       {
         "name": "WordSearchClub MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Wordstat Bridge",
         "backing": "vendor"
       },
       {
