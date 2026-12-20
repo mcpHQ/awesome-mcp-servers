@@ -497,6 +497,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Gradually AI Benchmarks",
+        "backing": "vendor"
+      },
+      {
         "name": "Green Jobs HQ",
         "backing": "vendor"
       },
