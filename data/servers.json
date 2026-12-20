@@ -24851,6 +24851,31 @@
     "backing": "vendor"
   },
   {
+    "name": "Backify",
+    "url": "https://backify.app/docs/mcp",
+    "description": "Official hosted MCP server for Backify: list backup jobs, executions and snapshots, run or pause backups, test connections and, with the right permission level, create, edit and restore backups.",
+    "category": "cloud-and-infrastructure",
+    "language": "TypeScript",
+    "provider": "Backify",
+    "tags": [
+      "backup",
+      "restore",
+      "database",
+      "remote"
+    ],
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://srv.backify.app/mcp"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Askfirst",
     "url": "https://getaskfirst.com/docs",
     "description": "Hosted MCP server that lets an agent ask opted-in people by email to approve or deny an action, and returns their decision and note to the agent.",
