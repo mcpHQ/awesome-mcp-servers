@@ -23712,6 +23712,35 @@
     "backing": "community"
   },
   {
+    "name": "CanvasKeep MCP",
+    "url": "https://canvaskeep.com/mcp",
+    "description": "Generates Excalidraw diagrams from nodes and edges with auto-layout and reads, edits and saves them in a CanvasKeep workspace.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "CanvasKeep",
+    "tags": [
+      "excalidraw",
+      "diagrams",
+      "whiteboard"
+    ],
+    "repository": "https://github.com/CanvasKeep/canvaskeep-mcp",
+    "license": "MIT",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "canvaskeep-mcp",
+      "env": {
+        "CANVASKEEP_API_KEY": "YOUR_CANVASKEEP_API_KEY"
+      }
+    },
+    "auth": [
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "socrata-mcp",
     "url": "https://github.com/Kopachelli/socrata-mcp",
     "description": "Query 88 Socrata government open-data portals through one server: discover datasets, inspect schemas, and run SoQL queries. Free upstream APIs, no keys or accounts.",

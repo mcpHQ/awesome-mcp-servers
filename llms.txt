@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1813 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1814 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -591,6 +591,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Calorie Cub](https://caloriecub.com/calorie-tracker-mcp-server): Log meals, calories, and macros in a private food diary backed by USDA data and menus from 70+ US restaurant chains. (TypeScript, vendor)
 - [Campfire SMS](https://github.com/campfiresms/campfire-mcp): Two-way SMS bridge for coding agents: the agent texts you when it finishes or is blocked and reads your SMS replies. (Python, vendor)
 - [Can](https://can.zeeland.studio/mcp): Local-first infinite canvas for macOS and web with an official MCP server for creating boards, reading selected cards, editing notes, and building mind maps and flowcharts. (TypeScript, vendor)
+- [CanvasKeep MCP](https://canvaskeep.com/mcp): Generates Excalidraw diagrams from nodes and edges with auto-layout and reads, edits and saves them in a CanvasKeep workspace. (TypeScript, vendor)
 - [Carbon](https://github.com/CarbonDataSolutions/carbon-mcp): Hire skills-assessed data professionals from any MCP host. Post your role free. Hosted Streamable HTTP server with OAuth. (Other, vendor)
 - [CareerBoom](https://careerboom.ai/en/us/features/mcp-connect): Job search workspace exposing 93 tools for job search, ATS resume and cover letter tailoring, application tracking, interview calendars, job-search mailbox, and Auto Apply. (TypeScript, vendor)
 - [chat-export-mcp](https://github.com/martincrescenzo-dotcom/chat-export-mcp): Reads local WhatsApp, Telegram, Discord, ChatGPT, Claude, and Claude Code chat exports offline, with search, per-sender stats, and printable HTML transcripts. (Python)
