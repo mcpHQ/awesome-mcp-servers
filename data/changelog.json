@@ -21,11 +21,19 @@
         "backing": "vendor"
       },
       {
+        "name": "Adgent",
+        "backing": "vendor"
+      },
+      {
         "name": "AdsCrawl",
         "backing": "vendor"
       },
       {
         "name": "Agent Accessibility Auditor MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Agent Native (anc.dev)",
         "backing": "vendor"
       },
       {
@@ -38,6 +46,10 @@
       },
       {
         "name": "Agnost AI",
+        "backing": "vendor"
+      },
+      {
+        "name": "AI CAD Hub MCP",
         "backing": "vendor"
       },
       {
@@ -81,11 +93,19 @@
         "backing": "vendor"
       },
       {
+        "name": "Appcanto",
+        "backing": "vendor"
+      },
+      {
         "name": "Apps66 Tools MCP",
         "backing": "vendor"
       },
       {
         "name": "Askfirst",
+        "backing": "vendor"
+      },
+      {
+        "name": "AskingFate",
         "backing": "vendor"
       },
       {
@@ -161,6 +181,10 @@
         "backing": "vendor"
       },
       {
+        "name": "BlueChatBox",
+        "backing": "vendor"
+      },
+      {
         "name": "BookWithHuman",
         "backing": "vendor"
       },
@@ -201,7 +225,15 @@
         "backing": "vendor"
       },
       {
+        "name": "CanvasKeep MCP",
+        "backing": "vendor"
+      },
+      {
         "name": "Card Weather",
+        "backing": "vendor"
+      },
+      {
+        "name": "CastTranscript MCP",
         "backing": "vendor"
       },
       {
@@ -393,6 +425,10 @@
         "backing": "vendor"
       },
       {
+        "name": "FinancialDataAPIs",
+        "backing": "vendor"
+      },
+      {
         "name": "FindMyBedding",
         "backing": "vendor"
       },
@@ -442,6 +478,10 @@
       },
       {
         "name": "FoxAway",
+        "backing": "vendor"
+      },
+      {
+        "name": "FoxPlug free tools",
         "backing": "vendor"
       },
       {
@@ -657,6 +697,10 @@
         "backing": "vendor"
       },
       {
+        "name": "IP2Location.io MCP Server",
+        "backing": "vendor"
+      },
+      {
         "name": "IQInsight MCP",
         "backing": "vendor"
       },
@@ -758,6 +802,10 @@
       },
       {
         "name": "Lodol",
+        "backing": "vendor"
+      },
+      {
+        "name": "Longevity World Cup",
         "backing": "vendor"
       },
       {
@@ -1002,6 +1050,10 @@
       },
       {
         "name": "Pluribotica",
+        "backing": "vendor"
+      },
+      {
+        "name": "PNL",
         "backing": "vendor"
       },
       {
@@ -1313,6 +1365,10 @@
         "backing": "vendor"
       },
       {
+        "name": "SpideyData MCP Server",
+        "backing": "vendor"
+      },
+      {
         "name": "SriLaws",
         "backing": "vendor"
       },
@@ -1401,6 +1457,14 @@
         "backing": "vendor"
       },
       {
+        "name": "Tentek Image Generator",
+        "backing": "vendor"
+      },
+      {
+        "name": "Tentek Poster",
+        "backing": "vendor"
+      },
+      {
         "name": "TestedPromos",
         "backing": "vendor"
       },
@@ -1426,6 +1490,10 @@
       },
       {
         "name": "TiHub",
+        "backing": "vendor"
+      },
+      {
+        "name": "ToolTattle",
         "backing": "vendor"
       },
       {
@@ -1470,6 +1538,10 @@
       },
       {
         "name": "Typeza",
+        "backing": "vendor"
+      },
+      {
+        "name": "Van Born Labs",
         "backing": "vendor"
       },
       {
@@ -1533,11 +1605,19 @@
         "backing": "vendor"
       },
       {
+        "name": "Wordstat Bridge",
+        "backing": "vendor"
+      },
+      {
         "name": "Workplace Program Detector MCP",
         "backing": "vendor"
       },
       {
         "name": "X Brand Presence Mapper MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "x402 Conformance",
         "backing": "vendor"
       },
       {

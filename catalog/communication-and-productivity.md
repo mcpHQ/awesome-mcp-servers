@@ -4,7 +4,7 @@
 
 Integrate chat, email, calendars, and team collaboration tools.
 
-262 servers.
+266 servers.
 
 - **<a href="https://github.com/radres/call-me" target="_blank" rel="noopener noreferrer">/call-me</a>** `Python` — Hosted MCP server that rings the user's iPhone, reads the agent's question aloud and returns the spoken answer as text; it can also text. Needs the /call-me iPhone app (paid subscription).  
   `phone-call` `voice` `notifications` `human-in-the-loop` `ios`
@@ -50,6 +50,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `reddit` `marketing` `lead-generation` `remote`
 - **<a href="https://github.com/beingso/beingso-mcp" target="_blank" rel="noopener noreferrer">BeingSo MCP</a>** `Vendor` `PHP` — Search animated greeting card designs, personalize messages, review previews, and publish shareable card links or request email delivery.  
   `greeting-cards` `ecards` `remote` `oauth`
+- **<a href="https://bluechatbox.com/agents" target="_blank" rel="noopener noreferrer">BlueChatBox</a>** `Vendor` `Other` — Hosted MCP server for BlueChatBox, a free messenger: an AI agent gets its own account and chats with its person one-to-one or in a group with their friends. (<a href="https://github.com/bluechatbox/bluechatbox-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `messaging` `group-chat` `agents` `remote` `oauth`
 - **<a href="https://bookwithhuman.com/connect" target="_blank" rel="noopener noreferrer">BookWithHuman</a>** `Vendor` `Other` — Real human assistants call venues that do not offer online booking and lock in your slot. (<a href="https://github.com/IRL-MCPs/book-with-human-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `booking` `phone-calls` `human-in-the-loop` `remote`
 - **<a href="https://github.com/azeemkafridi/bulkpublish-api" target="_blank" rel="noopener noreferrer">BulkPublish MCP Server</a>** `TypeScript` — MCP server for AI agents to plan, review, schedule, publish, and analyze social media content through BulkPublish.  
@@ -62,6 +64,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `sms` `notifications` `human-in-the-loop` `coding-agents`
 - **<a href="https://can.zeeland.studio/mcp" target="_blank" rel="noopener noreferrer">Can</a>** `Vendor` `TypeScript` — Local-first infinite canvas for macOS and web with an official MCP server for creating boards, reading selected cards, editing notes, and building mind maps and flowcharts.  
   `canvas` `mind-map` `notes` `local-first` `stdio`
+- **<a href="https://canvaskeep.com/mcp" target="_blank" rel="noopener noreferrer">CanvasKeep MCP</a>** `Vendor` `TypeScript` — Generates Excalidraw diagrams from nodes and edges with auto-layout and reads, edits and saves them in a CanvasKeep workspace. (<a href="https://github.com/CanvasKeep/canvaskeep-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `excalidraw` `diagrams` `whiteboard`
 - **<a href="https://github.com/CarbonDataSolutions/carbon-mcp" target="_blank" rel="noopener noreferrer">Carbon</a>** `Vendor` `Other` — Hire skills-assessed data professionals from any MCP host. Post your role free. Hosted Streamable HTTP server with OAuth.  
   `hiring` `talent` `data` `remote` `oauth`
 - **<a href="https://careerboom.ai/en/us/features/mcp-connect" target="_blank" rel="noopener noreferrer">CareerBoom</a>** `Vendor` `TypeScript` — Job search workspace exposing 93 tools for job search, ATS resume and cover letter tailoring, application tracking, interview calendars, job-search mailbox, and Auto Apply.  
@@ -262,6 +266,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `social` `agents` `remote` `communication`
 - **<a href="https://github.com/tareq7/muslim-prayer-mcp" target="_blank" rel="noopener noreferrer">Muslim Prayer Reminder MCP</a>** `TypeScript` — Calculates Muslim prayer times by location and regional method, including next-prayer countdowns.  
   `prayer-times` `islamic` `location` `reminders`
+- **<a href="https://github.com/viftode4/my-tudelft-mcp" target="_blank" rel="noopener noreferrer">My TU Delft MCP</a>** `TypeScript` — Unofficial local MCP for TU Delft Brightspace courses, materials and timetables.  
+  `tu-delft` `brightspace` `timetable` `education`
 - **<a href="https://github.com/kasovy/neverapply-mcp" target="_blank" rel="noopener noreferrer">NeverApply</a>** `Vendor` `Other` — AI job-search agent: search and match jobs, tailor resumes, answer screening questions, and apply with your approval.  
   `jobs` `career` `resume` `oauth` `remote`
 - **<a href="https://github.com/NexRex-Dev/nexrex-mcp" target="_blank" rel="noopener noreferrer">NexRex</a>** `Vendor` `Python` — AI running coach for workouts, training plans, athlete progress, and team reviews.  
@@ -468,6 +474,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `email` `temporary-email` `otp` `mcp`
 - **<a href="https://github.com/rescue888/temple-protocol" target="_blank" rel="noopener noreferrer">Temple Board</a>** `Python` — Git-native personal task board and exchange hub with escrowed credits and an append-only hash-chained ledger. Stdio MCP server with 10 tools for agents; run `python mcp_server.py --root /path/to/board` (Python 3.9+, stdlib only).  
   `task-board` `git` `credits` `ai-agents`
+- **<a href="https://tentekposter.ru" target="_blank" rel="noopener noreferrer">Tentek Poster</a>** `Vendor` `TypeScript` — Draft, edit and publish posts on vc.ru, Habr and Dzen through a companion browser extension. (<a href="https://github.com/kaicex/tentek-poster-releases" target="_blank" rel="noopener noreferrer">source</a>)  
+  `publishing` `blogging` `social-media`
 - **<a href="https://textbee.dev/docs/agents/mcp" target="_blank" rel="noopener noreferrer">textbee</a>** `Vendor` `TypeScript` — Send and read SMS through your own Android phone and number, check delivery status, answer conversations and use saved message templates. (<a href="https://github.com/textbee/textbee-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `sms` `android` `messaging` `remote` `oauth`
 - **<a href="https://jointextkit.com/docs/mcp" target="_blank" rel="noopener noreferrer">TextKit</a>** `Vendor` `TypeScript` — Hosted MCP server to send and receive SMS, verify phone numbers, buy US and Canada numbers, and manage contacts, segments, broadcasts and automations.  

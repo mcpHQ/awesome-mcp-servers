@@ -4,12 +4,14 @@
 
 Repositories, CI/CD, observability, and coding workflows for software teams.
 
-190 servers.
+193 servers.
 
 - **<a href="https://github.com/harness/mcp-server" target="_blank" rel="noopener noreferrer">Harness MCP Server</a>** `Vendor` `TypeScript` — Official Harness.io MCP server for CI/CD pipelines, deployments, GitOps, and platform engineering workflows.  
   `harness` `cicd` `devops`
 - **<a href="https://www.a1.gallery/mcp" target="_blank" rel="noopener noreferrer">A1 Gallery</a>** `Vendor` `TypeScript` — Search a hand-picked gallery of real live websites for design references: sections, full pages, fonts, font pairings, and colours, type sizes, and spacing measured off each live page. (<a href="https://github.com/a1-gallery/a1-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `design` `ui` `websites` `fonts` `remote`
+- **<a href="https://anc.dev/mcp-skill" target="_blank" rel="noopener noreferrer">Agent Native (anc.dev)</a>** `Vendor` `TypeScript` — Score websites and CLI tools against the agent-native standard, read stored scorecards, and browse principles, spec sections, and leaderboards. (<a href="https://github.com/brettdavies/agentnative-site" target="_blank" rel="noopener noreferrer">source</a>)  
+  `agent-native` `website-audit` `cli` `scorecards` `developer-tools`
 - **<a href="https://github.com/vostride/agent-qa" target="_blank" rel="noopener noreferrer">Agent QA</a>** `Vendor` `TypeScript` — Run natural-language web and mobile regression tests with persistent test memory through CLI and MCP interfaces.  
   `testing` `regression` `browser` `mobile` `mcp`
 - **<a href="https://github.com/elfovo/agent-chain-doctor" target="_blank" rel="noopener noreferrer">agent-chain-doctor</a>** `Python` — Read-only diagnostic that inspects the scheduler config (launchd, cron, systemd) and trace files of a scheduled AI agent and reports which of 30 silent-failure modes it is exposed to.  
@@ -22,6 +24,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `sandboxes` `agents` `developer-tools` `directory`
 - **<a href="https://agenttaskatlas.com/mcp" target="_blank" rel="noopener noreferrer">AgentTask Atlas</a>** `Vendor` `TypeScript` — Read-only, no-auth search over a curated catalog of MCP servers and Agent Skills organized by dev task, each with a one-line verdict, install command and source link.  
   `directory` `discovery` `devtools` `remote`
+- **<a href="https://aicadhub.com/mcp" target="_blank" rel="noopener noreferrer">AI CAD Hub MCP</a>** `Vendor` `TypeScript` — Local MCP server that generates watertight STL, STEP, SVG and DXF parts, plus a hosted endpoint for CAD math, Gridfinity sizing, fastener clearances, prompt parsing, and SVG-to-DXF conversion. (<a href="https://github.com/ACs-del/aicad-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `cad` `3d-printing` `stl` `step` `dxf`
 - **<a href="https://github.com/purge-unlimited/ai-review" target="_blank" rel="noopener noreferrer">AI Review</a>** `JavaScript` — Zero-dependency MCP server that asks a second cloud or local OpenAI-compatible model for independent code review, architectural scrutiny, and second opinions.  
   `mcp` `code-review` `second-opinion` `llm` `stdio`
 - **<a href="https://287523023qq-hue.github.io/ai-slop-ui-auditor/" target="_blank" rel="noopener noreferrer">AI Slop UI Auditor</a>** `Python` — Local and hosted MCP server that audits HTML, React, TSX, and Tailwind UI code against 12 anti-AI-slop design rules and WCAG 2.2 AA contrast ratios. (<a href="https://github.com/287523023qq-hue/ai-slop-ui-auditor" target="_blank" rel="noopener noreferrer">source</a>)  
@@ -130,6 +134,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `gateway` `self-hosted` `agents` `audit`
 - **<a href="https://flareapp.io/docs/flare/general/our-mcp-server" target="_blank" rel="noopener noreferrer">Flare</a>** `Vendor` `PHP` — Investigate, resolve, snooze and assign errors, search logs, and find slow routes, queries and jobs in Flare, Spatie's error tracking and performance monitoring for Laravel and PHP.  
   `error-tracking` `observability` `laravel` `php` `oauth`
+- **<a href="https://foxplug.com/tools/" target="_blank" rel="noopener noreferrer">FoxPlug free tools</a>** `Vendor` `Other` — 14 keyless tools for shipping software: changelog from a GitHub repo, changelog grader, Show HN title check, pre-launch site check, launch directories, churn and downtime math. Fixed rules.  
+  `changelog` `launch` `calculators` `read-only` `remote`
 - **<a href="https://github.com/pacocartones/free-llm-api-hub/tree/main/packages/mcp" target="_blank" rel="noopener noreferrer">Free LLM API Hub</a>** `Vendor` `JavaScript` — Read-only MCP server over an open dataset of free-tier and trial-credit LLM API providers, each entry dated and sourced to the provider's docs. (<a href="https://github.com/pacocartones/free-llm-api-hub" target="_blank" rel="noopener noreferrer">source</a>)  
   `llm` `free-tier` `datasets` `read-only`
 - **<a href="https://github.com/johannschiffer/genesis-blackbox" target="_blank" rel="noopener noreferrer">genesis-blackbox</a>** `Python` — Deterministic runtime flight recorder, AST blast-radius analyzer, and causal crash compiler for AI-assisted engineering.  

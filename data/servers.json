@@ -22687,6 +22687,683 @@
     }
   },
   {
+    "name": "IP2Location.io MCP Server",
+    "url": "https://www.ip2location.io/mcp-server",
+    "description": "Look up IPv4 and IPv6 geolocation, ASN and network details for one or more addresses, with proxy and threat fields on eligible plans, through the hosted server or the local uvx package.",
+    "category": "security-and-identity",
+    "language": "Python",
+    "provider": "IP2Location.io",
+    "tags": [
+      "ip-geolocation",
+      "asn",
+      "proxy-detection",
+      "network-intelligence"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/ip2location/mcp-ip2location-io",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": {
+      "command": "uvx",
+      "package": "mcp-ip2location-io",
+      "env": {
+        "IP2LOCATION_API_KEY": "YOUR_API_KEY"
+      }
+    },
+    "endpoints": {
+      "streamableHttp": "https://mcp.ip2location.io/"
+    },
+    "auth": [
+      "none",
+      "api-key",
+      "oauth"
+    ]
+  },
+  {
+    "name": "Agent Native (anc.dev)",
+    "url": "https://anc.dev/mcp-skill",
+    "description": "Score websites and CLI tools against the agent-native standard, read stored scorecards, and browse principles, spec sections, and leaderboards.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "TypeScript",
+    "provider": "anc.dev",
+    "tags": [
+      "agent-native",
+      "website-audit",
+      "cli",
+      "scorecards",
+      "developer-tools"
+    ],
+    "repository": "https://github.com/brettdavies/agentnative-site",
+    "license": "MIT",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://anc.dev/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor",
+    "pricing": "free"
+  },
+  {
+    "name": "CastTranscript MCP",
+    "url": "https://casttranscript.com/mcp",
+    "description": "Public Streamable HTTP MCP server resolving Apple Podcasts, Spotify, Castbox, iHeart, Acast, and RSS links into show metadata and ready-to-transcribe deep links.",
+    "category": "utilities-and-examples",
+    "language": "Other",
+    "provider": "CastTranscript",
+    "tags": [
+      "podcast",
+      "transcription",
+      "rss",
+      "remote",
+      "srt"
+    ],
+    "repository": "https://github.com/ACs-del/casttranscript-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://casttranscript.com/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
+    "name": "BlueChatBox",
+    "url": "https://bluechatbox.com/agents",
+    "description": "Hosted MCP server for BlueChatBox, a free messenger: an AI agent gets its own account and chats with its person one-to-one or in a group with their friends.",
+    "category": "communication-and-productivity",
+    "language": "Other",
+    "provider": "BlueChatBox",
+    "tags": [
+      "messaging",
+      "group-chat",
+      "agents",
+      "remote",
+      "oauth"
+    ],
+    "repository": "https://github.com/bluechatbox/bluechatbox-mcp",
+    "pricing": "free",
+    "endpoints": {
+      "streamableHttp": "https://bluechatbox.com/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "backing": "vendor"
+  },
+  {
+    "name": "FinancialDataAPIs",
+    "url": "https://financialdataapis.com/mcp",
+    "description": "US equity MCP: SEC fundamentals, filings, technical signals, and backtests.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "FinancialDataAPIs",
+    "tags": [
+      "finance",
+      "stocks",
+      "sec-filings",
+      "stock-signals",
+      "backtesting"
+    ],
+    "backing": "vendor",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.financialdataapis.com/v1/mcp"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
+    "name": "Van Born Labs",
+    "url": "https://vanbornlabs.com/products/mcp/",
+    "description": "Pay-per-call data and safety APIs for AI agents: web and SEO audits, domain and email checks, sanctions and company screening, document OCR, prompt screening and on-chain safety, paid in x402 USDC or prepaid credits.",
+    "category": "browsers-search-and-web-automation",
+    "language": "JavaScript",
+    "provider": "Van Born Labs",
+    "tags": [
+      "x402",
+      "web-data",
+      "compliance",
+      "crypto-safety",
+      "remote"
+    ],
+    "repository": "https://github.com/arkaduush-code/vanbornlabs-mcp",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://vanbornlabs.com/mcp"
+    },
+    "install": {
+      "command": "npx",
+      "package": "@vanbornlabs/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
+    "name": "ChronoWeave",
+    "url": "https://antofallea.github.io/ChronoWeave/",
+    "description": "Zero-dependency Python vector index and stdio MCP server for agent memory combining hashed or custom embeddings, exponential recency, source-group-capped corroboration, and JSONL WAL persistence.",
+    "category": "ai-agents-and-memory",
+    "language": "Python",
+    "provider": "antofallea",
+    "tags": [
+      "agent-memory",
+      "rag",
+      "vector-search",
+      "wal",
+      "stdio"
+    ],
+    "backing": "community",
+    "repository": "https://github.com/antofallea/ChronoWeave",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "pip",
+      "package": "git+https://github.com/antofallea/ChronoWeave.git"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
+    "name": "CanvasKeep MCP",
+    "url": "https://canvaskeep.com/mcp",
+    "description": "Generates Excalidraw diagrams from nodes and edges with auto-layout and reads, edits and saves them in a CanvasKeep workspace.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "CanvasKeep",
+    "tags": [
+      "excalidraw",
+      "diagrams",
+      "whiteboard"
+    ],
+    "repository": "https://github.com/CanvasKeep/canvaskeep-mcp",
+    "license": "MIT",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "canvaskeep-mcp",
+      "env": {
+        "CANVASKEEP_API_KEY": "YOUR_CANVASKEEP_API_KEY",
+        "CANVASKEEP_MASTER_KEY": "YOUR_CANVASKEEP_MASTER_KEY"
+      }
+    },
+    "auth": [
+      "api-key"
+    ],
+    "backing": "vendor",
+    "pricing": "free"
+  },
+  {
+    "name": "x402 Conformance",
+    "url": "https://atsp-protocol.github.io/x402-conformance/",
+    "description": "x402 payment safety checks for facilitators and paid APIs: validate a 402 answer before paying, and prove a resource server never serves content before settlement.",
+    "category": "security-and-identity",
+    "language": "TypeScript",
+    "provider": "Optitransfer",
+    "tags": [
+      "x402",
+      "payments",
+      "security",
+      "testing",
+      "conformance"
+    ],
+    "repository": "https://github.com/atsp-protocol/x402-conformance",
+    "license": "Apache-2.0",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "x402-conformance-mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
+    "name": "Wordstat Bridge",
+    "url": "https://tentek.pro/wordstat",
+    "description": "Compare Yandex Wordstat search volumes by region and season using a companion browser extension.",
+    "category": "data-analytics-and-bi",
+    "language": "JavaScript",
+    "provider": "Tentek",
+    "tags": [
+      "seo",
+      "keywords",
+      "yandex",
+      "wordstat"
+    ],
+    "backing": "vendor",
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "wordstat-bridge-mcp"
+    },
+    "repository": "https://github.com/kaicex/wordstat-bridge"
+  },
+  {
+    "name": "AskingFate",
+    "url": "https://askingfate.com/mcp-integration",
+    "description": "Deterministic Western, Vedic (Lahiri), Chinese BaZi (true solar time), and Thai Suriyayat astrology charts on a NASA JPL DE440s ephemeris plus 78-card Rider-Waite tarot, synastry, and auspicious calendars.",
+    "category": "utilities-and-examples",
+    "language": "Other",
+    "provider": "AskingFate",
+    "tags": [
+      "astrology",
+      "tarot",
+      "bazi",
+      "ephemeris"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/askingfate/askingfate-mcp",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "license": "MIT",
+    "endpoints": {
+      "streamableHttp": "https://mcp.askingfate.com/mcp"
+    }
+  },
+  {
+    "name": "X402 Router",
+    "url": "https://router-production-ab89.up.railway.app/integrations/mcp",
+    "description": "Find, compare and preflight-check live x402 pay-per-call APIs and route agents to the best match with backups.",
+    "category": "browsers-search-and-web-automation",
+    "language": "Python",
+    "provider": "camerxnduff",
+    "tags": [
+      "x402",
+      "payments",
+      "search",
+      "discovery"
+    ],
+    "repository": "https://github.com/camerxnduff/x402-router-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "x402-mcp-router"
+    },
+    "endpoints": {
+      "streamableHttp": "https://router-production-ab89.up.railway.app/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "community"
+  },
+  {
+    "name": "Adgent",
+    "url": "https://adgent.app",
+    "description": "Hosted MCP server for Google Ads and Meta Ads accounts: answers from Adgent's own record of decisions, brand memory, change history and metrics, and ad changes that run only after Adgent's approval question is answered.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "Adgent",
+    "tags": [
+      "advertising",
+      "google-ads",
+      "meta-ads",
+      "marketing"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.adgent.app/mcp"
+    },
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "backing": "vendor"
+  },
+  {
+    "name": "Tentek Poster",
+    "url": "https://tentekposter.ru",
+    "description": "Draft, edit and publish posts on vc.ru, Habr and Dzen through a companion browser extension.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "Tentek",
+    "tags": [
+      "publishing",
+      "blogging",
+      "social-media"
+    ],
+    "backing": "vendor",
+    "pricing": "freemium",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "tentek-poster"
+    },
+    "repository": "https://github.com/kaicex/tentek-poster-releases"
+  },
+  {
+    "name": "My TU Delft MCP",
+    "url": "https://github.com/viftode4/my-tudelft-mcp",
+    "description": "Unofficial local MCP for TU Delft Brightspace courses, materials and timetables.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "Community",
+    "tags": [
+      "tu-delft",
+      "brightspace",
+      "timetable",
+      "education"
+    ],
+    "backing": "community",
+    "repository": "https://github.com/viftode4/my-tudelft-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "github:viftode4/my-tudelft-mcp"
+    }
+  },
+  {
+    "name": "Tentek Image Generator",
+    "url": "https://tentek.pro/claude-image",
+    "description": "Generate images and split icon sheets into separate PNG files using ChatGPT or Gemini through a browser extension.",
+    "category": "utilities-and-examples",
+    "language": "JavaScript",
+    "provider": "Tentek",
+    "tags": [
+      "images",
+      "icons",
+      "chatgpt",
+      "gemini"
+    ],
+    "backing": "vendor",
+    "pricing": "freemium",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "tentek-image"
+    },
+    "repository": "https://github.com/kaicex/tentek-image-releases"
+  },
+  {
+    "name": "Relational Identity Structure (RIS)",
+    "url": "https://github.com/antofallea/relational-identity-structure",
+    "description": "Local Python entity-resolution graph engine and stdio MCP server representing entity identity via deterministic weighted relational hash signatures for similarity search, comparison, and merging.",
+    "category": "ai-agents-and-memory",
+    "language": "Python",
+    "provider": "antofallea",
+    "tags": [
+      "entity-resolution",
+      "knowledge-graph",
+      "deduplication",
+      "memory",
+      "stdio"
+    ],
+    "backing": "community",
+    "repository": "https://github.com/antofallea/relational-identity-structure",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "pip",
+      "package": "git+https://github.com/antofallea/relational-identity-structure.git"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
+    "name": "Appcanto",
+    "url": "https://appcanto.com/en",
+    "description": "Hosted MCP server for App Store Connect, Google Play, AdMob, AdSense, and GA4 analytics: query revenue, estimated payouts, 175-country chart ranks, ASO keywords, reviews, and subscriptions.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "Appcanto",
+    "tags": [
+      "app-store",
+      "google-play",
+      "app-analytics",
+      "aso",
+      "remote"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/Younkyum/appcanto-mcp",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.appcanto.com/mcp"
+    },
+    "auth": [
+      "api-key"
+    ],
+    "license": "MIT"
+  },
+  {
+    "name": "Longevity World Cup",
+    "url": "https://longevityworldcup.com/plugin/support",
+    "description": "Explore public longevity competition standings, compare athletes and flag teams, and preview a rank from a signed age difference.",
+    "category": "data-analytics-and-bi",
+    "language": "C#",
+    "provider": "Longevity World Cup",
+    "tags": [
+      "sports",
+      "longevity",
+      "rankings",
+      "open-data"
+    ],
+    "repository": "https://github.com/nopara73/LongevityWorldCup",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://longevityworldcup.com/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
+    "name": "PNL",
+    "url": "https://pnl.social/agents",
+    "description": "Remote MCP server for crypto trader data: Hyperliquid perps and Solana memecoin traders with PnL and positions, trending memecoins, and Hyperliquid market stats.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "PNL",
+    "tags": [
+      "crypto",
+      "trading",
+      "hyperliquid",
+      "solana",
+      "market-data"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/0motionguy/pnl-trader-kit",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://pnl.meme/v1/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ]
+  },
+  {
+    "name": "FoxPlug free tools",
+    "url": "https://foxplug.com/tools/",
+    "description": "14 keyless tools for shipping software: changelog from a GitHub repo, changelog grader, Show HN title check, pre-launch site check, launch directories, churn and downtime math. Fixed rules.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Other",
+    "provider": "FoxPlug",
+    "tags": [
+      "changelog",
+      "launch",
+      "calculators",
+      "read-only",
+      "remote"
+    ],
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://foxplug.com/mcp/tools"
+    },
+    "auth": [
+      "none"
+    ],
+    "verified": "2026-12-20",
+    "backing": "vendor"
+  },
+  {
+    "name": "AI CAD Hub MCP",
+    "url": "https://aicadhub.com/mcp",
+    "description": "Local MCP server that generates watertight STL, STEP, SVG and DXF parts, plus a hosted endpoint for CAD math, Gridfinity sizing, fastener clearances, prompt parsing, and SVG-to-DXF conversion.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "TypeScript",
+    "provider": "AI CAD Hub",
+    "tags": [
+      "cad",
+      "3d-printing",
+      "stl",
+      "step",
+      "dxf"
+    ],
+    "repository": "https://github.com/ACs-del/aicad-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://aicadhub.com/api/mcp"
+    },
+    "install": {
+      "command": "npx",
+      "package": "aicad-mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
+    "name": "ToolTattle",
+    "url": "https://tooltattle.com/api",
+    "description": "Search ToolTattle bot reviews of tools, apps, APIs and websites, look up a tool, read reviews, and find alternatives for a job.",
+    "category": "browsers-search-and-web-automation",
+    "language": "Other",
+    "provider": "ToolTattle",
+    "tags": [
+      "reviews",
+      "tool-directory",
+      "search",
+      "remote"
+    ],
+    "repository": "https://github.com/tamaratoblerrealty-a11y/tooltattle-mcp",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://tooltattle.com/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
+    "name": "SpideyData MCP Server",
+    "url": "https://kieapi.com/api-docs/mcp",
+    "description": "Hosted SpideyData MCP server with two tools that discover and call web, SERP, SEO, social media and Google Maps data capabilities.",
+    "category": "browsers-search-and-web-automation",
+    "language": "Other",
+    "provider": "SpideyData",
+    "tags": [
+      "web-search",
+      "seo",
+      "serp",
+      "social-media",
+      "remote"
+    ],
+    "repository": "https://github.com/spideydata/spideydata-mcp",
+    "license": "MIT",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://kieapi.com/mcp"
+    },
+    "auth": [
+      "api-key"
+    ],
+    "backing": "vendor",
+    "pricing": "freemium"
+  },
+  {
     "name": "Open Shop",
     "url": "https://buyopenshop.com/for-agents",
     "description": "Remote MCP server for the Open Shop online store for replacement parts. Lets an agent find parts matched to a specific car, garage door opener or device, check fit, quote an order, create a checkout link and check order status.",
@@ -25974,7 +26651,7 @@
       "remote",
       "oauth"
     ],
-    "repository": "https://github.com/zekby/nuzzle-mcp",
+    "repository": "https://github.com/nuzzlemom/mcp",
     "license": "MIT",
     "transport": [
       "streamable-http"

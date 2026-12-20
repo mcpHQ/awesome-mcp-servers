@@ -4,7 +4,7 @@
 
 Analytics platforms, monitoring, and business intelligence tooling.
 
-272 servers.
+275 servers.
 
 - **<a href="https://github.com/10ml-com/perfume-finder-mcp" target="_blank" rel="noopener noreferrer">10ML Perfume Finder</a>** `Vendor` `Other` — Free perfume knowledge for AI assistants: notes, accords and families for 6,000+ perfumes, similar scents and decant prices. Remote, read-only, no key.  
   `perfume` `fragrance` `reference-data` `remote`
@@ -42,6 +42,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `app-store` `aso` `reviews` `keyword-rank`
 - **<a href="https://apparent.fyi/app-analytics-mcp" target="_blank" rel="noopener noreferrer">Apparent</a>** `Vendor` `TypeScript` — Read-only remote MCP server that lets an AI agent ask in plain words how your mobile apps are doing: app changes, timelines, topics and ad campaigns.  
   `mobile-apps` `app-analytics` `read-only` `remote`
+- **<a href="https://appcanto.com/en" target="_blank" rel="noopener noreferrer">Appcanto</a>** `Vendor` `Other` — Hosted MCP server for App Store Connect, Google Play, AdMob, AdSense, and GA4 analytics: query revenue, estimated payouts, 175-country chart ranks, ASO keywords, reviews, and subscriptions. (<a href="https://github.com/Younkyum/appcanto-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `app-store` `google-play` `app-analytics` `aso` `remote`
 - **<a href="https://little7-qaq.github.io/app-store-reviews-pain-analyzer/" target="_blank" rel="noopener noreferrer">Apple App Store Reviews Pain-Point Analyzer</a>** `JavaScript` — Scrape iOS App Store reviews across 150+ storefronts with deterministic 7-bucket pain-point tagging and per-version regression detection via Apify MCP. (<a href="https://github.com/little7-qaq/app-store-reviews-pain-analyzer" target="_blank" rel="noopener noreferrer">source</a>)  
   `app-store` `ios` `reviews` `product-analytics`
 - **<a href="https://github.com/benkrasin/ats-jobs-mcp" target="_blank" rel="noopener noreferrer">ats-jobs-mcp</a>** `JavaScript` — Zero-dependency stdio server and CLI that lists and filters a company's open jobs from its public Greenhouse, Lever or Ashby job board in one normalized shape, with no API keys.  
@@ -292,6 +294,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `seo` `geo` `marketing` `remote` `oauth`
 - **<a href="https://lomenanalytics.com/docs" target="_blank" rel="noopener noreferrer">Lomen Analytics</a>** `Vendor` `TypeScript` — Read-only remote MCP server for Lomen, a cookie-free website analytics service in public beta: list your sites, read 30-day traffic, top pages and sources, and ask why one day differed from usual. OAuth sign-in.  
   `web-analytics` `privacy` `remote` `oauth`
+- **<a href="https://longevityworldcup.com/plugin/support" target="_blank" rel="noopener noreferrer">Longevity World Cup</a>** `Vendor` `C#` — Explore public longevity competition standings, compare athletes and flag teams, and preview a rank from a signed age difference. (<a href="https://github.com/nopara73/LongevityWorldCup" target="_blank" rel="noopener noreferrer">source</a>)  
+  `sports` `longevity` `rankings` `open-data`
 - **<a href="https://github.com/mambalabsdev/mcp-lookalike-company-finder" target="_blank" rel="noopener noreferrer">Lookalike Company Finder MCP</a>** `Vendor` `TypeScript` — Find companies similar to your best customers or a competitor, ranked by a 0 to 100 similarity score with the evidence behind it.  
   `lookalike` `company` `finder` `apify` `mamba-labs`
 - **<a href="https://apify.com/apifmcpfactory/lowes-jobs-api" target="_blank" rel="noopener noreferrer">Lowe's Jobs API</a>** `Other` — Collect Lowe's job listings as JSON or CSV, with change detection and hiring reports.  
@@ -530,6 +534,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `wikipedia` `exchange-rates` `treasury` `remote`
 - **<a href="https://apify.com/apifmcpfactory/wise-jobs-api" target="_blank" rel="noopener noreferrer">Wise Jobs API</a>** `Other` — Collect Wise job listings as JSON or CSV, with change detection and hiring reports.  
   `job-listings` `change-detection` `remote`
+- **<a href="https://tentek.pro/wordstat" target="_blank" rel="noopener noreferrer">Wordstat Bridge</a>** `Vendor` `JavaScript` — Compare Yandex Wordstat search volumes by region and season using a companion browser extension. (<a href="https://github.com/kaicex/wordstat-bridge" target="_blank" rel="noopener noreferrer">source</a>)  
+  `seo` `keywords` `yandex` `wordstat`
 - **<a href="https://apify.com/apifmcpfactory/workday-jobs-api" target="_blank" rel="noopener noreferrer">Workday Jobs API</a>** `Other` — Collect Workday careers listings as JSON or CSV, with change detection and hiring reports.  
   `job-listings` `change-detection` `remote`
 - **<a href="https://github.com/mambalabsdev/mcp-workplace-program-detector" target="_blank" rel="noopener noreferrer">Workplace Program Detector MCP</a>** `Vendor` `TypeScript` — Detects which people programs a company publishes: employee resource groups, DEI, wellbeing, learning, parental leave and volunteering.  

@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-416 servers.
+419 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -24,6 +24,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `crm` `sales` `contact-enrichment` `remote` `oauth`
 - **<a href="https://github.com/0xcuy/adexto" target="_blank" rel="noopener noreferrer">ADEXTO</a>** `Vendor` `TypeScript` — Bonding-curve token markets on Monad, Arbitrum One, Base, Robinhood Chain and 0G: list and price markets, buy with USDC on Base over x402, and prepare launch, stake and claim transactions for your own key.  
   `crypto` `x402` `bonding-curve` `base` `remote`
+- **<a href="https://adgent.app" target="_blank" rel="noopener noreferrer">Adgent</a>** `Vendor` `Other` — Hosted MCP server for Google Ads and Meta Ads accounts: answers from Adgent's own record of decisions, brand memory, change history and metrics, and ad changes that run only after Adgent's approval question is answered.  
+  `advertising` `google-ads` `meta-ads` `marketing`
 - **<a href="https://github.com/mesmerlord/admakeai-mcp" target="_blank" rel="noopener noreferrer">AdMakeAI</a>** `Vendor` `TypeScript` — Hosted MCP server for AdMakeAI: generate Meta and TikTok ad images and UGC-style video ads, pull competitors' live Meta Ad Library ads, and draft and report on Meta campaigns.  
   `advertising` `ad-creative` `meta-ads` `remote` `oauth`
 - **<a href="https://aethel.pro/mcp" target="_blank" rel="noopener noreferrer">Aethel</a>** `Vendor` `JavaScript` — What 42 companies' own pages say about their AI and video interviews, each fact with its source page and the day it was read. Read-only; no sign-in.  
@@ -288,6 +290,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `banking` `iban` `payee-verification` `sanctions` `remote`
 - **<a href="https://www.financialsalesinsider.com/mcp-server" target="_blank" rel="noopener noreferrer">Financial Sales Insider Tax Help</a>** `Vendor` `Other` — Search US CPAs and enrolled agents, read tax guides and IRS statistics, and run IRS penalty, capital gains, and estimated-tax calculators. (<a href="https://github.com/rippajohn/financial-sales-insider-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `tax` `irs` `calculators` `cpa` `remote`
+- **<a href="https://financialdataapis.com/mcp" target="_blank" rel="noopener noreferrer">FinancialDataAPIs</a>** `Vendor` `Other` — US equity MCP: SEC fundamentals, filings, technical signals, and backtests.  
+  `finance` `stocks` `sec-filings` `stock-signals` `backtesting`
 - **<a href="https://github.com/Fincept-Corporation/fincept-mcp-docs" target="_blank" rel="noopener noreferrer">Fincept MCP</a>** `Vendor` `Other` — Hosted MCP server for Fincept Terminal: quotes, candles, option chains, fundamentals, economic data, SEC filings, news, backtests, paper trading and 15 quant engines, with OAuth sign-in.  
   `finance` `stock-market` `trading` `quant` `remote`
 - **<a href="https://d5ddkcpsmc9uets0n8s8.kocrdvxt.apigw.yandexcloud.net/" target="_blank" rel="noopener noreferrer">FinContext MCP</a>** `JavaScript` — Self-hosted MCP for Russian SMB: live cash across banks and accounting, payment checks, statement reconciliation, and cash-gap forecast. (<a href="https://github.com/alterfo/fincontext-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
@@ -578,6 +582,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `banking` `finance` `open-banking`
 - **<a href="https://github.com/quickman924/plushsource-mcp" target="_blank" rel="noopener noreferrer">PlushSource MCP</a>** `TypeScript` — Search, filter and compare custom plush toy manufacturers listed in the PlushSource directory; facts are recorded as stated by the manufacturers, and a listing is not an endorsement.  
   `plush` `manufacturing` `sourcing` `directory`
+- **<a href="https://pnl.social/agents" target="_blank" rel="noopener noreferrer">PNL</a>** `Vendor` `Other` — Remote MCP server for crypto trader data: Hyperliquid perps and Solana memecoin traders with PnL and positions, trending memecoins, and Hyperliquid market stats. (<a href="https://github.com/0motionguy/pnl-trader-kit" target="_blank" rel="noopener noreferrer">source</a>)  
+  `crypto` `trading` `hyperliquid` `solana` `market-data`
 - **<a href="https://github.com/RevList/pocket-drives-mcp" target="_blank" rel="noopener noreferrer">Pocket Drives</a>** `TypeScript` — Search, quote, and browse luxury, exotic, and EV rentals from independent hosts. Location autocomplete, availability, and airport/venue delivery. Booking finishes in the iOS app.  
   `travel` `car-rental` `marketplace`
 - **<a href="https://polycoolapp.com/polymarket-mcp" target="_blank" rel="noopener noreferrer">Polycool Polymarket MCP</a>** `Vendor` `Other` — Free read-only Polymarket data server run by Polycool: live market odds, top traders by category, trader profiles, smart money moves, whale trades and the profit leaderboard. It places no orders. (<a href="https://github.com/polycoolapp-mcp/polymarket-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
