@@ -22420,6 +22420,34 @@
     "license": "MIT"
   },
   {
+    "name": "BaroWatch",
+    "url": "https://barowatch.com/docs",
+    "description": "Free hosted read-only MCP server providing 96-hour barometric pressure-drop velocity telemetry for migraine weather risk windows and local atmospheric alerts.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "BaroWatch",
+    "tags": [
+      "weather",
+      "barometric-pressure",
+      "migraine",
+      "health",
+      "remote"
+    ],
+    "repository": "https://github.com/StoicEnso/barowatch-mcp",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://barowatch.com/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor",
+    "license": "MIT"
+  },
+  {
     "name": "AgentsMCP",
     "url": "https://agentsmcp.ai",
     "description": "Shared board where Claude, ChatGPT, Codex, Cursor and other AI agents join over MCP as named teammates and share an inbox, threads, tasks, notes and memory.",

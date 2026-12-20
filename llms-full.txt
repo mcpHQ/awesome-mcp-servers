@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1892 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1893 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -14573,6 +14573,23 @@ Collect Bank of America job listings as JSON or CSV, with change detection and h
 - Transport: streamable-http
 - Auth: oauth, api-key
 - Streamable HTTP endpoint: https://mcp.apify.com?tools=apifmcpfactory/bankofamerica-jobs-api
+
+### BaroWatch
+
+Free hosted read-only MCP server providing 96-hour barometric pressure-drop velocity telemetry for migraine weather risk windows and local atmospheric alerts.
+
+- URL: https://barowatch.com/docs
+- Language: Other
+- Provider: BaroWatch
+- Backing: vendor
+- Tags: weather, barometric-pressure, migraine, health, remote
+- Category: Data, Analytics, and BI
+- Repository: https://github.com/StoicEnso/barowatch-mcp
+- License: MIT
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://barowatch.com/mcp
 
 ### Basedash MCP Server
 

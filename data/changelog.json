@@ -129,6 +129,10 @@
         "backing": "vendor"
       },
       {
+        "name": "BaroWatch",
+        "backing": "vendor"
+      },
+      {
         "name": "battle.training",
         "backing": "vendor"
       },
