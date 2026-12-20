@@ -336,7 +336,7 @@ Browse the web, scrape content, search, and automate browser interactions.
   `web-scraping` `data-extraction` `hosted` `oauth`
 - **<a href="https://github.com/tavily-ai/tavily-mcp" target="_blank" rel="noopener noreferrer">Tavily MCP Server</a>** `Vendor` `Python` — AI-native search and content extraction for research agents.  
   `search` `research` `agents`
-- **<a href="https://www.theseoagent.ai/connect/mcp" target="_blank" rel="noopener noreferrer">The SEO Agent MCP</a>** `Vendor` `TypeScript` — Technical SEO site audits, keyword planning, article generation, and CMS publishing workflows for AI assistants. (<a href="https://github.com/jeremy665/theseoagent-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+- **<a href="https://www.theseoagent.ai/connect/mcp" target="_blank" rel="noopener noreferrer">The SEO Agent MCP</a>** `Vendor` `TypeScript` — Technical SEO audits, keyword research, Search Console data, and CMS publishing for AI assistants, with free local audit tools and a hosted workspace. (<a href="https://github.com/jeremy665/theseoagent-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `seo` `search` `audit` `content`
 - **<a href="https://docs.tinyfish.ai/mcp-integration" target="_blank" rel="noopener noreferrer">TinyFish</a>** `Vendor` `TypeScript` — Hosted MCP server for live web search, reading pages as Markdown, and a web agent that runs multi-step tasks in a real browser. (<a href="https://github.com/tinyfish-io/tinyfish-mcp-server" target="_blank" rel="noopener noreferrer">source</a>)  
   `search` `web-fetch` `browser-automation` `remote`
