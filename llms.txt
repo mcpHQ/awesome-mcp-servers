@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1823 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1824 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1591,6 +1591,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Melso](https://docs.melso.ai/mcp/overview): OAuth-protected remote MCP for Spanish fiscal records, invoices, expenses and tax calendars in Melso. (Other, vendor)
 - [Metaintro Job Search](https://www.metaintro.com/developers/mcp): Search live jobs pulled straight from employer career sites, read postings, and see how employers hire and pay; free, no sign-in. (TypeScript, vendor)
 - [MimikFlow](https://mimikflow.com/features/mcp): Official hosted server for MimikFlow, an AI SDR: work hot leads (dated buying signals, post engagers, profile visitors), multichannel follow-up across LinkedIn, email and WhatsApp, who to call first, replies to approve and booked meetings. (Other, vendor)
+- [Mimon](https://getmimon.com/agents): Coordinated Creator launches for software on X: Brands follow their launches, results and Creators and set up launches; Creators see their offers, posts and earnings. (TypeScript, vendor)
 - [Mini Glass Bottle — Cosmetic & Perfume Packaging MCP](https://miniglassbottle.com/developers/): Search mini perfume sample bottles, glass vials, sprays, droppers, jars and skincare packaging, check MOQ and customization options, and prepare RFQ drafts. (Other, vendor)
 - [Moedux](https://www.moedux.com/llms.txt): Remote MCP for personal-finance diagnosis in Portuguese: from balance, monthly income and fixed expenses it projects your balance and the date your cash runs out (Mar Vermelho), without signup. (Go, vendor)
 - [MoltNode by Chord](https://github.com/tuantqse90/moltnode-mcp): Hosted MCP server with no API key: read 31 blockchains over JSON-RPC (Ethereum, Base, Arbitrum, Solana, Monad, Sui and more) and get DEX swap quotes with unsigned transactions via Chord. Non-custodial: the agent signs with its own key. (Other, vendor)

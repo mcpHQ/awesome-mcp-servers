@@ -21442,6 +21442,33 @@
     "backing": "community"
   },
   {
+    "name": "Mimon",
+    "url": "https://getmimon.com/agents",
+    "description": "Coordinated Creator launches for software on X: Brands follow their launches, results and Creators and set up launches; Creators see their offers, posts and earnings.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "Mimon",
+    "tags": [
+      "creators",
+      "marketing",
+      "launches",
+      "x",
+      "remote"
+    ],
+    "repository": "https://github.com/Codehagen/mimon-agent",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://getmimon.com/api/mcp"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "backing": "vendor",
+    "license": "MIT"
+  },
+  {
     "name": "NetAPI",
     "url": "https://netapi.com/help/mcp/",
     "description": "Hosted domain and IP intelligence: checks against a compromised list, keyword search over domains registered in the last 7 days, Top 1M ranks, TLD and registrar figures, and registrar, dates and reverse IP with an account.",

@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1823 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1824 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -22614,6 +22614,22 @@ Official hosted server for MimikFlow, an AI SDR: work hot leads (dated buying si
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://mimikflow.com/api/mcp
+
+### Mimon
+
+Coordinated Creator launches for software on X: Brands follow their launches, results and Creators and set up launches; Creators see their offers, posts and earnings.
+
+- URL: https://getmimon.com/agents
+- Language: TypeScript
+- Provider: Mimon
+- Backing: vendor
+- Tags: creators, marketing, launches, x, remote
+- Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/Codehagen/mimon-agent
+- License: MIT
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://getmimon.com/api/mcp
 
 ### Mini Glass Bottle — Cosmetic & Perfume Packaging MCP
 
