@@ -26071,7 +26071,7 @@ Official remote MCP server for Nuzzle Baby Tracker to read and log feeds, sleep,
 - Backing: vendor
 - Tags: baby-tracker, parenting, health, remote, oauth
 - Category: Utilities and Examples
-- Repository: https://github.com/zekby/nuzzle-mcp
+- Repository: https://github.com/nuzzlemom/mcp
 - License: MIT
 - Transport: streamable-http
 - Auth: oauth

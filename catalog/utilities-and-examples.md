@@ -154,7 +154,7 @@ Helpful utilities, templates, and starter servers for learning MCP.
   `nesting` `dxf` `svg` `laser-cutting` `cnc`
 - **<a href="https://nukebg.com/mcp-server" target="_blank" rel="noopener noreferrer">NukeBG</a>** `Vendor` `Other` — Official hosted server: remove image backgrounds, erase objects by description and upscale images 2x/4x; transparent PNG/WebP or marketplace-ready white. (<a href="https://github.com/nukebg/nukebg-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `image` `background-removal` `upscale` `remote`
-- **<a href="https://nuzzle.mom/en/mcp" target="_blank" rel="noopener noreferrer">Nuzzle Baby Tracker</a>** `Vendor` `TypeScript` — Official remote MCP server for Nuzzle Baby Tracker to read and log feeds, sleep, diapers, growth, and milestones over OAuth 2.1, plus a local CSV/ZIP export inspector. (<a href="https://github.com/zekby/nuzzle-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+- **<a href="https://nuzzle.mom/en/mcp" target="_blank" rel="noopener noreferrer">Nuzzle Baby Tracker</a>** `Vendor` `TypeScript` — Official remote MCP server for Nuzzle Baby Tracker to read and log feeds, sleep, diapers, growth, and milestones over OAuth 2.1, plus a local CSV/ZIP export inspector. (<a href="https://github.com/nuzzlemom/mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `baby-tracker` `parenting` `health` `remote` `oauth`
 - **<a href="https://github.com/shoka-jp/obd2-mcp" target="_blank" rel="noopener noreferrer">obd2-mcp</a>** `TypeScript` — Read OBD-II trouble codes, live data, and freeze frames through an ELM327 adapter, with a mock vehicle for testing.  
   `automotive` `obd2` `diagnostics`
