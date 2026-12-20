@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1862 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1863 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1807,6 +1807,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [BlenderAPI](https://blenderapi.com/mcp): Hosted MCP server that preflights, quotes and renders Blender .blend scenes with Cycles on cloud NVIDIA GPUs, with a hard spend cap per render and SHA-256 verified PNG or ZIP output. (Other, vendor)
 - [Born Then](https://bornthen.life/docs/mcp): Run a history life simulator that places a birth in any year from 1 CE to 2025, weighted by real human births. (TypeScript, vendor)
 - [Brass Perch](https://brassperch.com/mcp-guide): Remote Streamable HTTP and stdio MCP server for an anti-whale crypto mining economy on Base L2 with 14 tools for PoW arcade challenges, rig crafting, P2P market orders, and BaseScan-verified USDC proof of reserves. (JavaScript, vendor)
+- [CalcBasis](https://calcbasis.com): Open-source engineering calculation engine and MCP server with 960 calculations across fasteners, welds, piping, pressure vessels, structural steel and loads, with unit checking and standards citations. (Python)
 - [CardMove BaZi, Qi Men, I Ching & Almanac](https://nextmove.im/docs/en/features/open-api): Deterministic True Solar Time BaZi (Four Pillars), hourly Qi Men Dun Jia Nine Palaces, 64 I Ching hexagrams, and Chinese Lunar Almanac server verified against 22 astronomical test vectors. (JavaScript, vendor)
 - [CareClinic Health Tracker](https://github.com/tandemloop/careclinic_mcp): Track symptoms, mood, medications, and wellness patterns through a remote OAuth MCP server. (Other)
 - [Cazimi](https://cazimi.live/methodology#api): Remote read-only MCP server for planetary retrograde timing: station times for Mercury through Pluto to the minute (UTC), plus pre-shadow, post-shadow and cazimi dates, computed from NASA JPL's DE421 ephemeris. (Other, vendor)
