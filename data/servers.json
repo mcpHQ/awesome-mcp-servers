@@ -23040,6 +23040,38 @@
     "backing": "community"
   },
   {
+    "name": "CompanyGraph EU",
+    "url": "https://github.com/stephanet88/companygraph-eu",
+    "description": "Local MCP server and CLI for France SIRENE/RNE, BODACC insolvency, EU VIES VAT and GLEIF LEI company data with SHA-256 provenance hashes and watch diffs.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "CompanyGraph EU",
+    "tags": [
+      "company-registry",
+      "kyb",
+      "vat",
+      "vies",
+      "insolvency",
+      "lei",
+      "open-data",
+      "europe"
+    ],
+    "backing": "community",
+    "repository": "https://github.com/stephanet88/companygraph-eu",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "github:stephanet88/companygraph-eu"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "County X-Dates",
     "url": "https://countyxdates.com",
     "description": "Finds businesses whose insurance policy ends soon, with the current insurer and a call plan on every row, for commercial insurance agents.",
