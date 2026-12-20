@@ -1437,6 +1437,10 @@
         "backing": "vendor"
       },
       {
+        "name": "XRechnung Pro",
+        "backing": "vendor"
+      },
+      {
         "name": "YouTube Channel Stats Extractor MCP",
         "backing": "vendor"
       },
