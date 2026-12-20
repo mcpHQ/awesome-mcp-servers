@@ -24873,6 +24873,34 @@
     "backing": "vendor"
   },
   {
+    "name": "Vapor Browser",
+    "url": "https://vapor.town/browser",
+    "description": "A separate WebKit browser for coding agents on your Mac, with shared signed-in profiles, a handoff window for sign-ins, and built-in read and write actions for 13 sites such as LinkedIn, X, Reddit, and Google Search Console.",
+    "category": "browsers-search-and-web-automation",
+    "language": "Swift",
+    "provider": "Vapor",
+    "tags": [
+      "browser-automation",
+      "macos",
+      "webkit",
+      "signed-in-profiles"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/vaportown/vapor-browser",
+    "license": "source-available",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "vapor-browser"
+    },
+    "auth": [
+      "none"
+    ],
+    "verified": "2026-12-20"
+  },
+  {
     "name": "Wine Labs",
     "url": "https://github.com/imiraoui/winelabs-mcp",
     "description": "Fine-wine matching, market prices, auctions, merchant offers, and portfolio intelligence through a hosted MCP server; browser OAuth and account plans or credits apply.",

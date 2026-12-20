@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1813 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1814 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -423,6 +423,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [TubeText TikTok Transcripts & Video Breakdown](https://github.com/LMSlay/tubetext-mcp/tree/main/registry/tiktok-transcripts): TikTok video transcripts (captions or Whisper AI) plus AI hook, shot list and script breakdown. Hosted on Apify (OAuth), pay per result. (Other, vendor)
 - [TubeText YouTube Transcripts & Channel Analytics](https://github.com/LMSlay/tubetext-mcp/tree/main/registry/youtube-transcripts): YouTube transcripts from videos, Shorts, playlists or channels, plus channel and Social Blade stats. Hosted on Apify (OAuth), pay per result. (Other, vendor)
 - [UK Food Venue Finder](https://apify.com/apifmcpfactory/food-venue-review): Compare UK food venue samples and recheck a shortlist against official hygiene inspection records. (Other)
+- [Vapor Browser](https://vapor.town/browser): A separate WebKit browser for coding agents on your Mac, with shared signed-in profiles, a handoff window for sign-ins, and built-in read and write actions for 13 sites such as LinkedIn, X, Reddit, and Google Search Console. (Swift, vendor)
 - [Visdenda Free](https://github.com/Visdenda/mcp-free-bridge): anonymous SEO MCP (remote Streamable HTTP, no auth) + stdio bridge via npx @visdenda/mcp-free-bridge (TypeScript, vendor)
 - [Wall MCP for Independent Products](https://wall.sololemonx.com/en/mcp-guide): Searches live independent projects by name, description, website, or category and returns their public links. (TypeScript, vendor)
 - [Wcag Accessibility Audit MCP](https://github.com/mambalabsdev/mcp-wcag-accessibility-audit): Audit any website with axe-core in a real browser and get one row per domain: WCAG 2.0, 2.1, and 2.2 issues found by automated checks by severity, top failing rules, sample elements, a score, European Accessibility. (TypeScript, vendor)
