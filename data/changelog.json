@@ -285,6 +285,10 @@
         "backing": "vendor"
       },
       {
+        "name": "EORMath MCP",
+        "backing": "vendor"
+      },
+      {
         "name": "EuroInvoice Shield MCP",
         "backing": "vendor"
       },
