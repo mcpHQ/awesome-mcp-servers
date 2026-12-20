@@ -21469,6 +21469,33 @@
     "license": "MIT"
   },
   {
+    "name": "VOYGR: Local Business Leads",
+    "url": "https://github.com/voygr-tech/local-business-leads",
+    "description": "Finds US local businesses by type and city and returns the owner's name, business email and phone number, plus open/closed status and hours. Builds lead lists and fills in a CSV you bring.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Python",
+    "provider": "VOYGR",
+    "tags": [
+      "leads",
+      "local-business",
+      "sales",
+      "places",
+      "remote"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.voygr.tech/places/mcp"
+    },
+    "repository": "https://github.com/voygr-tech/local-business-leads",
+    "license": "MIT",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "NetAPI",
     "url": "https://netapi.com/help/mcp/",
     "description": "Hosted domain and IP intelligence: checks against a compromised list, keyword search over domains registered in the last 7 days, Top 1M ranks, TLD and registrar figures, and registrar, dates and reverse IP with an account.",
