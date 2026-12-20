@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1927 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1928 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1427,6 +1427,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [web-intel-cli](https://github.com/tuonili/web-intel-cli): Zero-dependency pure-Python MCP server and CLI for website tech stack, security headers, DoH DNS (SPF/DMARC), RDAP/WHOIS, sitemaps, RSS feeds, and llms.txt audits. (Python, vendor)
 - [Webin Studio x402 Intelligence Gateway](https://webinstudio-plugins.github.io/webin-studio-products/): Streamable HTTP and stdio MCP gateway with free previews and Base USDC x402 tools for prompt-injection checks, SSRF/DNS/OSV audits, token screening, and market intelligence. (JavaScript, vendor)
 - [Wiz MCP Server](https://www.wiz.io/blog/introducing-mcp-server-for-wiz): Cloud security posture management and risk insights from Wiz. (TypeScript, vendor)
+- [x402 Conformance](https://atsp-protocol.github.io/x402-conformance/): x402 payment safety checks for facilitators and paid APIs: validate a 402 answer before paying, and prove a resource server never serves content before settlement. (TypeScript, vendor)
 - [Xainvault](https://xainvault.com/docs/connect-agents): Serves AI agent skills that were scanned, checked against company policy and approved by a person, so Claude, ChatGPT, Cursor and VS Code only load approved versions. (TypeScript, vendor)
 
 ## Finance, Commerce, and Business Apps
