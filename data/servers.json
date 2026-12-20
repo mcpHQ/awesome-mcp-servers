@@ -21780,6 +21780,30 @@
     "backing": "vendor"
   },
   {
+    "name": "AskingFate",
+    "url": "https://askingfate.com/mcp-integration",
+    "description": "Deterministic Western, Vedic (Lahiri), Chinese BaZi (true solar time), and Thai Suriyayat astrology charts on a NASA JPL DE440s ephemeris plus 78-card Rider-Waite tarot, synastry, and auspicious calendars.",
+    "category": "utilities-and-examples",
+    "language": "TypeScript",
+    "provider": "AskingFate",
+    "tags": [
+      "astrology",
+      "tarot",
+      "bazi",
+      "ephemeris",
+      "remote"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/askingfate/askingfate-mcp",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "Workplace Program Detector MCP",
     "url": "https://github.com/mambalabsdev/mcp-workplace-program-detector",
     "description": "Detects which people programs a company publishes: employee resource groups, DEI, wellbeing, learning, parental leave and volunteering.",
