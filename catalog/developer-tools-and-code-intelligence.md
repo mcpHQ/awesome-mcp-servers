@@ -4,7 +4,7 @@
 
 Repositories, CI/CD, observability, and coding workflows for software teams.
 
-182 servers.
+183 servers.
 
 - **<a href="https://github.com/harness/mcp-server" target="_blank" rel="noopener noreferrer">Harness MCP Server</a>** `Vendor` `TypeScript` — Official Harness.io MCP server for CI/CD pipelines, deployments, GitOps, and platform engineering workflows.  
   `harness` `cicd` `devops`
@@ -22,6 +22,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `sandboxes` `agents` `developer-tools` `directory`
 - **<a href="https://agenttaskatlas.com/mcp" target="_blank" rel="noopener noreferrer">AgentTask Atlas</a>** `Vendor` `TypeScript` — Read-only, no-auth search over a curated catalog of MCP servers and Agent Skills organized by dev task, each with a one-line verdict, install command and source link.  
   `directory` `discovery` `devtools` `remote`
+- **<a href="https://aicadhub.com/mcp" target="_blank" rel="noopener noreferrer">AI CAD Hub MCP</a>** `Vendor` `TypeScript` — Parametric CAD MCP server, CLI, and TypeScript library generating watertight STL, exact B-rep STEP (ISO-10303-21), SVG, and DXF parts for 3D printing. (<a href="https://github.com/ACs-del/aicad-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `cad` `3d-printing` `stl` `step` `dxf`
 - **<a href="https://github.com/purge-unlimited/ai-review" target="_blank" rel="noopener noreferrer">AI Review</a>** `JavaScript` — Zero-dependency MCP server that asks a second cloud or local OpenAI-compatible model for independent code review, architectural scrutiny, and second opinions.  
   `mcp` `code-review` `second-opinion` `llm` `stdio`
 - **<a href="https://287523023qq-hue.github.io/ai-slop-ui-auditor/" target="_blank" rel="noopener noreferrer">AI Slop UI Auditor</a>** `Python` — Local and hosted MCP server that audits HTML, React, TSX, and Tailwind UI code against 12 anti-AI-slop design rules and WCAG 2.2 AA contrast ratios. (<a href="https://github.com/287523023qq-hue/ai-slop-ui-auditor" target="_blank" rel="noopener noreferrer">source</a>)  

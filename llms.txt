@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1813 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1814 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -75,6 +75,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [agentest](https://srpadmanabhuni.github.io/agentest/mcp.html): Lets a coding agent run offline, deterministic tests on recorded AI agent traces, with no LLM judge. (Python)
 - [AgentSandboxes](https://agentsandboxes.fyi): Search an index of cloud sandbox providers for AI agents: isolation, cold start, persistence, GPU support and pricing, each fact linked to its source. (TypeScript)
 - [AgentTask Atlas](https://agenttaskatlas.com/mcp): Read-only, no-auth search over a curated catalog of MCP servers and Agent Skills organized by dev task, each with a one-line verdict, install command and source link. (TypeScript, vendor)
+- [AI CAD Hub MCP](https://aicadhub.com/mcp): Parametric CAD MCP server, CLI, and TypeScript library generating watertight STL, exact B-rep STEP (ISO-10303-21), SVG, and DXF parts for 3D printing. (TypeScript, vendor)
 - [AI Review](https://github.com/purge-unlimited/ai-review): Zero-dependency MCP server that asks a second cloud or local OpenAI-compatible model for independent code review, architectural scrutiny, and second opinions. (JavaScript)
 - [AI Slop UI Auditor](https://287523023qq-hue.github.io/ai-slop-ui-auditor/): Local and hosted MCP server that audits HTML, React, TSX, and Tailwind UI code against 12 anti-AI-slop design rules and WCAG 2.2 AA contrast ratios. (Python)
 - [ai-detector](https://github.com/CancelYourSaas/ai-detector): Flag AI-sounding copy in drafts, repos and live sites with explainable tell rules plus a local open-weights classifier. Also ships as a CLI and a git-push gate. (TypeScript)

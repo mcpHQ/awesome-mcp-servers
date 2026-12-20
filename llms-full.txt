@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1813 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1814 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -505,6 +505,24 @@ Read-only, no-auth search over a curated catalog of MCP servers and Agent Skills
 - Transport: streamable-http
 - Auth: none
 - Streamable HTTP endpoint: https://agenttaskatlas.com/api/mcp
+
+### AI CAD Hub MCP
+
+Parametric CAD MCP server, CLI, and TypeScript library generating watertight STL, exact B-rep STEP (ISO-10303-21), SVG, and DXF parts for 3D printing.
+
+- URL: https://aicadhub.com/mcp
+- Language: TypeScript
+- Provider: AI CAD Hub
+- Backing: vendor
+- Tags: cad, 3d-printing, stl, step, dxf
+- Category: Developer Tools and Code Intelligence
+- Repository: https://github.com/ACs-del/aicad-mcp
+- License: MIT
+- Pricing: free
+- Transport: stdio, streamable-http
+- Auth: none
+- Install: npx aicad-mcp
+- Streamable HTTP endpoint: https://aicadhub.com/api/mcp
 
 ### AI Review
 

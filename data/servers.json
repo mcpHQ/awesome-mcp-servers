@@ -21301,6 +21301,39 @@
     "backing": "vendor"
   },
   {
+    "name": "AI CAD Hub MCP",
+    "url": "https://aicadhub.com/mcp",
+    "description": "Parametric CAD MCP server, CLI, and TypeScript library generating watertight STL, exact B-rep STEP (ISO-10303-21), SVG, and DXF parts for 3D printing.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "TypeScript",
+    "provider": "AI CAD Hub",
+    "tags": [
+      "cad",
+      "3d-printing",
+      "stl",
+      "step",
+      "dxf"
+    ],
+    "repository": "https://github.com/ACs-del/aicad-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://aicadhub.com/api/mcp"
+    },
+    "install": {
+      "command": "npx",
+      "package": "aicad-mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "MCP Security Token Auditor",
     "url": "https://github.com/xiaomo945/mcp-security-token-auditor",
     "description": "Zero-trust MIT Node.js stdio and Apify remote MCP server auditing mcp.json least-privilege scopes, leaked API tokens (masked SHA-256 digests), ANSI/base64 tool-poisoning signals, and prompt-cache waste.",
