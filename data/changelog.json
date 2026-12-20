@@ -1385,6 +1385,10 @@
         "backing": "vendor"
       },
       {
+        "name": "TwoCut Calculators",
+        "backing": "vendor"
+      },
+      {
         "name": "TxGuard",
         "backing": "vendor"
       },
