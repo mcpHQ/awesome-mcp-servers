@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1919 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1920 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1565,6 +1565,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Filltrace](https://filltrace.citedcart.com): Inspect Polymarket resolution rules, order book depth and estimated fees without connecting a wallet or placing orders. (JavaScript)
 - [Fin Codes API](https://fincodesapi.com/mcp-server): Validate IBANs and bank codes, verify payee names, and screen names against sanctions lists through an authenticated hosted MCP server. (PHP, vendor)
 - [Financial Sales Insider Tax Help](https://www.financialsalesinsider.com/mcp-server): Search US CPAs and enrolled agents, read tax guides and IRS statistics, and run IRS penalty, capital gains, and estimated-tax calculators. (Other, vendor)
+- [FinancialDataAPIs](https://financialdataapis.com/mcp): US equity MCP: SEC fundamentals, filings, technical signals, and backtests. (Other, vendor)
 - [Fincept MCP](https://github.com/Fincept-Corporation/fincept-mcp-docs): Hosted MCP server for Fincept Terminal: quotes, candles, option chains, fundamentals, economic data, SEC filings, news, backtests, paper trading and 15 quant engines, with OAuth sign-in. (Other, vendor)
 - [FinContext MCP](https://d5ddkcpsmc9uets0n8s8.kocrdvxt.apigw.yandexcloud.net/): Self-hosted MCP for Russian SMB: live cash across banks and accounting, payment checks, statement reconciliation, and cash-gap forecast. (JavaScript)
 - [Finder Jobs](https://mcp.finder.work): Job vacancies and salary stats for Russia, Kazakhstan, Belarus, Kyrgyzstan, Germany, France, Belgium, Switzerland, Sweden and Indonesia. Free, read-only, no auth. (Python, vendor)

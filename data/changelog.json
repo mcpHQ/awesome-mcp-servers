@@ -409,6 +409,10 @@
         "backing": "vendor"
       },
       {
+        "name": "FinancialDataAPIs",
+        "backing": "vendor"
+      },
+      {
         "name": "FindMyBedding",
         "backing": "vendor"
       },

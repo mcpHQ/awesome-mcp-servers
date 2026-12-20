@@ -22807,6 +22807,32 @@
     "backing": "vendor"
   },
   {
+    "name": "FinancialDataAPIs",
+    "url": "https://financialdataapis.com/mcp",
+    "description": "US equity MCP: SEC fundamentals, filings, technical signals, and backtests.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "FinancialDataAPIs",
+    "tags": [
+      "finance",
+      "stocks",
+      "sec-filings",
+      "stock-signals",
+      "backtesting"
+    ],
+    "backing": "vendor",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.financialdataapis.com/v1/mcp"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
     "name": "PNL",
     "url": "https://pnl.social/agents",
     "description": "Remote MCP server for crypto trader data: Hyperliquid perps and Solana memecoin traders with PnL and positions, trending memecoins, and Hyperliquid market stats.",
