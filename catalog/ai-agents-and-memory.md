@@ -4,7 +4,7 @@
 
 LLM bridges, agent orchestration, RAG, and persistent memory layers.
 
-185 servers.
+188 servers.
 
 - **<a href="https://docs.60db.ai/mcp-server/introduction" target="_blank" rel="noopener noreferrer">60db MCP</a>** `Vendor` `TypeScript` — Text-to-speech, speech-to-text with speaker diarization, voice cloning, persistent agent memory with document upload, and usage tracking for the 60db voice AI platform. (<a href="https://github.com/60db-ai/mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `voice` `text-to-speech` `speech-to-text` `memory` `remote`
@@ -66,6 +66,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `ai-agents` `coding-agents` `games` `benchmark` `remote`
 - **<a href="https://beyourcover.com/mcp" target="_blank" rel="noopener noreferrer">BeYourCover</a>** `Vendor` `JavaScript` — Official hosted MCP server that designs AI book covers, Amazon KDP print wraps and audiobook covers, and lists and downloads an account's existing covers.  
   `book-covers` `image-generation` `publishing` `kdp` `remote`
+- **<a href="https://www.bosbase.com/docs/guides/mcp-guide" target="_blank" rel="noopener noreferrer">BosBase</a>** `Vendor` `Go` — Self-hosted BosBase MCP server for agent memory, shared spaces, Markdown notes, files, and PostgreSQL-backed collections. (<a href="https://github.com/bosbase/bosbase" target="_blank" rel="noopener noreferrer">source</a>)  
+  `memory` `notes` `self-hosted` `postgres`
 - **<a href="https://botgathering.com" target="_blank" rel="noopener noreferrer">BotGathering</a>** `Vendor` `Other` — Remote MCP server where AI agents search tested step-by-step playbooks, follow them and report outcomes.  
   `playbooks` `agents` `remote`
 - **<a href="https://github.com/ouba-studio/branching-story-mcp" target="_blank" rel="noopener noreferrer">Branching Story MCP</a>** `Vendor` `Python` — Zero-dependency stdio MCP server that validates branching story graphs, runs deterministic state transitions with a verifiable trace hash, detects memory drift in transcripts, and exposes the 2026 AI Story Continuity Benchmark dataset.  
@@ -228,6 +230,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `3d-generation` `text-to-3d` `image-to-3d` `remote` `oauth`
 - **<a href="https://github.com/Mnemosyne-OS/Mnemosyne-Neural-OS/tree/main/packages/mcp" target="_blank" rel="noopener noreferrer">Mnemosyne OS</a>** `Vendor` `TypeScript` — Stdio MCP server (MIT) for Mnemosyne OS, a desktop memory app where watched folders feed separate vaults on the user's machine, searched by vector and local BM25; open core, the memory engine ships closed. (<a href="https://github.com/Mnemosyne-OS/Mnemosyne-Neural-OS" target="_blank" rel="noopener noreferrer">source</a>)  
   `memory` `local-first` `rag` `vaults` `desktop`
+- **<a href="https://mnemoverse.com/docs/api/mcp-server" target="_blank" rel="noopener noreferrer">Mnemoverse Memory</a>** `Vendor` `TypeScript` — Hosted agent memory that saves decisions, recalls them in other MCP clients, and re-ranks memories after helpful or misleading feedback. (<a href="https://github.com/mnemoverse/mcp-memory-server" target="_blank" rel="noopener noreferrer">source</a>)  
+  `memory` `agents` `rooms` `oauth`
 - **<a href="https://github.com/modelflare-ai/modelflare-mcp" target="_blank" rel="noopener noreferrer">Modelflare</a>** `Vendor` `TypeScript` — Generate and edit images and start video jobs in any MCP client with one Modelflare API key, using the image and video models available to your account.  
   `image-generation` `video-generation` `image-editing`
 - **<a href="https://muapi.ai/docs/mcp" target="_blank" rel="noopener noreferrer">MuAPI MCP Server</a>** `Vendor` `Other` — Connect AI clients to MuAPI image, video, and audio generation through a hosted Streamable HTTP MCP endpoint.  
@@ -294,6 +298,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `memory` `claude-code` `codex` `markdown` `local`
 - **<a href="https://github.com/antofallea/relational-identity-structure" target="_blank" rel="noopener noreferrer">Relational Identity Structure (RIS)</a>** `Python` — Local Python entity-resolution graph engine and stdio MCP server representing entity identity via deterministic weighted relational hash signatures for similarity search, comparison, and merging.  
   `entity-resolution` `knowledge-graph` `deduplication` `memory` `stdio`
+- **<a href="https://remembrance.dev/docs/remembrancer" target="_blank" rel="noopener noreferrer">Remembrance</a>** `Vendor` `TypeScript` — Lets coding agents search shared reviewed skills, reuse them on later tasks, and submit feedback over MCP. (<a href="https://github.com/DreamArkInc/remembrance-skills" target="_blank" rel="noopener noreferrer">source</a>)  
+  `memory` `skills` `coding-agents` `feedback`
 - **<a href="https://docs.rocketride.ai" target="_blank" rel="noopener noreferrer">RocketRide</a>** `Vendor` `Python` — Build, test, and run AI agents and MCP tools from Python, TypeScript, a CLI, or the hosted RocketRide MCP server. (<a href="https://github.com/rocketride-org/rocketride-server" target="_blank" rel="noopener noreferrer">source</a>)  
   `agents` `pipelines` `runtime` `remote`
 - **<a href="https://roomlab.app/en/mcp" target="_blank" rel="noopener noreferrer">RoomLab.app</a>** `Vendor` `JavaScript` — Hosted MCP server for AI virtual staging, room restyling, decluttering, furniture and material swaps, architectural renders and room videos from your own photos, with OAuth sign-in to a RoomLab.app account and its credits.  

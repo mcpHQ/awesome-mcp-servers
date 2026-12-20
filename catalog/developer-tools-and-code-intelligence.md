@@ -4,7 +4,7 @@
 
 Repositories, CI/CD, observability, and coding workflows for software teams.
 
-193 servers.
+194 servers.
 
 - **<a href="https://github.com/harness/mcp-server" target="_blank" rel="noopener noreferrer">Harness MCP Server</a>** `Vendor` `TypeScript` — Official Harness.io MCP server for CI/CD pipelines, deployments, GitOps, and platform engineering workflows.  
   `harness` `cicd` `devops`
@@ -32,6 +32,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `frontend` `tailwind` `wcag` `accessibility` `local`
 - **<a href="https://github.com/CancelYourSaas/ai-detector" target="_blank" rel="noopener noreferrer">ai-detector</a>** `TypeScript` — Flag AI-sounding copy in drafts, repos and live sites with explainable tell rules plus a local open-weights classifier. Also ships as a CLI and a git-push gate.  
   `ai-detection` `writing` `linting` `cli`
+- **<a href="https://github.com/unclekfckfc/ai-model-prices-mcp" target="_blank" rel="noopener noreferrer">ai-model-prices-mcp</a>** `Python` — Looks up daily-refreshed LLM list prices, estimates monthly cost from token usage, and flags LiteLLM cost-map mismatches.  
+  `pricing` `llm` `cost` `litellm`
 - **<a href="https://aiscentmcp.com" target="_blank" rel="noopener noreferrer">AiSCent</a>** `Vendor` `TypeScript` — App Store release assistant for AI clients: App Store Connect metadata, localization, screenshots, StoreKit and readiness checks.  
   `app-store` `ios` `localization` `screenshots`
 - **<a href="https://animate4me.com/api.html#mcp" target="_blank" rel="noopener noreferrer">Animate4Me</a>** `Vendor` `Python` — Official hosted MCP server for Animate4Me: turn your picture into a ready Spine 2D animation, edit it in plain words, split a one-piece picture into moving parts, and save the Spine files into your project.  

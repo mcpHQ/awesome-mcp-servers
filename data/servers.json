@@ -14160,7 +14160,7 @@
   {
     "name": "The SEO Agent MCP",
     "url": "https://www.theseoagent.ai/connect/mcp",
-    "description": "Technical SEO site audits, keyword planning, article generation, and CMS publishing workflows for AI assistants.",
+    "description": "Technical SEO audits, keyword research, Search Console data, and CMS publishing for AI assistants, with free local audit tools and a hosted workspace.",
     "category": "browsers-search-and-web-automation",
     "language": "TypeScript",
     "provider": "The SEO Agent",
@@ -14172,18 +14172,25 @@
     ],
     "repository": "https://github.com/jeremy665/theseoagent-mcp",
     "license": "MIT",
-    "pricing": "paid",
+    "pricing": "freemium",
     "transport": [
-      "stdio"
+      "stdio",
+      "streamable-http"
     ],
     "install": {
       "command": "npx",
       "package": "theseoagent-mcp"
     },
     "auth": [
+      "none",
+      "oauth",
       "api-key"
     ],
-    "backing": "vendor"
+    "backing": "vendor",
+    "endpoints": {
+      "streamableHttp": "https://www.theseoagent.ai/mcp"
+    },
+    "verified": "2026-12-20"
   },
   {
     "name": "The Network Tools",
@@ -17446,6 +17453,35 @@
       "streamable-http"
     ],
     "backing": "vendor"
+  },
+  {
+    "name": "Spur",
+    "url": "https://www.spurnow.com/mcp",
+    "description": "Hosted Spur MCP server for WhatsApp broadcasts and templates, segments, contacts, and inbox conversations across WhatsApp, Instagram, Messenger, live chat, and email.",
+    "category": "communication-and-productivity",
+    "language": "Other",
+    "provider": "Spur",
+    "tags": [
+      "whatsapp",
+      "messaging",
+      "broadcasts",
+      "inbox"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/spurnow/spur-mcp",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.spurnow.com/mcp"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ],
+    "verified": "2026-12-20"
   },
   {
     "name": "Get MCP Ads",
@@ -25500,6 +25536,39 @@
     "backing": "vendor"
   },
   {
+    "name": "Remembrance",
+    "url": "https://remembrance.dev/docs/remembrancer",
+    "description": "Lets coding agents search shared reviewed skills, reuse them on later tasks, and submit feedback over MCP.",
+    "category": "ai-agents-and-memory",
+    "language": "TypeScript",
+    "provider": "DreamArk",
+    "tags": [
+      "memory",
+      "skills",
+      "coding-agents",
+      "feedback"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/DreamArkInc/remembrance-skills",
+    "license": "Apache-2.0",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@remembrance-ai/mcp-server"
+    },
+    "endpoints": {
+      "streamableHttp": "https://remembrance.dev/api/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ],
+    "verified": "2026-12-20"
+  },
+  {
     "name": "Contact Classifier MCP",
     "url": "https://github.com/mambalabsdev/mcp-contact-classifier",
     "description": "Contact title in, department and seniority out, with an optional check on whether the person still holds the role.",
@@ -27543,6 +27612,32 @@
     "backing": "vendor"
   },
   {
+    "name": "Yena",
+    "url": "https://www.yena.ai/products/mcp-server",
+    "description": "Lets recruiters search candidate records, review hiring pipelines, and look up work emails and direct dials in a Yena workspace.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "Yena",
+    "tags": [
+      "recruiting",
+      "ats",
+      "candidates",
+      "crm"
+    ],
+    "backing": "vendor",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://my.yena.ai/mcp"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "verified": "2026-12-20"
+  },
+  {
     "name": "StoreMundi MCP",
     "url": "https://storemundi.eu/api-docs/mcp/",
     "description": "Search European webshops by country, ecommerce platform and installed technologies, enrich company domains, find lookalikes and track technology changes and migrations through a hosted MCP server.",
@@ -28108,6 +28203,35 @@
       "none"
     ],
     "backing": "vendor"
+  },
+  {
+    "name": "BosBase",
+    "url": "https://www.bosbase.com/docs/guides/mcp-guide",
+    "description": "Self-hosted BosBase MCP server for agent memory, shared spaces, Markdown notes, files, and PostgreSQL-backed collections.",
+    "category": "ai-agents-and-memory",
+    "language": "Go",
+    "provider": "BosBase",
+    "tags": [
+      "memory",
+      "notes",
+      "self-hosted",
+      "postgres"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/bosbase/bosbase",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "install": {
+      "command": "docker",
+      "package": "bosbase/bosbase"
+    },
+    "auth": [
+      "api-key"
+    ],
+    "verified": "2026-12-20"
   },
   {
     "name": "Pandex",
@@ -29397,6 +29521,43 @@
     "backing": "vendor"
   },
   {
+    "name": "Mnemoverse Memory",
+    "url": "https://mnemoverse.com/docs/api/mcp-server",
+    "description": "Hosted agent memory that saves decisions, recalls them in other MCP clients, and re-ranks memories after helpful or misleading feedback.",
+    "category": "ai-agents-and-memory",
+    "language": "TypeScript",
+    "provider": "Mnemoverse",
+    "tags": [
+      "memory",
+      "agents",
+      "rooms",
+      "oauth"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/mnemoverse/mcp-memory-server",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@mnemoverse/mcp-memory-server",
+      "env": {
+        "MNEMOVERSE_API_KEY": "<Mnemoverse API key>"
+      }
+    },
+    "endpoints": {
+      "streamableHttp": "https://mcp.mnemoverse.com/mcp"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ],
+    "verified": "2026-12-20"
+  },
+  {
     "name": "Formgong",
     "url": "https://formgong.com/en/docs/mcp/",
     "description": "Create contact forms on Formgong, get HTML, React, or Next.js snippets, and read recent submissions.",
@@ -29922,6 +30083,35 @@
     },
     "verified": "2026-12-19",
     "backing": "vendor"
+  },
+  {
+    "name": "ai-model-prices-mcp",
+    "url": "https://github.com/unclekfckfc/ai-model-prices-mcp",
+    "description": "Looks up daily-refreshed LLM list prices, estimates monthly cost from token usage, and flags LiteLLM cost-map mismatches.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Python",
+    "provider": "Community",
+    "tags": [
+      "pricing",
+      "llm",
+      "cost",
+      "litellm"
+    ],
+    "backing": "community",
+    "repository": "https://github.com/unclekfckfc/ai-model-prices-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "uvx",
+      "package": "git+https://github.com/unclekfckfc/ai-model-prices-mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "verified": "2026-12-20"
   },
   {
     "name": "TubeText E-commerce Prices: Amazon, Taobao, AliExpress, Idealo",

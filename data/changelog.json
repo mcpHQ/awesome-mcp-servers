@@ -193,6 +193,10 @@
         "backing": "vendor"
       },
       {
+        "name": "BosBase",
+        "backing": "vendor"
+      },
+      {
         "name": "Brand Sponsor Finder MCP",
         "backing": "vendor"
       },
@@ -877,6 +881,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Mnemoverse Memory",
+        "backing": "vendor"
+      },
+      {
         "name": "Mobilebox",
         "backing": "vendor"
       },
@@ -1209,6 +1217,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Remembrance",
+        "backing": "vendor"
+      },
+      {
         "name": "RemoteCmd",
         "backing": "vendor"
       },
@@ -1370,6 +1382,10 @@
       },
       {
         "name": "SpideyData MCP Server",
+        "backing": "vendor"
+      },
+      {
+        "name": "Spur",
         "backing": "vendor"
       },
       {
@@ -1630,6 +1646,10 @@
       },
       {
         "name": "XRechnung Pro",
+        "backing": "vendor"
+      },
+      {
+        "name": "Yena",
         "backing": "vendor"
       },
       {

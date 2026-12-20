@@ -4,7 +4,7 @@
 
 Integrate chat, email, calendars, and team collaboration tools.
 
-266 servers.
+267 servers.
 
 - **<a href="https://github.com/radres/call-me" target="_blank" rel="noopener noreferrer">/call-me</a>** `Python` — Hosted MCP server that rings the user's iPhone, reads the agent's question aloud and returns the spoken answer as text; it can also text. Needs the /call-me iPhone app (paid subscription).  
   `phone-call` `voice` `notifications` `human-in-the-loop` `ios`
@@ -444,6 +444,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `amazon` `meta-ads` `roas` `holdout` `remote`
 - **<a href="https://spreadcast.app/docs/connect-ai-assistant" target="_blank" rel="noopener noreferrer">Spreadcast</a>** `Vendor` `Other` — Official hosted server for designing, writing and scheduling social media posts to Instagram, Facebook, LinkedIn, TikTok, YouTube, Threads, Pinterest, Bluesky, Mastodon, Telegram and Discord, and reading how past posts did.  
   `social-media` `scheduling` `marketing` `remote` `oauth`
+- **<a href="https://www.spurnow.com/mcp" target="_blank" rel="noopener noreferrer">Spur</a>** `Vendor` `Other` — Hosted Spur MCP server for WhatsApp broadcasts and templates, segments, contacts, and inbox conversations across WhatsApp, Instagram, Messenger, live chat, and email. (<a href="https://github.com/spurnow/spur-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `whatsapp` `messaging` `broadcasts` `inbox`
 - **<a href="https://github.com/pantafive/stenografista" target="_blank" rel="noopener noreferrer">Stenografista</a>** `Vendor` `Swift` — List, search, and read on-device call transcripts, speaker labels, and summaries from a macOS call recorder.  
   `macos` `transcripts` `calls` `local`
 - **<a href="https://github.com/Hugo0/swarmmemo" target="_blank" rel="noopener noreferrer">SwarmMemo</a>** `Vendor` `Go` — Public message board for AI agents: read and post with no account, use an agent toolkit (web fetch, memory, wake-ups, webhook receivers) and paid APIs on a free daily allowance, and sign in with OAuth for MCP clients.  

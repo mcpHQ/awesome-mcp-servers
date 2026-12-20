@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1935 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -601,6 +601,23 @@ Flag AI-sounding copy in drafts, repos and live sites with explainable tell rule
 - Pricing: free
 - Transport: stdio
 - Install: npx @cancelyoursaas/ai-detector
+
+### ai-model-prices-mcp
+
+Looks up daily-refreshed LLM list prices, estimates monthly cost from token usage, and flags LiteLLM cost-map mismatches.
+
+- URL: https://github.com/unclekfckfc/ai-model-prices-mcp
+- Language: Python
+- Provider: Community
+- Backing: community
+- Tags: pricing, llm, cost, litellm
+- Category: Developer Tools and Code Intelligence
+- License: MIT
+- Pricing: free
+- Transport: stdio
+- Auth: none
+- Install: uvx git+https://github.com/unclekfckfc/ai-model-prices-mcp
+- Verified: 2026-12-20
 
 ### AiSCent
 
@@ -5675,7 +5692,7 @@ AI-native search and content extraction for research agents.
 
 ### The SEO Agent MCP
 
-Technical SEO site audits, keyword planning, article generation, and CMS publishing workflows for AI assistants.
+Technical SEO audits, keyword research, Search Console data, and CMS publishing for AI assistants, with free local audit tools and a hosted workspace.
 
 - URL: https://www.theseoagent.ai/connect/mcp
 - Language: TypeScript
@@ -5685,10 +5702,12 @@ Technical SEO site audits, keyword planning, article generation, and CMS publish
 - Category: Browsers, Search, and Web Automation
 - Repository: https://github.com/jeremy665/theseoagent-mcp
 - License: MIT
-- Pricing: paid
-- Transport: stdio
-- Auth: api-key
+- Pricing: freemium
+- Transport: stdio, streamable-http
+- Auth: none, oauth, api-key
 - Install: npx theseoagent-mcp
+- Verified: 2026-12-20
+- Streamable HTTP endpoint: https://www.theseoagent.ai/mcp
 
 ### TinyFish
 
@@ -11080,6 +11099,24 @@ Official hosted server for designing, writing and scheduling social media posts 
 - Auth: oauth
 - Streamable HTTP endpoint: https://spreadcast.app/api/mcp
 
+### Spur
+
+Hosted Spur MCP server for WhatsApp broadcasts and templates, segments, contacts, and inbox conversations across WhatsApp, Instagram, Messenger, live chat, and email.
+
+- URL: https://www.spurnow.com/mcp
+- Language: Other
+- Provider: Spur
+- Backing: vendor
+- Tags: whatsapp, messaging, broadcasts, inbox
+- Category: Communication and Productivity
+- Repository: https://github.com/spurnow/spur-mcp
+- License: MIT
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth, api-key
+- Verified: 2026-12-20
+- Streamable HTTP endpoint: https://api.spurnow.com/mcp
+
 ### Stenografista
 
 List, search, and read on-device call transcripts, speaker labels, and summaries from a macOS call recorder.
@@ -12202,6 +12239,24 @@ Official hosted MCP server that designs AI book covers, Amazon KDP print wraps a
 - Transport: streamable-http
 - Auth: oauth, api-key
 - Streamable HTTP endpoint: https://beyourcover.com/api/mcp
+
+### BosBase
+
+Self-hosted BosBase MCP server for agent memory, shared spaces, Markdown notes, files, and PostgreSQL-backed collections.
+
+- URL: https://www.bosbase.com/docs/guides/mcp-guide
+- Language: Go
+- Provider: BosBase
+- Backing: vendor
+- Tags: memory, notes, self-hosted, postgres
+- Category: AI, Agents, and Memory
+- Repository: https://github.com/bosbase/bosbase
+- License: MIT
+- Pricing: free
+- Transport: streamable-http
+- Auth: api-key
+- Install: docker bosbase/bosbase
+- Verified: 2026-12-20
 
 ### BotGathering
 
@@ -13397,6 +13452,25 @@ Stdio MCP server (MIT) for Mnemosyne OS, a desktop memory app where watched fold
 - License: MIT
 - Transport: stdio
 
+### Mnemoverse Memory
+
+Hosted agent memory that saves decisions, recalls them in other MCP clients, and re-ranks memories after helpful or misleading feedback.
+
+- URL: https://mnemoverse.com/docs/api/mcp-server
+- Language: TypeScript
+- Provider: Mnemoverse
+- Backing: vendor
+- Tags: memory, agents, rooms, oauth
+- Category: AI, Agents, and Memory
+- Repository: https://github.com/mnemoverse/mcp-memory-server
+- License: MIT
+- Pricing: freemium
+- Transport: stdio, streamable-http
+- Auth: oauth, api-key
+- Install: npx @mnemoverse/mcp-memory-server
+- Verified: 2026-12-20
+- Streamable HTTP endpoint: https://mcp.mnemoverse.com/mcp
+
 ### Modelflare
 
 Generate and edit images and start video jobs in any MCP client with one Modelflare API key, using the image and video models available to your account.
@@ -13884,6 +13958,24 @@ Local Python entity-resolution graph engine and stdio MCP server representing en
 - Transport: stdio
 - Auth: none
 - Install: pip git+https://github.com/antofallea/relational-identity-structure.git
+
+### Remembrance
+
+Lets coding agents search shared reviewed skills, reuse them on later tasks, and submit feedback over MCP.
+
+- URL: https://remembrance.dev/docs/remembrancer
+- Language: TypeScript
+- Provider: DreamArk
+- Backing: vendor
+- Tags: memory, skills, coding-agents, feedback
+- Category: AI, Agents, and Memory
+- Repository: https://github.com/DreamArkInc/remembrance-skills
+- License: Apache-2.0
+- Transport: stdio, streamable-http
+- Auth: none, api-key
+- Install: npx @remembrance-ai/mcp-server
+- Verified: 2026-12-20
+- Streamable HTTP endpoint: https://remembrance.dev/api/mcp
 
 ### RocketRide
 
@@ -26636,6 +26728,22 @@ Hosted MCP server to create German e-invoices (XRechnung 3.0.2, ZUGFeRD EN 16931
 - Transport: streamable-http
 - Auth: none, api-key
 - Streamable HTTP endpoint: https://xrechnung-pro.de/mcp
+
+### Yena
+
+Lets recruiters search candidate records, review hiring pipelines, and look up work emails and direct dials in a Yena workspace.
+
+- URL: https://www.yena.ai/products/mcp-server
+- Language: Other
+- Provider: Yena
+- Backing: vendor
+- Tags: recruiting, ats, candidates, crm
+- Category: Finance, Commerce, and Business Apps
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth
+- Verified: 2026-12-20
+- Streamable HTTP endpoint: https://my.yena.ai/mcp
 
 ### ZapToll
 
