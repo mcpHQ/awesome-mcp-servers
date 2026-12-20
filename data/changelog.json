@@ -197,6 +197,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Cookie Consent Audit MCP",
+        "backing": "vendor"
+      },
+      {
         "name": "CRAVigil",
         "backing": "vendor"
       },
@@ -258,6 +262,10 @@
       },
       {
         "name": "Dryvn Pro",
+        "backing": "vendor"
+      },
+      {
+        "name": "Dutch Rental Listings MCP",
         "backing": "vendor"
       },
       {
@@ -405,6 +413,14 @@
         "backing": "vendor"
       },
       {
+        "name": "Google Ads Transparency Monitor MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Google Trends Scraper MCP",
+        "backing": "vendor"
+      },
+      {
         "name": "Government Contract Award Monitor MCP",
         "backing": "vendor"
       },
@@ -501,7 +517,19 @@
         "backing": "vendor"
       },
       {
+        "name": "Influencer Change Monitor MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Influencer Finder MCP",
+        "backing": "vendor"
+      },
+      {
         "name": "Influencer Profile Scraper MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Influencer Talent Agency Lookup MCP",
         "backing": "vendor"
       },
       {
@@ -573,6 +601,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Launch Directory List Builder MCP",
+        "backing": "vendor"
+      },
+      {
         "name": "Layer Guard",
         "backing": "vendor"
       },
@@ -597,7 +629,15 @@
         "backing": "vendor"
       },
       {
+        "name": "Local Rank Map Pack Tracker MCP",
+        "backing": "vendor"
+      },
+      {
         "name": "Lodol",
+        "backing": "vendor"
+      },
+      {
+        "name": "Lookalike Company Finder MCP",
         "backing": "vendor"
       },
       {
@@ -610,6 +650,10 @@
       },
       {
         "name": "MakersMCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Manufacturer Supplier Finder MCP",
         "backing": "vendor"
       },
       {
@@ -677,7 +721,19 @@
         "backing": "vendor"
       },
       {
+        "name": "New Company Registrations Feed MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "New Hire Finder MCP",
+        "backing": "vendor"
+      },
+      {
         "name": "News Media Mention Monitor MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Newsletter Sponsor Tracker MCP",
         "backing": "vendor"
       },
       {
@@ -901,6 +957,14 @@
         "backing": "vendor"
       },
       {
+        "name": "Recent Funding Rounds Feed MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Reddit Brand Presence Mapper MCP",
+        "backing": "vendor"
+      },
+      {
         "name": "Refto",
         "backing": "vendor"
       },
@@ -922,6 +986,14 @@
       },
       {
         "name": "Research Agent by Nova (CIVAI)",
+        "backing": "vendor"
+      },
+      {
+        "name": "Research Topic Institutions Authors MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Review Platform Reputation Enricher MCP",
         "backing": "vendor"
       },
       {
@@ -978,6 +1050,10 @@
       },
       {
         "name": "Sears William U.S. Healthcare Costs",
+        "backing": "vendor"
+      },
+      {
+        "name": "Semrush Domain Metrics MCP",
         "backing": "vendor"
       },
       {
@@ -1102,6 +1178,10 @@
       },
       {
         "name": "Tendy",
+        "backing": "vendor"
+      },
+      {
+        "name": "Tennis Match Data MCP",
         "backing": "vendor"
       },
       {
