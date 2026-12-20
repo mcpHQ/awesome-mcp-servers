@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1941 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1942 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -561,6 +561,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [NoctHost MCP server](https://nocthost.com/docs/mcp): Create, list, and destroy hourly-billed cloud servers on Hetzner, Vultr, DigitalOcean, and Linode from one NoctHost account. (TypeScript, vendor)
 - [NodeRings](https://docs.noderings.com/docs/client-guides/mcp): Discover, deploy and manage compute from independent hosting providers through one API. (TypeScript, vendor)
 - [omnivm](https://github.com/SalyyS1/omnivm): MCP server for provisioning hardware-isolated scale-to-zero Linux microVMs on Cloud Hypervisor and KVM, with single-file JSON configuration, snapshot-based fast boot, cgroup v2 quotas, and ephemeral AI sandbox lifecycle. (Go)
+- [Owbase](https://docs.owbase.dev/get-started/chat-mcp/): Official hosted MCP server for Owbase: operate projects from an AI chat, including database tables and rows, users, storage, functions, sites, custom domains, redirects, protection and professional email. (TypeScript, vendor)
 - [Pakish.NET Hosting MCP](https://pakish.net/for-agents): Compare Pakish.NET shared hosting plans and renewal terms, and prepare nonbinding inquiries or quotes with customer consent. (TypeScript, vendor)
 - [Port MCP Server](https://github.com/port-labs/port-mcp-server): Manage software catalog, scorecards, and actions in Port.io. (TypeScript, vendor)
 - [Pulumi MCP Server](https://www.pulumi.com/docs/ai/mcp-server/): Infrastructure as code operations with Pulumi stacks and resources. (TypeScript, vendor)
