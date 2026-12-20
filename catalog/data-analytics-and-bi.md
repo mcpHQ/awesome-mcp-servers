@@ -4,7 +4,7 @@
 
 Analytics platforms, monitoring, and business intelligence tooling.
 
-273 servers.
+274 servers.
 
 - **<a href="https://github.com/10ml-com/perfume-finder-mcp" target="_blank" rel="noopener noreferrer">10ML Perfume Finder</a>** `Vendor` `Other` — Free perfume knowledge for AI assistants: notes, accords and families for 6,000+ perfumes, similar scents and decant prices. Remote, read-only, no key.  
   `perfume` `fragrance` `reference-data` `remote`
@@ -42,6 +42,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `app-store` `aso` `reviews` `keyword-rank`
 - **<a href="https://apparent.fyi/app-analytics-mcp" target="_blank" rel="noopener noreferrer">Apparent</a>** `Vendor` `TypeScript` — Read-only remote MCP server that lets an AI agent ask in plain words how your mobile apps are doing: app changes, timelines, topics and ad campaigns.  
   `mobile-apps` `app-analytics` `read-only` `remote`
+- **<a href="https://appcanto.com/en" target="_blank" rel="noopener noreferrer">Appcanto</a>** `Vendor` `Other` — Hosted MCP server for App Store Connect, Google Play, AdMob, AdSense, and GA4 analytics: query revenue, estimated payouts, 175-country chart ranks, ASO keywords, reviews, and subscriptions. (<a href="https://github.com/Younkyum/appcanto-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `app-store` `google-play` `app-analytics` `aso` `remote`
 - **<a href="https://little7-qaq.github.io/app-store-reviews-pain-analyzer/" target="_blank" rel="noopener noreferrer">Apple App Store Reviews Pain-Point Analyzer</a>** `JavaScript` — Scrape iOS App Store reviews across 150+ storefronts with deterministic 7-bucket pain-point tagging and per-version regression detection via Apify MCP. (<a href="https://github.com/little7-qaq/app-store-reviews-pain-analyzer" target="_blank" rel="noopener noreferrer">source</a>)  
   `app-store` `ios` `reviews` `product-analytics`
 - **<a href="https://github.com/benkrasin/ats-jobs-mcp" target="_blank" rel="noopener noreferrer">ats-jobs-mcp</a>** `JavaScript` — Zero-dependency stdio server and CLI that lists and filters a company's open jobs from its public Greenhouse, Lever or Ashby job board in one normalized shape, with no API keys.  
