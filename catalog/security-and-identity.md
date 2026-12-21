@@ -4,7 +4,7 @@
 
 Secrets, vulnerability scanning, authentication, and security operations.
 
-84 servers.
+85 servers.
 
 - **<a href="https://www.1password.dev/environments/mcp-server" target="_blank" rel="noopener noreferrer">1Password MCP Server</a>** `Vendor` `Other` — Official 1Password server for Developer Environments, secret names, and local .env mounts.  
   `secrets` `passwords` `vault`
@@ -18,6 +18,8 @@ Secrets, vulnerability scanning, authentication, and security operations.
   `codebase-audit` `secret-scanning` `security` `local-first` `pdf`
 - **<a href="https://github.com/auth0/auth0-mcp-server" target="_blank" rel="noopener noreferrer">Auth0 MCP Server</a>** `Vendor` `TypeScript` — Manage Auth0 tenants, applications, and user identity settings.  
   `auth` `identity` `oauth`
+- **<a href="https://authfix.app" target="_blank" rel="noopener noreferrer">AuthFix</a>** `Vendor` `Other` — Read-only hosted MCP server that checks a domain's published SPF, DKIM, DMARC and MX records and returns a 0-100 score, a grade and plain-English findings, and explains one record from its text; no API key.  
+  `email` `dns` `dmarc` `read-only` `remote`
 - **<a href="https://autocatsol.com/mcp" target="_blank" rel="noopener noreferrer">AutoCat Scan</a>** `JavaScript` — Read-only Solana token risk checks over stdio: mint and freeze authority, holder concentration, liquidity and the RugCheck score, with no API key or wallet connection.  
   `solana` `security` `token-risk` `read-only`
 - **<a href="https://github.com/povrouyre-wq/automaton-onchain-tools" target="_blank" rel="noopener noreferrer">Automaton Onchain Tools</a>** `JavaScript` — Read-only crypto safety checks for Base, Ethereum and BNB Chain (tx explainer, approvals, contract risk, URL phishing, token deep scan with honeypot simulation), pay-per-call via x402 USDC; remote, no key.  

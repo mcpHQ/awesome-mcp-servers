@@ -35456,6 +35456,32 @@
     "backing": "vendor"
   },
   {
+    "name": "AuthFix",
+    "url": "https://authfix.app",
+    "description": "Read-only hosted MCP server that checks a domain's published SPF, DKIM, DMARC and MX records and returns a 0-100 score, a grade and plain-English findings, and explains one record from its text; no API key.",
+    "category": "security-and-identity",
+    "language": "Other",
+    "provider": "AuthFix",
+    "tags": [
+      "email",
+      "dns",
+      "dmarc",
+      "read-only",
+      "remote"
+    ],
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://authfix.app/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "auth": [
       "oauth"
     ],
