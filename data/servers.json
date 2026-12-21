@@ -17409,6 +17409,33 @@
     "backing": "vendor"
   },
   {
+    "name": "Alertadata",
+    "url": "https://alertadata.com/",
+    "description": "Remote MCP server for structured public data across 27 countries: employer job postings, public tenders and contract awards, company registry changes, and official economic calendar and rates.",
+    "category": "data-analytics-and-bi",
+    "language": "JavaScript",
+    "provider": "Alertadata",
+    "tags": [
+      "open-data",
+      "tenders",
+      "jobs",
+      "remote"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/alertadata/alertadata-mcp",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://alertadata.com/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ]
+  },
+  {
     "name": "RankBrain AI",
     "url": "https://access.rankbrain.app/mcphq",
     "description": "Hosted SEO MCP server for Cursor, Claude Code, Codex and others that reads your site and applies fixes to titles, meta descriptions, schema markup and link text after you approve each change.",
