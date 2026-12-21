@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1942 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -14457,6 +14457,22 @@ Stdio MCP tools for local video structure analysis, demo inspection, and editabl
 - License: Apache-2.0
 - Transport: stdio
 - Auth: none
+
+### VisualMade
+
+Get a per-run quote and generate images or videos from an MCP client using a shared VisualMade balance.
+
+- URL: https://visualmade.ai/en/developers/mcp
+- Language: Other
+- Provider: VisualMade
+- Backing: vendor
+- Tags: image-generation, video-generation, remote, oauth
+- Category: AI, Agents, and Memory
+- Repository: https://github.com/visualmade-ai/visualmade-mcp
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://visualmade.ai/mcp
 
 ### Voicefinder
 
