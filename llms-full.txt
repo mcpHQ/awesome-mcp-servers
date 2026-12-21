@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1942 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -26762,6 +26762,23 @@ Pay-per-call MCP server for web pages, market prices, SEC filings, economic data
 - Auth: api-key
 - Verified: 2026-12-19
 - Streamable HTTP endpoint: https://zaptoll.com/mcp
+
+### ZecBlock
+
+Read-only Zcash mainnet data: blocks, transactions, transparent addresses, mempool, shielded pools, network stats and cross-chain swaps. No API key.
+
+- URL: https://zecblock.com/docs/mcp
+- Language: JavaScript
+- Provider: ZecBlock
+- Backing: vendor
+- Tags: zcash, blockchain, explorer
+- Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/Kenbak/zecblock
+- License: MIT
+- Pricing: free
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://api.zecblock.com/v1/mcp
 
 ### ZeroAi MCP
 
