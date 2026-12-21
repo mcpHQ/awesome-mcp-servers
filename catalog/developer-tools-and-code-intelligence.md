@@ -4,7 +4,7 @@
 
 Repositories, CI/CD, observability, and coding workflows for software teams.
 
-194 servers.
+195 servers.
 
 - **<a href="https://github.com/harness/mcp-server" target="_blank" rel="noopener noreferrer">Harness MCP Server</a>** `Vendor` `TypeScript` — Official Harness.io MCP server for CI/CD pipelines, deployments, GitOps, and platform engineering workflows.  
   `harness` `cicd` `devops`
@@ -44,6 +44,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `localization` `translation` `ios` `android` `remote`
 - **<a href="https://api.market/mcp" target="_blank" rel="noopener noreferrer">API.market MCP Gateway</a>** `Vendor` `TypeScript` — Proprietary hosted OAuth gateway with five tools for API discovery, schemas, execution, usage and subscriptions; free tiers and paid plans vary by API.  
   `api` `gateway` `oauth` `hosted`
+- **<a href="https://github.com/Avi1405/apibridge" target="_blank" rel="noopener noreferrer">APIBridge</a>** `Java` — Java Spring Boot bridge for approved OpenAPI-to-MCP operations, with a synthetic Orders demo, bounded execution, per-client quotas, and audit. Clone the repository and generate separate tokens to run locally.  
+  `openapi` `rest-api` `java` `approval` `security`
 - **<a href="https://github.com/Alekla0126/app-console-mcp" target="_blank" rel="noopener noreferrer">app-console-mcp</a>** `Python` — Manage Google Play Console, App Store Connect and AdMob through their official APIs: listings, reviews, releases, rollouts, vitals and ad reports, with every change a dry run by default.  
   `google-play` `app-store-connect` `admob` `mobile` `local-stdio`
 - **<a href="https://wwdcmcp.smatdesigns.com" target="_blank" rel="noopener noreferrer">AppDev Atlas</a>** `Vendor` `TypeScript` — Apple developer intelligence for coding agents: WWDC sessions, Swift and SwiftUI, HIG and App Review guidance across 45 read-only tools. (<a href="https://github.com/jabbertones-cloud/wwdc-mcp-server" target="_blank" rel="noopener noreferrer">source</a>)  
