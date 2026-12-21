@@ -18067,6 +18067,34 @@
     "backing": "community"
   },
   {
+    "name": "Mario Radar",
+    "url": "https://marioradar.com/docs",
+    "description": "Checks package versions for known flaws and malicious releases, sorts the updates to take first, and reports recent security alerts for an online service.",
+    "category": "security-and-identity",
+    "language": "Python",
+    "provider": "Simplibot",
+    "tags": [
+      "security",
+      "vulnerabilities",
+      "supply-chain",
+      "dependencies",
+      "remote"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://marioradar.com/mcp/public"
+    },
+    "repository": "https://github.com/SimplibotAI/mario-plugin",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "mcp-guard",
     "url": "https://github.com/aidless/mcp-guard",
     "description": "Offline scanner and sha256 pinner for poisoned MCP tool descriptions, plus MCP config audit and a stdio MCP proxy.",
