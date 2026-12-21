@@ -4,7 +4,7 @@
 
 Helpful utilities, templates, and starter servers for learning MCP.
 
-127 servers.
+128 servers.
 
 - **<a href="https://www.npmjs.com/package/@500toolbox/mcp" target="_blank" rel="noopener noreferrer">500Toolbox</a>** `Vendor` `JavaScript` — Hosted MCP server exposing 30 tools for PDF and image processing, file and data conversion, web and SEO checks, text and developer utilities, and calculators.  
   `pdf` `image-processing` `file-conversion` `seo` `calculators`
@@ -30,6 +30,8 @@ Helpful utilities, templates, and starter servers for learning MCP.
   `tts` `voice-cloning` `audio` `transcription` `macos`
 - **<a href="https://biggervs.com/.well-known/mcp.json" target="_blank" rel="noopener noreferrer">Bigger vs Measurements</a>** `Vendor` `TypeScript` — Search real-world dimensions, read the original measurement source and scope, or compare two objects using published data.  
   `measurements` `dimensions` `comparison` `remote`
+- **<a href="https://github.com/bimproxy/bimproxy-mcp" target="_blank" rel="noopener noreferrer">BIMproxy</a>** `Vendor` `C#` — Read, model and document the Autodesk Revit model open on Windows, with anonymization on by default and every write verified and undoable.  
+  `revit` `bim` `aec` `cad`
 - **<a href="https://blenderapi.com/mcp" target="_blank" rel="noopener noreferrer">BlenderAPI</a>** `Vendor` `Other` — Hosted MCP server that preflights, quotes and renders Blender .blend scenes with Cycles on cloud NVIDIA GPUs, with a hard spend cap per render and SHA-256 verified PNG or ZIP output.  
   `blender` `3d-rendering` `cycles` `gpu` `remote`
 - **<a href="https://bornthen.life/docs/mcp" target="_blank" rel="noopener noreferrer">Born Then</a>** `Vendor` `TypeScript` — Run a history life simulator that places a birth in any year from 1 CE to 2025, weighted by real human births. (<a href="https://github.com/bornthen/bornthen-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
