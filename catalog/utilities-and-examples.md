@@ -4,7 +4,7 @@
 
 Helpful utilities, templates, and starter servers for learning MCP.
 
-127 servers.
+128 servers.
 
 - **<a href="https://www.npmjs.com/package/@500toolbox/mcp" target="_blank" rel="noopener noreferrer">500Toolbox</a>** `Vendor` `JavaScript` — Hosted MCP server exposing 30 tools for PDF and image processing, file and data conversion, web and SEO checks, text and developer utilities, and calculators.  
   `pdf` `image-processing` `file-conversion` `seo` `calculators`
@@ -186,6 +186,8 @@ Helpful utilities, templates, and starter servers for learning MCP.
   `piano` `music` `education` `remote`
 - **<a href="https://poolcarecalculators.com/mcp/" target="_blank" rel="noopener noreferrer">Pool Care Calculators MCP</a>** `Vendor` `TypeScript` — Estimate pool salt addition and pool volume from measured readings and user-supplied targets.  
   `pool` `calculators` `maintenance` `remote`
+- **<a href="https://github.com/carrabre/prefectures-tea-mcp" target="_blank" rel="noopener noreferrer">Prefectures Tea</a>** `JavaScript` — Offline caffeine half-life and bedtime cutoff calculator, Japanese tea brewing guide, kanji tea-label decoder, matcha ratios and MAFF tea production statistics.  
+  `caffeine` `japanese-tea` `matcha` `open-data` `calculator`
 - **<a href="https://proofscene.com/apps/" target="_blank" rel="noopener noreferrer">Proofscene</a>** `Vendor` `Other` — Remote MCP server that shows any company's logo turning in 3D, finds its logo files as SVG, PNG, PDF or EPS, and explains 3D proofs for print clients. (<a href="https://github.com/proofscene/skills" target="_blank" rel="noopener noreferrer">source</a>)  
   `3d` `logo` `design` `proofs` `remote`
 - **<a href="https://pugsoda.com/docs/mcp" target="_blank" rel="noopener noreferrer">PugSoda</a>** `Vendor` `TypeScript` — List trending meme templates and search or fetch a template without an API key. (<a href="https://github.com/pugsoda/pugsoda-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
