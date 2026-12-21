@@ -33803,6 +33803,30 @@
     "backing": "community"
   },
   {
+    "name": "Pileby",
+    "url": "https://www.pileby.com/integrations/",
+    "description": "Hosted MCP server for Pileby, a zero-login client information and document collection portal: create client intake requests, check what is still missing, review submissions, and export accepted client files.",
+    "category": "communication-and-productivity",
+    "language": "Other",
+    "provider": "Pileby",
+    "tags": [
+      "client-onboarding",
+      "document-collection",
+      "productivity",
+      "remote"
+    ],
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://www.pileby.com/mcp"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "AI Interview Questions MCP",
     "url": "https://github.com/Johnnnmai/ai-interview-questions-mcp",
     "description": "Offline stdio MCP with graded AI engineer and investment banking interview questions, model answers, topic search and mock rounds. Companion static JSON catalog on GitHub Pages.",

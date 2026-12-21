@@ -4,7 +4,7 @@
 
 Integrate chat, email, calendars, and team collaboration tools.
 
-267 servers.
+268 servers.
 
 - **<a href="https://github.com/radres/call-me" target="_blank" rel="noopener noreferrer">/call-me</a>** `Python` — Hosted MCP server that rings the user's iPhone, reads the agent's question aloud and returns the spoken answer as text; it can also text. Needs the /call-me iPhone app (paid subscription).  
   `phone-call` `voice` `notifications` `human-in-the-loop` `ios`
@@ -324,6 +324,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `customer-support` `help-desk` `remote` `oauth`
 - **<a href="https://personaxpand.com/features/ai-assistants" target="_blank" rel="noopener noreferrer">PersonaXpand</a>** `Vendor` `C#` — Write, publish, and schedule social posts, answer comments and messages, and check analytics and best times to post. (<a href="https://github.com/Nextoria-Information-Technology-LLC/personaxpand-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `social-media` `scheduling` `inbox` `remote`
+- **<a href="https://www.pileby.com/integrations/" target="_blank" rel="noopener noreferrer">Pileby</a>** `Vendor` `Other` — Hosted MCP server for Pileby, a zero-login client information and document collection portal: create client intake requests, check what is still missing, review submissions, and export accepted client files.  
+  `client-onboarding` `document-collection` `productivity` `remote`
 - **<a href="https://github.com/pinto-notes/pinto-notes" target="_blank" rel="noopener noreferrer">Pinto Notes</a>** `Vendor` `TypeScript` — Hosted server for Pinto Notes, an open-source notes app for Mac, that lets an AI search, read and edit your notes, checklists and tables after you approve it over OAuth.  
   `notes` `apple-notes` `markdown` `oauth`
 - **<a href="https://github.com/voygr-tech/placecall" target="_blank" rel="noopener noreferrer">PlaceCall</a>** `Vendor` `Python` — VOYGR's hosted MCP server whose voice agent places real outbound calls to US businesses for reservations, appointments, inquiries and quotes, gets through phone menus and hold, and reports back the outcome, transcript and recording.  
