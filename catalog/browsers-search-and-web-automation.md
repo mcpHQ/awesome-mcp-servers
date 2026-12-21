@@ -4,7 +4,7 @@
 
 Browse the web, scrape content, search, and automate browser interactions.
 
-193 servers.
+194 servers.
 
 - **<a href="https://github.com/2captcha/2captcha-mcp" target="_blank" rel="noopener noreferrer">2Captcha MCP</a>** `Vendor` `JavaScript` — Scrape pages past anti-bot protection, parse marketplaces into JSON, automate a browser, and solve CAPTCHAs.  
   `scraping` `web` `browser-automation` `captcha`
@@ -238,6 +238,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `news` `media` `mention` `apify` `mamba-labs`
 - **<a href="https://nostairsplease.com/mcp" target="_blank" rel="noopener noreferrer">No Stairs Please</a>** `Vendor` `TypeScript` — Search 4,300+ under-400-capacity North American live music venues, room capacities, booking contacts, and tour routing via Streamable HTTP.  
   `live-music` `venues` `touring` `directory` `remote`
+- **<a href="https://github.com/Utkarsh-Sinha0/noca-desktop-mcp" target="_blank" rel="noopener noreferrer">noca-desktop-mcp</a>** `Python` — Local-first stdio MCP server for NVIDIA NOCA that unifies desktop, browser CDP and terminal control with focusless semantic actions, local WinRT OCR, DLP redaction, out-of-band HMAC approvals and SHA-256 audit logs.  
+  `computer-use` `desktop-automation` `browser-automation` `noca` `nvidia`
 - **<a href="https://okdata.online/mcp/?src=gh-list-mcphq" target="_blank" rel="noopener noreferrer">okdata</a>** `Vendor` `TypeScript` — Remote MCP server for public posts, comments, profiles, search results and trending lists from TikTok, YouTube, X, Instagram, Reddit, RedNote, Douyin, WeChat and other platforms, paid per call. (<a href="https://github.com/okdataapi/okdata" target="_blank" rel="noopener noreferrer">source</a>)  
   `social-media` `tiktok` `xiaohongshu` `douyin` `remote`
 - **<a href="https://github.com/Alexanderhe1212/open-backlink-kit" target="_blank" rel="noopener noreferrer">Open Backlink Kit</a>** `JavaScript` — Zero-dependency local stdio MCP server with 7 tools for SEO and GEO auditing, whole-site crawling, official search standards sync, and white-hat backlink discovery.  
