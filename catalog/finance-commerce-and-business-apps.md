@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-421 servers.
+422 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -182,6 +182,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `hong-kong` `venues` `booking` `hotels` `travel`
 - **<a href="https://apify.com/apifmcpfactory/company-profile-evidence-review" target="_blank" rel="noopener noreferrer">Company Profile Evidence Review</a>** `Other` — Review company links, listed websites and dated staffing figures with source evidence.  
   `company-research` `sources` `remote`
+- **<a href="https://github.com/stephanet88/companygraph-eu" target="_blank" rel="noopener noreferrer">CompanyGraph EU</a>** `JavaScript` — Zero-dependency European company registry (FR SIRENE/BODACC, NO Brreg, FI PRH, CZ ARES), EU27 VIES VAT, and GLEIF LEI MCP server with SHA-256 provenance and watch diffing.  
+  `company-registry` `eu` `kyb` `vat` `gleif`
 - **<a href="https://contha.com/ai?ref=mcphq" target="_blank" rel="noopener noreferrer">Contha</a>** `Vendor` `Other` — Personal and small-business books: ask Claude what you can spend, what you owe in US tax (Schedule C) and where money went. 22 read tools, 6 write tools; it cannot move money. (<a href="https://github.com/noahowsh/contha-claude" target="_blank" rel="noopener noreferrer">source</a>)  
   `finance` `bookkeeping` `budgeting` `tax` `remote`
 - **<a href="https://docs.corpusiq.io?utm_source=mcphq&amp;utm_medium=listing" target="_blank" rel="noopener noreferrer">CorpusIQ</a>** `Vendor` `Other` — Remote MCP server for live business data: read-only retrieval across 40+ connected systems including Stripe, Shopify, QuickBooks, HubSpot and GA4, with source-cited answers and OAuth 2.1 dynamic client registration. (<a href="https://github.com/CorpusIQ/corpusiq-docs" target="_blank" rel="noopener noreferrer">source</a>)  
