@@ -4,7 +4,7 @@
 
 Helpful utilities, templates, and starter servers for learning MCP.
 
-127 servers.
+128 servers.
 
 - **<a href="https://www.npmjs.com/package/@500toolbox/mcp" target="_blank" rel="noopener noreferrer">500Toolbox</a>** `Vendor` `JavaScript` — Hosted MCP server exposing 30 tools for PDF and image processing, file and data conversion, web and SEO checks, text and developer utilities, and calculators.  
   `pdf` `image-processing` `file-conversion` `seo` `calculators`
@@ -24,6 +24,8 @@ Helpful utilities, templates, and starter servers for learning MCP.
   `smart-links` `deep-linking` `click-analytics` `app-attribution` `remote`
 - **<a href="https://arteontools.com/ai-assistants" target="_blank" rel="noopener noreferrer">Arteon Tools</a>** `Vendor` `TypeScript` — Hosted read-only server that converts units, counts words, scores readability, checks WCAG contrast and converts colors and Roman numerals. (<a href="https://github.com/OskarWiktor/arteontools" target="_blank" rel="noopener noreferrer">source</a>)  
   `unit-conversion` `text-analysis` `readability` `accessibility` `color`
+- **<a href="https://ascendantchart.com/connect?utm_source=mcphq&amp;utm_medium=directory" target="_blank" rel="noopener noreferrer">Ascendant Chart</a>** `Vendor` `Other` — Astrology calculators: birth chart, transits, synastry, Vedic, returns and astrocartography. (<a href="https://github.com/solcarty/ascendantchart" target="_blank" rel="noopener noreferrer">source</a>)  
+  `astrology` `ephemeris` `calculators` `remote`
 - **<a href="https://askingfate.com/mcp-integration" target="_blank" rel="noopener noreferrer">AskingFate</a>** `Vendor` `Other` — Deterministic Western, Vedic (Lahiri), Chinese BaZi (true solar time), and Thai Suriyayat astrology charts on a NASA JPL DE440s ephemeris plus 78-card Rider-Waite tarot, synastry, and auspicious calendars. (<a href="https://github.com/askingfate/askingfate-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `astrology` `tarot` `bazi` `ephemeris`
 - **<a href="https://actnow.dev/audiosmith" target="_blank" rel="noopener noreferrer">AudioSmith</a>** `Go` — Local Apple Silicon (MLX) macOS app and built-in MCP server for text-to-speech, voice cloning, multi-speaker stories, audiobooks, dubbing, and transcription. (<a href="https://github.com/hehehai/AudioSmith" target="_blank" rel="noopener noreferrer">source</a>)  

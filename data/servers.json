@@ -23127,6 +23127,24 @@
     "backing": "vendor"
   },
   {
+    "name": "Ascendant Chart",
+    "url": "https://ascendantchart.com/connect?utm_source=mcphq&utm_medium=directory",
+    "description": "Astrology calculators: birth chart, transits, synastry, Vedic, returns and astrocartography.",
+    "category": "utilities-and-examples",
+    "language": "Other",
+    "provider": "Sol Carty",
+    "tags": ["astrology", "ephemeris", "calculators", "remote"],
+    "backing": "vendor",
+    "repository": "https://github.com/solcarty/ascendantchart",
+    "license": "Apache-2.0",
+    "pricing": "free",
+    "transport": ["streamable-http"],
+    "auth": ["none"],
+    "endpoints": {
+      "streamableHttp": "https://ascendantchart.com/mcp"
+    }
+  },
+  {
     "name": "Tentek Poster",
     "url": "https://tentekposter.ru",
     "description": "Draft, edit and publish posts on vc.ru, Habr and Dzen through a companion browser extension.",
