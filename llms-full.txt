@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1942 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -15409,6 +15409,22 @@ Query metrics, logs, and monitors from Datadog via the official Datadog Labs MCP
 - Backing: vendor
 - Tags: datadog, metrics, logs
 - Category: Data, Analytics, and BI
+
+### Datapipe
+
+Official hosted MCP server for querying and updating the data sources in Datapipe projects, such as Google Analytics, Search Console, ad accounts, CRMs and stores, with cross-source SQL and reports.
+
+- URL: https://trydatapipe.com/docs?guide=ai-and-mcp
+- Language: Other
+- Provider: Datapipe
+- Backing: vendor
+- Tags: marketing-analytics, reporting, google-analytics, search-console, remote
+- Category: Data, Analytics, and BI
+- License: proprietary
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://trydatapipe.com/mcp
 
 ### dbt MCP Server
 
