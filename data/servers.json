@@ -19110,6 +19110,39 @@
     "backing": "vendor"
   },
   {
+    "name": "APIBridge",
+    "url": "https://github.com/Avi1405/apibridge",
+    "description": "Java Spring Boot bridge for approved OpenAPI-to-MCP operations, with a synthetic Orders demo, bounded execution, per-client quotas, and audit. Clone the repository and generate separate tokens to run locally.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Java",
+    "provider": "Community",
+    "tags": [
+      "openapi",
+      "rest-api",
+      "java",
+      "approval",
+      "security"
+    ],
+    "backing": "community",
+    "repository": "https://github.com/Avi1405/apibridge",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "install": {
+      "command": "mvn",
+      "package": "spring-boot:run",
+      "env": {
+        "APIBRIDGE_ADMIN_TOKEN": "GENERATE_DISTINCT_ADMIN_TOKEN",
+        "APIBRIDGE_TOOL_TOKEN": "GENERATE_DISTINCT_TOOL_TOKEN"
+      }
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
     "name": "chat-export-mcp",
     "url": "https://github.com/martincrescenzo-dotcom/chat-export-mcp",
     "description": "Reads local WhatsApp, Telegram, Discord, ChatGPT, Claude, and Claude Code chat exports offline, with search, per-sender stats, and printable HTML transcripts.",
