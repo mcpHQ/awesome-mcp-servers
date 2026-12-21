@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1941 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1942 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1781,6 +1781,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Siren Affiliates](https://github.com/Novatorius/siren-affiliates-mcp): Build, manage, and analyze affiliate, referral, and partner incentive programs from an AI client. (Other, vendor)
 - [Sirenic](https://api.sirenic.eu/en/connectors): Company data from the official French and European registers for AI agents: search, profiles, filed accounts, KYB files, sanctions screening, VAT and IBAN checks; free API key, then pay per call. (TypeScript, vendor)
 - [Skael API](https://api.skael.de/docs/mcp): Hosted MCP for B2B lead lists with a German focus: commercial register (Handelsregister) companies, officers and new registrations, Google Maps businesses, job boards and imprints, with verified work emails. (PHP, vendor)
+- [Skinify](https://skinify.ai/tn/en/order-with-chatgpt/): Official Skinify MCP server for shopping skincare in Tunisia only: search products with prices in dinars and send an order request by phone number, paid in cash on delivery. (JavaScript, vendor)
 - [SkyAccess](https://github.com/sky-access/skyaccess-mcp): Search 5,000+ live empty leg flights, get charter price estimates and booking links. No account or API key. (JavaScript, vendor)
 - [Slay Money](https://www.slay.money/ai): Prediction-market API and remote MCP server for Polymarket and Hyperliquid HIP-4: search markets, quote both order books and place trades, with $1,000 of practice money for bots and AI agents. (Other, vendor)
 - [SoChain](https://sochain.com/docs): Hosted MCP server for Bitcoin, Litecoin, Dogecoin and Zcash: address balances and history, transactions, blocks and mempool fee estimates. Lookups work without an API key; a key raises the limits. (Other, vendor)

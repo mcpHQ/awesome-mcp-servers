@@ -52,6 +52,33 @@
     "backing": "vendor"
   },
   {
+    "name": "Skinify",
+    "url": "https://skinify.ai/tn/en/order-with-chatgpt/",
+    "description": "Official Skinify MCP server for shopping skincare in Tunisia only: search products with prices in dinars and send an order request by phone number, paid in cash on delivery.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "Skinify",
+    "tags": [
+      "ecommerce",
+      "shopping",
+      "skincare",
+      "tunisia",
+      "remote"
+    ],
+    "license": "proprietary",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.skinify.ai/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "GetLeads",
     "url": "https://www.getleads.io/mcp/",
     "description": "Official hosted MCP server for AI agents to search B2B contacts and companies, check match counts, find decision makers, enrich records, and export CSV or JSON.",
