@@ -4,7 +4,7 @@
 
 Repositories, CI/CD, observability, and coding workflows for software teams.
 
-194 servers.
+195 servers.
 
 - **<a href="https://github.com/harness/mcp-server" target="_blank" rel="noopener noreferrer">Harness MCP Server</a>** `Vendor` `TypeScript` — Official Harness.io MCP server for CI/CD pipelines, deployments, GitOps, and platform engineering workflows.  
   `harness` `cicd` `devops`
@@ -244,6 +244,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `n8n` `lint` `workflow-automation` `secrets`
 - **<a href="https://naifgravity.com" target="_blank" rel="noopener noreferrer">NAIF Gravity</a>** `Vendor` `Other` — Hosted MCP diagnostics for API authentication, webhooks, and AI-agent integration failures, with bounded repair workflows based on sanitized evidence; free triage and optional paid repairs.  
   `diagnostics` `api` `auth` `webhooks` `remote`
+- **<a href="https://github.com/neomundi-io/neomundi-measurement-mcp" target="_blank" rel="noopener noreferrer">NeoMundi Measurement MCP</a>** `Vendor` `JavaScript` — MCP server for measuring AI application responses and returning structured observations through the hosted NeoMundi measurement API.  
+  `observability` `evaluation` `measurement`
 - **<a href="https://github.com/Ibunao/codex-reset-data" target="_blank" rel="noopener noreferrer">NextReset MCP</a>** `Python` — Read-only local stdio MCP server for Codex reset status, event history and source evidence, using the public NextReset API with no key.  
   `codex` `reset-status` `read-only` `local`
 - **<a href="https://github.com/nicelydoneapp/mcp" target="_blank" rel="noopener noreferrer">Nicelydone</a>** `Vendor` `Other` — Search web app screens, UI elements, and user flows for design research. Requires Nicelydone Premium.  

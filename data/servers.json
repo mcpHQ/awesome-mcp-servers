@@ -9282,6 +9282,32 @@
     "backing": "vendor"
   },
   {
+    "name": "NeoMundi Measurement MCP",
+    "url": "https://github.com/neomundi-io/neomundi-measurement-mcp",
+    "description": "MCP server for measuring AI application responses and returning structured observations through the hosted NeoMundi measurement API.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "JavaScript",
+    "provider": "NeoMundi",
+    "tags": [
+      "observability",
+      "evaluation",
+      "measurement"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/neomundi-io/neomundi-measurement-mcp",
+    "license": "MIT",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "node",
+      "package": "runtime/stdio.mjs"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
     "name": "JobsPipe",
     "url": "https://github.com/jobspipe/mcp",
     "description": "Search live job postings from 30+ ATS feeds and job boards in one normalized schema, filter by location, salary, seniority, skills and visa stance, and save searches as alerts.",

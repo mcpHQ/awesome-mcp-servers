@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1941 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1942 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -187,6 +187,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Moordeck](https://moordeck.com/ai): Local-first isolated Chromium browser workspaces for AI agents, QA, and teams with Zero-CDP Native IPC, 12-tool Local MCP, and a 5-tool stateless remote MCP server. (Other, vendor)
 - [n8n Preflight](https://github.com/haechiwood/mcp-n8n-preflight): Offline, read-only lint for exported n8n workflow JSON files: run-time failure patterns, secrets and credential IDs left in before sharing, and n8n Creator Hub template checks. (Python)
 - [NAIF Gravity](https://naifgravity.com): Hosted MCP diagnostics for API authentication, webhooks, and AI-agent integration failures, with bounded repair workflows based on sanitized evidence; free triage and optional paid repairs. (Other, vendor)
+- [NeoMundi Measurement MCP](https://github.com/neomundi-io/neomundi-measurement-mcp): MCP server for measuring AI application responses and returning structured observations through the hosted NeoMundi measurement API. (JavaScript, vendor)
 - [NextReset MCP](https://github.com/Ibunao/codex-reset-data): Read-only local stdio MCP server for Codex reset status, event history and source evidence, using the public NextReset API with no key. (Python)
 - [Nicelydone](https://github.com/nicelydoneapp/mcp): Search web app screens, UI elements, and user flows for design research. Requires Nicelydone Premium. (Other, vendor)
 - [Oh My Android](https://github.com/ateymoori/oh-my-android): Native macOS app with a built-in MCP server that lets AI agents see and drive the Android Emulator and adb devices: screenshots, UI tree in dp, taps, logcat, dark mode, font scale, and locale. (Swift)
