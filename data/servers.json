@@ -23127,6 +23127,36 @@
     "backing": "vendor"
   },
   {
+    "name": "PostalCodes.info MCP",
+    "url": "https://github.com/PabloCirre/postalcodes-mcp",
+    "description": "Zero-dependency Node.js MCP server and CLI exposing 8 tools across 250 ISO 3166-1 territories for postal code lookup, reverse geocoding, Haversine radius, geodesic distance, and offline UPU S42 validation and envelope formatting.",
+    "category": "logistics-and-shipping",
+    "language": "JavaScript",
+    "provider": "PostalCodes.info",
+    "tags": [
+      "postal-codes",
+      "geocoding",
+      "upu-s42",
+      "haversine",
+      "logistics"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/PabloCirre/postalcodes-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "github:PabloCirre/postalcodes-mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ]
+  },
+  {
     "name": "Tentek Poster",
     "url": "https://tentekposter.ru",
     "description": "Draft, edit and publish posts on vc.ru, Habr and Dzen through a companion browser extension.",

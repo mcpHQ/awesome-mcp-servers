@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1941 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1942 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -2004,6 +2004,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [MailProof](https://uspsproof.com/connect): Send physical USPS First-Class and Certified Mail with Return Receipt directly from chat. (Other, vendor)
 - [Mothership](https://github.com/mothership/agent-plugins): Mothership LTL, FTL & Local Freight: get quotes and track shipments. (TypeScript, vendor)
 - [PackOpt](https://packopt.xyz/mcp): Pure-Rust 3D cartonization, 2027 UPS/FedEx 50-lb DIM-weight rating, EU PPWR Art. 24 empty-space compliance, mixed-SKU pallet Ti-Hi, and Zebra ZPL pack-slip MCP server (8 tools). (Rust, vendor)
+- [PostalCodes.info MCP](https://github.com/PabloCirre/postalcodes-mcp): Zero-dependency Node.js MCP server and CLI exposing 8 tools across 250 ISO 3166-1 territories for postal code lookup, reverse geocoding, Haversine radius, geodesic distance, and offline UPU S42 validation and envelope formatting. (JavaScript, vendor)
 - [PrintDropHQ](https://printdrophq.com/connect): Preflight, print, and ship menus, flyers, posters, stickers, business cards, and booklets. (Other, vendor)
 - [Strong Tower Consulting Freight & AI](https://strongtoweronline.com/mcp-server): Zero-auth remote freight engineering MCP server by Strong Tower Consulting (since 2008): FMCSA carrier safety, 12-point fraud audit, Class 7/8 VIN recalls, weekly EIA diesel FSC, ANSI X12 EDI, and LTL density. (JavaScript, vendor)
 - [tariffmonitor-mcp](https://github.com/daleweaver1981/tariffmonitor-mcp): Looks up US HTS codes and estimates stacked US import duty (MFN, Section 301 and Section 232) by country of origin. (JavaScript, vendor)
