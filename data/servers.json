@@ -14727,6 +14727,35 @@
     "backing": "community"
   },
   {
+    "name": "Legia Spain Legal MCP",
+    "url": "https://github.com/PabloCirre/legia-spanish-legal-calculators-mcp",
+    "description": "Zero-dependency Node.js MCP server, CLI, and Go SDK for Spanish statutory BOE search, Art. 56 ET severance pay calculations, and Ley Orgánica 1/2025 MASC pre-litigation compliance checks.",
+    "category": "legal-and-court-data",
+    "language": "JavaScript",
+    "provider": "Legia.es",
+    "tags": [
+      "legal",
+      "spain",
+      "boe",
+      "legislation",
+      "calculators"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/PabloCirre/legia-spanish-legal-calculators-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "github:PabloCirre/legia-spanish-legal-calculators-mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Lead Scorer",
     "url": "https://lead-scorer.com/mcp-server",
     "description": "Monitor market posts, prepare content, schedule approved LinkedIn posts, qualify prospects, and track opportunities.",

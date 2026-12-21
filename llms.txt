@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1941 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1942 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1339,6 +1339,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [ForeclosureListings](https://foreclosurelistings.fyi): Look up US foreclosure resources by city and state: county sale schedules, notice postings, HUD-approved counselors and legal aid, each fact citing its public source. (TypeScript)
 - [Laws.sg](https://laws.sg/legal-ai): Hosted MCP server for Singapore legislation (Constitution, Acts, subsidiary legislation) and court judgments with section-level reads, statutory definitions, and official source links. (Other, vendor)
 - [Legal Entity Identity Review](https://apify.com/apifmcpfactory/legal-entity-identity-review): Review legal names and countries against LEI records, with ambiguity flags and dated evidence. (Other)
+- [Legia Spain Legal MCP](https://github.com/PabloCirre/legia-spanish-legal-calculators-mcp): Zero-dependency Node.js MCP server, CLI, and Go SDK for Spanish statutory BOE search, Art. 56 ET severance pay calculations, and Ley Orgánica 1/2025 MASC pre-litigation compliance checks. (JavaScript, vendor)
 - [Lintelly HR Deutschland](https://github.com/NicksAdvisory/lintelly-hr-deutschland): German employment law for small companies: 38 read-only tools for notice periods, employer costs, sick pay, maternity protection and contract clauses, each answer with calculation and official source; remote server without sign-in. (TypeScript, vendor)
 - [My Spain Visa](https://myspainvisa.com/mcp/): Spain visa rules for 2026, a Schengen 90/180 calculator and consulate processing times from a Barcelona immigration law firm's own cases. Free hosted server, no account. (PHP, vendor)
 - [MyLaw.my](https://mylaw.my/legal-ai): Hosted MCP server for Malaysian federal and state legislation (English and Malay) and judgments with section-level reads, statutory definitions, and official source links. (Other, vendor)

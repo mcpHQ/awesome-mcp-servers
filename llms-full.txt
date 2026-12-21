@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1942 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -19007,6 +19007,22 @@ Review legal names and countries against LEI records, with ambiguity flags and d
 - Transport: streamable-http
 - Auth: oauth, api-key
 - Streamable HTTP endpoint: https://mcp.apify.com?tools=apifmcpfactory/legal-entity-identity-review
+
+### Legia Spain Legal MCP
+
+Zero-dependency Node.js MCP server, CLI, and Go SDK for Spanish statutory BOE search, Art. 56 ET severance pay calculations, and Ley Orgánica 1/2025 MASC pre-litigation compliance checks.
+
+- URL: https://github.com/PabloCirre/legia-spanish-legal-calculators-mcp
+- Language: JavaScript
+- Provider: Legia.es
+- Backing: vendor
+- Tags: legal, spain, boe, legislation, calculators
+- Category: Legal and Court Data
+- License: MIT
+- Pricing: free
+- Transport: stdio
+- Auth: none
+- Install: npx github:PabloCirre/legia-spanish-legal-calculators-mcp
 
 ### Lintelly HR Deutschland
 
