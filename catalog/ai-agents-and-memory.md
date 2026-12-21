@@ -4,7 +4,7 @@
 
 LLM bridges, agent orchestration, RAG, and persistent memory layers.
 
-188 servers.
+189 servers.
 
 - **<a href="https://docs.60db.ai/mcp-server/introduction" target="_blank" rel="noopener noreferrer">60db MCP</a>** `Vendor` `TypeScript` — Text-to-speech, speech-to-text with speaker diarization, voice cloning, persistent agent memory with document upload, and usage tracking for the 60db voice AI platform. (<a href="https://github.com/60db-ai/mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `voice` `text-to-speech` `speech-to-text` `memory` `remote`
@@ -114,6 +114,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `memory` `agents` `coding` `sqlite` `search`
 - **<a href="https://github.com/DeltaX-Public/deltax-preflight" target="_blank" rel="noopener noreferrer">DeltaX Preflight</a>** `Vendor` `JavaScript` — Preview local stdio MCP server checks finite candidate proposals against separate policy and evidence, with admissible candidates and SHA-256 receipts; it does not authenticate facts, select candidates, execute actions or grant authority.  
   `preflight` `policy` `evidence` `stdio` `receipts`
+- **<a href="https://www.crytoedge.xyz/" target="_blank" rel="noopener noreferrer">DOMA CATCHER</a>** `JavaScript` — Free browser-based Web3 game with a hosted 17-tool read-only MCP for agent missions, domain-catalog search, Knowledge Vault articles, public DNS/RDAP lookups and DNS-security reviews. (<a href="https://github.com/ogeth777/DOMACATCHER" target="_blank" rel="noopener noreferrer">source</a>)  
+  `agent-tools` `domain-research` `knowledge` `dns` `remote`
 - **<a href="https://easy-peasy.ai/mcp" target="_blank" rel="noopener noreferrer">Easy-Peasy.AI</a>** `Vendor` `TypeScript` — Hosted Easy-Peasy.AI server: run 200+ writing templates, create and edit images, make AI videos, turn text into speech and transcribe audio or video from any MCP client, with OAuth sign-in or an API key.  
   `image-generation` `video-generation` `text-to-speech` `transcription` `copywriting`
 - **<a href="https://eggapi.ai/docs/mcp" target="_blank" rel="noopener noreferrer">EggAPI</a>** `Vendor` `Other` — Remote MCP server for image and video generation with Seedream, Nano Banana, GPT Image, Seedance and Wan.  
