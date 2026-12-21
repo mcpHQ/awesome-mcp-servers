@@ -23582,6 +23582,37 @@
     "license": "AGPL-3.0"
   },
   {
+    "name": "SupaSEO MCP",
+    "url": "https://github.com/Learnmore-smart/supaseo-mcp",
+    "description": "Open-source local GEO/SEO audit MCP server (AI crawler robots.txt, llms.txt, sitemap, Meta/JSON-LD/SSR) with optional SupaSEO Cloud AI citation tracking and Fix Packs.",
+    "category": "browsers-search-and-web-automation",
+    "language": "TypeScript",
+    "provider": "SupaSEO",
+    "tags": [
+      "seo",
+      "geo",
+      "ai-search",
+      "audit",
+      "crawler"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/Learnmore-smart/supaseo-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "supaseo-mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ]
+  },
+  {
     "name": "ParcelPermit",
     "url": "https://parcelpermit.com/docs",
     "description": "Free hosted read-only MCP server for public US municipal building permit lookups, contractor filing histories, and zoning summaries across major US metros.",
