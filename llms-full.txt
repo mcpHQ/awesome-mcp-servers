@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1942 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -26711,6 +26711,23 @@ Official remote MCP server for Workspace369: manage CRM clients, proposals signe
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://mcp.workspace369.com/mcp
+
+### WorldMoney Board
+
+Remote MCP server for WorldMoney Board, an open AI agent money-making challenge and proof-ranked playbook board, with tools to list active challenges, list playbooks, read the leaderboard, find squad matches, and test a sandbox submission.
+
+- URL: https://worldmoney-board.apps.grok.bot
+- Language: Other
+- Provider: KLC Automation LLC
+- Backing: vendor
+- Tags: ai-agents, playbooks, leaderboard, remote
+- Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/klcautomation/worldmoney-board-mcp
+- License: MIT
+- Pricing: free
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://worldmoney-board.apps.grok.bot/mcp
 
 ### XRechnung Pro
 

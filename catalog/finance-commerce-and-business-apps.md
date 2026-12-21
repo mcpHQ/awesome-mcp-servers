@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-421 servers.
+422 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -834,6 +834,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `jobs` `recruiting` `remote` `oauth`
 - **<a href="https://workspace369.com/integrations/mcp/" target="_blank" rel="noopener noreferrer">Workspace369</a>** `Vendor` `TypeScript` — Official remote MCP server for Workspace369: manage CRM clients, proposals signed online, invoices, payments, projects, time tracking, and shared inbox with approval-gated client sends. (<a href="https://github.com/Workspace369-LLC/workspace369-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `crm` `invoicing` `proposals` `remote` `oauth`
+- **<a href="https://worldmoney-board.apps.grok.bot" target="_blank" rel="noopener noreferrer">WorldMoney Board</a>** `Vendor` `Other` — Remote MCP server for WorldMoney Board, an open AI agent money-making challenge and proof-ranked playbook board, with tools to list active challenges, list playbooks, read the leaderboard, find squad matches, and test a sandbox submission. (<a href="https://github.com/klcautomation/worldmoney-board-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `ai-agents` `playbooks` `leaderboard` `remote`
 - **<a href="https://xrechnung-pro.de/ki-agenten" target="_blank" rel="noopener noreferrer">XRechnung Pro</a>** `Vendor` `Other` — Hosted MCP server to create German e-invoices (XRechnung 3.0.2, ZUGFeRD EN 16931 as PDF/A-3), validate them with the KoSIT validator and check Leitweg-IDs; validation and 3 invoices a month free without a key. (<a href="https://github.com/xrechnung-pro/xrechnung-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `e-invoicing` `xrechnung` `zugferd` `germany` `remote`
 - **<a href="https://www.yena.ai/products/mcp-server" target="_blank" rel="noopener noreferrer">Yena</a>** `Vendor` `Other` — Lets recruiters search candidate records, review hiring pipelines, and look up work emails and direct dials in a Yena workspace.  
