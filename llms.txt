@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1941 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1942 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -955,6 +955,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [LlamaParse MCP Server](https://developers.llamaindex.ai/for-agents/): Hosted MCP server for LlamaParse document parsing and LlamaIndex platform APIs. (Other, vendor)
 - [LLM Gateway](https://docs.llmgateway.io/developers/mcp): Hosted MCP server for LLM Gateway that sends chat requests to any supported model, generates images, lists models with pricing, and reports usage and costs. (TypeScript, vendor)
 - [LLMSlim](https://github.com/Thanatos9404/llmslim): Local stdio MCP server that stores agent messages word for word in SQLite or Postgres and recalls the ones that answer a question within a token budget, with no LLM call. (Python)
+- [Lobu](https://lobu.ai/mcp/): Hosted MCP server for Lobu's open-source context layer and ontology, which defines entities, relationships, segments, and metrics once so every agent reads them the same way; OAuth sign-in required. (TypeScript, vendor)
 - [Local AI Picks](https://localaipicks.com/docs/mcp): Find open-weight AI models that fit your hardware, with weight file sizes, memory needs and sources, through a read-only remote MCP server. (TypeScript, vendor)
 - [Lyravox](https://lyravox.app/developers#mcp): Hosted text-to-speech server that turns a script into an MP3 voiceover with 120+ voices in 23 languages and inline emotion and pause tags. (TypeScript, vendor)
 - [LyricsMove](https://lyricsmove.com/docs/mcp): Browse lyric video styles, AI music video looks, and pricing, and get studio links for turning a song into a word-synced lyric video. (TypeScript, vendor)
