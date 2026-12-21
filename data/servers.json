@@ -26106,6 +26106,32 @@
     "backing": "vendor"
   },
   {
+    "name": "Riffkit",
+    "url": "https://riffkit.ai/mcp",
+    "description": "Official hosted Riffkit server: change the outfit, person, place or product in a short video you own and keep its shots, or remake a short video's format with your own product, with a credit quote before each render.",
+    "category": "ai-agents-and-memory",
+    "language": "Python",
+    "provider": "Riffkit",
+    "tags": [
+      "ai-video",
+      "video-editing",
+      "video-generation",
+      "remote"
+    ],
+    "backing": "vendor",
+    "license": "proprietary",
+    "pricing": "freemium",
+    "endpoints": {
+      "streamableHttp": "https://mcp.riffkit.ai/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "Drug Patent Expiration Tracker by Ghost Reports",
     "url": "https://cliffs.ghostreports.com/api",
     "description": "Hosted MCP server and JSON API for US drug and biologic patent and exclusivity expiry dates, Paragraph IV certifications and a computed cliff date per FDA application, with source file dates and hashes.",
