@@ -4,7 +4,7 @@
 
 Integrate chat, email, calendars, and team collaboration tools.
 
-267 servers.
+268 servers.
 
 - **<a href="https://github.com/radres/call-me" target="_blank" rel="noopener noreferrer">/call-me</a>** `Python` — Hosted MCP server that rings the user's iPhone, reads the agent's question aloud and returns the spoken answer as text; it can also text. Needs the /call-me iPhone app (paid subscription).  
   `phone-call` `voice` `notifications` `human-in-the-loop` `ios`
@@ -498,6 +498,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `social-media` `tiktok` `instagram`
 - **<a href="https://touchdrop.co/" target="_blank" rel="noopener noreferrer">TouchDrop Postcards</a>** `Vendor` `Other` — Remote MCP server for Shopify direct-mail postcard previews, win-back ROI estimates, and Klaviyo campaign briefs in the US, UK, Australia, and the Netherlands.  
   `direct-mail` `shopify` `klaviyo` `ecommerce` `remote`
+- **<a href="https://tournament.studio/integrations/mcp" target="_blank" rel="noopener noreferrer">TournamentStudio</a>** `Vendor` `TypeScript` — Plan tournament schedules, manage registrations, seed brackets, record match results and export standings. (<a href="https://github.com/jtparrett/tournamentstudio-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `tournaments` `brackets` `esports` `scheduling`
 - **<a href="https://www.ultramcp.com" target="_blank" rel="noopener noreferrer">Ultra</a>** `Vendor` `TypeScript` — Connects assistants to a team's Ultra workspace so they can search and update team knowledge, use shared skills, and create or find work cards. (<a href="https://github.com/ultramcp/ultra-plugins" target="_blank" rel="noopener noreferrer">source</a>)  
   `knowledge-base` `skills` `remote` `oauth`
 - **<a href="https://github.com/thoufeekx/umless" target="_blank" rel="noopener noreferrer">Umless</a>** `TypeScript` — Cuts filler words, stutters, retakes and long pauses out of talking-head videos with ffmpeg, using OpenRouter for transcription; returns a cleaned MP4.  

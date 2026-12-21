@@ -22119,6 +22119,32 @@
     "backing": "vendor"
   },
   {
+    "name": "TournamentStudio",
+    "url": "https://tournament.studio/integrations/mcp",
+    "description": "Plan tournament schedules, manage registrations, seed brackets, record match results and export standings.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "TournamentStudio",
+    "tags": [
+      "tournaments",
+      "brackets",
+      "esports",
+      "scheduling"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/jtparrett/tournamentstudio-mcp",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://tournament.studio/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "CalcBasis",
     "url": "https://calcbasis.com",
     "description": "Open-source engineering calculation engine and MCP server with 960 calculations across fasteners, welds, piping, pressure vessels, structural steel and loads, with unit checking and standards citations.",
