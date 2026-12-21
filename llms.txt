@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1941 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1942 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -399,6 +399,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [rea-captcha](https://github.com/masakaai/rea-captcha): MCP server that completes authorized test or owned verification flows in an agent's existing Playwright or CDP session, then resumes after fresh server validation. (TypeScript, vendor)
 - [RecordHTML](https://recordhtml.com/mcp): Record public web pages or HTML5 creatives (banners, ads, animations) to MP4, WebM or GIF in a real browser and get a signed video link; remote Streamable HTTP with OAuth 2.1 or an API key. (TypeScript, vendor)
 - [Reddit Thread Evidence Review](https://apify.com/apifmcpfactory/reddit-thread-evidence-review): Find Reddit threads cited by Wikipedia or compare metrics in authorised dated datasets. (Other)
+- [ReplyNodes](https://replynodes.com/mcp): Remote MCP server for web data: URL to Markdown, web search, company and competitor research, plus logo and brand extraction. (JavaScript, vendor)
 - [RequestProduct](https://www.requestproduct.com/agents): Find software that fits a need from a community directory of product requests, ranked by how many real requests each product solved, and browse what people are asking for. (Other, vendor)
 - [Research Agent by Nova (CIVAI)](https://nova.civai.co/agent/research-agent): Hosted MCP server that runs multi-step web research on a question and turns the findings into a written report with sources. (Other, vendor)
 - [Rolês em SP](https://rolesemsp.com.br/connect.md): Curated São Paulo cultural outing discovery through a hosted MCP endpoint requiring OAuth. (JavaScript, vendor)
