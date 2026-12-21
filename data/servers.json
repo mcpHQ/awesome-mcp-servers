@@ -21477,6 +21477,32 @@
     "backing": "community"
   },
   {
+    "name": "ZecBlock",
+    "url": "https://zecblock.com/docs/mcp",
+    "description": "Read-only Zcash mainnet data: blocks, transactions, transparent addresses, mempool, shielded pools, network stats and cross-chain swaps. No API key.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "ZecBlock",
+    "tags": [
+      "zcash",
+      "blockchain",
+      "explorer"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/Kenbak/zecblock",
+    "license": "MIT",
+    "pricing": "free",
+    "endpoints": {
+      "streamableHttp": "https://api.zecblock.com/v1/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Mimon",
     "url": "https://getmimon.com/agents",
     "description": "Coordinated Creator launches for software on X: Brands follow their launches, results and Creators and set up launches; Creators see their offers, posts and earnings.",
