@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1941 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1942 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1940,6 +1940,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Movoa](https://movoa.ai/): Unlimited AI video generator with sound: hosted Remote MCP server for text-to-video and image-to-video with native audio via MiniMax H3, Seedance 2.5, and Veo 3.1 Fast. (TypeScript, vendor)
 - [Music Tutor](https://musictutor.app): Free hosted remote MCP server for interactive Verovio sheet music notation, piano and guitar audio playback, chord and scale diagrams, classical harmony examples, graded sight-reading, part-writing checks, and ear-training quizzes. (TypeScript, vendor)
 - [MyDramaDB](https://mydramadb.com/connect): Look up a Korean drama, match a character to an actor, or look up an episode with a spoiler limit. (Other, vendor)
+- [MyHandReading Palmistry](https://github.com/myhandreading/palmistry-mcp): Zero-upload Palmistry (Chiromancy) MCP server and Agent Skills for hand shape classification, major palm lines analysis, palm mounts lookup, and compatibility. (TypeScript, vendor)
 - [Myrlin Studio](https://myrlin.io/docs/mcp): Remote MCP server for building, editing, animating, and exporting 3D models for Minecraft, Hytale, and 3D printing via Myrlin Core 2.8. (Other, vendor)
 - [NENE Video](https://github.com/tengbot/nene-video-mcp): Zero-auth remote MCP server for generating AI videos (Kling 4.0, Seedance 2.5, MiniMax H3, Gemini Omni 1.2), free preview images, and 60fps motion graphics storyboards. (TypeScript, vendor)
 - [Nestbolt](https://github.com/skulitom/Nestbolt): Nests 2D SVG/DXF parts on fixed sheets for laser, CNC, plasma and waterjet cutting, with validated layouts and per-sheet SVG/DXF export. (Rust)
