@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-421 servers.
+422 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -796,6 +796,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `crypto` `defi` `x402` `blockchain`
 - **<a href="https://universalmcp.app" target="_blank" rel="noopener noreferrer">UniversalMCP</a>** `Vendor` `TypeScript` — Stateless remote Streamable HTTP MCP hub connecting AI assistants to 16,893+ business software APIs with OAuth 2.1 discovery and zero stored business records. (<a href="https://github.com/LancasterAgentic/universalmcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `business-apps` `crm` `accounting` `remote-mcp` `oauth`
+- **<a href="https://github.com/xiaomo945/us-compliance-validator-mcp" target="_blank" rel="noopener noreferrer">US Compliance Validator MCP</a>** `JavaScript` — Zero-PII MIT Node.js stdio and Apify remote MCP server auditing 58-jurisdiction North America IFTA fuel tax, OSHA 29 CFR 1904 ITA payloads, and SSA EFW2 512-byte filings.  
+  `compliance` `ifta` `osha` `efw2` `stdio`
 - **<a href="https://vadyu.com/api-docs#mcp" target="_blank" rel="noopener noreferrer">Vadyu AI Video Ad Studio</a>** `Vendor` `JavaScript` — Preview Shopify or DTC storefronts with zero auth and render multi-cut 9:16, 4:5, 1:1, and 16:9 commercial AI video ads with 3D studio lighting and voiceover. (<a href="https://github.com/crawde/mcp-vadyu" target="_blank" rel="noopener noreferrer">source</a>)  
   `video-ads` `shopify` `ecommerce` `marketing`
 - **<a href="https://github.com/tourhabk-ui/pos" target="_blank" rel="noopener noreferrer">Vedar Kamchatka</a>** `Vendor` `TypeScript` — Kamchatka (Russia) travel: search tours, accommodation and transfers, build trip plans, send booking requests, and get volcano status, weather and safety info. Hosted, no API key.  

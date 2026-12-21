@@ -40053,6 +40053,37 @@
     "backing": "vendor"
   },
   {
+    "name": "US Compliance Validator MCP",
+    "url": "https://github.com/xiaomo945/us-compliance-validator-mcp",
+    "description": "Zero-PII MIT Node.js stdio and Apify remote MCP server auditing 58-jurisdiction North America IFTA fuel tax, OSHA 29 CFR 1904 ITA payloads, and SSA EFW2 512-byte filings.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "Hippo AI Operations",
+    "tags": [
+      "compliance",
+      "ifta",
+      "osha",
+      "efw2",
+      "stdio"
+    ],
+    "repository": "https://github.com/xiaomo945/us-compliance-validator-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "auth": [
+      "none",
+      "api-key"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com/?actors=flyinghippo/us-compliance-validator-mcp"
+    },
+    "backing": "community",
+    "verified": "2026-12-21"
+  },
+  {
     "name": "editin-record",
     "url": "https://editin.app/tools/ai-screen-recorder",
     "repository": "https://github.com/editin-labs/editin-record",
