@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-<a href="#catalog"><img src="https://img.shields.io/badge/servers-1941-brightgreen" alt="Servers"></a>
+<a href="#catalog"><img src="https://img.shields.io/badge/servers-1942-brightgreen" alt="Servers"></a>
 <a href="https://github.com/mcpHQ/awesome-mcp-servers" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/stars/mcpHQ/awesome-mcp-servers?style=flat&logo=github" alt="GitHub stars"></a>
 <a href="https://github.com/mcpHQ/awesome-mcp-servers/commits/main" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/last-commit/mcpHQ/awesome-mcp-servers" alt="Last commit"></a>
 <a href="https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml" target="_blank" rel="noopener noreferrer"><img src="https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml/badge.svg" alt="Link check"></a>
@@ -42,7 +42,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 
 ## Catalog
 
-1941 servers across 14 categories. Open a category for the full list, or search the <a href="https://mcphq.org/" target="_blank" rel="noopener noreferrer">mcpHQ directory</a>.
+1942 servers across 14 categories. Open a category for the full list, or search the <a href="https://mcphq.org/" target="_blank" rel="noopener noreferrer">mcpHQ directory</a>.
 
 - <a id="official-and-reference"></a>🛡️ <a href="catalog/official-and-reference.md" target="_blank" rel="noopener noreferrer">Official and Reference Servers</a> (11)
 - <a id="databases-and-storage"></a>🗄️ <a href="catalog/databases-and-storage.md" target="_blank" rel="noopener noreferrer">Databases and Storage</a> (22)
@@ -57,7 +57,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - <a id="security-and-identity"></a>🔒 <a href="catalog/security-and-identity.md" target="_blank" rel="noopener noreferrer">Security and Identity</a> (84)
 - <a id="finance-commerce-and-business-apps"></a>💳 <a href="catalog/finance-commerce-and-business-apps.md" target="_blank" rel="noopener noreferrer">Finance, Commerce, and Business Apps</a> (421)
 - <a id="utilities-and-examples"></a>🧰 <a href="catalog/utilities-and-examples.md" target="_blank" rel="noopener noreferrer">Utilities and Examples</a> (127)
-- <a id="logistics-and-shipping"></a>🚚 <a href="catalog/logistics-and-shipping.md" target="_blank" rel="noopener noreferrer">Logistics and Shipping</a> (15)
+- <a id="logistics-and-shipping"></a>🚚 <a href="catalog/logistics-and-shipping.md" target="_blank" rel="noopener noreferrer">Logistics and Shipping</a> (16)
 
 ## Use the Data
 

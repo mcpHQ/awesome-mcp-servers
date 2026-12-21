@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1942 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -28926,6 +28926,22 @@ Pure-Rust 3D cartonization, 2027 UPS/FedEx 50-lb DIM-weight rating, EU PPWR Art.
 - Transport: streamable-http
 - Auth: none, api-key
 - Streamable HTTP endpoint: https://packopt.xyz/mcp
+
+### PostalCodes.info MCP
+
+Zero-dependency Node.js MCP server and CLI exposing 8 tools across 250 ISO 3166-1 territories for postal code lookup, reverse geocoding, Haversine radius, geodesic distance, and offline UPU S42 validation and envelope formatting.
+
+- URL: https://github.com/PabloCirre/postalcodes-mcp
+- Language: JavaScript
+- Provider: PostalCodes.info
+- Backing: vendor
+- Tags: postal-codes, geocoding, upu-s42, haversine, logistics
+- Category: Logistics and Shipping
+- License: MIT
+- Pricing: free
+- Transport: stdio
+- Auth: none, api-key
+- Install: npx github:PabloCirre/postalcodes-mcp
 
 ### PrintDropHQ
 
