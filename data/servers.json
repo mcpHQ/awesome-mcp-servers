@@ -22760,6 +22760,34 @@
     ]
   },
   {
+    "name": "BaZi Brief MCP",
+    "url": "https://github.com/bazibrief/bazi-brief-mcp",
+    "description": "Calculates traditional Four Pillars (BaZi) charts corrected to true solar time using longitude, the equation of time and historical IANA time-zone/DST rules, and compares clock-time and corrected pillars.",
+    "category": "utilities-and-examples",
+    "language": "TypeScript",
+    "provider": "BaZi Brief",
+    "tags": [
+      "bazi",
+      "four-pillars",
+      "true-solar-time",
+      "calendar"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/bazibrief/bazi-brief-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "bazi-brief-mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Agent Native (anc.dev)",
     "url": "https://anc.dev/mcp-skill",
     "description": "Score websites and CLI tools against the agent-native standard, read stored scorecards, and browse principles, spec sections, and leaderboards.",
