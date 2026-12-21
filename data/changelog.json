@@ -233,6 +233,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Cape",
+        "backing": "vendor"
+      },
+      {
         "name": "Card Weather",
         "backing": "vendor"
       },

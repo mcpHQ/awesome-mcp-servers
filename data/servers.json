@@ -21504,6 +21504,29 @@
     "license": "MIT"
   },
   {
+    "name": "Cape",
+    "url": "https://cape.so/docs/remote-mcp",
+    "description": "Read and edit HTML and CSS design frames remotely while Cape is open on an awake Mac signed in to the same account.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Other",
+    "provider": "HeroUI",
+    "tags": [
+      "design",
+      "html",
+      "css",
+      "macos"
+    ],
+    "license": "proprietary",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.cape.so/mcp"
+    },
+    "backing": "vendor"
+  },
+  {
     "name": "EORMath MCP",
     "url": "https://eormath.com/",
     "description": "Zero-dependency local MCP server and CLI for 42-country statutory employer tax math, 13th-month bonuses, and 8-provider EOR vs. local entity break-even modeling.",
