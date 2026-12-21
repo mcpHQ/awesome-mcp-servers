@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1942 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -16836,6 +16836,20 @@ Solana KOL trades, wallet analytics, token and deployer intelligence, and DEX da
 - Category: Data, Analytics, and BI
 - Pricing: paid
 - Auth: none, api-key
+
+### Maestro B2B Ad Library
+
+Search B2B ads by brand or platform and compare the offers and ad formats competitors use.
+
+- URL: https://maestrogtm.com/b2b-ad-library/connect/
+- Language: Other
+- Provider: Maestro
+- Backing: vendor
+- Tags: advertising, b2b, competitive-research, marketing
+- Category: Data, Analytics, and BI
+- Transport: streamable-http
+- Auth: none, api-key
+- Streamable HTTP endpoint: https://library.maestrogtm.com/mcp
 
 ### Mamba Labs GTM Suite MCP Server
 
