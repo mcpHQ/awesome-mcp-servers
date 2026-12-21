@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1942 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -5202,6 +5202,24 @@ Find Reddit threads cited by Wikipedia or compare metrics in authorised dated da
 - Transport: streamable-http
 - Auth: oauth, api-key
 - Streamable HTTP endpoint: https://mcp.apify.com?tools=apifmcpfactory/reddit-thread-evidence-review
+
+### ReplyNodes
+
+Remote MCP server for web data: URL to Markdown, web search, company and competitor research, plus logo and brand extraction.
+
+- URL: https://replynodes.com/mcp
+- Language: JavaScript
+- Provider: ReplyNodes
+- Backing: vendor
+- Tags: markdown, web-search, company-research, brand, remote
+- Category: Browsers, Search, and Web Automation
+- Repository: https://github.com/replynodes/replynodes-mcp
+- License: MIT
+- Pricing: freemium
+- Transport: streamable-http, stdio
+- Auth: oauth, api-key
+- Install: npx @replynodes/mcp
+- Streamable HTTP endpoint: https://mcp.replynodes.com/mcp
 
 ### RequestProduct
 

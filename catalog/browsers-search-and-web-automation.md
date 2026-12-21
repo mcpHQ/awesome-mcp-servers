@@ -4,7 +4,7 @@
 
 Browse the web, scrape content, search, and automate browser interactions.
 
-193 servers.
+194 servers.
 
 - **<a href="https://github.com/2captcha/2captcha-mcp" target="_blank" rel="noopener noreferrer">2Captcha MCP</a>** `Vendor` `JavaScript` — Scrape pages past anti-bot protection, parse marketplaces into JSON, automate a browser, and solve CAPTCHAs.  
   `scraping` `web` `browser-automation` `captcha`
@@ -274,6 +274,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `video` `screen-recording` `html5-ads` `remote` `oauth`
 - **<a href="https://apify.com/apifmcpfactory/reddit-thread-evidence-review" target="_blank" rel="noopener noreferrer">Reddit Thread Evidence Review</a>** `Other` — Find Reddit threads cited by Wikipedia or compare metrics in authorised dated datasets.  
   `reddit` `source-evidence` `remote`
+- **<a href="https://replynodes.com/mcp" target="_blank" rel="noopener noreferrer">ReplyNodes</a>** `Vendor` `JavaScript` — Remote MCP server for web data: URL to Markdown, web search, company and competitor research, plus logo and brand extraction. (<a href="https://github.com/replynodes/replynodes-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `markdown` `web-search` `company-research` `brand` `remote`
 - **<a href="https://www.requestproduct.com/agents" target="_blank" rel="noopener noreferrer">RequestProduct</a>** `Vendor` `Other` — Find software that fits a need from a community directory of product requests, ranked by how many real requests each product solved, and browse what people are asking for. (<a href="https://github.com/williamhsu/requestproduct-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `software` `product-discovery` `saas` `recommendations` `remote`
 - **<a href="https://nova.civai.co/agent/research-agent" target="_blank" rel="noopener noreferrer">Research Agent by Nova (CIVAI)</a>** `Vendor` `Other` — Hosted MCP server that runs multi-step web research on a question and turns the findings into a written report with sources. (<a href="https://github.com/civai-technologies/research-agent-mcp-by-nova-civai" target="_blank" rel="noopener noreferrer">source</a>)  

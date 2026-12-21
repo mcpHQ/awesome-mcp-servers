@@ -12329,6 +12329,43 @@
     "backing": "vendor"
   },
   {
+    "name": "ReplyNodes",
+    "url": "https://replynodes.com/mcp",
+    "description": "Remote MCP server for web data: URL to Markdown, web search, company and competitor research, plus logo and brand extraction.",
+    "category": "browsers-search-and-web-automation",
+    "language": "JavaScript",
+    "provider": "ReplyNodes",
+    "tags": [
+      "markdown",
+      "web-search",
+      "company-research",
+      "brand",
+      "remote"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/replynodes/replynodes-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.replynodes.com/mcp"
+    },
+    "install": {
+      "command": "npx",
+      "package": "@replynodes/mcp",
+      "env": {
+        "REPLYNODES_API_KEY": "${REPLYNODES_API_KEY}"
+      }
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "MELRA",
     "url": "https://github.com/XAGI-Lab/melra",
     "description": "Local MCP runtime for agent tool calls that rechecks policy and scoped approvals, verifies declared outcomes, records redacted receipts, and parks interrupted writes for reconciliation.",
