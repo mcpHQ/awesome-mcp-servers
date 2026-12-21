@@ -25514,6 +25514,28 @@
     "backing": "vendor"
   },
   {
+    "name": "Marly Studio",
+    "url": "https://marly.studio/help/agent.json",
+    "description": "Import or upload recorded video, check jobs and retrieve captioned vertical clips through an authenticated HTTP endpoint.",
+    "category": "ai-agents-and-memory",
+    "language": "TypeScript",
+    "provider": "Marly Studio",
+    "tags": [
+      "video-editing",
+      "captions",
+      "remote"
+    ],
+    "backing": "vendor",
+    "license": "proprietary",
+    "pricing": "freemium",
+    "endpoints": {
+      "streamableHttp": "https://marly.studio/api/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ]
+  },
+  {
     "name": "Moltskin Browser",
     "url": "https://github.com/yushui2022/Moltskin-Browser",
     "description": "Local MCP server that drives isolated Chromium profiles with separate sessions, cookies, and proxies.",

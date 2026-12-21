@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1941 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1942 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -960,6 +960,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [LyricsMove](https://lyricsmove.com/docs/mcp): Browse lyric video styles, AI music video looks, and pricing, and get studio links for turning a song into a word-synced lyric video. (TypeScript, vendor)
 - [Magic Hour MCP Server](https://magichour.ai/mcp): Create and edit images and videos, generate music and speech, and retrieve completed media through MCP. (Python, vendor)
 - [Makernice](https://makernice.com/mcp/): Hosted remote MCP server (Streamable HTTP, OAuth 2.1) for generating AI videos and images with 17 models; every job is priced in USD before it runs. (Other, vendor)
+- [Marly Studio](https://marly.studio/help/agent.json): Import or upload recorded video, check jobs and retrieve captioned vertical clips through an authenticated HTTP endpoint. (TypeScript, vendor)
 - [MartLLM](https://martllm.com/docs/mcp): Make and edit pictures, and make videos, music and speech from any agent with one prepaid MartLLM account: sign in or use an API key, list models with today's price, quote a request first, then start and follow jobs. (Go, vendor)
 - [MELRA](https://github.com/XAGI-Lab/melra): Local MCP runtime for agent tool calls that rechecks policy and scoped approvals, verifies declared outcomes, records redacted receipts, and parks interrupted writes for reconciliation. (TypeScript, vendor)
 - [mem0 MCP Server](https://docs.mem0.ai/platform/mem0-mcp): Hosted persistent memory layer for personalized agent interactions. (Other, vendor)
