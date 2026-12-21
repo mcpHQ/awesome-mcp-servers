@@ -4,7 +4,7 @@
 
 LLM bridges, agent orchestration, RAG, and persistent memory layers.
 
-188 servers.
+189 servers.
 
 - **<a href="https://docs.60db.ai/mcp-server/introduction" target="_blank" rel="noopener noreferrer">60db MCP</a>** `Vendor` `TypeScript` — Text-to-speech, speech-to-text with speaker diarization, voice cloning, persistent agent memory with document upload, and usage tracking for the 60db voice AI platform. (<a href="https://github.com/60db-ai/mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `voice` `text-to-speech` `speech-to-text` `memory` `remote`
@@ -368,6 +368,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `video` `images` `audio` `marketing`
 - **<a href="https://github.com/fendouai/ViralForge" target="_blank" rel="noopener noreferrer">ViralForge</a>** `Vendor` `JavaScript` — Stdio MCP tools for local video structure analysis, demo inspection, and editable VFML project exports.  
   `video` `analysis` `stdio`
+- **<a href="https://visualmade.ai/en/developers/mcp" target="_blank" rel="noopener noreferrer">VisualMade</a>** `Vendor` `Other` — Get a per-run quote and generate images or videos from an MCP client using a shared VisualMade balance. (<a href="https://github.com/visualmade-ai/visualmade-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `image-generation` `video-generation` `remote` `oauth`
 - **<a href="https://voicefinder.io/en/mcp" target="_blank" rel="noopener noreferrer">Voicefinder</a>** `Vendor` `Other` — Text to speech from an MCP client: pick from 800+ voices in 55+ languages, add emotion tags and sound effects, see a quote, then generate studio audio. (<a href="https://github.com/voicefinder-io/voicefinder-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `text-to-speech` `voice` `audio` `remote`
 - **<a href="https://waspes.com/api" target="_blank" rel="noopener noreferrer">Waspes</a>** `Vendor` `Other` — AI website builder, 3D model generator, and Roblox Studio asset pipeline MCP server.  
