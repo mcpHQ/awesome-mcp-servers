@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1942 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -2922,6 +2922,22 @@ LLM unit-economics calculator and model routing advisor comparing prompt caching
 - Transport: streamable-http, stdio
 - Auth: none
 - Streamable HTTP endpoint: https://tokenmargin.psyverse.fun/mcp
+
+### TraceKeel
+
+Offline forensic flight recorder and CI gate for Claude Code, Codex, OpenCode, and Antigravity session transcripts: audits token cost, retry loops, and secret exposure locally.
+
+- URL: https://github.com/redpeak-software/tracekeel-action
+- Language: Python
+- Provider: Red Peak Software LLC
+- Backing: vendor
+- Tags: observability, coding-agents, audit, forensics, security
+- Category: Developer Tools and Code Intelligence
+- License: MIT
+- Pricing: free
+- Transport: stdio
+- Auth: none
+- Install: uvx tracekeel
 
 ### traceroot
 

@@ -23475,6 +23475,35 @@
     ]
   },
   {
+    "name": "TraceKeel",
+    "url": "https://github.com/redpeak-software/tracekeel-action",
+    "description": "Offline forensic flight recorder and CI gate for Claude Code, Codex, OpenCode, and Antigravity session transcripts: audits token cost, retry loops, and secret exposure locally.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Python",
+    "provider": "Red Peak Software LLC",
+    "tags": [
+      "observability",
+      "coding-agents",
+      "audit",
+      "forensics",
+      "security"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/redpeak-software/tracekeel-action",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "uvx",
+      "package": "tracekeel"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Resync",
     "url": "https://resyncsecrets.com/mcp",
     "description": "Official hosted MCP server for Resync team secrets on OpenBao: list projects, environments and key names, set or delete keys after a preview-and-confirm step, and read values you name.",
