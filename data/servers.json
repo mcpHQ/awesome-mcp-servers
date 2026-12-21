@@ -27009,6 +27009,32 @@
     "backing": "vendor"
   },
   {
+    "name": "VisualMade",
+    "url": "https://visualmade.ai/en/developers/mcp",
+    "description": "Get a per-run quote and generate images or videos from an MCP client using a shared VisualMade balance.",
+    "category": "ai-agents-and-memory",
+    "language": "Other",
+    "provider": "VisualMade",
+    "tags": [
+      "image-generation",
+      "video-generation",
+      "remote",
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://visualmade.ai/mcp"
+    },
+    "repository": "https://github.com/visualmade-ai/visualmade-mcp",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Voicefinder",
     "url": "https://voicefinder.io/en/mcp",
     "description": "Text to speech from an MCP client: pick from 800+ voices in 55+ languages, add emotion tags and sound effects, see a quote, then generate studio audio.",
