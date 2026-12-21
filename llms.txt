@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1941 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1942 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1819,6 +1819,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [TestedPromos](https://testedpromos.com/mcp/): Hosted, read-only promo codes and referral links (Quince, ClassPass, Eight Sleep, Rakuten and more), with each fact checked daily against the brand's own site and returned with its source URL. (Other, vendor)
 - [TherapyMatched](https://therapymatched.com/ai): Free, read-only search of about 193,000 US therapists and counselling practices by location, what the person wants help with, insurance or sliding-scale fees, with full profiles covering methods, telehealth states and licence. (Other, vendor)
 - [Thred MCP](https://www.npmjs.com/package/thred-mcp): Lets Claude, ChatGPT and other MCP clients read and work with a Thred Ledger: invoices, bills, payments, bank transactions, journal entries and reports. (TypeScript, vendor)
+- [Tickwire for MetaTrader](https://tickwire.io/metatrader-mcp-server/): Hosted MetaTrader 4 and 5 MCP server with scoped access, idempotent order controls, audit logs and a free sandbox. (Python, vendor)
 - [Toolbox POD](https://toolboxpod.com/docs/mcp): Design custom tees and hoodies, see mockups, and order prints made and shipped from Utah: price an order and get a checkout link to pay on toolboxpod.com. (TypeScript, vendor)
 - [TraderMarketCap](https://tradermarketcap.com/llms.txt): Crypto prices, market caps and volume refreshed about every 10 seconds, with a public source URL for every market; market data needs no API key, and an optional free key adds price alerts. (JavaScript, vendor)
 - [TraderSpy](https://github.com/target1m/traderspy-mcp): Read-only crypto futures market data: AI signals, top-trader positions on Hyperliquid, Binance, Bybit and OKX, indicators, funding, open interest, a screener and backtests. No order or withdrawal tools. (Other, vendor)

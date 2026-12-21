@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-421 servers.
+422 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -764,6 +764,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `health` `mental-health` `therapy` `directory` `remote`
 - **<a href="https://www.npmjs.com/package/thred-mcp" target="_blank" rel="noopener noreferrer">Thred MCP</a>** `Vendor` `TypeScript` — Lets Claude, ChatGPT and other MCP clients read and work with a Thred Ledger: invoices, bills, payments, bank transactions, journal entries and reports.  
   `accounting` `bookkeeping` `invoices` `finance`
+- **<a href="https://tickwire.io/metatrader-mcp-server/" target="_blank" rel="noopener noreferrer">Tickwire for MetaTrader</a>** `Vendor` `Python` — Hosted MetaTrader 4 and 5 MCP server with scoped access, idempotent order controls, audit logs and a free sandbox. (<a href="https://github.com/Desmath3/metatrader-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `metatrader` `trading` `mt4` `mt5` `remote`
 - **<a href="https://toolboxpod.com/docs/mcp" target="_blank" rel="noopener noreferrer">Toolbox POD</a>** `Vendor` `TypeScript` — Design custom tees and hoodies, see mockups, and order prints made and shipped from Utah: price an order and get a checkout link to pay on toolboxpod.com. (<a href="https://github.com/Toolbox-POD/toolbox-pod-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `print-on-demand` `apparel` `mockups` `ecommerce` `oauth`
 - **<a href="https://tradermarketcap.com/llms.txt" target="_blank" rel="noopener noreferrer">TraderMarketCap</a>** `Vendor` `JavaScript` — Crypto prices, market caps and volume refreshed about every 10 seconds, with a public source URL for every market; market data needs no API key, and an optional free key adds price alerts. (<a href="https://github.com/tradermarketcap/tradermarketcap-open" target="_blank" rel="noopener noreferrer">source</a>)  

@@ -29165,6 +29165,35 @@
     "backing": "vendor"
   },
   {
+    "name": "Tickwire for MetaTrader",
+    "url": "https://tickwire.io/metatrader-mcp-server/",
+    "description": "Hosted MetaTrader 4 and 5 MCP server with scoped access, idempotent order controls, audit logs and a free sandbox.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Python",
+    "provider": "Tickwire",
+    "tags": [
+      "metatrader",
+      "trading",
+      "mt4",
+      "mt5",
+      "remote"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/Desmath3/metatrader-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.tickwire.io/mcp"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "SwapWallet",
     "url": "https://github.com/SwapWallet/swapwallet-mcp",
     "description": "Crypto exchange account: balances, P&L, history and deposit addresses, plus swaps, transfers and withdrawals the user approves in Telegram.",
