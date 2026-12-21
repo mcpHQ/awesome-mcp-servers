@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1942 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -13976,6 +13976,22 @@ Lets coding agents search shared reviewed skills, reuse them on later tasks, and
 - Install: npx @remembrance-ai/mcp-server
 - Verified: 2026-12-20
 - Streamable HTTP endpoint: https://remembrance.dev/api/mcp
+
+### Riffkit
+
+Official hosted Riffkit server: change the outfit, person, place or product in a short video you own and keep its shots, or remake a short video's format with your own product, with a credit quote before each render.
+
+- URL: https://riffkit.ai/mcp
+- Language: Python
+- Provider: Riffkit
+- Backing: vendor
+- Tags: ai-video, video-editing, video-generation, remote
+- Category: AI, Agents, and Memory
+- License: proprietary
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://mcp.riffkit.ai/mcp
 
 ### RocketRide
 
