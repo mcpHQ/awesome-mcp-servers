@@ -4,7 +4,7 @@
 
 Repositories, CI/CD, observability, and coding workflows for software teams.
 
-194 servers.
+195 servers.
 
 - **<a href="https://github.com/harness/mcp-server" target="_blank" rel="noopener noreferrer">Harness MCP Server</a>** `Vendor` `TypeScript` — Official Harness.io MCP server for CI/CD pipelines, deployments, GitOps, and platform engineering workflows.  
   `harness` `cicd` `devops`
@@ -354,6 +354,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `sandbox` `mobile` `testing` `remote`
 - **<a href="https://tokenmargin.psyverse.fun" target="_blank" rel="noopener noreferrer">TokenMargin Radar</a>** `JavaScript` — LLM unit-economics calculator and model routing advisor comparing prompt caching and batch discounts across frontier models. (<a href="https://github.com/gewenbo01-debug/tokenmargin-radar" target="_blank" rel="noopener noreferrer">source</a>)  
   `llm` `pricing` `finops` `routing` `remote`
+- **<a href="https://github.com/redpeak-software/tracekeel-action" target="_blank" rel="noopener noreferrer">TraceKeel</a>** `Vendor` `Python` — Offline forensic flight recorder and CI gate for Claude Code, Codex, OpenCode, and Antigravity session transcripts: audits token cost, retry loops, and secret exposure locally.  
+  `observability` `coding-agents` `audit` `forensics` `security`
 - **<a href="https://traceroot.ai/docs/mcp/get-started" target="_blank" rel="noopener noreferrer">traceroot</a>** `Vendor` `TypeScript` — Read AI agent traces, sessions, findings, alerts, datasets and evaluation runs from a traceroot project, with read-only SQL. (<a href="https://github.com/traceroot-ai/traceroot" target="_blank" rel="noopener noreferrer">source</a>)  
   `observability` `tracing` `evaluation` `ai-agents`
 - **<a href="https://github.com/ArtAndrew/TreeHarbor/blob/v0.1.19-alpha.1/docs/mcp.md" target="_blank" rel="noopener noreferrer">TreeHarbor MCP</a>** `Vendor` `Rust` — Read files at a pinned Git revision and submit changes that survive workspace cleanup through a local TreeHarbor service. (<a href="https://github.com/ArtAndrew/TreeHarbor" target="_blank" rel="noopener noreferrer">source</a>)  

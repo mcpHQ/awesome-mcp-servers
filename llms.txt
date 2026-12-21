@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1941 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1942 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -242,6 +242,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Tekyous](https://tekyous.dev/mcp): Read-only search and comparison over a scored developer tools catalogue and curated tech stacks, with stack recommendations and tech stack diagrams that open editable in the Tekyous builder. (Python, vendor)
 - [TestMu Embody](https://www.testmuai.com/embody/): Leases macOS, Linux, Android emulator, iOS Simulator and real phone machines to AI agents. (JavaScript, vendor)
 - [TokenMargin Radar](https://tokenmargin.psyverse.fun): LLM unit-economics calculator and model routing advisor comparing prompt caching and batch discounts across frontier models. (JavaScript)
+- [TraceKeel](https://github.com/redpeak-software/tracekeel-action): Offline forensic flight recorder and CI gate for Claude Code, Codex, OpenCode, and Antigravity session transcripts: audits token cost, retry loops, and secret exposure locally. (Python, vendor)
 - [traceroot](https://traceroot.ai/docs/mcp/get-started): Read AI agent traces, sessions, findings, alerts, datasets and evaluation runs from a traceroot project, with read-only SQL. (TypeScript, vendor)
 - [TreeHarbor MCP](https://github.com/ArtAndrew/TreeHarbor/blob/v0.1.19-alpha.1/docs/mcp.md): Read files at a pinned Git revision and submit changes that survive workspace cleanup through a local TreeHarbor service. (Rust, vendor)
 - [Turbofy](https://docs.turbofy.com/en/mcp): Hosted MCP server for building and editing internal tools, client portals and other business apps in a Turbofy workspace. (Other, vendor)
