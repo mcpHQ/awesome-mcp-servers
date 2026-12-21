@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1941 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1942 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1528,6 +1528,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [CoinPaprika](https://github.com/coinpaprika/coinpaprika-mcp): Crypto market data for 12,000+ coins: prices, tickers, exchanges and markets, historical OHLCV, coin search and price conversion. (JavaScript, vendor)
 - [Common Room Booking Platform](https://www.common-room.hk/mcp): Official read-only MCP server of common-room.hk, a Hong Kong venue booking site, for finding hourly hotels, party rooms, event venues, private dining rooms and boats with prices and hotel availability. (JavaScript, vendor)
 - [Company Profile Evidence Review](https://apify.com/apifmcpfactory/company-profile-evidence-review): Review company links, listed websites and dated staffing figures with source evidence. (Other)
+- [CompanyGraph EU](https://github.com/stephanet88/companygraph-eu): Zero-dependency European company registry (FR SIRENE/BODACC, NO Brreg, FI PRH, CZ ARES), EU27 VIES VAT, and GLEIF LEI MCP server with SHA-256 provenance and watch diffing. (JavaScript)
 - [Contha](https://contha.com/ai?ref=mcphq): Personal and small-business books: ask Claude what you can spend, what you owe in US tax (Schedule C) and where money went. 22 read tools, 6 write tools; it cannot move money. (Other, vendor)
 - [CorpusIQ](https://docs.corpusiq.io?utm_source=mcphq&utm_medium=listing): Remote MCP server for live business data: read-only retrieval across 40+ connected systems including Stripe, Shopify, QuickBooks, HubSpot and GA4, with source-cited answers and OAuth 2.1 dynamic client registration. (Other, vendor)
 - [County X-Dates](https://countyxdates.com): Finds businesses whose insurance policy ends soon, with the current insurer and a call plan on every row, for commercial insurance agents. (Other, vendor)

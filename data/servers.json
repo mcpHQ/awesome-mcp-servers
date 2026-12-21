@@ -23127,6 +23127,35 @@
     "backing": "vendor"
   },
   {
+    "name": "CompanyGraph EU",
+    "url": "https://github.com/stephanet88/companygraph-eu",
+    "description": "Zero-dependency European company registry (FR SIRENE/BODACC, NO Brreg, FI PRH, CZ ARES), EU27 VIES VAT, and GLEIF LEI MCP server with SHA-256 provenance and watch diffing.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "Ackly",
+    "tags": [
+      "company-registry",
+      "eu",
+      "kyb",
+      "vat",
+      "gleif"
+    ],
+    "repository": "https://github.com/stephanet88/companygraph-eu",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "companygraph-eu"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "community"
+  },
+  {
     "name": "Tentek Poster",
     "url": "https://tentekposter.ru",
     "description": "Draft, edit and publish posts on vc.ru, Habr and Dzen through a companion browser extension.",
