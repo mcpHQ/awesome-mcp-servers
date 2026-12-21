@@ -25598,6 +25598,33 @@
     "backing": "vendor"
   },
   {
+    "name": "Panawe",
+    "url": "https://panawe.com/en/mcp",
+    "description": "Official hosted MCP server for Panawe: search and read your own transcripts and meeting notes, get summaries and action items, transcribe media links or uploaded files, translate, and export SRT or VTT.",
+    "category": "communication-and-productivity",
+    "language": "Other",
+    "provider": "Panawe",
+    "tags": [
+      "transcription",
+      "meeting-notes",
+      "speech-to-text",
+      "subtitles",
+      "remote"
+    ],
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.panawe.com/mcp"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Velopact MCP",
     "url": "https://velopact.com/code-mode",
     "description": "Zero-knowledge e-signature MCP server for encrypted PDF signing, seal verification, and document tools, with a local stdio package and remote Code Mode endpoint.",
