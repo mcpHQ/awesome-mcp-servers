@@ -23045,7 +23045,7 @@
   },
   {
     "name": "X402 Router",
-    "url": "https://router-production-ab89.up.railway.app/integrations/mcp",
+    "url": "https://x402route.com/integrations/mcp",
     "description": "Find, compare and preflight-check live x402 pay-per-call APIs and route agents to the best match with backups.",
     "category": "browsers-search-and-web-automation",
     "language": "Python",
@@ -23068,7 +23068,7 @@
       "package": "x402-mcp-router"
     },
     "endpoints": {
-      "streamableHttp": "https://router-production-ab89.up.railway.app/mcp"
+      "streamableHttp": "https://x402route.com/mcp"
     },
     "auth": [
       "none"

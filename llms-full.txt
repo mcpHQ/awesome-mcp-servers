@@ -5998,7 +5998,7 @@ Find cited links to X posts and check whether selected posts are available as em
 
 Find, compare and preflight-check live x402 pay-per-call APIs and route agents to the best match with backups.
 
-- URL: https://router-production-ab89.up.railway.app/integrations/mcp
+- URL: https://x402route.com/integrations/mcp
 - Language: Python
 - Provider: camerxnduff
 - Backing: community
@@ -6010,7 +6010,7 @@ Find, compare and preflight-check live x402 pay-per-call APIs and route agents t
 - Transport: streamable-http, stdio
 - Auth: none
 - Install: npx x402-mcp-router
-- Streamable HTTP endpoint: https://router-production-ab89.up.railway.app/mcp
+- Streamable HTTP endpoint: https://x402route.com/mcp
 
 ### XActions
 
