@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-421 servers.
+422 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -688,6 +688,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `company-data` `kyb` `sanctions` `vat` `remote`
 - **<a href="https://api.skael.de/docs/mcp" target="_blank" rel="noopener noreferrer">Skael API</a>** `Vendor` `PHP` — Hosted MCP for B2B lead lists with a German focus: commercial register (Handelsregister) companies, officers and new registrations, Google Maps businesses, job boards and imprints, with verified work emails.  
   `lead-generation` `company-data` `handelsregister` `email-finder` `germany`
+- **<a href="https://skinify.ai/tn/en/order-with-chatgpt/" target="_blank" rel="noopener noreferrer">Skinify</a>** `Vendor` `JavaScript` — Official Skinify MCP server for shopping skincare in Tunisia only: search products with prices in dinars and send an order request by phone number, paid in cash on delivery.  
+  `ecommerce` `shopping` `skincare` `tunisia` `remote`
 - **<a href="https://github.com/sky-access/skyaccess-mcp" target="_blank" rel="noopener noreferrer">SkyAccess</a>** `Vendor` `JavaScript` — Search 5,000+ live empty leg flights, get charter price estimates and booking links. No account or API key.  
   `travel` `private-jet` `charter` `marketplace` `remote`
 - **<a href="https://www.slay.money/ai" target="_blank" rel="noopener noreferrer">Slay Money</a>** `Vendor` `Other` — Prediction-market API and remote MCP server for Polymarket and Hyperliquid HIP-4: search markets, quote both order books and place trades, with $1,000 of practice money for bots and AI agents. (<a href="https://github.com/krn-gill/slay-predict-agent-kit" target="_blank" rel="noopener noreferrer">source</a>)  
