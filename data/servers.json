@@ -11340,6 +11340,33 @@
     "backing": "community"
   },
   {
+    "name": "Taijora BaZi",
+    "url": "https://github.com/taijora/bazi-mcp",
+    "description": "Calculate BaZi (Four Pillars) charts with true solar time and solar term boundaries, compare Chinese zodiac signs, and query the daily Chinese almanac.",
+    "category": "utilities-and-examples",
+    "language": "TypeScript",
+    "provider": "Taijora",
+    "tags": [
+      "bazi",
+      "true-solar-time",
+      "chinese-calendar"
+    ],
+    "repository": "https://github.com/taijora/bazi-mcp",
+    "license": "MIT",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@taijora/bazi-mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Wikipedia Search, ECB FX & Treasury Yields MCP",
     "url": "https://apify.com/publicrecords/wikipedia-search",
     "description": "Search Wikipedia for article extracts, or fetch official ECB euro foreign-exchange reference rates and U.S. Treasury par yields.",
