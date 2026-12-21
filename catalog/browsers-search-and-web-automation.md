@@ -238,7 +238,7 @@ Browse the web, scrape content, search, and automate browser interactions.
   `news` `media` `mention` `apify` `mamba-labs`
 - **<a href="https://nostairsplease.com/mcp" target="_blank" rel="noopener noreferrer">No Stairs Please</a>** `Vendor` `TypeScript` — Search 4,300+ under-400-capacity North American live music venues, room capacities, booking contacts, and tour routing via Streamable HTTP.  
   `live-music` `venues` `touring` `directory` `remote`
-- **<a href="https://github.com/Utkarsh-Sinha0/noca-desktop-mcp" target="_blank" rel="noopener noreferrer">noca-desktop-mcp</a>** `Python` — Local-first stdio MCP server for NVIDIA NOCA that unifies desktop, browser CDP and terminal control with focusless semantic actions, local WinRT OCR, DLP redaction, out-of-band HMAC approvals and SHA-256 audit logs.  
+- **<a href="https://github.com/Utkarsh-Sinha0/noca-desktop-mcp" target="_blank" rel="noopener noreferrer">noca-desktop-mcp</a>** `Python` — Local-first stdio MCP server for NVIDIA NOCA that unifies desktop, browser CDP and terminal control with focusless semantic actions, local WinRT OCR, DLP redaction, HMAC approvals and SHA-256 audit logs. Run: `noca-desktop-mcp serve`.  
   `computer-use` `desktop-automation` `browser-automation` `noca` `nvidia`
 - **<a href="https://okdata.online/mcp/?src=gh-list-mcphq" target="_blank" rel="noopener noreferrer">okdata</a>** `Vendor` `TypeScript` — Remote MCP server for public posts, comments, profiles, search results and trending lists from TikTok, YouTube, X, Instagram, Reddit, RedNote, Douyin, WeChat and other platforms, paid per call. (<a href="https://github.com/okdataapi/okdata" target="_blank" rel="noopener noreferrer">source</a>)  
   `social-media` `tiktok` `xiaohongshu` `douyin` `remote`

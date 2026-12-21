@@ -26734,7 +26734,7 @@
   {
     "name": "noca-desktop-mcp",
     "url": "https://github.com/Utkarsh-Sinha0/noca-desktop-mcp",
-    "description": "Local-first stdio MCP server for NVIDIA NOCA that unifies desktop, browser CDP and terminal control with focusless semantic actions, local WinRT OCR, DLP redaction, out-of-band HMAC approvals and SHA-256 audit logs.",
+    "description": "Local-first stdio MCP server for NVIDIA NOCA that unifies desktop, browser CDP and terminal control with focusless semantic actions, local WinRT OCR, DLP redaction, HMAC approvals and SHA-256 audit logs. Run: `noca-desktop-mcp serve`.",
     "category": "browsers-search-and-web-automation",
     "language": "Python",
     "provider": "Utkarsh-Sinha0",
