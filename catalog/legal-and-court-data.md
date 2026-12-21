@@ -4,7 +4,7 @@
 
 Court records, legal research, case search, and judicial workflow data.
 
-25 servers.
+26 servers.
 
 - **<a href="https://yellowstake.com/tools/agent-desk" target="_blank" rel="noopener noreferrer">Agent Desk</a>** `Vendor` `JavaScript` — Checks whether a US insurance lead can be called, autodialed or texted now, citing TCPA, Do Not Call and state calling-hours rules. (<a href="https://github.com/yellowstake/agent-desk" target="_blank" rel="noopener noreferrer">source</a>)  
   `tcpa` `compliance` `insurance` `telemarketing` `remote`
@@ -34,6 +34,8 @@ Court records, legal research, case search, and judicial workflow data.
   `legal` `singapore` `legislation` `judgments` `remote`
 - **<a href="https://apify.com/apifmcpfactory/legal-entity-identity-review" target="_blank" rel="noopener noreferrer">Legal Entity Identity Review</a>** `Other` — Review legal names and countries against LEI records, with ambiguity flags and dated evidence.  
   `legal-entity` `lei` `remote`
+- **<a href="https://github.com/PabloCirre/legia-spanish-legal-calculators-mcp" target="_blank" rel="noopener noreferrer">Legia Spain Legal MCP</a>** `Vendor` `JavaScript` — Zero-dependency Node.js MCP server, CLI, and Go SDK for Spanish statutory BOE search, Art. 56 ET severance pay calculations, and Ley Orgánica 1/2025 MASC pre-litigation compliance checks.  
+  `legal` `spain` `boe` `legislation` `calculators`
 - **<a href="https://github.com/NicksAdvisory/lintelly-hr-deutschland" target="_blank" rel="noopener noreferrer">Lintelly HR Deutschland</a>** `Vendor` `TypeScript` — German employment law for small companies: 38 read-only tools for notice periods, employer costs, sick pay, maternity protection and contract clauses, each answer with calculation and official source; remote server without sign-in.  
   `legal` `hr` `employment-law` `germany` `remote`
 - **<a href="https://myspainvisa.com/mcp/" target="_blank" rel="noopener noreferrer">My Spain Visa</a>** `Vendor` `PHP` — Spain visa rules for 2026, a Schengen 90/180 calculator and consulate processing times from a Barcelona immigration law firm's own cases. Free hosted server, no account.  
