@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1941 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1942 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1359,6 +1359,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Agency Check](https://agency-check.app): Hosted remote MCP that checks what an AI agent is about to buy, send, sign up for, or connect before it acts, and returns proceed, pause, or ask with the reason. (TypeScript, vendor)
 - [AuditDeck](https://github.com/danielneuron/auditdeck): Local-first 5-pillar Git repository auditor and Client Handover PDF report generator scanning masked secrets, lockfiles, CI/tests, and Git bus-factor. (TypeScript, vendor)
 - [Auth0 MCP Server](https://github.com/auth0/auth0-mcp-server): Manage Auth0 tenants, applications, and user identity settings. (TypeScript, vendor)
+- [AuthFix](https://authfix.app): Read-only hosted MCP server that checks a domain's published SPF, DKIM, DMARC and MX records and returns a 0-100 score, a grade and plain-English findings, and explains one record from its text; no API key. (Other, vendor)
 - [AutoCat Scan](https://autocatsol.com/mcp): Read-only Solana token risk checks over stdio: mint and freeze authority, holder concentration, liquidity and the RugCheck score, with no API key or wallet connection. (JavaScript)
 - [Automaton Onchain Tools](https://github.com/povrouyre-wq/automaton-onchain-tools): Read-only crypto safety checks for Base, Ethereum and BNB Chain (tx explainer, approvals, contract risk, URL phishing, token deep scan with honeypot simulation), pay-per-call via x402 USDC; remote, no key. (JavaScript)
 - [AxiVault Security & DeFi x402 MCP](https://x402.yyfhub.space/docs): Remote and local MCP server for EVM bytecode audits, GHSA/EPSS supply-chain gates, Rollup EIP-4844/Celestia DA quotes, CoW Swap MEV, and DeFi risk feeds with free samples and x402 Base USDC calls. (Python, vendor)
