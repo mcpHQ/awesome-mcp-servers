@@ -1,5 +1,17 @@
 [
   {
+    "week": "2026-W52",
+    "start": "2026-12-21",
+    "end": "2026-12-27",
+    "added": [
+      {
+        "name": "CipherHouse x402 Payer Classifier",
+        "backing": "vendor"
+      }
+    ],
+    "removed": []
+  },
+  {
     "week": "2026-W51",
     "start": "2026-12-14",
     "end": "2026-12-20",
@@ -753,7 +765,7 @@
         "backing": "vendor"
       },
       {
-        "name": "Kusi Travel — Peru Guides",
+        "name": "Kusi Travel \u2014 Peru Guides",
         "backing": "vendor"
       },
       {
@@ -781,7 +793,7 @@
         "backing": "vendor"
       },
       {
-        "name": "Leilão de Imóveis Brasil",
+        "name": "Leil\u00e3o de Im\u00f3veis Brasil",
         "backing": "vendor"
       },
       {
@@ -877,7 +889,7 @@
         "backing": "vendor"
       },
       {
-        "name": "Mini Glass Bottle — Cosmetic & Perfume Packaging MCP",
+        "name": "Mini Glass Bottle \u2014 Cosmetic & Perfume Packaging MCP",
         "backing": "vendor"
       },
       {
@@ -1661,7 +1673,7 @@
         "backing": "vendor"
       },
       {
-        "name": "Zhiming (知命)",
+        "name": "Zhiming (\u77e5\u547d)",
         "backing": "vendor"
       }
     ],
@@ -2038,7 +2050,7 @@
         "backing": "vendor"
       },
       {
-        "name": "Hàbil",
+        "name": "H\u00e0bil",
         "backing": "vendor"
       },
       {
@@ -2258,7 +2270,7 @@
         "backing": "vendor"
       },
       {
-        "name": "Quarry — Fiction Writing & Worldbuilding",
+        "name": "Quarry \u2014 Fiction Writing & Worldbuilding",
         "backing": "vendor"
       },
       {
@@ -4333,7 +4345,7 @@
         "backing": "vendor"
       },
       {
-        "name": "Lava / 熔岩",
+        "name": "Lava / \u7194\u5ca9",
         "backing": "vendor"
       },
       {
@@ -5195,7 +5207,7 @@
         "backing": "vendor"
       },
       {
-        "name": "AI观潮 News MCP",
+        "name": "AI\u89c2\u6f6e News MCP",
         "backing": "vendor"
       },
       {
@@ -5315,7 +5327,7 @@
         "backing": "vendor"
       },
       {
-        "name": "Rolês em SP",
+        "name": "Rol\u00eas em SP",
         "backing": "vendor"
       },
       {
@@ -5747,7 +5759,7 @@
         "backing": "vendor"
       },
       {
-        "name": "BOIM (보임)",
+        "name": "BOIM (\ubcf4\uc784)",
         "backing": "vendor"
       },
       {
