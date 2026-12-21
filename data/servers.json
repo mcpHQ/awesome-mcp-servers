@@ -18917,6 +18917,33 @@
     "backing": "vendor"
   },
   {
+    "name": "BIMproxy",
+    "url": "https://github.com/bimproxy/bimproxy-mcp",
+    "description": "Read, model and document the Autodesk Revit model open on Windows, with anonymization on by default and every write verified and undoable.",
+    "category": "utilities-and-examples",
+    "language": "C#",
+    "provider": "BIMproxy",
+    "tags": [
+      "revit",
+      "bim",
+      "aec",
+      "cad"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/bimproxy/bimproxy-mcp",
+    "license": "Apache-2.0",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "BIMproxy.Server.exe"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Masonry",
     "url": "https://masonry.so/mcp-server",
     "description": "Hosted MCP server that makes AI videos, reels, voiceovers, music and images in the user's own Masonry workspace, and joins clips, narration, music and captions into one finished video.",
