@@ -4,7 +4,7 @@
 
 Helpful utilities, templates, and starter servers for learning MCP.
 
-127 servers.
+128 servers.
 
 - **<a href="https://www.npmjs.com/package/@500toolbox/mcp" target="_blank" rel="noopener noreferrer">500Toolbox</a>** `Vendor` `JavaScript` — Hosted MCP server exposing 30 tools for PDF and image processing, file and data conversion, web and SEO checks, text and developer utilities, and calculators.  
   `pdf` `image-processing` `file-conversion` `seo` `calculators`
@@ -194,6 +194,8 @@ Helpful utilities, templates, and starter servers for learning MCP.
   `qr-code` `barcode` `design` `remote`
 - **<a href="https://qrx.codes/developers/mcp" target="_blank" rel="noopener noreferrer">QRX</a>** `Vendor` `TypeScript` — Creates artistic, print-ready QR codes from a prompt and a link, checks that each one decodes before returning it, and serves it through a hosted qrx.to short link.  
   `qr-code` `image-generation` `design` `api-key` `remote`
+- **<a href="https://www.refinkit.com/en/mcp" target="_blank" rel="noopener noreferrer">RefinKit</a>** `Vendor` `Other` — Hosted remote MCP server with 59 deterministic refining and petrochemical process engineering calculators across 7 disciplines, backed by 70+ cited standards and published methods (API, ASME, ASTM, ISO, GPA, NACE). (<a href="https://github.com/wangrozen/refinkit-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `engineering` `calculations` `refining` `petrochemical` `remote`
 - **<a href="https://robodebut.com/llms.txt" target="_blank" rel="noopener noreferrer">RoboDebut</a>** `Vendor` `TypeScript` — RoboDebut, run by Boon who also builds LinkBunny, lets agents submit websites and startups for operator review through an anonymous MCP server; ordinary submissions need a followed homepage badge and private maker email.  
   `website-directory` `startup-directory` `agent-submission`
 - **<a href="https://routemarket.io/en/polaczenia" target="_blank" rel="noopener noreferrer">RouteMarket</a>** `Vendor` `TypeScript` — Hosted MCP server that saves a trip plan from an AI chat to a map notebook, adds places, records Definitely/Maybe/No decisions and sets trip dates; the assistant cannot delete data.  
