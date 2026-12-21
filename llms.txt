@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1941 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1942 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1195,6 +1195,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Lookalike Company Finder MCP](https://github.com/mambalabsdev/mcp-lookalike-company-finder): Find companies similar to your best customers or a competitor, ranked by a 0 to 100 similarity score with the evidence behind it. (TypeScript, vendor)
 - [Lowe's Jobs API](https://apify.com/apifmcpfactory/lowes-jobs-api): Collect Lowe's job listings as JSON or CSV, with change detection and hiring reports. (Other)
 - [MadeOnSol MCP Server](https://github.com/MadeOnSol/mcp-server-madeonsol): Solana KOL trades, wallet analytics, token and deployer intelligence, and DEX data via an API key or keyless x402 pay-per-call in USDC. (TypeScript, vendor)
+- [Maestro B2B Ad Library](https://maestrogtm.com/b2b-ad-library/connect/): Search B2B ads by brand or platform and compare the offers and ad formats competitors use. (Other, vendor)
 - [Mamba Labs GTM Suite MCP Server](https://github.com/mambalabsdev/mcp-gtm-suite): 21 account intelligence tools for sales research: company identity, firmographics, hiring, tech stack, funding signals and ICP scoring, with Clay-ready JSON output. (TypeScript, vendor)
 - [Manifold MCP](https://www.manifoldmcp.com): An MCP for marketers that gives agents tools for SEO, AEO, socials and ads data, from keywords, backlinks and Search Console to AI answer visibility, ad libraries and social platforms, with a generous free tier. (Other, vendor)
 - [Manufacturer Supplier Finder MCP](https://github.com/mambalabsdev/mcp-manufacturer-supplier-finder): Find manufacturers, wholesalers, and distributors for any product in 20 countries, each checked on its own website, with quoted evidence, domain, and a confidence score. (TypeScript, vendor)

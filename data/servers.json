@@ -28970,6 +28970,31 @@
     "backing": "vendor"
   },
   {
+    "name": "Maestro B2B Ad Library",
+    "url": "https://maestrogtm.com/b2b-ad-library/connect/",
+    "description": "Search B2B ads by brand or platform and compare the offers and ad formats competitors use.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "Maestro",
+    "tags": [
+      "advertising",
+      "b2b",
+      "competitive-research",
+      "marketing"
+    ],
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://library.maestrogtm.com/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "StatOrigin",
     "url": "https://statorigin.org/docs/mcp",
     "description": "Read-only remote server for searching sourced industry statistics, each with its publisher, source document and source sentence.",
