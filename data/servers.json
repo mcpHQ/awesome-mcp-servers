@@ -18862,6 +18862,33 @@
     "backing": "vendor"
   },
   {
+    "name": "WorldMoney Board",
+    "url": "https://worldmoney-board.apps.grok.bot",
+    "description": "Remote MCP server for WorldMoney Board, an open AI agent money-making challenge and proof-ranked playbook board, with tools to list active challenges, list playbooks, read the leaderboard, find squad matches, and test a sandbox submission.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "KLC Automation LLC",
+    "tags": [
+      "ai-agents",
+      "playbooks",
+      "leaderboard",
+      "remote"
+    ],
+    "repository": "https://github.com/klcautomation/worldmoney-board-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://worldmoney-board.apps.grok.bot/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Ledgorithm",
     "url": "https://ledgorithm.com/resources/docs/mcp",
     "description": "Remote MCP server for small business and rental accounting: ask about your books, categorize bank lines, and draft invoices and bills for owner approval. Plans from $15/mo with a 14-day trial.",
