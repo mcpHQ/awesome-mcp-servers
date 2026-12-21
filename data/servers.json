@@ -23150,6 +23150,35 @@
     "repository": "https://github.com/kaicex/tentek-poster-releases"
   },
   {
+    "name": "f*ck_data_brokers",
+    "url": "https://databrokers.dev/",
+    "description": "Local Python stdio MCP server that generates and tracks jurisdiction-specific data-broker deletion and opt-out requests while keeping user state local.",
+    "category": "security-and-identity",
+    "language": "Python",
+    "provider": "Community",
+    "tags": [
+      "privacy",
+      "data-brokers",
+      "opt-out",
+      "deletion"
+    ],
+    "backing": "community",
+    "repository": "https://github.com/gary23w/f-ck_data_brokers",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "pip",
+      "package": "fuck-data-brokers"
+    },
+    "auth": [
+      "none"
+    ],
+    "verified": "2026-12-21"
+  },
+  {
     "name": "My TU Delft MCP",
     "url": "https://github.com/viftode4/my-tudelft-mcp",
     "description": "Unofficial local MCP for TU Delft Brightspace courses, materials and timetables.",
