@@ -23311,6 +23311,35 @@
     ]
   },
   {
+    "name": "Prefectures Tea",
+    "url": "https://github.com/carrabre/prefectures-tea-mcp",
+    "description": "Offline caffeine half-life and bedtime cutoff calculator, Japanese tea brewing guide, kanji tea-label decoder, matcha ratios and MAFF tea production statistics.",
+    "category": "utilities-and-examples",
+    "language": "JavaScript",
+    "provider": "Community",
+    "tags": [
+      "caffeine",
+      "japanese-tea",
+      "matcha",
+      "open-data",
+      "calculator"
+    ],
+    "backing": "community",
+    "repository": "https://github.com/carrabre/prefectures-tea-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "github:carrabre/prefectures-tea-mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "FoxPlug free tools",
     "url": "https://foxplug.com/tools/",
     "description": "14 keyless tools for shipping software: changelog from a GitHub repo, changelog grader, Show HN title check, pre-launch site check, launch directories, churn and downtime math. Fixed rules.",
