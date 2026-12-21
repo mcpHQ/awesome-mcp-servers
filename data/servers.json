@@ -15130,12 +15130,10 @@
     "provider": "Hitet",
     "tags": [
       "whiteboard",
-      "flowcharts",
       "mind-maps",
       "kanban",
       "forms",
-      "docs",
-      "remote"
+      "docs"
     ],
     "repository": "https://github.com/Hitet/mcp",
     "pricing": "freemium",
