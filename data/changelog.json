@@ -1,17 +1,5 @@
 [
   {
-    "week": "2026-W52",
-    "start": "2026-12-21",
-    "end": "2026-12-27",
-    "added": [
-      {
-        "name": "Cape",
-        "backing": "vendor"
-      }
-    ],
-    "removed": []
-  },
-  {
     "week": "2026-W51",
     "start": "2026-12-14",
     "end": "2026-12-20",
@@ -242,6 +230,10 @@
       },
       {
         "name": "CanvasKeep MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Cape",
         "backing": "vendor"
       },
       {
