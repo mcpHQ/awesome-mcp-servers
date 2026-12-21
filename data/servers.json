@@ -23127,6 +23127,33 @@
     "backing": "vendor"
   },
   {
+    "name": "Attify",
+    "url": "https://attify.app/docs/agents",
+    "description": "Read-only hosted MCP server for looking up AI support-agent outcome audits, published standards, metric definitions, and signed attestations.",
+    "category": "ai-agents-and-memory",
+    "language": "Other",
+    "provider": "Attify",
+    "tags": [
+      "ai-audit",
+      "evaluation",
+      "customer-support",
+      "attestations",
+      "remote"
+    ],
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://attify.app/mcp"
+    },
+    "auth": [
+      "none",
+      "oauth"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Tentek Poster",
     "url": "https://tentekposter.ru",
     "description": "Draft, edit and publish posts on vc.ru, Habr and Dzen through a companion browser extension.",
