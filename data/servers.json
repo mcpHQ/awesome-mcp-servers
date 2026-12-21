@@ -24125,6 +24125,33 @@
     "backing": "vendor"
   },
   {
+    "name": "Datapipe",
+    "url": "https://trydatapipe.com/docs?guide=ai-and-mcp",
+    "description": "Official hosted MCP server for querying and updating the data sources in Datapipe projects, such as Google Analytics, Search Console, ad accounts, CRMs and stores, with cross-source SQL and reports.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "Datapipe",
+    "tags": [
+      "marketing-analytics",
+      "reporting",
+      "google-analytics",
+      "search-console",
+      "remote"
+    ],
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://trydatapipe.com/mcp"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "StayedLive",
     "url": "https://stayedlive.com/connect",
     "description": "24/7 website, competitor change, restock, and backlink takedown monitor.",

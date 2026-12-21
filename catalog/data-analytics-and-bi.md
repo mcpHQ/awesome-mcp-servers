@@ -4,7 +4,7 @@
 
 Analytics platforms, monitoring, and business intelligence tooling.
 
-275 servers.
+276 servers.
 
 - **<a href="https://github.com/10ml-com/perfume-finder-mcp" target="_blank" rel="noopener noreferrer">10ML Perfume Finder</a>** `Vendor` `Other` — Free perfume knowledge for AI assistants: notes, accords and families for 6,000+ perfumes, similar scents and decant prices. Remote, read-only, no key.  
   `perfume` `fragrance` `reference-data` `remote`
@@ -116,6 +116,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `seo` `aeo` `llms-txt` `audit` `remote`
 - **<a href="https://github.com/datadog-labs/mcp-server" target="_blank" rel="noopener noreferrer">Datadog MCP Server</a>** `Vendor` `Python` — Query metrics, logs, and monitors from Datadog via the official Datadog Labs MCP server.  
   `datadog` `metrics` `logs`
+- **<a href="https://trydatapipe.com/docs?guide=ai-and-mcp" target="_blank" rel="noopener noreferrer">Datapipe</a>** `Vendor` `Other` — Official hosted MCP server for querying and updating the data sources in Datapipe projects, such as Google Analytics, Search Console, ad accounts, CRMs and stores, with cross-source SQL and reports.  
+  `marketing-analytics` `reporting` `google-analytics` `search-console` `remote`
 - **<a href="https://github.com/dbt-labs/dbt-mcp" target="_blank" rel="noopener noreferrer">dbt MCP Server</a>** `Vendor` `Python` — Run dbt models, tests, and documentation workflows via MCP.  
   `dbt` `analytics` `transform`
 - **<a href="https://gitlab.com/azmartone671/dchub-mcp-server" target="_blank" rel="noopener noreferrer">DC Hub</a>** `Vendor` `JavaScript` — DC Hub is the orchestration layer for data center and energy intelligence: start with execute_plan for electricity prices and power grid questions. Publishes the Data Center Power Index (DCPI) for 300+ markets. DCHUB_API_KEY is optional.  

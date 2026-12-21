@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1941 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1942 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1102,6 +1102,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Creative Cut Comparison](https://apify.com/apifmcpfactory/creative-cut-comparison): Compare two of your own MP4 edits for opening and pacing against the same brief. (Other)
 - [Cygnix SEO MCP](https://mcp.cygnixlabs.com): Hosted SEO and AI-search (AEO) audits with guided top-5 fixes and a before/after re-audit, plus llms.txt, keyword and Search Console tools; free tier and paid plans. (TypeScript, vendor)
 - [Datadog MCP Server](https://github.com/datadog-labs/mcp-server): Query metrics, logs, and monitors from Datadog via the official Datadog Labs MCP server. (Python, vendor)
+- [Datapipe](https://trydatapipe.com/docs?guide=ai-and-mcp): Official hosted MCP server for querying and updating the data sources in Datapipe projects, such as Google Analytics, Search Console, ad accounts, CRMs and stores, with cross-source SQL and reports. (Other, vendor)
 - [dbt MCP Server](https://github.com/dbt-labs/dbt-mcp): Run dbt models, tests, and documentation workflows via MCP. (Python, vendor)
 - [DC Hub](https://gitlab.com/azmartone671/dchub-mcp-server): DC Hub is the orchestration layer for data center and energy intelligence: start with execute_plan for electricity prices and power grid questions. Publishes the Data Center Power Index (DCPI) for 300+ markets. DCHUB_API_KEY is optional. (JavaScript, vendor)
 - [Domain Deliverability Checker MCP](https://github.com/mambalabsdev/mcp-domain-deliverability-checker): Audit a domain's email deliverability: SPF, DKIM, DMARC, MX, mail provider, catch-all, blacklist, domain age, and a 0 to 100 health score. (TypeScript, vendor)
