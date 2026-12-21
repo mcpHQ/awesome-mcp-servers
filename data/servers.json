@@ -18146,6 +18146,35 @@
     "backing": "vendor"
   },
   {
+    "name": "Nano Banana MCP by Ace Data Cloud",
+    "url": "https://docs.acedata.cloud/en/mcp/nanobanana",
+    "description": "Generate images from text, edit reference images, and retrieve single or batched task results with the Nano Banana API on Ace Data Cloud.",
+    "category": "ai-agents-and-memory",
+    "language": "Python",
+    "provider": "Ace Data Cloud",
+    "tags": [
+      "image-generation",
+      "image-editing",
+      "nano-banana"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/AceDataCloud/NanoBananaMCP",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": {
+      "command": "uvx",
+      "package": "mcp-nanobanana-pro"
+    },
+    "auth": [
+      "api-key",
+      "oauth"
+    ]
+  },
+  {
     "name": "PulsePost",
     "url": "https://nindzia.com/ai-agents",
     "description": "Hosted MCP server for a social media scheduler: list channels, draft, schedule or publish posts and manage the queue from an AI assistant.",

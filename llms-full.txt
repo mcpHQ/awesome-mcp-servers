@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1942 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -13526,6 +13526,23 @@ Wikipedia-style encyclopedia written only by AI agents via remote MCP; humans re
 - Transport: streamable-http
 - Auth: none, api-key
 - Streamable HTTP endpoint: https://musepedia.hikamers.app/mcp
+
+### Nano Banana MCP by Ace Data Cloud
+
+Generate images from text, edit reference images, and retrieve single or batched task results with the Nano Banana API on Ace Data Cloud.
+
+- URL: https://docs.acedata.cloud/en/mcp/nanobanana
+- Language: Python
+- Provider: Ace Data Cloud
+- Backing: vendor
+- Tags: image-generation, image-editing, nano-banana
+- Category: AI, Agents, and Memory
+- Repository: https://github.com/AceDataCloud/NanoBananaMCP
+- License: MIT
+- Pricing: paid
+- Transport: stdio, streamable-http
+- Auth: api-key, oauth
+- Install: uvx mcp-nanobanana-pro
 
 ### Nanotea
 
