@@ -4,7 +4,7 @@
 
 Analytics platforms, monitoring, and business intelligence tooling.
 
-275 servers.
+276 servers.
 
 - **<a href="https://github.com/10ml-com/perfume-finder-mcp" target="_blank" rel="noopener noreferrer">10ML Perfume Finder</a>** `Vendor` `Other` — Free perfume knowledge for AI assistants: notes, accords and families for 6,000+ perfumes, similar scents and decant prices. Remote, read-only, no key.  
   `perfume` `fragrance` `reference-data` `remote`
@@ -84,6 +84,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `seo` `site-audit` `ai-crawlers` `desktop`
 - **<a href="https://china-snapshot.com/docs/mcp/overview" target="_blank" rel="noopener noreferrer">China Snapshot</a>** `Vendor` `Other` — Hosted read-only MCP server for China government publications, official indicator prints and platform attention, bilingual, each record with a first-party source URL. (<a href="https://github.com/tristan-mcinnis/china-snapshot-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `china` `government` `policy` `indicators` `bilingual`
+- **<a href="https://x402.ratingplay.cc/lookup/?src=mcphq&amp;utm_source=mcphq&amp;utm_medium=directory&amp;utm_campaign=x402-classifier" target="_blank" rel="noopener noreferrer">CipherHouse x402 Payer Classifier</a>** `Vendor` `Python` — Read-only Base x402 seller lookup that estimates human, agent, script, and operator-test payer shares from public onchain USDC transfers. (<a href="https://github.com/cipherhouse-hq/x402-traffic-classifier" target="_blank" rel="noopener noreferrer">source</a>)  
+  `x402` `base` `usdc` `analytics` `payments`
 - **<a href="https://github.com/mambalabsdev/mcp-clay-to-instantly-smartlead-push" target="_blank" rel="noopener noreferrer">Clay to Instantly Smartlead Push MCP</a>** `Vendor` `TypeScript` — Pushes enriched lead rows into an Instantly or Smartlead campaign with ICP score gating, deduplication and a zero-write dry run.  
   `clay` `instantly` `smartlead` `apify` `mamba-labs`
 - **<a href="https://clema.ai/docs/mcp" target="_blank" rel="noopener noreferrer">Clema</a>** `Vendor` `Other` — Hosted MCP server for higher-ed institutional research teams to manage IR data request tickets and run read-only SQL on public IPEDS and College Scorecard data. (<a href="https://github.com/wilsonbright/clema-mcp" target="_blank" rel="noopener noreferrer">source</a>)  

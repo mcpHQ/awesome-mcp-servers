@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1941 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1942 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1086,6 +1086,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Casa x Truth](https://github.com/Kyryl-ph/casaxtruth-mcp): Official data for any address in Spain: flood zones, radon, seismic acceleration, noise, sun and cadastre, each with its source. Remote, read-only, no key. (Other, vendor)
 - [Check Engine SEO](https://checkengineseo.com/ai-assistants/?ref=mcphq): Whole-site SEO audits from the Check Engine desktop app for Mac and Windows, 99 checks ranked into one fix plan, plus a hosted server with five read-only one-page checks. (Other, vendor)
 - [China Snapshot](https://china-snapshot.com/docs/mcp/overview): Hosted read-only MCP server for China government publications, official indicator prints and platform attention, bilingual, each record with a first-party source URL. (Other, vendor)
+- [CipherHouse x402 Payer Classifier](https://x402.ratingplay.cc/lookup/?src=mcphq&utm_source=mcphq&utm_medium=directory&utm_campaign=x402-classifier): Read-only Base x402 seller lookup that estimates human, agent, script, and operator-test payer shares from public onchain USDC transfers. (Python, vendor)
 - [Clay to Instantly Smartlead Push MCP](https://github.com/mambalabsdev/mcp-clay-to-instantly-smartlead-push): Pushes enriched lead rows into an Instantly or Smartlead campaign with ICP score gating, deduplication and a zero-write dry run. (TypeScript, vendor)
 - [Clema](https://clema.ai/docs/mcp): Hosted MCP server for higher-ed institutional research teams to manage IR data request tickets and run read-only SQL on public IPEDS and College Scorecard data. (Other, vendor)
 - [CollegeSportsAPI](https://collegesportsapi.com): Division I football, men's and women's basketball and baseball: games, play-by-play, ratings and odds history. (Other, vendor)
