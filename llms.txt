@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1941 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1942 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1835,6 +1835,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [UnHideA Wall Street Research MCP](https://unhidea.com/en/mcp): Remote MCP server providing 14 Wall Street equity research tools: sell-side broker briefs, cross-bank company packs, target-price history, and point-in-time replay. (Other, vendor)
 - [Universal Crypto MCP](https://github.com/nirholas/universal-crypto-mcp): MCP server for agents to work across Ethereum, Arbitrum, Base, Polygon and BNB Chain: swaps, bridges, gas, staking, lending and x402 payments. (TypeScript)
 - [UniversalMCP](https://universalmcp.app): Stateless remote Streamable HTTP MCP hub connecting AI assistants to 16,893+ business software APIs with OAuth 2.1 discovery and zero stored business records. (TypeScript, vendor)
+- [US Compliance Validator MCP](https://github.com/xiaomo945/us-compliance-validator-mcp): Zero-PII MIT Node.js stdio and Apify remote MCP server auditing 58-jurisdiction North America IFTA fuel tax, OSHA 29 CFR 1904 ITA payloads, and SSA EFW2 512-byte filings. (JavaScript)
 - [Vadyu AI Video Ad Studio](https://vadyu.com/api-docs#mcp): Preview Shopify or DTC storefronts with zero auth and render multi-cut 9:16, 4:5, 1:1, and 16:9 commercial AI video ads with 3D studio lighting and voiceover. (JavaScript, vendor)
 - [Vedar Kamchatka](https://github.com/tourhabk-ui/pos): Kamchatka (Russia) travel: search tours, accommodation and transfers, build trip plans, send booking requests, and get volcano status, weather and safety info. Hosted, no API key. (TypeScript, vendor)
 - [Versabot](https://www.versabot.co/mcp-server): Official hosted server for Versabot, a marketing workspace for small businesses and agencies: check leads and revenue by source, read funnel reports, draft social posts, build landing pages and start A/B tests. (Other, vendor)
