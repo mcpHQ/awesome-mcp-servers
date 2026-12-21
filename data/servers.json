@@ -20973,6 +20973,31 @@
     "backing": "vendor"
   },
   {
+    "name": "B2B Influencers",
+    "url": "https://b2binfluencer.marketing/for-agents/",
+    "description": "Search B2B creators, newsletters and podcasts by topic and check which creators have mentioned a brand.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "B2B Influencers",
+    "tags": [
+      "creator-research",
+      "marketing",
+      "sponsorships",
+      "remote"
+    ],
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://b2binfluencer.marketing/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Government Contract Award Monitor MCP",
     "url": "https://github.com/mambalabsdev/mcp-public-award-monitor",
     "description": "Pick a public award register and a time window, get back the companies that won public work in it.",

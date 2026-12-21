@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-421 servers.
+422 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -98,6 +98,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `listicles` `content-marketing` `editorial` `remote`
 - **<a href="https://ayhire.com/agents.md" target="_blank" rel="noopener noreferrer">AyHire</a>** `Vendor` `Other` — Hosted OAuth MCP server to find, judge and shortlist engineers for a role from their public GitHub work, with links to the evidence for each pick.  
   `recruiting` `hiring` `github` `oauth` `remote`
+- **<a href="https://b2binfluencer.marketing/for-agents/" target="_blank" rel="noopener noreferrer">B2B Influencers</a>** `Vendor` `Other` — Search B2B creators, newsletters and podcasts by topic and check which creators have mentioned a brand.  
+  `creator-research` `marketing` `sponsorships` `remote`
 - **<a href="https://babyshowerdress.com/.well-known/mcp/server-card.json" target="_blank" rel="noopener noreferrer">BabyShowerDress Storefront MCP</a>** `Vendor` `Other` — Public zero-auth Shopify UCP Streamable HTTP MCP server for searching 210+ maternity and baby shower dresses, checking live sizing and pricing, inspecting store policies, and querying cart details.  
   `ecommerce` `shopify` `ucp` `shopping` `catalog`
 - **<a href="https://github.com/854Labs/backspin-mcp" target="_blank" rel="noopener noreferrer">Backspin</a>** `Vendor` `Other` — Hosted OAuth 2.1 MCP server with 40 tools and 3 interactive MCP Apps for direct employer ATS job postings across 68 hiring platforms, company dossiers, zero-quota filter sizing, hosted XML/CSV feeds, and recurring watchlists.  
