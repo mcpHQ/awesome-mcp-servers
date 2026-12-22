@@ -4,7 +4,7 @@
 
 Analytics platforms, monitoring, and business intelligence tooling.
 
-275 servers.
+276 servers.
 
 - **<a href="https://github.com/10ml-com/perfume-finder-mcp" target="_blank" rel="noopener noreferrer">10ML Perfume Finder</a>** `Vendor` `Other` — Free perfume knowledge for AI assistants: notes, accords and families for 6,000+ perfumes, similar scents and decant prices. Remote, read-only, no key.  
   `perfume` `fragrance` `reference-data` `remote`
@@ -228,6 +228,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `remote` `jobs` `technology` `x402`
 - **<a href="https://apify.com/apifmcpfactory/homedepot-jobs-api" target="_blank" rel="noopener noreferrer">Home Depot Jobs API</a>** `Other` — Collect Home Depot job listings as JSON or CSV, with change detection and hiring reports.  
   `job-listings` `change-detection` `remote`
+- **<a href="https://hooktrack.app/docs/agents" target="_blank" rel="noopener noreferrer">HookTrack</a>** `Vendor` `TypeScript` — Grow your app on TikTok, Instagram and YouTube right from your AI: find viral formats, watch competitors, track your accounts, schedule posts, and see installs next to them.  
+  `tiktok` `instagram` `youtube` `app-marketing` `analytics`
 - **<a href="https://github.com/Parallel-Platforms/hootlens-mcp" target="_blank" rel="noopener noreferrer">Hoot Lens</a>** `Vendor` `TypeScript` — Read website session replays, click heatmaps and broken clicks, trace one to its JavaScript error and source line, and check whether a shipped change helped.  
   `session-replay` `heatmaps` `web-analytics` `debugging`
 - **<a href="https://hospitalaid.org/for-ai/" target="_blank" rel="noopener noreferrer">HospitalAid</a>** `Vendor` `JavaScript` — Free, read-only lookup of US hospital charity care policies and health center sliding fees, with a source link for each number. Five tools find facilities, estimate eligibility, show the policy and the steps to apply.  

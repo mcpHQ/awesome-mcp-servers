@@ -23311,6 +23311,33 @@
     ]
   },
   {
+    "name": "HookTrack",
+    "url": "https://hooktrack.app/docs/agents",
+    "description": "Grow your app on TikTok, Instagram and YouTube right from your AI: find viral formats, watch competitors, track your accounts, schedule posts, and see installs next to them.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "HookTrack",
+    "tags": [
+      "tiktok",
+      "instagram",
+      "youtube",
+      "app-marketing",
+      "analytics"
+    ],
+    "backing": "vendor",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://hooktrack.app/api/mcp"
+    },
+    "auth": [
+      "none",
+      "oauth"
+    ]
+  },
+  {
     "name": "FoxPlug free tools",
     "url": "https://foxplug.com/tools/",
     "description": "14 keyless tools for shipping software: changelog from a GitHub repo, changelog grader, Show HN title check, pre-launch site check, launch directories, churn and downtime math. Fixed rules.",
