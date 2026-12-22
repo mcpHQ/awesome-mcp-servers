@@ -4,7 +4,7 @@
 
 Read and write files, convert documents, and connect to knowledge bases.
 
-58 servers.
+59 servers.
 
 - **<a href="https://getwold.com" target="_blank" rel="noopener noreferrer">3Q Tools</a>** `Vendor` `JavaScript` — Buy-once Windows PDF and Excel tools with no subscription: 36 offline PDF commands and 8 auto-calculating spreadsheet templates, each with a direct checkout link.  
   `pdf` `excel` `documents` `offline` `remote`
@@ -98,6 +98,8 @@ Read and write files, convert documents, and connect to knowledge bases.
   `pdf` `documents` `markdown` `conversion` `ocr`
 - **<a href="https://github.com/imiraoui/pennyocr-mcp" target="_blank" rel="noopener noreferrer">PennyOCR</a>** `Vendor` `TypeScript` — Convert PDFs and images to Markdown or text, estimate document-processing costs, and check credit balances with an API key and hard spend caps.  
   `ocr` `pdf` `documents` `remote`
+- **<a href="https://github.com/arpitpatel25/ReadAnyDoc" target="_blank" rel="noopener noreferrer">ReadAnyDoc</a>** `Python` — Parse local PDFs, scans, photos and Office files to Markdown, or extract fields as JSON with a page citation for each value, using your own model API key.  
+  `pdf` `documents` `ocr` `extraction` `stdio`
 - **<a href="https://github.com/sweesama/readgzh" target="_blank" rel="noopener noreferrer">ReadGZH</a>** `TypeScript` — Read public WeChat Official Account articles as Markdown for AI agents over remote MCP and REST.  
   `wechat` `markdown` `documents` `reader`
 - **<a href="https://github.com/readwiseio/readwise-mcp" target="_blank" rel="noopener noreferrer">Readwise MCP Server</a>** `Vendor` `TypeScript` — Search highlights and reading notes from Readwise.  
