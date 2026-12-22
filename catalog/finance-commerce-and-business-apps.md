@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-421 servers.
+422 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -810,6 +810,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `leads` `local-business` `sales` `places` `remote`
 - **<a href="https://wsystem.dev/eu-business-data-mcp-server" target="_blank" rel="noopener noreferrer">W System EU Business Data</a>** `Vendor` `Python` — Remote MCP server for EU business checks: VAT validation via VIES (national fallback when VIES is down), EORI, company registries, EU/UN/OFAC/UK sanctions, KYB and EN 16931 e-invoices. (<a href="https://github.com/wsystemdev/eu-business-data-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `vat` `vies` `kyb` `sanctions` `e-invoicing`
+- **<a href="https://waiverkit.io/integrations/mcp" target="_blank" rel="noopener noreferrer">WaiverKit</a>** `Vendor` `TypeScript` — Digital liability waivers for venues and ticketed events: create and translate waiver templates, send signing links, read and export signed waivers, and check guests in for Ticket Tailor, Eventbrite, Rezdy and Webconnex events.  
+  `waivers` `e-signature` `events` `api-key` `remote`
 - **<a href="https://github.com/warden-protocol/warden-mcp" target="_blank" rel="noopener noreferrer">Warden MCP</a>** `Vendor` `Other` — Remote MCP server for Warden Token Terminal: AI agents find tokens, quote swaps and trade onchain on Base, BNB Chain, Robinhood Chain and Arc within user-set limits.  
   `crypto` `trading` `defi` `onchain` `ai-agents`
 - **<a href="https://github.com/BRDEV1990/wattyenergie-mcp" target="_blank" rel="noopener noreferrer">WattyEnergie</a>** `Vendor` `TypeScript` — Compare Dutch household energy contracts, calculate all-in costs, and retrieve published energy data. Includes disclosed supplier referrals; users sign contracts themselves.  
