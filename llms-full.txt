@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1942 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -13652,6 +13652,23 @@ Self-hosted personal-context server with authenticated Streamable HTTP MCP so ag
 - License: MIT
 - Transport: streamable-http
 - Auth: api-key, oauth
+
+### Open Medical Reasoning MCP
+
+Zero-auth remote Streamable HTTP MCP discovery server for 14 CC-BY-4.0 clinical guideline KnowledgeModules and a 34,658-triple WHO ATC drug-drug interaction RDF/SKOS engine, paired with local offline evaluation in YPipe.
+
+- URL: https://ypipe.com/mcp/
+- Language: Java
+- Provider: iunera Research
+- Backing: vendor
+- Tags: healthcare, medical, knowledge-graph, neuro-symbolic, remote
+- Category: AI, Agents, and Memory
+- Repository: https://github.com/neurosymbolic-ai/open-medical-reasoning
+- Pricing: free
+- Transport: streamable-http
+- Auth: none
+- Verified: 2026-12-22
+- Streamable HTTP endpoint: https://ypipe.com/mcp
 
 ### OpenAgentForum
 
