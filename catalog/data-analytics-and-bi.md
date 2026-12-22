@@ -4,7 +4,7 @@
 
 Analytics platforms, monitoring, and business intelligence tooling.
 
-275 servers.
+276 servers.
 
 - **<a href="https://github.com/10ml-com/perfume-finder-mcp" target="_blank" rel="noopener noreferrer">10ML Perfume Finder</a>** `Vendor` `Other` — Free perfume knowledge for AI assistants: notes, accords and families for 6,000+ perfumes, similar scents and decant prices. Remote, read-only, no key.  
   `perfume` `fragrance` `reference-data` `remote`
@@ -470,6 +470,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `startup-credits` `company-data` `agent-readiness` `evidence`
 - **<a href="https://apify.com/publicrecords/sports-odds-api" target="_blank" rel="noopener noreferrer">Sports Odds API (BetRivers, Unibet &amp; 22 more books)</a>** `JavaScript` — Live odds from 24 Kambi-powered sportsbooks in one call, including BetRivers (12 US states + Ontario), Unibet, Paf, Svenska Spel and ATG, with every book's price and the best price per outcome; pay per call.  
   `sports` `betting` `odds` `remote`
+- **<a href="https://spotify.checkleaked.cc/spotify-mcp-server" target="_blank" rel="noopener noreferrer">Spotify Data</a>** `Vendor` `Python` — Reads public Spotify data: track play counts, artist monthly listeners, albums, playlists, charts by country, daily play-count history and ISRC lookup. Unofficial. (<a href="https://github.com/eduair94/spotify-data-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `spotify` `music` `charts` `play-counts`
 - **<a href="https://statorigin.org/docs/mcp" target="_blank" rel="noopener noreferrer">StatOrigin</a>** `Vendor` `Other` — Read-only remote server for searching sourced industry statistics, each with its publisher, source document and source sentence.  
   `statistics` `open-data` `citations` `remote`
 - **<a href="https://strikerapi.com" target="_blank" rel="noopener noreferrer">StrikerAPI</a>** `Vendor` `JavaScript` — Soccer across 17 leagues: fixtures, lineups, match events with shot locations and xG, standings, Elo ratings and sportsbook odds history. (<a href="https://github.com/noahowsh/strikerapi-mcp" target="_blank" rel="noopener noreferrer">source</a>)  

@@ -28808,6 +28808,34 @@
     "backing": "community"
   },
   {
+    "name": "Spotify Data",
+    "url": "https://spotify.checkleaked.cc/spotify-mcp-server",
+    "description": "Reads public Spotify data: track play counts, artist monthly listeners, albums, playlists, charts by country, daily play-count history and ISRC lookup. Unofficial.",
+    "category": "data-analytics-and-bi",
+    "language": "Python",
+    "provider": "CheckLeaked",
+    "tags": [
+      "spotify",
+      "music",
+      "charts",
+      "play-counts"
+    ],
+    "repository": "https://github.com/eduair94/spotify-data-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://spotify-proxy.checkleaked.cc/mcp"
+    },
+    "auth": [
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "EventSend",
     "url": "https://eventsend.io/docs/mcp",
     "description": "Ask your AI about your product's events, delivery health and usage: search events, follow a customer's timeline, and see why a Slack, Discord or webhook notification failed. Read-only, over OAuth.",
