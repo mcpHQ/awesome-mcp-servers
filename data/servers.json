@@ -23147,12 +23147,9 @@
     "auth": [
       "none"
     ],
-    "endpoints": [
-      {
-        "url": "https://api.hard.fyi/mcp",
-        "transport": "streamable-http"
-      }
-    ]
+    "endpoints": {
+      "streamableHttp": "https://api.hard.fyi/mcp"
+    }
   },
   {
     "name": "Tentek Poster",
