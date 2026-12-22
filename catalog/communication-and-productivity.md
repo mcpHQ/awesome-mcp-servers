@@ -4,7 +4,7 @@
 
 Integrate chat, email, calendars, and team collaboration tools.
 
-267 servers.
+268 servers.
 
 - **<a href="https://github.com/radres/call-me" target="_blank" rel="noopener noreferrer">/call-me</a>** `Python` — Hosted MCP server that rings the user's iPhone, reads the agent's question aloud and returns the spoken answer as text; it can also text. Needs the /call-me iPhone app (paid subscription).  
   `phone-call` `voice` `notifications` `human-in-the-loop` `ios`
@@ -346,6 +346,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `social-media` `scheduling` `crossposting` `remote` `oauth`
 - **<a href="https://postsyncer.com/mcp-social-media" target="_blank" rel="noopener noreferrer">PostSyncer</a>** `Vendor` `PHP` — Official hosted server for social media scheduling: write, schedule and publish posts in your brand voice to 14 networks, answer comments and Google reviews, and read analytics. (<a href="https://github.com/PostSyncer/claude-plugin" target="_blank" rel="noopener noreferrer">source</a>)  
   `social-media` `scheduling` `marketing` `remote` `oauth`
+- **<a href="https://posttab.app/mcp" target="_blank" rel="noopener noreferrer">PostTab MCP</a>** `Vendor` `TypeScript` — Local-first, browser-native MCP server for publishing, scheduling, and analytics across 11 social platforms (X, LinkedIn, Reddit, Substack, Medium, Threads, Bluesky, YouTube, TikTok, Instagram, Facebook) without API keys. (<a href="https://github.com/posttab/posttab-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `social-media` `publishing` `browser` `local-first` `scheduling`
 - **<a href="https://postwharf.com/mcp" target="_blank" rel="noopener noreferrer">PostWharf</a>** `Vendor` `TypeScript` — Official hosted server to draft, schedule and publish posts to Instagram, TikTok, X, LinkedIn, YouTube, Facebook, Threads, Pinterest, Bluesky and Telegram, with a delivery receipt for each network.  
   `social-media` `scheduling` `publishing` `remote` `oauth`
 - **<a href="https://posty.hu/en/docs/mcp" target="_blank" rel="noopener noreferrer">Posty: Social Media Scheduler</a>** `Vendor` `TypeScript` — Hosted MCP server to write, schedule and publish posts to 20 social platforms, including Facebook, Instagram, X, LinkedIn, TikTok and YouTube, with a content calendar and full-quality media uploads.  
