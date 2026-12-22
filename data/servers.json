@@ -23582,6 +23582,35 @@
     "license": "AGPL-3.0"
   },
   {
+    "name": "Realie",
+    "url": "https://www.realie.ai/mcp",
+    "description": "US real estate and property data across 164M+ parcels, 3,100+ counties, and all 50 states: address/APN lookup, parcel boundaries, owner of record, tax assessments, sales history, mortgages/liens, dual-model AVM, and comps.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "Realie",
+    "tags": [
+      "real-estate",
+      "property-data",
+      "geospatial",
+      "avm",
+      "remote"
+    ],
+    "repository": "https://github.com/realie-ai/agent-skills",
+    "license": "proprietary",
+    "pricing": "freemium",
+    "endpoints": {
+      "streamableHttp": "https://app.realie.ai/api/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth",
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "ParcelPermit",
     "url": "https://parcelpermit.com/docs",
     "description": "Free hosted read-only MCP server for public US municipal building permit lookups, contractor filing histories, and zoning summaries across major US metros.",
