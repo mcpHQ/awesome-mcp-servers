@@ -44600,6 +44600,36 @@
     "backing": "vendor"
   },
   {
+    "name": "Vehicle Imagery",
+    "url": "https://github.com/vehicleimagery/vehicleimagery-mcp",
+    "description": "Search a vehicle catalog by brand, model, year, variant and trim, and get signed URLs of studio car images by view and paint color.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "Vehicle Imagery",
+    "tags": [
+      "automotive",
+      "vehicle-data",
+      "images",
+      "api"
+    ],
+    "repository": "https://github.com/vehicleimagery/vehicleimagery-mcp",
+    "license": "MIT",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "vehicleimagery-mcp",
+      "env": {
+        "VI_API_KEY": "your_api_key"
+      }
+    },
+    "auth": [
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "CarsXE",
     "url": "https://api.carsxe.com",
     "description": "Vehicle data for AI agents: VIN decoding, international VIN, license plate decoding, specs, market value, history, recalls, lien and theft checks, images, and OBD code diagnosis.",
