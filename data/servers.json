@@ -19527,6 +19527,34 @@
     "backing": "vendor"
   },
   {
+    "name": "Mirabase",
+    "url": "https://github.com/mirabase/mirabase",
+    "description": "Open-source context system where AI agents share versioned files, searchable knowledge, and long-term memory, compiled into one cited context pack per task; self-hosted or on Mirabase Cloud.",
+    "category": "ai-agents-and-memory",
+    "language": "TypeScript",
+    "provider": "Mirabase",
+    "tags": [
+      "memory",
+      "context",
+      "knowledge-base",
+      "citations",
+      "self-hosted"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/mirabase/mirabase",
+    "license": "Apache-2.0",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.mirabase.io/mcp"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "proxy.monster",
     "url": "https://proxy.monster/mcp",
     "description": "Buy and manage residential, ISP, datacenter and IPv6 proxies with no KYC: check the balance, list products and prices, get quotes, generate proxy lines and connection code, and buy or renew only when the user allows spending.",
