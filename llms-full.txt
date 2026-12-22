@@ -25886,7 +25886,7 @@ Search European webshops by country, ecommerce platform and installed technologi
 
 ### StrictScore
 
-Hosted MCP server and REST API for STRICT scores, AI-rated 0-100 crypto fundamentals for 970 assets on six pillars; needs an Enterprise plan API key (Bearer).
+Hosted crypto research server: market health and quantum readiness work without a key; STRICT scores, dated evidence and price scenarios for 960+ assets need a Pro or Enterprise API key.
 
 - URL: https://strictscore.com/developers
 - Language: TypeScript
@@ -25894,8 +25894,9 @@ Hosted MCP server and REST API for STRICT scores, AI-rated 0-100 crypto fundamen
 - Backing: vendor
 - Tags: crypto, fundamentals, scoring, api-key, remote
 - Category: Finance, Commerce, and Business Apps
+- Pricing: freemium
 - Transport: streamable-http
-- Auth: api-key
+- Auth: none, api-key
 - Streamable HTTP endpoint: https://strictscore.com/api/mcp
 
 ### Stripe MCP Server
