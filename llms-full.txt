@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1942 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -18825,6 +18825,21 @@ Ask questions about stored documents, organize files by case, and draft agreemen
 - Auth: oauth
 - Verified: 2026-12-19
 - Streamable HTTP endpoint: https://mcp.ailawyer.pro/mcp
+
+### ALL AI FORMS Catalog
+
+Free, read-only remote MCP server and JSON API for searching U.S. state and federal forms, templates, contracts, letters and workflow guides; 5 tools, no key required.
+
+- URL: https://allaiforms.com
+- Language: JavaScript
+- Provider: All AI LLC
+- Backing: vendor
+- Tags: legal, forms, templates, documents
+- Category: Legal and Court Data
+- Pricing: free
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://allaiforms.com/mcp
 
 ### Amendment
 
