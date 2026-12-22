@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1942 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -14270,6 +14270,22 @@ Search and read voice notes and meeting transcripts from Claude, with full trans
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://app.speechyou.com/api/mcp/mcp
+
+### SpriteAI MCP Server
+
+Generates 2D game sprites, character animations, tilesets and UI assets with pre-spend credit quotes and PNG, Aseprite, Godot and Unity export metadata.
+
+- URL: https://spriteai.io/agents
+- Language: Other
+- Provider: SpriteAI.io
+- Backing: vendor
+- Tags: game-development, pixel-art, sprites, remote
+- Category: AI, Agents, and Memory
+- Repository: https://github.com/spriteai-org/spriteai-mcp
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: api-key, oauth
+- Streamable HTTP endpoint: https://spriteai.io/api/mcp
 
 ### sqlite-graph-memory
 
