@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1941 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1942 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1812,6 +1812,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Tanqory Partners](https://docs.tanqory.com/connectors/tools/): List development stores, inspect theme versions and review validation results before submitting a theme to Tanqory. (Other, vendor)
 - [Tanqory Store](https://docs.tanqory.com/connectors/): OAuth MCP server for one Tanqory store: products, inventory, orders, customers, and theme tools as the merchant approves. (Other, vendor)
 - [Tapetide](https://github.com/Tapetide-hq/nse-bse-indian-stock-market-data-mcp): Indian stock market (NSE and BSE) research for about 8,200 stocks: quotes, financials, technicals, fundamental and technical screeners, FII/DII flows, option chains, filings, IPOs and portfolio tracking. (TypeScript, vendor)
+- [Tapetide Backtesting](https://tapetide.com/backtest#mcp): Backtests of Indian options, futures and stock strategies on past NSE and BSE data, described in plain words, with net profit or loss, drawdown and every trade after fees. (Other, vendor)
 - [Tendy](https://github.com/ofir09/tendy-mcp): Search and read Israeli public procurement tenders, including threshold conditions, bid guarantees, deadlines, and document passages. (TypeScript, vendor)
 - [Tenmomo](https://github.com/tenmomo-sokui): Search US stores for cashback rates and coupon codes, and get a tracked activation link. (PHP, vendor)
 - [Tenmomo Consumer Fees](https://github.com/ts7fx/tenmomo-consumer-fee-datasets-2026): Query 26 CC BY 4.0 datasets on US consumer fees and retail return policies with an offline Node.js MCP server and CLI. (TypeScript, vendor)
