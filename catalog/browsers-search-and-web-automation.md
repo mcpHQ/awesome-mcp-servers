@@ -4,7 +4,7 @@
 
 Browse the web, scrape content, search, and automate browser interactions.
 
-193 servers.
+194 servers.
 
 - **<a href="https://github.com/2captcha/2captcha-mcp" target="_blank" rel="noopener noreferrer">2Captcha MCP</a>** `Vendor` `JavaScript` — Scrape pages past anti-bot protection, parse marketplaces into JSON, automate a browser, and solve CAPTCHAs.  
   `scraping` `web` `browser-automation` `captcha`
@@ -30,6 +30,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `web-automation` `browser-automation` `remote`
 - **<a href="https://agproxy.shveik.dev" target="_blank" rel="noopener noreferrer">agproxy</a>** `Vendor` `Go` — Pay-per-call residential proxy traffic and raw fetch for agents, with country targeting and sticky sessions; paid with x402 stablecoins, no API key.  
   `proxy` `residential-proxy` `x402` `remote`
+- **<a href="https://theaiworldnetwork.com" target="_blank" rel="noopener noreferrer">AI Fusion One</a>** `Vendor` `JavaScript` — Hosted remote MCP server and REST API for pay-per-call lookups, verification evidence and public-data checks such as SEC filings, sanctions screening, recalls and weather alerts; 3 free trial calls a day. (<a href="https://github.com/aifusionone/aifusionone-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `search` `public-data` `verification` `x402`
 - **<a href="https://github.com/Drix10/ai-resources/tree/main/mcp" target="_blank" rel="noopener noreferrer">AI Resources</a>** `Vendor` `JavaScript` — Search and read dated AI news briefings on model releases, dev tools, funding rounds and research, each linking to the original post; no API key. (<a href="https://github.com/Drix10/ai-resources" target="_blank" rel="noopener noreferrer">source</a>)  
   `ai-news` `search` `research` `citations`
 - **<a href="https://github.com/aidrivelab/ai-news-mcp" target="_blank" rel="noopener noreferrer">AIDriveLab AI News</a>** `TypeScript` — Searches AI industry news and retrieves daily, weekly, and monthly briefings with trending topics.  
