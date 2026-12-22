@@ -4,7 +4,7 @@
 
 Repositories, CI/CD, observability, and coding workflows for software teams.
 
-194 servers.
+195 servers.
 
 - **<a href="https://github.com/harness/mcp-server" target="_blank" rel="noopener noreferrer">Harness MCP Server</a>** `Vendor` `TypeScript` — Official Harness.io MCP server for CI/CD pipelines, deployments, GitOps, and platform engineering workflows.  
   `harness` `cicd` `devops`
@@ -140,6 +140,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `changelog` `launch` `calculators` `read-only` `remote`
 - **<a href="https://github.com/pacocartones/free-llm-api-hub/tree/main/packages/mcp" target="_blank" rel="noopener noreferrer">Free LLM API Hub</a>** `Vendor` `JavaScript` — Read-only MCP server over an open dataset of free-tier and trial-credit LLM API providers, each entry dated and sourced to the provider's docs. (<a href="https://github.com/pacocartones/free-llm-api-hub" target="_blank" rel="noopener noreferrer">source</a>)  
   `llm` `free-tier` `datasets` `read-only`
+- **<a href="https://github.com/Boschkoo/geisterhand" target="_blank" rel="noopener noreferrer">Geisterhand</a>** `C#` — Gives an AI its own hidden Windows desktop where it reads, clicks and types in programs and websites without touching the user's mouse, keyboard or focus.  
+  `windows` `computer-use` `desktop-automation` `ui-automation`
 - **<a href="https://github.com/johannschiffer/genesis-blackbox" target="_blank" rel="noopener noreferrer">genesis-blackbox</a>** `Python` — Deterministic runtime flight recorder, AST blast-radius analyzer, and causal crash compiler for AI-assisted engineering.  
   `debugging` `devtools` `python` `typescript` `testing`
 - **<a href="https://github.com/tekvisions/getmcpindex-mcp" target="_blank" rel="noopener noreferrer">getmcpindex-mcp</a>** `TypeScript` — Read-only search of 35,000+ active MCP servers from getmcpindex.com with install commands for Claude Code, Cursor, Codex and Gemini CLI.  
