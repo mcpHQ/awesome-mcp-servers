@@ -21477,6 +21477,38 @@
     "backing": "community"
   },
   {
+    "name": "ReadAnyDoc",
+    "url": "https://github.com/arpitpatel25/ReadAnyDoc",
+    "description": "Parse local PDFs, scans, photos and Office files to Markdown, or extract fields as JSON with a page citation for each value, using your own model API key.",
+    "category": "filesystems-and-documents",
+    "language": "Python",
+    "provider": "Community",
+    "tags": [
+      "pdf",
+      "documents",
+      "ocr",
+      "extraction",
+      "stdio"
+    ],
+    "backing": "community",
+    "repository": "https://github.com/arpitpatel25/ReadAnyDoc",
+    "license": "Apache-2.0",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "uvx",
+      "package": "readanydoc[engine,mcp]",
+      "env": {
+        "ANTHROPIC_API_KEY": "<your-anthropic-api-key>"
+      }
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Mimon",
     "url": "https://getmimon.com/agents",
     "description": "Coordinated Creator launches for software on X: Brands follow their launches, results and Creators and set up launches; Creators see their offers, posts and earnings.",
