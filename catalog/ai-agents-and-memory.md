@@ -4,7 +4,7 @@
 
 LLM bridges, agent orchestration, RAG, and persistent memory layers.
 
-188 servers.
+189 servers.
 
 - **<a href="https://docs.60db.ai/mcp-server/introduction" target="_blank" rel="noopener noreferrer">60db MCP</a>** `Vendor` `TypeScript` — Text-to-speech, speech-to-text with speaker diarization, voice cloning, persistent agent memory with document upload, and usage tracking for the 60db voice AI platform. (<a href="https://github.com/60db-ai/mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `voice` `text-to-speech` `speech-to-text` `memory` `remote`
@@ -170,6 +170,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `ai-profile` `personalization` `personal-context` `memory` `oauth`
 - **<a href="https://jev-agent.com/jev-mcp" target="_blank" rel="noopener noreferrer">Jev Agent</a>** `TypeScript` — Independent hosted MCP service for probability-based text judgments, classification, rubric scoring, version comparison, and essay/resume evaluation; not affiliated with TypeSafe.  
   `judgment` `classification` `grading` `remote`
+- **<a href="https://jevmodel.org/mcp" target="_blank" rel="noopener noreferrer">JevModel MCP</a>** `Vendor` `Other` — Independent Streamable HTTP MCP gateway (jev_decide, jev_noul, jev_choice, jev_score) across 11 live System One decision models with $0 output tokens. Not affiliated with upstream model labs. (<a href="https://github.com/ACs-del/jev-mcp-starter" target="_blank" rel="noopener noreferrer">source</a>)  
+  `decision-models` `system-one` `routing` `guardrails` `remote`
 - **<a href="https://joxo.ai" target="_blank" rel="noopener noreferrer">Joxo</a>** `Vendor` `TypeScript` — Shared team project for coding agents: read and claim board tasks, post handoffs and decisions, and message teammates and their agents.  
   `agents` `collaboration` `tasks` `remote` `oauth`
 - **<a href="https://github.com/MedLines/keepall/tree/main/packages/mcp" target="_blank" rel="noopener noreferrer">Keepall</a>** `Vendor` `TypeScript` — Search, read and organize a local-first Keepall library of links, notes, images, videos and PDFs that stays in the browser, through an end-to-end encrypted relay. (<a href="https://github.com/MedLines/keepall" target="_blank" rel="noopener noreferrer">source</a>)  
