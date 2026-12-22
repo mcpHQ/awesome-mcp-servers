@@ -21166,6 +21166,19 @@
     "backing": "vendor"
   },
   {
+    "name": "Moon Catcher Wire",
+    "url": "https://www.mooncatcherwire.com/agents/",
+    "description": "Free remote MCP server for crypto news: top stories ranked by AI market-impact score, search, topics, AI digest and Bitcoin signals.",
+    "category": "finance-commerce-and-business-apps",
+    "provider": "Mooncatcher Wire",
+    "tags": ["crypto", "news", "bitcoin", "finance"],
+    "repository": "https://github.com/TEA-Core/mooncatcherwire-mcp",
+    "pricing": "free",
+    "transport": ["streamable-http"],
+    "auth": ["none"],
+    "backing": "vendor"
+  },
+  {
     "name": "Milk & Minutes Public Calculators",
     "url": "https://github.com/RyanCardin15/milk-and-minutes-mcp",
     "description": "Free zero-auth MCP server for CDC breast milk storage windows, AAP baby feeding amounts, freezer stash runway, illustrative pumping timetables, and wake-window planning estimates.",
