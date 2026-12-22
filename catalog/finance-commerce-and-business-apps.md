@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-421 servers.
+422 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -750,6 +750,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `ecommerce` `products` `inventory`
 - **<a href="https://github.com/Tapetide-hq/nse-bse-indian-stock-market-data-mcp" target="_blank" rel="noopener noreferrer">Tapetide</a>** `Vendor` `TypeScript` — Indian stock market (NSE and BSE) research for about 8,200 stocks: quotes, financials, technicals, fundamental and technical screeners, FII/DII flows, option chains, filings, IPOs and portfolio tracking.  
   `stocks` `india` `market-data` `remote` `oauth`
+- **<a href="https://tapetide.com/backtest#mcp" target="_blank" rel="noopener noreferrer">Tapetide Backtesting</a>** `Vendor` `Other` — Backtests of Indian options, futures and stock strategies on past NSE and BSE data, described in plain words, with net profit or loss, drawdown and every trade after fees.  
+  `backtesting` `options` `india` `remote` `oauth`
 - **<a href="https://github.com/ofir09/tendy-mcp" target="_blank" rel="noopener noreferrer">Tendy</a>** `Vendor` `TypeScript` — Search and read Israeli public procurement tenders, including threshold conditions, bid guarantees, deadlines, and document passages.  
   `tenders` `procurement` `israel` `remote`
 - **<a href="https://github.com/tenmomo-sokui" target="_blank" rel="noopener noreferrer">Tenmomo</a>** `Vendor` `PHP` — Search US stores for cashback rates and coupon codes, and get a tracked activation link.  

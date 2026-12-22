@@ -29744,6 +29744,32 @@
     "backing": "vendor"
   },
   {
+    "name": "Tapetide Backtesting",
+    "url": "https://tapetide.com/backtest#mcp",
+    "description": "Backtests of Indian options, futures and stock strategies on past NSE and BSE data, described in plain words, with net profit or loss, drawdown and every trade after fees.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "Tapetide",
+    "tags": [
+      "backtesting",
+      "options",
+      "india",
+      "remote",
+      "oauth"
+    ],
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://backtest-mcp.tapetide.com/mcp"
+    },
+    "backing": "vendor"
+  },
+  {
     "name": "Taskfolk",
     "url": "https://github.com/taskfolk/mcp",
     "description": "Project management for teams and their AI agents. Agents join as named members.",
