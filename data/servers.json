@@ -23127,6 +23127,33 @@
     "backing": "vendor"
   },
   {
+    "name": "SpriteAI MCP Server",
+    "url": "https://spriteai.io/agents",
+    "description": "Generates 2D game sprites, character animations, tilesets and UI assets with pre-spend credit quotes and PNG, Aseprite, Godot and Unity export metadata.",
+    "category": "ai-agents-and-memory",
+    "language": "Other",
+    "provider": "SpriteAI.io",
+    "tags": [
+      "game-development",
+      "pixel-art",
+      "sprites",
+      "remote"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/spriteai-org/spriteai-mcp",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://spriteai.io/api/mcp"
+    },
+    "auth": [
+      "api-key",
+      "oauth"
+    ]
+  },
+  {
     "name": "Tentek Poster",
     "url": "https://tentekposter.ru",
     "description": "Draft, edit and publish posts on vc.ru, Habr and Dzen through a companion browser extension.",

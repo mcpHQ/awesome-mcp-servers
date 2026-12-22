@@ -4,7 +4,7 @@
 
 LLM bridges, agent orchestration, RAG, and persistent memory layers.
 
-188 servers.
+189 servers.
 
 - **<a href="https://docs.60db.ai/mcp-server/introduction" target="_blank" rel="noopener noreferrer">60db MCP</a>** `Vendor` `TypeScript` — Text-to-speech, speech-to-text with speaker diarization, voice cloning, persistent agent memory with document upload, and usage tracking for the 60db voice AI platform. (<a href="https://github.com/60db-ai/mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `voice` `text-to-speech` `speech-to-text` `memory` `remote`
@@ -342,6 +342,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `ai-models` `pricing` `inference` `apple-silicon`
 - **<a href="https://speechyou.com/mcp" target="_blank" rel="noopener noreferrer">Speechyou MCP</a>** `Vendor` `TypeScript` — Search and read voice notes and meeting transcripts from Claude, with full transcripts, AI summaries, tags, recent notes and audio links through read-only OAuth access.  
   `voice-notes` `transcription` `oauth` `read-only` `remote`
+- **<a href="https://spriteai.io/agents" target="_blank" rel="noopener noreferrer">SpriteAI MCP Server</a>** `Vendor` `Other` — Generates 2D game sprites, character animations, tilesets and UI assets with pre-spend credit quotes and PNG, Aseprite, Godot and Unity export metadata. (<a href="https://github.com/spriteai-org/spriteai-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `game-development` `pixel-art` `sprites` `remote`
 - **<a href="https://github.com/tonydzi/sqlite-graph-memory" target="_blank" rel="noopener noreferrer">sqlite-graph-memory</a>** `Python` — Local stdio MCP server that gives an agent recall over its own markdown notes: vector retrieval for entry points, hand-written wikilinks as the graph, cross-encoder rerank, in one SQLite file.  
   `memory` `rag` `obsidian` `sqlite` `knowledge-graph`
 - **<a href="https://squad.so" target="_blank" rel="noopener noreferrer">Squad</a>** `Vendor` `TypeScript` — Official Squad server to work with your AI teammates: see what is waiting on you, message a teammate or the whole squad, hand off and follow tasks, and change routines and integrations.  
