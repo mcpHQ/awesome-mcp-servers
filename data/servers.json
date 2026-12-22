@@ -24125,6 +24125,32 @@
     "backing": "vendor"
   },
   {
+    "name": "Browser.lol",
+    "url": "https://browser.lol/en/docs/mcp",
+    "description": "Hosted cloud browser for AI agents: open pages, click, type, fill in forms and take screenshots in an isolated session, with a live view where a person can watch and take over.",
+    "category": "browsers-search-and-web-automation",
+    "language": "TypeScript",
+    "provider": "Browser.lol",
+    "tags": [
+      "cloud-browser",
+      "browser-automation",
+      "live-view",
+      "remote"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/BrowserProject/browserlol-mcp",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.browser.lol/mcp"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "StayedLive",
     "url": "https://stayedlive.com/connect",
     "description": "24/7 website, competitor change, restock, and backlink takedown monitor.",

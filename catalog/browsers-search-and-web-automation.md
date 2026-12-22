@@ -4,7 +4,7 @@
 
 Browse the web, scrape content, search, and automate browser interactions.
 
-193 servers.
+194 servers.
 
 - **<a href="https://github.com/2captcha/2captcha-mcp" target="_blank" rel="noopener noreferrer">2Captcha MCP</a>** `Vendor` `JavaScript` — Scrape pages past anti-bot protection, parse marketplaces into JSON, automate a browser, and solve CAPTCHAs.  
   `scraping` `web` `browser-automation` `captcha`
@@ -72,6 +72,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `browser` `cloud` `automation` `agents`
 - **<a href="https://github.com/hahahahahahahahah6/browser-buddy" target="_blank" rel="noopener noreferrer">browser-buddy</a>** `Python` — MCP server plus Chrome extension that lets coding agents read the user's real, logged-in browser pages.  
   `chrome` `browser-automation` `local`
+- **<a href="https://browser.lol/en/docs/mcp" target="_blank" rel="noopener noreferrer">Browser.lol</a>** `Vendor` `TypeScript` — Hosted cloud browser for AI agents: open pages, click, type, fill in forms and take screenshots in an isolated session, with a live view where a person can watch and take over. (<a href="https://github.com/BrowserProject/browserlol-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `cloud-browser` `browser-automation` `live-view` `remote`
 - **<a href="https://github.com/browserbase/mcp-server-browserbase" target="_blank" rel="noopener noreferrer">Browserbase MCP Server</a>** `Vendor` `TypeScript` — Cloud browser automation for navigation, scraping, and form filling.  
   `browser` `cloud` `automation`
 - **<a href="https://gobrowz.com/docs/ai-agents?ref=gh-mcphq-awesome-mcp-servers" target="_blank" rel="noopener noreferrer">Browz</a>** `Vendor` `JavaScript` — Gives each agent a separate, persistent browser profile in the Browz desktop app, with its own proxy, cookies and logins; open, navigate, snapshot, click and type, then close or keep the profile.  

@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1942 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -3692,6 +3692,21 @@ MCP server plus Chrome extension that lets coding agents read the user's real, l
 - Backing: community
 - Tags: chrome, browser-automation, local
 - Category: Browsers, Search, and Web Automation
+
+### Browser.lol
+
+Hosted cloud browser for AI agents: open pages, click, type, fill in forms and take screenshots in an isolated session, with a live view where a person can watch and take over.
+
+- URL: https://browser.lol/en/docs/mcp
+- Language: TypeScript
+- Provider: Browser.lol
+- Backing: vendor
+- Tags: cloud-browser, browser-automation, live-view, remote
+- Category: Browsers, Search, and Web Automation
+- Repository: https://github.com/BrowserProject/browserlol-mcp
+- Transport: streamable-http
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://api.browser.lol/mcp
 
 ### Browserbase MCP Server
 
