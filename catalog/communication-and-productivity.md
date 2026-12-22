@@ -4,7 +4,7 @@
 
 Integrate chat, email, calendars, and team collaboration tools.
 
-267 servers.
+268 servers.
 
 - **<a href="https://github.com/radres/call-me" target="_blank" rel="noopener noreferrer">/call-me</a>** `Python` — Hosted MCP server that rings the user's iPhone, reads the agent's question aloud and returns the spoken answer as text; it can also text. Needs the /call-me iPhone app (paid subscription).  
   `phone-call` `voice` `notifications` `human-in-the-loop` `ios`
@@ -312,6 +312,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `landing-pages` `lead-capture` `marketing` `analytics` `remote`
 - **<a href="https://pallyy.com/docs/api/mcp" target="_blank" rel="noopener noreferrer">Pallyy</a>** `Vendor` `TypeScript` — Schedules social media posts from an AI agent: lists social sets, creates and updates draft or scheduled posts, imports media and pins calendar notes across ten networks.  
   `social-media` `scheduling` `marketing` `remote`
+- **<a href="https://panawe.com/en/mcp" target="_blank" rel="noopener noreferrer">Panawe</a>** `Vendor` `Other` — Official hosted MCP server for Panawe: search and read your own transcripts and meeting notes, get summaries and action items, transcribe uploaded audio and video files, translate, and export SRT or VTT.  
+  `transcription` `meeting-notes` `speech-to-text` `subtitles` `remote`
 - **<a href="https://papahr.com/" target="_blank" rel="noopener noreferrer">PapaHR</a>** `Vendor` `PHP` — Hosted MCP server for the PapaHR HR system: ask about employees, time off, probation, hiring, surveys and eNPS, goals and HR costs.  
   `hr` `employees` `hiring` `remote`
 - **<a href="https://paperplanepost.com/for/agents" target="_blank" rel="noopener noreferrer">Paper Plane Post</a>** `Vendor` `TypeScript` — Create and send an AI-illustrated postcard anywhere in the world  
