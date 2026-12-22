@@ -4,7 +4,7 @@
 
 Helpful utilities, templates, and starter servers for learning MCP.
 
-127 servers.
+128 servers.
 
 - **<a href="https://www.npmjs.com/package/@500toolbox/mcp" target="_blank" rel="noopener noreferrer">500Toolbox</a>** `Vendor` `JavaScript` — Hosted MCP server exposing 30 tools for PDF and image processing, file and data conversion, web and SEO checks, text and developer utilities, and calculators.  
   `pdf` `image-processing` `file-conversion` `seo` `calculators`
@@ -22,6 +22,8 @@ Helpful utilities, templates, and starter servers for learning MCP.
   `sql` `integration` `local`
 - **<a href="https://appy.to/docs/mcp" target="_blank" rel="noopener noreferrer">Appy Smart Links</a>** `Vendor` `Go` — Create and edit device-aware smart links and inspect click analytics from MCP clients; install attribution requires an Enterprise plan.  
   `smart-links` `deep-linking` `click-analytics` `app-attribution` `remote`
+- **<a href="https://github.com/ChanMeng666/archlang" target="_blank" rel="noopener noreferrer">ArchLang</a>** `TypeScript` — Open-source floor-plan DSL and MCP server (hosted at https://mcp.archlang.uk/mcp or stdio via @chanmeng666/archlang-mcp) that compiles plain-text .arch files into dimensioned SVGs and runs layout/clearance checks.  
+  `floor-plans` `architecture` `svg` `remote`
 - **<a href="https://arteontools.com/ai-assistants" target="_blank" rel="noopener noreferrer">Arteon Tools</a>** `Vendor` `TypeScript` — Hosted read-only server that converts units, counts words, scores readability, checks WCAG contrast and converts colors and Roman numerals. (<a href="https://github.com/OskarWiktor/arteontools" target="_blank" rel="noopener noreferrer">source</a>)  
   `unit-conversion` `text-analysis` `readability` `accessibility` `color`
 - **<a href="https://askingfate.com/mcp-integration" target="_blank" rel="noopener noreferrer">AskingFate</a>** `Vendor` `Other` — Deterministic Western, Vedic (Lahiri), Chinese BaZi (true solar time), and Thai Suriyayat astrology charts on a NASA JPL DE440s ephemeris plus 78-card Rider-Waite tarot, synastry, and auspicious calendars. (<a href="https://github.com/askingfate/askingfate-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
