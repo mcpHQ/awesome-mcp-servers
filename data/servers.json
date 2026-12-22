@@ -26928,6 +26928,34 @@
     "backing": "vendor"
   },
   {
+    "name": "Veselo AI",
+    "url": "https://veselo.ai/connect",
+    "description": "Remote MCP server connecting AI clients to 205 models across LLMs, video, image, TTS, STT, music, embeddings, and rerank via OAuth 2.1 or API key.",
+    "category": "ai-agents-and-memory",
+    "language": "Other",
+    "provider": "Veselo AI",
+    "tags": [
+      "multimodal",
+      "llm",
+      "video",
+      "audio",
+      "remote"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/KOLAYDER69/veselo-ai",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://veselo.ai/mcp"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "FindMyBedding",
     "url": "https://findmybedding.com/mcp",
     "description": "Remote read-only server for finding bedding on AliExpress by exact bed size in any language, with prices for the delivery country and honest labels, plus a mattress size converter between countries and the site's guides.",
