@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1942 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -18120,6 +18120,23 @@ Live odds from 24 Kambi-powered sportsbooks in one call, including BetRivers (12
 - Pricing: paid
 - Transport: streamable-http
 - Streamable HTTP endpoint: https://mcp.apify.com?tools=publicrecords/sports-odds-api
+
+### Spotify Data
+
+Reads public Spotify data: track play counts, artist monthly listeners, albums, playlists, charts by country, daily play-count history and ISRC lookup. Unofficial.
+
+- URL: https://spotify.checkleaked.cc/spotify-mcp-server
+- Language: Python
+- Provider: CheckLeaked
+- Backing: vendor
+- Tags: spotify, music, charts, play-counts
+- Category: Data, Analytics, and BI
+- Repository: https://github.com/eduair94/spotify-data-mcp
+- License: MIT
+- Pricing: freemium
+- Transport: streamable-http, stdio
+- Auth: api-key
+- Streamable HTTP endpoint: https://spotify-proxy.checkleaked.cc/mcp
 
 ### StatOrigin
 
