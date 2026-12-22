@@ -4,7 +4,7 @@
 
 LLM bridges, agent orchestration, RAG, and persistent memory layers.
 
-188 servers.
+189 servers.
 
 - **<a href="https://docs.60db.ai/mcp-server/introduction" target="_blank" rel="noopener noreferrer">60db MCP</a>** `Vendor` `TypeScript` — Text-to-speech, speech-to-text with speaker diarization, voice cloning, persistent agent memory with document upload, and usage tracking for the 60db voice AI platform. (<a href="https://github.com/60db-ai/mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `voice` `text-to-speech` `speech-to-text` `memory` `remote`
@@ -228,6 +228,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `agents` `workflows` `no-code` `remote`
 - **<a href="https://mint.gg/mcp-config-generator" target="_blank" rel="noopener noreferrer">Mint</a>** `Vendor` `Other` — Hosted Mint server for agents to generate, revise and approve 3D models and 3D worlds, upload reference images, and read assets, statuses and credits.  
   `3d-generation` `text-to-3d` `image-to-3d` `remote` `oauth`
+- **<a href="https://github.com/mirabase/mirabase" target="_blank" rel="noopener noreferrer">Mirabase</a>** `Vendor` `TypeScript` — Open-source context system where AI agents share versioned files, searchable knowledge, and long-term memory, compiled into one cited context pack per task; self-hosted or on Mirabase Cloud.  
+  `memory` `context` `knowledge-base` `citations` `self-hosted`
 - **<a href="https://github.com/Mnemosyne-OS/Mnemosyne-Neural-OS/tree/main/packages/mcp" target="_blank" rel="noopener noreferrer">Mnemosyne OS</a>** `Vendor` `TypeScript` — Stdio MCP server (MIT) for Mnemosyne OS, a desktop memory app where watched folders feed separate vaults on the user's machine, searched by vector and local BM25; open core, the memory engine ships closed. (<a href="https://github.com/Mnemosyne-OS/Mnemosyne-Neural-OS" target="_blank" rel="noopener noreferrer">source</a>)  
   `memory` `local-first` `rag` `vaults` `desktop`
 - **<a href="https://mnemoverse.com/docs/api/mcp-server" target="_blank" rel="noopener noreferrer">Mnemoverse Memory</a>** `Vendor` `TypeScript` — Hosted agent memory that saves decisions, recalls them in other MCP clients, and re-ranks memories after helpful or misleading feedback. (<a href="https://github.com/mnemoverse/mcp-memory-server" target="_blank" rel="noopener noreferrer">source</a>)  

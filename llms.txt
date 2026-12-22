@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1941 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1942 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -967,6 +967,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [MemoryRouter](https://memoryrouter.ai/mcp): Hosted memory vault shared across the AI clients a person connects: search, save, consolidate and inspect memories over MCP, with per-user OAuth and a chosen vault. (TypeScript, vendor)
 - [MindPal](https://docs.mindpal.space/mcp): Hosted MCP server for MindPal: build and run no-code agents, multi-step workflows, knowledge and published chatbots in your MindPal workspace from Claude, ChatGPT or other assistants. (TypeScript, vendor)
 - [Mint](https://mint.gg/mcp-config-generator): Hosted Mint server for agents to generate, revise and approve 3D models and 3D worlds, upload reference images, and read assets, statuses and credits. (Other, vendor)
+- [Mirabase](https://github.com/mirabase/mirabase): Open-source context system where AI agents share versioned files, searchable knowledge, and long-term memory, compiled into one cited context pack per task; self-hosted or on Mirabase Cloud. (TypeScript, vendor)
 - [Mnemosyne OS](https://github.com/Mnemosyne-OS/Mnemosyne-Neural-OS/tree/main/packages/mcp): Stdio MCP server (MIT) for Mnemosyne OS, a desktop memory app where watched folders feed separate vaults on the user's machine, searched by vector and local BM25; open core, the memory engine ships closed. (TypeScript, vendor)
 - [Mnemoverse Memory](https://mnemoverse.com/docs/api/mcp-server): Hosted agent memory that saves decisions, recalls them in other MCP clients, and re-ranks memories after helpful or misleading feedback. (TypeScript, vendor)
 - [Modelflare](https://github.com/modelflare-ai/modelflare-mcp): Generate and edit images and start video jobs in any MCP client with one Modelflare API key, using the image and video models available to your account. (TypeScript, vendor)
