@@ -4,7 +4,7 @@
 
 Analytics platforms, monitoring, and business intelligence tooling.
 
-275 servers.
+276 servers.
 
 - **<a href="https://github.com/10ml-com/perfume-finder-mcp" target="_blank" rel="noopener noreferrer">10ML Perfume Finder</a>** `Vendor` `Other` — Free perfume knowledge for AI assistants: notes, accords and families for 6,000+ perfumes, similar scents and decant prices. Remote, read-only, no key.  
   `perfume` `fragrance` `reference-data` `remote`
@@ -412,6 +412,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `research` `topic` `institutions` `apify` `mamba-labs`
 - **<a href="https://github.com/mambalabsdev/mcp-review-platform-reputation-enricher" target="_blank" rel="noopener noreferrer">Review Platform Reputation Enricher MCP</a>** `Vendor` `TypeScript` — Resolve a company domain to its Trustpilot rating, review count and claimed status.  
   `review` `platform` `reputation` `apify` `mamba-labs`
+- **<a href="https://reviewcensus.com/trustpilot-mcp-server" target="_blank" rel="noopener noreferrer">ReviewCensus</a>** `Vendor` `TypeScript` — Reads public Trustpilot data: a company's score, star split and recent reviews, filtered review search, company search and category listings by country. Unofficial.  
+  `trustpilot` `reviews` `reputation` `market-research`
 - **<a href="https://riemann.wiki/about" target="_blank" rel="noopener noreferrer">Riemann Wiki</a>** `Vendor` `TypeScript` — Track claimed Riemann Hypothesis proof status, independent verifications, mathematician reactions, and daily updates. (<a href="https://github.com/RiemannWiki/riemannwiki-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `mathematics` `research` `tracker` `remote`
 - **<a href="https://rivalead.com/integrations/mcp-server" target="_blank" rel="noopener noreferrer">Rivalead</a>** `Vendor` `Python` — Track competitor pricing and product changes, compare positioning, and prepare sales battlecards with a Rivalead workspace token. (<a href="https://github.com/imiraoui/rivalead-mcp" target="_blank" rel="noopener noreferrer">source</a>)  

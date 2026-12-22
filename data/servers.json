@@ -13734,6 +13734,32 @@
     "backing": "vendor"
   },
   {
+    "name": "ReviewCensus",
+    "url": "https://reviewcensus.com/trustpilot-mcp-server",
+    "description": "Reads public Trustpilot data: a company's score, star split and recent reviews, filtered review search, company search and category listings by country. Unofficial.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "ReviewCensus",
+    "tags": [
+      "trustpilot",
+      "reviews",
+      "reputation",
+      "market-research"
+    ],
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.reviewcensus.com/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "PeptideCompare.co",
     "url": "https://peptidecompare.co/developers",
     "description": "Hosted MCP server with dated prices from US online clinics for prescribed peptides and NAD+, each read from the clinic's own page, plus each compound's FDA status. Read-only, no API key.",
