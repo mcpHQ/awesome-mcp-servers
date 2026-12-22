@@ -17825,6 +17825,32 @@
     "backing": "community"
   },
   {
+    "name": "Very Good Downloader",
+    "url": "https://github.com/Vivegass/very-good-downloader",
+    "description": "Search YouTube and the Deezer catalog and queue video and music downloads in VGD for Windows.",
+    "category": "utilities-and-examples",
+    "language": "Rust",
+    "provider": "Vivegass",
+    "tags": [
+      "windows",
+      "video",
+      "music",
+      "downloads"
+    ],
+    "repository": "https://github.com/Vivegass/very-good-downloader",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "vgd-mcp.exe"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Prisma MCP Server",
     "url": "https://www.prisma.io/docs/ai/tools/mcp-server",
     "description": "Manage Prisma Postgres databases, Prisma Compute deployments, and Object Storage from AI tools through a remote MCP server.",

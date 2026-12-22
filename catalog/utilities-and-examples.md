@@ -4,7 +4,7 @@
 
 Helpful utilities, templates, and starter servers for learning MCP.
 
-127 servers.
+128 servers.
 
 - **<a href="https://www.npmjs.com/package/@500toolbox/mcp" target="_blank" rel="noopener noreferrer">500Toolbox</a>** `Vendor` `JavaScript` — Hosted MCP server exposing 30 tools for PDF and image processing, file and data conversion, web and SEO checks, text and developer utilities, and calculators.  
   `pdf` `image-processing` `file-conversion` `seo` `calculators`
@@ -240,6 +240,8 @@ Helpful utilities, templates, and starter servers for learning MCP.
   `image-editing` `png-layers` `transparency` `remote`
 - **<a href="https://valmera.io/mcp" target="_blank" rel="noopener noreferrer">Valmera MCP Server</a>** `Vendor` `Python` — Edit existing video footage through an OAuth-authenticated MCP connection, review cuts and captions, request revisions, and export a finished MP4. (<a href="https://github.com/ABO3SKRALMASAOODI/valmera-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `video-editing` `captions` `media` `oauth` `remote`
+- **<a href="https://github.com/Vivegass/very-good-downloader" target="_blank" rel="noopener noreferrer">Very Good Downloader</a>** `Vendor` `Rust` — Search YouTube and the Deezer catalog and queue video and music downloads in VGD for Windows.  
+  `windows` `video` `music` `downloads`
 - **<a href="https://videobackgroundremover.ai/video-background-remover-api" target="_blank" rel="noopener noreferrer">Video Background Remover (.ai)</a>** `Vendor` `Other` — Official remote MCP for videobackgroundremover.ai. Remove video backgrounds via Streamable HTTP and OAuth. Paid credits only; the website has a free preview and the first 5 seconds in HD free. (<a href="https://github.com/biggersun/videobackgroundremover-ai-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `video` `background-removal` `oauth` `api`
 - **<a href="https://developer.vidmoat.com/developer/docs/mcp" target="_blank" rel="noopener noreferrer">Vidmoat</a>** `Vendor` `TypeScript` — Hosted video editor with a remote MCP server: agents import footage, edit a real timeline, preview frames and render MP4s.  
