@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1942 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -9416,6 +9416,23 @@ Official hosted lemlist server: run multichannel outreach campaigns, build email
 - Transport: streamable-http
 - Auth: oauth, api-key
 - Streamable HTTP endpoint: https://app.lemlist.com/mcp
+
+### Levea AI Video Editor
+
+Hosted video editor for AI agents: cuts, captions, vertical reframes, color, motion graphics and MP4 export, with rendered preview frames.
+
+- URL: https://github.com/brajendrak00068/agentic-ai-video-production
+- Language: TypeScript
+- Provider: Levea
+- Backing: vendor
+- Tags: video-editing, captions, remote, oauth
+- Category: Communication and Productivity
+- License: MIT
+- Pricing: freemium
+- Transport: streamable-http, stdio
+- Auth: oauth, api-key
+- Install: npx levea-mcp-server
+- Streamable HTTP endpoint: https://api.livecore.ai/api/v1/misc/mcp
 
 ### Liliphant
 
