@@ -23127,6 +23127,34 @@
     "backing": "vendor"
   },
   {
+    "name": "Open Medical Reasoning MCP",
+    "url": "https://ypipe.com/mcp/",
+    "description": "Zero-auth remote Streamable HTTP MCP discovery server for 14 CC-BY-4.0 clinical guideline KnowledgeModules and a 34,658-triple WHO ATC drug-drug interaction RDF/SKOS engine, paired with local offline evaluation in YPipe.",
+    "category": "ai-agents-and-memory",
+    "language": "Java",
+    "provider": "iunera Research",
+    "tags": [
+      "healthcare",
+      "medical",
+      "knowledge-graph",
+      "neuro-symbolic",
+      "remote"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/neurosymbolic-ai/open-medical-reasoning",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://ypipe.com/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "verified": "2026-12-22"
+  },
+  {
     "name": "Tentek Poster",
     "url": "https://tentekposter.ru",
     "description": "Draft, edit and publish posts on vc.ru, Habr and Dzen through a companion browser extension.",

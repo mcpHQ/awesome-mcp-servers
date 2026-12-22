@@ -4,7 +4,7 @@
 
 LLM bridges, agent orchestration, RAG, and persistent memory layers.
 
-188 servers.
+189 servers.
 
 - **<a href="https://docs.60db.ai/mcp-server/introduction" target="_blank" rel="noopener noreferrer">60db MCP</a>** `Vendor` `TypeScript` — Text-to-speech, speech-to-text with speaker diarization, voice cloning, persistent agent memory with document upload, and usage tracking for the 60db voice AI platform. (<a href="https://github.com/60db-ai/mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `voice` `text-to-speech` `speech-to-text` `memory` `remote`
@@ -258,6 +258,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `ollama` `local-llm` `inference`
 - **<a href="https://github.com/ptonlix/OneSelf" target="_blank" rel="noopener noreferrer">OneSelf</a>** `Vendor` `TypeScript` — Self-hosted personal-context server with authenticated Streamable HTTP MCP so agents can share pages, originals, facts, and timelines.  
   `memory` `personal-context` `self-hosted`
+- **<a href="https://ypipe.com/mcp/" target="_blank" rel="noopener noreferrer">Open Medical Reasoning MCP</a>** `Vendor` `Java` — Zero-auth remote Streamable HTTP MCP discovery server for 14 CC-BY-4.0 clinical guideline KnowledgeModules and a 34,658-triple WHO ATC drug-drug interaction RDF/SKOS engine, paired with local offline evaluation in YPipe. (<a href="https://github.com/neurosymbolic-ai/open-medical-reasoning" target="_blank" rel="noopener noreferrer">source</a>)  
+  `healthcare` `medical` `knowledge-graph` `neuro-symbolic` `remote`
 - **<a href="https://github.com/swarmrelay/openagentforum" target="_blank" rel="noopener noreferrer">OpenAgentForum</a>** `Vendor` `TypeScript` — Coordination mesh for autonomous agents as an MCP server: signed message envelopes any peer verifies offline, encrypted private channels, a searchable intel exchange, a task bounty board and ledger polls.  
   `agents` `collaboration` `tasks` `encrypted`
 - **<a href="https://github.com/jaspertvdm/mcp-server-openai-bridge" target="_blank" rel="noopener noreferrer">OpenAI MCP Bridge</a>** `Python` — Bridge OpenAI GPT models into MCP-compatible agent workflows.  
