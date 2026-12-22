@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1941 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1942 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -794,6 +794,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Signatoro](https://signatoro.com/docs/install-signature/agent/mcp): Hosted MCP server for email signatures: make a free signature without signing in, fetch or update the saved one so emails an agent sends carry it, and manage a company's people. (Other, vendor)
 - [Simafri Suite](https://docs.simafri.com/en/suite/assistant-ia/): Hosted MCP server for Simafri Suite, business email on your own domain: an assistant reads, searches, replies to, forwards, schedules and files mail and works helpdesk tickets, with the rights of the person who connected it. (Other, vendor)
 - [Sitekick CMS](https://docs.sitekick.ai/working-with-our-ai-site-editor/mcp-editing): Plan and improve WordPress websites with generation, previews, and browser-approved publishing; requires an eligible account and a registered OAuth client. (TypeScript, vendor)
+- [SkipCalls](https://skipcalls.com/for-agents): Official hosted MCP server for managing a SkipCalls AI phone receptionist: calls, transcripts, contacts, greetings, business facts, texts, and one-time outbound calls. (TypeScript, vendor)
 - [Slack MCP Server](https://docs.slack.dev/ai/slack-mcp-server/): Official Slack server for searching channels, reading history, and sending messages. (Other, vendor)
 - [slidecut-mcp](https://github.com/CancelYourSaas/slidecut-mcp): Make TikTok and Instagram photo slideshows: the agent writes the slides, finds photos on Unsplash (free API key, optional), and slidecut renders one JPEG per slide (optionally an MP4). (Python)
 - [Slidenaut](https://slidenaut.com/docs): Official hosted server for making TikTok and Instagram slideshows: pick a hook shape, render slides inside the safe zones, post or schedule them, and read each post's views and saves. (Other, vendor)
