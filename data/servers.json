@@ -25016,6 +25016,34 @@
     "backing": "vendor"
   },
   {
+    "name": "CheckDomainRating.com",
+    "url": "https://checkdomainrating.com/en/domain-rating-mcp-server",
+    "description": "Hosted MCP server that returns the 0 to 100 rating of up to 100 domains in one call, with OAuth sign-in and a free account for 25 calls a day.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "Two Phase, LLC",
+    "tags": [
+      "domain-rating",
+      "seo",
+      "analytics",
+      "remote",
+      "oauth"
+    ],
+    "repository": "https://github.com/Check-Domain-Rating/mcp-server",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://checkdomainrating.com/mcp"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Company Identity Resolver MCP",
     "url": "https://github.com/mambalabsdev/mcp-company-identity-resolver",
     "description": "Resolve any combination of company name, domain, or LinkedIn URL into one canonical identity tuple with per-field and overall confidence scores, returned as flat Clay-ready JSON.",

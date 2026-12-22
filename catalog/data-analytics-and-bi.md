@@ -4,7 +4,7 @@
 
 Analytics platforms, monitoring, and business intelligence tooling.
 
-275 servers.
+276 servers.
 
 - **<a href="https://github.com/10ml-com/perfume-finder-mcp" target="_blank" rel="noopener noreferrer">10ML Perfume Finder</a>** `Vendor` `Other` — Free perfume knowledge for AI assistants: notes, accords and families for 6,000+ perfumes, similar scents and decant prices. Remote, read-only, no key.  
   `perfume` `fragrance` `reference-data` `remote`
@@ -82,6 +82,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `spain` `real-estate` `geospatial` `open-data` `remote`
 - **<a href="https://checkengineseo.com/ai-assistants/?ref=mcphq" target="_blank" rel="noopener noreferrer">Check Engine SEO</a>** `Vendor` `Other` — Whole-site SEO audits from the Check Engine desktop app for Mac and Windows, 99 checks ranked into one fix plan, plus a hosted server with five read-only one-page checks. (<a href="https://github.com/mattkerr09/docket-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `seo` `site-audit` `ai-crawlers` `desktop`
+- **<a href="https://checkdomainrating.com/en/domain-rating-mcp-server" target="_blank" rel="noopener noreferrer">CheckDomainRating.com</a>** `Vendor` `Other` — Hosted MCP server that returns the 0 to 100 rating of up to 100 domains in one call, with OAuth sign-in and a free account for 25 calls a day. (<a href="https://github.com/Check-Domain-Rating/mcp-server" target="_blank" rel="noopener noreferrer">source</a>)  
+  `domain-rating` `seo` `analytics` `remote` `oauth`
 - **<a href="https://china-snapshot.com/docs/mcp/overview" target="_blank" rel="noopener noreferrer">China Snapshot</a>** `Vendor` `Other` — Hosted read-only MCP server for China government publications, official indicator prints and platform attention, bilingual, each record with a first-party source URL. (<a href="https://github.com/tristan-mcinnis/china-snapshot-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `china` `government` `policy` `indicators` `bilingual`
 - **<a href="https://github.com/mambalabsdev/mcp-clay-to-instantly-smartlead-push" target="_blank" rel="noopener noreferrer">Clay to Instantly Smartlead Push MCP</a>** `Vendor` `TypeScript` — Pushes enriched lead rows into an Instantly or Smartlead campaign with ICP score gating, deduplication and a zero-write dry run.  
