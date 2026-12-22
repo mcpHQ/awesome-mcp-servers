@@ -4215,16 +4215,22 @@ Scrape pages with JavaScript rendering and residential proxies, run batch jobs, 
 - Verified: 2026-12-19
 - Streamable HTTP endpoint: https://mcp.finedata.ai/mcp
 
-### Firecrawl MCP Server
+### Firecrawl
 
-Scrape, crawl, and extract structured web data with Firecrawl.
+Search, Scrape, Parse, Crawl, Map, Interact, Agent, and Monitor web pages into Markdown or structured JSON, plus data providers in Firecrawl Alexandria (https://alexandria.firecrawl.dev/categories/developer).
 
-- URL: https://github.com/mendableai/firecrawl-mcp-server
+- URL: https://github.com/firecrawl/firecrawl-mcp-server
 - Language: TypeScript
 - Provider: Firecrawl
 - Backing: vendor
-- Tags: scraping, crawl, web
+- Tags: search, scraping, crawl, web-data, remote
 - Category: Browsers, Search, and Web Automation
+- License: MIT
+- Pricing: freemium
+- Transport: stdio, streamable-http
+- Auth: none, api-key
+- Install: npx firecrawl-mcp
+- Streamable HTTP endpoint: https://mcp.firecrawl.dev/v2/mcp
 
 ### FlashData Google Search, YouTube Data & Download
 
