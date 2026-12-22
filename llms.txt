@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1941 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1942 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -229,6 +229,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [SheetsData](https://sheetsdata.com): Electronic component datasheets for AI agents: pinouts, specs, package info and design checks from manufacturer PDFs, with part search across JLCPCB, Mouser and DigiKey; hosted, OAuth or API key, paid per call. (Python, vendor)
 - [SkillDB](https://github.com/devchad-cmd/skilldb-sdk): Search reusable AI agent skills through an installable TypeScript MCP server; full skill content requires a Pro or Studio account. (TypeScript, vendor)
 - [Skillporter](https://github.com/Shanmukh-l33t/skillporter): Inspects the agent skills in a workspace: lockfile drift, broken symlinks, duplicates, installed harnesses and static security scans; read-only unless writes are enabled. (Python)
+- [Socketlist](https://socketlist.com/): Hosted read-only MCP server and directory scoring MCP servers 0-100 on maintenance, security hygiene, and adoption from the official MCP Registry. (JavaScript, vendor)
 - [Sourcegraph Cody MCP](https://sourcegraph.com/docs/api/mcp): Code intelligence and search across large codebases with Cody. (TypeScript, vendor)
 - [SpaceO](https://github.com/ParthJadhav/SpaceO): Inspect and operate Mac apps on separate virtual displays while the user keeps working on the main screen. (Swift)
 - [SPARDA](https://github.com/zakariagharzouli/sparda): Behavioural verification engine for backends: compiles declared routes, mutations, guards, effects and constraints into a deterministic graph, then evaluates verification obligations on it, and runs offline with a CLI and an MCP runtime. (JavaScript)

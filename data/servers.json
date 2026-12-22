@@ -30581,6 +30581,38 @@
     "backing": "vendor"
   },
   {
+    "name": "Socketlist",
+    "url": "https://socketlist.com/",
+    "description": "Hosted read-only MCP server and directory scoring MCP servers 0-100 on maintenance, security hygiene, and adoption from the official MCP Registry.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "JavaScript",
+    "provider": "Socketlist",
+    "tags": [
+      "mcp-directory",
+      "search",
+      "registry",
+      "read-only"
+    ],
+    "repository": "https://github.com/socketlist/socketlist-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "github:socketlist/socketlist-mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://socketlist.com/mcp"
+    },
+    "backing": "vendor"
+  },
+  {
     "name": "Vedar Kamchatka",
     "url": "https://github.com/tourhabk-ui/pos",
     "description": "Kamchatka (Russia) travel: search tours, accommodation and transfers, build trip plans, send booking requests, and get volcano status, weather and safety info. Hosted, no API key.",
