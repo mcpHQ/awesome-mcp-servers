@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1942 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -20295,6 +20295,24 @@ Read secrets and manage HashiCorp Vault policies via MCP.
 - Backing: vendor
 - Tags: secrets, vault, security
 - Category: Security and Identity
+
+### vciy MCP
+
+Checks software versions against NVD, CNA, CISA KEV, and EPSS data, audits CycloneDX VEX, OpenVEX, and CSAF documents, and filters Trivy, Grype, Snyk, and SARIF scan dumps.
+
+- URL: https://vciy.com/mcp
+- Language: TypeScript
+- Provider: Voxell, Inc.
+- Backing: vendor
+- Tags: cve, cisa-kev, openvex, cyclonedx, vulnerability-scanning
+- Category: Security and Identity
+- Repository: https://github.com/VoxellInc/vciy-mcp
+- License: Apache-2.0
+- Pricing: freemium
+- Transport: streamable-http, stdio
+- Auth: none, api-key
+- Install: npx @vciy/mcp
+- Streamable HTTP endpoint: https://app.vciy.com/api/v1/mcp
 
 ### Velopact MCP
 

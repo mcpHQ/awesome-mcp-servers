@@ -23127,6 +23127,40 @@
     "backing": "vendor"
   },
   {
+    "name": "vciy MCP",
+    "url": "https://vciy.com/mcp",
+    "description": "Checks software versions against NVD, CNA, CISA KEV, and EPSS data, audits CycloneDX VEX, OpenVEX, and CSAF documents, and filters Trivy, Grype, Snyk, and SARIF scan dumps.",
+    "category": "security-and-identity",
+    "language": "TypeScript",
+    "provider": "Voxell, Inc.",
+    "tags": [
+      "cve",
+      "cisa-kev",
+      "openvex",
+      "cyclonedx",
+      "vulnerability-scanning"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/VoxellInc/vciy-mcp",
+    "license": "Apache-2.0",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@vciy/mcp"
+    },
+    "endpoints": {
+      "streamableHttp": "https://app.vciy.com/api/v1/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ]
+  },
+  {
     "name": "Tentek Poster",
     "url": "https://tentekposter.ru",
     "description": "Draft, edit and publish posts on vc.ru, Habr and Dzen through a companion browser extension.",

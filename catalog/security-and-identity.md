@@ -4,7 +4,7 @@
 
 Secrets, vulnerability scanning, authentication, and security operations.
 
-84 servers.
+85 servers.
 
 - **<a href="https://www.1password.dev/environments/mcp-server" target="_blank" rel="noopener noreferrer">1Password MCP Server</a>** `Vendor` `Other` — Official 1Password server for Developer Environments, secret names, and local .env mounts.  
   `secrets` `passwords` `vault`
@@ -156,6 +156,8 @@ Secrets, vulnerability scanning, authentication, and security operations.
   `security` `web3` `evm` `solana` `x402`
 - **<a href="https://github.com/hashicorp/vault-mcp-server" target="_blank" rel="noopener noreferrer">Vault MCP Server</a>** `Vendor` `Go` — Read secrets and manage HashiCorp Vault policies via MCP.  
   `secrets` `vault` `security`
+- **<a href="https://vciy.com/mcp" target="_blank" rel="noopener noreferrer">vciy MCP</a>** `Vendor` `TypeScript` — Checks software versions against NVD, CNA, CISA KEV, and EPSS data, audits CycloneDX VEX, OpenVEX, and CSAF documents, and filters Trivy, Grype, Snyk, and SARIF scan dumps. (<a href="https://github.com/VoxellInc/vciy-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `cve` `cisa-kev` `openvex` `cyclonedx` `vulnerability-scanning`
 - **<a href="https://velopact.com/code-mode" target="_blank" rel="noopener noreferrer">Velopact MCP</a>** `Vendor` `JavaScript` — Zero-knowledge e-signature MCP server for encrypted PDF signing, seal verification, and document tools, with a local stdio package and remote Code Mode endpoint. (<a href="https://github.com/AliAdil55/velopact-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `e-signature` `security` `compliance` `code-mode` `remote`
 - **<a href="https://github.com/avivgerz-hue/vibe-shield" target="_blank" rel="noopener noreferrer">vibe-shield</a>** `TypeScript` — Static security scanner with 92 rules for AI-generated codebases, covering secrets, authentication, injection, Supabase and database misconfiguration, and agent skill or MCP config poisoning, exposed through an MCP subcommand.  
