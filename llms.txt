@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1941 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1942 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1771,6 +1771,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [ShipFunnels](https://shipfunnels.app/connect): Hosted MCP server that lets AI agents build, publish and analyse sales funnels with checkout, upsells, CRM, email sequences and A/B tests. (Other, vendor)
 - [Shop Nobi](https://nobi.ai/shop): Read-only product search across independent stores and exact-topic shopping page lookup; purchases happen on merchant sites, where some links may earn Nobi a commission. (Java, vendor)
 - [Shopify App Store Search (Apify)](https://apify.com/dheerajitbhu/shopify-app-store?utm_source=mcphq&utm_medium=directory&utm_campaign=shopify-app-store): Hosted MCP (Apify) that searches the Shopify App Store by keyword, category, or app URL and returns typed rows: rating, review count, pricing label, developer. (Other)
+- [Shopify App-Gap & Revenue-Leak Lead Qualifier](https://apify.com/pumpkin_energy_1hf/shopify-app-gap-lead-qualifier): Pure-HTTP Shopify Online Store 2.0 app-stack auditor and revenue-leak qualifier exposing compact agent-ready JSON over Streamable HTTP MCP. (JavaScript)
 - [Shopify MCP Server](https://github.com/GeLi2001/shopify-mcp): Community-maintained integration for Shopify products, orders, and store operations. (TypeScript)
 - [Shopify Store Intel](https://apify.com/salmon_chaparral/shopify-store-intel): Verify Shopify storefronts, detect 120+ installed apps and pixels, analyze catalog pricing and inventory, and export products via MCP. (TypeScript, vendor)
 - [Shopify Store Intelligence Scraper](https://little7-qaq.github.io/shopify-store-intelligence-scraper/): Extract Shopify product catalogs, SKU pricing, compare-at discounts, 90-day new launches, installed marketing apps, and public contacts via Apify MCP. (JavaScript)
