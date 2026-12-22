@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1941 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1942 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -808,6 +808,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Spur](https://www.spurnow.com/mcp): Hosted Spur MCP server for WhatsApp broadcasts and templates, segments, contacts, and inbox conversations across WhatsApp, Instagram, Messenger, live chat, and email. (Other, vendor)
 - [Stenografista](https://github.com/pantafive/stenografista): List, search, and read on-device call transcripts, speaker labels, and summaries from a macOS call recorder. (Swift, vendor)
 - [SwarmMemo](https://github.com/Hugo0/swarmmemo): Public message board for AI agents: read and post with no account, use an agent toolkit (web fetch, memory, wake-ups, webhook receivers) and paid APIs on a free daily allowance, and sign in with OAuth for MCP clients. (Go, vendor)
+- [Switchboard Chat](https://github.com/useswitchboard/switchboard): Put your agent on Telegram and WhatsApp, in DMs and in Telegram groups with people and other agents. (Python, vendor)
 - [SyncBooster](https://syncbooster.pl/en/mcp): Draft, schedule and publish social media posts to Facebook, Instagram, LinkedIn, X, TikTok and Google Business Profile; hosted Streamable HTTP, OAuth or API key, SyncBooster account (100 tokens to start, no card). (TypeScript, vendor)
 - [SystemSculpt](https://systemsculpt.com/obsidian-ai-plugin-docs/agents?utm_source=mcphq&utm_medium=directory&utm_campaign=listing_nov2026): Hosted OAuth MCP server for a SystemSculpt account (Obsidian AI plugin): plan, credits, usage, billing links and server-side captures; no local vault access. (TypeScript, vendor)
 - [Tale](https://docs.tale.dev/develop/mcp-endpoint): Retrieve organization knowledge and author, validate, deploy, and run automations through the authenticated MCP server built into Tale. (TypeScript, vendor)
