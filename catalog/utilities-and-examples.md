@@ -4,7 +4,7 @@
 
 Helpful utilities, templates, and starter servers for learning MCP.
 
-127 servers.
+128 servers.
 
 - **<a href="https://www.npmjs.com/package/@500toolbox/mcp" target="_blank" rel="noopener noreferrer">500Toolbox</a>** `Vendor` `JavaScript` — Hosted MCP server exposing 30 tools for PDF and image processing, file and data conversion, web and SEO checks, text and developer utilities, and calculators.  
   `pdf` `image-processing` `file-conversion` `seo` `calculators`
@@ -70,6 +70,8 @@ Helpful utilities, templates, and starter servers for learning MCP.
   `geolocation` `media` `forensics` `remote`
 - **<a href="https://github.com/shcdwz1234/Everything2MCP" target="_blank" rel="noopener noreferrer">Everything2MCP</a>** `TypeScript` — Turn local capabilities, private-net services, OpenAPI/gRPC/MQTT/queues, and Feishu/DingTalk/WeCom into one MCP surface with hot-reload and Safe defaults.  
   `openapi` `grpc` `mqtt` `hot-reload` `integrations`
+- **<a href="https://familytreesapp.com/ai-genealogy/" target="_blank" rel="noopener noreferrer">Family Trees</a>** `Vendor` `TypeScript` — Research your own family tree: read it, find missing ancestors, and propose sourced people, facts, transcribed records and history chapters that you approve one by one. (<a href="https://github.com/williamhsu/familytrees-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `genealogy` `family-history` `family-tree` `remote` `oauth`
 - **<a href="https://github.com/jlowin/fastmcp" target="_blank" rel="noopener noreferrer">FastMCP</a>** `Python` — Python framework for building MCP servers quickly with decorators.  
   `framework` `python` `starter`
 - **<a href="https://github.com/sweesama/favicondl.com" target="_blank" rel="noopener noreferrer">FaviconDL</a>** `JavaScript` — Extract and download website favicons via MCP; wraps the free no-key FaviconDL API.  
