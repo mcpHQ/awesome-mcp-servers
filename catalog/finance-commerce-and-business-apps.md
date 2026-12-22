@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-421 servers.
+422 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -506,6 +506,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `personal-finance` `budgeting` `brazil` `remote` `diagnosis`
 - **<a href="https://github.com/tuantqse90/moltnode-mcp" target="_blank" rel="noopener noreferrer">MoltNode by Chord</a>** `Vendor` `Other` — Hosted MCP server with no API key: read 31 blockchains over JSON-RPC (Ethereum, Base, Arbitrum, Solana, Monad, Sui and more) and get DEX swap quotes with unsigned transactions via Chord. Non-custodial: the agent signs with its own key.  
   `blockchain` `json-rpc` `defi` `swap` `crypto`
+- **<a href="https://edge.mypropguard.io/ai" target="_blank" rel="noopener noreferrer">MyPropEdge</a>** `Vendor` `TypeScript` — Vendor-hosted MCP server for read-only prop-firm research: compare challenge rules, payout costs, drawdowns, refunds, consistency rules, reset times, and pass-risk scenarios. (<a href="https://github.com/Desmath3/MyPropEdge-MCP" target="_blank" rel="noopener noreferrer">source</a>)  
+  `prop-firms` `trading-research` `risk-management` `remote`
 - **<a href="https://naildupe.com/mcp" target="_blank" rel="noopener noreferrer">NailDupe</a>** `JavaScript` — Remote read-only server for finding nail products on AliExpress by colour, finish or look, with prices for the delivery country and labels for what a listing needs or cannot prove, plus search and full text of the site's nail guides. (<a href="https://github.com/skazi1976/naildupe" target="_blank" rel="noopener noreferrer">source</a>)  
   `nails` `beauty` `shopping` `aliexpress` `remote`
 - **<a href="https://www.neblex.com/integration-fabric/docs/guide/mcp" target="_blank" rel="noopener noreferrer">Neblex Integration Fabric</a>** `Vendor` `Other` — Official MCP server for the Neblex integration platform: build, test and run integration flows, read run history and fix failed runs across 300+ connectors. (<a href="https://github.com/neblexhq/neblex-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
