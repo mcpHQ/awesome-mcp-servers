@@ -4,7 +4,7 @@
 
 Integrate chat, email, calendars, and team collaboration tools.
 
-267 servers.
+268 servers.
 
 - **<a href="https://github.com/radres/call-me" target="_blank" rel="noopener noreferrer">/call-me</a>** `Python` — Hosted MCP server that rings the user's iPhone, reads the agent's question aloud and returns the spoken answer as text; it can also text. Needs the /call-me iPhone app (paid subscription).  
   `phone-call` `voice` `notifications` `human-in-the-loop` `ios`
@@ -514,6 +514,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `whatsapp` `messaging` `transcription`
 - **<a href="https://github.com/warmerly" target="_blank" rel="noopener noreferrer">Warmerly</a>** `Vendor` `TypeScript` — Warm up mailboxes, check SPF, DKIM and DMARC, run placement tests, search leads, build draft cold email campaigns and triage replies in Warmerly; campaigns are launched by the person in the dashboard, not by the assistant.  
   `email` `cold-email` `deliverability` `outreach` `oauth`
+- **<a href="https://warmr.pt-pro.ch/en/ai-assistant" target="_blank" rel="noopener noreferrer">Warmr</a>** `Vendor` `JavaScript` — Hosted server for planning, scheduling and publishing posts on Instagram, TikTok, LinkedIn and YouTube, reading account statistics, and replying to Instagram comments.  
+  `social-media` `scheduling` `instagram` `tiktok` `oauth`
 - **<a href="https://github.com/wassengerhq/whatsapp-mcp" target="_blank" rel="noopener noreferrer">Wassenger</a>** `Vendor` `TypeScript` — Hosted MCP server for the official WhatsApp Business API: send messages and approved templates, and manage chats, contacts, campaigns and a shared team inbox; needs a Wassenger API key.  
   `whatsapp` `whatsapp-business-api` `messaging` `customer-support` `remote`
 - **<a href="https://wavegrain.com/mcp" target="_blank" rel="noopener noreferrer">Wavegrain</a>** `Vendor` `Other` — Hosted MCP server for Wavegrain: curated TikTok slideshows and Instagram carousels for your brand on autopilot. Agents read your brand, make slideshows in its voice with your photos, edit slides, schedule them and export. (<a href="https://github.com/wavegrain/wavegrain-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
