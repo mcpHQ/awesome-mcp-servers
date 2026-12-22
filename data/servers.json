@@ -21734,6 +21734,29 @@
     "backing": "vendor"
   },
   {
+    "name": "Coop",
+    "url": "https://coopwork.ai/en/connect",
+    "description": "Shared project workspace where several people each connect their own AI: files, commands, tasks, notes, and a warning before two AIs edit the same file.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "JavaScript",
+    "provider": "Coop",
+    "tags": [
+      "collaboration",
+      "multi-agent",
+      "self-hosted"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/coopwork-ai/coop",
+    "license": "AGPL-3.0",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://coopwork.ai/mcp"
+    }
+  },
+  {
     "name": "Review Platform Reputation Enricher MCP",
     "url": "https://github.com/mambalabsdev/mcp-review-platform-reputation-enricher",
     "description": "Resolve a company domain to its Trustpilot rating, review count and claimed status.",
