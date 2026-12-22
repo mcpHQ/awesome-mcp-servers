@@ -28808,6 +28808,32 @@
     "backing": "community"
   },
   {
+    "name": "Warmr",
+    "url": "https://warmr.pt-pro.ch/en/ai-assistant",
+    "description": "Hosted server for planning, scheduling and publishing posts on Instagram, TikTok, LinkedIn and YouTube, reading account statistics, and replying to Instagram comments.",
+    "category": "communication-and-productivity",
+    "language": "JavaScript",
+    "provider": "PT-PRO (Pro Digital Services Sàrl)",
+    "tags": [
+      "social-media",
+      "scheduling",
+      "instagram",
+      "tiktok",
+      "oauth"
+    ],
+    "backing": "vendor",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://warmr.pt-pro.ch/app/mcp"
+    }
+  },
+  {
     "name": "EventSend",
     "url": "https://eventsend.io/docs/mcp",
     "description": "Ask your AI about your product's events, delivery health and usage: search events, follow a customer's timeline, and see why a Slack, Discord or webhook notification failed. Read-only, over OAuth.",
