@@ -27666,6 +27666,33 @@
     "backing": "vendor"
   },
   {
+    "name": "Firmowid",
+    "url": "https://firmowid.pl/pomoc/narzedzia-mcp",
+    "description": "Polish KSeF e-invoicing, bank transfer matching, time tracking and leave management for small companies in Poland.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Elixir",
+    "provider": "Alergeek Ventures",
+    "tags": [
+      "invoicing",
+      "ksef",
+      "accounting",
+      "poland"
+    ],
+    "repository": "https://github.com/Alergeek-Ventures/firmowid",
+    "license": "AGPL-3.0",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://firmowid.pl/mcp"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "ShortSmash",
     "url": "https://github.com/hydope/shortsmash",
     "description": "MCP server + CLI that turns a prompt into a published short video: AI script, 50-language dubbing, karaoke captions, 10 publishing platforms.",

@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-421 servers.
+422 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -308,6 +308,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `finance` `market-news` `china` `bilingual` `remote`
 - **<a href="https://firmkit.cc/docs" target="_blank" rel="noopener noreferrer">Firmkit</a>** `Vendor` `TypeScript` — Hosted MCP server where your AI starts and runs a company with you: website and app hosting, own domain, company email, Stripe payments, analytics and Git repos. (<a href="https://github.com/janwilmake/openpolsia" target="_blank" rel="noopener noreferrer">source</a>)  
   `business` `hosting` `email` `payments` `remote`
+- **<a href="https://firmowid.pl/pomoc/narzedzia-mcp" target="_blank" rel="noopener noreferrer">Firmowid</a>** `Vendor` `Elixir` — Polish KSeF e-invoicing, bank transfer matching, time tracking and leave management for small companies in Poland. (<a href="https://github.com/Alergeek-Ventures/firmowid" target="_blank" rel="noopener noreferrer">source</a>)  
+  `invoicing` `ksef` `accounting` `poland`
 - **<a href="https://developer.firstsales.io/agents/mcp-server" target="_blank" rel="noopener noreferrer">FirstSales MCP</a>** `Vendor` `TypeScript` — Read-only access to CRM contacts, deals, lists and workflows via hosted OAuth MCP (writes go through the FirstSales CLI and API); requires an eligible paid FirstSales plan.  
   `crm` `contacts` `sales` `oauth` `remote`
 - **<a href="https://fivesocket.com/mcp" target="_blank" rel="noopener noreferrer">FiveSocket MT5</a>** `Vendor` `TypeScript` — Hosted MetaTrader 5 MCP server and REST API: read balances, positions, history and candles on any MT5 broker, place orders (opt-in), no Windows needed. Read-only endpoint available. (<a href="https://github.com/fivesocket/mt5-mcp-server" target="_blank" rel="noopener noreferrer">source</a>)  
