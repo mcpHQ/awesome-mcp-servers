@@ -4,7 +4,7 @@
 
 Analytics platforms, monitoring, and business intelligence tooling.
 
-275 servers.
+276 servers.
 
 - **<a href="https://github.com/10ml-com/perfume-finder-mcp" target="_blank" rel="noopener noreferrer">10ML Perfume Finder</a>** `Vendor` `Other` — Free perfume knowledge for AI assistants: notes, accords and families for 6,000+ perfumes, similar scents and decant prices. Remote, read-only, no key.  
   `perfume` `fragrance` `reference-data` `remote`
@@ -396,6 +396,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `building-automation` `facilities-management` `energy` `remote`
 - **<a href="https://www.questionpunk.com/features/mcp-server" target="_blank" rel="noopener noreferrer">QuestionPunk</a>** `Vendor` `TypeScript` — Create, edit and publish surveys and AI-moderated interviews, then read responses and reports through a hosted MCP server.  
   `surveys` `research` `interviews` `remote`
+- **<a href="https://www.quickads.ai/mcp" target="_blank" rel="noopener noreferrer">QuickAds</a>** `Vendor` `Other` — Official hosted MCP server for ad research and ad creation: search ads that ran on Meta, TikTok, YouTube, Google and LinkedIn, see a brand's ad snapshot and competitors, get ad transcripts, and make image and video ads. (<a href="https://github.com/quickads-ai/quickads-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `advertising` `ad-library` `competitor-analysis` `youtube-ads` `remote`
 - **<a href="https://github.com/rxlee123/rag-eval-mcp-server" target="_blank" rel="noopener noreferrer">RAG Eval MCP Server</a>** `Python` — Offline MCP tools for evaluating RAG retrieval metrics, chunk quality, groundedness, and run-to-run changes.  
   `rag` `evaluation` `retrieval` `offline`
 - **<a href="https://access.rankbrain.app/mcphq" target="_blank" rel="noopener noreferrer">RankBrain AI</a>** `Vendor` `TypeScript` — Hosted SEO MCP server for Cursor, Claude Code, Codex and others that reads your site and applies fixes to titles, meta descriptions, schema markup and link text after you approve each change.  
