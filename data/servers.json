@@ -31799,6 +31799,31 @@
     "backing": "vendor"
   },
   {
+    "name": "ALL AI FORMS Catalog",
+    "url": "https://allaiforms.com",
+    "description": "Free, read-only remote MCP server and JSON API for searching U.S. state and federal forms, templates, contracts, letters and workflow guides; 5 tools, no key required.",
+    "category": "legal-and-court-data",
+    "language": "JavaScript",
+    "provider": "All AI LLC",
+    "tags": [
+      "legal",
+      "forms",
+      "templates",
+      "documents"
+    ],
+    "backing": "vendor",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://allaiforms.com/mcp"
+    }
+  },
+  {
     "name": "Stock Analysis by ValuEdge",
     "url": "https://github.com/kkfir13/stock-analysis",
     "description": "Look up listed stocks and review available fundamentals, model-based fair value, daily technical indicators, and comparisons.",

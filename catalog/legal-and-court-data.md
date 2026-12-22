@@ -4,12 +4,14 @@
 
 Court records, legal research, case search, and judicial workflow data.
 
-25 servers.
+26 servers.
 
 - **<a href="https://yellowstake.com/tools/agent-desk" target="_blank" rel="noopener noreferrer">Agent Desk</a>** `Vendor` `JavaScript` — Checks whether a US insurance lead can be called, autodialed or texted now, citing TCPA, Do Not Call and state calling-hours rules. (<a href="https://github.com/yellowstake/agent-desk" target="_blank" rel="noopener noreferrer">source</a>)  
   `tcpa` `compliance` `insurance` `telemarketing` `remote`
 - **<a href="https://ailawyer.pro/docs/use-ai-lawyer-in-claude-and-chatgpt" target="_blank" rel="noopener noreferrer">AI Lawyer</a>** `Vendor` `Other` — Ask questions about stored documents, organize files by case, and draft agreements for Word or PDF export. (<a href="https://github.com/AiLawTech/claude-plugin" target="_blank" rel="noopener noreferrer">source</a>)  
   `legal` `documents` `drafting` `remote`
+- **<a href="https://allaiforms.com" target="_blank" rel="noopener noreferrer">ALL AI FORMS Catalog</a>** `Vendor` `JavaScript` — Free, read-only remote MCP server and JSON API for searching U.S. state and federal forms, templates, contracts, letters and workflow guides; 5 tools, no key required.  
+  `legal` `forms` `templates` `documents`
 - **<a href="https://amendment.app/data" target="_blank" rel="noopener noreferrer">Amendment</a>** `Vendor` `Other` — Current, cited U.S. law your agent can call: federal and state bills, the U.S. Code, C.F.R. and Constitution, politicians, and lobbying joined to SEC companies.  
   `legal` `legislation` `government` `oauth` `remote`
 - **<a href="https://github.com/bormeapi/borme-mcp" target="_blank" rel="noopener noreferrer">BORME API</a>** `Vendor` `Other` — Spain's company registry gazette (BORME) as typed events: more than 9.6 million events since 2009, with company, officer and insolvency lookups, over a hosted Streamable HTTP server with an API key or OAuth.  
