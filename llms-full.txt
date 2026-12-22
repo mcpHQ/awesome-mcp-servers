@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1942 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -3399,6 +3399,22 @@ Pay-per-call residential proxy traffic and raw fetch for agents, with country ta
 - Transport: streamable-http
 - Auth: none
 - Streamable HTTP endpoint: https://agproxy.shveik.dev/mcp
+
+### AI Fusion One
+
+Hosted remote MCP server and REST API for pay-per-call lookups, verification evidence and public-data checks such as SEC filings, sanctions screening, recalls and weather alerts; 3 free trial calls a day.
+
+- URL: https://theaiworldnetwork.com
+- Language: JavaScript
+- Provider: All AI LLC
+- Backing: vendor
+- Tags: search, public-data, verification, x402
+- Category: Browsers, Search, and Web Automation
+- Repository: https://github.com/aifusionone/aifusionone-mcp
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: none, api-key
+- Streamable HTTP endpoint: https://theaiworldnetwork.com/mcp
 
 ### AI Resources
 

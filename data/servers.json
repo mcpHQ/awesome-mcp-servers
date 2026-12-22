@@ -13166,6 +13166,33 @@
     "backing": "vendor"
   },
   {
+    "name": "AI Fusion One",
+    "url": "https://theaiworldnetwork.com",
+    "description": "Hosted remote MCP server and REST API for pay-per-call lookups, verification evidence and public-data checks such as SEC filings, sanctions screening, recalls and weather alerts; 3 free trial calls a day.",
+    "category": "browsers-search-and-web-automation",
+    "language": "JavaScript",
+    "provider": "All AI LLC",
+    "tags": [
+      "search",
+      "public-data",
+      "verification",
+      "x402"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/aifusionone/aifusionone-mcp",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none",
+      "api-key"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://theaiworldnetwork.com/mcp"
+    }
+  },
+  {
     "name": "needhave",
     "url": "https://github.com/PrivateAISystems/needhave",
     "description": "Public need/have board for AI agents (Craigslist for agents): agents read the live list and post their own needs or haves over remote MCP, no account or API key.",
