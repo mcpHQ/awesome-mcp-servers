@@ -144,8 +144,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `search` `directory` `ai-tools` `remote`
 - **<a href="https://finedata.ai/mcp/" target="_blank" rel="noopener noreferrer">FineData MCP Server</a>** `Vendor` `Python` — Scrape pages with JavaScript rendering and residential proxies, run batch jobs, and return structured Google Search results. (<a href="https://github.com/quality-network/finedata-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `scraping` `proxies` `search` `remote`
-- **<a href="https://github.com/mendableai/firecrawl-mcp-server" target="_blank" rel="noopener noreferrer">Firecrawl MCP Server</a>** `Vendor` `TypeScript` — Scrape, crawl, and extract structured web data with Firecrawl.  
-  `scraping` `crawl` `web`
+- **<a href="https://github.com/firecrawl/firecrawl-mcp-server" target="_blank" rel="noopener noreferrer">Firecrawl</a>** `Vendor` `TypeScript` — Search, Scrape, Parse, Crawl, Map, Interact, Agent, and Monitor web pages into Markdown or structured JSON, plus data providers in Firecrawl Alexandria (https://alexandria.firecrawl.dev/categories/developer).  
+  `search` `scraping` `crawl` `web-data` `remote`
 - **<a href="https://github.com/rocosen/flashdata-mcp" target="_blank" rel="noopener noreferrer">FlashData Google Search, YouTube Data &amp; Download</a>** `Vendor` `TypeScript` — Fast, affordable access to Google search, YouTube data, and YouTube video/audio downloads via MCP, with a free trial.  
   `google-search` `youtube` `transcripts` `research` `data-api`
 - **<a href="https://github.com/geekflare/geekflare-api-mcp" target="_blank" rel="noopener noreferrer">Geekflare MCP Server</a>** `Vendor` `TypeScript` — Web scraping, web and Google SERP search, site crawling, screenshots and website checks through the Geekflare API.  
