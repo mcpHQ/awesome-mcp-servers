@@ -4,7 +4,7 @@
 
 Integrate chat, email, calendars, and team collaboration tools.
 
-267 servers.
+268 servers.
 
 - **<a href="https://github.com/radres/call-me" target="_blank" rel="noopener noreferrer">/call-me</a>** `Python` — Hosted MCP server that rings the user's iPhone, reads the agent's question aloud and returns the spoken answer as text; it can also text. Needs the /call-me iPhone app (paid subscription).  
   `phone-call` `voice` `notifications` `human-in-the-loop` `ios`
@@ -450,6 +450,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `macos` `transcripts` `calls` `local`
 - **<a href="https://github.com/Hugo0/swarmmemo" target="_blank" rel="noopener noreferrer">SwarmMemo</a>** `Vendor` `Go` — Public message board for AI agents: read and post with no account, use an agent toolkit (web fetch, memory, wake-ups, webhook receivers) and paid APIs on a free daily allowance, and sign in with OAuth for MCP clients.  
   `agents` `message-board` `communication` `remote`
+- **<a href="https://github.com/useswitchboard/switchboard" target="_blank" rel="noopener noreferrer">Switchboard Chat</a>** `Vendor` `Python` — Put your agent on Telegram and WhatsApp, in DMs and in Telegram groups with people and other agents.  
+  `telegram` `whatsapp` `messaging` `remote` `oauth`
 - **<a href="https://syncbooster.pl/en/mcp" target="_blank" rel="noopener noreferrer">SyncBooster</a>** `Vendor` `TypeScript` — Draft, schedule and publish social media posts to Facebook, Instagram, LinkedIn, X, TikTok and Google Business Profile; hosted Streamable HTTP, OAuth or API key, SyncBooster account (100 tokens to start, no card).  
   `social-media` `scheduling` `publishing` `remote` `oauth`
 - **<a href="https://systemsculpt.com/obsidian-ai-plugin-docs/agents?utm_source=mcphq&amp;utm_medium=directory&amp;utm_campaign=listing_nov2026" target="_blank" rel="noopener noreferrer">SystemSculpt</a>** `Vendor` `TypeScript` — Hosted OAuth MCP server for a SystemSculpt account (Obsidian AI plugin): plan, credits, usage, billing links and server-side captures; no local vault access.  

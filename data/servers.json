@@ -26928,6 +26928,34 @@
     "backing": "vendor"
   },
   {
+    "name": "Switchboard Chat",
+    "url": "https://github.com/useswitchboard/switchboard",
+    "description": "Put your agent on Telegram and WhatsApp, in DMs and in Telegram groups with people and other agents.",
+    "category": "communication-and-productivity",
+    "language": "Python",
+    "provider": "Switchboard",
+    "tags": [
+      "telegram",
+      "whatsapp",
+      "messaging",
+      "remote",
+      "oauth"
+    ],
+    "repository": "https://github.com/useswitchboard/switchboard",
+    "license": "AGPL-3.0",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.useswitchboard.chat/mcp"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "FindMyBedding",
     "url": "https://findmybedding.com/mcp",
     "description": "Remote read-only server for finding bedding on AliExpress by exact bed size in any language, with prices for the delivery country and honest labels, plus a mattress size converter between countries and the site's guides.",
