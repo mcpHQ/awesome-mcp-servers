@@ -7733,7 +7733,7 @@
   {
     "name": "StrictScore",
     "url": "https://strictscore.com/developers",
-    "description": "Hosted MCP server and REST API for STRICT scores, AI-rated 0-100 crypto fundamentals for 970 assets on six pillars; needs an Enterprise plan API key (Bearer).",
+    "description": "Hosted crypto research server: market health and quantum readiness work without a key; STRICT scores, dated evidence and price scenarios for 960+ assets need a Pro or Enterprise API key.",
     "category": "finance-commerce-and-business-apps",
     "language": "TypeScript",
     "provider": "StrictScore",
@@ -7751,8 +7751,10 @@
       "streamable-http"
     ],
     "auth": [
+      "none",
       "api-key"
     ],
+    "pricing": "freemium",
     "backing": "vendor"
   },
   {

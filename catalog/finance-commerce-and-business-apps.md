@@ -726,7 +726,7 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `shopify` `woocommerce` `remote`
 - **<a href="https://storemundi.eu/api-docs/mcp/" target="_blank" rel="noopener noreferrer">StoreMundi MCP</a>** `Vendor` `Other` — Search European webshops by country, ecommerce platform and installed technologies, enrich company domains, find lookalikes and track technology changes and migrations through a hosted MCP server. (<a href="https://github.com/storemundi/storemundi-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `ecommerce` `market-research` `lead-generation` `technographics` `remote`
-- **<a href="https://strictscore.com/developers" target="_blank" rel="noopener noreferrer">StrictScore</a>** `Vendor` `TypeScript` — Hosted MCP server and REST API for STRICT scores, AI-rated 0-100 crypto fundamentals for 970 assets on six pillars; needs an Enterprise plan API key (Bearer).  
+- **<a href="https://strictscore.com/developers" target="_blank" rel="noopener noreferrer">StrictScore</a>** `Vendor` `TypeScript` — Hosted crypto research server: market health and quantum readiness work without a key; STRICT scores, dated evidence and price scenarios for 960+ assets need a Pro or Enterprise API key.  
   `crypto` `fundamentals` `scoring` `api-key` `remote`
 - **<a href="https://docs.stripe.com/mcp" target="_blank" rel="noopener noreferrer">Stripe MCP Server</a>** `Vendor` `Other` — Official Stripe server for payments, customers, subscriptions, and Stripe docs.  
   `payments` `billing` `fintech`
