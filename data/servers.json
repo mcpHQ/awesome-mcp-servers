@@ -14220,6 +14220,35 @@
     "backing": "vendor"
   },
   {
+    "name": "uistax",
+    "url": "https://uistax.com",
+    "description": "Gives AI coding agents design rules, components and screens so the UI they generate stays consistent. React and Flutter source.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "JavaScript",
+    "provider": "Community",
+    "tags": [
+      "ui-design",
+      "cursor-rules",
+      "react",
+      "flutter",
+      "ai-coding"
+    ],
+    "backing": "community",
+    "repository": "github.com/skmdroid/uistax-free",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "uistax"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "ScanMalware",
     "url": "https://mcp.scanmalware.com/",
     "description": "Submits URLs for analysis in isolated environments and searches the public scan archive by domain, IP, ASN, JARM or favicon hash, with AI classification of suspicious pages by scam type.",
