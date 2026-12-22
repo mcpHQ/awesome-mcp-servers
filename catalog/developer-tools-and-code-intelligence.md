@@ -4,7 +4,7 @@
 
 Repositories, CI/CD, observability, and coding workflows for software teams.
 
-194 servers.
+195 servers.
 
 - **<a href="https://github.com/harness/mcp-server" target="_blank" rel="noopener noreferrer">Harness MCP Server</a>** `Vendor` `TypeScript` — Official Harness.io MCP server for CI/CD pipelines, deployments, GitOps, and platform engineering workflows.  
   `harness` `cicd` `devops`
@@ -328,6 +328,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `agent-skills` `developer-tools` `search`
 - **<a href="https://github.com/Shanmukh-l33t/skillporter" target="_blank" rel="noopener noreferrer">Skillporter</a>** `Python` — Inspects the agent skills in a workspace: lockfile drift, broken symlinks, duplicates, installed harnesses and static security scans; read-only unless writes are enabled.  
   `agent-skills` `developer-tools` `security` `stdio`
+- **<a href="https://socketlist.com/" target="_blank" rel="noopener noreferrer">Socketlist</a>** `Vendor` `JavaScript` — Hosted read-only MCP server and directory scoring MCP servers 0-100 on maintenance, security hygiene, and adoption from the official MCP Registry. (<a href="https://github.com/socketlist/socketlist-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `mcp-directory` `search` `registry` `read-only`
 - **<a href="https://sourcegraph.com/docs/api/mcp" target="_blank" rel="noopener noreferrer">Sourcegraph Cody MCP</a>** `Vendor` `TypeScript` — Code intelligence and search across large codebases with Cody.  
   `code-search` `ai` `enterprise`
 - **<a href="https://github.com/ParthJadhav/SpaceO" target="_blank" rel="noopener noreferrer">SpaceO</a>** `Swift` — Inspect and operate Mac apps on separate virtual displays while the user keeps working on the main screen.  
