@@ -23582,6 +23582,35 @@
     "license": "AGPL-3.0"
   },
   {
+    "name": "PostTab MCP",
+    "url": "https://posttab.app/mcp",
+    "description": "Local-first, browser-native MCP server for publishing, scheduling, and analytics across 11 social platforms (X, LinkedIn, Reddit, Substack, Medium, Threads, Bluesky, YouTube, TikTok, Instagram, Facebook) without API keys.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "PostTab",
+    "tags": [
+      "social-media",
+      "publishing",
+      "browser",
+      "local-first",
+      "scheduling"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/posttab/posttab-mcp",
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "posttab-mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "ParcelPermit",
     "url": "https://parcelpermit.com/docs",
     "description": "Free hosted read-only MCP server for public US municipal building permit lookups, contractor filing histories, and zoning summaries across major US metros.",

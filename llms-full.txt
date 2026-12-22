@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1942 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -10364,6 +10364,23 @@ Official hosted server for social media scheduling: write, schedule and publish 
 - Transport: streamable-http
 - Auth: oauth, api-key
 - Streamable HTTP endpoint: https://postsyncer.com/mcp
+
+### PostTab MCP
+
+Local-first, browser-native MCP server for publishing, scheduling, and analytics across 11 social platforms (X, LinkedIn, Reddit, Substack, Medium, Threads, Bluesky, YouTube, TikTok, Instagram, Facebook) without API keys.
+
+- URL: https://posttab.app/mcp
+- Language: TypeScript
+- Provider: PostTab
+- Backing: vendor
+- Tags: social-media, publishing, browser, local-first, scheduling
+- Category: Communication and Productivity
+- Repository: https://github.com/posttab/posttab-mcp
+- License: proprietary
+- Pricing: freemium
+- Transport: stdio
+- Auth: none
+- Install: npx posttab-mcp
 
 ### PostWharf
 
