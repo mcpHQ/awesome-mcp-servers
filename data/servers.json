@@ -23150,6 +23150,34 @@
     "repository": "https://github.com/kaicex/tentek-poster-releases"
   },
   {
+    "name": "SignalCheckerHQ",
+    "url": "https://signalcheckerhq.org/mcp-server/?ref=mcphq",
+    "description": "Free read-only server that replays crypto signal calls on real exchange prices after fees, and gives liquidation price, position size and how often each leverage was liquidated on real hourly prices.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "SignalCheckerHQ",
+    "tags": [
+      "crypto",
+      "trading",
+      "risk",
+      "backtest",
+      "remote"
+    ],
+    "repository": "https://github.com/signalcheckerhq/mcp-server",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://signalcheckerhq.org/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "My TU Delft MCP",
     "url": "https://github.com/viftode4/my-tudelft-mcp",
     "description": "Unofficial local MCP for TU Delft Brightspace courses, materials and timetables.",

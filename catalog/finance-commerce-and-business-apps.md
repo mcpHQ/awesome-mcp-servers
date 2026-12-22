@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-421 servers.
+422 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -676,6 +676,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `shopify` `ecommerce` `competitor-analysis` `pricing`
 - **<a href="https://signal8.ai/mcp" target="_blank" rel="noopener noreferrer">Signal8</a>** `Vendor` `TypeScript` — Read-only SEC filing data and market data for US-listed companies: dilution snapshots, insider and institutional ownership, congressional trades, FEC campaign finance, float, short interest and trading halts. (<a href="https://github.com/signal8ai/signal8-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `finance` `stocks` `sec-filings` `dilution` `insider-trading`
+- **<a href="https://signalcheckerhq.org/mcp-server/?ref=mcphq" target="_blank" rel="noopener noreferrer">SignalCheckerHQ</a>** `Vendor` `JavaScript` — Free read-only server that replays crypto signal calls on real exchange prices after fees, and gives liquidation price, position size and how often each leverage was liquidated on real hourly prices. (<a href="https://github.com/signalcheckerhq/mcp-server" target="_blank" rel="noopener noreferrer">source</a>)  
+  `crypto` `trading` `risk` `backtest` `remote`
 - **<a href="https://github.com/Baptoshi/silicon-floor" target="_blank" rel="noopener noreferrer">Silicon Floor</a>** `Vendor` `TypeScript` — Ownership, insider trades, short interest and financial statements as filed for listed AI and semiconductor companies, each figure dated and linked to its SEC or FINRA source.  
   `stocks` `sec-filings` `ownership` `semiconductors` `remote`
 - **<a href="https://simowl.com/ai-assistants" target="_blank" rel="noopener noreferrer">SimOwl</a>** `Vendor` `TypeScript` — Find prepaid travel eSIM plans for 148 countries and 10 regions, check if a phone supports eSIM, and estimate trip data, through a hosted read-only MCP server with no sign-in. (<a href="https://github.com/AnisDhiyaEddine/simowl-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
