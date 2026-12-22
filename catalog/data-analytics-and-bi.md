@@ -270,7 +270,7 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `reddit` `audience-research` `subreddits` `analytics` `remote`
 - **<a href="https://www.land-axis.com/conector-ia" target="_blank" rel="noopener noreferrer">LandAxis</a>** `Vendor` `TypeScript` — Hosted MCP server with zoning and lot data for Curitiba, Brazil: look up a lot by address or tax ID, its zoning parameters, outorga onerosa simulation, neighboring lots and average price per m².  
   `real-estate` `zoning` `urban-planning` `brazil` `remote`
-- **<a href="https://lansary.com/agents/" target="_blank" rel="noopener noreferrer">Lansary Company Intelligence</a>** `Vendor` `Other` — Hosted company intelligence on 328,886 companies across 29 sectors: dossiers, events, contracts, grants and subsidies, patents and IP, officers, filings and screening.  
+- **<a href="https://lansary.com/agents/" target="_blank" rel="noopener noreferrer">Lansary Company Intelligence</a>** `Vendor` `Other` — Hosted company intelligence on 328,886 companies across 29 sectors: dossiers, events, contracts, grants and subsidies, patents and IP, officers, filings and screening; 60 tools; PDF reports $0.50-$9.99 by card.  
   `company-intelligence` `company-data` `due-diligence` `patents` `remote`
 - **<a href="https://github.com/mambalabsdev/mcp-launch-directory-list-builder" target="_blank" rel="noopener noreferrer">Launch Directory List Builder MCP</a>** `Vendor` `TypeScript` — Ranked, live checked list of startup directories, launch sites, newsletters, and communities to submit a product to.  
   `launch` `directory` `list` `apify` `mamba-labs`
