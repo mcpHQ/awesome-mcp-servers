@@ -23127,6 +23127,34 @@
     "backing": "vendor"
   },
   {
+    "name": "HARD",
+    "url": "https://hard.fyi/agents/",
+    "description": "Check a message, email, link or phone number for a scam, and check a company before an AI agent signs in.",
+    "category": "security-and-identity",
+    "language": "TypeScript",
+    "provider": "HARD",
+    "tags": [
+      "security",
+      "scam",
+      "phishing"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/flindev/hard-mcp",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
+    "endpoints": [
+      {
+        "url": "https://api.hard.fyi/mcp",
+        "transport": "streamable-http"
+      }
+    ]
+  },
+  {
     "name": "Tentek Poster",
     "url": "https://tentekposter.ru",
     "description": "Draft, edit and publish posts on vc.ru, Habr and Dzen through a companion browser extension.",
