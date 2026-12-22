@@ -3891,6 +3891,35 @@
     "backing": "vendor"
   },
   {
+    "name": "Family Trees",
+    "url": "https://familytreesapp.com/ai-genealogy/",
+    "description": "Research your own family tree: read it, find missing ancestors, and propose sourced people, facts, transcribed records and history chapters that you approve one by one.",
+    "category": "utilities-and-examples",
+    "language": "TypeScript",
+    "provider": "Family Trees",
+    "tags": [
+      "genealogy",
+      "family-history",
+      "family-tree",
+      "remote",
+      "oauth"
+    ],
+    "repository": "https://github.com/williamhsu/familytrees-mcp",
+    "license": "proprietary",
+    "pricing": "freemium",
+    "endpoints": {
+      "streamableHttp": "https://familytreesapp.com/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "verified": "2026-12-22",
+    "backing": "vendor"
+  },
+  {
     "name": "genealogy-mcp",
     "url": "https://github.com/igormel81/genealogy-mcp",
     "description": "Family history research with 79 archives and databases, name variants, historical calendars, evidence checks, GEDCOM audit, and archive-request drafts. Runs locally without API keys or network requests.",
