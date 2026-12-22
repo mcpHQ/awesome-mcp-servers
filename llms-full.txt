@@ -10110,7 +10110,7 @@ Schedules social media posts from an AI agent: lists social sets, creates and up
 
 ### Panawe
 
-Official hosted MCP server for Panawe: search and read your own transcripts and meeting notes, get summaries and action items, transcribe media links or uploaded files, translate, and export SRT or VTT.
+Official hosted MCP server for Panawe: search and read your own transcripts and meeting notes, get summaries and action items, transcribe uploaded audio and video files, translate, and export SRT or VTT.
 
 - URL: https://panawe.com/en/mcp
 - Language: Other

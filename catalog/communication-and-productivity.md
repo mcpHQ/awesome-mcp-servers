@@ -312,7 +312,7 @@ Integrate chat, email, calendars, and team collaboration tools.
   `landing-pages` `lead-capture` `marketing` `analytics` `remote`
 - **<a href="https://pallyy.com/docs/api/mcp" target="_blank" rel="noopener noreferrer">Pallyy</a>** `Vendor` `TypeScript` — Schedules social media posts from an AI agent: lists social sets, creates and updates draft or scheduled posts, imports media and pins calendar notes across ten networks.  
   `social-media` `scheduling` `marketing` `remote`
-- **<a href="https://panawe.com/en/mcp" target="_blank" rel="noopener noreferrer">Panawe</a>** `Vendor` `Other` — Official hosted MCP server for Panawe: search and read your own transcripts and meeting notes, get summaries and action items, transcribe media links or uploaded files, translate, and export SRT or VTT.  
+- **<a href="https://panawe.com/en/mcp" target="_blank" rel="noopener noreferrer">Panawe</a>** `Vendor` `Other` — Official hosted MCP server for Panawe: search and read your own transcripts and meeting notes, get summaries and action items, transcribe uploaded audio and video files, translate, and export SRT or VTT.  
   `transcription` `meeting-notes` `speech-to-text` `subtitles` `remote`
 - **<a href="https://papahr.com/" target="_blank" rel="noopener noreferrer">PapaHR</a>** `Vendor` `PHP` — Hosted MCP server for the PapaHR HR system: ask about employees, time off, probation, hiring, surveys and eNPS, goals and HR costs.  
   `hr` `employees` `hiring` `remote`
