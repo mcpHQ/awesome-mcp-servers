@@ -27341,6 +27341,35 @@
     "backing": "vendor"
   },
   {
+    "name": "kdev",
+    "url": "https://github.com/kongxiaoan/kdev",
+    "description": "Checks a coding agent's plan against one mobile architecture before code is written, and finds classes and test cases across Android, iOS, Flutter, and React Native.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "TypeScript",
+    "provider": "Community",
+    "tags": [
+      "mobile",
+      "architecture",
+      "android",
+      "ios",
+      "flutter"
+    ],
+    "backing": "community",
+    "repository": "https://github.com/kongxiaoan/kdev",
+    "license": "Apache-2.0",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@kongpingan/kdev"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Sipiteno agent pre-checks",
     "url": "https://sipiteno.com/x402-catalog",
     "description": "Remote MCP server of pay-per-call x402 API tools for AI agents, including EU VAT number validation, IBAN validation and sanctions screening, with free discovery and preview tools.",

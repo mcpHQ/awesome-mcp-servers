@@ -4,7 +4,7 @@
 
 Repositories, CI/CD, observability, and coding workflows for software teams.
 
-194 servers.
+195 servers.
 
 - **<a href="https://github.com/harness/mcp-server" target="_blank" rel="noopener noreferrer">Harness MCP Server</a>** `Vendor` `TypeScript` — Official Harness.io MCP server for CI/CD pipelines, deployments, GitOps, and platform engineering workflows.  
   `harness` `cicd` `devops`
@@ -176,6 +176,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `code-quality` `static-analysis` `refactoring` `security` `local`
 - **<a href="https://github.com/palchukovsky/just-mcp-work" target="_blank" rel="noopener noreferrer">Just MCP Work</a>** `Go` — Discovers and runs build, test, and lint tasks in an initialized local workspace, returning short results with full logs on demand.  
   `build` `testing` `devtools`
+- **<a href="https://github.com/kongxiaoan/kdev" target="_blank" rel="noopener noreferrer">kdev</a>** `TypeScript` — Checks a coding agent's plan against one mobile architecture before code is written, and finds classes and test cases across Android, iOS, Flutter, and React Native.  
+  `mobile` `architecture` `android` `ios` `flutter`
 - **<a href="https://github.com/seifip/kilobat-cli" target="_blank" rel="noopener noreferrer">Kilobat CLI</a>** `Vendor` `Swift` — Mac network monitoring and diagnostics through a local stdio MCP server.  
   `macos` `network` `diagnostics`
 - **<a href="https://kite.new/docs" target="_blank" rel="noopener noreferrer">Kite</a>** `Vendor` `Other` — Hosted MCP server for Kite, a collaborative design tool: agents draw editable frames, text, components and auto layout into the same file a team edits live. (<a href="https://github.com/kitedotnew/kite-agent-plugins" target="_blank" rel="noopener noreferrer">source</a>)  
