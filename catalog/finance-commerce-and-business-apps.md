@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-421 servers.
+422 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -406,6 +406,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `investing` `portfolio` `funds` `performance` `remote`
 - **<a href="https://github.com/Invompt/invompt-mcp" target="_blank" rel="noopener noreferrer">Invompt</a>** `Vendor` `TypeScript` — Turn AI-host work into invoices you review before send, with guest checkout or OAuth through the hosted MCP.  
   `invoicing` `finance` `oauth` `remote`
+- **<a href="https://iphones.la/blog/iphone-quote-in-chat" target="_blank" rel="noopener noreferrer">iPhones.LA</a>** `Vendor` `Python` — Returns US iPhone and iPad buyback and trade-in estimates, current shop inventory and service options by ZIP code.  
+  `electronics` `trade-in` `inventory` `remote`
 - **<a href="https://github.com/songiangvan40006-boop/ipo-radar-mcp" target="_blank" rel="noopener noreferrer">IPO Radar MCP</a>** `Vendor` `TypeScript` — Free hosted MCP with live India IPO GMP, subscription, upcoming IPOs, and GMP accuracy for Claude/ChatGPT/Cursor.  
   `ipo` `gmp` `india` `finance` `remote`
 - **<a href="https://github.com/iquota/iquota-mcp" target="_blank" rel="noopener noreferrer">iQuota Hotels</a>** `Vendor` `Python` — Search live availability and prices of independent hotels, apartments and villas, check a rate and book it directly, with payment at the property.  
