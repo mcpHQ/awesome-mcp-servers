@@ -24289,6 +24289,39 @@
     "backing": "vendor"
   },
   {
+    "name": "Levea AI Video Editor",
+    "url": "https://github.com/brajendrak00068/agentic-ai-video-production",
+    "description": "Hosted video editor for AI agents: cuts, captions, vertical reframes, color, motion graphics and MP4 export, with rendered preview frames.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "Levea",
+    "tags": [
+      "video-editing",
+      "captions",
+      "remote",
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.livecore.ai/api/v1/misc/mcp"
+    },
+    "repository": "https://github.com/brajendrak00068/agentic-ai-video-production",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "levea-mcp-server"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Reddit Brand Presence Mapper MCP",
     "url": "https://github.com/mambalabsdev/mcp-reddit-brand-presence-mapper",
     "description": "Resolve a company domain to its subreddit and sample public mentions of the brand.",
