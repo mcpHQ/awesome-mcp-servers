@@ -4,7 +4,7 @@
 
 Integrate chat, email, calendars, and team collaboration tools.
 
-267 servers.
+268 servers.
 
 - **<a href="https://github.com/radres/call-me" target="_blank" rel="noopener noreferrer">/call-me</a>** `Python` — Hosted MCP server that rings the user's iPhone, reads the agent's question aloud and returns the spoken answer as text; it can also text. Needs the /call-me iPhone app (paid subscription).  
   `phone-call` `voice` `notifications` `human-in-the-loop` `ios`
@@ -422,6 +422,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `email` `business-email` `helpdesk` `remote`
 - **<a href="https://docs.sitekick.ai/working-with-our-ai-site-editor/mcp-editing" target="_blank" rel="noopener noreferrer">Sitekick CMS</a>** `Vendor` `TypeScript` — Plan and improve WordPress websites with generation, previews, and browser-approved publishing; requires an eligible account and a registered OAuth client.  
   `wordpress` `cms` `websites` `oauth` `remote`
+- **<a href="https://skipcalls.com/for-agents" target="_blank" rel="noopener noreferrer">SkipCalls</a>** `Vendor` `TypeScript` — Official hosted MCP server for managing a SkipCalls AI phone receptionist: calls, transcripts, contacts, greetings, business facts, texts, and one-time outbound calls.  
+  `phone-calls` `receptionist` `telephony` `sms` `remote`
 - **<a href="https://docs.slack.dev/ai/slack-mcp-server/" target="_blank" rel="noopener noreferrer">Slack MCP Server</a>** `Vendor` `Other` — Official Slack server for searching channels, reading history, and sending messages.  
   `slack` `chat` `team`
 - **<a href="https://github.com/CancelYourSaas/slidecut-mcp" target="_blank" rel="noopener noreferrer">slidecut-mcp</a>** `Python` — Make TikTok and Instagram photo slideshows: the agent writes the slides, finds photos on Unsplash (free API key, optional), and slidecut renders one JPEG per slide (optionally an MP4).  

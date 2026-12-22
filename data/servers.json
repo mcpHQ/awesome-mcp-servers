@@ -16461,6 +16461,32 @@
     "backing": "community"
   },
   {
+    "name": "SkipCalls",
+    "url": "https://skipcalls.com/for-agents",
+    "description": "Official hosted MCP server for managing a SkipCalls AI phone receptionist: calls, transcripts, contacts, greetings, business facts, texts, and one-time outbound calls.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "SkipCalls",
+    "tags": [
+      "phone-calls",
+      "receptionist",
+      "telephony",
+      "sms",
+      "remote"
+    ],
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://be.skipcalls.com/mcp"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "PDFtoMarkdown.ai",
     "url": "https://github.com/happywpco/pdftomarkdown-mcp",
     "description": "Convert local PDF, DOCX, PPTX, XLSX, image, HTML and EPUB files into structured Markdown with headings, tables and optional OCR via the PDFtoMarkdown.ai API; free pages, then pay-per-page credits.",

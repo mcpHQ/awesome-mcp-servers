@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1942 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -10930,6 +10930,21 @@ Plan and improve WordPress websites with generation, previews, and browser-appro
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://mcp.sitekick.ai/mcp
+
+### SkipCalls
+
+Official hosted MCP server for managing a SkipCalls AI phone receptionist: calls, transcripts, contacts, greetings, business facts, texts, and one-time outbound calls.
+
+- URL: https://skipcalls.com/for-agents
+- Language: TypeScript
+- Provider: SkipCalls
+- Backing: vendor
+- Tags: phone-calls, receptionist, telephony, sms, remote
+- Category: Communication and Productivity
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://be.skipcalls.com/mcp
 
 ### Slack MCP Server
 
