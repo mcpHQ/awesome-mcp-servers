@@ -23127,6 +23127,33 @@
     "backing": "vendor"
   },
   {
+    "name": "Shopify App-Gap & Revenue-Leak Lead Qualifier",
+    "url": "https://apify.com/pumpkin_energy_1hf/shopify-app-gap-lead-qualifier",
+    "description": "Pure-HTTP Shopify Online Store 2.0 app-stack auditor and revenue-leak qualifier exposing compact agent-ready JSON over Streamable HTTP MCP.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "StarDot AI Studio",
+    "tags": [
+      "shopify",
+      "ecommerce",
+      "lead-generation",
+      "apify"
+    ],
+    "repository": "https://github.com/krisx88/shopify-app-gap-lead-qualifier",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://pumpkin-energy-1hf--shopify-app-gap-lead-qualifier.apify.actor/mcp"
+    },
+    "auth": [
+      "api-key"
+    ],
+    "backing": "community"
+  },
+  {
     "name": "Tentek Poster",
     "url": "https://tentekposter.ru",
     "description": "Draft, edit and publish posts on vc.ru, Habr and Dzen through a companion browser extension.",

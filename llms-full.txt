@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1942 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -25449,6 +25449,23 @@ Hosted MCP (Apify) that searches the Shopify App Store by keyword, category, or 
 - Transport: streamable-http
 - Auth: oauth, api-key
 - Streamable HTTP endpoint: https://mcp.apify.com/?tools=dheerajitbhu/shopify-app-store
+
+### Shopify App-Gap & Revenue-Leak Lead Qualifier
+
+Pure-HTTP Shopify Online Store 2.0 app-stack auditor and revenue-leak qualifier exposing compact agent-ready JSON over Streamable HTTP MCP.
+
+- URL: https://apify.com/pumpkin_energy_1hf/shopify-app-gap-lead-qualifier
+- Language: JavaScript
+- Provider: StarDot AI Studio
+- Backing: community
+- Tags: shopify, ecommerce, lead-generation, apify
+- Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/krisx88/shopify-app-gap-lead-qualifier
+- License: MIT
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: api-key
+- Streamable HTTP endpoint: https://pumpkin-energy-1hf--shopify-app-gap-lead-qualifier.apify.actor/mcp
 
 ### Shopify MCP Server
 

@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-421 servers.
+422 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -668,6 +668,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `shopping` `product-search` `remote`
 - **<a href="https://apify.com/dheerajitbhu/shopify-app-store?utm_source=mcphq&amp;utm_medium=directory&amp;utm_campaign=shopify-app-store" target="_blank" rel="noopener noreferrer">Shopify App Store Search (Apify)</a>** `Other` — Hosted MCP (Apify) that searches the Shopify App Store by keyword, category, or app URL and returns typed rows: rating, review count, pricing label, developer.  
   `shopify` `app-store` `ecommerce` `market-research` `remote`
+- **<a href="https://apify.com/pumpkin_energy_1hf/shopify-app-gap-lead-qualifier" target="_blank" rel="noopener noreferrer">Shopify App-Gap &amp; Revenue-Leak Lead Qualifier</a>** `JavaScript` — Pure-HTTP Shopify Online Store 2.0 app-stack auditor and revenue-leak qualifier exposing compact agent-ready JSON over Streamable HTTP MCP. (<a href="https://github.com/krisx88/shopify-app-gap-lead-qualifier" target="_blank" rel="noopener noreferrer">source</a>)  
+  `shopify` `ecommerce` `lead-generation` `apify`
 - **<a href="https://github.com/GeLi2001/shopify-mcp" target="_blank" rel="noopener noreferrer">Shopify MCP Server</a>** `TypeScript` — Community-maintained integration for Shopify products, orders, and store operations.  
   `ecommerce` `shopify` `retail`
 - **<a href="https://apify.com/salmon_chaparral/shopify-store-intel" target="_blank" rel="noopener noreferrer">Shopify Store Intel</a>** `Vendor` `TypeScript` — Verify Shopify storefronts, detect 120+ installed apps and pixels, analyze catalog pricing and inventory, and export products via MCP. (<a href="https://github.com/CraftCamp1/apify-mcp-servers" target="_blank" rel="noopener noreferrer">source</a>)  
