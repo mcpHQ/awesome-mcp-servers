@@ -23328,12 +23328,9 @@
     "transport": [
       "streamable-http"
     ],
-    "endpoints": [
-      {
-        "type": "streamable-http",
-        "url": "https://books.fernscout.ch/mcp"
-      }
-    ],
+    "endpoints": {
+      "streamableHttp": "https://books.fernscout.ch/mcp"
+    },
     "auth": [
       "none"
     ]
