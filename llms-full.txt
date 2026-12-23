@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1942 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -10702,6 +10702,22 @@ Use keyword research, competitor insights, brand voice, and context from your wo
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://mcp.robowrite.ai/mcp
+
+### Sajel
+
+Hosted MCP server for Sajel, a no-code work platform in English and Arabic: read and build boards, records, views, forms, apps and automations with the signed-in user's permissions.
+
+- URL: https://sajel.om/docs/connect-ai
+- Language: TypeScript
+- Provider: Sajel
+- Backing: vendor
+- Tags: no-code, database, project-management, arabic, remote
+- Category: Communication and Productivity
+- License: proprietary
+- Pricing: free
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://api.sajel.om/mcp
 
 ### Scholarize
 
