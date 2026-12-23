@@ -48497,5 +48497,33 @@
       "none"
     ],
     "backing": "vendor"
+  },
+  {
+    "name": "MentionPlot",
+    "url": "https://github.com/DONJELESEIN/mentionplot-aeo-skills",
+    "description": "Read-only Answer Engine Optimization (AEO) and GEO growth agent with 6 tools for buyer prompt discovery, SERP-truth checks, competitor matrices, and JSON-LD citation briefs.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "MentionPlot",
+    "tags": [
+      "aeo",
+      "geo",
+      "seo",
+      "ai-visibility",
+      "remote"
+    ],
+    "repository": "https://github.com/DONJELESEIN/mentionplot-aeo-skills",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mentionplot.com/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
   }
 ]
