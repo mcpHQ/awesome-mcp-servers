@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1942 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -16503,6 +16503,21 @@ Hosted MCP server for influencer analytics: search 455M+ Instagram, TikTok and Y
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://mcp.iqfluence.io/mcp
+
+### jhu.seo
+
+Hosted, read-only SEO, AEO and GEO checker: audits a public web page against 27 items and returns a readiness score and fix guide, plus an ItemList JSON-LD generator for carousel results; no API key, reports in Korean.
+
+- URL: https://seo.jhu.kr
+- Language: Other
+- Provider: jhu.kr
+- Backing: vendor
+- Tags: seo, geo, aeo, json-ld, remote
+- Category: Data, Analytics, and BI
+- Pricing: free
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://seo.jhu.kr/mcp
 
 ### Job Search and Eligibility Review
 
