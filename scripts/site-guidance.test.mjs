@@ -35,6 +35,15 @@ test("AppStruct's API-key setup is explicit before install links and config exam
   assert.ok(section.includes("https://api.appstruct.ai/v1/social/mcp"));
 });
 
+test("the full catalog lists standalone commands without a package argument", () => {
+  const full = readFileSync(new URL("../site/dist/llms-full.txt", import.meta.url), "utf8");
+  const commands = [...full.matchAll(/^- Install: (.+)$/gm)].map(match => match[1]);
+  const installs = servers.filter(server => server.install).map(server => server.install);
+  assert.ok(installs.some(install => !install.package));
+  const expected = installs.map(install => [install.command, install.package].filter(Boolean).join(" "));
+  assert.deepEqual(commands.sort(), expected.sort());
+});
+
 test("OAuth and credential-free remote servers do not get an API-key-required notice", () => {
   for (const method of ["oauth", "none"]) {
     const server = servers.find(server => server.auth?.includes(method) && transportOf(server.endpoints));

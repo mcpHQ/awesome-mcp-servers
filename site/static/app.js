@@ -1,4 +1,4 @@
-import { CLIENTS, configFor, serverKey } from "./connect.js";
+import { CLIENTS, configFor, installLabel, serverKey } from "./connect.js";
 import { initHeroFluid } from "./fluid.js";
 
 const root = document.documentElement;
@@ -798,7 +798,7 @@ async function initStackPage() {
       ? `<h3 class="stack-local-title">Set up locally (${local.length})</h3>
          <p class="muted small">These run on your machine. Install each one from its docs, then add the entry to the same file.</p>
          <ul class="stack-local">${local
-           .map((item) => `<li><a href="${esc(item.url)}" rel="noopener">${esc(item.name)}</a><span class="muted small">${esc(item.install ? `${item.install.command} ${item.install.package}` : item.language)}</span></li>`)
+           .map((item) => `<li><a href="${esc(item.url)}" rel="noopener">${esc(item.name)}</a><span class="muted small">${esc(item.install ? installLabel(item.install) : item.language)}</span></li>`)
            .join("")}</ul>`
       : "";
   }

@@ -2345,7 +2345,7 @@ Navigate source code and run builds and tests on a remote development machine.
 - Category: Developer Tools and Code Intelligence
 - Repository: https://github.com/alex09x/prod-code
 - Transport: stdio
-- Install: prod-code undefined
+- Install: prod-code
 
 ### PromptBill
 
@@ -19190,7 +19190,7 @@ Official 1Password server for Developer Environments, secret names, and local .e
 - Category: Security and Identity
 - Transport: stdio
 - Auth: oauth
-- Install: 1password-mcp undefined
+- Install: 1password-mcp
 - Verified: 2026-12-19
 
 ### AcqPath
