@@ -4,7 +4,7 @@
 
 Repositories, CI/CD, observability, and coding workflows for software teams.
 
-194 servers.
+195 servers.
 
 - **<a href="https://github.com/harness/mcp-server" target="_blank" rel="noopener noreferrer">Harness MCP Server</a>** `Vendor` `TypeScript` — Official Harness.io MCP server for CI/CD pipelines, deployments, GitOps, and platform engineering workflows.  
   `harness` `cicd` `devops`
@@ -114,6 +114,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `desktop-pets` `rust` `claude-code` `cursor` `codex`
 - **<a href="https://apify.com/publicrecords/dns-lookup" target="_blank" rel="noopener noreferrer">DNS Lookup MCP</a>** `JavaScript` — Bulk DNS lookup for a list of domains: A, MX, NS, TXT, SPF, DMARC and email provider, one row per domain. (<a href="https://github.com/GeminiGeorge22/publicrecords-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `dns` `mx` `spf` `dmarc` `remote`
+- **<a href="https://github.com/KronossAi/docflags" target="_blank" rel="noopener noreferrer">DocFlags</a>** `Python` — Checks version-pinned CLI documentation without executing examples; install docflags[mcp]==1.3.0 with pip and launch docflags-mcp for six read-only stdio tools.  
+  `cli` `documentation` `lint` `ci` `mcp`
 - **<a href="https://github.com/docker/mcp-gateway" target="_blank" rel="noopener noreferrer">Docker MCP Server</a>** `Vendor` `Go` — Manage containers, images, and Docker environments through MCP.  
   `containers` `devops` `docker`
 - **<a href="https://docstar.io" target="_blank" rel="noopener noreferrer">DocStar</a>** `Vendor` `TypeScript` — Turns your product's API into published docs that your users' AI assistants can read and call. (<a href="https://github.com/swayammaheshwari/docstar-mcp" target="_blank" rel="noopener noreferrer">source</a>)  

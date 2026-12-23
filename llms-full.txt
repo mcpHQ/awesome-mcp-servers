@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1942 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -1196,6 +1196,22 @@ Bulk DNS lookup for a list of domains: A, MX, NS, TXT, SPF, DMARC and email prov
 - Auth: oauth, api-key
 - Streamable HTTP endpoint: https://mcp.apify.com?tools=publicrecords/dns-lookup
 
+### DocFlags
+
+Checks version-pinned CLI documentation without executing examples; install docflags[mcp]==1.3.0 with pip and launch docflags-mcp for six read-only stdio tools.
+
+- URL: https://github.com/KronossAi/docflags
+- Language: Python
+- Provider: KronossAi
+- Backing: community
+- Tags: cli, documentation, lint, ci, mcp
+- Category: Developer Tools and Code Intelligence
+- License: MIT
+- Pricing: free
+- Transport: stdio
+- Auth: none
+- Install: docflags-mcp
+
 ### Docker MCP Server
 
 Manage containers, images, and Docker environments through MCP.
@@ -2345,7 +2361,7 @@ Navigate source code and run builds and tests on a remote development machine.
 - Category: Developer Tools and Code Intelligence
 - Repository: https://github.com/alex09x/prod-code
 - Transport: stdio
-- Install: prod-code undefined
+- Install: prod-code
 
 ### PromptBill
 
@@ -19190,7 +19206,7 @@ Official 1Password server for Developer Environments, secret names, and local .e
 - Category: Security and Identity
 - Transport: stdio
 - Auth: oauth
-- Install: 1password-mcp undefined
+- Install: 1password-mcp
 - Verified: 2026-12-19
 
 ### AcqPath

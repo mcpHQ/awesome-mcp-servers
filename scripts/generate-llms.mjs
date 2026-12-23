@@ -172,7 +172,7 @@ function renderLlmsFull() {
             lines.push(`- Auth: ${server.auth.join(", ")}`);
           }
           if (server.install) {
-            lines.push(`- Install: ${server.install.command} ${server.install.package}`);
+            lines.push(`- Install: ${[server.install.command, server.install.package].filter(Boolean).join(" ")}`);
           }
           if (server.verified) {
             lines.push(`- Verified: ${server.verified}`);
