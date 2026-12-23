@@ -22548,6 +22548,32 @@
     ]
   },
   {
+    "name": "ToolShield Audit",
+    "url": "https://app.toolshield-audit.workers.dev",
+    "description": "Static security scanner for MCP tool schemas, agent rules, GitHub Actions and Dockerfiles.",
+    "category": "security-and-identity",
+    "language": "JavaScript",
+    "provider": "ToolShield Audit",
+    "tags": [
+      "mcp-security",
+      "static-analysis",
+      "security-scanning"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/lazarus426666/toolshield-audit",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://app.toolshield-audit.workers.dev/mcp"
+    }
+  },
+  {
     "name": "Pasal.id",
     "url": "https://pasal.id/en/hubungkan",
     "description": "Hosted MCP server for 200,000+ Indonesian national and regional regulations (4.2M+ articles) and Constitutional Court decisions with force status and official source links.",
