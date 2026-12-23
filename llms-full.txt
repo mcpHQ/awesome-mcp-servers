@@ -9949,13 +9949,13 @@ Reach a business that has no API by its phone number: free lookup, then leave a 
 
 ### OpeningsFirst
 
-Job search for AI assistants: new jobs read twice a day from 150,000+ company career pages in the US and India, with role market data, contacts and application tracking.
+Job search for ChatGPT, Claude and other assistants: new jobs read all day from 150,000+ company career pages in the US and India, with resume tailoring, contacts and application tracking.
 
 - URL: https://openingsfirst.com/ai
 - Language: Other
 - Provider: OpeningsFirst
 - Backing: vendor
-- Tags: jobs, job-search, careers, remote
+- Tags: jobs, job-search, careers, resume
 - Category: Communication and Productivity
 - Repository: https://github.com/arpitpatel25/openingsfirst-mcp
 - License: MIT

@@ -290,8 +290,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `social-media` `scheduling` `approvals` `remote`
 - **<a href="https://odilelabs.com/a2a" target="_blank" rel="noopener noreferrer">Odile Direct</a>** `Vendor` `JavaScript` — Reach a business that has no API by its phone number: free lookup, then leave a message, check open times or book a time. 50 free tasks a month per agent, then credits or x402 per task.  
   `phone` `booking` `messaging` `x402` `remote`
-- **<a href="https://openingsfirst.com/ai" target="_blank" rel="noopener noreferrer">OpeningsFirst</a>** `Vendor` `Other` — Job search for AI assistants: new jobs read twice a day from 150,000+ company career pages in the US and India, with role market data, contacts and application tracking. (<a href="https://github.com/arpitpatel25/openingsfirst-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
-  `jobs` `job-search` `careers` `remote`
+- **<a href="https://openingsfirst.com/ai" target="_blank" rel="noopener noreferrer">OpeningsFirst</a>** `Vendor` `Other` — Job search for ChatGPT, Claude and other assistants: new jobs read all day from 150,000+ company career pages in the US and India, with resume tailoring, contacts and application tracking. (<a href="https://github.com/arpitpatel25/openingsfirst-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `jobs` `job-search` `careers` `resume`
 - **<a href="https://openshorts.io/api" target="_blank" rel="noopener noreferrer">OpenShorts.io MCP</a>** `Vendor` `Other` — Clip long videos into captioned shorts and retrieve job status and usage through a hosted MCP server. (<a href="https://github.com/xspring1982/openshorts-oss" target="_blank" rel="noopener noreferrer">source</a>)  
   `video` `shorts` `ai-video` `remote`
 - **<a href="https://github.com/Orkas-AI/Orkas-VideoStudio" target="_blank" rel="noopener noreferrer">OrkasVideoStudio</a>** `Vendor` `TypeScript` — Compose and assemble videos from editable JSON timelines through a source-installable CLI and MCP server.  
