@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1942 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -17261,6 +17261,22 @@ Search, map and navigate the OHDSI OMOP standardized vocabularies (11M+ concepts
 - Category: Data, Analytics, and BI
 - Transport: streamable-http
 - Streamable HTTP endpoint: https://mcp.omophub.com
+
+### OneFeedAPI
+
+Search public Xiaohongshu posts, track Douyin trends and read YouTube comments with a per-request price limit.
+
+- URL: https://onefeedapi.com/mcp/
+- Language: JavaScript
+- Provider: OneFeedAPI
+- Backing: vendor
+- Tags: social-media, xiaohongshu, douyin, youtube
+- Category: Data, Analytics, and BI
+- Repository: https://github.com/onefeedapi/onefeedapi-mcp
+- Pricing: paid
+- Transport: streamable-http
+- Auth: api-key
+- Streamable HTTP endpoint: https://onefeedapi.com/mcp
 
 ### Open Health Sync
 
