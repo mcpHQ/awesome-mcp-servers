@@ -4,7 +4,7 @@
 
 Analytics platforms, monitoring, and business intelligence tooling.
 
-275 servers.
+276 servers.
 
 - **<a href="https://github.com/10ml-com/perfume-finder-mcp" target="_blank" rel="noopener noreferrer">10ML Perfume Finder</a>** `Vendor` `Other` — Free perfume knowledge for AI assistants: notes, accords and families for 6,000+ perfumes, similar scents and decant prices. Remote, read-only, no key.  
   `perfume` `fragrance` `reference-data` `remote`
@@ -258,6 +258,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `official-statistics` `public-data` `time-series` `source-citations` `remote`
 - **<a href="https://iqfluence.io/docs/mcp" target="_blank" rel="noopener noreferrer">IQFluence MCP</a>** `Vendor` `Python` — Hosted MCP server for influencer analytics: search 455M+ Instagram, TikTok and YouTube creators, open audience reports with fake-follower checks, check audience overlap and build media plans. (<a href="https://github.com/iqfluence/iqfluence-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `influencer-marketing` `instagram` `tiktok` `youtube` `remote`
+- **<a href="https://seo.jhu.kr" target="_blank" rel="noopener noreferrer">jhu.seo</a>** `Vendor` `Other` — Hosted, read-only SEO, AEO and GEO checker: audits a public web page against 27 items and returns a readiness score and fix guide, plus an ItemList JSON-LD generator for carousel results; no API key, reports in Korean.  
+  `seo` `geo` `aeo` `json-ld` `remote`
 - **<a href="https://apify.com/apifmcpfactory/job-search-eligibility-review" target="_blank" rel="noopener noreferrer">Job Search and Eligibility Review</a>** `Other` — Shortlist open USAJOBS and Jobicy postings with reported pay and eligibility details.  
   `job-search` `eligibility` `remote`
 - **<a href="https://apify.com/apifmcpfactory/jobs-api-all-sources" target="_blank" rel="noopener noreferrer">Jobs API - All Sources</a>** `Other` — Collect roles from supported careers platforms, with a common schema, change detection and reports.  
