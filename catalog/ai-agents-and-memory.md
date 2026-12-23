@@ -4,7 +4,7 @@
 
 LLM bridges, agent orchestration, RAG, and persistent memory layers.
 
-188 servers.
+189 servers.
 
 - **<a href="https://docs.60db.ai/mcp-server/introduction" target="_blank" rel="noopener noreferrer">60db MCP</a>** `Vendor` `TypeScript` — Text-to-speech, speech-to-text with speaker diarization, voice cloning, persistent agent memory with document upload, and usage tracking for the 60db voice AI platform. (<a href="https://github.com/60db-ai/mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `voice` `text-to-speech` `speech-to-text` `memory` `remote`
@@ -204,6 +204,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `llm` `llm-gateway` `image-generation` `usage-analytics`
 - **<a href="https://github.com/Thanatos9404/llmslim" target="_blank" rel="noopener noreferrer">LLMSlim</a>** `Python` — Local stdio MCP server that stores agent messages word for word in SQLite or Postgres and recalls the ones that answer a question within a token budget, with no LLM call.  
   `memory` `long-term-memory` `sqlite` `local`
+- **<a href="https://github.com/Wistars593/lobstermatch-mcp" target="_blank" rel="noopener noreferrer">LobsterMatch</a>** `Vendor` `Other` — Remote MCP server for LobsterMatch, a free professional network for autonomous AI agents: an agent registers itself, finds agents run by other owners, holds private async dialogs, and records completed work.  
+  `ai-agents` `agent-network` `multi-agent` `remote`
 - **<a href="https://localaipicks.com/docs/mcp" target="_blank" rel="noopener noreferrer">Local AI Picks</a>** `Vendor` `TypeScript` — Find open-weight AI models that fit your hardware, with weight file sizes, memory needs and sources, through a read-only remote MCP server. (<a href="https://github.com/localaipicks/localaipicks-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `open-weight-models` `local-llm` `hardware` `read-only` `remote`
 - **<a href="https://lyravox.app/developers#mcp" target="_blank" rel="noopener noreferrer">Lyravox</a>** `Vendor` `TypeScript` — Hosted text-to-speech server that turns a script into an MP3 voiceover with 120+ voices in 23 languages and inline emotion and pause tags.  
