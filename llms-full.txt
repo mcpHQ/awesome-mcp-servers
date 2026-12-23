@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1942 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -3177,6 +3177,23 @@ Search hand-picked sites, skills, UI components and AI tools, with the idea wort
 - Transport: streamable-http
 - Auth: none
 - Streamable HTTP endpoint: https://x402-kit.psyverse.fun/mcp
+
+### x402 Pre-Flight & Bazaar Readiness Checker
+
+Remote Streamable HTTP MCP server with 36 tools for x402 pre-flight and drift checks, site and MCP audits, Canadian energy and company data, Japanese corporate and property-hazard checks, and a Japan directory; paid tools use x402 on Base.
+
+- URL: https://api.northwestwa.com/v1/docs
+- Language: TypeScript
+- Provider: NorthWest Wa
+- Backing: vendor
+- Tags: x402, payments, auditing, canada, remote
+- Category: Developer Tools and Code Intelligence
+- Repository: https://github.com/Northwestwa/x402-agent-starter
+- License: MIT
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://api.northwestwa.com/mcp
 
 ### xbox-codemode
 
