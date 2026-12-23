@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1942 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -26728,6 +26728,22 @@ Hosted MCP server to create German e-invoices (XRechnung 3.0.2, ZUGFeRD EN 16931
 - Transport: streamable-http
 - Auth: none, api-key
 - Streamable HTTP endpoint: https://xrechnung-pro.de/mcp
+
+### xswap.to
+
+Official hosted MCP server for xswap.to: search coins and networks, get a floating-rate quote, create a cross-chain crypto swap with a one-time deposit address, and track the order.
+
+- URL: https://xswap.to/developers/
+- Language: TypeScript
+- Provider: xswap.to
+- Backing: vendor
+- Tags: crypto, swap, cross-chain, payments, remote
+- Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/sagteam-dev/xswap
+- License: MIT
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://xswap.to/mcp
 
 ### Yena
 
