@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1942 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -22484,6 +22484,20 @@ Solana sell-side exit check: quotes the buy, then the sell of the exact tokens r
 - Auth: none, api-key
 - Verified: 2026-12-19
 - Streamable HTTP endpoint: https://exitreality.archlinuxonthinkpad.workers.dev/mcp
+
+### Eyepatch
+
+Hosted MCP server to research 1,532 tagged static Meta ads from 289 brands by angle, format and days live.
+
+- URL: https://eyepatchads.com/mcp
+- Language: Other
+- Provider: Eyepatch
+- Backing: vendor
+- Tags: meta-ads, ad-research, creative-strategy, marketing, remote
+- Category: Finance, Commerce, and Business Apps
+- Transport: streamable-http
+- Auth: api-key, oauth
+- Streamable HTTP endpoint: https://eyepatchads.com/api/mcp
 
 ### EzSeller
 
