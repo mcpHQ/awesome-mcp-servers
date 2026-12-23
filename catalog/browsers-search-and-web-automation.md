@@ -4,7 +4,7 @@
 
 Browse the web, scrape content, search, and automate browser interactions.
 
-193 servers.
+194 servers.
 
 - **<a href="https://github.com/2captcha/2captcha-mcp" target="_blank" rel="noopener noreferrer">2Captcha MCP</a>** `Vendor` `JavaScript` — Scrape pages past anti-bot protection, parse marketplaces into JSON, automate a browser, and solve CAPTCHAs.  
   `scraping` `web` `browser-automation` `captcha`
@@ -358,6 +358,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `food-hygiene` `public-data` `remote`
 - **<a href="https://vanbornlabs.com/products/mcp/" target="_blank" rel="noopener noreferrer">Van Born Labs</a>** `Vendor` `JavaScript` — Pay-per-call data and safety APIs for AI agents: web and SEO audits, domain and email checks, sanctions and company screening, document OCR, prompt screening and on-chain safety, paid in x402 USDC or prepaid credits. (<a href="https://github.com/arkaduush-code/vanbornlabs-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `x402` `web-data` `compliance` `crypto-safety` `remote`
+- **<a href="https://vapor.town/browser" target="_blank" rel="noopener noreferrer">Vapor Browser</a>** `Vendor` `Swift` — A separate WebKit browser for coding agents on your Mac, with built-in actions for 13 sites. (<a href="https://github.com/vaportown/vapor-browser" target="_blank" rel="noopener noreferrer">source</a>)  
+  `browser-automation` `macos` `webkit` `signed-in-profiles`
 - **<a href="https://github.com/Visdenda/mcp-free-bridge" target="_blank" rel="noopener noreferrer">Visdenda Free</a>** `Vendor` `TypeScript` — anonymous SEO MCP (remote Streamable HTTP, no auth) + stdio bridge via npx @visdenda/mcp-free-bridge  
   `seo` `ai-crawlers` `remote` `stdio`
 - **<a href="https://wall.sololemonx.com/en/mcp-guide" target="_blank" rel="noopener noreferrer">Wall MCP for Independent Products</a>** `Vendor` `TypeScript` — Searches live independent projects by name, description, website, or category and returns their public links.  

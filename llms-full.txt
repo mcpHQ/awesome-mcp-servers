@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1942 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -2345,7 +2345,7 @@ Navigate source code and run builds and tests on a remote development machine.
 - Category: Developer Tools and Code Intelligence
 - Repository: https://github.com/alex09x/prod-code
 - Transport: stdio
-- Install: prod-code undefined
+- Install: prod-code
 
 ### PromptBill
 
@@ -5860,6 +5860,24 @@ Pay-per-call data and safety APIs for AI agents: web and SEO audits, domain and 
 - Auth: none, api-key
 - Install: npx @vanbornlabs/mcp
 - Streamable HTTP endpoint: https://vanbornlabs.com/mcp
+
+### Vapor Browser
+
+A separate WebKit browser for coding agents on your Mac, with built-in actions for 13 sites.
+
+- URL: https://vapor.town/browser
+- Language: Swift
+- Provider: Vapor
+- Backing: vendor
+- Tags: browser-automation, macos, webkit, signed-in-profiles
+- Category: Browsers, Search, and Web Automation
+- Repository: https://github.com/vaportown/vapor-browser
+- License: source-available
+- Pricing: free
+- Transport: stdio
+- Auth: none
+- Install: vapor-browser-mcp
+- Verified: 2026-12-23
 
 ### Visdenda Free
 
@@ -19190,7 +19208,7 @@ Official 1Password server for Developer Environments, secret names, and local .e
 - Category: Security and Identity
 - Transport: stdio
 - Auth: oauth
-- Install: 1password-mcp undefined
+- Install: 1password-mcp
 - Verified: 2026-12-19
 
 ### AcqPath
