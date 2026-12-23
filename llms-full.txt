@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1942 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -4806,6 +4806,22 @@ Cited research on people and companies: snapshots, full reports, dossiers, regis
 - Auth: oauth
 - Verified: 2026-12-19
 - Streamable HTTP endpoint: https://mentionfox.com/mcp
+
+### Mindcase
+
+Official Mindcase server for finding and running 260+ pay-per-row web data APIs (LinkedIn, Instagram, TikTok, Google Maps, Amazon, reviews, jobs, SEC filings) that return JSON rows.
+
+- URL: https://github.com/mindcase-co/mindcase-mcp
+- Language: Python
+- Provider: Mindcase
+- Backing: vendor
+- Tags: web-data, scraping, lead-generation, social-media, remote
+- Category: Browsers, Search, and Web Automation
+- License: MIT
+- Pricing: paid
+- Transport: streamable-http, stdio
+- Auth: api-key, oauth
+- Streamable HTTP endpoint: https://mcp.mindcase.co
 
 ### Moltskin Browser
 

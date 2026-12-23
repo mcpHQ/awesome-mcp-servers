@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1941 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1942 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -373,6 +373,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [MCPKit — Yandex Wordstat MCP](https://mcpkit.ru/mcp-wordstat?utm_source=mcphq&utm_medium=mcp_directory&utm_campaign=yandex_wordstat): Research Yandex keyword demand, trends and regional statistics in ChatGPT. Yandex statistical API charges apply. (Python)
 - [MEDIAPRONET](https://mediapronet.com/mcp): Read-only MCP server for the MEDIAPRONET directory: search 249 listed websites, SaaS and AI tools, read full listing profiles, find alternatives to a product and see what is trending; no API key, no account. (TypeScript, vendor)
 - [MentionFox](https://mentionfox.com/help/mcp): Cited research on people and companies: snapshots, full reports, dossiers, register-based credential checks, person enrichment and mention scans. (Other, vendor)
+- [Mindcase](https://github.com/mindcase-co/mindcase-mcp): Official Mindcase server for finding and running 260+ pay-per-row web data APIs (LinkedIn, Instagram, TikTok, Google Maps, Amazon, reviews, jobs, SEC filings) that return JSON rows. (Python, vendor)
 - [Moltskin Browser](https://github.com/yushui2022/Moltskin-Browser): Local MCP server that drives isolated Chromium profiles with separate sessions, cookies, and proxies. (Python, vendor)
 - [Monito](https://www.monito.dev/docs/mcp): Checks a deployed URL against a plain-English expectation in a cloud browser and returns passed, failed or cannot verify with screenshots, network and console logs. (TypeScript, vendor)
 - [MotionVideo](https://motionvideo.xyz/docs/mcp): Hosted MCP server for searching the motionvideo.xyz catalog of AI-made motion videos, pulling the original prompt behind an entry, and browsing motion tools and studios. (TypeScript, vendor)
