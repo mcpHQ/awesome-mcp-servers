@@ -22401,6 +22401,33 @@
     "backing": "vendor"
   },
   {
+    "name": "Sajel",
+    "url": "https://sajel.om/docs/connect-ai",
+    "description": "Hosted MCP server for Sajel, a no-code work platform in English and Arabic: read and build boards, records, views, forms, apps and automations with the signed-in user's permissions.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "Sajel",
+    "tags": [
+      "no-code",
+      "database",
+      "project-management",
+      "arabic",
+      "remote"
+    ],
+    "license": "proprietary",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.sajel.om/mcp"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "TwoCut Calculators",
     "url": "https://github.com/okyono4747/twocut-calculators-mcp",
     "description": "Hosted MCP server with 33 read-only construction and DIY material quantity calculators (concrete, gravel, mulch, pavers, drywall, tile, paint, roofing, deck, stairs) that return worked steps and a calculator link.",

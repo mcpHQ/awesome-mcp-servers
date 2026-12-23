@@ -4,7 +4,7 @@
 
 Integrate chat, email, calendars, and team collaboration tools.
 
-267 servers.
+268 servers.
 
 - **<a href="https://github.com/radres/call-me" target="_blank" rel="noopener noreferrer">/call-me</a>** `Python` — Hosted MCP server that rings the user's iPhone, reads the agent's question aloud and returns the spoken answer as text; it can also text. Needs the /call-me iPhone app (paid subscription).  
   `phone-call` `voice` `notifications` `human-in-the-loop` `ios`
@@ -392,6 +392,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `helpdesk` `customer-support` `shared-inbox` `help-center` `oauth`
 - **<a href="https://www.robowrite.ai/guides/robowrite-mcp" target="_blank" rel="noopener noreferrer">RoboWrite</a>** `Vendor` `TypeScript` — Use keyword research, competitor insights, brand voice, and context from your workspace knowledge base for editorial briefs and SEO/GEO content generation, or find and revise saved Markdown drafts. (<a href="https://github.com/RoboAdApp/robowrite-plugin" target="_blank" rel="noopener noreferrer">source</a>)  
   `seo` `geo` `keyword-research` `competitor-research` `rag`
+- **<a href="https://sajel.om/docs/connect-ai" target="_blank" rel="noopener noreferrer">Sajel</a>** `Vendor` `TypeScript` — Hosted MCP server for Sajel, a no-code work platform in English and Arabic: read and build boards, records, views, forms, apps and automations with the signed-in user's permissions.  
+  `no-code` `database` `project-management` `arabic` `remote`
 - **<a href="https://scholar.0xpi.com/" target="_blank" rel="noopener noreferrer">Scholarize</a>** `Vendor` `JavaScript` — Study tools for students over MCP: study plans, thesis statements, citations and an AI tutor from Scholarize.  
   `education` `study` `citations` `students`
 - **<a href="https://scrapeatlas.com/mcp/" target="_blank" rel="noopener noreferrer">ScrapeAtlas</a>** `Vendor` `Other` — Hosted MCP server for public social media and marketplace data from 60 platforms, returned as JSON, with 435 documented endpoints. (<a href="https://github.com/ScrapeAtlas/social-media-agent-skills" target="_blank" rel="noopener noreferrer">source</a>)  
