@@ -4,7 +4,7 @@
 
 Repositories, CI/CD, observability, and coding workflows for software teams.
 
-194 servers.
+195 servers.
 
 - **<a href="https://github.com/harness/mcp-server" target="_blank" rel="noopener noreferrer">Harness MCP Server</a>** `Vendor` `TypeScript` — Official Harness.io MCP server for CI/CD pipelines, deployments, GitOps, and platform engineering workflows.  
   `harness` `cicd` `devops`
@@ -388,6 +388,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `design` `inspiration` `remote` `cursor` `claude`
 - **<a href="https://x402-kit.psyverse.fun" target="_blank" rel="noopener noreferrer">x402 LaunchKit</a>** `JavaScript` — 10-point readiness auditor for x402 and MCP endpoints verifying discovery manifests, 402-first headers, and payment schemas. (<a href="https://github.com/gewenbo01-debug/x402-launch-kit" target="_blank" rel="noopener noreferrer">source</a>)  
   `x402` `mcp` `validation` `devtools` `remote`
+- **<a href="https://api.northwestwa.com/v1/docs" target="_blank" rel="noopener noreferrer">x402 Pre-Flight &amp; Bazaar Readiness Checker</a>** `Vendor` `TypeScript` — Remote Streamable HTTP MCP server with 36 tools for x402 pre-flight and drift checks, site and MCP audits, Canadian energy and company data, Japanese corporate and property-hazard checks, and a Japan directory; paid tools use x402 on Base. (<a href="https://github.com/Northwestwa/x402-agent-starter" target="_blank" rel="noopener noreferrer">source</a>)  
+  `x402` `payments` `auditing` `canada` `remote`
 - **<a href="https://github.com/0xBreadguy/xbox-codemode" target="_blank" rel="noopener noreferrer">xbox-codemode</a>** `TypeScript` — Local-first Code Mode MCP server that exposes Xbox GDK, the xbox CLI, Xbox docs, and 763 PlayFab APIs to agents through two tools (search and execute).  
   `xbox` `gdk` `playfab` `gamedev` `code-mode`
 - **<a href="https://xmcp.dev" target="_blank" rel="noopener noreferrer">xmcp</a>** `Vendor` `TypeScript` — Search the xmcp TypeScript MCP framework documentation through a public read-only MCP server.  

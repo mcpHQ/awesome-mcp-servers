@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1941 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1942 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -259,6 +259,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Widejoin](https://widejoin.com/docs/connect/): WordPress MCP server with typed tools for page builders, WooCommerce and SEO plugins; every change is recorded and most can be undone. (PHP, vendor)
 - [Wunderlust](https://wunderlust.xyz/connect): Search hand-picked sites, skills, UI components and AI tools, with the idea worth exploring and its caveats. (JavaScript, vendor)
 - [x402 LaunchKit](https://x402-kit.psyverse.fun): 10-point readiness auditor for x402 and MCP endpoints verifying discovery manifests, 402-first headers, and payment schemas. (JavaScript)
+- [x402 Pre-Flight & Bazaar Readiness Checker](https://api.northwestwa.com/v1/docs): Remote Streamable HTTP MCP server with 36 tools for x402 pre-flight and drift checks, site and MCP audits, Canadian energy and company data, Japanese corporate and property-hazard checks, and a Japan directory; paid tools use x402 on Base. (TypeScript, vendor)
 - [xbox-codemode](https://github.com/0xBreadguy/xbox-codemode): Local-first Code Mode MCP server that exposes Xbox GDK, the xbox CLI, Xbox docs, and 763 PlayFab APIs to agents through two tools (search and execute). (TypeScript)
 - [xmcp](https://xmcp.dev): Search the xmcp TypeScript MCP framework documentation through a public read-only MCP server. (TypeScript, vendor)
 - [XRef](https://xrefcode.com/): Inspect a compiled binary and query cross-references through a local, read-only MCP server. (Rust)
