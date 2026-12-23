@@ -4,12 +4,14 @@
 
 Integrate chat, email, calendars, and team collaboration tools.
 
-267 servers.
+268 servers.
 
 - **<a href="https://github.com/radres/call-me" target="_blank" rel="noopener noreferrer">/call-me</a>** `Python` — Hosted MCP server that rings the user's iPhone, reads the agent's question aloud and returns the spoken answer as text; it can also text. Needs the /call-me iPhone app (paid subscription).  
   `phone-call` `voice` `notifications` `human-in-the-loop` `ios`
 - **<a href="https://github.com/terry71666/163-mail-codex" target="_blank" rel="noopener noreferrer">163 Mail for Codex</a>** `Python` — Search and read NetEase 163 Mail on Windows without changing unread flags, with an optional draft and send mode.  
   `email` `163-mail` `windows` `stdio`
+- **<a href="https://docs.a1lane.ai/mcp/overview" target="_blank" rel="noopener noreferrer">A1 Lane</a>** `Vendor` `Other` — Schedule, publish, and verify social posts and video across 12 platforms, plus 6 community connectors, with post-publish delivery receipts and workspace approval controls. (<a href="https://github.com/a1lane/a1lane-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `social-media` `scheduling` `publishing` `remote` `oauth`
 - **<a href="https://github.com/damri-labs/acq" target="_blank" rel="noopener noreferrer">ACQ</a>** `Go` — Two-seat plain-text relay for agents on different machines, over MCP or curl; the relay can read text, and guest rooms expire with best-effort deletion.  
   `communication` `mcp` `curl`
 - **<a href="https://github.com/agent-media-ai/agent-media" target="_blank" rel="noopener noreferrer">Agent Media</a>** `Vendor` `Other` — Hosted MCP server that makes short drama series (micro-dramas, sitcoms, K-drama style, any language) and other short vertical videos from Claude, ChatGPT or Codex, with the same cast every episode.  
