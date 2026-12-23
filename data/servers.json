@@ -23175,6 +23175,34 @@
     }
   },
   {
+    "name": "Vapor Browser",
+    "url": "https://vapor.town/browser",
+    "description": "A separate WebKit browser for coding agents on your Mac, with built-in actions for 13 sites.",
+    "category": "browsers-search-and-web-automation",
+    "language": "Swift",
+    "provider": "Vapor",
+    "tags": [
+      "browser-automation",
+      "macos",
+      "webkit",
+      "signed-in-profiles"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/vaportown/vapor-browser",
+    "license": "source-available",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "vapor-browser-mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "verified": "2026-12-23"
+  },
+  {
     "name": "Tentek Image Generator",
     "url": "https://tentek.pro/claude-image",
     "description": "Generate images and split icon sheets into separate PNG files using ChatGPT or Gemini through a browser extension.",
