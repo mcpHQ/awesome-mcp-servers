@@ -4,7 +4,7 @@
 
 Analytics platforms, monitoring, and business intelligence tooling.
 
-275 servers.
+276 servers.
 
 - **<a href="https://github.com/10ml-com/perfume-finder-mcp" target="_blank" rel="noopener noreferrer">10ML Perfume Finder</a>** `Vendor` `Other` — Free perfume knowledge for AI assistants: notes, accords and families for 6,000+ perfumes, similar scents and decant prices. Remote, read-only, no key.  
   `perfume` `fragrance` `reference-data` `remote`
@@ -486,6 +486,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `fashion` `runway` `fashion-week` `models`
 - **<a href="https://apify.com/apifmcpfactory/teleperformancebenelux-jobs-api" target="_blank" rel="noopener noreferrer">Teleperformance Jobs API</a>** `Other` — Collect Teleperformance roles across Benelux and Suriname, with change detection and hiring reports.  
   `job-listings` `change-detection` `remote`
+- **<a href="https://tenderline.uk/ai-assistant" target="_blank" rel="noopener noreferrer">Tenderline.uk</a>** `Vendor` `TypeScript` — Read-only UK public procurement intelligence for searching live tenders, inspecting notices, profiling buyers and suppliers, and reviewing lot-level market competition. (<a href="https://github.com/vividanalyticsuk/tenderline-ai-integrations" target="_blank" rel="noopener noreferrer">source</a>)  
+  `uk-procurement` `tenders` `public-sector` `ocds` `market-intelligence`
 - **<a href="https://github.com/mambalabsdev/mcp-tennis-match-data" target="_blank" rel="noopener noreferrer">Tennis Match Data MCP</a>** `Vendor` `TypeScript` — ATP and WTA results, schedules, and rankings by date as flat rows.  
   `tennis` `match` `data` `apify` `mamba-labs`
 - **<a href="https://apify.com/apifmcpfactory/tiktok-comment-question-review" target="_blank" rel="noopener noreferrer">TikTok Comment Question Review</a>** `Other` — Rank questions found in permitted saved TikTok comments for content planning.  

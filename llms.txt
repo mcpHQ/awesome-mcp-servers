@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1941 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1942 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1287,6 +1287,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Technical SEO & llms.txt AI Auditor](https://apify.com/salmon_chaparral/seo-llms-auditor): Audit page technical SEO, XML/gzip sitemaps, robots.txt AI crawler rules, and llms.txt readiness via pure-HTTP MCP. (TypeScript, vendor)
 - [Tectova Runway Records](https://tectova.com/tools/mcp): Read-only remote MCP server for fashion runway records: models' careers, show casts, house histories and models by country. (TypeScript, vendor)
 - [Teleperformance Jobs API](https://apify.com/apifmcpfactory/teleperformancebenelux-jobs-api): Collect Teleperformance roles across Benelux and Suriname, with change detection and hiring reports. (Other)
+- [Tenderline.uk](https://tenderline.uk/ai-assistant): Read-only UK public procurement intelligence for searching live tenders, inspecting notices, profiling buyers and suppliers, and reviewing lot-level market competition. (TypeScript, vendor)
 - [Tennis Match Data MCP](https://github.com/mambalabsdev/mcp-tennis-match-data): ATP and WTA results, schedules, and rankings by date as flat rows. (TypeScript, vendor)
 - [TikTok Comment Question Review](https://apify.com/apifmcpfactory/tiktok-comment-question-review): Rank questions found in permitted saved TikTok comments for content planning. (Other)
 - [TikTok Discovery Change Review](https://apify.com/apifmcpfactory/tiktok-discovery-review): Compare two dated TikTok samples, with engagement changes and original source links. (Other)

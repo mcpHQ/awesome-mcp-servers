@@ -23127,6 +23127,34 @@
     "backing": "vendor"
   },
   {
+    "name": "Tenderline.uk",
+    "url": "https://tenderline.uk/ai-assistant",
+    "description": "Read-only UK public procurement intelligence for searching live tenders, inspecting notices, profiling buyers and suppliers, and reviewing lot-level market competition.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "Vivid Analytics Ltd",
+    "tags": [
+      "uk-procurement",
+      "tenders",
+      "public-sector",
+      "ocds",
+      "market-intelligence"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/vividanalyticsuk/tenderline-ai-integrations",
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.tenderline.uk/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "Tentek Poster",
     "url": "https://tentekposter.ru",
     "description": "Draft, edit and publish posts on vc.ru, Habr and Dzen through a companion browser extension.",
