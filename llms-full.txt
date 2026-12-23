@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1942 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -7617,6 +7617,23 @@ Official read-only MCP server and AI agent skills for Rixl media infrastructure 
 - Transport: streamable-http
 - Auth: api-key
 - Streamable HTTP endpoint: https://api.rixl.com/mcp
+
+### Runcrate
+
+AI cloud MCP server to check live GPU pricing, launch and manage GPU instances, run jobs over SSH, manage volumes, and track spend.
+
+- URL: https://www.runcrate.ai/mcp
+- Language: TypeScript
+- Provider: Runcrate
+- Backing: vendor
+- Tags: gpu, cloud, infrastructure, ssh, compute
+- Category: Cloud and Infrastructure
+- Repository: https://github.com/runcrateai/runcrate-mcp
+- License: MIT
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://mcp.runcrate.ai/mcp
 
 ### Sakupa
 
