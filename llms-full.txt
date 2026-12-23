@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1942 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -9786,6 +9786,22 @@ Unofficial local MCP for TU Delft Brightspace courses, materials and timetables.
 - Pricing: free
 - Transport: stdio
 - Install: npx github:viftode4/my-tudelft-mcp
+
+### Nest
+
+Hosted personal organizer for weekly goals, tasks, focus sessions, promises and notes about people, with optional encryption that limits the AI to items you share.
+
+- URL: https://nest.scales.baby/docs/
+- Language: Other
+- Provider: SCALES
+- Backing: vendor
+- Tags: productivity, tasks, goals, focus-timer, remote
+- Category: Communication and Productivity
+- Pricing: free
+- Transport: streamable-http
+- Auth: oauth
+- Verified: 2026-12-23
+- Streamable HTTP endpoint: https://nest.scales.baby/mcp
 
 ### NeverApply
 
