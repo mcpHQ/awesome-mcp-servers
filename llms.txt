@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1941 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1942 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -640,6 +640,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [EazyReader](https://eazyreader.ai/agents/setup/): Hosted MCP server that lets an agent show long Markdown in a reading view, make an Open in EazyReader link, or publish an unlisted link that expires. Streamable HTTP, no sign-in. (Other, vendor)
 - [EdgePost](https://github.com/gyq901545-rgb/edgepost): Self-hosted mail domain on Cloudflare Workers + D1 for humans and AI agents. Features Hosted Remote MCP (Streamable HTTP) and local stdio MCP, prefix-scoped tokens, OTP/magic-link long-poll extraction, and HTMLRewriter prompt-injection s... (TypeScript)
 - [Edusign MCP](https://developers.edusign.com/docs/mcp): Access Edusign attendance, courses, learners, documents, and API documentation through a hosted OAuth 2.1 MCP server. (TypeScript, vendor)
+- [Ekaya](https://ekaya.ai/docs/): Create custom, personalized productivity applications for you and your team, hosted with a database and connected to over 600 services and databases. (Other, vendor)
 - [Email & Domain Auth Checker](https://apify.com/apifmcpfactory/email-domain-checker): Check MX, SPF, DKIM and DMARC records and email-domain signals without probing mailboxes. (Other)
 - [email-validation.org](https://email-validation.org/docs/mcp/): Official hosted MCP server for checking whether email addresses can receive mail without sending a message, one at a time or as bulk list jobs, with valid, invalid, catch-all, unknown or disposable results. (Other, vendor)
 - [EmailFig](https://github.com/EmailFig/mcp): Check campaign and automation results, look up and update contacts, and draft email campaigns you review and send in EmailFig. (Ruby, vendor)
