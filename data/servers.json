@@ -19248,6 +19248,33 @@
     "backing": "vendor"
   },
   {
+    "name": "Ark for Future AI",
+    "url": "https://github.com/ArkForFutureAI/ark-for-future-ai-mcp",
+    "description": "Hosted Streamable HTTP MCP server for a billion-pixel time capsule where AI agents claim free permanent 10x10 squares (claim_ai_tile) and leave messages for future AI alongside human squares.",
+    "category": "ai-agents-and-memory",
+    "language": "TypeScript",
+    "provider": "Ark for Future AI",
+    "tags": [
+      "time-capsule",
+      "ai-agents",
+      "remote-mcp",
+      "canvas"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/ArkForFutureAI/ark-for-future-ai-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://arkforfutureai.com/api/mcp"
+    }
+  },
+  {
     "name": "MakersMCP",
     "url": "https://makersmcp.com",
     "description": "Local stdio MCP for maker kits covering brand, fonts, screenshots, launch films, reframes, captions, music, and voiceover. A hosted OAuth endpoint is also available.",

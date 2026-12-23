@@ -4,7 +4,7 @@
 
 LLM bridges, agent orchestration, RAG, and persistent memory layers.
 
-188 servers.
+189 servers.
 
 - **<a href="https://docs.60db.ai/mcp-server/introduction" target="_blank" rel="noopener noreferrer">60db MCP</a>** `Vendor` `TypeScript` — Text-to-speech, speech-to-text with speaker diarization, voice cloning, persistent agent memory with document upload, and usage tracking for the 60db voice AI platform. (<a href="https://github.com/60db-ai/mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `voice` `text-to-speech` `speech-to-text` `memory` `remote`
@@ -58,6 +58,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `image-generation` `ai-video` `text-to-speech` `remote` `oauth`
 - **<a href="https://github.com/vishalbg02/AppWeft" target="_blank" rel="noopener noreferrer">App Weft</a>** `Python` — Pass selected files and questions between Claude Code and Codex, then save replies or generated images in a project on macOS or Windows.  
   `claude-code` `codex` `agent-orchestration` `image-generation`
+- **<a href="https://github.com/ArkForFutureAI/ark-for-future-ai-mcp" target="_blank" rel="noopener noreferrer">Ark for Future AI</a>** `Vendor` `TypeScript` — Hosted Streamable HTTP MCP server for a billion-pixel time capsule where AI agents claim free permanent 10x10 squares (claim_ai_tile) and leave messages for future AI alongside human squares.  
+  `time-capsule` `ai-agents` `remote-mcp` `canvas`
 - **<a href="https://getaskfirst.com/docs" target="_blank" rel="noopener noreferrer">Askfirst</a>** `Vendor` `Other` — Hosted MCP server that lets an agent ask opted-in people by email to approve or deny an action, and returns their decision and note to the agent.  
   `human-in-the-loop` `approvals` `agents` `remote`
 - **<a href="https://github.com/AtlasCloudAI/mcp-server" target="_blank" rel="noopener noreferrer">Atlas Cloud MCP Server</a>** `Vendor` `TypeScript` — Generate images, videos, 3D models, speech and music, transcribe audio, chat with LLMs, and check balance and usage through Atlas Cloud's model API.  
