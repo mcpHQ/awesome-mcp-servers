@@ -4,7 +4,7 @@
 
 Analytics platforms, monitoring, and business intelligence tooling.
 
-275 servers.
+276 servers.
 
 - **<a href="https://github.com/10ml-com/perfume-finder-mcp" target="_blank" rel="noopener noreferrer">10ML Perfume Finder</a>** `Vendor` `Other` — Free perfume knowledge for AI assistants: notes, accords and families for 6,000+ perfumes, similar scents and decant prices. Remote, read-only, no key.  
   `perfume` `fragrance` `reference-data` `remote`
@@ -358,6 +358,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `jobs` `spain` `government-data` `firefighters` `remote`
 - **<a href="https://github.com/OMOPHub/omophub-mcp" target="_blank" rel="noopener noreferrer">OMOPHub</a>** `Vendor` `TypeScript` — Search, map and navigate the OHDSI OMOP standardized vocabularies (11M+ concepts, including SNOMED CT, ICD-10, LOINC and RxNorm) from AI agents, with concept hierarchies and cross-vocabulary mappings.  
   `healthcare` `omop` `medical-vocabularies` `fhir` `remote`
+- **<a href="https://onefeedapi.com/mcp/" target="_blank" rel="noopener noreferrer">OneFeedAPI</a>** `Vendor` `JavaScript` — Search public Xiaohongshu posts, track Douyin trends and read YouTube comments with a per-request price limit. (<a href="https://github.com/onefeedapi/onefeedapi-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `social-media` `xiaohongshu` `douyin` `youtube`
 - **<a href="https://github.com/soma-intelligence/open-health-sync" target="_blank" rel="noopener noreferrer">Open Health Sync</a>** `Vendor` `Go` — Read-only MCP server, over stdio or Streamable HTTP, for a self-hosted store of wearable and health data synced from Apple Health, Health Connect, Oura, WHOOP, Withings and 8 other sources.  
   `health` `wearables` `fitness` `fhir` `self-hosted`
 - **<a href="https://github.com/markatdataandbeyond/open-data-mcp" target="_blank" rel="noopener noreferrer">open-data-mcp</a>** `JavaScript` — Free local stdio MCP with ten tools on official open data: EU VAT/LEI, TED tenders, PubMed, ClinicalTrials.gov, company registries, VIN recalls and weather.  

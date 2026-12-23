@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1941 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1942 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1223,6 +1223,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [OffMedian](https://offmedian.com/agent): Find English and Chinese posts on X that outperform each creator’s usual reach and compare when topics trend in each language. (Other, vendor)
 - [Ojo de Fuego Radar](https://ojodefuego.com/ia): Read-only server for firefighter (bombero/SPEIS) public job calls in Spain: open calls, deadlines, official documents and approved posts not yet called; no account or API key. (Python, vendor)
 - [OMOPHub](https://github.com/OMOPHub/omophub-mcp): Search, map and navigate the OHDSI OMOP standardized vocabularies (11M+ concepts, including SNOMED CT, ICD-10, LOINC and RxNorm) from AI agents, with concept hierarchies and cross-vocabulary mappings. (TypeScript, vendor)
+- [OneFeedAPI](https://onefeedapi.com/mcp/): Search public Xiaohongshu posts, track Douyin trends and read YouTube comments with a per-request price limit. (JavaScript, vendor)
 - [Open Health Sync](https://github.com/soma-intelligence/open-health-sync): Read-only MCP server, over stdio or Streamable HTTP, for a self-hosted store of wearable and health data synced from Apple Health, Health Connect, Oura, WHOOP, Withings and 8 other sources. (Go, vendor)
 - [open-data-mcp](https://github.com/markatdataandbeyond/open-data-mcp): Free local stdio MCP with ten tools on official open data: EU VAT/LEI, TED tenders, PubMed, ClinicalTrials.gov, company registries, VIN recalls and weather. (JavaScript)
 - [OpenMapp](https://www.openmapp.com): Free remote MCP for a US Brazilian Jiu-Jitsu gym map: search 1,368 gyms across 664 cities for open mats, drop-in classes, weekly schedules, and visitor drop-in prices. (Other, vendor)
