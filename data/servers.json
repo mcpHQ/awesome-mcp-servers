@@ -18041,6 +18041,33 @@
     "backing": "vendor"
   },
   {
+    "name": "Nest",
+    "url": "https://nest.scales.baby/docs/",
+    "description": "Hosted personal organizer for weekly goals, tasks, focus sessions, promises and notes about people, with optional encryption that limits the AI to items you share.",
+    "category": "communication-and-productivity",
+    "language": "Other",
+    "provider": "SCALES",
+    "tags": [
+      "productivity",
+      "tasks",
+      "goals",
+      "focus-timer",
+      "remote"
+    ],
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://nest.scales.baby/mcp"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "verified": "2026-12-23",
+    "backing": "vendor"
+  },
+  {
     "name": "Korean Romanize",
     "url": "https://korean-romanize.pages.dev/mcp",
     "description": "Remote MCP server with one romanize tool that converts Korean Hangul addresses, place names and personal names to the official Revised Romanization of Korean; free and needs no account.",
