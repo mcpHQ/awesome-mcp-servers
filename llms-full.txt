@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1942 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -28613,6 +28613,21 @@ Edit existing video footage through an OAuth-authenticated MCP connection, revie
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://valmera.io/mcp/server
+
+### Very Good Downloader
+
+Search YouTube and the Deezer catalog and queue video and music downloads in VGD for Windows.
+
+- URL: https://github.com/Vivegass/very-good-downloader
+- Language: Rust
+- Provider: Vivegass
+- Backing: vendor
+- Tags: windows, video, music, downloads
+- Category: Utilities and Examples
+- Pricing: free
+- Transport: stdio
+- Auth: none
+- Install: vgd-mcp.exe undefined
 
 ### Video Background Remover (.ai)
 
