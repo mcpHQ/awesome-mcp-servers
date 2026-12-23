@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1941 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1942 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1887,6 +1887,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [ChessMoveCalc](https://chessmovecalc.com/mcp/): Remote MCP server with chess calculators: Elo rating change, win probability, performance rating, FEN validation and SAN move explanations. (PHP)
 - [Christian Pure](https://github.com/christianpure/connector): Written prayers for a need, Bible verses by subject, and Christian articles on faith and church history from christianpure.com. Free hosted read-only server, no key. (PHP, vendor)
 - [Chroma Audio](https://github.com/haidood/chroma-audio-mcp): Search 24 native Windows VST3/VST2 audio plugins (2 free forever), build DAW signal chains, calculate bundle quotes, and verify SHA-256 checksums across 6 read-only tools. (JavaScript, vendor)
+- [Claude Code Games](https://claudecodegames.com/mcp-server/): Find free browser games to play by genre, phone support or two players, get a game's controls and link, pick a random game or start a chat game such as 20 Questions; read-only, no sign-in. (JavaScript, vendor)
 - [ClockCC](https://clockcc.com/mcp-docs): Free, no-key remote MCP server for world time, time zones, DST, holidays, sun times and exchange rates. (Other, vendor)
 - [ComputeFirst](https://computefirst.net/docs): Hosted catalog of versioned, deterministic tools for exact math, CSV and JSON transforms, date math, text, hashing and identifier checks; search, then execute by id. No key. (JavaScript, vendor)
 - [cv.cm](https://cv.cm/en/api/): Hosted MCP server for cv.cm: search its free browser tools, tests and tutorials, and read its sourced rankings and public datasets in nine languages. (TypeScript, vendor)

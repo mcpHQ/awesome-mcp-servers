@@ -4,7 +4,7 @@
 
 Helpful utilities, templates, and starter servers for learning MCP.
 
-127 servers.
+128 servers.
 
 - **<a href="https://www.npmjs.com/package/@500toolbox/mcp" target="_blank" rel="noopener noreferrer">500Toolbox</a>** `Vendor` `JavaScript` — Hosted MCP server exposing 30 tools for PDF and image processing, file and data conversion, web and SEO checks, text and developer utilities, and calculators.  
   `pdf` `image-processing` `file-conversion` `seo` `calculators`
@@ -52,6 +52,8 @@ Helpful utilities, templates, and starter servers for learning MCP.
   `bible` `prayer` `christianity` `church-history` `remote`
 - **<a href="https://github.com/haidood/chroma-audio-mcp" target="_blank" rel="noopener noreferrer">Chroma Audio</a>** `Vendor` `JavaScript` — Search 24 native Windows VST3/VST2 audio plugins (2 free forever), build DAW signal chains, calculate bundle quotes, and verify SHA-256 checksums across 6 read-only tools.  
   `audio` `vst` `music-production` `remote`
+- **<a href="https://claudecodegames.com/mcp-server/" target="_blank" rel="noopener noreferrer">Claude Code Games</a>** `Vendor` `JavaScript` — Find free browser games to play by genre, phone support or two players, get a game's controls and link, pick a random game or start a chat game such as 20 Questions; read-only, no sign-in.  
+  `games` `browser-games` `entertainment` `remote`
 - **<a href="https://clockcc.com/mcp-docs" target="_blank" rel="noopener noreferrer">ClockCC</a>** `Vendor` `Other` — Free, no-key remote MCP server for world time, time zones, DST, holidays, sun times and exchange rates. (<a href="https://github.com/stagbar-vape/clockcc-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `time` `world-clock` `timezone` `holidays` `remote`
 - **<a href="https://computefirst.net/docs" target="_blank" rel="noopener noreferrer">ComputeFirst</a>** `Vendor` `JavaScript` — Hosted catalog of versioned, deterministic tools for exact math, CSV and JSON transforms, date math, text, hashing and identifier checks; search, then execute by id. No key.  
