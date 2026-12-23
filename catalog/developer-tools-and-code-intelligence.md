@@ -4,7 +4,7 @@
 
 Repositories, CI/CD, observability, and coding workflows for software teams.
 
-194 servers.
+195 servers.
 
 - **<a href="https://github.com/harness/mcp-server" target="_blank" rel="noopener noreferrer">Harness MCP Server</a>** `Vendor` `TypeScript` — Official Harness.io MCP server for CI/CD pipelines, deployments, GitOps, and platform engineering workflows.  
   `harness` `cicd` `devops`
@@ -154,6 +154,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `godot` `developer-tools` `code-intelligence` `claude` `cursor`
 - **<a href="https://gptenv-x402-catalog.defcronyke.workers.dev/" target="_blank" rel="noopener noreferrer">gptenv x402 Service Catalog</a>** `Vendor` `JavaScript` — Find deterministic data and release QA checks, inspect free worked examples, and get x402 purchase links for custom API results. (<a href="https://github.com/gptenv/x402-services" target="_blank" rel="noopener noreferrer">source</a>)  
   `qa` `data-validation` `x402` `remote`
+- **<a href="https://github.com/grft-dev/graftcode" target="_blank" rel="noopener noreferrer">Graftcode</a>** `Vendor` `Other` — Cross-language runtime where plain public methods built for frontend and microservice-to-microservice calls become callable via MCP out of the box, using the same approach across .NET, JVM, Node.js, Python, PHP, and Ruby.  
+  `mcp` `polyglot` `microservices` `devtools`
 - **<a href="https://grainulator.dev" target="_blank" rel="noopener noreferrer">Grainulator</a>** `JavaScript` — Local evidence and verification ledger for coding agents (Codex, Claude Code) with contradiction detection and test soundness loops. (<a href="https://github.com/grainulation/grainulator" target="_blank" rel="noopener noreferrer">source</a>)  
   `agents` `codex` `claude-code` `testing` `verification`
 - **<a href="https://gridrocket.dev/relay" target="_blank" rel="noopener noreferrer">GridRocket Relay</a>** `Vendor` `Other` — Official remote MCP server for GridRocket Relay: connect AI assistants to local Windows Delphi or Free Pascal compilers, upload source zips, run builds, and download artifacts; $9.99/mo or included with GridRocket servers.  

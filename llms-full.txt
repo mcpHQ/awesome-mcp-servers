@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1942 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -1477,6 +1477,18 @@ Find deterministic data and release QA checks, inspect free worked examples, and
 - Transport: streamable-http
 - Auth: none
 - Streamable HTTP endpoint: https://gptenv-x402-catalog.defcronyke.workers.dev/mcp
+
+### Graftcode
+
+Cross-language runtime where plain public methods built for frontend and microservice-to-microservice calls become callable via MCP out of the box, using the same approach across .NET, JVM, Node.js, Python, PHP, and Ruby.
+
+- URL: https://github.com/grft-dev/graftcode
+- Language: Other
+- Provider: Graftcode
+- Backing: vendor
+- Tags: mcp, polyglot, microservices, devtools
+- Category: Developer Tools and Code Intelligence
+- Pricing: free
 
 ### Grainulator
 

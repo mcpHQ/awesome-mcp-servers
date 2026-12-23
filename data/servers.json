@@ -23127,6 +23127,23 @@
     "backing": "vendor"
   },
   {
+    "name": "Graftcode",
+    "url": "https://github.com/grft-dev/graftcode",
+    "description": "Cross-language runtime where plain public methods built for frontend and microservice-to-microservice calls become callable via MCP out of the box, using the same approach across .NET, JVM, Node.js, Python, PHP, and Ruby.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Other",
+    "provider": "Graftcode",
+    "tags": [
+      "mcp",
+      "polyglot",
+      "microservices",
+      "devtools"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/grft-dev/graftcode",
+    "pricing": "free"
+  },
+  {
     "name": "Tentek Poster",
     "url": "https://tentekposter.ru",
     "description": "Draft, edit and publish posts on vc.ru, Habr and Dzen through a companion browser extension.",
