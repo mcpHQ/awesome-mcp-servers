@@ -24125,6 +24125,33 @@
     "backing": "vendor"
   },
   {
+    "name": "Tough Tongue AI",
+    "url": "https://app.toughtongueai.com/docs/mcp",
+    "description": "Build voice agents that take phone calls and meetings and roleplays that train people for hard conversations; read session transcripts and scores.",
+    "category": "communication-and-productivity",
+    "language": "Python",
+    "provider": "Tough Tongue AI",
+    "tags": [
+      "voice-agents",
+      "phone-calls",
+      "meeting-bots",
+      "roleplay",
+      "remote"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/tough-tongue/toughtongue-skills",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.toughtongueai.com/api/public/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "StayedLive",
     "url": "https://stayedlive.com/connect",
     "description": "24/7 website, competitor change, restock, and backlink takedown monitor.",
