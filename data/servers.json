@@ -23127,6 +23127,32 @@
     "backing": "vendor"
   },
   {
+    "name": "Eyepatch",
+    "url": "https://eyepatchads.com/mcp",
+    "description": "Hosted MCP server to research 1,532 tagged static Meta ads from 289 brands by angle, format and days live.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "Eyepatch",
+    "tags": [
+      "meta-ads",
+      "ad-research",
+      "creative-strategy",
+      "marketing",
+      "remote"
+    ],
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://eyepatchads.com/api/mcp"
+    },
+    "auth": [
+      "api-key",
+      "oauth"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Tentek Poster",
     "url": "https://tentekposter.ru",
     "description": "Draft, edit and publish posts on vc.ru, Habr and Dzen through a companion browser extension.",
