@@ -23311,6 +23311,34 @@
     ]
   },
   {
+    "name": "Photo Book – Fernscout",
+    "url": "https://books.fernscout.ch",
+    "description": "Make a printed photo book in the conversation: add photos, choose an idea, look through every page and order.",
+    "category": "utilities-and-examples",
+    "language": "Rust",
+    "provider": "Fernscout",
+    "tags": [
+      "photo-book",
+      "print",
+      "photos"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/severinlindenmann/fernscout-photo-book",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": [
+      {
+        "type": "streamable-http",
+        "url": "https://books.fernscout.ch/mcp"
+      }
+    ],
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "FoxPlug free tools",
     "url": "https://foxplug.com/tools/",
     "description": "14 keyless tools for shipping software: changelog from a GitHub repo, changelog grader, Show HN title check, pre-launch site check, launch directories, churn and downtime math. Fixed rules.",
