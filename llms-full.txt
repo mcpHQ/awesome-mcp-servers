@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1942 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -11490,6 +11490,22 @@ Remote MCP server for Shopify direct-mail postcard previews, win-back ROI estima
 - Transport: streamable-http
 - Verified: 2026-12-19
 - Streamable HTTP endpoint: https://touchdrop-studio-v3-829732776334.us-central1.run.app/mcp/b2b
+
+### Tough Tongue AI
+
+Build voice agents that take phone calls and meetings and roleplays that train people for hard conversations; read session transcripts and scores.
+
+- URL: https://app.toughtongueai.com/docs/mcp
+- Language: Python
+- Provider: Tough Tongue AI
+- Backing: vendor
+- Tags: voice-agents, phone-calls, meeting-bots, roleplay, remote
+- Category: Communication and Productivity
+- Repository: https://github.com/tough-tongue/toughtongue-skills
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://api.toughtongueai.com/api/public/mcp
 
 ### Ultra
 
