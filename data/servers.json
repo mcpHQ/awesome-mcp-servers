@@ -32940,6 +32940,30 @@
     "backing": "vendor"
   },
   {
+    "name": "Depot MCP Server",
+    "url": "https://depot.dev/docs/mcp",
+    "description": "Investigate failed builds, inspect CI runs, compare usage, and search Depot's documentation from an AI client.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Other",
+    "provider": "Depot",
+    "tags": [
+      "ci",
+      "docker-builds",
+      "github-actions",
+      "remote"
+    ],
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.depot.dev/mcp"
+    },
+    "backing": "vendor"
+  },
+  {
     "name": "Atlas Cloud MCP Server",
     "url": "https://github.com/AtlasCloudAI/mcp-server",
     "description": "Generate images, videos, 3D models, speech and music, transcribe audio, chat with LLMs, and check balance and usage through Atlas Cloud's model API.",
