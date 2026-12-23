@@ -28625,6 +28625,32 @@
     "backing": "vendor"
   },
   {
+    "name": "Claude Code Games",
+    "url": "https://claudecodegames.com/mcp-server/",
+    "description": "Find free browser games to play by genre, phone support or two players, get a game's controls and link, pick a random game or start a chat game such as 20 Questions; read-only, no sign-in.",
+    "category": "utilities-and-examples",
+    "language": "JavaScript",
+    "provider": "Claude Code Games",
+    "tags": [
+      "games",
+      "browser-games",
+      "entertainment",
+      "remote"
+    ],
+    "license": "proprietary",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://claudecodegames.com/mcp"
+    },
+    "backing": "vendor"
+  },
+  {
     "name": "Atto Wallet",
     "url": "https://github.com/attocash/integrations/tree/main/atto-mcp",
     "description": "Check ATTO balances, track incoming payments, and review transaction history locally, with optional owner-approved transfers.",
