@@ -4,7 +4,7 @@
 
 Analytics platforms, monitoring, and business intelligence tooling.
 
-275 servers.
+276 servers.
 
 - **<a href="https://github.com/10ml-com/perfume-finder-mcp" target="_blank" rel="noopener noreferrer">10ML Perfume Finder</a>** `Vendor` `Other` — Free perfume knowledge for AI assistants: notes, accords and families for 6,000+ perfumes, similar scents and decant prices. Remote, read-only, no key.  
   `perfume` `fragrance` `reference-data` `remote`
@@ -114,6 +114,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `video-editing` `creative-review` `remote`
 - **<a href="https://mcp.cygnixlabs.com" target="_blank" rel="noopener noreferrer">Cygnix SEO MCP</a>** `Vendor` `TypeScript` — Hosted SEO and AI-search (AEO) audits with guided top-5 fixes and a before/after re-audit, plus llms.txt, keyword and Search Console tools; free tier and paid plans. (<a href="https://github.com/cygnixlabs-cmd/cygnix-seo-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `seo` `aeo` `llms-txt` `audit` `remote`
+- **<a href="https://daftipul-actors.pages.dev/" target="_blank" rel="noopener noreferrer">DafTipul Studio GTM &amp; RAG Actors (Apify)</a>** `Other` — Hosted Apify MCP endpoint for five pay-per-event Actors: Shopify and WooCommerce store leads, B2B contact and tech-stack enrichment, Greenhouse, Lever and Ashby jobs, PDF to Markdown with RAG chunks, and website to Markdown. (<a href="https://github.com/omeir831/appify-gtm" target="_blank" rel="noopener noreferrer">source</a>)  
+  `apify` `lead-generation` `rag` `markdown` `remote`
 - **<a href="https://github.com/datadog-labs/mcp-server" target="_blank" rel="noopener noreferrer">Datadog MCP Server</a>** `Vendor` `Python` — Query metrics, logs, and monitors from Datadog via the official Datadog Labs MCP server.  
   `datadog` `metrics` `logs`
 - **<a href="https://github.com/dbt-labs/dbt-mcp" target="_blank" rel="noopener noreferrer">dbt MCP Server</a>** `Vendor` `Python` — Run dbt models, tests, and documentation workflows via MCP.  
