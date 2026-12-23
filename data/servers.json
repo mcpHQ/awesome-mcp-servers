@@ -23582,6 +23582,34 @@
     "license": "AGPL-3.0"
   },
   {
+    "name": "Runcrate",
+    "url": "https://www.runcrate.ai/mcp",
+    "description": "AI cloud MCP server to check live GPU pricing, launch and manage GPU instances, run jobs over SSH, manage volumes, and track spend.",
+    "category": "cloud-and-infrastructure",
+    "language": "TypeScript",
+    "provider": "Runcrate",
+    "tags": [
+      "gpu",
+      "cloud",
+      "infrastructure",
+      "ssh",
+      "compute"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/runcrateai/runcrate-mcp",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.runcrate.ai/mcp"
+    }
+  },
+  {
     "name": "ParcelPermit",
     "url": "https://parcelpermit.com/docs",
     "description": "Free hosted read-only MCP server for public US municipal building permit lookups, contractor filing histories, and zoning summaries across major US metros.",
