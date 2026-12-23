@@ -18725,6 +18725,32 @@
     "backing": "vendor"
   },
   {
+    "name": "Otobiz",
+    "url": "https://otobiz.ai/docs/mcp",
+    "description": "Hosted server for social media automation: set up auto DMs, schedule posts and answer DMs and comments in one inbox across 15+ platforms.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "Otobiz",
+    "tags": [
+      "social-media",
+      "scheduling",
+      "marketing",
+      "remote",
+      "oauth"
+    ],
+    "license": "proprietary",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.otobiz.ai"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Salesforce MCP Server",
     "url": "https://github.com/salesforcecli/mcp",
     "description": "Query Salesforce CRM records and manage business workflows.",
