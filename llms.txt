@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1941 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1942 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1168,6 +1168,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Influencer Change Monitor MCP](https://github.com/mambalabsdev/mcp-creator-change-monitor): A named list of creator handles in, one row per change since the previous run out. (TypeScript, vendor)
 - [Influencer Finder MCP](https://github.com/mambalabsdev/mcp-creator-finder): Keywords or a curated niche in, influencer handles out, one flat row per creator per platform. (TypeScript, vendor)
 - [Influencer Talent Agency Lookup MCP](https://github.com/mambalabsdev/mcp-talent-agency-lookup): Creator handles in, the talent agency behind each one out, or an agency in, its public roster out. (TypeScript, vendor)
+- [Influtics](https://github.com/Influtics/influtics-plugin): Influencer marketing analytics across 11 social platforms: track videos and creator profiles, real-time and historical stats with daily increments, campaigns and shared reports. (Other, vendor)
 - [Instagram Content Test Planner](https://apify.com/apifmcpfactory/htf-instagram-discovery): Compare two public Instagram feeds, plan format tests and review three post pairs after publishing. (Other)
 - [Instagram Facebook Brand Presence Mapper MCP](https://github.com/mambalabsdev/mcp-meta-brand-presence-mapper): Resolve a company domain to its Instagram, Threads and Facebook accounts with follower and post counts. (TypeScript, vendor)
 - [Instaseer MCP](https://github.com/singaporeandurian/instaseer-mcp): Compare saved Instagram reports, inspect posts behind engagement changes, and prepare research requests for the account owner to review. (JavaScript, vendor)

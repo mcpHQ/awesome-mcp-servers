@@ -4,7 +4,7 @@
 
 Analytics platforms, monitoring, and business intelligence tooling.
 
-275 servers.
+276 servers.
 
 - **<a href="https://github.com/10ml-com/perfume-finder-mcp" target="_blank" rel="noopener noreferrer">10ML Perfume Finder</a>** `Vendor` `Other` — Free perfume knowledge for AI assistants: notes, accords and families for 6,000+ perfumes, similar scents and decant prices. Remote, read-only, no key.  
   `perfume` `fragrance` `reference-data` `remote`
@@ -248,6 +248,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `creator` `finder` `apify` `mamba-labs`
 - **<a href="https://github.com/mambalabsdev/mcp-talent-agency-lookup" target="_blank" rel="noopener noreferrer">Influencer Talent Agency Lookup MCP</a>** `Vendor` `TypeScript` — Creator handles in, the talent agency behind each one out, or an agency in, its public roster out.  
   `talent` `agency` `lookup` `apify` `mamba-labs`
+- **<a href="https://github.com/Influtics/influtics-plugin" target="_blank" rel="noopener noreferrer">Influtics</a>** `Vendor` `Other` — Influencer marketing analytics across 11 social platforms: track videos and creator profiles, real-time and historical stats with daily increments, campaigns and shared reports.  
+  `influencer-marketing` `analytics` `social-media` `remote`
 - **<a href="https://apify.com/apifmcpfactory/htf-instagram-discovery" target="_blank" rel="noopener noreferrer">Instagram Content Test Planner</a>** `Other` — Compare two public Instagram feeds, plan format tests and review three post pairs after publishing.  
   `instagram` `content-testing` `remote`
 - **<a href="https://github.com/mambalabsdev/mcp-meta-brand-presence-mapper" target="_blank" rel="noopener noreferrer">Instagram Facebook Brand Presence Mapper MCP</a>** `Vendor` `TypeScript` — Resolve a company domain to its Instagram, Threads and Facebook accounts with follower and post counts.  
