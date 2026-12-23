@@ -16786,6 +16786,31 @@
     "backing": "vendor"
   },
   {
+    "name": "ArabyHost Domains",
+    "url": "https://arabyhost.com/en/guides/search-domain-with-ai/",
+    "description": "Checks live whether a domain name is free, with its first-year, renewal and transfer price in Egyptian pounds, Saudi riyals or US dollars, and lists ArabyHost's hosting plans. Read-only.",
+    "category": "cloud-and-infrastructure",
+    "language": "PHP",
+    "provider": "ArabyHost",
+    "tags": [
+      "domains",
+      "hosting",
+      "egypt",
+      "remote"
+    ],
+    "repository": "https://github.com/arabyhost/arabyhost-domains-mcp",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://panel.arabyhost.com/mcp/domains"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "OpenData Best Web Data",
     "url": "https://github.com/kaneliu120/opendata-best-web-data-mcp",
     "description": "Remote MCP server with 298 tools for real-time structured data from 170 public websites (ecommerce, travel, jobs, real estate, local business). Pay per call in USDC via x402, priced per row; no account or API key.",
@@ -30578,6 +30603,32 @@
       "security"
     ],
     "repository": "https://github.com/hashicorp/vault-mcp-server",
+    "backing": "vendor"
+  },
+  {
+    "name": "ArabyHost Hosting",
+    "url": "https://arabyhost.com/en/ai/",
+    "description": "Manages an ArabyHost cPanel hosting account: files, databases, DNS records, email, SSL and WordPress. The customer chooses the site it can reach and whether it may only read or also change things.",
+    "category": "cloud-and-infrastructure",
+    "language": "PHP",
+    "provider": "ArabyHost",
+    "tags": [
+      "hosting",
+      "cpanel",
+      "wordpress",
+      "dns",
+      "remote"
+    ],
+    "repository": "https://github.com/arabyhost/arabyhost-mcp",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://panel.arabyhost.com/mcp"
+    },
+    "auth": [
+      "oauth"
+    ],
     "backing": "vendor"
   },
   {

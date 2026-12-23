@@ -4,7 +4,7 @@
 
 Manage cloud resources, deploy services, and operate infrastructure.
 
-61 servers.
+63 servers.
 
 - **<a href="https://www.12hpy.com/mcp?utm_source=mcphq&amp;utm_medium=list&amp;utm_campaign=listings-2026-11" target="_blank" rel="noopener noreferrer">12happy</a>** `Vendor` `TypeScript` — Manage 12happy uptime monitoring from an AI assistant: create monitors, read incidents, uptime and response times, and open maintenance windows. (<a href="https://github.com/12happyhq/12happy-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `uptime` `monitoring` `status` `incidents`
@@ -16,6 +16,10 @@ Manage cloud resources, deploy services, and operate infrastructure.
   `uptime` `monitoring` `status` `incidents`
 - **<a href="https://github.com/apidly-ltd/apidly-mcp" target="_blank" rel="noopener noreferrer">Apidly MCP Server</a>** `TypeScript` — Manages Apidly, the AI developer platform, from an AI assistant; read-only by default, with optional writes.  
   `gpu` `cloud` `infrastructure`
+- **<a href="https://arabyhost.com/en/guides/search-domain-with-ai/" target="_blank" rel="noopener noreferrer">ArabyHost Domains</a>** `Vendor` `PHP` — Checks live whether a domain name is free, with its first-year, renewal and transfer price in Egyptian pounds, Saudi riyals or US dollars, and lists ArabyHost's hosting plans. Read-only. (<a href="https://github.com/arabyhost/arabyhost-domains-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `domains` `hosting` `egypt` `remote`
+- **<a href="https://arabyhost.com/en/ai/" target="_blank" rel="noopener noreferrer">ArabyHost Hosting</a>** `Vendor` `PHP` — Manages an ArabyHost cPanel hosting account: files, databases, DNS records, email, SSL and WordPress. The customer chooses the site it can reach and whether it may only read or also change things. (<a href="https://github.com/arabyhost/arabyhost-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `hosting` `cpanel` `wordpress` `dns` `remote`
 - **<a href="https://ausca.com/docs/mcp/" target="_blank" rel="noopener noreferrer">Ausca</a>** `Vendor` `Go` — Discover metered OCR, transcription, browser and receive-only inbox services; paid invocations require x402 payment authority and return receipts.  
   `x402` `ocr` `transcription` `browser-automation` `agent-infrastructure`
 - **<a href="https://github.com/alexei-led/aws-mcp-server" target="_blank" rel="noopener noreferrer">AWS MCP Server</a>** `Python` — Execute AWS CLI commands safely in a containerized environment.  
