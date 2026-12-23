@@ -48497,5 +48497,33 @@
       "none"
     ],
     "backing": "vendor"
+  },
+  {
+    "name": "Recupero Ariane",
+    "url": "https://recupero.io/terminal.html",
+    "description": "Stateless read-only multi-chain blockchain forensics MCP server with 15 tools for OFAC/EU/UKSL sanctions screening, phishing/ENS OSINT, bridge decoding, and STIX 2.1 export.",
+    "category": "security-and-identity",
+    "language": "Other",
+    "provider": "Recupero",
+    "tags": [
+      "blockchain-forensics",
+      "sanctions",
+      "threat-intel",
+      "osint",
+      "remote"
+    ],
+    "repository": "https://github.com/DONJELESEIN/recupero-ariane-skills",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://recupero.io/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ],
+    "backing": "vendor"
   }
 ]
