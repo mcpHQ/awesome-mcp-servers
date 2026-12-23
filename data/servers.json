@@ -22401,6 +22401,34 @@
     "backing": "vendor"
   },
   {
+    "name": "mcp-tool-lint",
+    "url": "https://github.com/tidybytetools/mcp-tool-lint",
+    "description": "Lints MCP tool definitions for broken JSON schemas, missing descriptions, missing safety annotations, prompt-injection text and token cost, with a 0-100 score and SARIF output; CLI plus a local stdio MCP server.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Python",
+    "provider": "Community",
+    "tags": [
+      "linting",
+      "tool-schemas",
+      "security",
+      "tokens"
+    ],
+    "repository": "https://github.com/tidybytetools/mcp-tool-lint",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "pip",
+      "package": "mcp-tool-lint"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "community"
+  },
+  {
     "name": "TwoCut Calculators",
     "url": "https://github.com/okyono4747/twocut-calculators-mcp",
     "description": "Hosted MCP server with 33 read-only construction and DIY material quantity calculators (concrete, gravel, mulch, pavers, drywall, tile, paint, roofing, deck, stairs) that return worked steps and a calculator link.",

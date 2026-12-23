@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1941 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1942 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -177,6 +177,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [mcp-code-mode](https://github.com/sontoriyama/mcp-code-mode): Zero-dependency MCP Code Mode bridge (stdio + Streamable HTTP/SSE, Node.js >=20 & Bun) that collapses upstream MCP servers into run_code + read_spill and batches MCP or CLI calls in one turn. (JavaScript)
 - [mcp-pool](https://github.com/yuzu-octopus/mcp-pool): MCP Key Pool Proxy — pool multiple API keys across upstream MCP servers to distribute rate limits. One subprocess per pool, lazy failover, per-key cooldown. (TypeScript)
 - [mcp-probe-kit](https://github.com/mybolide/mcp-probe-kit): Spec-driven dev workflow MCP server: start_feature/start_bugfix orchestration, resumable plans, a converge gate requiring requirements, spec, test and review evidence, and cross-session history. Install with npx -y mcp-probe-kit@latest. (TypeScript)
+- [mcp-tool-lint](https://github.com/tidybytetools/mcp-tool-lint): Lints MCP tool definitions for broken JSON schemas, missing descriptions, missing safety annotations, prompt-injection text and token cost, with a 0-100 score and SARIF output; CLI plus a local stdio MCP server. (Python)
 - [MCPfinder](https://mcpfinder.dev/): MCP server that finds MCP servers: searches the Official MCP Registry and Glama, shows trust signals for each candidate, and writes the client install config. Local stdio via npx, or hosted Streamable HTTP. (JavaScript)
 - [mcpserverlist-mcp](https://github.com/sudomichael/mcpserverlist-mcp): Check if your MCP server is ready for MCP directories, then get it submitted and keep every listing up to date. (TypeScript, vendor)
 - [minecraftkit](https://github.com/SalyyS1/minecraftkit): Offline Minecraft Paper, Folia, Gradle build, pack overlay, and RPG plugin API catalog MCP server with Folia migration and server log diagnostics. (Python)

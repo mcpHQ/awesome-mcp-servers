@@ -4,7 +4,7 @@
 
 Repositories, CI/CD, observability, and coding workflows for software teams.
 
-194 servers.
+195 servers.
 
 - **<a href="https://github.com/harness/mcp-server" target="_blank" rel="noopener noreferrer">Harness MCP Server</a>** `Vendor` `TypeScript` — Official Harness.io MCP server for CI/CD pipelines, deployments, GitOps, and platform engineering workflows.  
   `harness` `cicd` `devops`
@@ -224,6 +224,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `mcp` `proxy` `pool` `api-keys` `rate-limiting`
 - **<a href="https://github.com/mybolide/mcp-probe-kit" target="_blank" rel="noopener noreferrer">mcp-probe-kit</a>** `TypeScript` — Spec-driven dev workflow MCP server: start_feature/start_bugfix orchestration, resumable plans, a converge gate requiring requirements, spec, test and review evidence, and cross-session history. Install with npx -y mcp-probe-kit@latest.  
   `spec-driven-development` `workflow` `coding-agents` `npm`
+- **<a href="https://github.com/tidybytetools/mcp-tool-lint" target="_blank" rel="noopener noreferrer">mcp-tool-lint</a>** `Python` — Lints MCP tool definitions for broken JSON schemas, missing descriptions, missing safety annotations, prompt-injection text and token cost, with a 0-100 score and SARIF output; CLI plus a local stdio MCP server.  
+  `linting` `tool-schemas` `security` `tokens`
 - **<a href="https://mcpfinder.dev/" target="_blank" rel="noopener noreferrer">MCPfinder</a>** `JavaScript` — MCP server that finds MCP servers: searches the Official MCP Registry and Glama, shows trust signals for each candidate, and writes the client install config. Local stdio via npx, or hosted Streamable HTTP. (<a href="https://github.com/mcpfinder/mcpfinder" target="_blank" rel="noopener noreferrer">source</a>)  
   `discovery` `registry` `search` `install-config` `devtools`
 - **<a href="https://github.com/sudomichael/mcpserverlist-mcp" target="_blank" rel="noopener noreferrer">mcpserverlist-mcp</a>** `Vendor` `TypeScript` — Check if your MCP server is ready for MCP directories, then get it submitted and keep every listing up to date.  
