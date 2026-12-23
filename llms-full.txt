@@ -13970,9 +13970,8 @@ RememberStack is Apache-2.0 open-source memory infrastructure for AI agents.
 - Tags: agent-memory, self-hosted, citations, knowledge-base
 - Category: AI, Agents, and Memory
 - License: Apache-2.0
-- Pricing: free
 - Transport: stdio, streamable-http
-- Install: pip remember
+- Install: remember mcp
 
 ### Remembrance
 

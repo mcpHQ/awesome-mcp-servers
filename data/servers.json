@@ -23681,14 +23681,13 @@
     "backing": "vendor",
     "repository": "https://github.com/writeitai/remember-stack",
     "license": "Apache-2.0",
-    "pricing": "free",
     "transport": [
       "stdio",
       "streamable-http"
     ],
     "install": {
-      "command": "pip",
-      "package": "remember"
+      "command": "remember",
+      "package": "mcp"
     }
   },
   {
