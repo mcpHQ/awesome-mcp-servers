@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1943 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -7868,6 +7868,23 @@ Search and read NetEase 163 Mail on Windows without changing unread flags, with 
 - Category: Communication and Productivity
 - Transport: stdio
 - Verified: 2026-12-19
+
+### A1 Lane
+
+Schedule, publish, and verify social posts and video across 12 platforms, plus 6 community connectors, with post-publish delivery receipts and workspace approval controls.
+
+- URL: https://docs.a1lane.ai/mcp/overview
+- Language: Other
+- Provider: A1 Lane
+- Backing: vendor
+- Tags: social-media, scheduling, publishing, remote, oauth
+- Category: Communication and Productivity
+- Repository: https://github.com/a1lane/a1lane-mcp
+- License: MIT
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://a1lane.ai/mcp/v1
 
 ### ACQ
 
@@ -21604,6 +21621,23 @@ Preview a fictional crypto cost-basis CSV and request a quote for a FIFO workpap
 - Auth: none
 - Verified: 2026-12-05
 - Streamable HTTP endpoint: https://kcbsolutions.org/x402/mcp
+
+### ChargebackDesk
+
+Respond to Stripe chargebacks and disputes before the deadline: see each dispute, gather evidence from your own records, and review the response. Responses are sent only from the ChargebackDesk website, by your tap or Autopilot.
+
+- URL: https://thechargebackdesk.com/assistants/mcp
+- Language: Other
+- Provider: ChargebackDesk
+- Backing: vendor
+- Tags: stripe, chargebacks, disputes, payments, remote
+- Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/dheerajitbhu/chargebackdesk-plugin
+- License: MIT
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://app.thechargebackdesk.com/mcp
 
 ### CheapCarRent search
 

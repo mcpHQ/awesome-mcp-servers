@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-421 servers.
+422 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -160,6 +160,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `ecommerce` `video` `marketing` `remote` `oauth`
 - **<a href="https://kcbsolutions.org/x402/mcp-guide" target="_blank" rel="noopener noreferrer">ChainIQ Crypto Cost Basis</a>** `Vendor` `Other` — Preview a fictional crypto cost-basis CSV and request a quote for a FIFO workpaper from supplied USD spot fills, with optional x402 checkout on Base.  
   `crypto` `cost-basis` `tax` `x402` `remote`
+- **<a href="https://thechargebackdesk.com/assistants/mcp" target="_blank" rel="noopener noreferrer">ChargebackDesk</a>** `Vendor` `Other` — Respond to Stripe chargebacks and disputes before the deadline: see each dispute, gather evidence from your own records, and review the response. Responses are sent only from the ChargebackDesk website, by your tap or Autopilot. (<a href="https://github.com/dheerajitbhu/chargebackdesk-plugin" target="_blank" rel="noopener noreferrer">source</a>)  
+  `stripe` `chargebacks` `disputes` `payments` `remote`
 - **<a href="https://cheapcarent.com/developers" target="_blank" rel="noopener noreferrer">CheapCarRent search</a>** `Vendor` `JavaScript` — Read-only remote MCP server that lists CheapCarRent pickup cities and airports and searches live car rental offers from local rental companies (15,000 pickup points in 46 countries). (<a href="https://github.com/aleksandrjefimov4-crypto/cheapcarent-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `car-rental` `travel` `search`
 - **<a href="https://github.com/GoodOutcomes/checkout-outcome-index" target="_blank" rel="noopener noreferrer">Checkout Outcome Index</a>** `JavaScript` — Read-only MCP server and JSON API for a 32-store US retailer guest-checkout reachability index, with check_checkout and list_stores tools.  

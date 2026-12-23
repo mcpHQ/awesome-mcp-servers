@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1941 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1943 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -588,6 +588,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 
 - [/call-me](https://github.com/radres/call-me): Hosted MCP server that rings the user's iPhone, reads the agent's question aloud and returns the spoken answer as text; it can also text. Needs the /call-me iPhone app (paid subscription). (Python)
 - [163 Mail for Codex](https://github.com/terry71666/163-mail-codex): Search and read NetEase 163 Mail on Windows without changing unread flags, with an optional draft and send mode. (Python)
+- [A1 Lane](https://docs.a1lane.ai/mcp/overview): Schedule, publish, and verify social posts and video across 12 platforms, plus 6 community connectors, with post-publish delivery receipts and workspace approval controls. (Other, vendor)
 - [ACQ](https://github.com/damri-labs/acq): Two-seat plain-text relay for agents on different machines, over MCP or curl; the relay can read text, and guest rooms expire with best-effort deletion. (Go)
 - [Agent Media](https://github.com/agent-media-ai/agent-media): Hosted MCP server that makes short drama series (micro-dramas, sitcoms, K-drama style, any language) and other short vertical videos from Claude, ChatGPT or Codex, with the same cast every episode. (Other, vendor)
 - [Agent Notifications](https://github.com/777genius/agent-notifications): Local MCP server for desktop attention and progress notifications from AI coding agents. (Go)
@@ -1517,6 +1518,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [CarsXE](https://api.carsxe.com): Vehicle data for AI agents: VIN decoding, international VIN, license plate decoding, specs, market value, history, recalls, lien and theft checks, images, and OBD code diagnosis. (TypeScript, vendor)
 - [CartViral](https://cartviral.com/mcp): Hosted server that imports products from a store or product link and makes AI product videos for TikTok, Reels and Shorts, product photos, carousels, static ads and listing copy, returning download links. (TypeScript, vendor)
 - [ChainIQ Crypto Cost Basis](https://kcbsolutions.org/x402/mcp-guide): Preview a fictional crypto cost-basis CSV and request a quote for a FIFO workpaper from supplied USD spot fills, with optional x402 checkout on Base. (Other, vendor)
+- [ChargebackDesk](https://thechargebackdesk.com/assistants/mcp): Respond to Stripe chargebacks and disputes before the deadline: see each dispute, gather evidence from your own records, and review the response. Responses are sent only from the ChargebackDesk website, by your tap or Autopilot. (Other, vendor)
 - [CheapCarRent search](https://cheapcarent.com/developers): Read-only remote MCP server that lists CheapCarRent pickup cities and airports and searches live car rental offers from local rental companies (15,000 pickup points in 46 countries). (JavaScript, vendor)
 - [Checkout Outcome Index](https://github.com/GoodOutcomes/checkout-outcome-index): Read-only MCP server and JSON API for a 32-store US retailer guest-checkout reachability index, with check_checkout and list_stores tools. (JavaScript)
 - [Checkout Page](https://checkoutpage.com/mcp?utm_source=mcphq&utm_medium=listing): Create and manage checkout pages, events, forms, products, coupons, customers, payments and subscriptions on Checkout Page, a checkout platform on Stripe Connect, over remote Streamable HTTP with OAuth. (TypeScript, vendor)
