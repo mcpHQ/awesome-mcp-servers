@@ -4,7 +4,7 @@
 
 LLM bridges, agent orchestration, RAG, and persistent memory layers.
 
-188 servers.
+189 servers.
 
 - **<a href="https://docs.60db.ai/mcp-server/introduction" target="_blank" rel="noopener noreferrer">60db MCP</a>** `Vendor` `TypeScript` — Text-to-speech, speech-to-text with speaker diarization, voice cloning, persistent agent memory with document upload, and usage tracking for the 60db voice AI platform. (<a href="https://github.com/60db-ai/mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `voice` `text-to-speech` `speech-to-text` `memory` `remote`
@@ -358,6 +358,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `video` `avatars` `ads` `remote`
 - **<a href="https://github.com/ChrystianSchutz/ThreadShelf" target="_blank" rel="noopener noreferrer">ThreadShelf</a>** `TypeScript` — Local-first archive with semantic and exact search over exported ChatGPT, Claude, Google AI Studio, OpenRouter, LM Studio and Grok chats, with tools to list collections, search and read full threads.  
   `memory` `chat-history` `semantic-search` `local-first`
+- **<a href="https://github.com/shipofficial/together-mcp" target="_blank" rel="noopener noreferrer">Together AI MCP (ShipOfficial)</a>** `Python` — Unofficial hosted Together AI MCP server with 22 curated, safety-annotated tools for usage, fine-tuning jobs, files, batch jobs, evaluations and dedicated deployments.  
+  `together-ai` `fine-tuning` `batch-jobs` `remote`
 - **<a href="https://tunesizzle.com/connect" target="_blank" rel="noopener noreferrer">TuneSizzle</a>** `Vendor` `Other` — Official remote MCP server for TuneSizzle: generate AI songs and music videos, search the public catalog, read lyrics and style tags, and manage your library; 100 free credits on signup, plans from $10/mo.  
   `music-generation` `audio` `music-video` `remote` `oauth`
 - **<a href="https://github.com/ValorBrain/valorbrain-cli" target="_blank" rel="noopener noreferrer">ValorBrain</a>** `JavaScript` — Shared memory for AI agent teams over MCP: dated facts, handoffs and reusable context across agents.  

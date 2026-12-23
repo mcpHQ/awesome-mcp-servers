@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1948 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -14384,6 +14384,23 @@ Local-first archive with semantic and exact search over exported ChatGPT, Claude
 - Transport: stdio
 - Auth: none
 
+### Together AI MCP (ShipOfficial)
+
+Unofficial hosted Together AI MCP server with 22 curated, safety-annotated tools for usage, fine-tuning jobs, files, batch jobs, evaluations and dedicated deployments.
+
+- URL: https://github.com/shipofficial/together-mcp
+- Language: Python
+- Provider: ShipOfficial
+- Backing: community
+- Tags: together-ai, fine-tuning, batch-jobs, remote
+- Category: AI, Agents, and Memory
+- License: MIT
+- Pricing: free
+- Transport: stdio, streamable-http
+- Auth: none, api-key
+- Install: uvx git+https://github.com/shipofficial/together-mcp
+- Streamable HTTP endpoint: https://mcp.shipofficial.dev/together/mcp
+
 ### TuneSizzle
 
 Official remote MCP server for TuneSizzle: generate AI songs and music videos, search the public catalog, read lyrics and style tags, and manage your library; 100 free credits on signup, plans from $10/mo.
@@ -21289,6 +21306,23 @@ Pay-per-call agent tools paid in USDC on Solana over x402, no account or API key
 - Auth: api-key
 - Streamable HTTP endpoint: https://bilbop-x402-mcp.watchdogsfreak.workers.dev/mcp
 
+### Billbee MCP (ShipOfficial)
+
+Unofficial hosted Billbee MCP server with 21 curated, safety-annotated tools for multichannel orders, invoices, products, stock, customers and shipments.
+
+- URL: https://github.com/shipofficial/billbee-mcp
+- Language: Python
+- Provider: ShipOfficial
+- Backing: community
+- Tags: billbee, e-commerce, orders, invoices, remote
+- Category: Finance, Commerce, and Business Apps
+- License: MIT
+- Pricing: free
+- Transport: stdio, streamable-http
+- Auth: none, api-key
+- Install: uvx git+https://github.com/shipofficial/billbee-mcp
+- Streamable HTTP endpoint: https://mcp.shipofficial.dev/billbee/mcp
+
 ### Billstride
 
 Hosted OAuth MCP server to create, send and track invoices from a conversation, chase overdue payments, see revenue, and export e-invoices (ZUGFeRD, XRechnung) and DATEV; open sign-up, first invoice free.
@@ -21747,6 +21781,23 @@ Crypto market data for 12,000+ coins: prices, tickers, exchanges and markets, hi
 - Install: npx @coinpaprika/mcp
 - Verified: 2026-12-04
 - Streamable HTTP endpoint: https://mcp.coinpaprika.com/streamable-http
+
+### Column MCP (ShipOfficial)
+
+Unofficial hosted Column MCP server with 22 curated, safety-annotated tools for bank accounts, counterparties, and ACH, wire and book transfers.
+
+- URL: https://github.com/shipofficial/column-mcp
+- Language: Python
+- Provider: ShipOfficial
+- Backing: community
+- Tags: column, banking, payments, remote
+- Category: Finance, Commerce, and Business Apps
+- License: MIT
+- Pricing: free
+- Transport: stdio, streamable-http
+- Auth: none, api-key
+- Install: uvx git+https://github.com/shipofficial/column-mcp
+- Streamable HTTP endpoint: https://mcp.shipofficial.dev/column/mcp
 
 ### Common Room Booking Platform
 
@@ -22809,6 +22860,23 @@ Same-day local flower delivery arranged directly with top-rated neighborhood flo
 - Auth: oauth
 - Streamable HTTP endpoint: https://floristdrop.com/mcp
 
+### Flutterwave MCP (ShipOfficial)
+
+Unofficial hosted Flutterwave MCP server with 22 curated, safety-annotated tools for payments, refunds, settlements, payouts and wallet balances.
+
+- URL: https://github.com/shipofficial/flutterwave-mcp
+- Language: Python
+- Provider: ShipOfficial
+- Backing: community
+- Tags: flutterwave, payments, refunds, remote
+- Category: Finance, Commerce, and Business Apps
+- License: MIT
+- Pricing: free
+- Transport: stdio, streamable-http
+- Auth: none, api-key
+- Install: uvx git+https://github.com/shipofficial/flutterwave-mcp
+- Streamable HTTP endpoint: https://mcp.shipofficial.dev/flutterwave/mcp
+
 ### Flypify
 
 Hosted MCP server for e-commerce: find TikTok Shop products that are already selling and their ads, match suppliers, build stores, run split tests and set up Meta ad campaigns. Paid plan required.
@@ -23402,6 +23470,23 @@ Find travel eSIM plans for about 200 places, compare brands' prices, check a pho
 - Transport: streamable-http
 - Auth: none
 - Streamable HTTP endpoint: https://inboxesim.com/mcp/claude
+
+### Increase MCP (ShipOfficial)
+
+Unofficial hosted Increase MCP server with 22 curated, safety-annotated tools for accounts, balances, transactions, and ACH and wire transfers.
+
+- URL: https://github.com/shipofficial/increase-mcp
+- Language: Python
+- Provider: ShipOfficial
+- Backing: community
+- Tags: increase, banking, payments, remote
+- Category: Finance, Commerce, and Business Apps
+- License: MIT
+- Pricing: free
+- Transport: stdio, streamable-http
+- Auth: none, api-key
+- Install: uvx git+https://github.com/shipofficial/increase-mcp
+- Streamable HTTP endpoint: https://mcp.shipofficial.dev/increase/mcp
 
 ### IndieCRM
 
@@ -24907,6 +24992,23 @@ Direct-publisher guest posts backed by 12-month live escrow.
 - Auth: oauth
 - Streamable HTTP endpoint: https://postescrow.com/mcp
 
+### Printful MCP (ShipOfficial)
+
+Unofficial hosted Printful MCP server with 21 curated, safety-annotated tools for the print-on-demand catalog, store products, orders, shipping rates and cost estimates.
+
+- URL: https://github.com/shipofficial/printful-mcp
+- Language: Python
+- Provider: ShipOfficial
+- Backing: community
+- Tags: printful, print-on-demand, e-commerce, remote
+- Category: Finance, Commerce, and Business Apps
+- License: MIT
+- Pricing: free
+- Transport: stdio, streamable-http
+- Auth: none, api-key
+- Install: uvx git+https://github.com/shipofficial/printful-mcp
+- Streamable HTTP endpoint: https://mcp.shipofficial.dev/printful/mcp
+
 ### Product Metrics
 
 Connect ecommerce stores and ad channels, check tracking, set up profit bidding, and manage product segmentation.
@@ -25405,6 +25507,23 @@ Local server that estimates Japanese income tax and resident tax for tax year 20
 - Pricing: free
 - Transport: stdio
 - Auth: none
+
+### sevDesk MCP (ShipOfficial)
+
+Unofficial hosted sevDesk MCP server with 22 curated, safety-annotated tools for contacts, invoices, vouchers, bank transactions and products.
+
+- URL: https://github.com/shipofficial/sevdesk-mcp
+- Language: Python
+- Provider: ShipOfficial
+- Backing: community
+- Tags: sevdesk, accounting, invoices, remote
+- Category: Finance, Commerce, and Business Apps
+- License: MIT
+- Pricing: free
+- Transport: stdio, streamable-http
+- Auth: none, api-key
+- Install: uvx git+https://github.com/shipofficial/sevdesk-mcp
+- Streamable HTTP endpoint: https://mcp.shipofficial.dev/sevdesk/mcp
 
 ### ShipFunnels
 
