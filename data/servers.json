@@ -18041,6 +18041,35 @@
     "backing": "vendor"
   },
   {
+    "name": "Heleket Invoice Archive MCP",
+    "url": "https://github.com/turnazeynep081/heleket-invoice-mcp",
+    "description": "MCP server for a third-party legacy Heleket invoice gateway: mints a USDT TRC-20 invoice link without an account and verifies webhook signatures offline.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "Community",
+    "tags": [
+      "payments",
+      "crypto",
+      "usdt",
+      "invoices",
+      "webhooks"
+    ],
+    "official": false,
+    "repository": "https://github.com/turnazeynep081/heleket-invoice-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "mcp-heleket-invoice-archive"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Korean Romanize",
     "url": "https://korean-romanize.pages.dev/mcp",
     "description": "Remote MCP server with one romanize tool that converts Korean Hangul addresses, place names and personal names to the official Revised Romanization of Korean; free and needs no account.",
