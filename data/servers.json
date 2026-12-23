@@ -9209,6 +9209,32 @@
     "backing": "vendor"
   },
   {
+    "name": "FindCheaperUAE",
+    "url": "https://findcheaperuae.com/ai.html",
+    "description": "Official read-only price comparison for the UAE: product search across 94 online stores, every store's price for one product, totals with delivery, price history, deals and promo codes; no API key.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "C#",
+    "provider": "FindCheaperUAE",
+    "tags": [
+      "price-comparison",
+      "shopping",
+      "ecommerce",
+      "uae",
+      "remote"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://findcheaperuae.com/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "pricing": "free",
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Nameidea MCP",
     "url": "https://nameideahub.com/developers/mcp/",
     "description": "Search a 3,000-record subset of 2010 U.S. Census surname data and retrieve curated surname records with source links.",

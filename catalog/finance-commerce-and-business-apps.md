@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-421 servers.
+422 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -298,6 +298,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `finance` `stock-market` `trading` `quant` `remote`
 - **<a href="https://d5ddkcpsmc9uets0n8s8.kocrdvxt.apigw.yandexcloud.net/" target="_blank" rel="noopener noreferrer">FinContext MCP</a>** `JavaScript` — Self-hosted MCP for Russian SMB: live cash across banks and accounting, payment checks, statement reconciliation, and cash-gap forecast. (<a href="https://github.com/alterfo/fincontext-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `finance` `accounting` `cash-flow` `banking`
+- **<a href="https://findcheaperuae.com/ai.html" target="_blank" rel="noopener noreferrer">FindCheaperUAE</a>** `Vendor` `C#` — Official read-only price comparison for the UAE: product search across 94 online stores, every store's price for one product, totals with delivery, price history, deals and promo codes; no API key.  
+  `price-comparison` `shopping` `ecommerce` `uae` `remote`
 - **<a href="https://mcp.finder.work" target="_blank" rel="noopener noreferrer">Finder Jobs</a>** `Vendor` `Python` — Job vacancies and salary stats for Russia, Kazakhstan, Belarus, Kyrgyzstan, Germany, France, Belgium, Switzerland, Sweden and Indonesia. Free, read-only, no auth.  
   `jobs` `salaries` `vacancies` `remote`
 - **<a href="https://findmybedding.com/mcp" target="_blank" rel="noopener noreferrer">FindMyBedding</a>** `Vendor` `Other` — Remote read-only server for finding bedding on AliExpress by exact bed size in any language, with prices for the delivery country and honest labels, plus a mattress size converter between countries and the site's guides. (<a href="https://github.com/skazi1976/findmybedding" target="_blank" rel="noopener noreferrer">source</a>)  
