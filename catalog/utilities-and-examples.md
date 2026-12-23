@@ -4,7 +4,7 @@
 
 Helpful utilities, templates, and starter servers for learning MCP.
 
-127 servers.
+128 servers.
 
 - **<a href="https://www.npmjs.com/package/@500toolbox/mcp" target="_blank" rel="noopener noreferrer">500Toolbox</a>** `Vendor` `JavaScript` — Hosted MCP server exposing 30 tools for PDF and image processing, file and data conversion, web and SEO checks, text and developer utilities, and calculators.  
   `pdf` `image-processing` `file-conversion` `seo` `calculators`
@@ -56,6 +56,8 @@ Helpful utilities, templates, and starter servers for learning MCP.
   `time` `world-clock` `timezone` `holidays` `remote`
 - **<a href="https://computefirst.net/docs" target="_blank" rel="noopener noreferrer">ComputeFirst</a>** `Vendor` `JavaScript` — Hosted catalog of versioned, deterministic tools for exact math, CSV and JSON transforms, date math, text, hashing and identifier checks; search, then execute by id. No key.  
   `math` `data-transforms` `deterministic` `remote`
+- **<a href="https://github.com/imagine-art/CreativeWorkshop-for-Agents" target="_blank" rel="noopener noreferrer">CreativeWorkshop-for-Agents</a>** `Vendor` `Python` — Local stdio MCP server, agent skill, and CLI for creative operations on images, video, audio, documents, and other media from a repository clone, with no API key needed for the local tools.  
+  `creative-tools` `image` `video` `media` `local`
 - **<a href="https://cv.cm/en/api/" target="_blank" rel="noopener noreferrer">cv.cm</a>** `Vendor` `TypeScript` — Hosted MCP server for cv.cm: search its free browser tools, tests and tutorials, and read its sourced rankings and public datasets in nine languages.  
   `datasets` `rankings` `browser-tools` `search` `remote`
 - **<a href="https://github.com/HalberdLLC/dank-meme-sounds" target="_blank" rel="noopener noreferrer">DankMachine</a>** `Vendor` `JavaScript` — Meme soundboard for AI agents with 38k meme sound effects: find a reaction sound for a moment, search by name, mood or use case, see trending sounds, and play them locally.  
