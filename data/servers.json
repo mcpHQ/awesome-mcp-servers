@@ -31314,6 +31314,34 @@
     "backing": "vendor"
   },
   {
+    "name": "x402 Pre-Flight & Bazaar Readiness Checker",
+    "url": "https://api.northwestwa.com/v1/docs",
+    "description": "Remote Streamable HTTP MCP server with 36 tools for x402 pre-flight and drift checks, site and MCP audits, Canadian energy and company data, Japanese corporate and property-hazard checks, and a Japan directory; paid tools use x402 on Base.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "TypeScript",
+    "provider": "NorthWest Wa",
+    "tags": [
+      "x402",
+      "payments",
+      "auditing",
+      "canada",
+      "remote"
+    ],
+    "repository": "https://github.com/Northwestwa/x402-agent-starter",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.northwestwa.com/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "send21",
     "url": "https://github.com/send21io/mcp",
     "description": "Create non-custodial crypto pay links and payment drafts in BTC, USDC, USDT, EURC, SOL or ETH; the payer signs in their own wallet.",
