@@ -3,6 +3,7 @@
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { installLabel } from "../site/static/connect.js";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const siteUrl = "https://mcphq.org";
@@ -172,7 +173,7 @@ function renderLlmsFull() {
             lines.push(`- Auth: ${server.auth.join(", ")}`);
           }
           if (server.install) {
-            lines.push(`- Install: ${server.install.command} ${server.install.package}`);
+            lines.push(`- Install: ${installLabel(server.install)}`);
           }
           if (server.verified) {
             lines.push(`- Verified: ${server.verified}`);

@@ -1,4 +1,4 @@
-// Shared by scripts/build-site.mjs (server pages) and app.js (stack builder).
+// Shared by the server pages, stack builder, and full catalog.
 
 export const CLIENTS = [
   { id: "cursor", label: "Cursor", file: "~/.cursor/mcp.json" },
@@ -31,6 +31,11 @@ export function installArgs(install) {
     return ["run", "-i", "--rm", ...envFlags, install.package];
   }
   return install.package ? [install.package] : [];
+}
+
+/** Compact catalog label, without the flags a client adds to launch the server. */
+export function installLabel(install) {
+  return install.package ? `${install.command} ${install.package}` : install.command;
 }
 
 export function installCommand(install) {
