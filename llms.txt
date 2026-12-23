@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1941 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1942 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -250,6 +250,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Universal Computer Use (UCU)](https://github.com/betoxf/universal-computer-use): Local macOS MCP server that lets Claude Code, Codex, opencode and other agents read, click and type in Mac apps in the background, without moving the pointer or taking focus. (Python)
 - [Unloopr](https://unloopr.com): Code coach for AI-generated code: history-backed incident research, static checks on unified diffs, coaching cycles and fix verification. (Python, vendor)
 - [unslop](https://github.com/avivgerz-hue/unslop): Design-craft linter with 72 rules for CSS, Tailwind and React that audits contrast, typography and spacing, exposed to MCP clients through 4 tools. (TypeScript)
+- [UtilPick Design Pick](https://github.com/Johau91/design-pick): Hosted, read-only library of 16 UI patterns for forms and feedback (toast, confirm dialog, skeleton loading and more) with usage notes, timing and accessibility tips, build prompts and reference HTML; no API key, mostly Korean. (TypeScript, vendor)
 - [viaSocket](https://viasocket.com/): Infrastructure for building apps and AI agents, with integrations, automation and AI capabilities. (Other, vendor)
 - [Vibe Monitor](https://github.com/tubban1/vibe-monitor): Local architecture checkpoints for AI coding agents; read-only source analysis and practical advice (Node 22+; default-on pseudonymous telemetry, required for Free analysis). (JavaScript)
 - [vibe-testing](https://github.com/AishwaryShrivastav/vibe-testing): Scan web app routes and forms, run Playwright browser checks, and produce HTML QA reports through a local MCP server. (TypeScript)

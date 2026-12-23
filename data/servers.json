@@ -20939,6 +20939,34 @@
     "backing": "vendor"
   },
   {
+    "name": "UtilPick Design Pick",
+    "url": "https://github.com/Johau91/design-pick",
+    "description": "Hosted, read-only library of 16 UI patterns for forms and feedback (toast, confirm dialog, skeleton loading and more) with usage notes, timing and accessibility tips, build prompts and reference HTML; no API key, mostly Korean.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "TypeScript",
+    "provider": "UtilPick",
+    "tags": [
+      "ui-patterns",
+      "react",
+      "tailwindcss",
+      "design",
+      "remote"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/Johau91/design-pick",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://utilpick.com/api/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "TestMu Embody",
     "url": "https://www.testmuai.com/embody/",
     "description": "Leases macOS, Linux, Android emulator, iOS Simulator and real phone machines to AI agents.",
