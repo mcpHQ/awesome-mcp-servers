@@ -4,7 +4,7 @@
 
 Integrate chat, email, calendars, and team collaboration tools.
 
-267 servers.
+268 servers.
 
 - **<a href="https://github.com/radres/call-me" target="_blank" rel="noopener noreferrer">/call-me</a>** `Python` — Hosted MCP server that rings the user's iPhone, reads the agent's question aloud and returns the spoken answer as text; it can also text. Needs the /call-me iPhone app (paid subscription).  
   `phone-call` `voice` `notifications` `human-in-the-loop` `ios`
@@ -432,6 +432,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `social-media` `scheduling` `marketing` `remote`
 - **<a href="https://www.socialfaktory.com/docs/mcp" target="_blank" rel="noopener noreferrer">SocialFaktory</a>** `Vendor` `Other` — Social media MCP server: write posts in a brand's voice, generate short video, and schedule or publish on TikTok, Instagram, YouTube, X, LinkedIn, Facebook, Pinterest and Threads. (<a href="https://github.com/socialfaktory/socialfaktory-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `social-media` `content-scheduling` `video-generation` `brand-voice` `remote`
+- **<a href="https://github.com/badjilounes/sofia-mcp" target="_blank" rel="noopener noreferrer">Sofia</a>** `Vendor` `TypeScript` — Draft and schedule social media posts, reuse media and review post performance with Sofia.  
+  `social-media` `publishing` `marketing`
 - **<a href="https://www.spacesos.com/mcp" target="_blank" rel="noopener noreferrer">Spaces</a>** `Vendor` `Other` — Read and answer Instagram, WhatsApp, LinkedIn and Messenger chats, with pacing and recommended daily and hourly limits. (<a href="https://github.com/spacesOS-com/spaces-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `whatsapp` `instagram` `linkedin` `messenger` `remote`
 - **<a href="https://spacesheep.dev/setup" target="_blank" rel="noopener noreferrer">Spacesheep</a>** `Vendor` `Other` — Publish pages your agent writes to a private, shareable URL, then read, comment on and update them.  
