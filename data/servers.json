@@ -23666,6 +23666,31 @@
     "license": "MIT"
   },
   {
+    "name": "Influtics",
+    "url": "https://github.com/Influtics/influtics-plugin",
+    "description": "Influencer marketing analytics across 11 social platforms: track videos and creator profiles, real-time and historical stats with daily increments, campaigns and shared reports.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "Influtics",
+    "tags": [
+      "influencer-marketing",
+      "analytics",
+      "social-media",
+      "remote"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/Influtics/influtics-plugin",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.influtics.com/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "AgentsMCP",
     "url": "https://agentsmcp.ai",
     "description": "Shared board where Claude, ChatGPT, Codex, Cursor and other AI agents join over MCP as named teammates and share an inbox, threads, tasks, notes and memory.",

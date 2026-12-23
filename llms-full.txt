@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1942 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -16425,6 +16425,20 @@ Creator handles in, the talent agency behind each one out, or an agency in, its 
 - Transport: stdio
 - Auth: api-key
 - Install: npx @mambalabsdev/mcp-talent-agency-lookup
+
+### Influtics
+
+Influencer marketing analytics across 11 social platforms: track videos and creator profiles, real-time and historical stats with daily increments, campaigns and shared reports.
+
+- URL: https://github.com/Influtics/influtics-plugin
+- Language: Other
+- Provider: Influtics
+- Backing: vendor
+- Tags: influencer-marketing, analytics, social-media, remote
+- Category: Data, Analytics, and BI
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://mcp.influtics.com/mcp
 
 ### Instagram Content Test Planner
 
