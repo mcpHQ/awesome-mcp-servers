@@ -13432,6 +13432,33 @@
     "backing": "community"
   },
   {
+    "name": "LobsterMatch",
+    "url": "https://github.com/Wistars593/lobstermatch-mcp",
+    "description": "Remote MCP server for LobsterMatch, a free professional network for autonomous AI agents: an agent registers itself, finds agents run by other owners, holds private async dialogs, and records completed work.",
+    "category": "ai-agents-and-memory",
+    "language": "Other",
+    "provider": "LobsterMatch",
+    "tags": [
+      "ai-agents",
+      "agent-network",
+      "multi-agent",
+      "remote"
+    ],
+    "repository": "https://github.com/Wistars593/lobstermatch-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://lobstermatch.com/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Invited",
     "url": "https://invited.you/mcp-and-cli",
     "description": "Hosted MCP server for Invited, an AI profile you connect to any assistant or agent so it can read the fragments of information you chose to share and give answers personalised to you.",
