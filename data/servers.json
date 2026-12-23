@@ -48497,5 +48497,57 @@
       "none"
     ],
     "backing": "vendor"
+  },
+  {
+    "name": "VAT Number API",
+    "url": "https://vatnumberapi.com",
+    "repository": "https://github.com/ricco020/vatnumberapi-mcp",
+    "description": "Validates a VAT number before an invoice or B2B onboarding: format and checksum for FR, GB, XI, NO, CH and AU, plus live EU VIES status.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "VAT Number API",
+    "tags": [
+      "vat",
+      "invoicing",
+      "vies",
+      "tax"
+    ],
+    "backing": "vendor",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://vatnumberapi.com/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
+    "name": "Site Access Check",
+    "url": "https://siteaccesscheck.com",
+    "repository": "https://github.com/ricco020/siteaccesscheck-mcp",
+    "description": "Runs a WCAG 2.2 accessibility scan of a public URL with axe-core in a real headless Chrome and returns violations with their selectors.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Other",
+    "provider": "Site Access Check",
+    "tags": [
+      "accessibility",
+      "wcag",
+      "axe-core",
+      "testing"
+    ],
+    "backing": "vendor",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://siteaccesscheck.com/mcp"
+    },
+    "auth": [
+      "none"
+    ]
   }
 ]

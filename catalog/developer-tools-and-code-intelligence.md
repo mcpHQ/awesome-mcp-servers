@@ -4,7 +4,7 @@
 
 Repositories, CI/CD, observability, and coding workflows for software teams.
 
-194 servers.
+195 servers.
 
 - **<a href="https://github.com/harness/mcp-server" target="_blank" rel="noopener noreferrer">Harness MCP Server</a>** `Vendor` `TypeScript` — Official Harness.io MCP server for CI/CD pipelines, deployments, GitOps, and platform engineering workflows.  
   `harness` `cicd` `devops`
@@ -324,6 +324,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `audio` `sound-effects` `remote` `cc0`
 - **<a href="https://sheetsdata.com" target="_blank" rel="noopener noreferrer">SheetsData</a>** `Vendor` `Python` — Electronic component datasheets for AI agents: pinouts, specs, package info and design checks from manufacturer PDFs, with part search across JLCPCB, Mouser and DigiKey; hosted, OAuth or API key, paid per call.  
   `electronics` `datasheets` `hardware` `embedded` `remote`
+- **<a href="https://siteaccesscheck.com" target="_blank" rel="noopener noreferrer">Site Access Check</a>** `Vendor` `Other` — Runs a WCAG 2.2 accessibility scan of a public URL with axe-core in a real headless Chrome and returns violations with their selectors. (<a href="https://github.com/ricco020/siteaccesscheck-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `accessibility` `wcag` `axe-core` `testing`
 - **<a href="https://github.com/devchad-cmd/skilldb-sdk" target="_blank" rel="noopener noreferrer">SkillDB</a>** `Vendor` `TypeScript` — Search reusable AI agent skills through an installable TypeScript MCP server; full skill content requires a Pro or Studio account.  
   `agent-skills` `developer-tools` `search`
 - **<a href="https://github.com/Shanmukh-l33t/skillporter" target="_blank" rel="noopener noreferrer">Skillporter</a>** `Python` — Inspects the agent skills in a workspace: lockfile drift, broken symlinks, duplicates, installed harnesses and static security scans; read-only unless writes are enabled.  

@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1941 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1943 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -227,6 +227,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [seo-audit-skill](https://github.com/lalawgwg99/seo-audit-skill): Audits a website's SEO, design and passive security with evidence-backed scores and a prioritized fix list, in Traditional Chinese and English. (JavaScript)
 - [SFXMint](https://github.com/flreey/sfxmint-mcp): Find CC0 sound effects by event, set or description and retrieve audio URLs without a key; optional custom generation requires a key and paid pass or plan. (TypeScript, vendor)
 - [SheetsData](https://sheetsdata.com): Electronic component datasheets for AI agents: pinouts, specs, package info and design checks from manufacturer PDFs, with part search across JLCPCB, Mouser and DigiKey; hosted, OAuth or API key, paid per call. (Python, vendor)
+- [Site Access Check](https://siteaccesscheck.com): Runs a WCAG 2.2 accessibility scan of a public URL with axe-core in a real headless Chrome and returns violations with their selectors. (Other, vendor)
 - [SkillDB](https://github.com/devchad-cmd/skilldb-sdk): Search reusable AI agent skills through an installable TypeScript MCP server; full skill content requires a Pro or Studio account. (TypeScript, vendor)
 - [Skillporter](https://github.com/Shanmukh-l33t/skillporter): Inspects the agent skills in a workspace: lockfile drift, broken symlinks, duplicates, installed harnesses and static security scans; read-only unless writes are enabled. (Python)
 - [Sourcegraph Cody MCP](https://sourcegraph.com/docs/api/mcp): Code intelligence and search across large codebases with Cody. (TypeScript, vendor)
@@ -1836,6 +1837,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Universal Crypto MCP](https://github.com/nirholas/universal-crypto-mcp): MCP server for agents to work across Ethereum, Arbitrum, Base, Polygon and BNB Chain: swaps, bridges, gas, staking, lending and x402 payments. (TypeScript)
 - [UniversalMCP](https://universalmcp.app): Stateless remote Streamable HTTP MCP hub connecting AI assistants to 16,893+ business software APIs with OAuth 2.1 discovery and zero stored business records. (TypeScript, vendor)
 - [Vadyu AI Video Ad Studio](https://vadyu.com/api-docs#mcp): Preview Shopify or DTC storefronts with zero auth and render multi-cut 9:16, 4:5, 1:1, and 16:9 commercial AI video ads with 3D studio lighting and voiceover. (JavaScript, vendor)
+- [VAT Number API](https://vatnumberapi.com): Validates a VAT number before an invoice or B2B onboarding: format and checksum for FR, GB, XI, NO, CH and AU, plus live EU VIES status. (Other, vendor)
 - [Vedar Kamchatka](https://github.com/tourhabk-ui/pos): Kamchatka (Russia) travel: search tours, accommodation and transfers, build trip plans, send booking requests, and get volcano status, weather and safety info. Hosted, no API key. (TypeScript, vendor)
 - [Versabot](https://www.versabot.co/mcp-server): Official hosted server for Versabot, a marketing workspace for small businesses and agencies: check leads and revenue by source, read funnel reports, draft social posts, build landing pages and start A/B tests. (Other, vendor)
 - [Vlaander engine catalogue](https://www.vlaander.com/llms.txt): Read-only catalogue of Vlaander LTD's source-code engines: list engines, read prices, evidence and licence terms, and get a free 24-hour quote. No key needed. (Other, vendor)

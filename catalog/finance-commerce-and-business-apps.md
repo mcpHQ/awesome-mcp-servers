@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-421 servers.
+422 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -798,6 +798,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `business-apps` `crm` `accounting` `remote-mcp` `oauth`
 - **<a href="https://vadyu.com/api-docs#mcp" target="_blank" rel="noopener noreferrer">Vadyu AI Video Ad Studio</a>** `Vendor` `JavaScript` — Preview Shopify or DTC storefronts with zero auth and render multi-cut 9:16, 4:5, 1:1, and 16:9 commercial AI video ads with 3D studio lighting and voiceover. (<a href="https://github.com/crawde/mcp-vadyu" target="_blank" rel="noopener noreferrer">source</a>)  
   `video-ads` `shopify` `ecommerce` `marketing`
+- **<a href="https://vatnumberapi.com" target="_blank" rel="noopener noreferrer">VAT Number API</a>** `Vendor` `Other` — Validates a VAT number before an invoice or B2B onboarding: format and checksum for FR, GB, XI, NO, CH and AU, plus live EU VIES status. (<a href="https://github.com/ricco020/vatnumberapi-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `vat` `invoicing` `vies` `tax`
 - **<a href="https://github.com/tourhabk-ui/pos" target="_blank" rel="noopener noreferrer">Vedar Kamchatka</a>** `Vendor` `TypeScript` — Kamchatka (Russia) travel: search tours, accommodation and transfers, build trip plans, send booking requests, and get volcano status, weather and safety info. Hosted, no API key.  
   `travel` `tours` `kamchatka` `booking` `remote`
 - **<a href="https://www.versabot.co/mcp-server" target="_blank" rel="noopener noreferrer">Versabot</a>** `Vendor` `Other` — Official hosted server for Versabot, a marketing workspace for small businesses and agencies: check leads and revenue by source, read funnel reports, draft social posts, build landing pages and start A/B tests. (<a href="https://github.com/tcmartin/versabot-agents" target="_blank" rel="noopener noreferrer">source</a>)  
