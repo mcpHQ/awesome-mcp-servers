@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1942 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -1619,6 +1619,22 @@ Local code-quality rules, findings, preview-first safe fixes, refactor verificat
 - Backing: vendor
 - Tags: code-quality, static-analysis, refactoring, security, local
 - Category: Developer Tools and Code Intelligence
+
+### johau-ui
+
+Hosted, read-only shadcn registry built on Base UI: search 81 React and Tailwind components, read component source with install commands, and get OKLCH design tokens and rules; no API key, docs in Korean.
+
+- URL: https://github.com/Johau91/johau-ui
+- Language: TypeScript
+- Provider: jhu.kr
+- Backing: vendor
+- Tags: shadcn, base-ui, react, design-system, remote
+- Category: Developer Tools and Code Intelligence
+- License: MIT
+- Pricing: free
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://ui.jhu.kr/mcp
 
 ### Just MCP Work
 

@@ -28778,6 +28778,34 @@
     "backing": "vendor"
   },
   {
+    "name": "johau-ui",
+    "url": "https://github.com/Johau91/johau-ui",
+    "description": "Hosted, read-only shadcn registry built on Base UI: search 81 React and Tailwind components, read component source with install commands, and get OKLCH design tokens and rules; no API key, docs in Korean.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "TypeScript",
+    "provider": "jhu.kr",
+    "tags": [
+      "shadcn",
+      "base-ui",
+      "react",
+      "design-system",
+      "remote"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/Johau91/johau-ui",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://ui.jhu.kr/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Spinnaker MCP Server",
     "url": "https://github.com/GeiserX/spinnaker-mcp",
     "description": "Read and operate a Spinnaker instance through its Gate API: 37 tools for applications, pipelines, executions, deployment strategies, and infrastructure, plus a read-only toolset.",

@@ -4,7 +4,7 @@
 
 Repositories, CI/CD, observability, and coding workflows for software teams.
 
-194 servers.
+195 servers.
 
 - **<a href="https://github.com/harness/mcp-server" target="_blank" rel="noopener noreferrer">Harness MCP Server</a>** `Vendor` `TypeScript` — Official Harness.io MCP server for CI/CD pipelines, deployments, GitOps, and platform engineering workflows.  
   `harness` `cicd` `devops`
@@ -174,6 +174,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `proxy` `networking` `troubleshooting` `remote`
 - **<a href="https://www.iriscode.co/mcp" target="_blank" rel="noopener noreferrer">Iris Code</a>** `Vendor` `TypeScript` — Local code-quality rules, findings, preview-first safe fixes, refactor verification and gate results for coding agents.  
   `code-quality` `static-analysis` `refactoring` `security` `local`
+- **<a href="https://github.com/Johau91/johau-ui" target="_blank" rel="noopener noreferrer">johau-ui</a>** `Vendor` `TypeScript` — Hosted, read-only shadcn registry built on Base UI: search 81 React and Tailwind components, read component source with install commands, and get OKLCH design tokens and rules; no API key, docs in Korean.  
+  `shadcn` `base-ui` `react` `design-system` `remote`
 - **<a href="https://github.com/palchukovsky/just-mcp-work" target="_blank" rel="noopener noreferrer">Just MCP Work</a>** `Go` — Discovers and runs build, test, and lint tasks in an initialized local workspace, returning short results with full logs on demand.  
   `build` `testing` `devtools`
 - **<a href="https://github.com/seifip/kilobat-cli" target="_blank" rel="noopener noreferrer">Kilobat CLI</a>** `Vendor` `Swift` — Mac network monitoring and diagnostics through a local stdio MCP server.  
