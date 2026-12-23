@@ -24018,6 +24018,34 @@
     "backing": "vendor"
   },
   {
+    "name": "Tagshop AI",
+    "url": "https://tagshop.ai/ai-mcp",
+    "description": "Official remote MCP server for Tagshop AI that generates AI images, videos, talking-avatar videos and voiceovers from any MCP client.",
+    "category": "ai-agents-and-memory",
+    "language": "Other",
+    "provider": "Tagshop AI",
+    "tags": [
+      "image-generation",
+      "video-generation",
+      "ai-avatars",
+      "voiceover",
+      "remote"
+    ],
+    "repository": "https://github.com/Tagshop-Team/mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://tagshop.ai/mcp"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "RealUserQA",
     "url": "https://realuserqa.com/connect",
     "description": "Real human QA testers test your URL, signup, or checkout flow and return a 3-minute bug video.",
