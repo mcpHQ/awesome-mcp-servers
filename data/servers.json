@@ -27341,6 +27341,33 @@
     "backing": "vendor"
   },
   {
+    "name": "AutomatePage",
+    "url": "https://automatepage.com/docs/ai-assistant",
+    "description": "Research which public Facebook posts did far better than their Page's usual, and prepare or schedule posts for the Facebook Pages you manage.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "AutomatePage",
+    "tags": [
+      "facebook",
+      "social-media",
+      "marketing",
+      "scheduling",
+      "remote"
+    ],
+    "license": "proprietary",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://automatepage.com/api/mcp"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Sipiteno agent pre-checks",
     "url": "https://sipiteno.com/x402-catalog",
     "description": "Remote MCP server of pay-per-call x402 API tools for AI agents, including EU VAT number validation, IBAN validation and sanctions screening, with free discovery and preview tools.",
