@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1941 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1942 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1200,6 +1200,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Manufacturer Supplier Finder MCP](https://github.com/mambalabsdev/mcp-manufacturer-supplier-finder): Find manufacturers, wholesalers, and distributors for any product in 20 countries, each checked on its own website, with quoted evidence, domain, and a confidence score. (TypeScript, vendor)
 - [Marchés du Maroc](https://marchesdumaroc.com/mcp): Hosted read-only MCP server for Moroccan public procurement: tenders, purchase orders, buyers, winning companies and price benchmarks. (Other)
 - [maviapi](https://maviapi.com/docs#mcp): The unofficial API for any website, as MCP tools: search ready site APIs, read their endpoints, call them for live structured JSON, or have a new one built. Data only; it never acts on the target sites. (TypeScript, vendor)
+- [MentionPlot](https://github.com/DONJELESEIN/mentionplot-aeo-skills): Read-only Answer Engine Optimization (AEO) and GEO growth agent with 6 tools for buyer prompt discovery, SERP-truth checks, competitor matrices, and JSON-LD citation briefs. (Other, vendor)
 - [MentionsAPI](https://mentionsapi.com/docs/mcp): Hosted MCP server that tracks brand mentions, rank, and citations across ChatGPT, Claude, Gemini, and Perplexity. OAuth or API key; 300 free credits on signup. (TypeScript, vendor)
 - [Meta Ad Library Change Review](https://apify.com/apifmcpfactory/meta-ad-change-review): Compare two dated Meta Ad Library samples and review changes with source evidence. (Other)
 - [Meta Ad Library Monitor MCP](https://github.com/mambalabsdev/mcp-meta-ad-library-monitor): Find a company active Facebook and Instagram ads through the Meta Ad Library API. (TypeScript, vendor)
