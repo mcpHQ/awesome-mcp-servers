@@ -23127,6 +23127,34 @@
     "backing": "vendor"
   },
   {
+    "name": "CreativeWorkshop-for-Agents",
+    "url": "https://github.com/imagine-art/CreativeWorkshop-for-Agents",
+    "description": "Local stdio MCP server, agent skill, and CLI for creative operations on images, video, audio, documents, and other media from a repository clone, with no API key needed for the local tools.",
+    "category": "utilities-and-examples",
+    "language": "Python",
+    "provider": "ImagineArt",
+    "tags": [
+      "creative-tools",
+      "image",
+      "video",
+      "media",
+      "local"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/imagine-art/CreativeWorkshop-for-Agents",
+    "license": "Apache-2.0",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "cw-mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Tentek Poster",
     "url": "https://tentekposter.ru",
     "description": "Draft, edit and publish posts on vc.ru, Habr and Dzen through a companion browser extension.",
