@@ -19248,6 +19248,38 @@
     "backing": "vendor"
   },
   {
+    "name": "MailPeel MCP",
+    "url": "https://mailpeel.com/docs/integrations/mcp",
+    "description": "Zero-dependency, read-only stdio MCP server for MailPeel to query parsed emails, PDF invoice extractions, schemas, attachment summaries, and bounded CSV exports via scoped API keys.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "MailPeel",
+    "tags": [
+      "email",
+      "pdf",
+      "parsing",
+      "invoices",
+      "read-only"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/dannymaster1995-developer/mailpeel-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "mailpeel-mcp",
+      "env": {
+        "MAILPEEL_API_KEY": "mp_live_example0_0000000000000000000000000000000000000000000"
+      }
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
     "name": "MakersMCP",
     "url": "https://makersmcp.com",
     "description": "Local stdio MCP for maker kits covering brand, fonts, screenshots, launch films, reframes, captions, music, and voiceover. A hosted OAuth endpoint is also available.",

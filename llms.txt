@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1941 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1942 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -699,6 +699,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [LinkMCP](https://app.linkmcp.io): Hosted LinkedIn MCP server for your own LinkedIn account: profile, company, people and Sales Navigator search, inbox, posts, connection requests and work email finding; OAuth 2.1 or access key, paid plans with a 7-day free trial. (TypeScript, vendor)
 - [Lodol](https://docs.lodol.com/docs/build-with-ai): Hosted MCP server for Lodol, a workflow automation platform: build, run and fix workflows that run on a schedule or when something happens in another app, across 4,000+ apps, and follow each run step by step. (Other, vendor)
 - [Mailcoach](https://www.mailcoach.app/resources/learn-mailcoach/integrations/mcp-server/): Read Mailcoach email lists, subscribers, campaigns, statistics and transactional mail logs, and create draft campaigns, templates and test sends; it cannot send a campaign to a full list. (PHP, vendor)
+- [MailPeel MCP](https://mailpeel.com/docs/integrations/mcp): Zero-dependency, read-only stdio MCP server for MailPeel to query parsed emails, PDF invoice extractions, schemas, attachment summaries, and bounded CSV exports via scoped API keys. (TypeScript, vendor)
 - [Mailtrap MCP](https://github.com/mailtrap/mailtrap-mcp): Official Mailtrap server to send transactional and bulk email, manage templates, contacts, domains, webhooks and suppressions, and read email logs and sending stats. (TypeScript, vendor)
 - [MailVeri MCP](https://github.com/mailveri/mailveri-mcp): Verify single emails or bulk lists (valid, invalid, disposable, catch-all, role) from an AI agent through the MailVeri API. (Python)
 - [MakeAIVideo](https://github.com/makeaivideo-ai/mcp): Official MakeAIVideo server for creating short-form AI videos with voiceover, scenes, captions and music, then posting them to connected social accounts. (TypeScript, vendor)
