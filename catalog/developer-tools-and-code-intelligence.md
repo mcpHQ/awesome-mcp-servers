@@ -4,7 +4,7 @@
 
 Repositories, CI/CD, observability, and coding workflows for software teams.
 
-194 servers.
+195 servers.
 
 - **<a href="https://github.com/harness/mcp-server" target="_blank" rel="noopener noreferrer">Harness MCP Server</a>** `Vendor` `TypeScript` — Official Harness.io MCP server for CI/CD pipelines, deployments, GitOps, and platform engineering workflows.  
   `harness` `cicd` `devops`
@@ -370,6 +370,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `code-review` `static-analysis` `coaching`
 - **<a href="https://github.com/avivgerz-hue/unslop" target="_blank" rel="noopener noreferrer">unslop</a>** `TypeScript` — Design-craft linter with 72 rules for CSS, Tailwind and React that audits contrast, typography and spacing, exposed to MCP clients through 4 tools.  
   `linter` `design` `css` `accessibility` `code-quality`
+- **<a href="https://github.com/Johau91/design-pick" target="_blank" rel="noopener noreferrer">UtilPick Design Pick</a>** `Vendor` `TypeScript` — Hosted, read-only library of 16 UI patterns for forms and feedback (toast, confirm dialog, skeleton loading and more) with usage notes, timing and accessibility tips, build prompts and reference HTML; no API key, mostly Korean.  
+  `ui-patterns` `react` `tailwindcss` `design` `remote`
 - **<a href="https://viasocket.com/" target="_blank" rel="noopener noreferrer">viaSocket</a>** `Vendor` `Other` — Infrastructure for building apps and AI agents, with integrations, automation and AI capabilities. (<a href="https://github.com/walkover-mcp/viasocket" target="_blank" rel="noopener noreferrer">source</a>)  
   `integrations` `automation` `oauth` `remote`
 - **<a href="https://github.com/tubban1/vibe-monitor" target="_blank" rel="noopener noreferrer">Vibe Monitor</a>** `JavaScript` — Local architecture checkpoints for AI coding agents; read-only source analysis and practical advice (Node 22+; default-on pseudonymous telemetry, required for Free analysis).  

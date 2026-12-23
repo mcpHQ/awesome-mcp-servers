@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1942 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -3043,6 +3043,22 @@ Design-craft linter with 72 rules for CSS, Tailwind and React that audits contra
 - Transport: stdio
 - Auth: none
 - Install: npx unslop-mcp
+
+### UtilPick Design Pick
+
+Hosted, read-only library of 16 UI patterns for forms and feedback (toast, confirm dialog, skeleton loading and more) with usage notes, timing and accessibility tips, build prompts and reference HTML; no API key, mostly Korean.
+
+- URL: https://github.com/Johau91/design-pick
+- Language: TypeScript
+- Provider: UtilPick
+- Backing: vendor
+- Tags: ui-patterns, react, tailwindcss, design, remote
+- Category: Developer Tools and Code Intelligence
+- License: MIT
+- Pricing: free
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://utilpick.com/api/mcp
 
 ### viaSocket
 
