@@ -27666,6 +27666,33 @@
     "backing": "vendor"
   },
   {
+    "name": "xswap.to",
+    "url": "https://xswap.to/developers/",
+    "description": "Official hosted MCP server for xswap.to: search coins and networks, get a floating-rate quote, create a cross-chain crypto swap with a one-time deposit address, and track the order.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "xswap.to",
+    "tags": [
+      "crypto",
+      "swap",
+      "cross-chain",
+      "payments",
+      "remote"
+    ],
+    "repository": "https://github.com/sagteam-dev/xswap",
+    "license": "MIT",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://xswap.to/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "ShortSmash",
     "url": "https://github.com/hydope/shortsmash",
     "description": "MCP server + CLI that turns a prompt into a published short video: AI script, 50-language dubbing, karaoke captions, 10 publishing platforms.",

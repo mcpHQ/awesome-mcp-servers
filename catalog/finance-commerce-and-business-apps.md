@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-421 servers.
+422 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -836,6 +836,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `crm` `invoicing` `proposals` `remote` `oauth`
 - **<a href="https://xrechnung-pro.de/ki-agenten" target="_blank" rel="noopener noreferrer">XRechnung Pro</a>** `Vendor` `Other` — Hosted MCP server to create German e-invoices (XRechnung 3.0.2, ZUGFeRD EN 16931 as PDF/A-3), validate them with the KoSIT validator and check Leitweg-IDs; validation and 3 invoices a month free without a key. (<a href="https://github.com/xrechnung-pro/xrechnung-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `e-invoicing` `xrechnung` `zugferd` `germany` `remote`
+- **<a href="https://xswap.to/developers/" target="_blank" rel="noopener noreferrer">xswap.to</a>** `Vendor` `TypeScript` — Official hosted MCP server for xswap.to: search coins and networks, get a floating-rate quote, create a cross-chain crypto swap with a one-time deposit address, and track the order. (<a href="https://github.com/sagteam-dev/xswap" target="_blank" rel="noopener noreferrer">source</a>)  
+  `crypto` `swap` `cross-chain` `payments` `remote`
 - **<a href="https://www.yena.ai/products/mcp-server" target="_blank" rel="noopener noreferrer">Yena</a>** `Vendor` `Other` — Lets recruiters search candidate records, review hiring pipelines, and look up work emails and direct dials in a Yena workspace.  
   `recruiting` `ats` `candidates` `crm`
 - **<a href="https://zaptoll.com" target="_blank" rel="noopener noreferrer">ZapToll</a>** `Vendor` `JavaScript` — Pay-per-call MCP server for web pages, market prices, SEC filings, economic data, and property risk, with prepaid credits. (<a href="https://github.com/agrandrey-sys/zaptoll" target="_blank" rel="noopener noreferrer">source</a>)  
