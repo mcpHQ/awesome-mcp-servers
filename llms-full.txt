@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1942 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -15398,6 +15398,23 @@ Hosted SEO and AI-search (AEO) audits with guided top-5 fixes and a before/after
 - Transport: streamable-http
 - Auth: oauth, api-key
 - Streamable HTTP endpoint: https://mcp.cygnixlabs.com/mcp
+
+### DafTipul Studio GTM & RAG Actors (Apify)
+
+Hosted Apify MCP endpoint for five pay-per-event Actors: Shopify and WooCommerce store leads, B2B contact and tech-stack enrichment, Greenhouse, Lever and Ashby jobs, PDF to Markdown with RAG chunks, and website to Markdown.
+
+- URL: https://daftipul-actors.pages.dev/
+- Language: Other
+- Provider: DafTipul Studio
+- Backing: community
+- Tags: apify, lead-generation, rag, markdown, remote
+- Category: Data, Analytics, and BI
+- Repository: https://github.com/omeir831/appify-gtm
+- License: MIT
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://mcp.apify.com/?tools=daftipul_studio/shopify-woocommerce-store-leads-live,daftipul_studio/b2b-website-contact-tech-enricher,daftipul_studio/multi-ats-career-jobs-hiring-intent,daftipul_studio/pdf-to-markdown-rag-extractor,daftipul_studio/fast-website-markdown-rag-crawler
 
 ### Datadog MCP Server
 

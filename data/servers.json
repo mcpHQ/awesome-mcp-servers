@@ -21195,6 +21195,35 @@
     "backing": "vendor"
   },
   {
+    "name": "DafTipul Studio GTM & RAG Actors (Apify)",
+    "url": "https://daftipul-actors.pages.dev/",
+    "description": "Hosted Apify MCP endpoint for five pay-per-event Actors: Shopify and WooCommerce store leads, B2B contact and tech-stack enrichment, Greenhouse, Lever and Ashby jobs, PDF to Markdown with RAG chunks, and website to Markdown.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "DafTipul Studio",
+    "tags": [
+      "apify",
+      "lead-generation",
+      "rag",
+      "markdown",
+      "remote"
+    ],
+    "backing": "community",
+    "repository": "https://github.com/omeir831/appify-gtm",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com/?tools=daftipul_studio/shopify-woocommerce-store-leads-live,daftipul_studio/b2b-website-contact-tech-enricher,daftipul_studio/multi-ats-career-jobs-hiring-intent,daftipul_studio/pdf-to-markdown-rag-extractor,daftipul_studio/fast-website-markdown-rag-crawler"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "Exit Reality",
     "url": "https://github.com/5xbb/exitreality-mcp",
     "description": "Solana sell-side exit check: quotes the buy, then the sell of the exact tokens received, reads Token-2022 mint risks, and returns verdict, round-trip cost and a size sweep. Free tools and 10-call trial, then 0.005 USDC/call via x402.",

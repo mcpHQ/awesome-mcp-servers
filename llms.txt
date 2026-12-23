@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1941 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1942 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1101,6 +1101,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [CrakSEO SEO MCP](https://docs.crakseo.com/seo-mcp/connect): Hosted SEO MCP server for keyword research, SERP data, backlinks, rank tracking, site audits and local SEO, with pay-as-you-go API credits and a free balance check. (Other, vendor)
 - [Creative Cut Comparison](https://apify.com/apifmcpfactory/creative-cut-comparison): Compare two of your own MP4 edits for opening and pacing against the same brief. (Other)
 - [Cygnix SEO MCP](https://mcp.cygnixlabs.com): Hosted SEO and AI-search (AEO) audits with guided top-5 fixes and a before/after re-audit, plus llms.txt, keyword and Search Console tools; free tier and paid plans. (TypeScript, vendor)
+- [DafTipul Studio GTM & RAG Actors (Apify)](https://daftipul-actors.pages.dev/): Hosted Apify MCP endpoint for five pay-per-event Actors: Shopify and WooCommerce store leads, B2B contact and tech-stack enrichment, Greenhouse, Lever and Ashby jobs, PDF to Markdown with RAG chunks, and website to Markdown. (Other)
 - [Datadog MCP Server](https://github.com/datadog-labs/mcp-server): Query metrics, logs, and monitors from Datadog via the official Datadog Labs MCP server. (Python, vendor)
 - [dbt MCP Server](https://github.com/dbt-labs/dbt-mcp): Run dbt models, tests, and documentation workflows via MCP. (Python, vendor)
 - [DC Hub](https://gitlab.com/azmartone671/dchub-mcp-server): DC Hub is the orchestration layer for data center and energy intelligence: start with execute_plan for electricity prices and power grid questions. Publishes the Data Center Power Index (DCPI) for 300+ markets. DCHUB_API_KEY is optional. (JavaScript, vendor)
