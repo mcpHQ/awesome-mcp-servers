@@ -19419,7 +19419,7 @@
   {
     "name": "OpeningsFirst",
     "url": "https://openingsfirst.com/ai",
-    "description": "Job search for AI assistants: new jobs read twice a day from 150,000+ company career pages in the US and India, with role market data, contacts and application tracking.",
+    "description": "Job search for ChatGPT, Claude and other assistants: new jobs read all day from 150,000+ company career pages in the US and India, with resume tailoring, contacts and application tracking.",
     "category": "communication-and-productivity",
     "language": "Other",
     "provider": "OpeningsFirst",
@@ -19427,7 +19427,7 @@
       "jobs",
       "job-search",
       "careers",
-      "remote"
+      "resume"
     ],
     "repository": "https://github.com/arpitpatel25/openingsfirst-mcp",
     "pricing": "freemium",
