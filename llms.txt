@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1941 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1942 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -278,10 +278,10 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [AgentWeb](https://agentweb.us): Hosted remote MCP server that lets any agent act on real signed-in sites through typed, verified actions. (Other, vendor)
 - [agproxy](https://agproxy.shveik.dev): Pay-per-call residential proxy traffic and raw fetch for agents, with country targeting and sticky sessions; paid with x402 stablecoins, no API key. (Go, vendor)
 - [AI Resources](https://github.com/Drix10/ai-resources/tree/main/mcp): Search and read dated AI news briefings on model releases, dev tools, funding rounds and research, each linking to the original post; no API key. (JavaScript, vendor)
+- [AI观潮 News MCP](https://aiguanchao.com/en/agent): Curated AI news, daily briefs, trending stories and an LLM leaderboard; summaries in Chinese with source links. Needs a personal token (free daily quota). (Go, vendor)
 - [AIDriveLab AI News](https://github.com/aidrivelab/ai-news-mcp): Searches AI industry news and retrieves daily, weekly, and monthly briefings with trending topics. (TypeScript)
 - [AIHOT](https://aihot.news/agent?tab=mcp): Searches Chinese-language AI industry news and retrieves daily, weekly, and monthly briefings. (TypeScript, vendor)
 - [AIPayGen](https://aipaygen.com/start): Pay-per-call tools for agents: web and company intel, crypto, media. Free API key with no card, or pay per call in USDC with x402. (TypeScript, vendor)
-- [AI观潮 News MCP](https://aiguanchao.com/en/agent): Curated AI news, daily briefs, trending stories and an LLM leaderboard; summaries in Chinese with source links. Needs a personal token (free daily quota). (Go, vendor)
 - [Allscreenshots](https://github.com/allscreenshots/allscreenshots-plugin): Captures website screenshots, runs bulk captures, and manages screenshot schedules and history via the Allscreenshots API; available as a local Python server or a remote endpoint. (Python, vendor)
 - [Apex Flow Web Scraper](https://webscraper.apexflowlabs.com): Scrape, crawl, map, and search public web pages, PDFs, and DOCX files as Markdown or JSON, with change tracking. (Python, vendor)
 - [Apify MCP Server](https://github.com/apify/apify-mcp-server): Run Apify Actors and extract web datasets at scale. (TypeScript, vendor)
@@ -1249,6 +1249,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Reddit Brand Presence Mapper MCP](https://github.com/mambalabsdev/mcp-reddit-brand-presence-mapper): Resolve a company domain to its subreddit and sample public mentions of the brand. (TypeScript, vendor)
 - [Reporting Window Finder MCP](https://github.com/mambalabsdev/mcp-public-company-reporting-window-finder): A domain, ticker, ISIN, LEI or CIK in, and out comes fiscal year end, reporting cadence, the next reporting date, days to event and the open and close of an outreach window. (TypeScript, vendor)
 - [Research Topic Institutions Authors MCP](https://github.com/mambalabsdev/mcp-research-topic-institutions-authors): Turn a research topic into ranked institutions and authors from OpenAlex, with newest papers. (TypeScript, vendor)
+- [ReSeorch.AI](https://agents.reseorch-ai.com): Compares Steam launch prices in Korean won and finds free Godot and RPG Maker UI samples. (JavaScript, vendor)
 - [Review Platform Reputation Enricher MCP](https://github.com/mambalabsdev/mcp-review-platform-reputation-enricher): Resolve a company domain to its Trustpilot rating, review count and claimed status. (TypeScript, vendor)
 - [Riemann Wiki](https://riemann.wiki/about): Track claimed Riemann Hypothesis proof status, independent verifications, mathematician reactions, and daily updates. (TypeScript, vendor)
 - [Rivalead](https://rivalead.com/integrations/mcp-server): Track competitor pricing and product changes, compare positioning, and prepare sales battlecards with a Rivalead workspace token. (Python, vendor)

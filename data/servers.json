@@ -23127,6 +23127,31 @@
     "backing": "vendor"
   },
   {
+    "name": "ReSeorch.AI",
+    "url": "https://agents.reseorch-ai.com",
+    "description": "Compares Steam launch prices in Korean won and finds free Godot and RPG Maker UI samples.",
+    "category": "data-analytics-and-bi",
+    "language": "JavaScript",
+    "provider": "ReSeorch.AI",
+    "tags": [
+      "steam",
+      "korea",
+      "godot",
+      "rpg-maker"
+    ],
+    "backing": "vendor",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://agents.reseorch-ai.com/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Tentek Poster",
     "url": "https://tentekposter.ru",
     "description": "Draft, edit and publish posts on vc.ru, Habr and Dzen through a companion browser extension.",

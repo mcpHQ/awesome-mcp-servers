@@ -4,7 +4,7 @@
 
 Analytics platforms, monitoring, and business intelligence tooling.
 
-275 servers.
+276 servers.
 
 - **<a href="https://github.com/10ml-com/perfume-finder-mcp" target="_blank" rel="noopener noreferrer">10ML Perfume Finder</a>** `Vendor` `Other` — Free perfume knowledge for AI assistants: notes, accords and families for 6,000+ perfumes, similar scents and decant prices. Remote, read-only, no key.  
   `perfume` `fragrance` `reference-data` `remote`
@@ -410,6 +410,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `public` `company` `reporting` `apify` `mamba-labs`
 - **<a href="https://github.com/mambalabsdev/mcp-research-topic-institutions-authors" target="_blank" rel="noopener noreferrer">Research Topic Institutions Authors MCP</a>** `Vendor` `TypeScript` — Turn a research topic into ranked institutions and authors from OpenAlex, with newest papers.  
   `research` `topic` `institutions` `apify` `mamba-labs`
+- **<a href="https://agents.reseorch-ai.com" target="_blank" rel="noopener noreferrer">ReSeorch.AI</a>** `Vendor` `JavaScript` — Compares Steam launch prices in Korean won and finds free Godot and RPG Maker UI samples.  
+  `steam` `korea` `godot` `rpg-maker`
 - **<a href="https://github.com/mambalabsdev/mcp-review-platform-reputation-enricher" target="_blank" rel="noopener noreferrer">Review Platform Reputation Enricher MCP</a>** `Vendor` `TypeScript` — Resolve a company domain to its Trustpilot rating, review count and claimed status.  
   `review` `platform` `reputation` `apify` `mamba-labs`
 - **<a href="https://riemann.wiki/about" target="_blank" rel="noopener noreferrer">Riemann Wiki</a>** `Vendor` `TypeScript` — Track claimed Riemann Hypothesis proof status, independent verifications, mathematician reactions, and daily updates. (<a href="https://github.com/RiemannWiki/riemannwiki-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
