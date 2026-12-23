@@ -28277,6 +28277,32 @@
     "backing": "vendor"
   },
   {
+    "name": "Post-Upload",
+    "url": "https://docs.post-upload.com/guides/mcp-server",
+    "description": "Official hosted MCP server that publishes, schedules and retries posts and reads analytics on 22 social networks, including Instagram, TikTok, YouTube, LinkedIn, X and Bluesky.",
+    "category": "communication-and-productivity",
+    "language": "Other",
+    "provider": "Post-Upload",
+    "tags": [
+      "social-media",
+      "publishing",
+      "scheduling",
+      "remote"
+    ],
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.post-upload.com/mcp"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Slack MCP Server",
     "url": "https://docs.slack.dev/ai/slack-mcp-server/",
     "description": "Official Slack server for searching channels, reading history, and sending messages.",
