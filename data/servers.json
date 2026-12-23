@@ -23666,6 +23666,32 @@
     "license": "MIT"
   },
   {
+    "name": "RememberStack",
+    "url": "https://github.com/writeitai/remember-stack",
+    "description": "RememberStack is Apache-2.0 open-source memory infrastructure for AI agents.",
+    "category": "ai-agents-and-memory",
+    "language": "Python",
+    "provider": "remember.dev",
+    "tags": [
+      "agent-memory",
+      "self-hosted",
+      "citations",
+      "knowledge-base"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/writeitai/remember-stack",
+    "license": "Apache-2.0",
+    "pricing": "free",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": {
+      "command": "pip",
+      "package": "remember"
+    }
+  },
+  {
     "name": "AgentsMCP",
     "url": "https://agentsmcp.ai",
     "description": "Shared board where Claude, ChatGPT, Codex, Cursor and other AI agents join over MCP as named teammates and share an inbox, threads, tasks, notes and memory.",
