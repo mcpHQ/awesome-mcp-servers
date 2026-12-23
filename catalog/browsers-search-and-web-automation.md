@@ -4,7 +4,7 @@
 
 Browse the web, scrape content, search, and automate browser interactions.
 
-193 servers.
+194 servers.
 
 - **<a href="https://github.com/2captcha/2captcha-mcp" target="_blank" rel="noopener noreferrer">2Captcha MCP</a>** `Vendor` `JavaScript` — Scrape pages past anti-bot protection, parse marketplaces into JSON, automate a browser, and solve CAPTCHAs.  
   `scraping` `web` `browser-automation` `captcha`
@@ -222,6 +222,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `search` `directory` `startups` `remote`
 - **<a href="https://mentionfox.com/help/mcp" target="_blank" rel="noopener noreferrer">MentionFox</a>** `Vendor` `Other` — Cited research on people and companies: snapshots, full reports, dossiers, register-based credential checks, person enrichment and mention scans.  
   `research` `due-diligence` `people` `remote`
+- **<a href="https://github.com/mindcase-co/mindcase-mcp" target="_blank" rel="noopener noreferrer">Mindcase</a>** `Vendor` `Python` — Official Mindcase server for finding and running 260+ pay-per-row web data APIs (LinkedIn, Instagram, TikTok, Google Maps, Amazon, reviews, jobs, SEC filings) that return JSON rows.  
+  `web-data` `scraping` `lead-generation` `social-media` `remote`
 - **<a href="https://github.com/yushui2022/Moltskin-Browser" target="_blank" rel="noopener noreferrer">Moltskin Browser</a>** `Vendor` `Python` — Local MCP server that drives isolated Chromium profiles with separate sessions, cookies, and proxies.  
   `browser` `chromium` `automation` `testing`
 - **<a href="https://www.monito.dev/docs/mcp" target="_blank" rel="noopener noreferrer">Monito</a>** `Vendor` `TypeScript` — Checks a deployed URL against a plain-English expectation in a cloud browser and returns passed, failed or cannot verify with screenshots, network and console logs.  

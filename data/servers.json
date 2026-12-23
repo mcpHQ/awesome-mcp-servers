@@ -28395,6 +28395,36 @@
     "backing": "vendor"
   },
   {
+    "name": "Mindcase",
+    "url": "https://github.com/mindcase-co/mindcase-mcp",
+    "description": "Official Mindcase server for finding and running 260+ pay-per-row web data APIs (LinkedIn, Instagram, TikTok, Google Maps, Amazon, reviews, jobs, SEC filings) that return JSON rows.",
+    "category": "browsers-search-and-web-automation",
+    "language": "Python",
+    "provider": "Mindcase",
+    "tags": [
+      "web-data",
+      "scraping",
+      "lead-generation",
+      "social-media",
+      "remote"
+    ],
+    "repository": "https://github.com/mindcase-co/mindcase-mcp",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.mindcase.co"
+    },
+    "auth": [
+      "api-key",
+      "oauth"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Snyk MCP Server",
     "url": "https://github.com/snyk/studio-mcp",
     "description": "Scan dependencies and code for vulnerabilities with Snyk.",
