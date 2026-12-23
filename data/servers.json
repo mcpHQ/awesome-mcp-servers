@@ -30378,6 +30378,30 @@
     "backing": "vendor"
   },
   {
+    "name": "Sofia",
+    "url": "https://github.com/badjilounes/sofia-mcp",
+    "description": "Draft and schedule social media posts, reuse media and review post performance with Sofia.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "Sofia",
+    "tags": [
+      "social-media",
+      "publishing",
+      "marketing"
+    ],
+    "repository": "https://github.com/badjilounes/sofia-mcp",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.sofia-post.com"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Universal Crypto MCP",
     "url": "https://github.com/nirholas/universal-crypto-mcp",
     "description": "MCP server for agents to work across Ethereum, Arbitrum, Base, Polygon and BNB Chain: swaps, bridges, gas, staking, lending and x402 payments.",
