@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1942 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -26375,6 +26375,22 @@ Czech Instagram/TikTok follower, like and view service catalog, exact quotes, or
 - Tags: commerce, social-media, oauth, remote
 - Category: Finance, Commerce, and Business Apps
 - Auth: oauth
+
+### Ukraine Freelance Talent
+
+Search public profiles of freelancers in Ukraine by task or skill and get typical hourly rates in hryvnia. Read-only.
+
+- URL: https://freelancers.in.ua/docs/talent
+- Language: TypeScript
+- Provider: Freelancers.in.ua
+- Backing: vendor
+- Tags: freelance, hiring, ukraine, remote
+- Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/webcode-ua/freelancers-in-ua-connector
+- Pricing: free
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://freelancers.in.ua/api/agents/talent/mcp
 
 ### UnHideA Wall Street Research MCP
 

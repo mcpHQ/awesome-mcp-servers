@@ -1,5 +1,31 @@
 [
   {
+    "name": "Ukraine Freelance Talent",
+    "url": "https://freelancers.in.ua/docs/talent",
+    "description": "Search public profiles of freelancers in Ukraine by task or skill and get typical hourly rates in hryvnia. Read-only.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "Freelancers.in.ua",
+    "tags": [
+      "freelance",
+      "hiring",
+      "ukraine",
+      "remote"
+    ],
+    "repository": "https://github.com/webcode-ua/freelancers-in-ua-connector",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://freelancers.in.ua/api/agents/talent/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Yirla",
     "url": "https://github.com/sschnaars/yirla-mcp",
     "description": "AI paid media analyst: competitor ad intelligence across over 20 million advertisers plus read-only analysis of your LinkedIn, Google, Meta, Reddit, TikTok, and OpenAI ad accounts.",
