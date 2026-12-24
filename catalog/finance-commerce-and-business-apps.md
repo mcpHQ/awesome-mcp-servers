@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-421 servers.
+422 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -528,6 +528,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `solana` `crypto` `pump-fun` `security` `remote`
 - **<a href="https://github.com/Nyria-LLC/nyria-mcp" target="_blank" rel="noopener noreferrer">Nyria</a>** `Vendor` `Other` — Hosted server that sends trade alerts from an MCP client to Nyria Paper or a connected broker, with alert preview, order status and positions.  
   `trading` `alerts` `paper-trading` `tradingview` `remote`
+- **<a href="https://github.com/NyxSynth/nyxsynth-mcp" target="_blank" rel="noopener noreferrer">NyxSynth MCP</a>** `Python` — Zero-dependency Python 3.12 MCP server (v0.2.4, Official MCP Registry io.github.NyxSynth/nyxsynth-mcp) for live NyxSynth post-quantum testnet telemetry, PQ wallets, faucet drips, and HTTP 402 agent spend-cap economics.  
+  `post-quantum` `x402` `ai-agents` `spend-cap` `testnet`
 - **<a href="https://oddspulse.psyverse.fun" target="_blank" rel="noopener noreferrer">OddsPulse x402</a>** `JavaScript` — Zero-key prediction market quantitative oracle for Polymarket L2 orderbook slippage, cross-venue arbitrage, and Kelly sizing. (<a href="https://github.com/gewenbo01-debug/oddspulse-x402" target="_blank" rel="noopener noreferrer">source</a>)  
   `prediction-markets` `polymarket` `arbitrage` `quant` `remote`
 - **<a href="https://github.com/Lumen-Founder/omx" target="_blank" rel="noopener noreferrer">OMX for Hyperliquid</a>** `Vendor` `Python` — Non-custodial Hyperliquid perps execution for AI agents: pre-trade limits, human approval, kill switch, audit log; keyless demo via `uvx omx-hyperliquid`; optional disclosed 1 bp builder fee.  
