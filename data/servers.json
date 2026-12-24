@@ -18761,6 +18761,33 @@
     "backing": "vendor"
   },
   {
+    "name": "PSLScore MCP Server",
+    "url": "https://pslscore.ai/mcp",
+    "description": "Free, keyless Streamable HTTP MCP server with 8 read-only tools for facial ratio analysis, face shape classification, hairstyle recommendations, and PSL tier lookups.",
+    "category": "utilities-and-examples",
+    "language": "JavaScript",
+    "provider": "PSLScore",
+    "tags": [
+      "face-analysis",
+      "lifestyle",
+      "utilities",
+      "remote"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/pslscore/pslscore-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://pslscore.ai/api/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "SitePatent",
     "url": "https://sitepatent.com/mcp",
     "description": "Read-only MCP server for the SitePatent product discovery directory: search the websites, SaaS and AI tools listed there, read full listing profiles, find alternatives to a product and see what is trending; no API key, no account.",
