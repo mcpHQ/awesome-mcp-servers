@@ -4,7 +4,7 @@
 
 Helpful utilities, templates, and starter servers for learning MCP.
 
-127 servers.
+128 servers.
 
 - **<a href="https://www.npmjs.com/package/@500toolbox/mcp" target="_blank" rel="noopener noreferrer">500Toolbox</a>** `Vendor` `JavaScript` — Hosted MCP server exposing 30 tools for PDF and image processing, file and data conversion, web and SEO checks, text and developer utilities, and calculators.  
   `pdf` `image-processing` `file-conversion` `seo` `calculators`
@@ -230,6 +230,8 @@ Helpful utilities, templates, and starter servers for learning MCP.
   `youtube` `transcription` `captions` `media` `remote`
 - **<a href="https://github.com/snenenenenenene/transita-mcp-server" target="_blank" rel="noopener noreferrer">Transita</a>** `JavaScript` — Matches a profile against 100+ immigration visa pathways in 16 countries and returns eligibility, costs, timelines and live intake status.  
   `immigration` `visas` `travel` `remote`
+- **<a href="https://trelden.com/plugins" target="_blank" rel="noopener noreferrer">Trelden Plant Design</a>** `Vendor` `TypeScript` — Sketch process flows, balance streams and estimate pipe sizes, rack layouts and material quantities. (<a href="https://github.com/engmsaleh/trelden-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `process-design` `engineering` `piping`
 - **<a href="https://github.com/okyono4747/twocut-calculators-mcp" target="_blank" rel="noopener noreferrer">TwoCut Calculators</a>** `Vendor` `JavaScript` — Hosted MCP server with 33 read-only construction and DIY material quantity calculators (concrete, gravel, mulch, pavers, drywall, tile, paint, roofing, deck, stairs) that return worked steps and a calculator link.  
   `calculator` `construction` `diy` `remote`
 - **<a href="https://www.typematchup.org/about" target="_blank" rel="noopener noreferrer">TypeMatchup</a>** `TypeScript` — Looks up Pokémon and calculates attack multipliers and defensive profiles for single or dual types. (<a href="https://github.com/lincyang720/type-chart-calculator" target="_blank" rel="noopener noreferrer">source</a>)  
