@@ -23150,6 +23150,23 @@
     "repository": "https://github.com/kaicex/tentek-poster-releases"
   },
   {
+    "name": "Chargezen MCP",
+    "url": "https://chargezen.com/developers/mcp",
+    "description": "Official OAuth 2.1 remote MCP server connecting AI clients to Chargezen One workspace tools, Company Brain context, email/SMS, and Concierge customer operations under live RBAC.",
+    "category": "communication-and-productivity",
+    "language": "Ruby",
+    "provider": "Chargezen",
+    "tags": ["workspace", "email", "crm", "customer-support", "oauth"],
+    "backing": "vendor",
+    "repository": "https://github.com/Chargezen/chargezen-mcp-claude-code-starter",
+    "pricing": "paid",
+    "transport": ["streamable-http"],
+    "endpoints": {
+      "streamableHttp": "https://mcp.chargezen.com/mcp"
+    },
+    "auth": ["oauth"]
+  },
+  {
     "name": "My TU Delft MCP",
     "url": "https://github.com/viftode4/my-tudelft-mcp",
     "description": "Unofficial local MCP for TU Delft Brightspace courses, materials and timetables.",
