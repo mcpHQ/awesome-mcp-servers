@@ -200,12 +200,12 @@ Browse the web, scrape content, search, and automate browser interactions.
   `product-discovery` `recommendations` `read-only` `remote`
 - **<a href="https://getlinkbunny.com/tools/backlink-placement-checker" target="_blank" rel="noopener noreferrer">LinkBunny Placement Checker</a>** `Vendor` `TypeScript` — Free hosted MCP that fetches one public page and checks it for one expected backlink: anchor text, rel values including nofollow, and the declared canonical. No account or API key.  
   `seo` `backlinks` `link-checker` `nofollow` `remote`
-- **<a href="https://github.com/mambalabsdev/mcp-linkedin-jobs-feed" target="_blank" rel="noopener noreferrer">Linkedin Jobs Feed MCP</a>** `Vendor` `TypeScript` — Search LinkedIn jobs by keyword and location and get one row per job with the employer website domain, description, seniority, and applicants.  
-  `linkedin` `jobs` `feed` `apify` `mamba-labs`
 - **<a href="https://apify.com/apifmcpfactory/linkedin-post-topic-review" target="_blank" rel="noopener noreferrer">LinkedIn Post Topic Review</a>** `Other` — Review LinkedIn post leads with matching topics, original rank and direct source links.  
   `linkedin` `topic-research` `remote`
 - **<a href="https://github.com/mambalabsdev/mcp-linkedin-post-engager-capture" target="_blank" rel="noopener noreferrer">LinkedIn Post Tracker and Comment Capture MCP</a>** `Vendor` `TypeScript` — Profiles and company pages in, the posts a search engine has indexed for them out: permalink, author, excerpt, publish date.  
   `linkedin` `post` `engager` `apify` `mamba-labs`
+- **<a href="https://github.com/mambalabsdev/mcp-linkedin-jobs-feed" target="_blank" rel="noopener noreferrer">Linkedin Jobs Feed MCP</a>** `Vendor` `TypeScript` — Search LinkedIn jobs by keyword and location and get one row per job with the employer website domain, description, seniority, and applicants.  
+  `linkedin` `jobs` `feed` `apify` `mamba-labs`
 - **<a href="https://github.com/mambalabsdev/mcp-local-business-lead-builder" target="_blank" rel="noopener noreferrer">Local Business Lead Builder MCP</a>** `Vendor` `TypeScript` — Build local business lead lists from Google Maps: one row per business with website, phone, address, coordinates, categories, rating, review count, and hours, for any category and place.  
   `local` `business` `lead` `apify` `mamba-labs`
 - **<a href="https://github.com/loootai/looot-mcp" target="_blank" rel="noopener noreferrer">looot</a>** `Vendor` `TypeScript` — Hosted remote MCP server to search, price and run 2,500+ data API endpoints from 90+ providers with one key and a prepaid balance.  

@@ -64,8 +64,6 @@ Secrets, vulnerability scanning, authentication, and security operations.
   `mandates` `authorization` `agent-safety` `receipts` `remote`
 - **<a href="https://github.com/inamprotocol/inam-protocol/tree/main/mcp" target="_blank" rel="noopener noreferrer">INAM Protocol</a>** `Vendor` `TypeScript` — Look up an AI agent's reputation built only from work both parties signed, and check its x402 payTo wallet before paying it; draft and countersign Execution Receipts. (<a href="https://github.com/inamprotocol/inam-protocol" target="_blank" rel="noopener noreferrer">source</a>)  
   `reputation` `x402` `receipts` `identity` `remote`
-- **<a href="https://github.com/emirmrkaljevic/iotaudit" target="_blank" rel="noopener noreferrer">iotaudit</a>** `Python` — Local CLI and MCP server that audits IoT and smart-home devices on your own LAN: destinations, encryption, public DNS, DNS-over-TLS and DNS-over-HTTPS.  
-  `security` `iot` `privacy` `dns`
 - **<a href="https://www.ip2location.io/mcp-server" target="_blank" rel="noopener noreferrer">IP2Location.io MCP Server</a>** `Vendor` `Python` — Look up IPv4 and IPv6 geolocation, ASN and network details for one or more addresses, with proxy and threat fields on eligible plans, through the hosted server or the local uvx package. (<a href="https://github.com/ip2location/mcp-ip2location-io" target="_blank" rel="noopener noreferrer">source</a>)  
   `ip-geolocation` `asn` `proxy-detection` `network-intelligence`
 - **<a href="https://ipgeolocation.io/integrations/ipgeolocation-io-mcp" target="_blank" rel="noopener noreferrer">IPGeolocation.io MCP Server</a>** `Vendor` `TypeScript` — Look up IP geolocation, company information, ASN and network data, and security signals (VPN, proxy, Tor, bot, hosting and spam), or use tools for abuse contacts, time zones, astronomy, currency data and user-agent parsing. (<a href="https://github.com/IPGeolocation/ipgeolocation-io-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
@@ -76,6 +74,8 @@ Secrets, vulnerability scanning, authentication, and security operations.
   `security` `agent-skills` `supply-chain` `static-analysis` `local`
 - **<a href="https://www.ismscopilot.com/mcp?ref=mcphq" target="_blank" rel="noopener noreferrer">ISMS Copilot</a>** `Vendor` `TypeScript` — The compliance specialist your AI calls: ISO 27001, SOC 2, GDPR, NIS 2, DORA and more, as a hosted MCP server with OAuth sign-in (free plan available).  
   `compliance` `grc` `iso-27001` `soc-2` `remote`
+- **<a href="https://github.com/emirmrkaljevic/iotaudit" target="_blank" rel="noopener noreferrer">iotaudit</a>** `Python` — Local CLI and MCP server that audits IoT and smart-home devices on your own LAN: destinations, encryption, public DNS, DNS-over-TLS and DNS-over-HTTPS.  
+  `security` `iot` `privacy` `dns`
 - **<a href="https://docs.kosa8.com/guides/cloud-mcp/" target="_blank" rel="noopener noreferrer">kosa8 Cloud MCP</a>** `Vendor` `Other` — Remote MCP server that runs agent code in sealed microVM sandboxes with host-enforced egress rules, secrets the sandbox never holds, snapshots, forks and a hash-chained audit log. (<a href="https://github.com/kosa8ai/kosa8-claude-plugin" target="_blank" rel="noopener noreferrer">source</a>)  
   `sandbox` `microvm` `code-execution` `zero-trust` `agents`
 - **<a href="https://lodestarstamp.com" target="_blank" rel="noopener noreferrer">Lodestar Stamp</a>** `Vendor` `TypeScript` — Agent trust layer: a dated receipt on a named entity. REST lookup plus MCP discovery card. We attest; we do not approve the booking.  

@@ -48497,5 +48497,27 @@
       "none"
     ],
     "backing": "vendor"
+  },
+  {
+    "name": "Transferise",
+    "url": "https://transferise.com/ai-assistants",
+    "description": "Search, compare and book private airport transfers with live prices. Antalya Airport (AYT), Istanbul Airport (IST), Sabiha Gokcen (SAW), Belek, Side, Alanya, Kemer and worldwide destinations. VIP transfers and hotel pickups.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "PHP",
+    "provider": "Transferise",
+    "tags": [
+      "airport-transfers",
+      "antalya",
+      "istanbul",
+      "travel",
+      "booking"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://transferise.com/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "backing": "vendor"
   }
 ]

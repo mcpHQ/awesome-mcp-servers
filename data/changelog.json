@@ -1,5 +1,17 @@
 [
   {
+    "week": "2026-W52",
+    "start": "2026-12-21",
+    "end": "2026-12-27",
+    "added": [
+      {
+        "name": "Transferise",
+        "backing": "vendor"
+      }
+    ],
+    "removed": []
+  },
+  {
     "week": "2026-W51",
     "start": "2026-12-14",
     "end": "2026-12-20",
@@ -633,14 +645,6 @@
         "backing": "vendor"
       },
       {
-        "name": "iGaming Tools",
-        "backing": "vendor"
-      },
-      {
-        "name": "iLook Face Analysis",
-        "backing": "vendor"
-      },
-      {
         "name": "Importly",
         "backing": "vendor"
       },
@@ -701,15 +705,23 @@
         "backing": "vendor"
       },
       {
-        "name": "ion7",
-        "backing": "vendor"
-      },
-      {
         "name": "IP2Location.io MCP Server",
         "backing": "vendor"
       },
       {
         "name": "IQInsight MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "iGaming Tools",
+        "backing": "vendor"
+      },
+      {
+        "name": "iLook Face Analysis",
+        "backing": "vendor"
+      },
+      {
+        "name": "ion7",
         "backing": "vendor"
       },
       {
@@ -789,11 +801,11 @@
         "backing": "vendor"
       },
       {
-        "name": "Linkedin Jobs Feed MCP",
+        "name": "LinkedIn Post Tracker and Comment Capture MCP",
         "backing": "vendor"
       },
       {
-        "name": "LinkedIn Post Tracker and Comment Capture MCP",
+        "name": "Linkedin Jobs Feed MCP",
         "backing": "vendor"
       },
       {
@@ -2634,11 +2646,11 @@
         "backing": "vendor"
       },
       {
-        "name": "ilolink",
+        "name": "IndieAPIs",
         "backing": "vendor"
       },
       {
-        "name": "IndieAPIs",
+        "name": "ilolink",
         "backing": "vendor"
       },
       {
@@ -4305,15 +4317,15 @@
         "backing": "vendor"
       },
       {
-        "name": "inReels",
-        "backing": "vendor"
-      },
-      {
         "name": "IPO Radar MCP",
         "backing": "vendor"
       },
       {
         "name": "Ironheights",
+        "backing": "vendor"
+      },
+      {
+        "name": "inReels",
         "backing": "vendor"
       },
       {
@@ -4610,11 +4622,11 @@
         "backing": "vendor"
       },
       {
-        "name": "Airport Lounge List MCP Server",
+        "name": "AISkills402",
         "backing": "vendor"
       },
       {
-        "name": "AISkills402",
+        "name": "Airport Lounge List MCP Server",
         "backing": "vendor"
       },
       {
@@ -4842,19 +4854,11 @@
         "backing": "vendor"
       },
       {
-        "name": "imageat",
-        "backing": "vendor"
-      },
-      {
         "name": "InsertChat",
         "backing": "vendor"
       },
       {
         "name": "InternetVitals",
-        "backing": "vendor"
-      },
-      {
-        "name": "ipvolt Proxy Toolkit",
         "backing": "vendor"
       },
       {
@@ -4866,11 +4870,19 @@
         "backing": "vendor"
       },
       {
-        "name": "isGenAI",
+        "name": "ISMS Copilot",
         "backing": "vendor"
       },
       {
-        "name": "ISMS Copilot",
+        "name": "imageat",
+        "backing": "vendor"
+      },
+      {
+        "name": "ipvolt Proxy Toolkit",
+        "backing": "vendor"
+      },
+      {
+        "name": "isGenAI",
         "backing": "vendor"
       },
       {
@@ -5199,11 +5211,11 @@
         "backing": "vendor"
       },
       {
-        "name": "apimodels.app MCP Server",
+        "name": "APISign",
         "backing": "vendor"
       },
       {
-        "name": "APISign",
+        "name": "apimodels.app MCP Server",
         "backing": "vendor"
       },
       {

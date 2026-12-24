@@ -104,8 +104,6 @@ Helpful utilities, templates, and starter servers for learning MCP.
   `fonts` `typography` `font-license` `design`
 - **<a href="https://github.com/gusgordon/ignav-skill" target="_blank" rel="noopener noreferrer">Ignav Flights</a>** `Vendor` `Python` — Search live flight prices, compare departure dates, resolve airports, and get booking links.  
   `travel` `flights` `booking-links` `remote` `oauth`
-- **<a href="https://www.ilook.fit/ai-agent-face-analysis-api" target="_blank" rel="noopener noreferrer">iLook Face Analysis</a>** `Vendor` `JavaScript` — Analyze a user-provided photo for face shape, symmetry signals, proportion ratios, hairstyle direction, and colour palette. (<a href="https://github.com/harshul1404/ilook-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
-  `face-analysis` `photo` `beauty` `remote`
 - **<a href="https://indaga.ai/connect" target="_blank" rel="noopener noreferrer">Indaga AI</a>** `Vendor` `Python` — Connect Claude, ChatGPT or another assistant to your Indaga DNA record and ask about your report. (<a href="https://github.com/indaga-ai/indaga-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `health` `genomics` `dna` `oauth` `wellness`
 - **<a href="https://ingredient-convert-mcp.lipmichal.workers.dev/mcp" target="_blank" rel="noopener noreferrer">Ingredient Convert MCP</a>** `TypeScript` — Cooking ingredient unit converter (cups, tablespoons, teaspoons, ml, grams, ounces) using a measured density table plus recipe scaling.  
@@ -114,6 +112,8 @@ Helpful utilities, templates, and starter servers for learning MCP.
   `tattoo` `design` `printables` `remote`
 - **<a href="https://iqinsight.io/developers/mcp/" target="_blank" rel="noopener noreferrer">IQInsight MCP</a>** `Vendor` `TypeScript` — Calculate a theoretical IQ percentile on a fixed mean-100/SD-15 curve and explain score ranges from published guides.  
   `education` `statistics` `percentile` `remote`
+- **<a href="https://www.ilook.fit/ai-agent-face-analysis-api" target="_blank" rel="noopener noreferrer">iLook Face Analysis</a>** `Vendor` `JavaScript` — Analyze a user-provided photo for face shape, symmetry signals, proportion ratios, hairstyle direction, and colour palette. (<a href="https://github.com/harshul1404/ilook-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `face-analysis` `photo` `beauty` `remote`
 - **<a href="https://jotoak.com/developers/mcp/" target="_blank" rel="noopener noreferrer">JotOak MCP</a>** `Vendor` `TypeScript` — Search published printable word searches, crosswords, and mazes and retrieve puzzle details and Letter or A4 PDF files.  
   `puzzles` `printables` `pdf` `remote`
 - **<a href="https://korean-romanize.pages.dev/mcp" target="_blank" rel="noopener noreferrer">Korean Romanize</a>** `Other` — Remote MCP server with one romanize tool that converts Korean Hangul addresses, place names and personal names to the official Revised Romanization of Korean; free and needs no account.  
