@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1941 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1942 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1846,6 +1846,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [WattyEnergie](https://github.com/BRDEV1990/wattyenergie-mcp): Compare Dutch household energy contracts, calculate all-in costs, and retrieve published energy data. Includes disclosed supplier referrals; users sign contracts themselves. (TypeScript, vendor)
 - [WearableEvents](https://wearableevents.com/apps): Remote MCP server that turns a guest count into an order quantity, price per band and total for custom engraved NFC event wristbands, and matches up to three brand colors to the closest bead materials. (Other, vendor)
 - [Website Business Contact Review](https://apify.com/apifmcpfactory/website-business-contact-review): Find published organisation inboxes, telephone links and contact forms with their source pages. (Other)
+- [whichprogram](https://www.whichprogram.com/en): Find affiliate programs by market or network and compare commission terms, cookie windows and payout conditions for two to four offers. (TypeScript, vendor)
 - [Whimbrel: Medtech Research](https://whimbrelresearch.com/): Find US medical device clients and Contacts at each company, in ChatGPT, Claude or the web app. (JavaScript, vendor)
 - [WIMM.my](https://wimm.my/docs/mcp/): Hosted MCP server for multi-currency personal finance: import bank statements, search and categorize transactions, set budgets and break down spending. (Other, vendor)
 - [Windsock](https://windsock.ai/mcp): Hosted MCP server for general aviation aircraft data: market values, comparables, FAA registry and records, airworthiness directives, STCs, flight activity and cost of ownership, from a US tail number. (Rust, vendor)
