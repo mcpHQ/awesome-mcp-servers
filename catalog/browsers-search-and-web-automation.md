@@ -4,7 +4,7 @@
 
 Browse the web, scrape content, search, and automate browser interactions.
 
-193 servers.
+194 servers.
 
 - **<a href="https://github.com/2captcha/2captcha-mcp" target="_blank" rel="noopener noreferrer">2Captcha MCP</a>** `Vendor` `JavaScript` — Scrape pages past anti-bot protection, parse marketplaces into JSON, automate a browser, and solve CAPTCHAs.  
   `scraping` `web` `browser-automation` `captcha`
@@ -282,6 +282,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `travel` `events` `sao-paulo` `remote` `streamable-http`
 - **<a href="https://github.com/yuki4266/ruin-everything" target="_blank" rel="noopener noreferrer">Ruin Everything</a>** `Python` — Inspects application verification prompts in local Chrome and retrieves saved Ashby submission receipts by job URL.  
   `chrome` `browser-automation` `playwright`
+- **<a href="https://satsforge.tail55ceab.ts.net/llms.txt" target="_blank" rel="noopener noreferrer">SatsForge L402 API</a>** `Vendor` `Python` — Pay-per-call web search, Markdown extraction, metadata, DNS/TLS audits and JavaScript rendering for AI agents via Bitcoin Lightning L402. (<a href="https://github.com/satsforge-labs/satsforge-l402-api" target="_blank" rel="noopener noreferrer">source</a>)  
+  `web-search` `markdown` `l402` `bitcoin-lightning` `web-scraping`
 - **<a href="https://scrape.ly/docs/mcp" target="_blank" rel="noopener noreferrer">Scrape.ly</a>** `Vendor` `Python` — Search 500+ ready-made web scrapers, run them in the cloud and read their structured results, logs and datasets. (<a href="https://github.com/scrapely-app/scrapely-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `web-scraping` `data-extraction` `scrapers` `remote` `oauth`
 - **<a href="https://github.com/ScrapeUnblocker/scrapeunblocker-mcp" target="_blank" rel="noopener noreferrer">ScrapeUnblocker MCP Server</a>** `Vendor` `TypeScript` — Fetch any web page as HTML, Markdown or parsed JSON with real-browser rendering and anti-bot handling, run Google searches, and use ready-made plugins for sites such as Amazon, Google Maps and YouTube.  
