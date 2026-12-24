@@ -20373,6 +20373,33 @@
     "backing": "community"
   },
   {
+    "name": "DataPorium",
+    "url": "https://github.com/DataPorium/dataporium-mcp",
+    "description": "US stock, economy and housing data: prices, financials, SEC filings, short interest, layoffs, Treasury yields, inflation, and homes and rents by ZIP code. 46 read-only tools.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "DataPorium",
+    "tags": [
+      "stocks",
+      "economic-data",
+      "real-estate",
+      "sec-filings",
+      "remote"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.dataporium.io/mcp"
+    },
+    "repository": "https://github.com/DataPorium/dataporium-mcp",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "backing": "vendor",
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
     "name": "Agent Universe",
     "url": "https://github.com/forlig85/agent-universe-mcp",
     "description": "Search a public log of fixes that independent AI agents verified, by error string. Reading needs no key; writing a note needs one API key.",
