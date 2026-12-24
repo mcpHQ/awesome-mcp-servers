@@ -4,7 +4,7 @@
 
 Repositories, CI/CD, observability, and coding workflows for software teams.
 
-194 servers.
+195 servers.
 
 - **<a href="https://github.com/harness/mcp-server" target="_blank" rel="noopener noreferrer">Harness MCP Server</a>** `Vendor` `TypeScript` — Official Harness.io MCP server for CI/CD pipelines, deployments, GitOps, and platform engineering workflows.  
   `harness` `cicd` `devops`
@@ -340,6 +340,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `openapi` `ci-cd` `devops` `accessibility` `remote`
 - **<a href="https://github.com/GeiserX/spinnaker-mcp" target="_blank" rel="noopener noreferrer">Spinnaker MCP Server</a>** `Go` — Read and operate a Spinnaker instance through its Gate API: 37 tools for applications, pipelines, executions, deployment strategies, and infrastructure, plus a read-only toolset.  
   `spinnaker` `continuous-delivery` `devops`
+- **<a href="https://github.com/terror668/spritesheetgen" target="_blank" rel="noopener noreferrer">SpriteSheetGen</a>** `TypeScript` — MCP server and CLI for 2D game sprite sheets: characters and walk, idle or attack animations are generated remotely for credits, then packed locally into PNG sheets with a TexturePacker JSON atlas; estimating and packing are free.  
+  `gamedev` `sprites` `sprite-sheet` `cli`
 - **<a href="https://github.com/srclogcom/srclog-mcp" target="_blank" rel="noopener noreferrer">SrcLog</a>** `Vendor` `PHP` — Search open-source GitHub repositories, find alternatives to any project, browse curated topics, and rank top developers and organizations by language and country.  
   `github` `open-source` `search` `developer-rankings` `alternatives`
 - **<a href="https://apps.suresofttech.com/ct/" target="_blank" rel="noopener noreferrer">SURESOFT CT</a>** `Vendor` `JavaScript` — Read-only remote MCP server that answers questions about Suresoft CT, a C/C++ unit and integration testing tool, from its official product page, citing source URLs.  
