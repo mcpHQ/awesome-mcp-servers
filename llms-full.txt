@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1942 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -2377,6 +2377,23 @@ Remote Streamable HTTP MCP server exposing 19 real-time tools for phone, WhatsAp
 - Transport: streamable-http
 - Auth: api-key
 - Streamable HTTP endpoint: https://mcp.proweblook.com/mcp
+
+### Prowl
+
+Search and compare APIs, SaaS products and MCP servers scored for how well AI agents can use them, with measured latency, uptime and audit reports.
+
+- URL: https://prowlrank.com
+- Language: TypeScript
+- Provider: Prowl
+- Backing: vendor
+- Tags: api-discovery, benchmarks, directory, remote
+- Category: Developer Tools and Code Intelligence
+- Repository: https://github.com/opcastil11/mcp-prowl
+- License: MIT
+- Transport: stdio, streamable-http
+- Auth: none
+- Install: npx mcp-prowl
+- Streamable HTTP endpoint: https://prowlrank.com/mcp
 
 ### Pulado Arcade Studio
 

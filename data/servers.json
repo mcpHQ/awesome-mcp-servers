@@ -20347,6 +20347,37 @@
     "backing": "vendor"
   },
   {
+    "name": "Prowl",
+    "url": "https://prowlrank.com",
+    "description": "Search and compare APIs, SaaS products and MCP servers scored for how well AI agents can use them, with measured latency, uptime and audit reports.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "TypeScript",
+    "provider": "Prowl",
+    "tags": [
+      "api-discovery",
+      "benchmarks",
+      "directory",
+      "remote"
+    ],
+    "repository": "https://github.com/opcastil11/mcp-prowl",
+    "license": "MIT",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "mcp-prowl"
+    },
+    "endpoints": {
+      "streamableHttp": "https://prowlrank.com/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "DARWIN Income",
     "url": "https://github.com/ryder777777/darwin-omega-wealth-swarm",
     "description": "Pay-per-call MCP server for EVM risk digests, drainer signatures, scam screening, and intel packs, billed in USDC on Base over x402.",
