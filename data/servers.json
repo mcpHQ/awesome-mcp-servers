@@ -48497,5 +48497,35 @@
       "none"
     ],
     "backing": "vendor"
+  },
+  {
+    "name": "CXRove",
+    "url": "https://www.cxrove.com/",
+    "description": "Manage 24/7 AI voice receptionists, phone numbers, approved knowledge bases, call logs, transcripts, and authorized outbound follow-ups over hosted Streamable HTTP MCP v2.",
+    "category": "communication-and-productivity",
+    "language": "Other",
+    "provider": "CXRove",
+    "tags": [
+      "voice",
+      "telephony",
+      "customer-support",
+      "remote",
+      "oauth"
+    ],
+    "repository": "https://github.com/amitcis-droid/cxrove-mcp",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://app.cxrove.com/api/mcp"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ],
+    "backing": "vendor",
+    "license": "MIT",
+    "pricing": "paid"
   }
+
 ]
