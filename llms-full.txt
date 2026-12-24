@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1943 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -6936,6 +6936,23 @@ Hosted MCP server that runs saved PDF and office file flows, converts Korean HWP
 - Transport: streamable-http
 - Auth: none, api-key
 - Streamable HTTP endpoint: https://toolsthatdontupload.com/mcp
+
+### Trelden Plant Checks
+
+Inspect PCF piping exports, check line lists and compare P&ID registers with model exports.
+
+- URL: https://trelden.com/tools
+- Language: Rust
+- Provider: Trelden
+- Backing: vendor
+- Tags: piping, pcf, engineering
+- Category: Filesystems and Documents
+- Repository: https://github.com/engmsaleh/trelden-mcp
+- License: proprietary
+- Pricing: free
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://trelden.com/mcp
 
 ### VectoSolve
 
@@ -28532,6 +28549,23 @@ Matches a profile against 100+ immigration visa pathways in 16 countries and ret
 - Category: Utilities and Examples
 - Transport: streamable-http
 - Streamable HTTP endpoint: https://transita.app/api/mcp
+
+### Trelden Plant Design
+
+Sketch process flows, balance streams and estimate pipe sizes, rack layouts and material quantities.
+
+- URL: https://trelden.com/plugins
+- Language: TypeScript
+- Provider: Trelden
+- Backing: vendor
+- Tags: process-design, engineering, piping
+- Category: Utilities and Examples
+- Repository: https://github.com/engmsaleh/trelden-mcp
+- License: proprietary
+- Pricing: free
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://trelden.com/mcp/design
 
 ### TwoCut Calculators
 

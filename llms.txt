@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1941 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1943 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -517,6 +517,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [SmartDrugs](https://smartdrugs.com.br/desenvolvedores/): Independent evidence-based information platform on nootropics in Brazilian Portuguese, with public read-only access and optional community tools after Google sign-in, always with confirmation in the chat. (Other)
 - [StructMint Automation MCP](https://github.com/stqnbapxao-source/structmint-b2b-automation-kit): MCP server for PDF table extraction and diffing, OCR, Whisper podcast transcription, bulk media WebP/R2/S3 downloads, CSV/Excel deduplication, and Google Sheets sync via Apify. (TypeScript, vendor)
 - [Tools That Don't Upload](https://toolsthatdontupload.com/docs/mcp/): Hosted MCP server that runs saved PDF and office file flows, converts Korean HWP/HWPX documents to Markdown, text or DOCX, and calls data and text APIs; files are processed in memory and not stored. (JavaScript, vendor)
+- [Trelden Plant Checks](https://trelden.com/tools): Inspect PCF piping exports, check line lists and compare P&ID registers with model exports. (Rust, vendor)
 - [VectoSolve](https://vectosolve.com/integrations/mcp): Converts a PNG, JPG or WebP image into a clean SVG, DXF or EPS file for design tools, Cricut, laser cutters and CNC routers. (TypeScript, vendor)
 - [Yap MCP](https://github.com/founden-bot/yap-mcp): Transcribes local audio and video files on your computer with Parakeet TDT v3 (25 European languages, no API key, no upload) and searches your Yap dictation history. (JavaScript, vendor)
 
@@ -1976,6 +1977,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Tianji Ziwei MCP](https://github.com/xuejinwei97/tianji-ziwei-skill): Deterministic 3-layer Ziwei Doushu (Natal × Decadal × Yearly) lunisolar charts with China 1986–1991 DST warnings and Tianji Yangzhai 64-hexagram lookup. (TypeScript)
 - [TranscriptLab](https://transcriptlab.dev/mcp): Pull timestamped YouTube captions, transcribe public audio and video links, search saved transcripts, export TXT/JSON/SRT/VTT/Markdown, and run batch jobs. (TypeScript, vendor)
 - [Transita](https://github.com/snenenenenenene/transita-mcp-server): Matches a profile against 100+ immigration visa pathways in 16 countries and returns eligibility, costs, timelines and live intake status. (JavaScript)
+- [Trelden Plant Design](https://trelden.com/plugins): Sketch process flows, balance streams and estimate pipe sizes, rack layouts and material quantities. (TypeScript, vendor)
 - [TwoCut Calculators](https://github.com/okyono4747/twocut-calculators-mcp): Hosted MCP server with 33 read-only construction and DIY material quantity calculators (concrete, gravel, mulch, pavers, drywall, tile, paint, roofing, deck, stairs) that return worked steps and a calculator link. (JavaScript, vendor)
 - [TypeMatchup](https://www.typematchup.org/about): Looks up Pokémon and calculates attack multipliers and defensive profiles for single or dual types. (TypeScript)
 - [Typeza](https://typeza.ai/ai-assistants): Runs the Typeza socionics personality test in chat and explains how two personality types get along. (Other, vendor)

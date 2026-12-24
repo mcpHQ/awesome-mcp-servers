@@ -15331,6 +15331,32 @@
     "backing": "community"
   },
   {
+    "name": "Trelden Plant Design",
+    "url": "https://trelden.com/plugins",
+    "description": "Sketch process flows, balance streams and estimate pipe sizes, rack layouts and material quantities.",
+    "category": "utilities-and-examples",
+    "language": "TypeScript",
+    "provider": "Trelden",
+    "tags": [
+      "process-design",
+      "engineering",
+      "piping"
+    ],
+    "repository": "https://github.com/engmsaleh/trelden-mcp",
+    "license": "proprietary",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://trelden.com/mcp/design"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "officegrep",
     "url": "https://github.com/Asgoresmilelong/officegrep",
     "description": "Full-text search inside Word, PowerPoint, Excel and PDF files, with paragraph, slide, cell and page locators, backed by a local SQLite FTS5 index.",
@@ -23148,6 +23174,32 @@
       "package": "tentek-poster"
     },
     "repository": "https://github.com/kaicex/tentek-poster-releases"
+  },
+  {
+    "name": "Trelden Plant Checks",
+    "url": "https://trelden.com/tools",
+    "description": "Inspect PCF piping exports, check line lists and compare P&ID registers with model exports.",
+    "category": "filesystems-and-documents",
+    "language": "Rust",
+    "provider": "Trelden",
+    "tags": [
+      "piping",
+      "pcf",
+      "engineering"
+    ],
+    "repository": "https://github.com/engmsaleh/trelden-mcp",
+    "license": "proprietary",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://trelden.com/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
   },
   {
     "name": "My TU Delft MCP",
