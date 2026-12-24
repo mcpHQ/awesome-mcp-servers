@@ -17621,6 +17621,34 @@
     "backing": "vendor"
   },
   {
+    "name": "SpriteSheetGen",
+    "url": "https://github.com/terror668/spritesheetgen",
+    "description": "MCP server and CLI for 2D game sprite sheets: characters and walk, idle or attack animations are generated remotely for credits, then packed locally into PNG sheets with a TexturePacker JSON atlas; estimating and packing are free.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "TypeScript",
+    "provider": "Community",
+    "tags": [
+      "gamedev",
+      "sprites",
+      "sprite-sheet",
+      "cli"
+    ],
+    "repository": "https://github.com/terror668/spritesheetgen",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@spritesheetgen/cli"
+    },
+    "auth": [
+      "api-key"
+    ],
+    "backing": "community"
+  },
+  {
     "name": "Kuotia",
     "url": "https://kuotia.com/servidor-mcp/",
     "description": "Spanish tax calendar checked against the AEAT, cuota de autónomos (RETA) and yearly IRPF and net income estimates, and guides with official sources for the self-employed in Spain; no account needed.",
