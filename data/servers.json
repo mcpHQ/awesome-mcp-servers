@@ -20347,6 +20347,34 @@
     "backing": "vendor"
   },
   {
+    "name": "Grades.com Reviews MCP",
+    "url": "https://github.com/smart-sites/grades-reviews-mcp",
+    "description": "Official Grades.com server for review management: read and search a business's reviews across review sites and locations, draft replies, send review requests and check what AI assistants say about the business.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "Grades.com",
+    "tags": [
+      "reviews",
+      "reputation-management",
+      "marketing",
+      "remote"
+    ],
+    "repository": "https://github.com/smart-sites/grades-reviews-mcp",
+    "license": "proprietary",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.grades.com/mcp"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "DARWIN Income",
     "url": "https://github.com/ryder777777/darwin-omega-wealth-swarm",
     "description": "Pay-per-call MCP server for EVM risk digests, drainer signatures, scam screening, and intel packs, billed in USDC on Base over x402.",
