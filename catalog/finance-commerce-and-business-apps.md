@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-421 servers.
+422 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -790,6 +790,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `ecommerce` `prices` `amazon` `remote`
 - **<a href="https://tvojelajky.cz/developers" target="_blank" rel="noopener noreferrer">TvojeLajky MCP</a>** `Vendor` `TypeScript` — Czech Instagram/TikTok follower, like and view service catalog, exact quotes, order status and paid CZK purchases; private operations use OAuth and customer-approved prepaid budgets.  
   `commerce` `social-media` `oauth` `remote`
+- **<a href="https://freelancers.in.ua/docs/talent" target="_blank" rel="noopener noreferrer">Ukraine Freelance Talent</a>** `Vendor` `TypeScript` — Search public profiles of freelancers in Ukraine by task or skill and get typical hourly rates in hryvnia. Read-only. (<a href="https://github.com/webcode-ua/freelancers-in-ua-connector" target="_blank" rel="noopener noreferrer">source</a>)  
+  `freelance` `hiring` `ukraine` `remote`
 - **<a href="https://unhidea.com/en/mcp" target="_blank" rel="noopener noreferrer">UnHideA Wall Street Research MCP</a>** `Vendor` `Other` — Remote MCP server providing 14 Wall Street equity research tools: sell-side broker briefs, cross-bank company packs, target-price history, and point-in-time replay.  
   `finance` `equity-research` `wall-street` `remote` `mcp`
 - **<a href="https://github.com/nirholas/universal-crypto-mcp" target="_blank" rel="noopener noreferrer">Universal Crypto MCP</a>** `TypeScript` — MCP server for agents to work across Ethereum, Arbitrum, Base, Polygon and BNB Chain: swaps, bridges, gas, staking, lending and x402 payments.  
