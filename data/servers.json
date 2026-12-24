@@ -23127,6 +23127,20 @@
     "backing": "vendor"
   },
   {
+    "name": "Olbi",
+    "url": "https://olbi.app/connect-any-assistant",
+    "description": "Hosted personal finance tracker: log spending in chat with a preview before saving, import statements, and ask for totals, subscriptions and net worth.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Python",
+    "provider": "Olbi",
+    "tags": ["personal-finance", "expense-tracker", "budgeting", "remote", "oauth"],
+    "backing": "vendor",
+    "pricing": "paid",
+    "transport": ["streamable-http"],
+    "endpoints": { "streamableHttp": "https://olbi.app/mcp" },
+    "auth": ["oauth"]
+  },
+  {
     "name": "Tentek Poster",
     "url": "https://tentekposter.ru",
     "description": "Draft, edit and publish posts on vc.ru, Habr and Dzen through a companion browser extension.",
