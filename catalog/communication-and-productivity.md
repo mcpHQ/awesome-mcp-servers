@@ -4,7 +4,7 @@
 
 Integrate chat, email, calendars, and team collaboration tools.
 
-267 servers.
+268 servers.
 
 - **<a href="https://github.com/radres/call-me" target="_blank" rel="noopener noreferrer">/call-me</a>** `Python` — Hosted MCP server that rings the user's iPhone, reads the agent's question aloud and returns the spoken answer as text; it can also text. Needs the /call-me iPhone app (paid subscription).  
   `phone-call` `voice` `notifications` `human-in-the-loop` `ios`
@@ -436,6 +436,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `whatsapp` `instagram` `linkedin` `messenger` `remote`
 - **<a href="https://spacesheep.dev/setup" target="_blank" rel="noopener noreferrer">Spacesheep</a>** `Vendor` `Other` — Publish pages your agent writes to a private, shareable URL, then read, comment on and update them.  
   `publishing` `pages` `sharing` `remote`
+- **<a href="https://ismynumberspam.com/docs/mcp" target="_blank" rel="noopener noreferrer">Spam I Am</a>** `Vendor` `Other` — Checks whether your outbound phone numbers show "Spam Risk" or "Scam Likely" on real AT&T, Verizon and T-Mobile phones, returning each carrier's label, caller name and a screenshot. (<a href="https://github.com/CTX-Digital-Group/spam-i-am-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `caller-id` `phone-numbers` `spam-labels` `telephony` `remote`
 - **<a href="https://spclips.com/connector" target="_blank" rel="noopener noreferrer">SPclips</a>** `Vendor` `TypeScript` — Turn Twitch and Kick clips into captioned 9:16 videos for TikTok, YouTube Shorts and Instagram Reels, find VOD moments from chat, edit clips in plain language, make covers and write captions.  
   `video` `twitch` `tiktok` `clips` `remote`
 - **<a href="https://spicapost.com/reference/" target="_blank" rel="noopener noreferrer">Spica Post</a>** `Vendor` `Other` — Social media scheduler for small businesses and creators: your AI assistant drafts a post per network, checks it against each network's rules, and schedules or publishes it once you approve. (<a href="https://github.com/unbowedgod/spica-post-mcp" target="_blank" rel="noopener noreferrer">source</a>)  

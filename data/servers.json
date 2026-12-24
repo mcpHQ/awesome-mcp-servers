@@ -23127,6 +23127,34 @@
     "backing": "vendor"
   },
   {
+    "name": "Spam I Am",
+    "url": "https://ismynumberspam.com/docs/mcp",
+    "description": "Checks whether your outbound phone numbers show \"Spam Risk\" or \"Scam Likely\" on real AT&T, Verizon and T-Mobile phones, returning each carrier's label, caller name and a screenshot.",
+    "category": "communication-and-productivity",
+    "language": "Other",
+    "provider": "Spam I Am",
+    "tags": [
+      "caller-id",
+      "phone-numbers",
+      "spam-labels",
+      "telephony",
+      "remote"
+    ],
+    "repository": "https://github.com/CTX-Digital-Group/spam-i-am-mcp",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://ismynumberspam.com/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Tentek Poster",
     "url": "https://tentekposter.ru",
     "description": "Draft, edit and publish posts on vc.ru, Habr and Dzen through a companion browser extension.",
