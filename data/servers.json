@@ -32038,6 +32038,34 @@
     "backing": "vendor"
   },
   {
+    "name": "LinkPreflight",
+    "url": "https://linkpreflight.dev",
+    "description": "Checks whether a URL is safe, live, and what it is before an agent clicks, cites, or fetches it: HTTP status, redirects, dead or parked domains, phishing flags, content type, and llms.txt.",
+    "category": "security-and-identity",
+    "language": "TypeScript",
+    "provider": "LinkPreflight",
+    "tags": [
+      "security",
+      "url-check",
+      "phishing",
+      "links",
+      "remote"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/linkpreflight/linkpreflight",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://linkpreflight.dev/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "TreeHarbor MCP",
     "url": "https://github.com/ArtAndrew/TreeHarbor/blob/v0.1.19-alpha.1/docs/mcp.md",
     "description": "Read files at a pinned Git revision and submit changes that survive workspace cleanup through a local TreeHarbor service.",
