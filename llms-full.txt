@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1942 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -11038,6 +11038,22 @@ Publish pages your agent writes to a private, shareable URL, then read, comment 
 - Transport: streamable-http
 - Auth: oauth, api-key
 - Streamable HTTP endpoint: https://mcp.spacesheep.dev/mcp
+
+### Spam I Am
+
+Checks whether your outbound phone numbers show "Spam Risk" or "Scam Likely" on real AT&T, Verizon and T-Mobile phones, returning each carrier's label, caller name and a screenshot.
+
+- URL: https://ismynumberspam.com/docs/mcp
+- Language: Other
+- Provider: Spam I Am
+- Backing: vendor
+- Tags: caller-id, phone-numbers, spam-labels, telephony, remote
+- Category: Communication and Productivity
+- Repository: https://github.com/CTX-Digital-Group/spam-i-am-mcp
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: none, api-key
+- Streamable HTTP endpoint: https://ismynumberspam.com/mcp
 
 ### SPclips
 
