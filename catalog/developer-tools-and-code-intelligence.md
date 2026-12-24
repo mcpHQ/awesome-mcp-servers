@@ -174,7 +174,7 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `proxy` `networking` `troubleshooting` `remote`
 - **<a href="https://www.iriscode.co/mcp" target="_blank" rel="noopener noreferrer">Iris Code</a>** `Vendor` `TypeScript` — Local code-quality rules, findings, preview-first safe fixes, refactor verification and gate results for coding agents.  
   `code-quality` `static-analysis` `refactoring` `security` `local`
-- **<a href="https://github.com/Johau91/jhu-icon" target="_blank" rel="noopener noreferrer">jhu.icon</a>** `Vendor` `Python` — Hosted, read-only icon search over 10,000 free MIT icons in line and filled styles (20,000 SVGs) in English or Korean, returning SVGs with size, color, stroke and corner options; no API key.  
+- **<a href="https://github.com/Johau91/jhu-icon" target="_blank" rel="noopener noreferrer">Jhuicon</a>** `Vendor` `Python` — Hosted, read-only icon search over 10,000 free MIT icons in line and filled styles (20,000 SVGs) in English or Korean, returning SVGs with size, color, stroke and corner options; no API key.  
   `icons` `svg` `design` `remote`
 - **<a href="https://github.com/palchukovsky/just-mcp-work" target="_blank" rel="noopener noreferrer">Just MCP Work</a>** `Go` — Discovers and runs build, test, and lint tasks in an initialized local workspace, returning short results with full logs on demand.  
   `build` `testing` `devtools`

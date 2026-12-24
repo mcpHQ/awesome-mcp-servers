@@ -1620,7 +1620,7 @@ Local code-quality rules, findings, preview-first safe fixes, refactor verificat
 - Tags: code-quality, static-analysis, refactoring, security, local
 - Category: Developer Tools and Code Intelligence
 
-### jhu.icon
+### Jhuicon
 
 Hosted, read-only icon search over 10,000 free MIT icons in line and filled styles (20,000 SVGs) in English or Korean, returning SVGs with size, color, stroke and corner options; no API key.
 
