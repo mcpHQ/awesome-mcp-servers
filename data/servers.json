@@ -23993,6 +23993,32 @@
     "backing": "vendor"
   },
   {
+    "name": "SameQuery",
+    "url": "https://samequery.com/search-console-mcp",
+    "description": "Read-only Google Search Console analysis: which pages to fix first, titles people skip, pages competing for one search, and clicks before and after an edit.",
+    "category": "data-analytics-and-bi",
+    "language": "Python",
+    "provider": "SameQuery",
+    "tags": [
+      "seo",
+      "search-console",
+      "analytics"
+    ],
+    "backing": "vendor",
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth",
+      "api-key"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://samequery.com/mcp"
+    }
+  },
+  {
     "name": "Spacesheep",
     "url": "https://spacesheep.dev/setup",
     "description": "Publish pages your agent writes to a private, shareable URL, then read, comment on and update them.",

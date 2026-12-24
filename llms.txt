@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1941 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1942 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1254,6 +1254,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Rivalead](https://rivalead.com/integrations/mcp-server): Track competitor pricing and product changes, compare positioning, and prepare sales battlecards with a Rivalead workspace token. (Python, vendor)
 - [RoamSEO MCP](https://roamseo.com/docs/mcp): Remote server that lets an agent pull search demand for a keyword, list who links to a rival domain, read daily Google positions, crawl a site for issues and test whether chatbots mention a brand. (TypeScript, vendor)
 - [Robot Speed](https://github.com/robot-speed/mcp): SEO tools for AI agents: audits, Core Web Vitals, keywords, AI visibility, traffic, backlinks, and CMS publishing. (TypeScript, vendor)
+- [SameQuery](https://samequery.com/search-console-mcp): Read-only Google Search Console analysis: which pages to fix first, titles people skip, pages competing for one search, and clicks before and after an edit. (Python, vendor)
 - [Scento Perfume API](https://www.scento.com/developers): Perfume knowledge for AI assistants: 1,400+ designer and niche perfumes with notes and families, 400+ raw materials, similar scents. Remote, read-only, no key. (Other, vendor)
 - [Scoopkit](https://github.com/nateslabach/scoopkit-mcp): Hosted AI-industry news server: returns each story once as a taxonomy-classified event with sources and correction history; no key needed to start, Pro adds semantic search. (Python, vendor)
 - [ScraperSocial](https://scrapersocial.com/mcp/): Read-only tools for public social media data: profiles, posts, comments, search, reviews and video transcripts from TikTok, Instagram, LinkedIn, X, Reddit and 30+ platforms. (TypeScript, vendor)

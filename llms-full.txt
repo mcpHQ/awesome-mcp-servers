@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1942 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -17741,6 +17741,22 @@ SEO tools for AI agents: audits, Core Web Vitals, keywords, AI visibility, traff
 - Category: Data, Analytics, and BI
 - Transport: streamable-http
 - Streamable HTTP endpoint: https://www.robot-speed.com/api/mcp
+
+### SameQuery
+
+Read-only Google Search Console analysis: which pages to fix first, titles people skip, pages competing for one search, and clicks before and after an edit.
+
+- URL: https://samequery.com/search-console-mcp
+- Language: Python
+- Provider: SameQuery
+- Backing: vendor
+- Tags: seo, search-console, analytics
+- Category: Data, Analytics, and BI
+- License: proprietary
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://samequery.com/mcp
 
 ### Scento Perfume API
 
