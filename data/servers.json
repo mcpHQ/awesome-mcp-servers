@@ -16652,6 +16652,30 @@
     "backing": "vendor"
   },
   {
+    "name": "The Jobs API",
+    "url": "https://thejobsapi.com/docs/mcp",
+    "description": "Search employer job postings in the US, Canada, the UK, Australia and Germany, retrieve a posting by ID and check job counts.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "The Jobs API",
+    "tags": [
+      "jobs",
+      "hiring",
+      "job-postings"
+    ],
+    "pricing": "paid",
+    "endpoints": {
+      "streamableHttp": "https://api.thejobsapi.com/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Feminiq Rides",
     "url": "https://www.feminiqrides.nl/llms.txt",
     "description": "Remote server for an Amsterdam chauffeur service with a female driver option: list routes, tours and cars, get a price quote and send a ride request.",
