@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1942 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -5267,6 +5267,23 @@ Inspects application verification prompts in local Chrome and retrieves saved As
 - Transport: stdio
 - Auth: none
 - Install: uvx ruin-everything
+
+### SatsForge L402 API
+
+Pay-per-call web search, Markdown extraction, metadata, DNS/TLS audits and JavaScript rendering for AI agents via Bitcoin Lightning L402.
+
+- URL: https://satsforge.tail55ceab.ts.net/llms.txt
+- Language: Python
+- Provider: SatsForge Labs
+- Backing: vendor
+- Tags: web-search, markdown, l402, bitcoin-lightning, web-scraping
+- Category: Browsers, Search, and Web Automation
+- Repository: https://github.com/satsforge-labs/satsforge-l402-api
+- License: MIT
+- Pricing: freemium
+- Transport: stdio
+- Auth: none
+- Install: uvx git+https://github.com/satsforge-labs/satsforge-l402-api
 
 ### Scrape.ly
 

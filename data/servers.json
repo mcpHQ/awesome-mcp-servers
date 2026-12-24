@@ -22456,6 +22456,35 @@
     "license": "MIT"
   },
   {
+    "name": "SatsForge L402 API",
+    "url": "https://satsforge.tail55ceab.ts.net/llms.txt",
+    "description": "Pay-per-call web search, Markdown extraction, metadata, DNS/TLS audits and JavaScript rendering for AI agents via Bitcoin Lightning L402.",
+    "category": "browsers-search-and-web-automation",
+    "language": "Python",
+    "provider": "SatsForge Labs",
+    "tags": [
+      "web-search",
+      "markdown",
+      "l402",
+      "bitcoin-lightning",
+      "web-scraping"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/satsforge-labs/satsforge-l402-api",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "uvx",
+      "package": "git+https://github.com/satsforge-labs/satsforge-l402-api"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "DOT Verdict",
     "url": "https://dotverdict.com/docs",
     "description": "Free hosted read-only MCP server for U.S. FMCSA motor carrier census and authority checks, DOL OSHA establishment citations, and USCG vessel documentation lookups.",
