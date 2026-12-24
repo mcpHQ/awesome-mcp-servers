@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1941 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1942 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1234,6 +1234,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Pinterest Brand Presence Mapper MCP](https://github.com/mambalabsdev/mcp-pinterest-brand-presence-mapper): Resolve a company domain to its Pinterest business account with exact follower, pin and board counts. (TypeScript, vendor)
 - [PreReason](https://github.com/PreReason/mcp): Financial market context for AI agents, reasoned in advance, from the economy and markets to listed companies' reported results; remote Streamable HTTP or npm stdio bridge. (JavaScript, vendor)
 - [Present of AI](https://presentofai.com/mcp): Read-only remote MCP server exposing an open CC BY 4.0 AI timeline dataset (5,200+ events from 1,360+ publishers), a daily 16,700+ AI jobs tracker, and AI industry news. (Other, vendor)
+- [probectl](https://github.com/ctlplne/probectl/blob/v0.7.10/docs/mcp.md): Queries network flows and shows which telemetry sources contributed to an incident. (Go, vendor)
 - [Proofsource](https://proofsource.co/docs/chatgpt-and-claude): Hosted AI visibility server: which buyer questions name your brand in ChatGPT, Perplexity, Claude and Google AI Overviews, competitors named instead, cited sources, and fix tracking. OAuth. (Go, vendor)
 - [Property How Much](https://www.propertyhowmuch.sg/mcp): Hosted MCP server with the sale prices of Singapore private condos and executive condos, from URA records: search, get, compare, resale profit and loss, and one unit's sales history. (TypeScript, vendor)
 - [Propheus Digital Atlas](https://propheus.com/digital-atlas/mcp): Real-world US location intelligence for AI agents across 20 tools: demographics, spending, livability, H3 spatial economics, places, drive/walk trade areas, lookalike areas, and site scorecards. (Python, vendor)

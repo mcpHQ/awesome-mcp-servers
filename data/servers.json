@@ -17621,6 +17621,34 @@
     "backing": "vendor"
   },
   {
+    "name": "probectl",
+    "url": "https://github.com/ctlplne/probectl/blob/v0.7.10/docs/mcp.md",
+    "description": "Queries network flows and shows which telemetry sources contributed to an incident.",
+    "category": "data-analytics-and-bi",
+    "language": "Go",
+    "provider": "ctlplne studio",
+    "tags": [
+      "network",
+      "observability",
+      "incidents",
+      "netflow"
+    ],
+    "repository": "https://github.com/ctlplne/probectl",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "probectl-control",
+      "package": "mcp-stdio",
+      "env": {
+        "PROBECTL_MCP_TOKEN": "MCP_TOKEN",
+        "PROBECTL_DATABASE_URL": "DATABASE_URL"
+      }
+    },
+    "license": "source-available",
+    "backing": "vendor"
+  },
+  {
     "name": "Kuotia",
     "url": "https://kuotia.com/servidor-mcp/",
     "description": "Spanish tax calendar checked against the AEAT, cuota de autónomos (RETA) and yearly IRPF and net income estimates, and guides with official sources for the self-employed in Spain; no account needed.",
