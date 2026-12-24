@@ -21654,7 +21654,7 @@ Create and manage checkout pages, events, forms, products, coupons, customers, p
 
 ### Chord
 
-Hosted MCP server with no API key for data: best-route DEX swap quotes and unsigned transactions on 7 EVM chains (Base, Monad, BNB Chain, Arbitrum and more), plus token boards, candles, wallet PnL and smart money. Non-custodial.
+Hosted MCP server with no API key for data: best-route DEX swap quotes and unsigned transactions on EVM chains (Base, Monad, BNB Chain, Arbitrum and more), plus token boards, candles, wallet PnL and smart money. Non-custodial.
 
 - URL: https://github.com/getchordlabs/chord
 - Language: TypeScript
@@ -24231,7 +24231,7 @@ Remote MCP for personal-finance diagnosis in Portuguese: from balance, monthly i
 
 ### MoltNode by Chord
 
-Hosted MCP server with no API key: read 31 blockchains over JSON-RPC (Ethereum, Base, Arbitrum, Solana, Monad, Sui and more) and get DEX swap quotes with unsigned transactions via Chord. Non-custodial: the agent signs with its own key.
+Hosted MCP server with no API key: read many blockchains over JSON-RPC (Ethereum, Base, Arbitrum, Solana, Monad, Sui and more) and get DEX swap quotes with unsigned transactions via Chord. Non-custodial: the user's own wallet signs.
 
 - URL: https://github.com/tuantqse90/moltnode-mcp
 - Language: Other
