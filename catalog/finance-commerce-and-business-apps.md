@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-421 servers.
+422 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -530,6 +530,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `trading` `alerts` `paper-trading` `tradingview` `remote`
 - **<a href="https://oddspulse.psyverse.fun" target="_blank" rel="noopener noreferrer">OddsPulse x402</a>** `JavaScript` — Zero-key prediction market quantitative oracle for Polymarket L2 orderbook slippage, cross-venue arbitrage, and Kelly sizing. (<a href="https://github.com/gewenbo01-debug/oddspulse-x402" target="_blank" rel="noopener noreferrer">source</a>)  
   `prediction-markets` `polymarket` `arbitrage` `quant` `remote`
+- **<a href="https://olbi.app/connect-any-assistant" target="_blank" rel="noopener noreferrer">Olbi</a>** `Vendor` `Python` — Hosted personal finance tracker: log spending in chat with a preview before saving, import statements, and ask for totals, subscriptions and net worth.  
+  `personal-finance` `expense-tracker` `budgeting` `remote` `oauth`
 - **<a href="https://github.com/Lumen-Founder/omx" target="_blank" rel="noopener noreferrer">OMX for Hyperliquid</a>** `Vendor` `Python` — Non-custodial Hyperliquid perps execution for AI agents: pre-trade limits, human approval, kill switch, audit log; keyless demo via `uvx omx-hyperliquid`; optional disclosed 1 bp builder fee.  
   `hyperliquid` `trading` `execution` `ai-agents` `non-custodial`
 - **<a href="https://onefindme.com/mcp" target="_blank" rel="noopener noreferrer">OneFindMe</a>** `JavaScript` — Remote read-only server for searching AliExpress in 21 languages, returning listings with local-currency prices, ratings, order counts and links, plus a budget-fitting basket builder. (<a href="https://github.com/skazi1976/onefindme-plugin" target="_blank" rel="noopener noreferrer">source</a>)  
