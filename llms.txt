@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1941 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1942 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -572,6 +572,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [serverdoctor](https://github.com/SalyyS1/serverdoctor): Offline diagnostic MCP server for Minecraft Paper, Folia, and Spigot server logs, JVM G1GC and ZGC flags, crash reports, region worlds, and cross-file configs across 111 rules. (Kotlin)
 - [Shipvela](https://shipvela.com/integrations/codex): Create website projects, deploy supported GitHub repositories, and inspect deployment status, build logs, and usage via a remote OAuth MCP server. (TypeScript, vendor)
 - [SolidPing](https://github.com/fclairamb/solidping): Create, run and diagnose uptime checks across 43 types, read results and incidents, and manage status pages and maintenance windows in SolidPing, a self-hostable uptime monitor; also runs over stdio. (Go, vendor)
+- [Static.run](https://static.run/connect-your-ai): Publish and update static websites on Static.run from AI apps like Claude, ChatGPT, Claude Code and Codex, and get a live link for each site. (Other, vendor)
 - [Symbioza](https://symbioza.dev/agent): Symbioza runs your containerized GPU job on a rented cloud machine and hands back the files it writes, under a spending limit you set. (TypeScript, vendor)
 - [Termalin](https://termal.in/mcp/): Run commands, read and write files, query databases and read monitoring on your own Linux servers over SSH through a hosted MCP server with OAuth, per-server command policy and an audit log. (Rust, vendor)
 - [Terraform MCP Server](https://github.com/hashicorp/terraform-mcp-server): Generate and validate Terraform configurations with HashiCorp tooling. (Go, vendor)

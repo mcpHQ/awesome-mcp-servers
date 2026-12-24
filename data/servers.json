@@ -23127,6 +23127,32 @@
     "backing": "vendor"
   },
   {
+    "name": "Static.run",
+    "url": "https://static.run/connect-your-ai",
+    "description": "Publish and update static websites on Static.run from AI apps like Claude, ChatGPT, Claude Code and Codex, and get a live link for each site.",
+    "category": "cloud-and-infrastructure",
+    "language": "Other",
+    "provider": "Static.run",
+    "tags": [
+      "static-hosting",
+      "websites",
+      "deployment",
+      "remote",
+      "oauth"
+    ],
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.static.run/mcp"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Tentek Poster",
     "url": "https://tentekposter.ru",
     "description": "Draft, edit and publish posts on vc.ru, Habr and Dzen through a companion browser extension.",
