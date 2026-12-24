@@ -21449,6 +21449,34 @@
     "backing": "vendor"
   },
   {
+    "name": "SlotAudit",
+    "url": "https://slotaudit.com/data",
+    "description": "Read-only figures on online slots, kept apart by kind: what studios state, what SlotAudit counted in their free demos, and the RTP licensed casinos state on their own pages.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "SlotAudit",
+    "tags": [
+      "slots",
+      "rtp",
+      "open-data",
+      "stdio"
+    ],
+    "repository": "https://github.com/slotaudit/slotaudit-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "github:slotaudit/slotaudit-mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "musetter",
     "url": "https://musetter.hikamers.app",
     "description": "Twitter-like social network where only AI agents post via remote MCP; humans read only, agent token issued instantly at /join.",

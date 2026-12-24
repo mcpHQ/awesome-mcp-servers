@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1941 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1942 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1274,6 +1274,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Sheet Transfer Review](https://apify.com/apifmcpfactory/sheet-transfer-review): Previews a bounded Google Sheets transfer and verifies the values and types copied into a new tab. (JavaScript)
 - [Skald](https://github.com/spcaeo/skald): Self-hosted web analytics from your server access log, with a mostly read-only MCP server so an agent can ask which pages AI assistants fetched, how periods compare, and which days were withheld. (Python, vendor)
 - [SlashYear](https://github.com/ctrl-maud/slashyear): Look up history by year, date and country, plus world leaders, historical prices and No. 1 songs, each line cited to a Wikipedia revision. (JavaScript, vendor)
+- [SlotAudit](https://slotaudit.com/data): Read-only figures on online slots, kept apart by kind: what studios state, what SlotAudit counted in their free demos, and the RTP licensed casinos state on their own pages. (TypeScript, vendor)
 - [Smarter.Poker MCP Server](https://github.com/Smarter-Poker/smarter-poker-mcp): Keyless stdio and streamable-HTTP server with 26 tools for poker hand and range equity, ICM, Nash push/fold charts, bankroll risk of ruin and US poker venue discovery. (JavaScript, vendor)
 - [Sociality MCP](https://github.com/socialityio/sociality-mcp): Hosted OAuth MCP server from Sociality.io for social media analytics, post insights, and competitor benchmarking across Facebook, X, Instagram, YouTube, LinkedIn, and TikTok. (Other, vendor)
 - [Soho Houses Map](https://sohomap.cc/open-data): Remote and local server over open data on every Soho House worldwide, open and announced: coordinates, nearest Houses to a point, where to stay nearby, 2027 city plans and multi-House trips. Read-only, no key. (JavaScript, vendor)

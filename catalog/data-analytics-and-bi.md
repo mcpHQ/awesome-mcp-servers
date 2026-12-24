@@ -4,7 +4,7 @@
 
 Analytics platforms, monitoring, and business intelligence tooling.
 
-275 servers.
+276 servers.
 
 - **<a href="https://github.com/10ml-com/perfume-finder-mcp" target="_blank" rel="noopener noreferrer">10ML Perfume Finder</a>** `Vendor` `Other` — Free perfume knowledge for AI assistants: notes, accords and families for 6,000+ perfumes, similar scents and decant prices. Remote, read-only, no key.  
   `perfume` `fragrance` `reference-data` `remote`
@@ -460,6 +460,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `web-analytics` `access-logs` `self-hosted` `ai-crawlers`
 - **<a href="https://github.com/ctrl-maud/slashyear" target="_blank" rel="noopener noreferrer">SlashYear</a>** `Vendor` `JavaScript` — Look up history by year, date and country, plus world leaders, historical prices and No. 1 songs, each line cited to a Wikipedia revision.  
   `history` `wikipedia` `reference-data` `remote`
+- **<a href="https://slotaudit.com/data" target="_blank" rel="noopener noreferrer">SlotAudit</a>** `Vendor` `TypeScript` — Read-only figures on online slots, kept apart by kind: what studios state, what SlotAudit counted in their free demos, and the RTP licensed casinos state on their own pages. (<a href="https://github.com/slotaudit/slotaudit-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `slots` `rtp` `open-data` `stdio`
 - **<a href="https://github.com/Smarter-Poker/smarter-poker-mcp" target="_blank" rel="noopener noreferrer">Smarter.Poker MCP Server</a>** `Vendor` `JavaScript` — Keyless stdio and streamable-HTTP server with 26 tools for poker hand and range equity, ICM, Nash push/fold charts, bankroll risk of ruin and US poker venue discovery.  
   `poker` `game-theory` `analytics` `sports` `remote`
 - **<a href="https://github.com/socialityio/sociality-mcp" target="_blank" rel="noopener noreferrer">Sociality MCP</a>** `Vendor` `Other` — Hosted OAuth MCP server from Sociality.io for social media analytics, post insights, and competitor benchmarking across Facebook, X, Instagram, YouTube, LinkedIn, and TikTok.  
