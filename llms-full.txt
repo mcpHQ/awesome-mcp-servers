@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1942 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -13330,6 +13330,21 @@ Hosted remote MCP server (Streamable HTTP, OAuth 2.1) for generating AI videos a
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://mcp.makernice.com/mcp
+
+### Marly Studio
+
+Import or upload recorded video, check jobs and retrieve captioned vertical clips through an authenticated HTTP endpoint.
+
+- URL: https://marly.studio/help/agent.json
+- Language: TypeScript
+- Provider: Marly Studio
+- Backing: vendor
+- Tags: video-editing, captions, remote
+- Category: AI, Agents, and Memory
+- License: proprietary
+- Pricing: freemium
+- Transport: streamable-http
+- Streamable HTTP endpoint: https://marly.studio/api/mcp
 
 ### MartLLM
 
