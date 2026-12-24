@@ -292,6 +292,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `memory` `provenance` `local-first`
 - **<a href="https://raploom.com/llms.txt" target="_blank" rel="noopener noreferrer">Raploom MCP</a>** `Vendor` `TypeScript` — List rap-video stages and examples, draft four lyric lines, and create or read unpaid original-character video orders.  
   `lyrics` `video` `rap` `remote`
+- **<a href="https://raqim.pro" target="_blank" rel="noopener noreferrer">RAQIM</a>** `Vendor` `TypeScript` - Hosted remote MCP server (`https://raqim.pro/mcp`, Streamable HTTP + OAuth 2.1) for persistent project memory, structured briefs, and multi-angle content workflows across ChatGPT, Claude, Gemini, and Cursor.  
+  `memory` `content` `remote` `oauth`
 - **<a href="https://readshore.app/connect-ai-assistants/" target="_blank" rel="noopener noreferrer">ReadShore</a>** `Vendor` `TypeScript` — Search, read and save to your own ReadShore read-later library: summaries, analysis and original text with numbered passages for citation. Adds links only; cannot delete. (<a href="https://github.com/flsteven87/readshore-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `read-later` `knowledge` `reading` `remote`
 - **<a href="https://github.com/fainir/recall" target="_blank" rel="noopener noreferrer">recall (fainir)</a>** `JavaScript` — Reads and writes Claude Code's auto memory, Markdown files with wiki-links, so Codex, Cursor and other agents share the same memories over MCP or from code.  
