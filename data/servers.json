@@ -18638,6 +18638,33 @@
     "backing": "vendor"
   },
   {
+    "name": "whichprogram",
+    "url": "https://www.whichprogram.com/en",
+    "description": "Find affiliate programs by market or network and compare commission terms, cookie windows and payout conditions for two to four offers.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "whichprogram",
+    "tags": [
+      "affiliate-marketing",
+      "publishers",
+      "commissions",
+      "search"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/blogmojo/whichprogram-connectors",
+    "license": "proprietary",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://www.whichprogram.com/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "TalkPix MCP Server",
     "url": "https://www.talkpix.ai/chatgpt",
     "description": "Turn a portrait and script into a lip-synced talking video, or a product photo into a short presenter-led video ad.",

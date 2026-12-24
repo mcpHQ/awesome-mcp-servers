@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-421 servers.
+422 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -818,6 +818,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `wristbands` `events` `pricing` `nfc` `remote`
 - **<a href="https://apify.com/apifmcpfactory/website-business-contact-review" target="_blank" rel="noopener noreferrer">Website Business Contact Review</a>** `Other` — Find published organisation inboxes, telephone links and contact forms with their source pages.  
   `business-contacts` `source-evidence` `remote`
+- **<a href="https://www.whichprogram.com/en" target="_blank" rel="noopener noreferrer">whichprogram</a>** `Vendor` `TypeScript` — Find affiliate programs by market or network and compare commission terms, cookie windows and payout conditions for two to four offers. (<a href="https://github.com/blogmojo/whichprogram-connectors" target="_blank" rel="noopener noreferrer">source</a>)  
+  `affiliate-marketing` `publishers` `commissions` `search`
 - **<a href="https://whimbrelresearch.com/" target="_blank" rel="noopener noreferrer">Whimbrel: Medtech Research</a>** `Vendor` `JavaScript` — Find US medical device clients and Contacts at each company, in ChatGPT, Claude or the web app. (<a href="https://github.com/WhimbrelResearch/whimbrel-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `medtech` `fda` `company-research` `oauth` `remote`
 - **<a href="https://wimm.my/docs/mcp/" target="_blank" rel="noopener noreferrer">WIMM.my</a>** `Vendor` `Other` — Hosted MCP server for multi-currency personal finance: import bank statements, search and categorize transactions, set budgets and break down spending.  
