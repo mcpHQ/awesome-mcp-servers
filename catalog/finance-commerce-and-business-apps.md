@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-421 servers.
+422 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -358,6 +358,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `hotels` `travel` `pricing` `apify`
 - **<a href="https://alphaosint.com/sources/google-hotels-api/" target="_blank" rel="noopener noreferrer">Google Hotels Search (AlphaOSINT)</a>** `Python` — Searches Google Hotels for a place and dates and returns hotels and vacation rentals with nightly prices, ratings, amenities and property details, plus optional reviews and photos, served as a remote MCP tool on Apify.  
   `hotels` `travel` `vacation-rentals` `remote`
+- **<a href="https://github.com/smart-sites/grades-reviews-mcp" target="_blank" rel="noopener noreferrer">Grades.com Reviews MCP</a>** `Vendor` `Other` — Official Grades.com server for review management: read and search a business's reviews across review sites and locations, draft replies, send review requests and check what AI assistants say about the business.  
+  `reviews` `reputation-management` `marketing` `remote`
 - **<a href="https://graviola.dev/product" target="_blank" rel="noopener noreferrer">Graviola</a>** `Vendor` `Other` — Hosted MCP for recruiting and B2B prospecting: search professional profiles, build candidate or prospect shortlists, retrieve available contact details, and run authorized email sequences through connected mailboxes.  
   `recruiting` `people-search` `sales` `remote` `oauth`
 - **<a href="https://greenjobshq.com/mcp" target="_blank" rel="noopener noreferrer">Green Jobs HQ</a>** `Vendor` `TypeScript` — Search live climate, clean-energy and sustainability jobs worldwide by sector, function, country, remote status and salary; read-only. (<a href="https://github.com/freeman14/green-jobs-hq-mcp" target="_blank" rel="noopener noreferrer">source</a>)  

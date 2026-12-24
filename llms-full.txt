@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1942 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -23130,6 +23130,22 @@ Searches Google Hotels for a place and dates and returns hotels and vacation ren
 - Transport: streamable-http
 - Auth: oauth, api-key
 - Streamable HTTP endpoint: https://mcp.apify.com/?tools=johnvc/google-hotels-search-scraper
+
+### Grades.com Reviews MCP
+
+Official Grades.com server for review management: read and search a business's reviews across review sites and locations, draft replies, send review requests and check what AI assistants say about the business.
+
+- URL: https://github.com/smart-sites/grades-reviews-mcp
+- Language: Other
+- Provider: Grades.com
+- Backing: vendor
+- Tags: reviews, reputation-management, marketing, remote
+- Category: Finance, Commerce, and Business Apps
+- License: proprietary
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://mcp.grades.com/mcp
 
 ### Graviola
 
