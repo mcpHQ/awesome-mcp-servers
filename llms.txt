@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1941 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1942 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1461,6 +1461,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [AI K-Stock Data (aikstockdata)](https://aikstockdata.com/en/mcp): Free hosted MCP server for Korean listed companies on KOSPI, KOSDAQ and KONEX: settled closing prices, DART filings with receipt timestamps, periodic earnings, and daily price history. No sign-up or API key. (JavaScript, vendor)
 - [AI Site Builder](https://sitebuilder.adcreator-ai.com/): Turns a one-sentence description of a small local business into a link to a complete website preview that can be claimed and published on a paid plan. (JavaScript, vendor)
 - [AI Training Pay](https://www.aitrainingpay.com/developers): Search open AI training jobs and the hourly pay each listing states, read from the public job boards of 16 platforms, with pay medians by field and platform; no key needed. (TypeScript, vendor)
+- [Air Radar](https://airradar.pro/mcp/public-data): Official hosted server for researching US-listed companies and the US economy from SEC, Treasury, ECB, CFTC and other official public data. (TypeScript, vendor)
 - [AIreceptionists.cc](https://aireceptionists.cc): Compare small-business AI phone receptionists and answering services by trade, monthly call-volume cost, 2am emergency transfers, HIPAA BAA status, free trials, and CRM/calendar booking. (Other, vendor)
 - [Airmerce](https://www.airmerce.software/ai-assistant/): Find Temu products, estimate margin after eBay fees, and prepare eBay listing drafts for review. (Python, vendor)
 - [All AI Data API](https://github.com/aifusionone/allai-mcp): Hosted MCP for invoice PDFs, e-invoices, SEPA/NACHA/Bacs payment files, bank parsing, and IBAN/VAT checks; 30 tools on /mcp with freemium trial credits. (JavaScript)

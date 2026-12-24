@@ -17455,6 +17455,34 @@
     "backing": "vendor"
   },
   {
+    "name": "Air Radar",
+    "url": "https://airradar.pro/mcp/public-data",
+    "description": "Official hosted server for researching US-listed companies and the US economy from SEC, Treasury, ECB, CFTC and other official public data.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "Air Radar",
+    "tags": [
+      "finance",
+      "sec-filings",
+      "insider-trades",
+      "economic-data",
+      "remote"
+    ],
+    "repository": "https://github.com/liamcheah/airradar-plugin",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://airradar.pro/api/developer/mcp/public"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Spur",
     "url": "https://www.spurnow.com/mcp",
     "description": "Hosted Spur MCP server for WhatsApp broadcasts and templates, segments, contacts, and inbox conversations across WhatsApp, Instagram, Messenger, live chat, and email.",

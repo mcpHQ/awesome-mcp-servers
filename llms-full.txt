@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1942 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -20748,6 +20748,23 @@ Search open AI training jobs and the hourly pay each listing states, read from t
 - Transport: streamable-http
 - Auth: none
 - Streamable HTTP endpoint: https://www.aitrainingpay.com/api/mcp
+
+### Air Radar
+
+Official hosted server for researching US-listed companies and the US economy from SEC, Treasury, ECB, CFTC and other official public data.
+
+- URL: https://airradar.pro/mcp/public-data
+- Language: TypeScript
+- Provider: Air Radar
+- Backing: vendor
+- Tags: finance, sec-filings, insider-trades, economic-data, remote
+- Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/liamcheah/airradar-plugin
+- License: MIT
+- Pricing: free
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://airradar.pro/api/developer/mcp/public
 
 ### AIreceptionists.cc
 
