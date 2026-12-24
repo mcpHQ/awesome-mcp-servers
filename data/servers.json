@@ -5600,6 +5600,31 @@
     "backing": "vendor"
   },
   {
+    "name": "Matlack MCP",
+    "url": "https://matlack.io/mcp",
+    "description": "Draft proposals, quotes and PDF signature requests, and check their status; a signed-in person confirms every send.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "Matlack",
+    "tags": [
+      "proposals",
+      "quotes",
+      "e-signature"
+    ],
+    "backing": "vendor",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth",
+      "api-key"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://matlack.io/api/mcp"
+    }
+  },
+  {
     "name": "APISign",
     "url": "https://apisign.io/docs/api/mcp",
     "description": "Hosted MCP server for legally binding e-signature: create contracts from Markdown templates or .docx, email them to signers, track views and signatures, and get signed PDFs with a SHA-256 seal and audit trail.",
