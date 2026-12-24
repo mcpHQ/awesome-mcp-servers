@@ -3296,6 +3296,36 @@
     "backing": "vendor"
   },
   {
+    "name": "Portkey Admin MCP",
+    "url": "https://github.com/CodesWhat/portkey-admin-mcp",
+    "description": "Manage Portkey prompts, configs, keys, analytics and governance through the Admin API.",
+    "category": "ai-agents-and-memory",
+    "language": "TypeScript",
+    "provider": "Community",
+    "tags": [
+      "portkey",
+      "llmops",
+      "prompt-management",
+      "governance"
+    ],
+    "backing": "community",
+    "repository": "https://github.com/CodesWhat/portkey-admin-mcp",
+    "license": "MIT",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "portkey-admin-mcp",
+      "env": {
+        "PORTKEY_API_KEY": "your-api-key"
+      }
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
     "name": "E2B MCP Server",
     "url": "https://docs.e2b.dev/mcp",
     "description": "Secure cloud sandboxes with a built-in MCP gateway for running code and MCP tools in agent workflows.",
