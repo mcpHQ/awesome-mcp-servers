@@ -4,7 +4,7 @@
 
 Manage cloud resources, deploy services, and operate infrastructure.
 
-61 servers.
+62 servers.
 
 - **<a href="https://www.12hpy.com/mcp?utm_source=mcphq&amp;utm_medium=list&amp;utm_campaign=listings-2026-11" target="_blank" rel="noopener noreferrer">12happy</a>** `Vendor` `TypeScript` — Manage 12happy uptime monitoring from an AI assistant: create monitors, read incidents, uptime and response times, and open maintenance windows. (<a href="https://github.com/12happyhq/12happy-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `uptime` `monitoring` `status` `incidents`
@@ -106,6 +106,8 @@ Manage cloud resources, deploy services, and operate infrastructure.
   `hosting` `deployment` `github` `oauth`
 - **<a href="https://github.com/fclairamb/solidping" target="_blank" rel="noopener noreferrer">SolidPing</a>** `Vendor` `Go` — Create, run and diagnose uptime checks across 43 types, read results and incidents, and manage status pages and maintenance windows in SolidPing, a self-hostable uptime monitor; also runs over stdio.  
   `uptime` `monitoring` `status` `incidents`
+- **<a href="https://static.run/connect-your-ai" target="_blank" rel="noopener noreferrer">Static.run</a>** `Vendor` `Other` — Publish and update static websites on Static.run from AI apps like Claude, ChatGPT, Claude Code and Codex, and get a live link for each site.  
+  `static-hosting` `websites` `deployment` `remote` `oauth`
 - **<a href="https://symbioza.dev/agent" target="_blank" rel="noopener noreferrer">Symbioza</a>** `Vendor` `TypeScript` — Symbioza runs your containerized GPU job on a rented cloud machine and hands back the files it writes, under a spending limit you set.  
   `gpu` `cloud` `oauth` `remote`
 - **<a href="https://termal.in/mcp/" target="_blank" rel="noopener noreferrer">Termalin</a>** `Vendor` `Rust` — Run commands, read and write files, query databases and read monitoring on your own Linux servers over SSH through a hosted MCP server with OAuth, per-server command policy and an audit log. (<a href="https://github.com/termalinapp/termalin-plugin" target="_blank" rel="noopener noreferrer">source</a>)  
