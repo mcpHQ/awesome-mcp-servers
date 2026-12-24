@@ -1,5 +1,31 @@
 [
   {
+    "name": "EuroStoreIndex MCP",
+    "url": "https://eurostoreindex.com/developers",
+    "description": "Query 448,408 verified European online retail stores across 30 countries by platform, local payment gateway (Redsys, iDEAL, BLIK, TWINT, Vipps), shipping carrier, apps and ad pixels.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "VelaGrid Labs",
+    "tags": [
+      "ecommerce",
+      "europe",
+      "retail",
+      "market-data",
+      "technographics"
+    ],
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://eurostoreindex.com/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Yirla",
     "url": "https://github.com/sschnaars/yirla-mcp",
     "description": "AI paid media analyst: competitor ad intelligence across over 20 million advertisers plus read-only analysis of your LinkedIn, Google, Meta, Reddit, TikTok, and OpenAI ad accounts.",

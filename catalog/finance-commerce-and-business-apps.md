@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-421 servers.
+422 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -268,6 +268,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `vat` `vies` `remote`
 - **<a href="https://github.com/velagridlabs/eu-einvoice-mcp" target="_blank" rel="noopener noreferrer">EuroInvoice Shield MCP</a>** `Vendor` `TypeScript` — Validate EU e-invoice XML against EN 16931 and national rules (XRechnung, KSeF FA(2)/FA(3), Facturae, Veri*factu; Factur-X/ZUGFeRD at EN 16931 core level) with rule IDs, fix guidance and offline format detection.  
   `e-invoicing` `en16931` `xrechnung` `ksef` `compliance`
+- **<a href="https://eurostoreindex.com/developers" target="_blank" rel="noopener noreferrer">EuroStoreIndex MCP</a>** `Vendor` `TypeScript` — Query 448,408 verified European online retail stores across 30 countries by platform, local payment gateway (Redsys, iDEAL, BLIK, TWINT, Vipps), shipping carrier, apps and ad pixels.  
+  `ecommerce` `europe` `retail` `market-data` `technographics`
 - **<a href="https://www.eventtia.com/mcp-server/" target="_blank" rel="noopener noreferrer">Eventtia</a>** `Vendor` `Other` — Official Eventtia MCP server to manage events, attendees, registrations, agendas, check-ins and payments on Eventtia from any AI assistant. (<a href="https://github.com/Eventtia/connect-mcp-server" target="_blank" rel="noopener noreferrer">source</a>)  
   `events` `event-management` `registrations` `check-in`
 - **<a href="https://github.com/founden-bot/evlease-mcp" target="_blank" rel="noopener noreferrer">EVLease.net</a>** `Vendor` `JavaScript` — Hosted MCP server for comparing electric car lease, UK salary sacrifice, EV loan and home charger offers in 14 countries by effective monthly cost, with each country's EV company-car tax rule.  

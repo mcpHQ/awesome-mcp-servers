@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1941 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1942 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1571,6 +1571,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [EU Procurement Lead Review](https://apify.com/apifmcpfactory/eu-procurement-lead-review): Review published EU tenders by CPV and prioritise leads by the original tender dates. (Other)
 - [EU VAT Validator](https://apify.com/apifmcpfactory/eu-vat-validator): Bulk-check EU VAT IDs against VIES and return validation details for invoice review. (Other)
 - [EuroInvoice Shield MCP](https://github.com/velagridlabs/eu-einvoice-mcp): Validate EU e-invoice XML against EN 16931 and national rules (XRechnung, KSeF FA(2)/FA(3), Facturae, Veri*factu; Factur-X/ZUGFeRD at EN 16931 core level) with rule IDs, fix guidance and offline format detection. (TypeScript, vendor)
+- [EuroStoreIndex MCP](https://eurostoreindex.com/developers): Query 448,408 verified European online retail stores across 30 countries by platform, local payment gateway (Redsys, iDEAL, BLIK, TWINT, Vipps), shipping carrier, apps and ad pixels. (TypeScript, vendor)
 - [Eventtia](https://www.eventtia.com/mcp-server/): Official Eventtia MCP server to manage events, attendees, registrations, agendas, check-ins and payments on Eventtia from any AI assistant. (Other, vendor)
 - [EVLease.net](https://github.com/founden-bot/evlease-mcp): Hosted MCP server for comparing electric car lease, UK salary sacrifice, EV loan and home charger offers in 14 countries by effective monthly cost, with each country's EV company-car tax rule. (JavaScript, vendor)
 - [Exit Reality](https://github.com/5xbb/exitreality-mcp): Solana sell-side exit check: quotes the buy, then the sell of the exact tokens received, reads Token-2022 mint risks, and returns verdict, round-trip cost and a size sweep. Free tools and 10-call trial, then 0.005 USDC/call via x402. (Python, vendor)
