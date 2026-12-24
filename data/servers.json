@@ -23127,6 +23127,33 @@
     "backing": "vendor"
   },
   {
+    "name": "Kui MCP",
+    "url": "https://kui.tszones.com/mcp",
+    "description": "Searches Kui's Compose Multiplatform components, screens, icons and docs, and returns the install command for each item.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "TypeScript",
+    "provider": "Kui",
+    "tags": [
+      "kotlin",
+      "compose-multiplatform",
+      "ui-components",
+      "remote"
+    ],
+    "backing": "community",
+    "repository": "https://github.com/tszones/kui",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://kui.tszones.com/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Tentek Poster",
     "url": "https://tentekposter.ru",
     "description": "Draft, edit and publish posts on vc.ru, Habr and Dzen through a companion browser extension.",
