@@ -33474,6 +33474,35 @@
     "backing": "vendor"
   },
   {
+    "name": "GrindFree Agent Security",
+    "url": "https://github.com/ronin93/grindfree-agent-security",
+    "description": "Pay-per-call agent security and crypto address screening over x402 (USDC on Base): prompt-injection screening, shell/SQL command safety, memory and output-leak checks, safe web and document reading, EVM address and OFAC screening.",
+    "category": "security-and-identity",
+    "language": "JavaScript",
+    "provider": "GrindFree",
+    "tags": [
+      "agent-security",
+      "prompt-injection",
+      "guardrails",
+      "x402",
+      "crypto"
+    ],
+    "repository": "https://github.com/ronin93/grindfree-agent-security",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@grindfree/agent-security-mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "MCP Time Tracker",
     "url": "https://www.npmjs.com/package/@theluckystrike/mcp-time-tracker",
     "description": "Billable time tracking from an AI chat: timers, time entries, reports, CSV export and invoice links.",
