@@ -8628,7 +8628,7 @@ Access Edusign attendance, courses, learners, documents, and API documentation t
 
 Create custom, personalized productivity applications for you and your team, hosted with a database and connected to over 600 services and databases.
 
-- URL: https://ekaya.ai/docs/
+- URL: https://ekaya.ai
 - Language: Other
 - Provider: Ekaya
 - Backing: vendor

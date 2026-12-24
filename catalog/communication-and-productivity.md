@@ -114,7 +114,7 @@ Integrate chat, email, calendars, and team collaboration tools.
   `email` `cloudflare-workers` `self-hosted` `remote` `otp`
 - **<a href="https://developers.edusign.com/docs/mcp" target="_blank" rel="noopener noreferrer">Edusign MCP</a>** `Vendor` `TypeScript` — Access Edusign attendance, courses, learners, documents, and API documentation through a hosted OAuth 2.1 MCP server.  
   `education` `attendance` `documents` `oauth`
-- **<a href="https://ekaya.ai/docs/" target="_blank" rel="noopener noreferrer">Ekaya</a>** `Vendor` `Other` — Create custom, personalized productivity applications for you and your team, hosted with a database and connected to over 600 services and databases. (<a href="https://github.com/ekaya-inc/ekaya-skills" target="_blank" rel="noopener noreferrer">source</a>)  
+- **<a href="https://ekaya.ai" target="_blank" rel="noopener noreferrer">Ekaya</a>** `Vendor` `Other` — Create custom, personalized productivity applications for you and your team, hosted with a database and connected to over 600 services and databases. (<a href="https://github.com/ekaya-inc/ekaya-skills" target="_blank" rel="noopener noreferrer">source</a>)  
   `productivity` `apps` `databases` `remote`
 - **<a href="https://apify.com/apifmcpfactory/email-domain-checker" target="_blank" rel="noopener noreferrer">Email &amp; Domain Auth Checker</a>** `Other` — Check MX, SPF, DKIM and DMARC records and email-domain signals without probing mailboxes.  
   `email` `dns` `remote`
