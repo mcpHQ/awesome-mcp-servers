@@ -17895,6 +17895,33 @@
     "backing": "vendor"
   },
   {
+    "name": "BrowserGPT Agent by Nova (CIVAI)",
+    "url": "https://nova.civai.co/agent/browsergpt-agent",
+    "description": "Hosted MCP server that hands a web task to a cloud browser agent, then tracks its progress and returns the session history.",
+    "category": "browsers-search-and-web-automation",
+    "language": "Other",
+    "provider": "CIVAI Technologies",
+    "tags": [
+      "browser",
+      "automation",
+      "web",
+      "remote"
+    ],
+    "repository": "https://github.com/civai-technologies/browsergpt-agent-mcp-by-nova-civai",
+    "license": "MIT",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://nova.civai.co/mcp/agents/browsergpt-agent"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Proofsource",
     "url": "https://proofsource.co/docs/chatgpt-and-claude",
     "description": "Hosted AI visibility server: which buyer questions name your brand in ChatGPT, Perplexity, Claude and Google AI Overviews, competitors named instead, cited sources, and fix tracking. OAuth.",
@@ -32910,6 +32937,33 @@
       "none"
     ],
     "backing": "community"
+  },
+  {
+    "name": "Code Interpreter Agent by Nova (CIVAI)",
+    "url": "https://nova.civai.co/agent/code-interpreter-agent",
+    "description": "Hosted MCP server that generates, runs and debugs code, and runs bash, sh or zsh commands in a private cloud sandbox.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Other",
+    "provider": "CIVAI Technologies",
+    "tags": [
+      "code-execution",
+      "sandbox",
+      "shell",
+      "remote"
+    ],
+    "repository": "https://github.com/civai-technologies/code-interpreter-agent-mcp-by-nova-civai",
+    "license": "MIT",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://nova.civai.co/mcp/agents/code-interpreter-agent"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ],
+    "backing": "vendor"
   },
   {
     "name": "MartLLM",

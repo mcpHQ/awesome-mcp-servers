@@ -4,7 +4,7 @@
 
 Browse the web, scrape content, search, and automate browser interactions.
 
-193 servers.
+194 servers.
 
 - **<a href="https://github.com/2captcha/2captcha-mcp" target="_blank" rel="noopener noreferrer">2Captcha MCP</a>** `Vendor` `JavaScript` — Scrape pages past anti-bot protection, parse marketplaces into JSON, automate a browser, and solve CAPTCHAs.  
   `scraping` `web` `browser-automation` `captcha`
@@ -74,6 +74,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `chrome` `browser-automation` `local`
 - **<a href="https://github.com/browserbase/mcp-server-browserbase" target="_blank" rel="noopener noreferrer">Browserbase MCP Server</a>** `Vendor` `TypeScript` — Cloud browser automation for navigation, scraping, and form filling.  
   `browser` `cloud` `automation`
+- **<a href="https://nova.civai.co/agent/browsergpt-agent" target="_blank" rel="noopener noreferrer">BrowserGPT Agent by Nova (CIVAI)</a>** `Vendor` `Other` — Hosted MCP server that hands a web task to a cloud browser agent, then tracks its progress and returns the session history. (<a href="https://github.com/civai-technologies/browsergpt-agent-mcp-by-nova-civai" target="_blank" rel="noopener noreferrer">source</a>)  
+  `browser` `automation` `web` `remote`
 - **<a href="https://gobrowz.com/docs/ai-agents?ref=gh-mcphq-awesome-mcp-servers" target="_blank" rel="noopener noreferrer">Browz</a>** `Vendor` `JavaScript` — Gives each agent a separate, persistent browser profile in the Browz desktop app, with its own proxy, cookies and logins; open, navigate, snapshot, click and type, then close or keep the profile.  
   `browser` `browser-automation` `browser-profiles` `proxy`
 - **<a href="https://github.com/danfeistar/busybee-mcp" target="_blank" rel="noopener noreferrer">BusyBee</a>** `Python` — Hosted remote MCP server for public social media data across TikTok, Instagram, YouTube, X, Douyin and Xiaohongshu: search posts and creators, read post detail, pull comments and comment insights, and read trending topics.  
