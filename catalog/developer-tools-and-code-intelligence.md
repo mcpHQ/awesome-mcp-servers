@@ -4,7 +4,7 @@
 
 Repositories, CI/CD, observability, and coding workflows for software teams.
 
-194 servers.
+195 servers.
 
 - **<a href="https://github.com/harness/mcp-server" target="_blank" rel="noopener noreferrer">Harness MCP Server</a>** `Vendor` `TypeScript` — Official Harness.io MCP server for CI/CD pipelines, deployments, GitOps, and platform engineering workflows.  
   `harness` `cicd` `devops`
@@ -90,6 +90,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `pcb` `kicad` `electronics` `simulation` `remote`
 - **<a href="https://github.com/cocoindex-io/cocoindex-code" target="_blank" rel="noopener noreferrer">cocoindex-code</a>** `Vendor` `Python` — AST-based semantic code search for coding agents: tree-sitter chunks, embeddings in sqlite-vec from a local model or a cloud provider, incremental re-indexing; ccc CLI, agent skill and stdio MCP server.  
   `code-search` `semantic-search` `tree-sitter` `embeddings` `coding-agents`
+- **<a href="https://nova.civai.co/agent/code-interpreter-agent" target="_blank" rel="noopener noreferrer">Code Interpreter Agent by Nova (CIVAI)</a>** `Vendor` `Other` — Hosted MCP server that generates, runs and debugs code, and runs bash, sh or zsh commands in a private cloud sandbox. (<a href="https://github.com/civai-technologies/code-interpreter-agent-mcp-by-nova-civai" target="_blank" rel="noopener noreferrer">source</a>)  
+  `code-execution` `sandbox` `shell` `remote`
 - **<a href="https://github.com/mybolide/coding-tools-mcp" target="_blank" rel="noopener noreferrer">Coding Tools MCP</a>** `Rust` — Rust + Tauri 2 desktop app that turns a local project into an MCP workspace for AI agents: file read/edit, command and test execution, Git status, and project-local history sessions that restore context in a new conversation.  
   `desktop` `tauri` `workspace` `local`
 - **<a href="https://developer.communicate.so/docs/mcp" target="_blank" rel="noopener noreferrer">Communicate</a>** `Vendor` `TypeScript` — List workspace AI agents through a read-only hosted Streamable HTTP MCP server authenticated with OAuth client credentials.  

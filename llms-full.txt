@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1943 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -1030,6 +1030,22 @@ AST-based semantic code search for coding agents: tree-sitter chunks, embeddings
 - Transport: stdio
 - Auth: none
 - Install: uvx cocoindex-code[full]
+
+### Code Interpreter Agent by Nova (CIVAI)
+
+Hosted MCP server that generates, runs and debugs code, and runs bash, sh or zsh commands in a private cloud sandbox.
+
+- URL: https://nova.civai.co/agent/code-interpreter-agent
+- Language: Other
+- Provider: CIVAI Technologies
+- Backing: vendor
+- Tags: code-execution, sandbox, shell, remote
+- Category: Developer Tools and Code Intelligence
+- Repository: https://github.com/civai-technologies/code-interpreter-agent-mcp-by-nova-civai
+- License: MIT
+- Transport: streamable-http
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://nova.civai.co/mcp/agents/code-interpreter-agent
 
 ### Coding Tools MCP
 
@@ -3703,6 +3719,22 @@ Cloud browser automation for navigation, scraping, and form filling.
 - Backing: vendor
 - Tags: browser, cloud, automation
 - Category: Browsers, Search, and Web Automation
+
+### BrowserGPT Agent by Nova (CIVAI)
+
+Hosted MCP server that hands a web task to a cloud browser agent, then tracks its progress and returns the session history.
+
+- URL: https://nova.civai.co/agent/browsergpt-agent
+- Language: Other
+- Provider: CIVAI Technologies
+- Backing: vendor
+- Tags: browser, automation, web, remote
+- Category: Browsers, Search, and Web Automation
+- Repository: https://github.com/civai-technologies/browsergpt-agent-mcp-by-nova-civai
+- License: MIT
+- Transport: streamable-http
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://nova.civai.co/mcp/agents/browsergpt-agent
 
 ### Browz
 

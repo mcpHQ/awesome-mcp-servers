@@ -2,6 +2,17 @@
 
 Weekly notes for protocol and vendor servers added to the catalog, and for every removal. Generated from `data/servers.json` history.
 
+## 2026-W52
+
+2026-12-21 to 2026-12-27
+
+Added 0 protocol and 2 vendor servers. Removed 0.
+
+### New vendor servers
+
+- BrowserGPT Agent by Nova (CIVAI)
+- Code Interpreter Agent by Nova (CIVAI)
+
 ## 2026-W51
 
 2026-12-14 to 2026-12-20
