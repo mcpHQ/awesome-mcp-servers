@@ -19248,6 +19248,34 @@
     "backing": "vendor"
   },
   {
+    "name": "VfxSmith",
+    "url": "https://vfxsmith.com/agents/",
+    "description": "Search 863+ 2D pixel art VFX (245 free MIT starter presets), edit palettes and sub-layers at 0 credit cost, generate custom effects (5-16 credits per Standard run), and export Godot 4 or Unity 2D packs.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "JavaScript",
+    "provider": "VfxSmith",
+    "tags": [
+      "gamedev",
+      "pixel-art",
+      "godot",
+      "unity",
+      "sprite-sheet"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/seraseraqqq/vfxsmith-skill",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://vfxsmith.com/mcp"
+    }
+  },
+  {
     "name": "MakersMCP",
     "url": "https://makersmcp.com",
     "description": "Local stdio MCP for maker kits covering brand, fonts, screenshots, launch films, reframes, captions, music, and voiceover. A hosted OAuth endpoint is also available.",

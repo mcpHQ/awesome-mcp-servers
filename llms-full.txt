@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1942 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -3044,6 +3044,23 @@ Design-craft linter with 72 rules for CSS, Tailwind and React that audits contra
 - Auth: none
 - Install: npx unslop-mcp
 
+### VfxSmith
+
+Search 863+ 2D pixel art VFX (245 free MIT starter presets), edit palettes and sub-layers at 0 credit cost, generate custom effects (5-16 credits per Standard run), and export Godot 4 or Unity 2D packs.
+
+- URL: https://vfxsmith.com/agents/
+- Language: JavaScript
+- Provider: VfxSmith
+- Backing: vendor
+- Tags: gamedev, pixel-art, godot, unity, sprite-sheet
+- Category: Developer Tools and Code Intelligence
+- Repository: https://github.com/seraseraqqq/vfxsmith-skill
+- License: MIT
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://vfxsmith.com/mcp
+
 ### viaSocket
 
 Infrastructure for building apps and AI agents, with integrations, automation and AI capabilities.
@@ -3413,6 +3430,19 @@ Search and read dated AI news briefings on model releases, dev tools, funding ro
 - Repository: https://github.com/Drix10/ai-resources
 - Auth: none
 
+### AI观潮 News MCP
+
+Curated AI news, daily briefs, trending stories and an LLM leaderboard; summaries in Chinese with source links. Needs a personal token (free daily quota).
+
+- URL: https://aiguanchao.com/en/agent
+- Language: Go
+- Provider: AI观潮
+- Backing: vendor
+- Tags: news, ai-news, chinese, remote
+- Category: Browsers, Search, and Web Automation
+- Transport: streamable-http
+- Streamable HTTP endpoint: https://aiguanchao.com/mcp
+
 ### AIDriveLab AI News
 
 Searches AI industry news and retrieves daily, weekly, and monthly briefings with trending topics.
@@ -3463,19 +3493,6 @@ Pay-per-call tools for agents: web and company intel, crypto, media. Free API ke
 - Auth: none, api-key
 - Install: npx aipaygen-mcp
 - Streamable HTTP endpoint: https://mcp.aipaygen.com/mcp
-
-### AI观潮 News MCP
-
-Curated AI news, daily briefs, trending stories and an LLM leaderboard; summaries in Chinese with source links. Needs a personal token (free daily quota).
-
-- URL: https://aiguanchao.com/en/agent
-- Language: Go
-- Provider: AI观潮
-- Backing: vendor
-- Tags: news, ai-news, chinese, remote
-- Category: Browsers, Search, and Web Automation
-- Transport: streamable-http
-- Streamable HTTP endpoint: https://aiguanchao.com/mcp
 
 ### Allscreenshots
 
