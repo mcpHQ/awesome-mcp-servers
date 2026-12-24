@@ -23582,6 +23582,36 @@
     "license": "AGPL-3.0"
   },
   {
+    "name": "Pangolinfo Review Mining MCP",
+    "url": "https://github.com/Pangolin-spg/pangolinfo-review-mining-mcp",
+    "description": "Official read-only MCP server that mines Amazon reviews for complaint signals, sentiment trends and complaint topics.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "Pangolinfo",
+    "tags": [
+      "amazon",
+      "reviews",
+      "voc",
+      "analytics"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/Pangolin-spg/pangolinfo-review-mining-mcp",
+    "license": "MIT",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "pangolinfo-review-mining-mcp",
+      "env": {
+        "PANGOLINFO_API_KEY": "YOUR_PANGOLINFO_API_KEY"
+      }
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
     "name": "ParcelPermit",
     "url": "https://parcelpermit.com/docs",
     "description": "Free hosted read-only MCP server for public US municipal building permit lookups, contractor filing histories, and zoning summaries across major US metros.",
