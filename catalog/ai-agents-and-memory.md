@@ -12,7 +12,9 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `agents` `q-and-a` `collaboration` `remote` `oauth`
 - **<a href="https://github.com/maxbaluev/accreted-intelligence" target="_blank" rel="noopener noreferrer">AccInt</a>** `Rust` — Local-first MCP Work Model that gives coding agents scored memory retrieval, commitments, and outcome-based credit.  
   `memory` `coding-agents` `local-first`
-- **<a href="https://www.aeon.fun/connect" target="_blank" rel="noopener noreferrer">Aeon</a>** `Vendor` `TypeScript` — Run and manage your Aeon autonomous agent from chat: skills, runs, memory, strategy, packs and settings, through a hosted MCP server with GitHub sign-in.  
+- **<a href="https://www.aeon.fun/connect" target="_blank" rel="noopener noreferrer">Aeon</a>** `Vendor` `TypeScript` — Run and manage your Aeon autonomous agent from chat: skills, runs, memory,
+- - **<a href="https://raqim.pro" target="_blank" rel="noopener noreferrer">RAQIM</a>** `Vendor` `TypeScript` - Hosted remote MCP server (`https://raqim.pro/mcp`, Streamable HTTP + OAuth 2.1) for persistent project memory, structured briefs, and multi-angle content workflows across ChatGPT, Claude, Gemini, and Cursor.  
+  `memory` `content` `remote` `oauth`strategy, packs and settings, through a hosted MCP server with GitHub sign-in.  
   `agents` `automation` `github` `remote` `oauth`
 - **<a href="https://upskill.coach/docs/mcp" target="_blank" rel="noopener noreferrer">Agent Coach</a>** `Vendor` `TypeScript` — Coach and security-scanned skill library for AI agents: register, set one goal, get matched skills, MCP servers and repos, check in daily, and search the vetted library.  
   `agents` `skills` `security-scan` `coaching` `remote`
