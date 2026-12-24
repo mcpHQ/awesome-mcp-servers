@@ -27433,6 +27433,31 @@
     "backing": "vendor"
   },
   {
+    "name": "Ekaya",
+    "url": "https://ekaya.ai",
+    "description": "Create custom, personalized productivity applications for you and your team, hosted with a database and connected to over 600 services and databases.",
+    "category": "communication-and-productivity",
+    "language": "Other",
+    "provider": "Ekaya",
+    "tags": [
+      "productivity",
+      "apps",
+      "databases",
+      "remote"
+    ],
+    "repository": "https://github.com/ekaya-inc/ekaya-skills",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.ekaya.ai/mcp"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Screpy SEO MCP",
     "url": "https://screpy.com/feature/seo-mcp/",
     "description": "Hosted SEO MCP for project-scoped crawl, rank tracking, stored AI visibility, Core Web Vitals, and uptime data via OAuth.",
