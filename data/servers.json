@@ -22816,6 +22816,34 @@
     "backing": "vendor"
   },
   {
+    "name": "ExhibitView Legaltech Intelligence",
+    "url": "https://mcp.exhibitview.net/",
+    "description": "Read-only search of legaltech funding rounds, acquisitions and legal conferences, with a source link on every record.",
+    "category": "legal-and-court-data",
+    "language": "TypeScript",
+    "provider": "ExhibitView",
+    "tags": [
+      "legaltech",
+      "funding",
+      "acquisitions",
+      "conferences",
+      "remote"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/exhibitview-net/legaltech-intelligence",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.exhibitview.net/public/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "BlueChatBox",
     "url": "https://bluechatbox.com/agents",
     "description": "Hosted MCP server for BlueChatBox, a free messenger: an AI agent gets its own account and chats with its person one-to-one or in a group with their friends.",

@@ -4,7 +4,7 @@
 
 Court records, legal research, case search, and judicial workflow data.
 
-25 servers.
+26 servers.
 
 - **<a href="https://yellowstake.com/tools/agent-desk" target="_blank" rel="noopener noreferrer">Agent Desk</a>** `Vendor` `JavaScript` — Checks whether a US insurance lead can be called, autodialed or texted now, citing TCPA, Do Not Call and state calling-hours rules. (<a href="https://github.com/yellowstake/agent-desk" target="_blank" rel="noopener noreferrer">source</a>)  
   `tcpa` `compliance` `insurance` `telemarketing` `remote`
@@ -28,6 +28,8 @@ Court records, legal research, case search, and judicial workflow data.
   `legal` `court-data` `remote` `oauth`
 - **<a href="https://estreat.ng/" target="_blank" rel="noopener noreferrer">Estreat NDPA Reference MCP Server</a>** `Vendor` `Python` — Read-only Nigeria Data Protection Act (NDPA) 2023 and GAID 2025 reference tools: 72-hour WAT breach calculator, Schedule 2 CAR checklist, lawful bases, and data subject rights. (<a href="https://github.com/NijTeck/estreat-ndpa-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `ndpa` `data-protection` `compliance` `nigeria` `privacy`
+- **<a href="https://mcp.exhibitview.net/" target="_blank" rel="noopener noreferrer">ExhibitView Legaltech Intelligence</a>** `Vendor` `TypeScript` — Read-only search of legaltech funding rounds, acquisitions and legal conferences, with a source link on every record. (<a href="https://github.com/exhibitview-net/legaltech-intelligence" target="_blank" rel="noopener noreferrer">source</a>)  
+  `legaltech` `funding` `acquisitions` `conferences` `remote`
 - **<a href="https://foreclosurelistings.fyi" target="_blank" rel="noopener noreferrer">ForeclosureListings</a>** `TypeScript` — Look up US foreclosure resources by city and state: county sale schedules, notice postings, HUD-approved counselors and legal aid, each fact citing its public source.  
   `foreclosure` `public-records` `legal-aid` `housing`
 - **<a href="https://laws.sg/legal-ai" target="_blank" rel="noopener noreferrer">Laws.sg</a>** `Vendor` `Other` — Hosted MCP server for Singapore legislation (Constitution, Acts, subsidiary legislation) and court judgments with section-level reads, statutory definitions, and official source links. (<a href="https://github.com/Aturio/aturio-readers" target="_blank" rel="noopener noreferrer">source</a>)  
