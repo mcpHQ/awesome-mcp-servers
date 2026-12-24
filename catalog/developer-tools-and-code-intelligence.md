@@ -4,7 +4,7 @@
 
 Repositories, CI/CD, observability, and coding workflows for software teams.
 
-194 servers.
+195 servers.
 
 - **<a href="https://github.com/harness/mcp-server" target="_blank" rel="noopener noreferrer">Harness MCP Server</a>** `Vendor` `TypeScript` — Official Harness.io MCP server for CI/CD pipelines, deployments, GitOps, and platform engineering workflows.  
   `harness` `cicd` `devops`
@@ -278,6 +278,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `claude-code` `cost-tracking` `invoicing` `local-first` `pdf`
 - **<a href="https://proweblook.com/mcp" target="_blank" rel="noopener noreferrer">ProWebLook</a>** `Vendor` `TypeScript` — Remote Streamable HTTP MCP server exposing 19 real-time tools for phone, WhatsApp, email, caller ID, sub-10ms edge IP geolocation, blacklist checks, social scraping, Google SERP, and AI visibility auditing.  
   `verification` `whatsapp` `email` `geolocation` `remote`
+- **<a href="https://prowlrank.com" target="_blank" rel="noopener noreferrer">Prowl</a>** `Vendor` `TypeScript` — Search and compare APIs, SaaS products and MCP servers scored for how well AI agents can use them, with measured latency, uptime and audit reports. (<a href="https://github.com/opcastil11/mcp-prowl" target="_blank" rel="noopener noreferrer">source</a>)  
+  `api-discovery` `benchmarks` `directory` `remote`
 - **<a href="https://www.pulado.com/connect" target="_blank" rel="noopener noreferrer">Pulado Arcade Studio</a>** `Vendor` `Other` — Official remote MCP server for Pulado Arcade Studio: design, play-test, and publish HTML5 arcade games across 35 MCP tools for sprites, levels, music, and gameplay mods; free up to 3 games, plans from $10/mo.  
   `game-development` `html5` `arcade` `remote` `oauth`
 - **<a href="https://github.com/morluto/rea" target="_blank" rel="noopener noreferrer">REA</a>** `TypeScript` — Local CLI and MCP server for agent-assisted reverse engineering of native binaries, JavaScript/Electron apps, and .NET assemblies.  
