@@ -4,7 +4,7 @@
 
 Secrets, vulnerability scanning, authentication, and security operations.
 
-84 servers.
+85 servers.
 
 - **<a href="https://www.1password.dev/environments/mcp-server" target="_blank" rel="noopener noreferrer">1Password MCP Server</a>** `Vendor` `Other` — Official 1Password server for Developer Environments, secret names, and local .env mounts.  
   `secrets` `passwords` `vault`
@@ -56,6 +56,8 @@ Secrets, vulnerability scanning, authentication, and security operations.
   `oauth` `jwt` `token-exchange` `security` `python`
 - **<a href="https://github.com/immurray/gridzen-developer-kit/blob/main/llms-install.md" target="_blank" rel="noopener noreferrer">GridZen Verification</a>** `Vendor` `Python` — Research and synthetic MCP tools for planning identity-verification coverage and exercising sandbox decision results, not live identity verification. (<a href="https://github.com/immurray/gridzen-developer-kit" target="_blank" rel="noopener noreferrer">source</a>)  
   `identity-verification` `kyc` `mcp` `sandbox`
+- **<a href="https://github.com/ronin93/grindfree-agent-security" target="_blank" rel="noopener noreferrer">GrindFree Agent Security</a>** `Vendor` `JavaScript` — Pay-per-call agent security and crypto address screening over x402 (USDC on Base): prompt-injection screening, shell/SQL command safety, memory and output-leak checks, safe web and document reading, EVM address and OFAC screening.  
+  `agent-security` `prompt-injection` `guardrails` `x402` `crypto`
 - **<a href="https://github.com/argus-forge/grounded-screen" target="_blank" rel="noopener noreferrer">grounded-screen</a>** `Python` — Two paid tools, Grounded Extract at 0.005 USDC per call and Grounded Screen at 0.003 USDC per call, paid per call over x402.  
   `security` `x402`
 - **<a href="https://github.com/HailBytes/security-mcp" target="_blank" rel="noopener noreferrer">HailBytes Security MCP</a>** `Vendor` `TypeScript` — Read-only security tools for CVSS scoring, CVE lookup with CISA KEV and EPSS, SBOM scanning and diffing, security header and CSP grading, SPF/DKIM/DMARC checks, pentest scope checks and MCP config scanning.  
