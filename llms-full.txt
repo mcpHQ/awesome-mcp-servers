@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1942 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -6011,6 +6011,21 @@ Find, compare and preflight-check live x402 pay-per-call APIs and route agents t
 - Auth: none
 - Install: npx x402-mcp-router
 - Streamable HTTP endpoint: https://router-production-ab89.up.railway.app/mcp
+
+### x402search MCP
+
+Search, browse by category and look up live-verified pay-per-call x402 APIs indexed by x402search.com; free, read-only stdio server.
+
+- URL: https://github.com/mechatomic1-design/x402search-mcp
+- Language: TypeScript
+- Provider: Overload Studio
+- Backing: vendor
+- Tags: x402, search, api-discovery, payments
+- Category: Browsers, Search, and Web Automation
+- License: MIT
+- Pricing: free
+- Transport: stdio
+- Auth: none
 
 ### XActions
 

@@ -4,7 +4,7 @@
 
 Browse the web, scrape content, search, and automate browser interactions.
 
-193 servers.
+194 servers.
 
 - **<a href="https://github.com/2captcha/2captcha-mcp" target="_blank" rel="noopener noreferrer">2Captcha MCP</a>** `Vendor` `JavaScript` — Scrape pages past anti-bot protection, parse marketplaces into JSON, automate a browser, and solve CAPTCHAs.  
   `scraping` `web` `browser-automation` `captcha`
@@ -378,6 +378,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `social-media` `source-evidence` `remote`
 - **<a href="https://router-production-ab89.up.railway.app/integrations/mcp" target="_blank" rel="noopener noreferrer">X402 Router</a>** `Python` — Find, compare and preflight-check live x402 pay-per-call APIs and route agents to the best match with backups. (<a href="https://github.com/camerxnduff/x402-router-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `x402` `payments` `search` `discovery`
+- **<a href="https://github.com/mechatomic1-design/x402search-mcp" target="_blank" rel="noopener noreferrer">x402search MCP</a>** `Vendor` `TypeScript` — Search, browse by category and look up live-verified pay-per-call x402 APIs indexed by x402search.com; free, read-only stdio server.  
+  `x402` `search` `api-discovery` `payments`
 - **<a href="https://github.com/nirholas/xactions" target="_blank" rel="noopener noreferrer">XActions</a>** `JavaScript` — X/Twitter toolkit with an MCP server, CLI and browser scripts to scrape profiles, followers and tweets, monitor analytics and automate engagement without API fees.  
   `twitter` `scraping` `social-data` `automation`
 - **<a href="https://xfeedapi.com/docs/hosted-mcp" target="_blank" rel="noopener noreferrer">XFeedAPI</a>** `Vendor` `TypeScript` — Public X (Twitter) data REST API and hosted Streamable HTTP MCP server for profiles, timelines, advanced search, batch tweets, replies, followers, trends, and lists. (<a href="https://github.com/xfeedapi/xfeedapi-mcp" target="_blank" rel="noopener noreferrer">source</a>)  

@@ -32057,6 +32057,30 @@
     "backing": "vendor"
   },
   {
+    "name": "x402search MCP",
+    "url": "https://github.com/mechatomic1-design/x402search-mcp",
+    "description": "Search, browse by category and look up live-verified pay-per-call x402 APIs indexed by x402search.com; free, read-only stdio server.",
+    "category": "browsers-search-and-web-automation",
+    "language": "TypeScript",
+    "provider": "Overload Studio",
+    "tags": [
+      "x402",
+      "search",
+      "api-discovery",
+      "payments"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/mechatomic1-design/x402search-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Google Ads Transparency MCP",
     "url": "https://github.com/GeminiGeorge22/google-ads-transparency-mcp",
     "description": "Competitor Google ads from the Google Ads Transparency Center by domain, advertiser ID or advertiser name: which ads are new, running or stopped, with first and last shown dates, format and ad links.",
