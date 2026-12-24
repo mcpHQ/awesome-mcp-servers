@@ -4,7 +4,7 @@
 
 Repositories, CI/CD, observability, and coding workflows for software teams.
 
-194 servers.
+195 servers.
 
 - **<a href="https://github.com/harness/mcp-server" target="_blank" rel="noopener noreferrer">Harness MCP Server</a>** `Vendor` `TypeScript` — Official Harness.io MCP server for CI/CD pipelines, deployments, GitOps, and platform engineering workflows.  
   `harness` `cicd` `devops`
@@ -320,6 +320,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `observability` `errors` `monitoring`
 - **<a href="https://github.com/lalawgwg99/seo-audit-skill" target="_blank" rel="noopener noreferrer">seo-audit-skill</a>** `JavaScript` — Audits a website's SEO, design and passive security with evidence-backed scores and a prioritized fix list, in Traditional Chinese and English.  
   `seo` `website-audit` `security` `design`
+- **<a href="https://setla.ai/docs/mcp" target="_blank" rel="noopener noreferrer">Setla Verification</a>** `Vendor` `PHP` — Inspect acceptance criteria, input and output schemas, and signed receipt formats for work delivered by AI agents.  
+  `verification` `schemas` `receipts` `remote`
 - **<a href="https://github.com/flreey/sfxmint-mcp" target="_blank" rel="noopener noreferrer">SFXMint</a>** `Vendor` `TypeScript` — Find CC0 sound effects by event, set or description and retrieve audio URLs without a key; optional custom generation requires a key and paid pass or plan.  
   `audio` `sound-effects` `remote` `cc0`
 - **<a href="https://sheetsdata.com" target="_blank" rel="noopener noreferrer">SheetsData</a>** `Vendor` `Python` — Electronic component datasheets for AI agents: pinouts, specs, package info and design checks from manufacturer PDFs, with part search across JLCPCB, Mouser and DigiKey; hosted, OAuth or API key, paid per call.  

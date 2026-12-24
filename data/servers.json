@@ -19445,6 +19445,31 @@
     "backing": "vendor"
   },
   {
+    "name": "Setla Verification",
+    "url": "https://setla.ai/docs/mcp",
+    "description": "Inspect acceptance criteria, input and output schemas, and signed receipt formats for work delivered by AI agents.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "PHP",
+    "provider": "Setla",
+    "tags": [
+      "verification",
+      "schemas",
+      "receipts",
+      "remote"
+    ],
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.setla.ai/v1/mcp/discovery"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "AI Slop UI Auditor",
     "url": "https://287523023qq-hue.github.io/ai-slop-ui-auditor/",
     "description": "Local and hosted MCP server that audits HTML, React, TSX, and Tailwind UI code against 12 anti-AI-slop design rules and WCAG 2.2 AA contrast ratios.",
