@@ -27666,6 +27666,33 @@
     "backing": "vendor"
   },
   {
+    "name": "Politieke club",
+    "url": "https://politieke.club/mcp",
+    "description": "Facts about Dutch politics with sources: the 2027 provincial elections, literal quotes from election programmes, votes in parliament, and party seats, members and finances; answers in Dutch.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "Politieke club",
+    "tags": [
+      "politics",
+      "netherlands",
+      "elections",
+      "open-data",
+      "remote"
+    ],
+    "repository": "https://github.com/simonvreeman/politieke-club-mcp",
+    "endpoints": {
+      "streamableHttp": "https://politieke.club/mcp"
+    },
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "ShortSmash",
     "url": "https://github.com/hydope/shortsmash",
     "description": "MCP server + CLI that turns a prompt into a published short video: AI script, 50-language dubbing, karaoke captions, 10 publishing platforms.",
