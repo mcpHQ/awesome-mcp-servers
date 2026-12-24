@@ -20517,6 +20517,33 @@
     "backing": "vendor"
   },
   {
+    "name": "FetchDelta",
+    "url": "https://fetchdelta.com/skill.md",
+    "description": "Preview public pages, HTML tables, weather forecasts and GPU rental prices, with optional x402 payments in USDC on Base for full results.",
+    "category": "browsers-search-and-web-automation",
+    "language": "JavaScript",
+    "provider": "FetchDelta",
+    "tags": [
+      "web-scraping",
+      "html-tables",
+      "weather",
+      "gpu-pricing",
+      "x402"
+    ],
+    "backing": "vendor",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://fetchdelta.com/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "verified": "2026-12-24"
+  },
+  {
     "name": "Lodol",
     "url": "https://docs.lodol.com/docs/build-with-ai",
     "description": "Hosted MCP server for Lodol, a workflow automation platform: build, run and fix workflows that run on a schedule or when something happens in another app, across 4,000+ apps, and follow each run step by step.",
