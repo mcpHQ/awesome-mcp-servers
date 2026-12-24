@@ -48497,5 +48497,40 @@
       "none"
     ],
     "backing": "vendor"
+  },
+  {
+    "name": "Magent",
+    "url": "https://magentlab.com/docs/mcp",
+    "description": "844 clinical tools for AI agents: 842 cited clinical calculators plus ICD-10-CM, RxNorm, and LOINC code lookup, paid per call ($0.005 USDC on Base via x402). Not a medical device. Not a diagnosis or dosing recommendation.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "Magent",
+    "tags": [
+      "healthcare",
+      "clinical",
+      "medical",
+      "calculators",
+      "icd-10",
+      "rxnorm",
+      "loinc",
+      "remote",
+      "x402"
+    ],
+    "backing": "vendor",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.magentlab.com/mcp"
+    },
+    "install": {
+      "command": "npx",
+      "package": "@magentlab/mcp"
+    },
+    "auth": [
+      "none"
+    ]
   }
 ]
