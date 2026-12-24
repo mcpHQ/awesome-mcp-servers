@@ -23582,6 +23582,32 @@
     "license": "AGPL-3.0"
   },
   {
+    "name": "Sophon MCP",
+    "url": "https://github.com/Sophon-LLC/sophon-mcp",
+    "description": "Zero-dependency MIT MCP server for local in-memory PDF redaction/metadata leak auditing and querying 16 open voice-agent benchmarks plus 25 PDF/OOXML fidelity fixtures.",
+    "category": "security-and-identity",
+    "language": "JavaScript",
+    "provider": "Sophon LLC",
+    "tags": [
+      "pdf-redaction",
+      "security",
+      "metadata-audit",
+      "voice-agents",
+      "benchmarks"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/Sophon-LLC/sophon-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "ParcelPermit",
     "url": "https://parcelpermit.com/docs",
     "description": "Free hosted read-only MCP server for public US municipal building permit lookups, contractor filing histories, and zoning summaries across major US metros.",
