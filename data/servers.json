@@ -26928,6 +26928,33 @@
     "backing": "vendor"
   },
   {
+    "name": "StatedPrice",
+    "url": "https://statedprice.com/for-agents",
+    "description": "Compare phone-verified upfront prices for local services in Chicago and Dallas-Fort Worth (pest control, house cleaning, HVAC, dog grooming) and get a Stripe checkout link.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "StatedPrice",
+    "tags": [
+      "local-services",
+      "pricing",
+      "marketplace",
+      "checkout",
+      "remote"
+    ],
+    "license": "proprietary",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://statedprice.com/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "FindMyBedding",
     "url": "https://findmybedding.com/mcp",
     "description": "Remote read-only server for finding bedding on AliExpress by exact bed size in any language, with prices for the delivery country and honest labels, plus a mattress size converter between countries and the site's guides.",

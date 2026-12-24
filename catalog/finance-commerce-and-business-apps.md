@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-421 servers.
+422 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -714,6 +714,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `payments` `pos` `commerce`
 - **<a href="https://data.stalkchain.com/docs/guides/getting-started" target="_blank" rel="noopener noreferrer">StalkChain Data</a>** `Vendor` `TypeScript` — Research on-chain traders, wallet activity, token safety, and Hyperliquid positions from a hosted MCP server.  
   `crypto` `on-chain` `wallets` `market-data` `hyperliquid`
+- **<a href="https://statedprice.com/for-agents" target="_blank" rel="noopener noreferrer">StatedPrice</a>** `Vendor` `Other` — Compare phone-verified upfront prices for local services in Chicago and Dallas-Fort Worth (pest control, house cleaning, HVAC, dog grooming) and get a Stripe checkout link.  
+  `local-services` `pricing` `marketplace` `checkout` `remote`
 - **<a href="https://github.com/usenetstate/statsnet-mcp" target="_blank" rel="noopener noreferrer">Statsnet</a>** `Vendor` `TypeScript` — Company data for Kazakhstan, Uzbekistan and Kyrgyzstan: registration, executives and finances.  
   `company-data` `business` `finance` `remote`
 - **<a href="https://github.com/Stax-app/stax-skill" target="_blank" rel="noopener noreferrer">Stax Labs</a>** `Vendor` `JavaScript` — Screen equities by date and simulate portfolio rules with explicit costs, trade history, and drawdown.  
