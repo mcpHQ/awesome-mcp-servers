@@ -4,7 +4,7 @@
 
 Analytics platforms, monitoring, and business intelligence tooling.
 
-275 servers.
+276 servers.
 
 - **<a href="https://github.com/10ml-com/perfume-finder-mcp" target="_blank" rel="noopener noreferrer">10ML Perfume Finder</a>** `Vendor` `Other` — Free perfume knowledge for AI assistants: notes, accords and families for 6,000+ perfumes, similar scents and decant prices. Remote, read-only, no key.  
   `perfume` `fragrance` `reference-data` `remote`
@@ -376,6 +376,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `sports` `odds` `mcp` `remote`
 - **<a href="https://github.com/mambalabsdev/mcp-pinterest-brand-presence-mapper" target="_blank" rel="noopener noreferrer">Pinterest Brand Presence Mapper MCP</a>** `Vendor` `TypeScript` — Resolve a company domain to its Pinterest business account with exact follower, pin and board counts.  
   `pinterest` `brand` `presence` `apify` `mamba-labs`
+- **<a href="https://politieke.club/mcp" target="_blank" rel="noopener noreferrer">Politieke club</a>** `Vendor` `TypeScript` — Facts about Dutch politics with sources: the 2027 provincial elections, literal quotes from election programmes, votes in parliament, and party seats, members and finances; answers in Dutch. (<a href="https://github.com/simonvreeman/politieke-club-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `politics` `netherlands` `elections` `open-data` `remote`
 - **<a href="https://github.com/PreReason/mcp" target="_blank" rel="noopener noreferrer">PreReason</a>** `Vendor` `JavaScript` — Financial market context for AI agents, reasoned in advance, from the economy and markets to listed companies' reported results; remote Streamable HTTP or npm stdio bridge.  
   `finance` `markets` `economics` `remote`
 - **<a href="https://presentofai.com/mcp" target="_blank" rel="noopener noreferrer">Present of AI</a>** `Vendor` `Other` — Read-only remote MCP server exposing an open CC BY 4.0 AI timeline dataset (5,200+ events from 1,360+ publishers), a daily 16,700+ AI jobs tracker, and AI industry news.  
