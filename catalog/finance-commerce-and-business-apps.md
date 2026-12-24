@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-421 servers.
+422 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -214,6 +214,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `x402` `usdc` `payments` `security` `remote`
 - **<a href="https://datacircle.dev/docs/mcp" target="_blank" rel="noopener noreferrer">Datacircle</a>** `Vendor` `Python` — Datacircle lists all the GTM APIs. Our MCP server is open to anyone, with no key: add api.datacircle.dev/mcp to Claude, ChatGPT or Cursor.  
   `remote` `no-auth` `read-only` `sales` `pricing`
+- **<a href="https://github.com/DataPorium/dataporium-mcp" target="_blank" rel="noopener noreferrer">DataPorium</a>** `Vendor` `Other` — US stock, economy and housing data: prices, financials, SEC filings, short interest, layoffs, Treasury yields, inflation, and homes and rents by ZIP code. 46 read-only tools.  
+  `stocks` `economic-data` `real-estate` `sec-filings` `remote`
 - **<a href="https://github.com/datawebot/datawebot-mcp" target="_blank" rel="noopener noreferrer">datawebot</a>** `Vendor` `Other` — Hosted product search and seller prices across online shops worldwide, plus extraction jobs for Amazon and Shopify pages, over remote Streamable HTTP with OAuth or an API key.  
   `ecommerce` `product-search` `prices` `remote` `oauth`
 - **<a href="https://deepbluealpha.io/mcp" target="_blank" rel="noopener noreferrer">Deep Blue Alpha</a>** `Vendor` `Python` — Read-only Ethereum whale-flow data from 20,000+ tracked whale wallets: per-token flows, recent large moves and a daily sentiment index, each move labelled as an exchange deposit, exchange withdrawal or DEX swap.  
