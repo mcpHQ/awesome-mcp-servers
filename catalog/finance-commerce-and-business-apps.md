@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-421 servers.
+422 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -396,8 +396,6 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `travel` `esim` `commerce` `remote`
 - **<a href="https://indiecrm.app/plugin" target="_blank" rel="noopener noreferrer">IndieCRM</a>** `Vendor` `Other` — Hosted OAuth MCP server to review CRM pipelines, find contacts and companies, update deals, and log activities in IndieCRM. (<a href="https://github.com/danielsinewe/indiecrm-claude" target="_blank" rel="noopener noreferrer">source</a>)  
   `crm` `sales` `pipeline` `remote`
-- **<a href="https://github.com/inreels-ai/inreels-mcp" target="_blank" rel="noopener noreferrer">inReels</a>** `Vendor` `JavaScript` — Generate video ads, UGC ads, static image ads, voiceover and faceless videos from an agent, with exact credit quotes before spending.  
-  `video-generation` `ads` `ugc` `marketing` `remote`
 - **<a href="https://instockfetch.com/target-mcp-server" target="_blank" rel="noopener noreferrer">InStockFetch</a>** `Vendor` `TypeScript` — Read-only Target US product search, store inventory by ZIP code, prices, reviews, and store lookup using an InStockFetch API key. (<a href="https://github.com/ecom-crawl/instockfetch-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `retail` `inventory` `ecommerce` `remote`
 - **<a href="https://ilovepurchasing.com/support" target="_blank" rel="noopener noreferrer">Inventory Management - ILP</a>** `Vendor` `Other` — Inventory Management For SMBs — demand forecasting, deterministic buy lists, and native purchase orders across 79 verified ERP and inventory systems. (<a href="https://github.com/LancasterAgentic/ilovepurchasing-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
@@ -408,6 +406,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `invoicing` `finance` `oauth` `remote`
 - **<a href="https://github.com/songiangvan40006-boop/ipo-radar-mcp" target="_blank" rel="noopener noreferrer">IPO Radar MCP</a>** `Vendor` `TypeScript` — Free hosted MCP with live India IPO GMP, subscription, upcoming IPOs, and GMP accuracy for Claude/ChatGPT/Cursor.  
   `ipo` `gmp` `india` `finance` `remote`
+- **<a href="https://github.com/inreels-ai/inreels-mcp" target="_blank" rel="noopener noreferrer">inReels</a>** `Vendor` `JavaScript` — Generate video ads, UGC ads, static image ads, voiceover and faceless videos from an agent, with exact credit quotes before spending.  
+  `video-generation` `ads` `ugc` `marketing` `remote`
 - **<a href="https://github.com/iquota/iquota-mcp" target="_blank" rel="noopener noreferrer">iQuota Hotels</a>** `Vendor` `Python` — Search live availability and prices of independent hotels, apartments and villas, check a rate and book it directly, with payment at the property.  
   `travel` `hotels` `booking` `vacation-rentals` `remote`
 - **<a href="https://japanground.com/agents/" target="_blank" rel="noopener noreferrer">Japan Ground Network</a>** `Vendor` `TypeScript` — Lists fixed USD prices for on-site work by a local person in Osaka, Japan, including archive research, pedestrian counts, store checks and trade show visits, with an email address for quote requests and a free synthetic demo.  
@@ -778,6 +778,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `trading` `market-data` `x402` `finance`
 - **<a href="https://tradingaihub.com/developers/" target="_blank" rel="noopener noreferrer">TradingAIHub directory</a>** `Vendor` `JavaScript` — Read-only, no-auth remote MCP server for searching TradingAIHub's directory of finance and trading MCP servers, agent skills and APIs. (<a href="https://github.com/tradingaihub/tradingaihub" target="_blank" rel="noopener noreferrer">source</a>)  
   `finance` `trading` `directory` `market-data`
+- **<a href="https://transferise.com/ai-assistants" target="_blank" rel="noopener noreferrer">Transferise</a>** `Vendor` `PHP` — Search, compare and book private airport transfers with live prices. Antalya Airport (AYT), Istanbul Airport (IST), Sabiha Gokcen (SAW), Belek, Side, Alanya, Kemer and worldwide destinations. VIP transfers and hotel pickups.  
+  `airport-transfers` `antalya` `istanbul` `travel` `booking`
 - **<a href="https://transformer.gg/docs" target="_blank" rel="noopener noreferrer">Transformer.gg</a>** `Vendor` `TypeScript` — Find X creators who fit a brand, see a suggested sponsored-post price, send offers, and track confirmed posts and clicks. (<a href="https://github.com/NBV-AppFactory/transformer-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `twitter` `sponsorship` `creators` `remote`
 - **<a href="https://traxy.ai/linkedin-mcp" target="_blank" rel="noopener noreferrer">traxy</a>** `Vendor` `TypeScript` — Find B2B leads that match an ideal customer profile, do ICP prospecting, and draft LinkedIn and email outbound. (<a href="https://github.com/traxy-ai/traxy-plugin" target="_blank" rel="noopener noreferrer">source</a>)  
@@ -822,14 +824,14 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `medtech` `fda` `company-research` `oauth` `remote`
 - **<a href="https://wimm.my/docs/mcp/" target="_blank" rel="noopener noreferrer">WIMM.my</a>** `Vendor` `Other` — Hosted MCP server for multi-currency personal finance: import bank statements, search and categorize transactions, set budgets and break down spending.  
   `personal-finance` `budgeting` `multi-currency` `remote` `oauth`
+- **<a href="https://github.com/lldiegon/wisepim-commerce-mcp" target="_blank" rel="noopener noreferrer">WISEPIM Commerce Reference</a>** `Vendor` `TypeScript` — Look up HS headings, read marketplace listing requirements, and screen environmental claims in product copy offline.  
+  `ecommerce` `customs` `marketplaces` `compliance`
 - **<a href="https://windsock.ai/mcp" target="_blank" rel="noopener noreferrer">Windsock</a>** `Vendor` `Rust` — Hosted MCP server for general aviation aircraft data: market values, comparables, FAA registry and records, airworthiness directives, STCs, flight activity and cost of ownership, from a US tail number. (<a href="https://github.com/team-windsock/windsock-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `aviation` `aircraft` `valuation` `faa` `remote`
 - **<a href="https://github.com/imiraoui/winelabs-mcp" target="_blank" rel="noopener noreferrer">Wine Labs</a>** `Vendor` `Other` — Fine-wine matching, market prices, auctions, merchant offers, and portfolio intelligence through a hosted MCP server; browser OAuth and account plans or credits apply.  
   `wine` `pricing` `auctions` `remote`
 - **<a href="https://getwinly.ai/mcp/" target="_blank" rel="noopener noreferrer">Winly</a>** `Vendor` `Other` — Connects Instagram and Facebook DMs to AI agents to read the inbox, reply to leads, manage the pipeline and pull sales reports. (<a href="https://github.com/getwinly/winly-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `instagram` `crm` `sales` `messaging`
-- **<a href="https://github.com/lldiegon/wisepim-commerce-mcp" target="_blank" rel="noopener noreferrer">WISEPIM Commerce Reference</a>** `Vendor` `TypeScript` — Look up HS headings, read marketplace listing requirements, and screen environmental claims in product copy offline.  
-  `ecommerce` `customs` `marketplaces` `compliance`
 - **<a href="https://github.com/worklittle/jobs-mcp" target="_blank" rel="noopener noreferrer">Worklittle Jobs</a>** `Vendor` `Other` — Search 7.5M+ open jobs from over 52,000 company career pages by title, location, salary and visa sponsorship, and apply to jobs for the user from their connected Worklittle account.  
   `jobs` `recruiting` `remote` `oauth`
 - **<a href="https://workspace369.com/integrations/mcp/" target="_blank" rel="noopener noreferrer">Workspace369</a>** `Vendor` `TypeScript` — Official remote MCP server for Workspace369: manage CRM clients, proposals signed online, invoices, payments, projects, time tracking, and shared inbox with approval-gated client sends. (<a href="https://github.com/Workspace369-LLC/workspace369-mcp" target="_blank" rel="noopener noreferrer">source</a>)  

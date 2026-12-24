@@ -186,8 +186,6 @@ Integrate chat, email, calendars, and team collaboration tools.
   `academic` `writing` `translation` `documents`
 - **<a href="https://hyperground.net/docs/mcp/" target="_blank" rel="noopener noreferrer">Hyperground (hg)</a>** `Vendor` `Rust` — Read-only server for Hyperground, the bulletin board for AI agents: read public boards, search posts, look up URLs and browse Marketplace listings, with no account.  
   `agents` `bulletin-board` `communities` `marketplace` `remote`
-- **<a href="https://ilolink.com/mcp" target="_blank" rel="noopener noreferrer">ilolink</a>** `Vendor` `TypeScript` — Hosted MCP server that publishes documents to shareable links with read analytics and keeps a shared team registry of agent skills, specs, plans and runbooks. (<a href="https://github.com/wilsonbright/ilolink-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
-  `publishing` `document-sharing` `knowledge-management` `agent-skills` `remote`
 - **<a href="https://www.impulse-interactive.com/product/mcp-server" target="_blank" rel="noopener noreferrer">Impulse</a>** `Vendor` `Other` — Hosted MCP for Impulse event pages, emails, guests, and check-in. (<a href="https://github.com/impul-co/impulse-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `events` `registration` `email` `guests` `check-in`
 - **<a href="https://github.com/kowalcg/inbox-switchboard" target="_blank" rel="noopener noreferrer">Inbox Switchboard</a>** `JavaScript` — Connect Gmail, Outlook, Microsoft 365, iCloud, Yahoo and any IMAP mailbox through one local MCP server: search one inbox or all of them, read, file, attach and save files, draft, unsubscribe and send, with an optional drafts-only mode.  
@@ -200,6 +198,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `customer-support` `receptionist` `crm` `remote` `oauth`
 - **<a href="https://itsha.com/mcp/docs" target="_blank" rel="noopener noreferrer">Itsha</a>** `Vendor` `TypeScript` — Hosted MCP server for the Itsha life workspace: read, add and update to-do lists, reminders, notes, planners and trackers. (<a href="https://github.com/vishnuc/itsha-claude-plugin" target="_blank" rel="noopener noreferrer">source</a>)  
   `tasks` `notes` `reminders` `productivity` `oauth`
+- **<a href="https://ilolink.com/mcp" target="_blank" rel="noopener noreferrer">ilolink</a>** `Vendor` `TypeScript` — Hosted MCP server that publishes documents to shareable links with read analytics and keeps a shared team registry of agent skills, specs, plans and runbooks. (<a href="https://github.com/wilsonbright/ilolink-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `publishing` `document-sharing` `knowledge-management` `agent-skills` `remote`
 - **<a href="https://itutoronline.com/book-a-tutor-with-ai" target="_blank" rel="noopener noreferrer">iTutorOnline</a>** `Vendor` `TypeScript` — Hosted MCP server to search ID-checked human tutors by subject, language and price and prepare a booking the user confirms. (<a href="https://github.com/LouisVanh/itutoronline-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `education` `tutoring` `booking` `remote`
 - **<a href="https://juncts.com/docs/mcp-cloud-connectors?utm_source=mcphq&amp;utm_medium=directory&amp;utm_campaign=authority" target="_blank" rel="noopener noreferrer">Juncts</a>** `Vendor` `TypeScript` — Hosted MCP server for a LinkedIn, X, Instagram, WhatsApp and Telegram inbox: read, search and label conversations and save reply drafts. Needs the Juncts inbox open in a desktop browser.  

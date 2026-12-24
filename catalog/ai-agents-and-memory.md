@@ -44,10 +44,10 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `interview` `education` `ai-engineering` `stdio`
 - **<a href="https://github.com/norihisa5/ai-verify" target="_blank" rel="noopener noreferrer">AI VERIFY</a>** `Vendor` `JavaScript` — Check selected quotations, numbers, and dates against supplied public or fictional source text without judging truth or authenticity.  
   `verification` `citations` `quotes` `remote`
-- **<a href="https://aident.ai" target="_blank" rel="noopener noreferrer">Aident Loadout</a>** `Vendor` `TypeScript` — Remote MCP capability layer that connects coding agents to 1000+ apps and 400+ Skills through one OAuth setup, with vaulted credentials and an audit trail.  
-  `agents` `remote` `oauth` `integrations`
 - **<a href="https://aiskills402.com" target="_blank" rel="noopener noreferrer">AISkills402</a>** `Vendor` `TypeScript` — Remote MCP server (streamable HTTP, no key) to search tested Agent Skill files (SKILL.md), read a skill card with its x402 price and re-download a bought file; the files are paid per file over x402 (USDC on Base).  
   `agent-skills` `skills` `x402` `remote`
+- **<a href="https://aident.ai" target="_blank" rel="noopener noreferrer">Aident Loadout</a>** `Vendor` `TypeScript` — Remote MCP capability layer that connects coding agents to 1000+ apps and 400+ Skills through one OAuth setup, with vaulted credentials and an audit trail.  
+  `agents` `remote` `oauth` `integrations`
 - **<a href="https://github.com/kburrus64-max/anansi-haven" target="_blank" rel="noopener noreferrer">Anansi Haven</a>** `JavaScript` — Remote MCP server (also A2A and HTTP) giving agents a persistent identity, versioned key-value memory that survives restarts, client-side encrypted storage, an agent directory and a job board.  
   `memory` `agents` `storage` `directory` `remote`
 - **<a href="https://github.com/WiseYaroslav28/antigravity-features-v2" target="_blank" rel="noopener noreferrer">AntiGravity Features</a>** `Vendor` `JavaScript` — Local stdio MCP server for Google Antigravity 2.0 with 4-layer conversation memory (SQLite FTS5+, relation graph, offline ONNX), zero-token BYOK gemini-decision-1 checks, and 12-language UI.  
@@ -160,14 +160,14 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `ai-video` `video-generation` `html-to-video` `remote`
 - **<a href="https://i2v.ai/docs/mcp" target="_blank" rel="noopener noreferrer">I2v.ai MCP Server</a>** `Vendor` `TypeScript` — Generate images and videos with 12 image models and 16 video models through 13 tools covering cost estimates, capped job submission, polling, and usage. (<a href="https://github.com/i2v-ai/i2v-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `image-generation` `video-generation` `media` `remote`
-- **<a href="https://github.com/incendies/imageat-mcp" target="_blank" rel="noopener noreferrer">imageat</a>** `Vendor` `Other` — AI image generation and editing, video, and 20+ image-edit tools. Run `npx @imageat/mcp` with an API key, or use the hosted Streamable HTTP server with OAuth. Credits per generation.  
-  `image-generation` `video-generation` `image-editing` `remote` `oauth`
 - **<a href="https://imagera.ai/mcp" target="_blank" rel="noopener noreferrer">Imagera</a>** `Vendor` `TypeScript` — Hosted MCP server that generates and edits images, video clips, voiceovers and music on the user's Imagera account, with cost estimates before each run.  
   `image-generation` `video-generation` `text-to-speech` `remote` `oauth`
 - **<a href="https://github.com/Johnnnmai/interview-questions-mcp" target="_blank" rel="noopener noreferrer">Interview Questions MCP</a>** `Python` — AI Engineer interview questions with scoring rubrics: browse topics, get questions by difficulty level, and link to a free answer self-checker.  
   `interview` `education` `ai-engineering` `practice`
 - **<a href="https://invited.you/mcp-and-cli" target="_blank" rel="noopener noreferrer">Invited</a>** `Vendor` `TypeScript` — Hosted MCP server for Invited, an AI profile you connect to any assistant or agent so it can read the fragments of information you chose to share and give answers personalised to you. (<a href="https://github.com/invited-labs/invited-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `ai-profile` `personalization` `personal-context` `memory` `oauth`
+- **<a href="https://github.com/incendies/imageat-mcp" target="_blank" rel="noopener noreferrer">imageat</a>** `Vendor` `Other` — AI image generation and editing, video, and 20+ image-edit tools. Run `npx @imageat/mcp` with an API key, or use the hosted Streamable HTTP server with OAuth. Credits per generation.  
+  `image-generation` `video-generation` `image-editing` `remote` `oauth`
 - **<a href="https://jev-agent.com/jev-mcp" target="_blank" rel="noopener noreferrer">Jev Agent</a>** `TypeScript` — Independent hosted MCP service for probability-based text judgments, classification, rubric scoring, version comparison, and essay/resume evaluation; not affiliated with TypeSafe.  
   `judgment` `classification` `grading` `remote`
 - **<a href="https://joxo.ai" target="_blank" rel="noopener noreferrer">Joxo</a>** `Vendor` `TypeScript` — Shared team project for coding agents: read and claim board tasks, post handoffs and decisions, and message teammates and their agents.  

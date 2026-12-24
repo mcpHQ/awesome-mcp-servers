@@ -238,8 +238,6 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `mystery-shopping` `competitive-intelligence` `sales` `remote`
 - **<a href="https://github.com/mambalabsdev/mcp-icp-fit-scorer" target="_blank" rel="noopener noreferrer">ICP Fit Scorer MCP</a>** `Vendor` `TypeScript` — Scores a company against your ideal customer profile with weighted signals via Apify.  
   `icp` `fit` `scorer` `apify` `mamba-labs`
-- **<a href="https://i-gaming.tools/" target="_blank" rel="noopener noreferrer">iGaming Tools</a>** `Vendor` `Other` — Read online slot specs, slot provider profiles, gambling regulators, and iGaming industry news without an API key. (<a href="https://github.com/igamingtools/igaming-tools-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
-  `igaming` `slots` `regulators` `remote`
 - **<a href="https://improvado.io/docs-section-topic/improvado-mcp" target="_blank" rel="noopener noreferrer">Improvado MCP</a>** `Vendor` `Other` — Hosted MCP server for comparing ad spend and conversions across connected marketing sources in an Improvado workspace. Requires an Improvado account and OAuth sign-in. (<a href="https://github.com/tekliner/improvado-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `marketing` `analytics` `remote`
 - **<a href="https://github.com/mambalabsdev/mcp-creator-change-monitor" target="_blank" rel="noopener noreferrer">Influencer Change Monitor MCP</a>** `Vendor` `TypeScript` — A named list of creator handles in, one row per change since the previous run out.  
@@ -258,6 +256,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `official-statistics` `public-data` `time-series` `source-citations` `remote`
 - **<a href="https://iqfluence.io/docs/mcp" target="_blank" rel="noopener noreferrer">IQFluence MCP</a>** `Vendor` `Python` — Hosted MCP server for influencer analytics: search 455M+ Instagram, TikTok and YouTube creators, open audience reports with fake-follower checks, check audience overlap and build media plans. (<a href="https://github.com/iqfluence/iqfluence-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `influencer-marketing` `instagram` `tiktok` `youtube` `remote`
+- **<a href="https://i-gaming.tools/" target="_blank" rel="noopener noreferrer">iGaming Tools</a>** `Vendor` `Other` — Read online slot specs, slot provider profiles, gambling regulators, and iGaming industry news without an API key. (<a href="https://github.com/igamingtools/igaming-tools-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `igaming` `slots` `regulators` `remote`
 - **<a href="https://apify.com/apifmcpfactory/job-search-eligibility-review" target="_blank" rel="noopener noreferrer">Job Search and Eligibility Review</a>** `Other` — Shortlist open USAJOBS and Jobicy postings with reported pay and eligibility details.  
   `job-search` `eligibility` `remote`
 - **<a href="https://apify.com/apifmcpfactory/jobs-api-all-sources" target="_blank" rel="noopener noreferrer">Jobs API - All Sources</a>** `Other` — Collect roles from supported careers platforms, with a common schema, change detection and reports.  
@@ -328,10 +328,10 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `app-store` `google-play` `aso` `remote` `oauth`
 - **<a href="https://github.com/mysocialio/mysocial-intelligence" target="_blank" rel="noopener noreferrer">Mysocial</a>** `Vendor` `JavaScript` — Official hosted OAuth MCP for social media intelligence: connected content history, performance signals, and creator memory over Streamable HTTP.  
   `social-media` `content-memory` `analytics` `oauth`
-- **<a href="https://nameideahub.com/developers/mcp/" target="_blank" rel="noopener noreferrer">Nameidea MCP</a>** `Vendor` `TypeScript` — Search a 3,000-record subset of 2010 U.S. Census surname data and retrieve curated surname records with source links.  
-  `surnames` `census` `genealogy` `remote`
 - **<a href="https://getnameio.com/docs/mcp" target="_blank" rel="noopener noreferrer">NameIO</a>** `Vendor` `TypeScript` — Hosted OAuth 2.1 MCP server for AI visibility tracking across ChatGPT, Gemini, Google AI Overviews, and Perplexity, plus GSC/GA4 diagnostics, SERP research, and reviewable page-fix drafts. (<a href="https://github.com/ludditenoti-maker/nameio-plugin" target="_blank" rel="noopener noreferrer">source</a>)  
   `seo` `ai-visibility` `analytics` `shopify` `oauth`
+- **<a href="https://nameideahub.com/developers/mcp/" target="_blank" rel="noopener noreferrer">Nameidea MCP</a>** `Vendor` `TypeScript` — Search a 3,000-record subset of 2010 U.S. Census surname data and retrieve curated surname records with source links.  
+  `surnames` `census` `genealogy` `remote`
 - **<a href="https://github.com/julianfaalk/nebenkostenpro-mcp" target="_blank" rel="noopener noreferrer">NebenkostenPro</a>** `Vendor` `Go` — Free remote MCP server for German utility costs (Nebenkosten): property tax rates for 10,304 municipalities, costs of 400 cities, housing benefit levels, deadlines and links to check or create a utility bill.  
   `germany` `real-estate` `utility-costs` `property-tax` `remote`
 - **<a href="https://github.com/netdata/netdata" target="_blank" rel="noopener noreferrer">Netdata MCP Server</a>** `Vendor` `C` — Real-time infrastructure monitoring and health metrics via MCP.  

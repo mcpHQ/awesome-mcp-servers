@@ -108,10 +108,10 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `docs` `libraries` `coding`
 - **<a href="https://github.com/nushey/ContextManager" target="_blank" rel="noopener noreferrer">ContextManager</a>** `C#` — Extracts structural C# context with Roslyn and builds an incremental knowledge graph of .NET solutions for AI coding agents.  
   `csharp` `dotnet` `roslyn` `code-analysis`
-- **<a href="https://diffci.com/mcp-server" target="_blank" rel="noopener noreferrer">DiffCI</a>** `Vendor` `TypeScript` — Verification for AI coding agents: works out which tests and checks a change affects, runs them before push, and falls back to the full suite when the evidence is incomplete. (<a href="https://github.com/DiffCI/core" target="_blank" rel="noopener noreferrer">source</a>)  
-  `testing` `ci` `test-selection` `coding-agents` `remote`
 - **<a href="https://github.com/smresponsibilities/diypets" target="_blank" rel="noopener noreferrer">DIYPets</a>** `Rust` — Desktop mascot engine in Rust with a built-in stdio MCP server for agent-driven pet reactions, speech bubbles, toys, SVG mascot creation, and herds of up to eight pets.  
   `desktop-pets` `rust` `claude-code` `cursor` `codex`
+- **<a href="https://diffci.com/mcp-server" target="_blank" rel="noopener noreferrer">DiffCI</a>** `Vendor` `TypeScript` — Verification for AI coding agents: works out which tests and checks a change affects, runs them before push, and falls back to the full suite when the evidence is incomplete. (<a href="https://github.com/DiffCI/core" target="_blank" rel="noopener noreferrer">source</a>)  
+  `testing` `ci` `test-selection` `coding-agents` `remote`
 - **<a href="https://apify.com/publicrecords/dns-lookup" target="_blank" rel="noopener noreferrer">DNS Lookup MCP</a>** `JavaScript` — Bulk DNS lookup for a list of domains: A, MX, NS, TXT, SPF, DMARC and email provider, one row per domain. (<a href="https://github.com/GeminiGeorge22/publicrecords-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `dns` `mx` `spf` `dmarc` `remote`
 - **<a href="https://github.com/docker/mcp-gateway" target="_blank" rel="noopener noreferrer">Docker MCP Server</a>** `Vendor` `Go` — Manage containers, images, and Docker environments through MCP.  
@@ -164,16 +164,16 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `ci-cd` `github` `pr-verification` `testing` `coding-agents`
 - **<a href="https://indieapis.com/docs" target="_blank" rel="noopener noreferrer">IndieAPIs</a>** `Vendor` `JavaScript` — Discover and call REST APIs from the IndieAPIs marketplace with one API key and hard spending caps.  
   `api-marketplace` `rest` `remote`
-- **<a href="https://github.com/ajwann/installed-api" target="_blank" rel="noopener noreferrer">installed-api</a>** `Python` — Answers API questions from the packages installed in the project: Python signatures, docstrings and source from the project's interpreter, TypeScript declarations from node_modules, and installed versions.  
-  `python` `typescript` `api-docs` `claude-code`
 - **<a href="https://intlpull.com/docs/mcp" target="_blank" rel="noopener noreferrer">IntlPull MCP Server</a>** `Vendor` `TypeScript` — Manage translation keys, translate strings, and sync localization files with IntlPull from MCP clients.  
   `localization` `translation` `i18n` `developer-tools`
+- **<a href="https://www.iriscode.co/mcp" target="_blank" rel="noopener noreferrer">Iris Code</a>** `Vendor` `TypeScript` — Local code-quality rules, findings, preview-first safe fixes, refactor verification and gate results for coding agents.  
+  `code-quality` `static-analysis` `refactoring` `security` `local`
+- **<a href="https://github.com/ajwann/installed-api" target="_blank" rel="noopener noreferrer">installed-api</a>** `Python` — Answers API questions from the packages installed in the project: Python signatures, docstrings and source from the project's interpreter, TypeScript declarations from node_modules, and installed versions.  
+  `python` `typescript` `api-docs` `claude-code`
 - **<a href="https://ion7.com/connect" target="_blank" rel="noopener noreferrer">ion7</a>** `Vendor` `Other` — Official remote MCP server for ion7: build, preview, and deploy full-stack Object Pascal (Free Pascal + HTMX) and PHP web apps, inspect runtimes, and steer builds from your assistant; free tier, plans from $20/mo.  
   `app-builder` `pascal` `php` `deployment` `remote`
 - **<a href="https://github.com/ipvolt/proxy-toolkit-mcp" target="_blank" rel="noopener noreferrer">ipvolt Proxy Toolkit</a>** `Vendor` `TypeScript` — Search reviewed proxy guides, generate tested proxy configuration templates for curl, Requests, HTTPX and Playwright, and diagnose proxy errors such as a 407 on CONNECT or a TLS failure.  
   `proxy` `networking` `troubleshooting` `remote`
-- **<a href="https://www.iriscode.co/mcp" target="_blank" rel="noopener noreferrer">Iris Code</a>** `Vendor` `TypeScript` — Local code-quality rules, findings, preview-first safe fixes, refactor verification and gate results for coding agents.  
-  `code-quality` `static-analysis` `refactoring` `security` `local`
 - **<a href="https://github.com/palchukovsky/just-mcp-work" target="_blank" rel="noopener noreferrer">Just MCP Work</a>** `Go` — Discovers and runs build, test, and lint tasks in an initialized local workspace, returning short results with full logs on demand.  
   `build` `testing` `devtools`
 - **<a href="https://github.com/seifip/kilobat-cli" target="_blank" rel="noopener noreferrer">Kilobat CLI</a>** `Vendor` `Swift` — Mac network monitoring and diagnostics through a local stdio MCP server.  
