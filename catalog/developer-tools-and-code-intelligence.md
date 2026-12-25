@@ -140,7 +140,7 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `changelog` `launch` `calculators` `read-only` `remote`
 - **<a href="https://github.com/pacocartones/free-llm-api-hub/tree/main/packages/mcp" target="_blank" rel="noopener noreferrer">Free LLM API Hub</a>** `Vendor` `JavaScript` — Read-only MCP server over an open dataset of free-tier and trial-credit LLM API providers, each entry dated and sourced to the provider's docs. (<a href="https://github.com/pacocartones/free-llm-api-hub" target="_blank" rel="noopener noreferrer">source</a>)  
   `llm` `free-tier` `datasets` `read-only`
-- **<a href="https://github.com/Boschkoo/geisterhand" target="_blank" rel="noopener noreferrer">Geisterhand</a>** `C#` — Gives an AI its own hidden Windows desktop where it reads, clicks and types in programs and websites without touching the user's mouse, keyboard or focus.  
+- **<a href="https://github.com/Boschkoo/geisterhand-ultra" target="_blank" rel="noopener noreferrer">Geisterhand Ultra</a>** `C#` — Gives an AI its own hidden Windows desktop where it reads, clicks and types in programs and websites without touching the user's mouse, keyboard or focus.  
   `windows` `computer-use` `desktop-automation` `ui-automation`
 - **<a href="https://github.com/johannschiffer/genesis-blackbox" target="_blank" rel="noopener noreferrer">genesis-blackbox</a>** `Python` — Deterministic runtime flight recorder, AST blast-radius analyzer, and causal crash compiler for AI-assisted engineering.  
   `debugging` `devtools` `python` `typescript` `testing`

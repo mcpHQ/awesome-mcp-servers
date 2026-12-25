@@ -1383,11 +1383,11 @@ Read-only MCP server over an open dataset of free-tier and trial-credit LLM API 
 - Transport: stdio
 - Auth: none
 
-### Geisterhand
+### Geisterhand Ultra
 
 Gives an AI its own hidden Windows desktop where it reads, clicks and types in programs and websites without touching the user's mouse, keyboard or focus.
 
-- URL: https://github.com/Boschkoo/geisterhand
+- URL: https://github.com/Boschkoo/geisterhand-ultra
 - Language: C#
 - Provider: Boschkoo
 - Backing: community
