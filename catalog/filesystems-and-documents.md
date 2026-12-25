@@ -110,7 +110,7 @@ Read and write files, convert documents, and connect to knowledge bases.
   `file-transfer` `encryption` `agents` `handoff`
 - **<a href="https://sharemyreport.com/connect" target="_blank" rel="noopener noreferrer">ShareMyReport</a>** `Vendor` `Other` — Turn HTML reports, proposals, and styled Markdown documents into live tracked web pages. (<a href="https://github.com/IRL-MCPs/share-my-report-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `reports` `publishing` `markdown` `remote`
-- **<a href="https://github.com/huntercarver24/signal-desk" target="_blank" rel="noopener noreferrer">Signal Desk</a>** `Vendor` `TypeScript` — Hosted MCP server with 16 tools paid per call in USDC on Base via x402: file hosting, page publishing, HTML to PDF or PNG, video clips and frames, web page capture, webhook inboxes, delayed callbacks and trend feeds.  
+- **<a href="https://github.com/huntercarver24/signal-desk" target="_blank" rel="noopener noreferrer">Signal Desk</a>** `Vendor` `TypeScript` — Hosted MCP server with 17 tools paid per call in USDC on Base via x402: file hosting, page publishing, picture editing, HTML to PDF or PNG, video clips and frames, web page capture, webhook inboxes, delayed callbacks and trend feeds.  
   `x402` `file-hosting` `html-to-pdf` `video` `remote`
 - **<a href="https://github.com/signbee/mcp" target="_blank" rel="noopener noreferrer">Signbee MCP Server</a>** `Vendor` `TypeScript` — Send Markdown or PDF documents for two-party electronic signing with SHA-256 cryptographic audit certificates and OTP verification.  
   `documents` `esignature` `contracts` `legal` `pdf`

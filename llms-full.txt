@@ -6878,7 +6878,7 @@ Turn HTML reports, proposals, and styled Markdown documents into live tracked we
 
 ### Signal Desk
 
-Hosted MCP server with 16 tools paid per call in USDC on Base via x402: file hosting, page publishing, HTML to PDF or PNG, video clips and frames, web page capture, webhook inboxes, delayed callbacks and trend feeds.
+Hosted MCP server with 17 tools paid per call in USDC on Base via x402: file hosting, page publishing, picture editing, HTML to PDF or PNG, video clips and frames, web page capture, webhook inboxes, delayed callbacks and trend feeds.
 
 - URL: https://github.com/huntercarver24/signal-desk
 - Language: TypeScript

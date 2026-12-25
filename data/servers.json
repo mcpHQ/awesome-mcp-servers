@@ -23528,7 +23528,7 @@
   {
     "name": "Signal Desk",
     "url": "https://github.com/huntercarver24/signal-desk",
-    "description": "Hosted MCP server with 16 tools paid per call in USDC on Base via x402: file hosting, page publishing, HTML to PDF or PNG, video clips and frames, web page capture, webhook inboxes, delayed callbacks and trend feeds.",
+    "description": "Hosted MCP server with 17 tools paid per call in USDC on Base via x402: file hosting, page publishing, picture editing, HTML to PDF or PNG, video clips and frames, web page capture, webhook inboxes, delayed callbacks and trend feeds.",
     "category": "filesystems-and-documents",
     "language": "TypeScript",
     "provider": "Signal Desk",
