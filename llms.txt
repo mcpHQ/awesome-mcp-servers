@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1941 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1942 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1300,6 +1300,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Variafy](https://www.variafy.com): Hosted MCP server that lets AI assistants read Meta Ads, Google Ads, Amazon Ads and GA4 results, match CRM payments to ads, and make Meta ad changes only after a preview and confirmation. (TypeScript, vendor)
 - [Verand](https://verand.ai/mcp): Your site's rankings, AI-answer visibility and compliance checks, plus drafts and fixes you approve, from any AI assistant. (TypeScript, vendor)
 - [Vergabeweiser](https://vergabeweiser.de/api#mcp): Hosted read-only MCP server for German public tenders and contract awards, with buyers, winners and award sums from open procurement data. (PHP)
+- [Verpeak MCP Server](https://verpeak.com/mcp): Hosted read-only remote MCP server for AI search visibility KPIs, claim verdicts, competitor comparisons, pricing drift, remediation fix packs, and community leads. (Other, vendor)
 - [Viewlify](https://viewlify.app/tiktok-data-api): TikTok videos that beat their creator's usual views, plus the videos, hashtags and sounds rising by niche, from public TikTok data (read only). (TypeScript, vendor)
 - [vimplement Data & GovCon MCP Toolkit](https://github.com/bergvictor/vimplement-mcp-toolkit): Hosted Apify MCP toolkit for CISA KEV and NVD CVE data, SEC EDGAR filings, OpenFDA, the Federal Register, SAM.gov, USASpending, EU TED tenders, and Norway Brreg. (Other)
 - [Walmart Jobs API](https://apify.com/apifmcpfactory/walmart-jobs-api): Collect Walmart job listings as JSON or CSV, with change detection and hiring reports. (Other)
