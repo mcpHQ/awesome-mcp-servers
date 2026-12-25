@@ -34820,7 +34820,7 @@
     "name": "GSC PAP",
     "url": "https://gscpap.com",
     "repository": "https://github.com/aliarifsoydas/gsc-pap-claude-plugin",
-    "description": "Hosted, read-only access to the signed-in user's own Google Search Console, Google Analytics 4 and PageSpeed Insights data, with a Search Console archive kept past Google's 16-month limit.",
+    "description": "Hosted access to the signed-in user's own Google Search Console, Google Analytics 4, Bing Webmaster Tools and PageSpeed Insights data, read-only on Google and Bing, with a Search Console archive kept past Google's 16-month limit.",
     "category": "data-analytics-and-bi",
     "language": "Python",
     "provider": "GSC PAP",
@@ -34828,7 +34828,7 @@
       "seo",
       "google-search-console",
       "google-analytics",
-      "read-only",
+      "bing-webmaster-tools",
       "remote"
     ],
     "license": "proprietary",
@@ -34843,7 +34843,7 @@
     "endpoints": {
       "streamableHttp": "https://mcp.gscpap.com/mcp"
     },
-    "backing": "community"
+    "backing": "vendor"
   },
   {
     "name": "Folklore Clinical Variant Interpretation MCP",
