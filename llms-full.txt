@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1942 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -1972,6 +1972,22 @@ Spec-driven dev workflow MCP server: start_feature/start_bugfix orchestration, r
 - Tags: spec-driven-development, workflow, coding-agents, npm
 - Category: Developer Tools and Code Intelligence
 - Install: npx mcp-probe-kit
+
+### mcp-server-docs-search
+
+Search local Markdown docs with BM25 ranking and return matching sections with line numbers, so an agent reads the relevant section instead of a whole page.
+
+- URL: https://github.com/metraflaxtech-png/mcp-server-docs-search
+- Language: Python
+- Provider: Community
+- Backing: community
+- Tags: documentation, markdown, search, bm25, stdio
+- Category: Developer Tools and Code Intelligence
+- License: MIT
+- Pricing: free
+- Transport: stdio
+- Auth: none
+- Install: uvx git+https://github.com/metraflaxtech-png/mcp-server-docs-search.git
 
 ### MCPfinder
 
