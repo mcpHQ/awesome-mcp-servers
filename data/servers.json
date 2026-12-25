@@ -25976,6 +25976,44 @@
     "backing": "vendor"
   },
   {
+    "name": "WikiVectors",
+    "url": "https://wikivectors.com/docs/mcp",
+    "description": "Hosted Wikipedia search, cited answers, infobox facts, tables, and hourly change feeds for AI agents, with OAuth 2.1, API key, and keyless try-mode access.",
+    "category": "browsers-search-and-web-automation",
+    "language": "TypeScript",
+    "provider": "WikiVectors",
+    "tags": [
+      "wikipedia",
+      "search",
+      "rag",
+      "knowledge",
+      "fact-checking"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/wikivectors/wikivectors-js",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://wikivectors.com/mcp"
+    },
+    "install": {
+      "command": "npx",
+      "package": "wikivectors",
+      "env": {
+        "WIKIVECTORS_KEY": "your-api-key"
+      }
+    },
+    "auth": [
+      "none",
+      "api-key",
+      "oauth"
+    ]
+  },
+  {
     "name": "vimplement Data & GovCon MCP Toolkit",
     "url": "https://github.com/bergvictor/vimplement-mcp-toolkit",
     "description": "Hosted Apify MCP toolkit for CISA KEV and NVD CVE data, SEC EDGAR filings, OpenFDA, the Federal Register, SAM.gov, USASpending, EU TED tenders, and Norway Brreg.",
