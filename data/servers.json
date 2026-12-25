@@ -24181,6 +24181,31 @@
     "backing": "community"
   },
   {
+    "name": "domains.fun Research",
+    "url": "https://github.com/markeljan/domains-fun-research",
+    "description": "Estimate domain resale ranges from reported sales, explore possible buyer audiences, and search public domain listings.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "domains.fun",
+    "tags": [
+      "domains",
+      "appraisal",
+      "sales",
+      "marketplace"
+    ],
+    "pricing": "free",
+    "endpoints": {
+      "streamableHttp": "https://public.domains.fun/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "SubmitMyDir",
     "url": "https://submitmydir.com/connect",
     "description": "Launch your product across 50+ startup & AI directories.",

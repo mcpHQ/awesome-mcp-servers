@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1941 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1942 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1551,6 +1551,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [DexTrading](https://dextrading.com/mcp): Hosted read-only MCP server for on-chain copy-trading research: traders worth copying by realised profit, wallet report cards, wallet comparisons, copy squads and smart-money buys. No API key. (Other, vendor)
 - [DilutionScan](https://dilutionscan.com/ai-agents): Read-only small-cap US dilution research from SEC filings: warrants, convertibles, shelf and ATM capacity, cash runway, float and reverse splits, each figure cited to its filing. (TypeScript, vendor)
 - [Domain Contact & Tech Stack Enricher](https://apify.com/salmon_chaparral/domain-contact-tech-enricher): Extract emails, phones, social profiles, DNS MX/SPF/DMARC deliverability hygiene, and 70+ website tech-stack signatures via MCP. (TypeScript, vendor)
+- [domains.fun Research](https://github.com/markeljan/domains-fun-research): Estimate domain resale ranges from reported sales, explore possible buyer audiences, and search public domain listings. (TypeScript, vendor)
 - [DoraFolio](https://dorafolio.zybric.com): EU DORA Register of Information (ITS 2024/2956) remote MCP server for deterministic EBA DPM 4.0 xBRL-CSV error diagnostics and live GLEIF LEI reconciliation. (TypeScript, vendor)
 - [Dropify](https://github.com/xozxro/dropify-mcp): Looks up the official merch stores Dropify tracks for an artist or brand and returns the page where restock and drop alerts are set. (TypeScript, vendor)
 - [Dryvn Pro](https://github.com/brentmelsom1005-max/dryvn-pro-mcp): Check jobs, estimates, tasks and invoices for trades contractors and prepare quotes and follow-ups in Dryvn Pro. (Other, vendor)
