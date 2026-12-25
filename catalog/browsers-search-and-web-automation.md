@@ -4,7 +4,7 @@
 
 Browse the web, scrape content, search, and automate browser interactions.
 
-193 servers.
+194 servers.
 
 - **<a href="https://github.com/2captcha/2captcha-mcp" target="_blank" rel="noopener noreferrer">2Captcha MCP</a>** `Vendor` `JavaScript` — Scrape pages past anti-bot protection, parse marketplaces into JSON, automate a browser, and solve CAPTCHAs.  
   `scraping` `web` `browser-automation` `captcha`
@@ -374,6 +374,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `website` `phrase` `business` `apify` `mamba-labs`
 - **<a href="https://github.com/tarun-khatri/weir-mcp" target="_blank" rel="noopener noreferrer">Weir</a>** `Vendor` `TypeScript` — Search and read public X (Twitter) and Reddit data: posts, replies, threads, profiles, followers, subreddits and comments, plus monitors for new matches.  
   `twitter` `reddit` `social-media` `remote` `oauth`
+- **<a href="https://wikivectors.com/docs/mcp" target="_blank" rel="noopener noreferrer">WikiVectors</a>** `Vendor` `TypeScript` — Hosted Wikipedia search, cited answers, infobox facts, tables, and hourly change feeds for AI agents, with OAuth 2.1, API key, and keyless try-mode access. (<a href="https://github.com/wikivectors/wikivectors-js" target="_blank" rel="noopener noreferrer">source</a>)  
+  `wikipedia` `search` `rag` `knowledge` `fact-checking`
 - **<a href="https://apify.com/apifmcpfactory/x-post-evidence-review" target="_blank" rel="noopener noreferrer">X Post Evidence Review</a>** `Other` — Find cited links to X posts and check whether selected posts are available as embeds.  
   `social-media` `source-evidence` `remote`
 - **<a href="https://router-production-ab89.up.railway.app/integrations/mcp" target="_blank" rel="noopener noreferrer">X402 Router</a>** `Python` — Find, compare and preflight-check live x402 pay-per-call APIs and route agents to the best match with backups. (<a href="https://github.com/camerxnduff/x402-router-mcp" target="_blank" rel="noopener noreferrer">source</a>)  

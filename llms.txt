@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1941 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1942 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -449,6 +449,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [webfetch](https://webfetch.run): Hosted MCP server and API that fetch a public URL as markdown, HTML, text or a screenshot, rendering JavaScript in a real browser. A failed or blocked fetch is not charged. (Other, vendor)
 - [Website Phrase Business Model Classifier MCP](https://github.com/mambalabsdev/mcp-website-phrase-business-model-classifier): Classify company websites as B2B or B2C, SaaS, online store, agency, manufacturer, wholesaler, distributor, or marketplace, and match your own phrases, with quoted evidence from each site. (TypeScript, vendor)
 - [Weir](https://github.com/tarun-khatri/weir-mcp): Search and read public X (Twitter) and Reddit data: posts, replies, threads, profiles, followers, subreddits and comments, plus monitors for new matches. (TypeScript, vendor)
+- [WikiVectors](https://wikivectors.com/docs/mcp): Hosted Wikipedia search, cited answers, infobox facts, tables, and hourly change feeds for AI agents, with OAuth 2.1, API key, and keyless try-mode access. (TypeScript, vendor)
 - [X Post Evidence Review](https://apify.com/apifmcpfactory/x-post-evidence-review): Find cited links to X posts and check whether selected posts are available as embeds. (Other)
 - [X402 Router](https://router-production-ab89.up.railway.app/integrations/mcp): Find, compare and preflight-check live x402 pay-per-call APIs and route agents to the best match with backups. (Python)
 - [XActions](https://github.com/nirholas/xactions): X/Twitter toolkit with an MCP server, CLI and browser scripts to scrape profiles, followers and tweets, monitor analytics and automate engagement without API fees. (JavaScript)
