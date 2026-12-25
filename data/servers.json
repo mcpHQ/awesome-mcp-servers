@@ -16388,6 +16388,34 @@
     "backing": "vendor"
   },
   {
+    "name": "Aron Dental Tools",
+    "url": "https://getaron.ai/ai-tools",
+    "description": "Free front-desk tools for dental practices: missed-call, recall and marketing budget calculators, review links, patient message and phone script templates, and dental SEO checks.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "Aron Dental AI",
+    "tags": [
+      "dental",
+      "healthcare",
+      "marketing",
+      "seo",
+      "remote"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/Arondental/aron-dental-tools",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://tools.getaron.ai/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "PandaStock",
     "url": "https://github.com/D-Asce/pandastocksdk",
     "description": "A-share real-time market data MCP server with NATS-pushed quotes, Level2, DDX big orders, money flow and AI stock screening; 176 server-side endpoints, 22 open endpoints, free public test account.",

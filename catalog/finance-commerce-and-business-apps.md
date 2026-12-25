@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-421 servers.
+422 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -74,6 +74,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `sec-edgar` `xbrl` `financial-statements` `remote` `oauth`
 - **<a href="https://github.com/bgrieco22/ariadne-mcp" target="_blank" rel="noopener noreferrer">Ariadne for Therapists</a>** `Vendor` `TypeScript` — Audit a therapy practice's Google Business Profile and website with prioritized fixes, and write a sample Google Business post in the therapist's voice; never recommends soliciting client reviews.  
   `marketing` `local-seo` `google-business-profile` `therapists`
+- **<a href="https://getaron.ai/ai-tools" target="_blank" rel="noopener noreferrer">Aron Dental Tools</a>** `Vendor` `TypeScript` — Free front-desk tools for dental practices: missed-call, recall and marketing budget calculators, review links, patient message and phone script templates, and dental SEO checks. (<a href="https://github.com/Arondental/aron-dental-tools" target="_blank" rel="noopener noreferrer">source</a>)  
+  `dental` `healthcare` `marketing` `seo` `remote`
 - **<a href="https://github.com/ihouse-corp/ask-japan-mcp" target="_blank" rel="noopener noreferrer">Ask Japan</a>** `Vendor` `Python` — Japanese company, invoice, postcode and EDINET data, plus people in Japan who make phone calls, reservations and errands for AI agents.  
   `japan` `business-data` `finance` `location`
 - **<a href="https://assetfeed.com/mcp" target="_blank" rel="noopener noreferrer">AssetFeed</a>** `Vendor` `Other` — Hosted server with market data for crypto, stocks, ETFs, forex and commodities, plus AI text detection. (<a href="https://github.com/assetfeed/assetfeed-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
