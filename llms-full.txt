@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1942 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -26879,6 +26879,21 @@ Hosted server for searching 8,500+ airport lounges and checking access by card o
 - Backing: vendor
 - Tags: travel, airports, lounges
 - Category: Utilities and Examples
+
+### aivd.ai
+
+Official remote zero-auth MCP server for aivd.ai multi-model AI video generation (Kling 3.0, Sora 2, Veo 3.1, Hailuo 2.3, Seedance 2.0, Wan 2.6, Vidu Q3): list models, compare capabilities, estimate credit costs, and plan video workflows.
+
+- URL: https://aivd.ai
+- Language: TypeScript
+- Provider: aivd.ai
+- Backing: vendor
+- Tags: video, ai-video, generative-ai, kling, remote
+- Category: Utilities and Examples
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://aivd.ai/api/mcp
 
 ### AlertForge
 

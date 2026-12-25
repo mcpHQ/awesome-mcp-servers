@@ -4,7 +4,7 @@
 
 Helpful utilities, templates, and starter servers for learning MCP.
 
-127 servers.
+128 servers.
 
 - **<a href="https://www.npmjs.com/package/@500toolbox/mcp" target="_blank" rel="noopener noreferrer">500Toolbox</a>** `Vendor` `JavaScript` — Hosted MCP server exposing 30 tools for PDF and image processing, file and data conversion, web and SEO checks, text and developer utilities, and calculators.  
   `pdf` `image-processing` `file-conversion` `seo` `calculators`
@@ -14,6 +14,8 @@ Helpful utilities, templates, and starter servers for learning MCP.
   `finite-element` `simulation` `scientific-computing` `local`
 - **<a href="https://github.com/Airport-Lounge-List/mcp-server" target="_blank" rel="noopener noreferrer">Airport Lounge List MCP Server</a>** `Vendor` `Ruby` — Hosted server for searching 8,500+ airport lounges and checking access by card or membership.  
   `travel` `airports` `lounges`
+- **<a href="https://aivd.ai" target="_blank" rel="noopener noreferrer">aivd.ai</a>** `Vendor` `TypeScript` — Official remote zero-auth MCP server for aivd.ai multi-model AI video generation (Kling 3.0, Sora 2, Veo 3.1, Hailuo 2.3, Seedance 2.0, Wan 2.6, Vidu Q3): list models, compare capabilities, estimate credit costs, and plan video workflows.  
+  `video` `ai-video` `generative-ai` `kling` `remote`
 - **<a href="https://alertforge.ai/docs/agents" target="_blank" rel="noopener noreferrer">AlertForge</a>** `Vendor` `TypeScript` — Plan, create, and export stream overlays, AI alerts, and transparent videos through a hosted service requiring an active paid subscription and generation credits.  
   `streaming` `design` `video` `oauth`
 - **<a href="https://github.com/argonrobotics-ai/alloy" target="_blank" rel="noopener noreferrer">Alloy MCP</a>** `Vendor` `Python` — Lets coding agents build and run multi-material physics simulations (rigid robots, cloth, soft bodies, sand and liquids) through local stdio tools via the alloy mcp command.  
