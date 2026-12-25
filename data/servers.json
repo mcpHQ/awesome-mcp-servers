@@ -26928,6 +26928,35 @@
     "backing": "vendor"
   },
   {
+    "name": "mcp-server-docs-search",
+    "url": "https://github.com/metraflaxtech-png/mcp-server-docs-search",
+    "description": "Search local Markdown docs with BM25 ranking and return matching sections with line numbers, so an agent reads the relevant section instead of a whole page.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Python",
+    "provider": "Community",
+    "tags": [
+      "documentation",
+      "markdown",
+      "search",
+      "bm25",
+      "stdio"
+    ],
+    "backing": "community",
+    "repository": "https://github.com/metraflaxtech-png/mcp-server-docs-search",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "uvx",
+      "package": "git+https://github.com/metraflaxtech-png/mcp-server-docs-search.git"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "FindMyBedding",
     "url": "https://findmybedding.com/mcp",
     "description": "Remote read-only server for finding bedding on AliExpress by exact bed size in any language, with prices for the delivery country and honest labels, plus a mattress size converter between countries and the site's guides.",
