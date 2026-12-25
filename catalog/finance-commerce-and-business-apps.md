@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-421 servers.
+422 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -480,6 +480,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `market-news` `crypto` `x402` `remote`
 - **<a href="https://github.com/ihouse-corp/maru-japan-hands" target="_blank" rel="noopener noreferrer">MARU Japan Hands</a>** `Vendor` `Python` — Human services in Japan for AI agents: Japanese phone calls, reservations, shopping and on-site checks.  
   `japan` `human-services` `reservations`
+- **<a href="https://matchwire.win/docs/mcp/" target="_blank" rel="noopener noreferrer">MatchWire</a>** `Vendor` `Other` — Prediction market mapping server that matches sports games across Kalshi, Polymarket, Predict.fun and SX Bet to each venue's market ID; mapping only, API key required, 14-day Starter trial. (<a href="https://github.com/MatchWire-Win/matchwire-sdk" target="_blank" rel="noopener noreferrer">source</a>)  
+  `prediction-markets` `kalshi` `polymarket` `sports-data`
 - **<a href="https://mcp-ads.com" target="_blank" rel="noopener noreferrer">MCP Ads</a>** `Vendor` `Python` — Read and manage Google Ads, Meta Ads, TikTok, LinkedIn and Microsoft Ads plus GA4, Search Console and Tag Manager: reports, audits and campaign edits (new campaigns start paused), over Streamable HTTP with OAuth.  
   `advertising` `google-ads` `meta-ads` `remote` `oauth`
 - **<a href="https://github.com/alborotar/mcp-automation-starter" target="_blank" rel="noopener noreferrer">MCP Automation Starter</a>** `JavaScript` — Zero-dependency local MCP server that scores and triages B2B leads, drafts English or Korean follow-up emails for human review, and exports results to CSV.  

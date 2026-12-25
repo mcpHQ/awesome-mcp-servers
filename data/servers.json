@@ -28808,6 +28808,32 @@
     "backing": "community"
   },
   {
+    "name": "MatchWire",
+    "url": "https://matchwire.win/docs/mcp/",
+    "description": "Prediction market mapping server that matches sports games across Kalshi, Polymarket, Predict.fun and SX Bet to each venue's market ID; mapping only, API key required, 14-day Starter trial.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "MatchWire",
+    "tags": [
+      "prediction-markets",
+      "kalshi",
+      "polymarket",
+      "sports-data"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/MatchWire-Win/matchwire-sdk",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.matchwire.win/mcp"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
     "name": "EventSend",
     "url": "https://eventsend.io/docs/mcp",
     "description": "Ask your AI about your product's events, delivery health and usage: search events, follow a customer's timeline, and see why a Slack, Discord or webhook notification failed. Read-only, over OAuth.",
