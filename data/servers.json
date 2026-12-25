@@ -23127,6 +23127,35 @@
     "backing": "vendor"
   },
   {
+    "name": "SignalForge",
+    "url": "https://signalforgeapps.com/mcp/",
+    "description": "Hosted remote MCP server with 5 read-only tools: llms.txt GEO audits, WCAG 2.2 accessibility checks, SPF/DKIM/DMARC email deliverability grading, EU TED public tender search, and multi-ATS tech job feeds (Greenhouse, Lever, Ashby, SmartRecruiters, Comeet).",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Other",
+    "provider": "SignalForge",
+    "tags": [
+      "seo",
+      "accessibility",
+      "email-deliverability",
+      "tenders",
+      "jobs",
+      "remote"
+    ],
+    "repository": "https://github.com/signalforgeapps/signalforge-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://signalforgeapps.com/mcp"
+    },
+    "auth": [
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Tentek Poster",
     "url": "https://tentekposter.ru",
     "description": "Draft, edit and publish posts on vc.ru, Habr and Dzen through a companion browser extension.",
