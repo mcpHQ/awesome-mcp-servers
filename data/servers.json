@@ -14601,6 +14601,34 @@
     "backing": "vendor"
   },
   {
+    "name": "Pipedream to n8n Migration MCP",
+    "url": "https://github.com/tehygh-hue/pipedream-n8n-mcp",
+    "description": "Audits exported Pipedream workflows, converts them into importable n8n workflow JSON, and diffs the step mapping through the hosted Workflow Refugee API.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "TypeScript",
+    "provider": "Community",
+    "tags": [
+      "pipedream",
+      "n8n",
+      "migration",
+      "workflow-automation"
+    ],
+    "repository": "https://github.com/tehygh-hue/pipedream-n8n-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "github:tehygh-hue/pipedream-n8n-mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "community"
+  },
+  {
     "name": "docs-rag-mcp",
     "url": "https://github.com/Ahmed-Manai/docs-rag-mcp",
     "repository": "https://github.com/Ahmed-Manai/docs-rag-mcp",
@@ -33420,6 +33448,34 @@
       "streamableHttp": "https://mcp.qrsteward.com/mcp"
     },
     "backing": "vendor"
+  },
+  {
+    "name": "Regulatory Recall MCP",
+    "url": "https://github.com/tehygh-hue/regulatory-recall-mcp",
+    "description": "Searches Federal Register documents, tracks RIN-level effective-date and comment-deadline changes, and searches FDA, CPSC and NHTSA recalls through keyless official APIs.",
+    "category": "legal-and-court-data",
+    "language": "TypeScript",
+    "provider": "Community",
+    "tags": [
+      "federal-register",
+      "recalls",
+      "compliance",
+      "openfda"
+    ],
+    "repository": "https://github.com/tehygh-hue/regulatory-recall-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "github:tehygh-hue/regulatory-recall-mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "community"
   },
   {
     "name": "CitedBy MCP",
