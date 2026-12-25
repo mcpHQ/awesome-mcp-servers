@@ -3723,6 +3723,30 @@
     "backing": "vendor"
   },
   {
+    "name": "Geisterhand Ultra",
+    "url": "https://github.com/Boschkoo/geisterhand-ultra",
+    "repository": "https://github.com/Boschkoo/geisterhand-ultra",
+    "description": "Gives an AI its own hidden Windows desktop where it reads, clicks and types in programs and websites without touching the user's mouse, keyboard or focus.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "C#",
+    "provider": "Boschkoo",
+    "tags": [
+      "windows",
+      "computer-use",
+      "desktop-automation",
+      "ui-automation"
+    ],
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "none"
+    ],
+    "backing": "community"
+  },
+  {
     "name": "Reflex Computer Use",
     "url": "https://github.com/8itlab/reflex-computer-use",
     "description": "Control macOS and Windows desktops, including remote Windows over SSH, using accessibility trees and Jev for element selection and action verification.",
