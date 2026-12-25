@@ -23127,6 +23127,34 @@
     "backing": "vendor"
   },
   {
+    "name": "SwapRoute MCP",
+    "url": "https://botshelfvampire.com/swaproute/",
+    "description": "Non-custodial SwapRoute MCP and CLI. Verified live swaps: EVM 7 networks, Across USDC on 5 networks, and fixed bidirectional Solana, Sui and Aptos swaps. No KYC. Flat 0.25% fee.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "SwapRoute",
+    "tags": [
+      "crypto",
+      "swap",
+      "non-custodial",
+      "no-kyc"
+    ],
+    "backing": "community",
+    "repository": "https://github.com/BotShelfVampire/swaproute-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "github:BotShelfVampire/swaproute-mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Tentek Poster",
     "url": "https://tentekposter.ru",
     "description": "Draft, edit and publish posts on vc.ru, Habr and Dzen through a companion browser extension.",
