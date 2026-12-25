@@ -4,7 +4,7 @@
 
 Analytics platforms, monitoring, and business intelligence tooling.
 
-275 servers.
+276 servers.
 
 - **<a href="https://github.com/10ml-com/perfume-finder-mcp" target="_blank" rel="noopener noreferrer">10ML Perfume Finder</a>** `Vendor` `Other` — Free perfume knowledge for AI assistants: notes, accords and families for 6,000+ perfumes, similar scents and decant prices. Remote, read-only, no key.  
   `perfume` `fragrance` `reference-data` `remote`
@@ -156,6 +156,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `facebook` `comment-threads` `remote`
 - **<a href="https://apify.com/apifmcpfactory/facebook-post-change-review" target="_blank" rel="noopener noreferrer">Facebook Page Post Change Review</a>** `Other` — Review changes in reported likes, comments and shares across two Facebook Page samples.  
   `facebook` `change-detection` `remote`
+- **<a href="https://fanlinewire.com/docs" target="_blank" rel="noopener noreferrer">FanLine Wire</a>** `Vendor` `Other` — FanDuel odds MCP server with six read-only tools for recently changed live and pre-match markets, price drops and feed health; independent and not affiliated with FanDuel.  
+  `sports-odds` `fanduel` `live-odds` `remote`
 - **<a href="https://fastballapi.com" target="_blank" rel="noopener noreferrer">FastballAPI</a>** `Vendor` `JavaScript` — MLB since 2015 plus college baseball: pitch-by-pitch data, plate appearances, box scores, ratings and sportsbook odds history. (<a href="https://github.com/noahowsh/fastballapi-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `mlb` `baseball` `sports` `pitch-data` `remote`
 - **<a href="https://docs.fetchproof.com/mcp" target="_blank" rel="noopener noreferrer">Fetchproof</a>** `JavaScript` — Read-only public data from TikTok, Instagram, Facebook (including the Meta Ad Library) and YouTube with video transcripts, one tool per published API operation. (<a href="https://github.com/slurpsyrup/fetchproof-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
