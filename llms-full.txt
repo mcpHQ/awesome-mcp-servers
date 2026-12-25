@@ -7824,7 +7824,7 @@ Read-only MCP server for vendor-neutral hardware firmware lookups, security advi
 
 ### ZeroLog Infrastructure Reference
 
-Read-only MCP server for searching SNMP OIDs, IETF and vendor MIB trees, hardware events, and platform error codes with explicit ambiguity notices.
+Read-only MCP server for looking up SNMP OIDs, IETF and vendor MIB trees, and Dell iDRAC event codes.
 
 - URL: https://infrastructure-reference.zerolog.ch/api-docs
 - Language: Other

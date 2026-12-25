@@ -43016,7 +43016,7 @@
   {
     "name": "ZeroLog Infrastructure Reference",
     "url": "https://infrastructure-reference.zerolog.ch/api-docs",
-    "description": "Read-only MCP server for searching SNMP OIDs, IETF and vendor MIB trees, hardware events, and platform error codes with explicit ambiguity notices.",
+    "description": "Read-only MCP server for looking up SNMP OIDs, IETF and vendor MIB trees, and Dell iDRAC event codes.",
     "category": "cloud-and-infrastructure",
     "language": "Other",
     "provider": "ZeroLog",

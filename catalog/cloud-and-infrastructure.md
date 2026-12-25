@@ -126,5 +126,5 @@ Manage cloud resources, deploy services, and operate infrastructure.
   `monitoring` `zabbix` `observability` `self-hosted`
 - **<a href="https://firmware-index.zerolog.ch/api-docs" target="_blank" rel="noopener noreferrer">ZeroLog Firmware Index</a>** `Vendor` `Other` — Read-only MCP server for vendor-neutral hardware firmware lookups, security advisories, errata tracking, and lifecycle checks across servers, storage, networking, and UPS hardware.  
   `firmware` `hardware` `security-advisories` `infrastructure` `remote`
-- **<a href="https://infrastructure-reference.zerolog.ch/api-docs" target="_blank" rel="noopener noreferrer">ZeroLog Infrastructure Reference</a>** `Vendor` `Other` — Read-only MCP server for searching SNMP OIDs, IETF and vendor MIB trees, hardware events, and platform error codes with explicit ambiguity notices.  
+- **<a href="https://infrastructure-reference.zerolog.ch/api-docs" target="_blank" rel="noopener noreferrer">ZeroLog Infrastructure Reference</a>** `Vendor` `Other` — Read-only MCP server for looking up SNMP OIDs, IETF and vendor MIB trees, and Dell iDRAC event codes.  
   `snmp` `mib` `oid` `networking` `remote`
