@@ -20002,6 +20002,32 @@
     "backing": "vendor"
   },
   {
+    "name": "Short Video Analytics",
+    "url": "https://github.com/batumcakar-code/short-video-analytics-mcp",
+    "description": "Analyze supplied short videos, retention graphs and post metrics for audience drop-offs, editing patterns and channel benchmarks.",
+    "category": "data-analytics-and-bi",
+    "language": "Python",
+    "provider": "batumcakar",
+    "tags": [
+      "video-analytics",
+      "youtube",
+      "instagram",
+      "remote"
+    ],
+    "backing": "community",
+    "repository": "https://github.com/batumcakar-code/short-video-analytics-mcp",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=batumcakar/youtube-video-dna-analyzer,batumcakar/video-competitor-intelligence,batumcakar/viral-video-outlier-finder,batumcakar/video-hook-checker,batumcakar/reels-retention-analyzer"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "CalculatorLib",
     "url": "https://calculatorlib.com/mcp/docs",
     "description": "Hosted MCP server to search and run 8,000+ calculators (finance, tax, payroll, health, math), 67 unit-conversion categories and a step-by-step math solver; results include the formula and inputs used.",

@@ -4,7 +4,7 @@
 
 Analytics platforms, monitoring, and business intelligence tooling.
 
-275 servers.
+276 servers.
 
 - **<a href="https://github.com/10ml-com/perfume-finder-mcp" target="_blank" rel="noopener noreferrer">10ML Perfume Finder</a>** `Vendor` `Other` — Free perfume knowledge for AI assistants: notes, accords and families for 6,000+ perfumes, similar scents and decant prices. Remote, read-only, no key.  
   `perfume` `fragrance` `reference-data` `remote`
@@ -456,6 +456,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `marketing` `seo` `directory` `remote`
 - **<a href="https://apify.com/apifmcpfactory/sheet-transfer-review" target="_blank" rel="noopener noreferrer">Sheet Transfer Review</a>** `JavaScript` — Previews a bounded Google Sheets transfer and verifies the values and types copied into a new tab.  
   `google-sheets` `data-transfer` `remote`
+- **<a href="https://github.com/batumcakar-code/short-video-analytics-mcp" target="_blank" rel="noopener noreferrer">Short Video Analytics</a>** `Python` — Analyze supplied short videos, retention graphs and post metrics for audience drop-offs, editing patterns and channel benchmarks.  
+  `video-analytics` `youtube` `instagram` `remote`
 - **<a href="https://github.com/spcaeo/skald" target="_blank" rel="noopener noreferrer">Skald</a>** `Vendor` `Python` — Self-hosted web analytics from your server access log, with a mostly read-only MCP server so an agent can ask which pages AI assistants fetched, how periods compare, and which days were withheld.  
   `web-analytics` `access-logs` `self-hosted` `ai-crawlers`
 - **<a href="https://github.com/ctrl-maud/slashyear" target="_blank" rel="noopener noreferrer">SlashYear</a>** `Vendor` `JavaScript` — Look up history by year, date and country, plus world leaders, historical prices and No. 1 songs, each line cited to a Wikipedia revision.  
