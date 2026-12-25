@@ -29935,6 +29935,34 @@
     "backing": "vendor"
   },
   {
+    "name": "Libellule ECO AI Presence Audit",
+    "url": "https://github.com/kallok-code/libellule-mcp",
+    "description": "Audits a public website's AI-search readiness (GEO/AEO): reads robots.txt, llms.txt, sitemap.xml, HTML and JSON-LD, and returns a score out of 100 with evidence for 20 checks and a fix plan; paid per call over x402 in USDC on Base.",
+    "category": "browsers-search-and-web-automation",
+    "language": "TypeScript",
+    "provider": "Libellule ECO",
+    "tags": [
+      "geo",
+      "aeo",
+      "audit",
+      "x402",
+      "remote"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://libellule-mcp.mcpize.run/mcp"
+    },
+    "repository": "https://github.com/kallok-code/libellule-mcp",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Iris Code",
     "url": "https://www.iriscode.co/mcp",
     "description": "Local code-quality rules, findings, preview-first safe fixes, refactor verification and gate results for coding agents.",
