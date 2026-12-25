@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1942 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -21881,6 +21881,21 @@ Hosted MCP server that returns a crowd sentiment score from -100 to +100 and the
 - Transport: streamable-http
 - Auth: none
 - Streamable HTTP endpoint: https://api.crowdwisdomtrading.com/mcp
+
+### Crypto Papi
+
+Hosted read-only MCP server for crypto prices: current and historical prices as a median across the exchanges it follows, OHLCV, central-bank FX rates and FIFO/LIFO/HIFO gains.
+
+- URL: https://cryptopapi.dev/en/mcp
+- Language: Java
+- Provider: Crypto Papi
+- Backing: vendor
+- Tags: crypto, prices, market-data, fx, remote
+- Category: Finance, Commerce, and Business Apps
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://cryptopapi.dev/mcp
 
 ### Crypto Swap No KYC
 

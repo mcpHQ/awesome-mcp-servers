@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-421 servers.
+422 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -196,6 +196,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `small-business` `ecommerce` `agents` `automation` `remote`
 - **<a href="https://github.com/CrowdWisdomTradingx402/crowdwisdomtrading-python" target="_blank" rel="noopener noreferrer">CrowdWisdom Trading</a>** `Vendor` `Python` — Hosted MCP server that returns a crowd sentiment score from -100 to +100 and the count of pro traders for a ticker, for today or for the week.  
   `sentiment` `stocks` `trading` `remote` `x402`
+- **<a href="https://cryptopapi.dev/en/mcp" target="_blank" rel="noopener noreferrer">Crypto Papi</a>** `Vendor` `Java` — Hosted read-only MCP server for crypto prices: current and historical prices as a median across the exchanges it follows, OHLCV, central-bank FX rates and FIFO/LIFO/HIFO gains.  
+  `crypto` `prices` `market-data` `fx` `remote`
 - **<a href="https://github.com/zcashswap/crypto-swap-no-kyc-mcp" target="_blank" rel="noopener noreferrer">Crypto Swap No KYC</a>** `Vendor` `PHP` — Hosted MCP server for crypto swaps with no KYC and no account: find a coin by name and network, read limits, quote any pair among 600+ coins and tokens on 69 networks, check the payout address, open the swap and track it to payout.  
   `crypto` `swap` `no-kyc` `zcash` `remote`
 - **<a href="https://cryptoexchangein.com/about" target="_blank" rel="noopener noreferrer">CryptoExchangeIn</a>** `Vendor` `TypeScript` — Crypto exchange legality by country, true fee and spread calculator, and cold wallet comparisons, through a keyless remote MCP server.  
