@@ -4,7 +4,7 @@
 
 Repositories, CI/CD, observability, and coding workflows for software teams.
 
-194 servers.
+195 servers.
 
 - **<a href="https://github.com/harness/mcp-server" target="_blank" rel="noopener noreferrer">Harness MCP Server</a>** `Vendor` `TypeScript` — Official Harness.io MCP server for CI/CD pipelines, deployments, GitOps, and platform engineering workflows.  
   `harness` `cicd` `devops`
@@ -264,6 +264,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `accessibility` `wcag` `design-qa` `qa` `issue-tracking`
 - **<a href="https://github.com/YaakovTzedek/persqo-mcp" target="_blank" rel="noopener noreferrer">Persqo</a>** `Vendor` `JavaScript` — AI personas test a web app in a real browser and return findings and fix prompts; start runs, read findings, and pull fix prompts from MCP clients.  
   `testing` `qa` `usability` `remote`
+- **<a href="https://github.com/tehygh-hue/pipedream-n8n-mcp" target="_blank" rel="noopener noreferrer">Pipedream to n8n Migration MCP</a>** `TypeScript` — Audits exported Pipedream workflows, converts them into importable n8n workflow JSON, and diffs the step mapping through the hosted Workflow Refugee API.  
+  `pipedream` `n8n` `migration` `workflow-automation`
 - **<a href="https://playbookmcp.com" target="_blank" rel="noopener noreferrer">Playbook MCP</a>** `Vendor` `Other` — Hosted MCP server with field-tested playbooks on launching, growing and shipping software that a coding agent can list, search and read chapter by chapter. (<a href="https://github.com/HalberdLLC/playbook-plugin" target="_blank" rel="noopener noreferrer">source</a>)  
   `playbooks` `agent-skills` `devtools` `remote`
 - **<a href="https://github.com/SalyyS1/pluginscope" target="_blank" rel="noopener noreferrer">pluginscope</a>** `Kotlin` — Static bytecode, shading collision, ASM dataflow leak, and paper-plugin.yml dependency auditor MCP server for Minecraft Paper and Folia plugins.  

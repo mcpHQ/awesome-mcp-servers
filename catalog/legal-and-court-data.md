@@ -4,7 +4,7 @@
 
 Court records, legal research, case search, and judicial workflow data.
 
-25 servers.
+26 servers.
 
 - **<a href="https://yellowstake.com/tools/agent-desk" target="_blank" rel="noopener noreferrer">Agent Desk</a>** `Vendor` `JavaScript` — Checks whether a US insurance lead can be called, autodialed or texted now, citing TCPA, Do Not Call and state calling-hours rules. (<a href="https://github.com/yellowstake/agent-desk" target="_blank" rel="noopener noreferrer">source</a>)  
   `tcpa` `compliance` `insurance` `telemarketing` `remote`
@@ -48,6 +48,8 @@ Court records, legal research, case search, and judicial workflow data.
   `legal` `court-data` `poland` `public-registers` `apify`
 - **<a href="https://portalfiler.com/connect" target="_blank" rel="noopener noreferrer">PortalFiler</a>** `Vendor` `Other` — Submit legacy web forms and business or civic portals with verified confirmation proof. (<a href="https://github.com/IRL-MCPs/file-it-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `filings` `permits` `compliance` `remote`
+- **<a href="https://github.com/tehygh-hue/regulatory-recall-mcp" target="_blank" rel="noopener noreferrer">Regulatory Recall MCP</a>** `TypeScript` — Searches Federal Register documents, tracks RIN-level effective-date and comment-deadline changes, and searches FDA, CPSC and NHTSA recalls through keyless official APIs.  
+  `federal-register` `recalls` `compliance` `openfda`
 - **<a href="https://srilaws.com/legal-ai" target="_blank" rel="noopener noreferrer">SriLaws</a>** `Vendor` `Other` — Hosted MCP server for Sri Lanka Acts of Parliament and Constitution in official English translation with section-level reads, definitions, and official source links. (<a href="https://github.com/Aturio/aturio-readers" target="_blank" rel="noopener noreferrer">source</a>)  
   `legal` `sri-lanka` `legislation` `statutes` `remote`
 - **<a href="https://mcp.theoctopusfiles.com/" target="_blank" rel="noopener noreferrer">The Octopus Files Open Records</a>** `Vendor` `JavaScript` — Search declassified government records and return the source PDF and page for every hit.  
