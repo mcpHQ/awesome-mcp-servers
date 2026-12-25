@@ -16405,7 +16405,7 @@
   },
   {
     "name": "FanLine Wire",
-    "url": "https://fanlinewire.com/docs",
+    "url": "https://fanlinewire.com/llms.txt",
     "description": "FanDuel odds MCP server with six read-only tools for recently changed live and pre-match markets, price drops and feed health; independent and not affiliated with FanDuel.",
     "category": "data-analytics-and-bi",
     "language": "Other",

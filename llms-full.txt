@@ -15721,7 +15721,7 @@ Review changes in reported likes, comments and shares across two Facebook Page s
 
 FanDuel odds MCP server with six read-only tools for recently changed live and pre-match markets, price drops and feed health; independent and not affiliated with FanDuel.
 
-- URL: https://fanlinewire.com/docs
+- URL: https://fanlinewire.com/llms.txt
 - Language: Other
 - Provider: FanLine Wire
 - Backing: vendor
