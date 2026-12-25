@@ -27686,6 +27686,9 @@
       "stdio",
       "streamable-http"
     ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.sportscore.com/mcp"
+    },
     "install": {
       "command": "npx",
       "package": "sportscore-mcp"

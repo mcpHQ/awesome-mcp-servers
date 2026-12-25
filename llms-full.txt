@@ -18136,6 +18136,7 @@ Free live scores, match details, team schedules, standings, top scorers, player 
 - Transport: stdio, streamable-http
 - Auth: none
 - Install: npx sportscore-mcp
+- Streamable HTTP endpoint: https://mcp.sportscore.com/mcp
 
 ### StatOrigin
 
