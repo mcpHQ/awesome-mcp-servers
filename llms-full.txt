@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1943 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -18151,6 +18151,23 @@ Soccer across 17 leagues: fixtures, lineups, match events with shot locations an
 - Auth: oauth, api-key
 - Streamable HTTP endpoint: https://mcp.strikerapi.com/mcp
 
+### SwipeHarbor
+
+Hosted MCP server with 13 tools for searching 1M+ live direct-response ads across 13 networks (AppLovin/Axon, Meta, YouTube, NewsBreak, 8 Native feeds, Rumble), landing funnels, and 4-network spoken transcripts.
+
+- URL: https://swipeharbor.com/mcp
+- Language: TypeScript
+- Provider: Media Atlas
+- Backing: vendor
+- Tags: ad-intelligence, marketing, analytics, direct-response, mcp-server
+- Category: Data, Analytics, and BI
+- Repository: https://github.com/Media-Atlas-Team/swipeharbor-mcp
+- License: proprietary
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://swipeharbor.com/mcp
+
 ### Take-Two Jobs API
 
 Collect Take-Two job listings as JSON or CSV, with change detection and hiring reports.
@@ -27918,6 +27935,23 @@ Free zero-auth MCP server for CDC breast milk storage windows, AAP baby feeding 
 - Auth: none
 - Verified: 2026-12-19
 - Streamable HTTP endpoint: https://milkandminutes.com/api/mcp
+
+### Mirvio Cloud Video & Audio Tools
+
+Hosted MCP server with 8 tools for 9 cloud video/audio ad production operations (reframe, compress, metadata, creative mesh, audio mesh, frame extraction, joins) plus canonical paid video ad specs.
+
+- URL: https://mirvio.ai/mcp
+- Language: TypeScript
+- Provider: Media Atlas
+- Backing: vendor
+- Tags: video-editing, audio, marketing, ad-specs, media
+- Category: Utilities and Examples
+- Repository: https://github.com/Media-Atlas-Team/mirvio-mcp
+- License: proprietary
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: api-key
+- Streamable HTTP endpoint: https://mirvio.ai/api/mcp
 
 ### Model Salt
 

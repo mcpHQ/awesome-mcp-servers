@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1941 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1943 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1281,6 +1281,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Sports Odds API (BetRivers, Unibet & 22 more books)](https://apify.com/publicrecords/sports-odds-api): Live odds from 24 Kambi-powered sportsbooks in one call, including BetRivers (12 US states + Ontario), Unibet, Paf, Svenska Spel and ATG, with every book's price and the best price per outcome; pay per call. (JavaScript)
 - [StatOrigin](https://statorigin.org/docs/mcp): Read-only remote server for searching sourced industry statistics, each with its publisher, source document and source sentence. (Other, vendor)
 - [StrikerAPI](https://strikerapi.com): Soccer across 17 leagues: fixtures, lineups, match events with shot locations and xG, standings, Elo ratings and sportsbook odds history. (JavaScript, vendor)
+- [SwipeHarbor](https://swipeharbor.com/mcp): Hosted MCP server with 13 tools for searching 1M+ live direct-response ads across 13 networks (AppLovin/Axon, Meta, YouTube, NewsBreak, 8 Native feeds, Rumble), landing funnels, and 4-network spoken transcripts. (TypeScript, vendor)
 - [Take-Two Jobs API](https://apify.com/apifmcpfactory/taketwo-jobs-api): Collect Take-Two job listings as JSON or CSV, with change detection and hiring reports. (Other)
 - [Target Jobs API](https://apify.com/apifmcpfactory/target-jobs-api): Collect Target job listings as JSON or CSV, with change detection and hiring reports. (Other)
 - [Team Page People Extractor MCP](https://github.com/mambalabsdev/mcp-team-page-people-extractor): Returns the people a company publishes on its own team, leadership or about page, with names, titles and the source page. (TypeScript, vendor)
@@ -1936,6 +1937,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [MetaMCP](https://github.com/metatool-ai/metatool-app): Middleware MCP server that aggregates and manages multiple connections. (TypeScript, vendor)
 - [Milk & Minutes Family Log](https://milkandminutes.com/ai-assistant): Privacy-minimized OAuth 2.1 MCP server for read-only Milk & Minutes baby feeding logs, daily summaries, Freezer inventory with Pro, and private PDF/CSV pediatrician exports. (Other, vendor)
 - [Milk & Minutes Public Calculators](https://github.com/RyanCardin15/milk-and-minutes-mcp): Free zero-auth MCP server for CDC breast milk storage windows, AAP baby feeding amounts, freezer stash runway, illustrative pumping timetables, and wake-window planning estimates. (JavaScript, vendor)
+- [Mirvio Cloud Video & Audio Tools](https://mirvio.ai/mcp): Hosted MCP server with 8 tools for 9 cloud video/audio ad production operations (reframe, compress, metadata, creative mesh, audio mesh, frame extraction, joins) plus canonical paid video ad specs. (TypeScript, vendor)
 - [Model Salt](https://modelsalt.com): Outside randomness for creative requests, so the same prompt gives different answers that still do what was asked. (JavaScript, vendor)
 - [Movoa](https://movoa.ai/): Unlimited AI video generator with sound: hosted Remote MCP server for text-to-video and image-to-video with native audio via MiniMax H3, Seedance 2.5, and Veo 3.1 Fast. (TypeScript, vendor)
 - [Music Tutor](https://musictutor.app): Free hosted remote MCP server for interactive Verovio sheet music notation, piano and guitar audio playback, chord and scale diagrams, classical harmony examples, graded sight-reading, part-writing checks, and ear-training quizzes. (TypeScript, vendor)
