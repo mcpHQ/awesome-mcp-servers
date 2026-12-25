@@ -23526,6 +23526,34 @@
     "backing": "vendor"
   },
   {
+    "name": "Signal Desk",
+    "url": "https://github.com/huntercarver24/signal-desk",
+    "description": "Hosted MCP server with 17 tools paid per call in USDC on Base via x402: file hosting, page publishing, picture editing, HTML to PDF or PNG, video clips and frames, web page capture, webhook inboxes, delayed callbacks and trend feeds.",
+    "category": "filesystems-and-documents",
+    "language": "TypeScript",
+    "provider": "Signal Desk",
+    "tags": [
+      "x402",
+      "file-hosting",
+      "html-to-pdf",
+      "video",
+      "remote"
+    ],
+    "repository": "https://github.com/huntercarver24/signal-desk",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://x402-mcp.huntercarver24.workers.dev/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "MyLaw.my",
     "url": "https://mylaw.my/legal-ai",
     "description": "Hosted MCP server for Malaysian federal and state legislation (English and Malay) and judgments with section-level reads, statutory definitions, and official source links.",

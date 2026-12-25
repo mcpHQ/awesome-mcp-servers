@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1942 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -6875,6 +6875,22 @@ Turn HTML reports, proposals, and styled Markdown documents into live tracked we
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://sharemyreport.com/mcp
+
+### Signal Desk
+
+Hosted MCP server with 17 tools paid per call in USDC on Base via x402: file hosting, page publishing, picture editing, HTML to PDF or PNG, video clips and frames, web page capture, webhook inboxes, delayed callbacks and trend feeds.
+
+- URL: https://github.com/huntercarver24/signal-desk
+- Language: TypeScript
+- Provider: Signal Desk
+- Backing: vendor
+- Tags: x402, file-hosting, html-to-pdf, video, remote
+- Category: Filesystems and Documents
+- License: MIT
+- Pricing: paid
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://x402-mcp.huntercarver24.workers.dev/mcp
 
 ### Signbee MCP Server
 
