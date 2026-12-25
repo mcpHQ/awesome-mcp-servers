@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1941 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1942 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1220,6 +1220,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Nimbus BCI](https://www.nimbusbci.com/mcp): Lets AI agents build, validate, train and analyze BCI/EEG pipelines on public MOABB/BNCI datasets, with plots, BIDS export and a leaderboard. (Python, vendor)
 - [NKS Rybbit MCP](https://github.com/nks-hub/rybbit-mcp): Query Rybbit analytics stats, sessions, events, errors, funnels and goals, and create or configure sites, authenticating with an API key or with email and password. (TypeScript)
 - [Nordtally](https://nordtally.com/docs/mcp): Cookieless web analytics MCP: list sites, read totals, time series and breakdowns, and set up sites when write access is granted. (Other, vendor)
+- [OddiseusWire](https://oddiwire.com/docs.html): Hosted, read-only MCP server for esports odds: live and pre-match prices with no-vig probabilities for League of Legends, CS2, Dota 2, Valorant and more. (Other, vendor)
 - [OffMedian](https://offmedian.com/agent): Find English and Chinese posts on X that outperform each creator’s usual reach and compare when topics trend in each language. (Other, vendor)
 - [Ojo de Fuego Radar](https://ojodefuego.com/ia): Read-only server for firefighter (bombero/SPEIS) public job calls in Spain: open calls, deadlines, official documents and approved posts not yet called; no account or API key. (Python, vendor)
 - [OMOPHub](https://github.com/OMOPHub/omophub-mcp): Search, map and navigate the OHDSI OMOP standardized vocabularies (11M+ concepts, including SNOMED CT, ICD-10, LOINC and RxNorm) from AI agents, with concept hierarchies and cross-vocabulary mappings. (TypeScript, vendor)
