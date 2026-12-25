@@ -16404,6 +16404,31 @@
     "backing": "community"
   },
   {
+    "name": "FanLine Wire",
+    "url": "https://fanlinewire.com/llms.txt",
+    "description": "FanDuel odds MCP server with six read-only tools for recently changed live and pre-match markets, price drops and feed health; independent and not affiliated with FanDuel.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "FanLine Wire",
+    "tags": [
+      "sports-odds",
+      "fanduel",
+      "live-odds",
+      "remote"
+    ],
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://fanlinewire.com/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "PayPal MCP Server",
     "url": "https://github.com/paypal/agent-toolkit",
     "description": "Process PayPal payments and manage merchant operations.",
