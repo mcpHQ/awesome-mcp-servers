@@ -5622,6 +5622,32 @@
     "backing": "vendor"
   },
   {
+    "name": "RapidAgree",
+    "url": "https://rapidagree.com/e-signature-mcp",
+    "description": "Hosted MCP server for e-signature: draft from contract templates or a PDF, preview, send after an explicit confirmation, track signers and download the signed PDF and certificate.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "RapidAgree",
+    "tags": [
+      "e-signature",
+      "contracts",
+      "documents",
+      "remote"
+    ],
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://rapidagree.com/mcp"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "MakeAIVideo",
     "url": "https://github.com/makeaivideo-ai/mcp",
     "description": "Official MakeAIVideo server for creating short-form AI videos with voiceover, scenes, captions and music, then posting them to connected social accounts.",
