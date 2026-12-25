@@ -17895,6 +17895,34 @@
     "backing": "vendor"
   },
   {
+    "name": "Verifeed SkillGuard",
+    "url": "https://github.com/formtracklabs/verifeed-apify-integrations",
+    "description": "Static pre-install security scanner for AI agent skills (SKILL.md), MCP servers, and GitHub repositories, with PASS, WARN, or FAIL verdicts.",
+    "category": "security-and-identity",
+    "language": "Other",
+    "provider": "Verifeed Studio",
+    "tags": [
+      "security",
+      "static-analysis",
+      "agent-skills",
+      "mcp",
+      "remote"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/formtracklabs/verifeed-apify-integrations",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com/?tools=verifeed/verified-contact-extractor,verifeed/claim-receipt,verifeed/skill-supply-chain-guard"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
     "name": "Proofsource",
     "url": "https://proofsource.co/docs/chatgpt-and-claude",
     "description": "Hosted AI visibility server: which buyer questions name your brand in ChatGPT, Perplexity, Claude and Google AI Overviews, competitors named instead, cited sources, and fix tracking. OAuth.",

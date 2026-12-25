@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1942 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -20314,6 +20314,22 @@ Zero-knowledge e-signature MCP server for encrypted PDF signing, seal verificati
 - Install: npx velopact-mcp
 - Verified: 2026-12-19
 - Streamable HTTP endpoint: https://velopact.com/mcp/code
+
+### Verifeed SkillGuard
+
+Static pre-install security scanner for AI agent skills (SKILL.md), MCP servers, and GitHub repositories, with PASS, WARN, or FAIL verdicts.
+
+- URL: https://github.com/formtracklabs/verifeed-apify-integrations
+- Language: Other
+- Provider: Verifeed Studio
+- Backing: vendor
+- Tags: security, static-analysis, agent-skills, mcp, remote
+- Category: Security and Identity
+- License: MIT
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: api-key
+- Streamable HTTP endpoint: https://mcp.apify.com/?tools=verifeed/verified-contact-extractor,verifeed/claim-receipt,verifeed/skill-supply-chain-guard
 
 ### vibe-shield
 
