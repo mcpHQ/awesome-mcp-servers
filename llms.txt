@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1941 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1942 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1912,6 +1912,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Health Vietnam](https://healthvietnam.com/en/ai-agent): Remote MCP server for 8-language medical search, a knowledge graph across 28 specialties, and WHO Asia-Pacific clinical calculators. (Other, vendor)
 - [HeightPair](https://heightpair.com/llms-full.txt): Compare heights, convert units, calculate reference-based height percentiles, and look up sourced dimensions. (TypeScript, vendor)
 - [Hey Fonts](https://www.heyfonts.com/docs/): Searches 25,000+ free fonts by style, language and license, and shows whether each can be used in logos, products, ads or client work. (PHP, vendor)
+- [HOF Migration](https://www.hofmigration.com/integrations): Search US, Canada and Australia visa routes from Dubai, total the full cost in AED, calculate CRS and Australia points, and request a consultation. (TypeScript, vendor)
 - [Ignav Flights](https://github.com/gusgordon/ignav-skill): Search live flight prices, compare departure dates, resolve airports, and get booking links. (Python, vendor)
 - [iLook Face Analysis](https://www.ilook.fit/ai-agent-face-analysis-api): Analyze a user-provided photo for face shape, symmetry signals, proportion ratios, hairstyle direction, and colour palette. (JavaScript, vendor)
 - [Indaga AI](https://indaga.ai/connect): Connect Claude, ChatGPT or another assistant to your Indaga DNA record and ask about your report. (Python, vendor)
