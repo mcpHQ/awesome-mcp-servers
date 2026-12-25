@@ -212,8 +212,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `monitoring` `dashboards` `observability`
 - **<a href="https://usegrowo.com/mcp" target="_blank" rel="noopener noreferrer">Growo child growth</a>** `Vendor` `TypeScript` — Child growth reference tools for AI assistants: WHO and CDC percentiles, BMI-for-age, birth size for gestational age, corrected age and mid-parental height. Read-only and no auth; results carry no interpretation.  
   `health` `pediatrics` `growth-charts` `remote` `read-only`
-- **<a href="https://gscpap.com" target="_blank" rel="noopener noreferrer">GSC PAP</a>** `Python` — Hosted, read-only access to the signed-in user's own Google Search Console, Google Analytics 4 and PageSpeed Insights data, with a Search Console archive kept past Google's 16-month limit. (<a href="https://github.com/aliarifsoydas/gsc-pap-claude-plugin" target="_blank" rel="noopener noreferrer">source</a>)  
-  `seo` `google-search-console` `google-analytics` `read-only` `remote`
+- **<a href="https://gscpap.com" target="_blank" rel="noopener noreferrer">GSC PAP</a>** `Vendor` `Python` — Hosted access to the signed-in user's own Google Search Console, Google Analytics 4, Bing Webmaster Tools and PageSpeed Insights data, read-only on Google and Bing, with a Search Console archive kept past Google's 16-month limit. (<a href="https://github.com/aliarifsoydas/gsc-pap-claude-plugin" target="_blank" rel="noopener noreferrer">source</a>)  
+  `seo` `google-search-console` `google-analytics` `bing-webmaster-tools` `remote`
 - **<a href="https://gscmate.com" target="_blank" rel="noopener noreferrer">GSCmate</a>** `Vendor` `JavaScript` — Read-only access to Google Search Console properties, Search Analytics, sitemaps, and URL inspection through user-authorized OAuth 2.1.  
   `google-search-console` `seo` `analytics` `oauth` `remote`
 - **<a href="https://github.com/mambalabsdev/mcp-gtm-signals-aggregator" target="_blank" rel="noopener noreferrer">GTM Signals Aggregator MCP</a>** `Vendor` `TypeScript` — Combines hiring and tech stack detection into one composite GTM score via Apify.  
