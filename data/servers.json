@@ -19161,6 +19161,32 @@
     "backing": "vendor"
   },
   {
+    "name": "Tronergy: TRON energy and USDT transfers",
+    "url": "https://tronergy.io/api",
+    "description": "TRON energy and USDT (TRC-20) transfers. Sign in to read your balance and orders and, within a spending limit, rent energy and relay transfers you signed. Live prices need no account: https://docs.tronergy.io/mcp.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "Tronergy",
+    "tags": [
+      "tron",
+      "usdt",
+      "energy",
+      "fees",
+      "remote"
+    ],
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://docs.tronergy.io/mcp/account"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Taskade MCP Server",
     "url": "https://github.com/taskade/mcp",
     "description": "Official Taskade MCP server for projects, tasks, AI agents, automations and Taskade Genesis apps. Hosted server with OAuth sign-in, or a local stdio package. Works on every Taskade plan, Free included.",
