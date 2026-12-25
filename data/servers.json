@@ -11083,6 +11083,35 @@
     "backing": "protocol"
   },
   {
+    "name": "Libellule ECO — Audit Présence IA",
+    "url": "https://github.com/kallok-code/libellule-mcp",
+    "description": "Audits a public website's AI-search readiness (GEO/AEO): reads the page HTML, robots.txt, llms.txt and sitemap.xml, scores 20 checks out of 100 and returns the evidence for each check.",
+    "category": "browsers-search-and-web-automation",
+    "language": "TypeScript",
+    "provider": "Libellule ECO",
+    "tags": [
+      "geo",
+      "aeo",
+      "seo",
+      "audit",
+      "remote"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/kallok-code/libellule-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://kalloktherok1994-libellule-mcp.hf.space/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "verified": "2026-12-25"
+  },
+  {
     "name": "LinkBunny Placement Checker",
     "url": "https://getlinkbunny.com/tools/backlink-placement-checker",
     "description": "Free hosted MCP that fetches one public page and checks it for one expected backlink: anchor text, rel values including nofollow, and the declared canonical. No account or API key.",
