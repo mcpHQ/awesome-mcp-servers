@@ -4,7 +4,7 @@
 
 Helpful utilities, templates, and starter servers for learning MCP.
 
-127 servers.
+128 servers.
 
 - **<a href="https://www.npmjs.com/package/@500toolbox/mcp" target="_blank" rel="noopener noreferrer">500Toolbox</a>** `Vendor` `JavaScript` — Hosted MCP server exposing 30 tools for PDF and image processing, file and data conversion, web and SEO checks, text and developer utilities, and calculators.  
   `pdf` `image-processing` `file-conversion` `seo` `calculators`
@@ -182,6 +182,8 @@ Helpful utilities, templates, and starter servers for learning MCP.
   `phone` `validation` `e164` `remote`
 - **<a href="https://pic2svg.com/mcp/" target="_blank" rel="noopener noreferrer">Pic2SVG MCP</a>** `Vendor` `JavaScript` — Source-installed local stdio server that uploads raster images to Pic2SVG's hosted tracing API and writes SVG filled paths.  
   `svg` `raster-tracing` `images`
+- **<a href="https://github.com/ricco020/play3rs-mcp" target="_blank" rel="noopener noreferrer">Play3rs MCP</a>** `Vendor` `Python` — 21 stateless utility tools: tarot draws and card meanings, zodiac sign by birth date, chord shapes, dice probability, loan payoff, savings plan, tip split, invoice totals, coin melt value, golf scoring and grocery aisle sorting.  
+  `tarot` `astrology` `calculators` `music` `remote`
 - **<a href="https://playablenotes.com/claude" target="_blank" rel="noopener noreferrer">PlayableNotes</a>** `Vendor` `TypeScript` — Open a piano score, transpose it, simplify a hand, and share a practice version students can slow down in a browser.  
   `piano` `music` `education` `remote`
 - **<a href="https://poolcarecalculators.com/mcp/" target="_blank" rel="noopener noreferrer">Pool Care Calculators MCP</a>** `Vendor` `TypeScript` — Estimate pool salt addition and pool volume from measured readings and user-supplied targets.  

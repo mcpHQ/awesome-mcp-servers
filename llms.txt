@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1941 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1942 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1952,6 +1952,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Patzer](https://github.com/SikamikanikoBG/patzer): Read-only local MCP server for a self-hosted Patzer instance: list your saved chess games, read game details with the bundled Stockfish analysis, and fetch an existing review. (TypeScript)
 - [Phone Number Validator MCP](https://apify.com/publicrecords/phone-number-validator): Validate and format phone numbers to E.164 with country and line type from the numbering plan. Not a live carrier lookup. (JavaScript)
 - [Pic2SVG MCP](https://pic2svg.com/mcp/): Source-installed local stdio server that uploads raster images to Pic2SVG's hosted tracing API and writes SVG filled paths. (JavaScript, vendor)
+- [Play3rs MCP](https://github.com/ricco020/play3rs-mcp): 21 stateless utility tools: tarot draws and card meanings, zodiac sign by birth date, chord shapes, dice probability, loan payoff, savings plan, tip split, invoice totals, coin melt value, golf scoring and grocery aisle sorting. (Python, vendor)
 - [PlayableNotes](https://playablenotes.com/claude): Open a piano score, transpose it, simplify a hand, and share a practice version students can slow down in a browser. (TypeScript, vendor)
 - [Pool Care Calculators MCP](https://poolcarecalculators.com/mcp/): Estimate pool salt addition and pool volume from measured readings and user-supplied targets. (TypeScript, vendor)
 - [Proofscene](https://proofscene.com/apps/): Remote MCP server that shows any company's logo turning in 3D, finds its logo files as SVG, PNG, PDF or EPS, and explains 3D proofs for print clients. (Other, vendor)
