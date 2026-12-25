@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1941 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1942 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -692,6 +692,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [KiteTasks](https://kitetasks.com/mcp): Hosted server for Google Tasks and read-only Google Calendar: plan a day around your events, and list, search, create, update, complete, move and delete tasks; Google OAuth sign-in, free. (TypeScript, vendor)
 - [Kreatix](https://kreatix.cc/ai-agents/): Hosted MCP server to schedule a video or text post on many Instagram, TikTok, YouTube, Facebook, X, LinkedIn and Pinterest accounts or page groups, move or cancel planned posts, and read view and follower stats. (JavaScript, vendor)
 - [lemlist](https://help.lemlist.com/en/articles/13728466-set-up-the-lemlist-mcp-server-in-your-llm-client-oauth-or-api-key): Official hosted lemlist server: run multichannel outreach campaigns, build email and LinkedIn sequences, add and search leads, read campaign stats and check sending-domain deliverability; OAuth or API key. (TypeScript, vendor)
+- [Lemongraph](https://www.lemongraph.dev/docs/mcp/reference): Personal task manager and meeting point for daily priorities and agents: turns conversations into action items with exact quotes and people notes over MCP; OAuth 2.1, free plan available. (TypeScript, vendor)
 - [Liliphant](https://liliphant.com/): Liliphant joins your meetings and remembers the work across all of them. (Other, vendor)
 - [LinkBunny Exchange](https://getlinkbunny.com/mcp): Hosted MCP for contextual nofollow link exchanges: your coding agent gets a matched link request from a participating site, proposes a placement for you to approve, and reports it; OAuth. (TypeScript, vendor)
 - [Linkedcamp](https://docs.linkedcamp.com/mcp/overview): Hosted MCP server for Linkedcamp LinkedIn and email outreach: campaigns, unified inbox, leads and analytics in 133 tools across 15 groups; OAuth 2.1 or API key, paid plans from $79/mo with a 14-day free trial. (Other, vendor)

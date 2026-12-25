@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1942 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -9416,6 +9416,22 @@ Official hosted lemlist server: run multichannel outreach campaigns, build email
 - Transport: streamable-http
 - Auth: oauth, api-key
 - Streamable HTTP endpoint: https://app.lemlist.com/mcp
+
+### Lemongraph
+
+Personal task manager and meeting point for daily priorities and agents: turns conversations into action items with exact quotes and people notes over MCP; OAuth 2.1, free plan available.
+
+- URL: https://www.lemongraph.dev/docs/mcp/reference
+- Language: TypeScript
+- Provider: Lemongraph
+- Backing: vendor
+- Tags: tasks, productivity, agents, remote, oauth
+- Category: Communication and Productivity
+- Repository: https://github.com/thegeorgekats/lemongraph-plugin
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://api.lemongraph.dev/mcp
 
 ### Liliphant
 
