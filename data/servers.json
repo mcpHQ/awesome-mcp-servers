@@ -28808,6 +28808,33 @@
     "backing": "community"
   },
   {
+    "name": "OddiseusWire",
+    "url": "https://oddiwire.com/docs.html",
+    "description": "Hosted, read-only MCP server for esports odds: live and pre-match prices with no-vig probabilities for League of Legends, CS2, Dota 2, Valorant and more.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "OddiseusWire",
+    "tags": [
+      "esports",
+      "odds",
+      "sports-data",
+      "read-only",
+      "remote"
+    ],
+    "backing": "vendor",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://oddiwire.com/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ]
+  },
+  {
     "name": "EventSend",
     "url": "https://eventsend.io/docs/mcp",
     "description": "Ask your AI about your product's events, delivery health and usage: search events, follow a customer's timeline, and see why a Slack, Discord or webhook notification failed. Read-only, over OAuth.",

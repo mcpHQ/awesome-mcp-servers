@@ -4,7 +4,7 @@
 
 Analytics platforms, monitoring, and business intelligence tooling.
 
-275 servers.
+276 servers.
 
 - **<a href="https://github.com/10ml-com/perfume-finder-mcp" target="_blank" rel="noopener noreferrer">10ML Perfume Finder</a>** `Vendor` `Other` — Free perfume knowledge for AI assistants: notes, accords and families for 6,000+ perfumes, similar scents and decant prices. Remote, read-only, no key.  
   `perfume` `fragrance` `reference-data` `remote`
@@ -352,6 +352,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `rybbit` `web-analytics` `self-hosted`
 - **<a href="https://nordtally.com/docs/mcp" target="_blank" rel="noopener noreferrer">Nordtally</a>** `Vendor` `Other` — Cookieless web analytics MCP: list sites, read totals, time series and breakdowns, and set up sites when write access is granted.  
   `analytics` `web-analytics` `remote`
+- **<a href="https://oddiwire.com/docs.html" target="_blank" rel="noopener noreferrer">OddiseusWire</a>** `Vendor` `Other` — Hosted, read-only MCP server for esports odds: live and pre-match prices with no-vig probabilities for League of Legends, CS2, Dota 2, Valorant and more.  
+  `esports` `odds` `sports-data` `read-only` `remote`
 - **<a href="https://offmedian.com/agent" target="_blank" rel="noopener noreferrer">OffMedian</a>** `Vendor` `Other` — Find English and Chinese posts on X that outperform each creator’s usual reach and compare when topics trend in each language. (<a href="https://github.com/offmedian/offmedian-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `analytics` `social-media` `trends` `twitter`
 - **<a href="https://ojodefuego.com/ia" target="_blank" rel="noopener noreferrer">Ojo de Fuego Radar</a>** `Vendor` `Python` — Read-only server for firefighter (bombero/SPEIS) public job calls in Spain: open calls, deadlines, official documents and approved posts not yet called; no account or API key.  
