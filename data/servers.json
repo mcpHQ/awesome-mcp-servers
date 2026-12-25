@@ -31043,6 +31043,33 @@
     "backing": "community"
   },
   {
+    "name": "Play3rs MCP",
+    "url": "https://github.com/ricco020/play3rs-mcp",
+    "description": "21 stateless utility tools: tarot draws and card meanings, zodiac sign by birth date, chord shapes, dice probability, loan payoff, savings plan, tip split, invoice totals, coin melt value, golf scoring and grocery aisle sorting.",
+    "category": "utilities-and-examples",
+    "language": "Python",
+    "provider": "Play3rs",
+    "tags": [
+      "tarot",
+      "astrology",
+      "calculators",
+      "music",
+      "remote"
+    ],
+    "repository": "https://github.com/ricco020/play3rs-mcp",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.coldwa.st/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Born Then",
     "url": "https://bornthen.life/docs/mcp",
     "description": "Run a history life simulator that places a birth in any year from 1 CE to 2025, weighted by real human births.",
