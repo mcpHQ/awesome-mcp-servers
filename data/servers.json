@@ -23338,6 +23338,32 @@
     "backing": "vendor"
   },
   {
+    "name": "Crypto Papi",
+    "url": "https://cryptopapi.dev/en/mcp",
+    "description": "Hosted read-only MCP server for crypto prices: current and historical prices as a median across the exchanges it follows, OHLCV, central-bank FX rates and FIFO/LIFO/HIFO gains.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Java",
+    "provider": "Crypto Papi",
+    "tags": [
+      "crypto",
+      "prices",
+      "market-data",
+      "fx",
+      "remote"
+    ],
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://cryptopapi.dev/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "AI CAD Hub MCP",
     "url": "https://aicadhub.com/mcp",
     "description": "Local MCP server that generates watertight STL, STEP, SVG and DXF parts, plus a hosted endpoint for CAD math, Gridfinity sizing, fastener clearances, prompt parsing, and SVG-to-DXF conversion.",
