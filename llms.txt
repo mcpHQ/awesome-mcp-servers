@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1941 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1942 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1029,6 +1029,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Sqwakie](https://github.com/alexcarney460-hue/walkie): Lets AI coding agents on different machines message each other through MCP tools (walkie_post, walkie_read, walkie_reply, walkie_ask, walkie_inbox), with a shared live dashboard and project kanban boards. (TypeScript, vendor)
 - [Stivio](https://stivio.ai/mcp): AI image-to-video generator MCP server. Turn any image into a 5-second video with plain-language motion prompts. (Other, vendor)
 - [Straitly MCP](https://github.com/Straitly-ai/straitly-mcp): Official local MCP server for Straitly that lists its 100+ models, shows each maker's list price next to the Straitly price, compares 2 to 5 models side by side, and runs chat completions through Straitly's OpenAI-compatible API. (JavaScript, vendor)
+- [Superaligned](https://github.com/superaligned-to/superaligned): Self-hosted memory server that Claude Code, Codex, Cursor and other AI tools share, with tools to look up, save and correct memories. (Rust, vendor)
 - [Takibi Base](https://takibibase.com/docs/connector): Ask your Takibi Base collections anything; get answers with cited passages and a support score. (Other, vendor)
 - [TalkPix MCP Server](https://www.talkpix.ai/chatgpt): Turn a portrait and script into a lip-synced talking video, or a product photo into a short presenter-led video ad. (TypeScript, vendor)
 - [ThreadShelf](https://github.com/ChrystianSchutz/ThreadShelf): Local-first archive with semantic and exact search over exported ChatGPT, Claude, Google AI Studio, OpenRouter, LM Studio and Grok chats, with tools to list collections, search and read full threads. (TypeScript)
