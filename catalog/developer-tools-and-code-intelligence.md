@@ -4,7 +4,7 @@
 
 Repositories, CI/CD, observability, and coding workflows for software teams.
 
-194 servers.
+195 servers.
 
 - **<a href="https://github.com/harness/mcp-server" target="_blank" rel="noopener noreferrer">Harness MCP Server</a>** `Vendor` `TypeScript` — Official Harness.io MCP server for CI/CD pipelines, deployments, GitOps, and platform engineering workflows.  
   `harness` `cicd` `devops`
@@ -216,6 +216,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `macos` `browser-automation` `desktop-automation` `agents` `local`
 - **<a href="https://github.com/luminous8/maxibestof-mcp" target="_blank" rel="noopener noreferrer">MaxiBestOf</a>** `Vendor` `Other` — Search website designs, UI sections, fonts, palettes, and design profiles. Requires MaxiBestOf Pro.  
   `design` `websites` `fonts` `remote` `oauth`
+- **<a href="https://github.com/chaladshop/mcp-doctor" target="_blank" rel="noopener noreferrer">MCP Doctor</a>** `Vendor` `Python` — Audit MCP server handshakes, measure stdio latency, validate tool JSON schemas, and check Glama and secret-hygiene readiness locally or over Streamable HTTP.  
+  `mcp` `testing` `benchmark` `schema-validation` `security`
 - **<a href="https://github.com/A7mdMe/mcp-production-kit" target="_blank" rel="noopener noreferrer">MCP Production Kit</a>** `TypeScript` — Enterprise TypeScript starter kit for building production MCP servers with dual stdio/SSE transports, SSRF defense, memory store, and Docker support.  
   `boilerplate` `starter-kit` `docker` `security` `developer-tools`
 - **<a href="https://github.com/sontoriyama/mcp-code-mode" target="_blank" rel="noopener noreferrer">mcp-code-mode</a>** `JavaScript` — Zero-dependency MCP Code Mode bridge (stdio + Streamable HTTP/SSE, Node.js >=20 & Bun) that collapses upstream MCP servers into run_code + read_spill and batches MCP or CLI calls in one turn.  
