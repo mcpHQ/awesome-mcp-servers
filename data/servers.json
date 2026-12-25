@@ -20347,6 +20347,35 @@
     "backing": "vendor"
   },
   {
+    "name": "MCP Doctor",
+    "url": "https://github.com/chaladshop/mcp-doctor",
+    "description": "Audit MCP server handshakes, measure stdio latency, validate tool JSON schemas, and check Glama and secret-hygiene readiness locally or over Streamable HTTP.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Python",
+    "provider": "Chaladshop",
+    "tags": [
+      "mcp",
+      "testing",
+      "benchmark",
+      "schema-validation",
+      "security"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/chaladshop/mcp-doctor",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://www.chaladshop.store/mcp/doctor"
+    }
+  },
+  {
     "name": "DARWIN Income",
     "url": "https://github.com/ryder777777/darwin-omega-wealth-swarm",
     "description": "Pay-per-call MCP server for EVM risk digests, drainer signatures, scam screening, and intel packs, billed in USDC on Base over x402.",
