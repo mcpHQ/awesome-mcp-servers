@@ -26928,6 +26928,35 @@
     "backing": "vendor"
   },
   {
+    "name": "MERIDIAN",
+    "url": "https://github.com/antofallea/meridian",
+    "description": "Local Python symbolic and formal-verification AI kernel uniting 12 exact truth engines (ROBDD logic, causal counterfactuals, credal bounds, epistemic/temporal checks, and a live Lean 4 proof bridge) via a 17-tool stdio MCP server.",
+    "category": "ai-agents-and-memory",
+    "language": "Python",
+    "provider": "antofallea",
+    "tags": [
+      "formal-verification",
+      "lean4",
+      "symbolic-ai",
+      "agents",
+      "stdio"
+    ],
+    "backing": "community",
+    "repository": "https://github.com/antofallea/meridian",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "pip",
+      "package": "git+https://github.com/antofallea/meridian.git"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "FindMyBedding",
     "url": "https://findmybedding.com/mcp",
     "description": "Remote read-only server for finding bedding on AliExpress by exact bed size in any language, with prices for the delivery country and honest labels, plus a mattress size converter between countries and the site's guides.",

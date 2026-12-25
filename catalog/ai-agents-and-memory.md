@@ -4,7 +4,7 @@
 
 LLM bridges, agent orchestration, RAG, and persistent memory layers.
 
-188 servers.
+189 servers.
 
 - **<a href="https://docs.60db.ai/mcp-server/introduction" target="_blank" rel="noopener noreferrer">60db MCP</a>** `Vendor` `TypeScript` — Text-to-speech, speech-to-text with speaker diarization, voice cloning, persistent agent memory with document upload, and usage tracking for the 60db voice AI platform. (<a href="https://github.com/60db-ai/mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `voice` `text-to-speech` `speech-to-text` `memory` `remote`
@@ -224,6 +224,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `memory` `code-intelligence` `knowledge-graph` `multi-agent` `remote`
 - **<a href="https://memoryrouter.ai/mcp" target="_blank" rel="noopener noreferrer">MemoryRouter</a>** `Vendor` `TypeScript` — Hosted memory vault shared across the AI clients a person connects: search, save, consolidate and inspect memories over MCP, with per-user OAuth and a chosen vault. (<a href="https://github.com/John-Rood/memoryrouter-sdk" target="_blank" rel="noopener noreferrer">source</a>)  
   `memory` `remote` `persistent-context` `oauth`
+- **<a href="https://github.com/antofallea/meridian" target="_blank" rel="noopener noreferrer">MERIDIAN</a>** `Python` — Local Python symbolic and formal-verification AI kernel uniting 12 exact truth engines (ROBDD logic, causal counterfactuals, credal bounds, epistemic/temporal checks, and a live Lean 4 proof bridge) via a 17-tool stdio MCP server.  
+  `formal-verification` `lean4` `symbolic-ai` `agents` `stdio`
 - **<a href="https://docs.mindpal.space/mcp" target="_blank" rel="noopener noreferrer">MindPal</a>** `Vendor` `TypeScript` — Hosted MCP server for MindPal: build and run no-code agents, multi-step workflows, knowledge and published chatbots in your MindPal workspace from Claude, ChatGPT or other assistants.  
   `agents` `workflows` `no-code` `remote`
 - **<a href="https://mint.gg/mcp-config-generator" target="_blank" rel="noopener noreferrer">Mint</a>** `Vendor` `Other` — Hosted Mint server for agents to generate, revise and approve 3D models and 3D worlds, upload reference images, and read assets, statuses and credits.  
