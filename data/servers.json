@@ -31871,6 +31871,35 @@
     "backing": "vendor"
   },
   {
+    "name": "DevAtlas",
+    "url": "https://github.com/skdevforge/dev-atlas",
+    "description": "Read-only local repository architecture, dependency graphs, cross-layer tracing, opt-in Git history and change-impact analysis; 27 tools, with the mcp subcommand and an explicit local repository path.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "TypeScript",
+    "provider": "Community",
+    "tags": [
+      "code-intelligence",
+      "repository",
+      "dependency-graph",
+      "git",
+      "mcp"
+    ],
+    "backing": "community",
+    "repository": "https://github.com/skdevforge/dev-atlas",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@skdevforge/devatlas-cli"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "open-data-mcp",
     "url": "https://github.com/markatdataandbeyond/open-data-mcp",
     "description": "Free local stdio MCP with ten tools on official open data: EU VAT/LEI, TED tenders, PubMed, ClinicalTrials.gov, company registries, VIN recalls and weather.",
