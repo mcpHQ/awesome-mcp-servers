@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1941 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1942 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1429,6 +1429,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [TxGuard](https://txguard.aiutino-sfida.workers.dev): Pre-sign transaction, EIP-712 signature, address/contract, and token security firewall for AI agents across 6 EVM chains + Solana with EIP-191 signed verdicts. (JavaScript, vendor)
 - [Vault MCP Server](https://github.com/hashicorp/vault-mcp-server): Read secrets and manage HashiCorp Vault policies via MCP. (Go, vendor)
 - [Velopact MCP](https://velopact.com/code-mode): Zero-knowledge e-signature MCP server for encrypted PDF signing, seal verification, and document tools, with a local stdio package and remote Code Mode endpoint. (JavaScript, vendor)
+- [Verifeed SkillGuard](https://github.com/formtracklabs/verifeed-apify-integrations): Static pre-install security scanner for AI agent skills (SKILL.md), MCP servers, and GitHub repositories, with PASS, WARN, or FAIL verdicts. (Other, vendor)
 - [vibe-shield](https://github.com/avivgerz-hue/vibe-shield): Static security scanner with 92 rules for AI-generated codebases, covering secrets, authentication, injection, Supabase and database misconfiguration, and agent skill or MCP config poisoning, exposed through an MCP subcommand. (TypeScript)
 - [Vulnerability Exposure](https://github.com/MRFrazer25/Vulnerability-Exposure-MCP): Checks public IPs, domains, CVE IDs and software versions for confirmed vulnerabilities using NVD version ranges, CISA KEV, EPSS, distro backports and Shodan, with all API keys optional. (Python)
 - [Vulnify](https://docs.vulnify.io/mcp/): MCP server that checks an agent action and returns ALLOW, REVIEW or BLOCK before it runs; hosted with OAuth or local stdio. (TypeScript, vendor)
