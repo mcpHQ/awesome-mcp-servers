@@ -16461,6 +16461,32 @@
     "backing": "community"
   },
   {
+    "name": "GetIt Download",
+    "url": "https://getit.itera102.cloud/en/docs/agents/",
+    "description": "Hosted MCP server that saves public video and audio you own or have permission to keep as MP4 or M4A, with quota checks and job tracking.",
+    "category": "utilities-and-examples",
+    "language": "TypeScript",
+    "provider": "ITERA",
+    "tags": [
+      "video",
+      "audio",
+      "media",
+      "remote"
+    ],
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://getit.itera102.cloud/mcp"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "PDFtoMarkdown.ai",
     "url": "https://github.com/happywpco/pdftomarkdown-mcp",
     "description": "Convert local PDF, DOCX, PPTX, XLSX, image, HTML and EPUB files into structured Markdown with headings, tables and optional OCR via the PDFtoMarkdown.ai API; free pages, then pay-per-page credits.",
