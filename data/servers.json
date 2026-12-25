@@ -22485,6 +22485,34 @@
     "license": "MIT"
   },
   {
+    "name": "Set to Send",
+    "url": "https://settosend.com/developers/mcp",
+    "description": "Hosted MCP server that schedules Bluesky and Pinterest posts after the account owner has approved each one on settosend.com.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "Set to Send",
+    "tags": [
+      "social-media",
+      "scheduling",
+      "bluesky",
+      "pinterest",
+      "remote"
+    ],
+    "repository": "https://github.com/SamWylde/settosend-mcp",
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://settosend.com/api/mcp"
+    },
+    "auth": [
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "LevelPDF MCP",
     "url": "https://github.com/francis-lhj1994/levelpdf-mcp",
     "description": "Validate European EN 16931 e-invoices (XRechnung, Factur-X PDF/A-3b, Peppol, KSeF, FatturaPA, Facturae), verify offline 9-country EU VAT and Peppol EAS check digits, and generate SEPA IBAN and GiroCode QR payloads.",
