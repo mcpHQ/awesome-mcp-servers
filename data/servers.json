@@ -29433,6 +29433,33 @@
     "backing": "vendor"
   },
   {
+    "name": "HOF Migration",
+    "url": "https://www.hofmigration.com/integrations",
+    "description": "Search US, Canada and Australia visa routes from Dubai, total the full cost in AED, calculate CRS and Australia points, and request a consultation.",
+    "category": "utilities-and-examples",
+    "language": "TypeScript",
+    "provider": "HOF Migration",
+    "tags": [
+      "immigration",
+      "visas",
+      "canada-crs",
+      "dubai",
+      "remote"
+    ],
+    "license": "proprietary",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://www.hofmigration.com/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Domain Discovery MCP",
     "url": "https://domain-discovery.remotify.run",
     "description": "Bulk-check domain availability and retrieve registry RDAP registration records and DNS data.",
