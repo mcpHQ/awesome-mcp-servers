@@ -4,7 +4,7 @@
 
 Integrate chat, email, calendars, and team collaboration tools.
 
-267 servers.
+268 servers.
 
 - **<a href="https://github.com/radres/call-me" target="_blank" rel="noopener noreferrer">/call-me</a>** `Python` — Hosted MCP server that rings the user's iPhone, reads the agent's question aloud and returns the spoken answer as text; it can also text. Needs the /call-me iPhone app (paid subscription).  
   `phone-call` `voice` `notifications` `human-in-the-loop` `ios`
@@ -408,6 +408,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `handwritten-letters` `mail` `outreach` `remote`
 - **<a href="https://github.com/Sequenzy/mcp" target="_blank" rel="noopener noreferrer">Sequenzy</a>** `Vendor` `TypeScript` — Manage email contacts, campaigns, automation sequences, transactional email and analytics.  
   `email` `marketing` `automation`
+- **<a href="https://settosend.com/developers/mcp" target="_blank" rel="noopener noreferrer">Set to Send</a>** `Vendor` `TypeScript` — Hosted MCP server that schedules Bluesky and Pinterest posts after the account owner has approved each one on settosend.com. (<a href="https://github.com/SamWylde/settosend-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `social-media` `scheduling` `bluesky` `pinterest` `remote`
 - **<a href="https://github.com/KishSiva/luma-events-mcp" target="_blank" rel="noopener noreferrer">SF Tech Events (Luma)</a>** `JavaScript` — Remote, read-only MCP server to search upcoming San Francisco tech events from Luma (AI meetups, hackathons, founder and investor events) by keyword, topic, date and price.  
   `events` `luma` `san-francisco` `remote`
 - **<a href="https://shager.ai/agents" target="_blank" rel="noopener noreferrer">Shager</a>** `Vendor` `TypeScript` — Hosted MCP server that lets an assistant schedule one post to many social accounts, each network at its own hour, answer comments, run auto-replies and report views, likes and clicks per post. (<a href="https://github.com/shagerai/shager-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
