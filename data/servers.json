@@ -20347,6 +20347,33 @@
     "backing": "vendor"
   },
   {
+    "name": "CARDZ MCP",
+    "url": "https://github.com/cardzgame/cardz-mcp",
+    "description": "Hosted, read-only MCP server for dated PSA 10 Pokémon and One Piece card prices, population and market cap, with no API key or login.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "CARDZ",
+    "tags": [
+      "trading-cards",
+      "pokemon",
+      "market-data",
+      "remote"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/cardzgame/cardz-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.cardz.game/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "DARWIN Income",
     "url": "https://github.com/ryder777777/darwin-omega-wealth-swarm",
     "description": "Pay-per-call MCP server for EVM risk digests, drainer signatures, scam screening, and intel packs, billed in USDC on Base over x402.",

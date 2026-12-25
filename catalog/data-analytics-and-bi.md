@@ -4,7 +4,7 @@
 
 Analytics platforms, monitoring, and business intelligence tooling.
 
-275 servers.
+276 servers.
 
 - **<a href="https://github.com/10ml-com/perfume-finder-mcp" target="_blank" rel="noopener noreferrer">10ML Perfume Finder</a>** `Vendor` `Other` — Free perfume knowledge for AI assistants: notes, accords and families for 6,000+ perfumes, similar scents and decant prices. Remote, read-only, no key.  
   `perfume` `fragrance` `reference-data` `remote`
@@ -74,6 +74,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `data-pipelines` `etl` `sql` `data-quality`
 - **<a href="https://getcaffeineiq.com/mcp/" target="_blank" rel="noopener noreferrer">CaffeineIQ</a>** `Vendor` `Other` — Free, read-only caffeine lookup for about 10,000 drinks, foods and supplements from brand, USDA and DailyMed sources, with side-by-side comparisons and the latest time to have caffeine before bed. (<a href="https://github.com/williamhsu/caffeineiq-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `health` `caffeine` `nutrition` `sleep` `remote`
+- **<a href="https://github.com/cardzgame/cardz-mcp" target="_blank" rel="noopener noreferrer">CARDZ MCP</a>** `Vendor` `Other` — Hosted, read-only MCP server for dated PSA 10 Pokémon and One Piece card prices, population and market cap, with no API key or login.  
+  `trading-cards` `pokemon` `market-data` `remote`
 - **<a href="https://apify.com/apifmcpfactory/career-board-feed" target="_blank" rel="noopener noreferrer">Career Board Feed</a>** `Other` — Combine named Greenhouse, Lever and Ashby boards into one feed with per-board coverage.  
   `job-boards` `job-feed` `remote`
 - **<a href="https://github.com/yumaheymans/carejobs-mcp" target="_blank" rel="noopener noreferrer">CareJobs.Now Healthcare Jobs</a>** `Vendor` `Other` — Remote MCP server for US healthcare jobs: search 170,000+ open jobs read daily from 270 hospitals' and health systems' career sites, with the posted pay. Free, read-only, no API key.  

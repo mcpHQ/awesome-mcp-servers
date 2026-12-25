@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1941 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1942 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1081,6 +1081,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Bruin Cloud MCP](https://getbruin.com/docs/bruin/cloud/mcp-setup.html): Hosted MCP server for Bruin Cloud to list data pipelines, inspect runs, and trigger actions from Claude, Cursor, Claude Code, or Codex via OAuth or an access token. (Other, vendor)
 - [Bruin MCP](https://getbruin.com/docs/bruin/getting-started/bruin-mcp.html): Local MCP server in the open-source Bruin CLI that lets agents query databases, ingest data, compare tables, and build SQL and Python data pipelines. (Go, vendor)
 - [CaffeineIQ](https://getcaffeineiq.com/mcp/): Free, read-only caffeine lookup for about 10,000 drinks, foods and supplements from brand, USDA and DailyMed sources, with side-by-side comparisons and the latest time to have caffeine before bed. (Other, vendor)
+- [CARDZ MCP](https://github.com/cardzgame/cardz-mcp): Hosted, read-only MCP server for dated PSA 10 Pokémon and One Piece card prices, population and market cap, with no API key or login. (Other, vendor)
 - [Career Board Feed](https://apify.com/apifmcpfactory/career-board-feed): Combine named Greenhouse, Lever and Ashby boards into one feed with per-board coverage. (Other)
 - [CareJobs.Now Healthcare Jobs](https://github.com/yumaheymans/carejobs-mcp): Remote MCP server for US healthcare jobs: search 170,000+ open jobs read daily from 270 hospitals' and health systems' career sites, with the posted pay. Free, read-only, no API key. (Other, vendor)
 - [Casa x Truth](https://github.com/Kyryl-ph/casaxtruth-mcp): Official data for any address in Spain: flood zones, radon, seismic acceleration, noise, sun and cadastre, each with its source. Remote, read-only, no key. (Other, vendor)
