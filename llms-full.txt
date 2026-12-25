@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1942 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -25074,6 +25074,22 @@ UK building calculators, estimate comparisons and account-scoped quoting and job
 - Category: Finance, Commerce, and Business Apps
 - Transport: streamable-http
 - Streamable HTTP endpoint: https://mcp.quotebuild.co.uk/mcp
+
+### RapidAgree
+
+Hosted MCP server for e-signature: draft from contract templates or a PDF, preview, send after an explicit confirmation, track signers and download the signed PDF and certificate.
+
+- URL: https://rapidagree.com/e-signature-mcp
+- Language: TypeScript
+- Provider: RapidAgree
+- Backing: vendor
+- Tags: e-signature, contracts, documents, remote
+- Category: Finance, Commerce, and Business Apps
+- License: proprietary
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://rapidagree.com/mcp
 
 ### reccd
 
