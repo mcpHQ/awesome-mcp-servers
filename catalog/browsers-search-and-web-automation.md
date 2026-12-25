@@ -4,7 +4,7 @@
 
 Browse the web, scrape content, search, and automate browser interactions.
 
-193 servers.
+194 servers.
 
 - **<a href="https://github.com/2captcha/2captcha-mcp" target="_blank" rel="noopener noreferrer">2Captcha MCP</a>** `Vendor` `JavaScript` — Scrape pages past anti-bot protection, parse marketplaces into JSON, automate a browser, and solve CAPTCHAs.  
   `scraping` `web` `browser-automation` `captcha`
@@ -140,6 +140,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `facebook` `source-evidence` `remote`
 - **<a href="https://github.com/fairquery/website-tech-seo-ai-readiness" target="_blank" rel="noopener noreferrer">Fairquery Website Tech, SEO &amp; AI-Readiness</a>** `Vendor` `TypeScript` — Seven free tools for a site's tech stack, SEO score, AI-crawler robots.txt rules, llms.txt, sitemap and security headers, plus an optional paid bulk audit.  
   `seo` `llms-txt` `robots-txt` `tech-stack`
+- **<a href="https://feedmcp.com/docs/mcp/" target="_blank" rel="noopener noreferrer">FeedMCP</a>** `Vendor` `TypeScript` — Remote MCP server that searches public social posts and reads comments, creator profiles and trending lists on Xiaohongshu, Douyin, WeChat, Weibo, Bilibili, TikTok, YouTube and other platforms. (<a href="https://github.com/FeedMCP/feedmcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `social-media` `xiaohongshu` `douyin` `tiktok` `remote`
 - **<a href="https://findaiforwork.com/llms.txt" target="_blank" rel="noopener noreferrer">FindAIforWork</a>** `Vendor` `TypeScript` — Read-only MCP server for a human-reviewed AI tools directory organized by work scenario: search tools, list categories, read listing details and compare tools; no account or API key.  
   `search` `directory` `ai-tools` `remote`
 - **<a href="https://finedata.ai/mcp/" target="_blank" rel="noopener noreferrer">FineData MCP Server</a>** `Vendor` `Python` — Scrape pages with JavaScript rendering and residential proxies, run batch jobs, and return structured Google Search results. (<a href="https://github.com/quality-network/finedata-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
