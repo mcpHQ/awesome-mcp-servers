@@ -11916,6 +11916,34 @@
     "backing": "vendor"
   },
   {
+    "name": "Litmiq MCP Security Server",
+    "url": "https://litmiq.com/mcp",
+    "description": "Remote MCP server that runs static security scans of public GitHub MCP server and AI agent repositories and returns a 0-100 score, an A+ to F grade and scorecard links.",
+    "category": "security-and-identity",
+    "language": "Other",
+    "provider": "Litmiq",
+    "tags": [
+      "security",
+      "mcp-security",
+      "static-analysis",
+      "ai-agents",
+      "remote"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/litmiq/mcp-security-server",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://litmiq.com/api/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Relaticle",
     "url": "https://github.com/relaticle/relaticle",
     "description": "Open-source CRM your AI agents can read and update: companies, people, opportunities, tasks, notes and custom fields.",
