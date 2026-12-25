@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-421 servers.
+422 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -638,6 +638,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `marketing` `agency` `seo` `ai-readiness` `remote`
 - **<a href="https://github.com/nyyhao/saascity-mcp" target="_blank" rel="noopener noreferrer">SaaSCity</a>** `Vendor` `JavaScript` — Audit a homepage before launch, pick launch directories from 1,600+ by DR, link type and price, and list the product on SaaSCity.  
   `launch` `directories` `seo` `marketing` `remote`
+- **<a href="https://github.com/ninecatlife/saaslister-mcp" target="_blank" rel="noopener noreferrer">SaaSLister</a>** `Vendor` `Python` — Official hosted MCP server that suggests directories for a website or SaaS, stores its listing text, and tracks submissions and live listings.  
+  `directories` `marketing` `saas`
 - **<a href="https://github.com/salesforcecli/mcp" target="_blank" rel="noopener noreferrer">Salesforce MCP Server</a>** `Vendor` `TypeScript` — Query Salesforce CRM records and manage business workflows.  
   `crm` `sales` `enterprise`
 - **<a href="https://apify.com/apifmcpfactory/sanctions-screening" target="_blank" rel="noopener noreferrer">Sanctions Screening</a>** `Other` — Screen names against sanctions and PEP watchlists, with monitoring and export tools.  

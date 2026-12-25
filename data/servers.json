@@ -30159,6 +30159,31 @@
     "backing": "vendor"
   },
   {
+    "name": "SaaSLister",
+    "url": "https://github.com/ninecatlife/saaslister-mcp",
+    "description": "Official hosted MCP server that suggests directories for a website or SaaS, stores its listing text, and tracks submissions and live listings.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Python",
+    "provider": "SaaSLister",
+    "tags": [
+      "directories",
+      "marketing",
+      "saas"
+    ],
+    "repository": "https://github.com/ninecatlife/saaslister-mcp",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://saaslister.co/mcp"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "TubeText Meta Ad Library & Video Ad Analyzer",
     "url": "https://github.com/LMSlay/tubetext-mcp/tree/main/registry/ad-intelligence",
     "description": "Facebook/Instagram ads from Meta Ad Library plus AI teardowns of Meta and YouTube video ads. Hosted on Apify (OAuth), pay per result.",
