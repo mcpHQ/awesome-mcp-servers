@@ -25829,6 +25829,34 @@
     "backing": "vendor"
   },
   {
+    "name": "bitmath-mcp",
+    "url": "https://github.com/ji1337/bitmath-mcp",
+    "description": "Check byte order, signed integers, PE addresses and struct layouts locally with exact fixed-width arithmetic.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "TypeScript",
+    "provider": "ji1337",
+    "tags": [
+      "reverse-engineering",
+      "binary-analysis",
+      "endianness",
+      "arithmetic"
+    ],
+    "repository": "https://github.com/ji1337/bitmath-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "none"
+    ],
+    "backing": "community",
+    "install": {
+      "command": "npx",
+      "package": "bitmath-mcp"
+    }
+  },
+  {
     "name": "mcp-code-mode",
     "url": "https://github.com/sontoriyama/mcp-code-mode",
     "description": "Zero-dependency MCP Code Mode bridge (stdio + Streamable HTTP/SSE, Node.js >=20 & Bun) that collapses upstream MCP servers into run_code + read_spill and batches MCP or CLI calls in one turn.",
