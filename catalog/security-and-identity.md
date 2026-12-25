@@ -4,7 +4,7 @@
 
 Secrets, vulnerability scanning, authentication, and security operations.
 
-84 servers.
+85 servers.
 
 - **<a href="https://www.1password.dev/environments/mcp-server" target="_blank" rel="noopener noreferrer">1Password MCP Server</a>** `Vendor` `Other` — Official 1Password server for Developer Environments, secret names, and local .env mounts.  
   `secrets` `passwords` `vault`
@@ -78,6 +78,8 @@ Secrets, vulnerability scanning, authentication, and security operations.
   `compliance` `grc` `iso-27001` `soc-2` `remote`
 - **<a href="https://docs.kosa8.com/guides/cloud-mcp/" target="_blank" rel="noopener noreferrer">kosa8 Cloud MCP</a>** `Vendor` `Other` — Remote MCP server that runs agent code in sealed microVM sandboxes with host-enforced egress rules, secrets the sandbox never holds, snapshots, forks and a hash-chained audit log. (<a href="https://github.com/kosa8ai/kosa8-claude-plugin" target="_blank" rel="noopener noreferrer">source</a>)  
   `sandbox` `microvm` `code-execution` `zero-trust` `agents`
+- **<a href="https://litmiq.com/mcp" target="_blank" rel="noopener noreferrer">Litmiq MCP Security Server</a>** `Vendor` `Other` — Remote MCP server that runs static security scans of public GitHub MCP server and AI agent repositories and returns a 0-100 score, an A+ to F grade and scorecard links. (<a href="https://github.com/litmiq/mcp-security-server" target="_blank" rel="noopener noreferrer">source</a>)  
+  `security` `mcp-security` `static-analysis` `ai-agents` `remote`
 - **<a href="https://lodestarstamp.com" target="_blank" rel="noopener noreferrer">Lodestar Stamp</a>** `Vendor` `TypeScript` — Agent trust layer: a dated receipt on a named entity. REST lookup plus MCP discovery card. We attest; we do not approve the booking.  
   `trust` `receipts` `agents` `security`
 - **<a href="https://github.com/xiaomo945/mcp-security-token-auditor" target="_blank" rel="noopener noreferrer">MCP Security Token Auditor</a>** `JavaScript` — Zero-trust MIT Node.js stdio and Apify remote MCP server auditing mcp.json least-privilege scopes, leaked API tokens (masked SHA-256 digests), ANSI/base64 tool-poisoning signals, and prompt-cache waste.  
