@@ -27666,6 +27666,36 @@
     "backing": "vendor"
   },
   {
+    "name": "SportScore MCP",
+    "url": "https://github.com/Backspace-me/sportscore-mcp",
+    "description": "Free live scores, match details, team schedules, standings, top scorers, player stats and knockout brackets for football, basketball, cricket and tennis from SportScore, with no API key.",
+    "category": "data-analytics-and-bi",
+    "language": "JavaScript",
+    "provider": "SportScore",
+    "tags": [
+      "sports",
+      "football",
+      "basketball",
+      "cricket",
+      "tennis"
+    ],
+    "repository": "https://github.com/Backspace-me/sportscore-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "sportscore-mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "ShortSmash",
     "url": "https://github.com/hydope/shortsmash",
     "description": "MCP server + CLI that turns a prompt into a published short video: AI script, 50-language dubbing, karaoke captions, 10 publishing platforms.",
