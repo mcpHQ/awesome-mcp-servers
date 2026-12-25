@@ -20545,6 +20545,30 @@
     "backing": "vendor"
   },
   {
+    "name": "Superaligned",
+    "url": "https://github.com/superaligned-to/superaligned",
+    "description": "Self-hosted memory server that Claude Code, Codex, Cursor and other AI tools share, with tools to look up, save and correct memories.",
+    "category": "ai-agents-and-memory",
+    "language": "Rust",
+    "provider": "Superaligned",
+    "tags": [
+      "agent-memory",
+      "shared-memory",
+      "self-hosted"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/superaligned-to/superaligned",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": {
+      "command": "superaligned"
+    }
+  },
+  {
     "name": "Forthcast Inventory",
     "url": "https://www.forthcast.io/",
     "description": "Shopify inventory demand forecasting, reorder points, safety stock, and purchase-order planning remote MCP server.",
