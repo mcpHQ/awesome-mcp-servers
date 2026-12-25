@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-421 servers.
+422 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -228,6 +228,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `finance` `stocks` `sec-filings` `dilution` `remote`
 - **<a href="https://apify.com/salmon_chaparral/domain-contact-tech-enricher" target="_blank" rel="noopener noreferrer">Domain Contact &amp; Tech Stack Enricher</a>** `Vendor` `TypeScript` — Extract emails, phones, social profiles, DNS MX/SPF/DMARC deliverability hygiene, and 70+ website tech-stack signatures via MCP. (<a href="https://github.com/CraftCamp1/apify-mcp-servers" target="_blank" rel="noopener noreferrer">source</a>)  
   `enrichment` `dns` `lead-generation` `remote` `oauth`
+- **<a href="https://github.com/markeljan/domains-fun-research" target="_blank" rel="noopener noreferrer">domains.fun Research</a>** `Vendor` `TypeScript` — Estimate domain resale ranges from reported sales, explore possible buyer audiences, and search public domain listings.  
+  `domains` `appraisal` `sales` `marketplace`
 - **<a href="https://dorafolio.zybric.com" target="_blank" rel="noopener noreferrer">DoraFolio</a>** `Vendor` `TypeScript` — EU DORA Register of Information (ITS 2024/2956) remote MCP server for deterministic EBA DPM 4.0 xBRL-CSV error diagnostics and live GLEIF LEI reconciliation.  
   `eu-dora` `xbrl-csv` `gleif-lei` `compliance` `fintech`
 - **<a href="https://github.com/xozxro/dropify-mcp" target="_blank" rel="noopener noreferrer">Dropify</a>** `Vendor` `TypeScript` — Looks up the official merch stores Dropify tracks for an artist or brand and returns the page where restock and drop alerts are set.  
