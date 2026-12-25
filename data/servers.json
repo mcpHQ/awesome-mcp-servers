@@ -32972,6 +32972,41 @@
     "backing": "vendor"
   },
   {
+    "name": "PoYo",
+    "url": "https://poyo.ai/mcp",
+    "description": "Search image, video, audio, 3D and chat models, check their parameters and prices, then submit and track generation tasks through one PoYo API key.",
+    "category": "ai-agents-and-memory",
+    "language": "TypeScript",
+    "provider": "PoYo",
+    "tags": [
+      "image-generation",
+      "video-generation",
+      "generative-media",
+      "remote"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.poyo.ai/mcp"
+    },
+    "repository": "https://github.com/PoyoAPI/poyo-devtools",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@poyoapi/mcp",
+      "env": {
+        "POYO_API_KEY": "YOUR_API_KEY"
+      }
+    },
+    "auth": [
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Ecommerce Leads",
     "url": "https://getecommerceleads.com/docs/",
     "description": "Look up any ecommerce store by domain for estimated revenue, ad spend, traffic and buying signals; sign in to search 600k+ stores and reveal contacts.",
