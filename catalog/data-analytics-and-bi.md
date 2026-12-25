@@ -4,7 +4,7 @@
 
 Analytics platforms, monitoring, and business intelligence tooling.
 
-275 servers.
+276 servers.
 
 - **<a href="https://github.com/10ml-com/perfume-finder-mcp" target="_blank" rel="noopener noreferrer">10ML Perfume Finder</a>** `Vendor` `Other` — Free perfume knowledge for AI assistants: notes, accords and families for 6,000+ perfumes, similar scents and decant prices. Remote, read-only, no key.  
   `perfume` `fragrance` `reference-data` `remote`
@@ -512,6 +512,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `seo` `marketing` `ai-visibility` `compliance` `remote`
 - **<a href="https://vergabeweiser.de/api#mcp" target="_blank" rel="noopener noreferrer">Vergabeweiser</a>** `PHP` — Hosted read-only MCP server for German public tenders and contract awards, with buyers, winners and award sums from open procurement data.  
   `public-tenders` `procurement` `germany` `contract-awards` `remote`
+- **<a href="https://verpeak.com/mcp" target="_blank" rel="noopener noreferrer">Verpeak MCP Server</a>** `Vendor` `Other` — Hosted read-only remote MCP server for AI search visibility KPIs, claim verdicts, competitor comparisons, pricing drift, remediation fix packs, and community leads.  
+  `seo` `geo` `ai-search` `analytics` `citations`
 - **<a href="https://viewlify.app/tiktok-data-api" target="_blank" rel="noopener noreferrer">Viewlify</a>** `Vendor` `TypeScript` — TikTok videos that beat their creator's usual views, plus the videos, hashtags and sounds rising by niche, from public TikTok data (read only). (<a href="https://github.com/benjaminb10/viewlify-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `tiktok` `social-media` `analytics` `trends` `remote`
 - **<a href="https://github.com/bergvictor/vimplement-mcp-toolkit" target="_blank" rel="noopener noreferrer">vimplement Data &amp; GovCon MCP Toolkit</a>** `Other` — Hosted Apify MCP toolkit for CISA KEV and NVD CVE data, SEC EDGAR filings, OpenFDA, the Federal Register, SAM.gov, USASpending, EU TED tenders, and Norway Brreg.  
