@@ -838,7 +838,7 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `e-invoicing` `xrechnung` `zugferd` `germany` `remote`
 - **<a href="https://www.yena.ai/products/mcp-server" target="_blank" rel="noopener noreferrer">Yena</a>** `Vendor` `Other` — Lets recruiters search candidate records, review hiring pipelines, and look up work emails and direct dials in a Yena workspace.  
   `recruiting` `ats` `candidates` `crm`
-- **<a href="https://zaptoll.com" target="_blank" rel="noopener noreferrer">ZapToll</a>** `Vendor` `JavaScript` — Pay-per-call MCP server for web pages, market prices, SEC filings, economic data, and property risk, with prepaid credits. (<a href="https://github.com/agrandrey-sys/zaptoll" target="_blank" rel="noopener noreferrer">source</a>)  
+- **<a href="https://zaptoll.com" target="_blank" rel="noopener noreferrer">ZapToll</a>** `Vendor` `JavaScript` — Pay-per-call MCP server for web pages, market prices, SEC filings, economic data, and property risk, with prepaid credits.  
   `sec-filings` `market-data` `web-reading` `pay-per-call` `remote`
 - **<a href="https://github.com/shaodianzuo-code/zeroai-mcp" target="_blank" rel="noopener noreferrer">ZeroAi MCP</a>** `TypeScript` — Read-only stdio MCP server for the ZeroAi storefront: search AI membership and CDK products, check stock, get purchase links. No orders or payments, no API key. 质保订阅，不保封号.  
   `ecommerce` `storefront` `catalog` `read-only` `stdio`

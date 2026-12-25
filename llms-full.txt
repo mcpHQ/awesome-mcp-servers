@@ -26755,8 +26755,6 @@ Pay-per-call MCP server for web pages, market prices, SEC filings, economic data
 - Backing: vendor
 - Tags: sec-filings, market-data, web-reading, pay-per-call, remote
 - Category: Finance, Commerce, and Business Apps
-- Repository: https://github.com/agrandrey-sys/zaptoll
-- License: MIT
 - Pricing: freemium
 - Transport: streamable-http
 - Auth: api-key
