@@ -24125,6 +24125,35 @@
     "backing": "vendor"
   },
   {
+    "name": "the-eye-citation-mcp",
+    "url": "https://github.com/lewis-hue/the-eye-citation-mcp",
+    "description": "Zero-key MCP server for live Crossref and OpenAlex DOI verification, retraction detection, manuscript citation auditing, and APA 7th, IEEE, and BibTeX formatting.",
+    "category": "filesystems-and-documents",
+    "language": "Python",
+    "provider": "Anagum AI",
+    "tags": [
+      "citations",
+      "doi",
+      "crossref",
+      "openalex",
+      "research"
+    ],
+    "backing": "community",
+    "repository": "https://github.com/lewis-hue/the-eye-citation-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "pip",
+      "package": "git+https://github.com/lewis-hue/the-eye-citation-mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "StayedLive",
     "url": "https://stayedlive.com/connect",
     "description": "24/7 website, competitor change, restock, and backlink takedown monitor.",

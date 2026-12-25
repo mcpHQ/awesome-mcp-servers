@@ -4,7 +4,7 @@
 
 Read and write files, convert documents, and connect to knowledge bases.
 
-58 servers.
+59 servers.
 
 - **<a href="https://getwold.com" target="_blank" rel="noopener noreferrer">3Q Tools</a>** `Vendor` `JavaScript` — Buy-once Windows PDF and Excel tools with no subscription: 36 offline PDF commands and 8 auto-calculating spreadsheet templates, each with a direct checkout link.  
   `pdf` `excel` `documents` `offline` `remote`
@@ -116,6 +116,8 @@ Read and write files, convert documents, and connect to knowledge bases.
   `knowledge-base` `nootropics` `remote` `research`
 - **<a href="https://github.com/stqnbapxao-source/structmint-b2b-automation-kit" target="_blank" rel="noopener noreferrer">StructMint Automation MCP</a>** `Vendor` `TypeScript` — MCP server for PDF table extraction and diffing, OCR, Whisper podcast transcription, bulk media WebP/R2/S3 downloads, CSV/Excel deduplication, and Google Sheets sync via Apify.  
   `pdf` `ocr` `audio` `csv` `remote`
+- **<a href="https://github.com/lewis-hue/the-eye-citation-mcp" target="_blank" rel="noopener noreferrer">the-eye-citation-mcp</a>** `Python` — Zero-key MCP server for live Crossref and OpenAlex DOI verification, retraction detection, manuscript citation auditing, and APA 7th, IEEE, and BibTeX formatting.  
+  `citations` `doi` `crossref` `openalex` `research`
 - **<a href="https://toolsthatdontupload.com/docs/mcp/" target="_blank" rel="noopener noreferrer">Tools That Don't Upload</a>** `Vendor` `JavaScript` — Hosted MCP server that runs saved PDF and office file flows, converts Korean HWP/HWPX documents to Markdown, text or DOCX, and calls data and text APIs; files are processed in memory and not stored. (<a href="https://github.com/etacbae6768-a11y/tools-that-dont-upload" target="_blank" rel="noopener noreferrer">source</a>)  
   `pdf` `hwp` `documents` `korean` `remote`
 - **<a href="https://vectosolve.com/integrations/mcp" target="_blank" rel="noopener noreferrer">VectoSolve</a>** `Vendor` `TypeScript` — Converts a PNG, JPG or WebP image into a clean SVG, DXF or EPS file for design tools, Cricut, laser cutters and CNC routers. (<a href="https://github.com/Vectosolve/vectosolve-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
