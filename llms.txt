@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1941 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1942 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1677,6 +1677,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [MARBLE.SUPPLY](https://github.com/m123k-2/marble-supply-mcp): Compare Portuguese natural stone specifications, estimate quantities and net weight, and prepare sample or quotation request links. (JavaScript, vendor)
 - [Market News API](https://github.com/takashidoyle/crypto-news-x402-examples): Hosted MCP for crypto and market news headlines with AI crypto-impact scores: free discovery tools, and news data paid per call in USDC over x402. (JavaScript, vendor)
 - [MARU Japan Hands](https://github.com/ihouse-corp/maru-japan-hands): Human services in Japan for AI agents: Japanese phone calls, reservations, shopping and on-site checks. (Python, vendor)
+- [MatchWire](https://matchwire.win/docs/mcp/): Prediction market mapping server that matches sports games across Kalshi, Polymarket, Predict.fun and SX Bet to each venue's market ID; mapping only, API key required, 14-day Starter trial. (Other, vendor)
 - [MCP Ads](https://mcp-ads.com): Read and manage Google Ads, Meta Ads, TikTok, LinkedIn and Microsoft Ads plus GA4, Search Console and Tag Manager: reports, audits and campaign edits (new campaigns start paused), over Streamable HTTP with OAuth. (Python, vendor)
 - [MCP Automation Starter](https://github.com/alborotar/mcp-automation-starter): Zero-dependency local MCP server that scores and triages B2B leads, drafts English or Korean follow-up emails for human review, and exports results to CSV. (JavaScript)
 - [MCP Price Tracker](https://www.npmjs.com/package/@theluckystrike/mcp-price-tracker): Track product prices for any product URL: current price lookup, drop tracking and alerts when a target price is hit. (TypeScript)
