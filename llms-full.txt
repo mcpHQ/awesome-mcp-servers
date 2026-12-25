@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1942 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -13407,6 +13407,22 @@ Hosted memory vault shared across the AI clients a person connects: search, save
 - Auth: oauth
 - Verified: 2026-12-09
 - Streamable HTTP endpoint: https://mcp.memoryrouter.ai/mcp
+
+### MERIDIAN
+
+Local Python symbolic and formal-verification AI kernel uniting 12 exact truth engines (ROBDD logic, causal counterfactuals, credal bounds, epistemic/temporal checks, and a live Lean 4 proof bridge) via a 17-tool stdio MCP server.
+
+- URL: https://github.com/antofallea/meridian
+- Language: Python
+- Provider: antofallea
+- Backing: community
+- Tags: formal-verification, lean4, symbolic-ai, agents, stdio
+- Category: AI, Agents, and Memory
+- License: MIT
+- Pricing: free
+- Transport: stdio
+- Auth: none
+- Install: pip git+https://github.com/antofallea/meridian.git
 
 ### MindPal
 
