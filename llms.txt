@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1941 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1942 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1077,6 +1077,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [BatchData](https://github.com/batchdataco/batchdata-mcp-server): Hosted MCP server for U.S. property data: property search, comps, owner skip tracing, and phone and address verification. OAuth 2.1 or API token. (Other, vendor)
 - [BirdieAPI](https://birdieapi.com): PGA Tour golf since 2001 plus LPGA, LIV, DP World and Korn Ferry: leaderboards, hole-by-hole scores, courses and strokes-versus-field ratings. (JavaScript, vendor)
 - [Blawgy](https://github.com/adamgusky/blawgy-mcp): Hosted SEO blog server that researches keywords, manages the content plan, writes and refreshes articles, reads Search Console traffic, and publishes to WordPress, Shopify, Webflow, Wix, Framer, Ghost or Duda via OAuth or API key. (JavaScript, vendor)
+- [Blazly MCP](https://docs.blazly.ai/docs/blazly/mcp-tools): Hosted MCP server for Blazly's SEO, GEO and AI visibility agents: site audits, keyword research, AI visibility in Google AI Overview, ChatGPT, Claude, Gemini and Grok, brand sentiment, blog writing and publishing; needs a Blazly API key. (Other, vendor)
 - [BOIM (보임)](https://github.com/kikiyop1101/boim-mcp): Hosted read-only MCP server for finding Korean businesses (2.7M+, all industries), self-registered vendor cards and traditional markets; no auth, free tier returns 5 results per tool. (Other, vendor)
 - [Bruin Cloud MCP](https://getbruin.com/docs/bruin/cloud/mcp-setup.html): Hosted MCP server for Bruin Cloud to list data pipelines, inspect runs, and trigger actions from Claude, Cursor, Claude Code, or Codex via OAuth or an access token. (Other, vendor)
 - [Bruin MCP](https://getbruin.com/docs/bruin/getting-started/bruin-mcp.html): Local MCP server in the open-source Bruin CLI that lets agents query databases, ingest data, compare tables, and build SQL and Python data pipelines. (Go, vendor)

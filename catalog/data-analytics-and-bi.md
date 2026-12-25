@@ -4,7 +4,7 @@
 
 Analytics platforms, monitoring, and business intelligence tooling.
 
-275 servers.
+276 servers.
 
 - **<a href="https://github.com/10ml-com/perfume-finder-mcp" target="_blank" rel="noopener noreferrer">10ML Perfume Finder</a>** `Vendor` `Other` — Free perfume knowledge for AI assistants: notes, accords and families for 6,000+ perfumes, similar scents and decant prices. Remote, read-only, no key.  
   `perfume` `fragrance` `reference-data` `remote`
@@ -66,6 +66,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `golf` `pga` `sports` `leaderboards` `remote`
 - **<a href="https://github.com/adamgusky/blawgy-mcp" target="_blank" rel="noopener noreferrer">Blawgy</a>** `Vendor` `JavaScript` — Hosted SEO blog server that researches keywords, manages the content plan, writes and refreshes articles, reads Search Console traffic, and publishes to WordPress, Shopify, Webflow, Wix, Framer, Ghost or Duda via OAuth or API key.  
   `seo` `blogging` `content` `wordpress` `remote`
+- **<a href="https://docs.blazly.ai/docs/blazly/mcp-tools" target="_blank" rel="noopener noreferrer">Blazly MCP</a>** `Vendor` `Other` — Hosted MCP server for Blazly's SEO, GEO and AI visibility agents: site audits, keyword research, AI visibility in Google AI Overview, ChatGPT, Claude, Gemini and Grok, brand sentiment, blog writing and publishing; needs a Blazly API key. (<a href="https://github.com/Blazly/Blazly-cursor-plugin" target="_blank" rel="noopener noreferrer">source</a>)  
+  `seo` `geo` `ai-visibility` `content` `remote`
 - **<a href="https://github.com/kikiyop1101/boim-mcp" target="_blank" rel="noopener noreferrer">BOIM (보임)</a>** `Vendor` `Other` — Hosted read-only MCP server for finding Korean businesses (2.7M+, all industries), self-registered vendor cards and traditional markets; no auth, free tier returns 5 results per tool.  
   `korea` `business-directory` `traditional-markets` `read-only`
 - **<a href="https://getbruin.com/docs/bruin/cloud/mcp-setup.html" target="_blank" rel="noopener noreferrer">Bruin Cloud MCP</a>** `Vendor` `Other` — Hosted MCP server for Bruin Cloud to list data pipelines, inspect runs, and trigger actions from Claude, Cursor, Claude Code, or Codex via OAuth or an access token.  
