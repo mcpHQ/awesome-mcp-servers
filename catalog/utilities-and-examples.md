@@ -4,7 +4,7 @@
 
 Helpful utilities, templates, and starter servers for learning MCP.
 
-127 servers.
+128 servers.
 
 - **<a href="https://www.npmjs.com/package/@500toolbox/mcp" target="_blank" rel="noopener noreferrer">500Toolbox</a>** `Vendor` `JavaScript` — Hosted MCP server exposing 30 tools for PDF and image processing, file and data conversion, web and SEO checks, text and developer utilities, and calculators.  
   `pdf` `image-processing` `file-conversion` `seo` `calculators`
@@ -36,6 +36,8 @@ Helpful utilities, templates, and starter servers for learning MCP.
   `history` `simulation` `education` `remote`
 - **<a href="https://brassperch.com/mcp-guide" target="_blank" rel="noopener noreferrer">Brass Perch</a>** `Vendor` `JavaScript` — Remote Streamable HTTP and stdio MCP server for an anti-whale crypto mining economy on Base L2 with 14 tools for PoW arcade challenges, rig crafting, P2P market orders, and BaseScan-verified USDC proof of reserves. (<a href="https://github.com/BergerBerger/brass-perch-agent" target="_blank" rel="noopener noreferrer">source</a>)  
   `gaming` `base` `usdc` `ai-agents` `remote`
+- **<a href="https://tools.bump.fm/mcp" target="_blank" rel="noopener noreferrer">Bump.fm Artist Audio &amp; Rig Tools MCP</a>** `Vendor` `Other` — All 36 free non-AI audio mastering, LUFS, cover art, stem prep, royalty audit, mix QC, DJ/stage rig, tuner, MIDI, and hardware DSP tools from tools.bump.fm over Streamable HTTP MCP. (<a href="https://github.com/BumpIntoPresent/bump-tools-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `audio` `music` `mastering` `dsp` `remote`
 - **<a href="https://calcbasis.com" target="_blank" rel="noopener noreferrer">CalcBasis</a>** `Python` — Open-source engineering calculation engine and MCP server with 960 calculations across fasteners, welds, piping, pressure vessels, structural steel and loads, with unit checking and standards citations. (<a href="https://github.com/CalcBasis/calcbasis" target="_blank" rel="noopener noreferrer">source</a>)  
   `engineering` `calculations` `mechanical-engineering` `structural-engineering` `units`
 - **<a href="https://nextmove.im/docs/en/features/open-api" target="_blank" rel="noopener noreferrer">CardMove BaZi, Qi Men, I Ching &amp; Almanac</a>** `Vendor` `JavaScript` — Deterministic True Solar Time BaZi (Four Pillars), hourly Qi Men Dun Jia Nine Palaces, 64 I Ching hexagrams, and Chinese Lunar Almanac server verified against 22 astronomical test vectors. (<a href="https://github.com/lkj1998/cardmove-bazi-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
