@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1941 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1942 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1868,6 +1868,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [A2ASearch MCP](https://github.com/tadas-github/a2asearch-mcp): Search thousands of MCP servers, agents, and CLI tools by capability. (TypeScript)
 - [AgentFEM MCP](https://github.com/haoming-luo/agentfem-mcp): Create, validate and run finite-element projects and inspect numerical results through local stdio tools, with a separately installed compatible AgentFEM scientific runtime. (Python, vendor)
 - [Airport Lounge List MCP Server](https://github.com/Airport-Lounge-List/mcp-server): Hosted server for searching 8,500+ airport lounges and checking access by card or membership. (Ruby, vendor)
+- [aivd.ai](https://aivd.ai): Official remote zero-auth MCP server for aivd.ai multi-model AI video generation (Kling 3.0, Sora 2, Veo 3.1, Hailuo 2.3, Seedance 2.0, Wan 2.6, Vidu Q3): list models, compare capabilities, estimate credit costs, and plan video workflows. (TypeScript, vendor)
 - [AlertForge](https://alertforge.ai/docs/agents): Plan, create, and export stream overlays, AI alerts, and transparent videos through a hosted service requiring an active paid subscription and generation credits. (TypeScript, vendor)
 - [Alloy MCP](https://github.com/argonrobotics-ai/alloy): Lets coding agents build and run multi-material physics simulations (rigid robots, cloth, soft bodies, sand and liquids) through local stdio tools via the alloy mcp command. (Python, vendor)
 - [Anyquery](https://github.com/julien040/anyquery): Query 40+ apps and databases with SQL from a single local binary. (Go)

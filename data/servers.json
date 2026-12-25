@@ -24125,6 +24125,32 @@
     "backing": "vendor"
   },
   {
+    "name": "aivd.ai",
+    "url": "https://aivd.ai",
+    "description": "Official remote zero-auth MCP server for aivd.ai multi-model AI video generation (Kling 3.0, Sora 2, Veo 3.1, Hailuo 2.3, Seedance 2.0, Wan 2.6, Vidu Q3): list models, compare capabilities, estimate credit costs, and plan video workflows.",
+    "category": "utilities-and-examples",
+    "language": "TypeScript",
+    "provider": "aivd.ai",
+    "tags": [
+      "video",
+      "ai-video",
+      "generative-ai",
+      "kling",
+      "remote"
+    ],
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://aivd.ai/api/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "StayedLive",
     "url": "https://stayedlive.com/connect",
     "description": "24/7 website, competitor change, restock, and backlink takedown monitor.",
