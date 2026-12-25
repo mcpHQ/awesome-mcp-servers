@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1941 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1942 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -513,6 +513,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Relay MCP](https://relay.md/mcp): Read and edit existing Markdown notes in selected Relay Cloud folders connected to Obsidian. (Other, vendor)
 - [SEAL MCP](https://seal.net/docs/mcp): Transfer large files and secrets between people and AI agents through client-side encrypted, expiring handoffs. (TypeScript, vendor)
 - [ShareMyReport](https://sharemyreport.com/connect): Turn HTML reports, proposals, and styled Markdown documents into live tracked web pages. (Other, vendor)
+- [Signal Desk](https://github.com/huntercarver24/signal-desk): Hosted MCP server with 16 tools paid per call in USDC on Base via x402: file hosting, page publishing, HTML to PDF or PNG, video clips and frames, web page capture, webhook inboxes, delayed callbacks and trend feeds. (TypeScript, vendor)
 - [Signbee MCP Server](https://github.com/signbee/mcp): Send Markdown or PDF documents for two-party electronic signing with SHA-256 cryptographic audit certificates and OTP verification. (TypeScript, vendor)
 - [SmartDrugs](https://smartdrugs.com.br/desenvolvedores/): Independent evidence-based information platform on nootropics in Brazilian Portuguese, with public read-only access and optional community tools after Google sign-in, always with confirmation in the chat. (Other)
 - [StructMint Automation MCP](https://github.com/stqnbapxao-source/structmint-b2b-automation-kit): MCP server for PDF table extraction and diffing, OCR, Whisper podcast transcription, bulk media WebP/R2/S3 downloads, CSV/Excel deduplication, and Google Sheets sync via Apify. (TypeScript, vendor)
