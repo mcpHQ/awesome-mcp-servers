@@ -26336,7 +26336,7 @@ Read-only comparison of US telehealth providers (weight loss/GLP-1, ED, TRT/HRT,
 
 ### Tronergy: TRON energy and USDT transfers
 
-Remote MCP server for live TRON energy rental prices, price history and the cost of a USDT (TRC-20) transfer, no key needed; an API key adds energy rentals and relays of transfers the user signed.
+TRON energy and USDT (TRC-20) transfers. Sign in to read your balance and orders and, within a spending limit, rent energy and relay transfers you signed. Live prices need no account: https://docs.tronergy.io/mcp.
 
 - URL: https://tronergy.io/api
 - Language: TypeScript
@@ -26346,8 +26346,8 @@ Remote MCP server for live TRON energy rental prices, price history and the cost
 - Category: Finance, Commerce, and Business Apps
 - Pricing: freemium
 - Transport: streamable-http
-- Auth: none, api-key
-- Streamable HTTP endpoint: https://docs.tronergy.io/mcp
+- Auth: oauth
+- Streamable HTTP endpoint: https://docs.tronergy.io/mcp/account
 
 ### Truo
 

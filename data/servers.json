@@ -19163,7 +19163,7 @@
   {
     "name": "Tronergy: TRON energy and USDT transfers",
     "url": "https://tronergy.io/api",
-    "description": "Remote MCP server for live TRON energy rental prices, price history and the cost of a USDT (TRC-20) transfer, no key needed; an API key adds energy rentals and relays of transfers the user signed.",
+    "description": "TRON energy and USDT (TRC-20) transfers. Sign in to read your balance and orders and, within a spending limit, rent energy and relay transfers you signed. Live prices need no account: https://docs.tronergy.io/mcp.",
     "category": "finance-commerce-and-business-apps",
     "language": "TypeScript",
     "provider": "Tronergy",
@@ -19179,11 +19179,10 @@
       "streamable-http"
     ],
     "endpoints": {
-      "streamableHttp": "https://docs.tronergy.io/mcp"
+      "streamableHttp": "https://docs.tronergy.io/mcp/account"
     },
     "auth": [
-      "none",
-      "api-key"
+      "oauth"
     ],
     "backing": "vendor"
   },

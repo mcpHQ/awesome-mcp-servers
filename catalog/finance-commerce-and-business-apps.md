@@ -784,7 +784,7 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `leads` `linkedin` `outbound` `gtm` `remote`
 - **<a href="https://mcp.treatmentswise.com/" target="_blank" rel="noopener noreferrer">TreatmentsWise MCP Server</a>** `Vendor` `TypeScript` — Read-only comparison of US telehealth providers (weight loss/GLP-1, ED, TRT/HRT, hair loss) from TreatmentsWise's independent reviews: prices, billing cycles, cancellation and refund terms, methodology. (<a href="https://github.com/madrank8/treatmentswise-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `telehealth` `comparison` `reviews` `remote`
-- **<a href="https://tronergy.io/api" target="_blank" rel="noopener noreferrer">Tronergy: TRON energy and USDT transfers</a>** `Vendor` `TypeScript` — Remote MCP server for live TRON energy rental prices, price history and the cost of a USDT (TRC-20) transfer, no key needed; an API key adds energy rentals and relays of transfers the user signed.  
+- **<a href="https://tronergy.io/api" target="_blank" rel="noopener noreferrer">Tronergy: TRON energy and USDT transfers</a>** `Vendor` `TypeScript` — TRON energy and USDT (TRC-20) transfers. Sign in to read your balance and orders and, within a spending limit, rent energy and relay transfers you signed. Live prices need no account: https://docs.tronergy.io/mcp.  
   `tron` `usdt` `energy` `fees` `remote`
 - **<a href="https://truo.com.au/docs" target="_blank" rel="noopener noreferrer">Truo</a>** `Vendor` `TypeScript` — Remote MCP that lets Australian households ask Claude or ChatGPT about their own bank accounts under the Consumer Data Right, read-only at the bank.  
   `australia` `banking` `cdr` `remote` `oauth`
