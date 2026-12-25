@@ -4,7 +4,7 @@
 
 Analytics platforms, monitoring, and business intelligence tooling.
 
-275 servers.
+276 servers.
 
 - **<a href="https://github.com/10ml-com/perfume-finder-mcp" target="_blank" rel="noopener noreferrer">10ML Perfume Finder</a>** `Vendor` `Other` — Free perfume knowledge for AI assistants: notes, accords and families for 6,000+ perfumes, similar scents and decant prices. Remote, read-only, no key.  
   `perfume` `fragrance` `reference-data` `remote`
@@ -474,6 +474,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `statistics` `open-data` `citations` `remote`
 - **<a href="https://strikerapi.com" target="_blank" rel="noopener noreferrer">StrikerAPI</a>** `Vendor` `JavaScript` — Soccer across 17 leagues: fixtures, lineups, match events with shot locations and xG, standings, Elo ratings and sportsbook odds history. (<a href="https://github.com/noahowsh/strikerapi-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `soccer` `football` `sports` `xg` `remote`
+- **<a href="https://swipeharbor.com/mcp" target="_blank" rel="noopener noreferrer">SwipeHarbor</a>** `Vendor` `TypeScript` — Hosted MCP server with 13 tools for searching 1M+ live direct-response ads across 13 networks (AppLovin/Axon, Meta, YouTube, NewsBreak, 8 Native feeds, Rumble), landing funnels, and 4-network spoken transcripts. (<a href="https://github.com/Media-Atlas-Team/swipeharbor-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `ad-intelligence` `marketing` `analytics` `direct-response` `mcp-server`
 - **<a href="https://apify.com/apifmcpfactory/taketwo-jobs-api" target="_blank" rel="noopener noreferrer">Take-Two Jobs API</a>** `Other` — Collect Take-Two job listings as JSON or CSV, with change detection and hiring reports.  
   `job-listings` `change-detection` `remote`
 - **<a href="https://apify.com/apifmcpfactory/target-jobs-api" target="_blank" rel="noopener noreferrer">Target Jobs API</a>** `Other` — Collect Target job listings as JSON or CSV, with change detection and hiring reports.  

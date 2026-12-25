@@ -4,7 +4,7 @@
 
 Helpful utilities, templates, and starter servers for learning MCP.
 
-127 servers.
+128 servers.
 
 - **<a href="https://www.npmjs.com/package/@500toolbox/mcp" target="_blank" rel="noopener noreferrer">500Toolbox</a>** `Vendor` `JavaScript` — Hosted MCP server exposing 30 tools for PDF and image processing, file and data conversion, web and SEO checks, text and developer utilities, and calculators.  
   `pdf` `image-processing` `file-conversion` `seo` `calculators`
@@ -150,6 +150,8 @@ Helpful utilities, templates, and starter servers for learning MCP.
   `parenting` `baby-tracker` `mcp-apps` `remote`
 - **<a href="https://github.com/RyanCardin15/milk-and-minutes-mcp" target="_blank" rel="noopener noreferrer">Milk &amp; Minutes Public Calculators</a>** `Vendor` `JavaScript` — Free zero-auth MCP server for CDC breast milk storage windows, AAP baby feeding amounts, freezer stash runway, illustrative pumping timetables, and wake-window planning estimates.  
   `parenting` `baby-feeding` `calculators` `remote`
+- **<a href="https://mirvio.ai/mcp" target="_blank" rel="noopener noreferrer">Mirvio Cloud Video &amp; Audio Tools</a>** `Vendor` `TypeScript` — Hosted MCP server with 8 tools for 9 cloud video/audio ad production operations (reframe, compress, metadata, creative mesh, audio mesh, frame extraction, joins) plus canonical paid video ad specs. (<a href="https://github.com/Media-Atlas-Team/mirvio-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `video-editing` `audio` `marketing` `ad-specs` `media`
 - **<a href="https://modelsalt.com" target="_blank" rel="noopener noreferrer">Model Salt</a>** `Vendor` `JavaScript` — Outside randomness for creative requests, so the same prompt gives different answers that still do what was asked. (<a href="https://github.com/modelsalt/model-salt" target="_blank" rel="noopener noreferrer">source</a>)  
   `creative` `randomness` `remote`
 - **<a href="https://movoa.ai/" target="_blank" rel="noopener noreferrer">Movoa</a>** `Vendor` `TypeScript` — Unlimited AI video generator with sound: hosted Remote MCP server for text-to-video and image-to-video with native audio via MiniMax H3, Seedance 2.5, and Veo 3.1 Fast. (<a href="https://github.com/abirhasan7636/movoa-video-skill" target="_blank" rel="noopener noreferrer">source</a>)  
