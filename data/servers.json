@@ -5046,6 +5046,33 @@
     "backing": "vendor"
   },
   {
+    "name": "Lemongraph",
+    "url": "https://www.lemongraph.dev/docs/mcp/reference",
+    "description": "Personal task manager and meeting point for daily priorities and agents: turns conversations across email and meetings into action items with exact quotes, people notes, and updates from other agents over MCP; OAuth 2.1 sign-in, free plan available.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "Lemongraph",
+    "tags": [
+      "tasks",
+      "productivity",
+      "agents",
+      "remote",
+      "oauth"
+    ],
+    "repository": "https://github.com/thegeorgekats/lemongraph-plugin",
+    "endpoints": {
+      "streamableHttp": "https://api.lemongraph.dev/mcp"
+    },
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "LinkedNav",
     "url": "https://www.linkednav.com/mcp?utm_source=mcphq&utm_medium=listing",
     "description": "Hosted MCP server for your own LinkedNav account: find leads from LinkedIn buying signals, launch outreach campaigns, write messages, and read and answer replies; OAuth or API key, free 7-day trial. Not affiliated with LinkedIn.",
