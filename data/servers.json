@@ -48497,5 +48497,38 @@
       "none"
     ],
     "backing": "vendor"
+  },
+  {
+    "name": "Suzhe AI Pricing MCP",
+    "url": "https://github.com/suzhe-ai/ai-pricing-mcp",
+    "description": "Read-only MCP server comparing live LLM API token rates (>272K context cliffs, prompt-cache break-evens), subscription plans, uptime status, and HTTP 400/429/529 error codes across major AI providers.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Python",
+    "provider": "suzhe-ai",
+    "tags": [
+      "llm-pricing",
+      "ai-api",
+      "token-cost",
+      "error-codes",
+      "remote"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/suzhe-ai/ai-pricing-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "install": {
+      "command": "uvx",
+      "package": "suzhe-ai-pricing"
+    },
+    "auth": [
+      "none"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://suzhe.ai/mcp"
+    }
   }
 ]
