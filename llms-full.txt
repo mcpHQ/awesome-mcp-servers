@@ -14877,7 +14877,7 @@ Scrape iOS App Store reviews across 150+ storefronts with deterministic 7-bucket
 
 ### AskSERP
 
-Hosted server with read-only access to your Google Search Console, Google Analytics 4 and Bing Webmaster data, plus URL inspection and PageSpeed checks; 15 free lookups, then $99 once.
+Hosted server with read-only access to your Google Search Console, Google Analytics 4 and Bing Webmaster data, plus URL inspection and PageSpeed checks; 15 free lookups, then a one-time payment.
 
 - URL: https://askserp.com/docs
 - Language: TypeScript
