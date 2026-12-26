@@ -168,7 +168,7 @@ Integrate chat, email, calendars, and team collaboration tools.
   `gmail` `email` `local` `oauth` `productivity`
 - **<a href="https://github.com/nspady/google-calendar-mcp" target="_blank" rel="noopener noreferrer">Google Calendar MCP Server</a>** `TypeScript` — View and manage Google Calendar events and schedules.  
   `calendar` `scheduling` `google`
-- **<a href="https://hail.so/mcp" target="_blank" rel="noopener noreferrer">Hail</a>** `Vendor` `Python` — Phone numbers and email inboxes for AI receptionists, support agents, outbound sales, and personal assistants, by MCP, API, and webhooks.  
+- **<a href="https://hail.so/mcp" target="_blank" rel="noopener noreferrer">Hail</a>** `Vendor` `Python` — Get an AI agent that answers calls, texts, and email.  
   `voice` `email` `receptionist` `customer-support` `sales`
 - **<a href="https://heyreagent.com/linkedin-mcp?utm_source=mcphq&amp;utm_medium=listing" target="_blank" rel="noopener noreferrer">HeyReagent</a>** `Vendor` `JavaScript` — Hosted LinkedIn MCP server for your own LinkedIn account: read the inbox, send messages and connection invitations, search people, and read profiles and posts; OAuth or API key, free plan available. Not affiliated with LinkedIn.  
   `linkedin` `sales` `remote` `oauth`

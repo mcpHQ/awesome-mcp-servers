@@ -9027,7 +9027,7 @@ View and manage Google Calendar events and schedules.
 
 ### Hail
 
-Phone numbers and email inboxes for AI receptionists, support agents, outbound sales, and personal assistants, by MCP, API, and webhooks.
+Get an AI agent that answers calls, texts, and email.
 
 - URL: https://hail.so/mcp
 - Language: Python
