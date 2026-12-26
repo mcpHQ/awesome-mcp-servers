@@ -23127,6 +23127,37 @@
     "backing": "vendor"
   },
   {
+    "name": "CondorEdge Financial Intelligence",
+    "url": "https://condoredge.com/mcp",
+    "description": "61 read-only institutional macro, 10 central-bank OIS curves, options gamma & volatility surfaces, SPX box loans, and 4-venue prediction-market fair values (Polymarket, Polymarket US, Hyperliquid, Limitless).",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Python",
+    "provider": "CondorEdge Institutional Research",
+    "tags": [
+      "finance",
+      "macro",
+      "options",
+      "volatility",
+      "central-banks",
+      "prediction-markets"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/CondorEdge/condoredge-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://condoredge.com/api/mcp"
+    },
+    "auth": [
+      "none",
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "Tentek Poster",
     "url": "https://tentekposter.ru",
     "description": "Draft, edit and publish posts on vc.ru, Habr and Dzen through a companion browser extension.",
