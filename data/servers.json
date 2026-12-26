@@ -23338,6 +23338,33 @@
     "backing": "vendor"
   },
   {
+    "name": "Business Checkup by Dostal Technology",
+    "url": "https://github.com/mdostal/business-checkup-mcp",
+    "description": "Outside-in business case study of one business: rivals, their prices, whether AI assistants name it, and what to fix first, with free quotes and site checks and paid PDF reports.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "Dostal Technology",
+    "tags": [
+      "competitor-analysis",
+      "pricing",
+      "ai-visibility",
+      "business",
+      "remote"
+    ],
+    "repository": "https://github.com/mdostal/business-checkup-mcp",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://audit.mdostal.com/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "AI CAD Hub MCP",
     "url": "https://aicadhub.com/mcp",
     "description": "Local MCP server that generates watertight STL, STEP, SVG and DXF parts, plus a hosted endpoint for CAD math, Gridfinity sizing, fastener clearances, prompt parsing, and SVG-to-DXF conversion.",
