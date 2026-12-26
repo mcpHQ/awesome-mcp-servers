@@ -28496,6 +28496,33 @@
     "backing": "vendor"
   },
   {
+    "name": "Radar MCP",
+    "url": "https://github.com/RadarDexHQ/radar-mcp",
+    "description": "Read-only token safety scans, deployer forensics, same-ticker checks and market feeds across 62 chains.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "Radar",
+    "tags": [
+      "crypto",
+      "dex",
+      "solana",
+      "token-safety"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/RadarDexHQ/radar-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://radarscreener.xyz/api/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Sourcey",
     "url": "https://sourcey.com/mcp",
     "description": "Search startup credits and offers, and inspect evidence-backed Agent Readiness report cards in Sourcey's public record.",
