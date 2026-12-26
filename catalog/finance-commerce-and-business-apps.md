@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-421 servers.
+422 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -524,6 +524,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `product-launch` `startups` `directory` `marketing` `remote`
 - **<a href="https://github.com/nowork-studio/NotFair" target="_blank" rel="noopener noreferrer">NotFair</a>** `TypeScript` — Open-source Claude Code agent skills for SEO, GEO, Google Ads, and Meta Ads, connecting to live data via Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP.  
   `seo` `google-ads` `meta-ads` `marketing`
+- **<a href="https://nova.civai.co/agent/nova" target="_blank" rel="noopener noreferrer">Nova by CIVAI</a>** `Vendor` `Other` — Hosted MCP server that connects to every Nova feature, including agents, chats, leads, outreach, ads, products and payments, and runs any of its 389 tools by name. (<a href="https://github.com/civai-technologies/nova-mcp-by-nova-civai" target="_blank" rel="noopener noreferrer">source</a>)  
+  `crm` `leads` `outreach` `ads` `remote`
 - **<a href="https://novicheck.com/api" target="_blank" rel="noopener noreferrer">NoviCheck</a>** `Vendor` `Other` — Remote MCP server with on-chain rug alarms for Pump.fun and Flap tokens (first-block bundles, linked wallet clusters, volume bots, dev sells), real versus fake volume, and evidence-backed labels for Solana wallets. (<a href="https://github.com/b-turi/novicheck-api" target="_blank" rel="noopener noreferrer">source</a>)  
   `solana` `crypto` `pump-fun` `security` `remote`
 - **<a href="https://github.com/Nyria-LLC/nyria-mcp" target="_blank" rel="noopener noreferrer">Nyria</a>** `Vendor` `Other` — Hosted server that sends trade alerts from an MCP client to Nyria Paper or a connected broker, with alert preview, order status and positions.  

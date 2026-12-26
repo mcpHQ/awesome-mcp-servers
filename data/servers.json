@@ -24289,6 +24289,36 @@
     "backing": "vendor"
   },
   {
+    "name": "Nova by CIVAI",
+    "url": "https://nova.civai.co/agent/nova",
+    "description": "Hosted MCP server that connects to every Nova feature, including agents, chats, leads, outreach, ads, products and payments, and runs any of its 389 tools by name.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "CIVAI Technologies",
+    "tags": [
+      "crm",
+      "leads",
+      "outreach",
+      "ads",
+      "remote"
+    ],
+    "repository": "https://github.com/civai-technologies/nova-mcp-by-nova-civai",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://nova.civai.co/mcp/agents/nova"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ],
+    "verified": "2026-12-26",
+    "backing": "vendor"
+  },
+  {
     "name": "Reddit Brand Presence Mapper MCP",
     "url": "https://github.com/mambalabsdev/mcp-reddit-brand-presence-mapper",
     "description": "Resolve a company domain to its subreddit and sample public mentions of the brand.",
