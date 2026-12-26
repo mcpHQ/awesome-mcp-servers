@@ -4253,7 +4253,7 @@
   {
     "name": "AskSERP",
     "url": "https://askserp.com/docs",
-    "description": "Hosted server with read-only access to your Google Search Console, Google Analytics 4 and Bing Webmaster data, plus URL inspection and PageSpeed checks; 15 free lookups, then $99 once.",
+    "description": "Hosted server with read-only access to your Google Search Console, Google Analytics 4 and Bing Webmaster data, plus URL inspection and PageSpeed checks; 15 free lookups, then a one-time payment.",
     "category": "data-analytics-and-bi",
     "language": "TypeScript",
     "provider": "AskSERP",
