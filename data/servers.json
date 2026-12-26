@@ -24958,6 +24958,31 @@
     "backing": "vendor"
   },
   {
+    "name": "Seabird",
+    "url": "https://tryseabird.com/integrations/mcp",
+    "description": "Read-only website and revenue analytics: which sources, social posts, pages and AI assistants bring visitors and paying customers.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "Seabird",
+    "tags": [
+      "web-analytics",
+      "revenue",
+      "attribution",
+      "remote"
+    ],
+    "backing": "vendor",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://tryseabird.com/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "Moordeck",
     "url": "https://moordeck.com/ai",
     "description": "Local-first isolated Chromium browser workspaces for AI agents, QA, and teams with Zero-CDP Native IPC, 12-tool Local MCP, and a 5-tool stateless remote MCP server.",

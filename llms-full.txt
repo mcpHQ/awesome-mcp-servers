@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1942 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -17797,6 +17797,21 @@ Hosted SEO MCP for project-scoped crawl, rank tracking, stored AI visibility, Co
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://mcp.screpy.com
+
+### Seabird
+
+Read-only website and revenue analytics: which sources, social posts, pages and AI assistants bring visitors and paying customers.
+
+- URL: https://tryseabird.com/integrations/mcp
+- Language: TypeScript
+- Provider: Seabird
+- Backing: vendor
+- Tags: web-analytics, revenue, attribution, remote
+- Category: Data, Analytics, and BI
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://tryseabird.com/mcp
 
 ### SearchCon
 

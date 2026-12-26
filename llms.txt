@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1941 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1942 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1258,6 +1258,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Scoopkit](https://github.com/nateslabach/scoopkit-mcp): Hosted AI-industry news server: returns each story once as a taxonomy-classified event with sources and correction history; no key needed to start, Pro adds semantic search. (Python, vendor)
 - [ScraperSocial](https://scrapersocial.com/mcp/): Read-only tools for public social media data: profiles, posts, comments, search, reviews and video transcripts from TikTok, Instagram, LinkedIn, X, Reddit and 30+ platforms. (TypeScript, vendor)
 - [Screpy SEO MCP](https://screpy.com/feature/seo-mcp/): Hosted SEO MCP for project-scoped crawl, rank tracking, stored AI visibility, Core Web Vitals, and uptime data via OAuth. (Other, vendor)
+- [Seabird](https://tryseabird.com/integrations/mcp): Read-only website and revenue analytics: which sources, social posts, pages and AI assistants bring visitors and paying customers. (TypeScript, vendor)
 - [SearchCon](https://searchcon.co/INSTALL.md): Read a site owner's Google Search Console, Google Analytics 4, Bing Webmaster Tools, and page speed data. (Python, vendor)
 - [Sears William U.S. Healthcare Costs](https://github.com/searswilliam/healthcare-costs-mcp): Read-only MCP server for published U.S. healthcare costs, including drug prices, Medicare procedure costs, hospital profiles, Marketplace networks, and denial rates. (Other, vendor)
 - [Semrush Domain Metrics MCP](https://github.com/mambalabsdev/mcp-semrush-domain-metrics): Return public Semrush traffic and authority metrics for a domain as rows. (TypeScript, vendor)

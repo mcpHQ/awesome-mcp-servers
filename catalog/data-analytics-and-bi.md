@@ -4,7 +4,7 @@
 
 Analytics platforms, monitoring, and business intelligence tooling.
 
-275 servers.
+276 servers.
 
 - **<a href="https://github.com/10ml-com/perfume-finder-mcp" target="_blank" rel="noopener noreferrer">10ML Perfume Finder</a>** `Vendor` `Other` — Free perfume knowledge for AI assistants: notes, accords and families for 6,000+ perfumes, similar scents and decant prices. Remote, read-only, no key.  
   `perfume` `fragrance` `reference-data` `remote`
@@ -428,6 +428,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `social-media` `scraping` `transcripts` `remote` `oauth`
 - **<a href="https://screpy.com/feature/seo-mcp/" target="_blank" rel="noopener noreferrer">Screpy SEO MCP</a>** `Vendor` `Other` — Hosted SEO MCP for project-scoped crawl, rank tracking, stored AI visibility, Core Web Vitals, and uptime data via OAuth.  
   `seo` `analytics` `ai-visibility` `remote` `oauth`
+- **<a href="https://tryseabird.com/integrations/mcp" target="_blank" rel="noopener noreferrer">Seabird</a>** `Vendor` `TypeScript` — Read-only website and revenue analytics: which sources, social posts, pages and AI assistants bring visitors and paying customers.  
+  `web-analytics` `revenue` `attribution` `remote`
 - **<a href="https://searchcon.co/INSTALL.md" target="_blank" rel="noopener noreferrer">SearchCon</a>** `Vendor` `Python` — Read a site owner's Google Search Console, Google Analytics 4, Bing Webmaster Tools, and page speed data. (<a href="https://github.com/ninecatlife/searchcon-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `seo` `analytics` `search-console` `remote`
 - **<a href="https://github.com/searswilliam/healthcare-costs-mcp" target="_blank" rel="noopener noreferrer">Sears William U.S. Healthcare Costs</a>** `Vendor` `Other` — Read-only MCP server for published U.S. healthcare costs, including drug prices, Medicare procedure costs, hospital profiles, Marketplace networks, and denial rates.  
