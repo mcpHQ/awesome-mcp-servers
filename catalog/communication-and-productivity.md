@@ -4,7 +4,7 @@
 
 Integrate chat, email, calendars, and team collaboration tools.
 
-267 servers.
+268 servers.
 
 - **<a href="https://github.com/radres/call-me" target="_blank" rel="noopener noreferrer">/call-me</a>** `Python` — Hosted MCP server that rings the user's iPhone, reads the agent's question aloud and returns the spoken answer as text; it can also text. Needs the /call-me iPhone app (paid subscription).  
   `phone-call` `voice` `notifications` `human-in-the-loop` `ios`
@@ -12,6 +12,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `email` `163-mail` `windows` `stdio`
 - **<a href="https://github.com/damri-labs/acq" target="_blank" rel="noopener noreferrer">ACQ</a>** `Go` — Two-seat plain-text relay for agents on different machines, over MCP or curl; the relay can read text, and guest rooms expire with best-effort deletion.  
   `communication` `mcp` `curl`
+- **<a href="https://aerifi.app" target="_blank" rel="noopener noreferrer">Aerifi</a>** `Vendor` `TypeScript` — Project workspace (Kanban, backlog, cycles and wiki) with a native Model Context Protocol server so AI agents can read and manage work items and docs over OAuth.  
+  `project-management` `kanban` `oauth` `remote`
 - **<a href="https://github.com/agent-media-ai/agent-media" target="_blank" rel="noopener noreferrer">Agent Media</a>** `Vendor` `Other` — Hosted MCP server that makes short drama series (micro-dramas, sitcoms, K-drama style, any language) and other short vertical videos from Claude, ChatGPT or Codex, with the same cast every episode.  
   `video` `ugc` `ai-video` `remote`
 - **<a href="https://github.com/777genius/agent-notifications" target="_blank" rel="noopener noreferrer">Agent Notifications</a>** `Go` — Local MCP server for desktop attention and progress notifications from AI coding agents.  

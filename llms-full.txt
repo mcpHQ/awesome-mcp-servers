@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1942 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -7880,6 +7880,21 @@ Two-seat plain-text relay for agents on different machines, over MCP or curl; th
 - Tags: communication, mcp, curl
 - Category: Communication and Productivity
 - License: MIT
+
+### Aerifi
+
+Project workspace (Kanban, backlog, cycles and wiki) with a native Model Context Protocol server so AI agents can read and manage work items and docs over OAuth.
+
+- URL: https://aerifi.app
+- Language: TypeScript
+- Provider: Aerifi
+- Backing: vendor
+- Tags: project-management, kanban, oauth, remote
+- Category: Communication and Productivity
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://app.aerifi.app/mcp
 
 ### Agent Media
 
