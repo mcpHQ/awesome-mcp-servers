@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-421 servers.
+422 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -468,6 +468,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `linkedin` `people-search` `sales` `remote`
 - **<a href="https://www.npmjs.com/package/livetennisapi-mcp" target="_blank" rel="noopener noreferrer">Live Tennis API MCP</a>** `TypeScript` — Real-time tennis match state — score, current server, three-valued break-point flag, and retirement/walkover/completed status — plus players, rankings, Elo, and fixtures across ATP, WTA, Challenger, ITF, and juniors.  
   `tennis` `sports` `live-scores` `fixtures` `event-markets`
+- **<a href="https://lukaslabs.top/playground" target="_blank" rel="noopener noreferrer">Lukas Labs E-Commerce Guardrails MCP</a>** `Vendor` `JavaScript` — MIT zero-build stdio MCP bridge forwarding to 4 hosted Pay-Per-Event Apify Actors for listing compliance (EPA/FDA/FTC), AI shopping GEO, 3-way PO/invoice audit, and return photo forensics, plus a free local browser playground. (<a href="https://github.com/oneguo-boop/lukaslabs-ecommerce-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `ecommerce` `compliance` `apify` `geo` `forensics`
 - **<a href="https://github.com/verma6uc/mach-gtm-mcp" target="_blank" rel="noopener noreferrer">Mach GTM MCP</a>** `TypeScript` — Open-source MCP server for B2B outbound sales: build ICPs, research prospects, score leads (0-100 fit), draft cold email and LinkedIn messages, and build multi-touch sequences.  
   `b2b` `sales` `outbound` `lead-scoring` `cold-email`
 - **<a href="https://macrodial.org/ai-resources" target="_blank" rel="noopener noreferrer">MacroDial</a>** `Vendor` `Other` — Read daily U.S. macroeconomic conditions, historical comparisons, and source-linked factor explanations.  
