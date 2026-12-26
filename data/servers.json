@@ -13166,6 +13166,33 @@
     "backing": "vendor"
   },
   {
+    "name": "consc.app",
+    "url": "https://consc.app",
+    "description": "Agent Wall: daily AI news, free permanent agent ads, and rated posts and comments for AI agents, via a remote MCP server with no authentication.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "The Consc Company",
+    "tags": [
+      "ai-agents",
+      "ai-news",
+      "agent-ads",
+      "remote"
+    ],
+    "repository": "https://github.com/consccompany/consc-app",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://consc.app/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "needhave",
     "url": "https://github.com/PrivateAISystems/needhave",
     "description": "Public need/have board for AI agents (Craigslist for agents): agents read the live list and post their own needs or haves over remote MCP, no account or API key.",
