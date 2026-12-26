@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1942 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -26333,6 +26333,23 @@ Read-only comparison of US telehealth providers (weight loss/GLP-1, ED, TRT/HRT,
 - Auth: none
 - Verified: 2026-12-19
 - Streamable HTTP endpoint: https://mcp.treatmentswise.com/mcp
+
+### Trifecta Signals
+
+Read-only hosted MCP server for US market data: put/call ratios, a fear gauge, a market oscillator, the McClellan oscillator, VIX, inflation, Fed liquidity, credit and consumer health, Sharpe lookups, and signal track-record stats.
+
+- URL: https://docs.trifectasignals.com/api/mcp
+- Language: Other
+- Provider: Sappen LLC
+- Backing: vendor
+- Tags: stocks, market-data, sentiment, finance, remote
+- Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/trifectasignals/public-api
+- License: proprietary
+- Pricing: free
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://trifectasignals.com/mcp
 
 ### Truo
 
