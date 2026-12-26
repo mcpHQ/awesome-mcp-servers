@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1942 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -19050,6 +19050,22 @@ Hosted MCP server for Malaysian federal and state legislation (English and Malay
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://mylaw.my/mcp
+
+### Orbid Cross-Border Legal MCP
+
+Zero-dependency stdio MCP server and CLI exposing 20 bilingual (EN/ZH) B2B contract templates, 20 primary-source statutory checklists across 8 jurisdictions, and the 2026 Cross-Border Legal Benchmark dataset.
+
+- URL: https://github.com/lui8998/cross-border-legal-playbooks
+- Language: JavaScript
+- Provider: Orbid Legal
+- Backing: vendor
+- Tags: legal, contracts, compliance, cross-border, stdio
+- Category: Legal and Court Data
+- License: MIT
+- Pricing: free
+- Transport: stdio
+- Auth: none
+- Install: node ./mcp/server.mjs
 
 ### Pandex
 
