@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-421 servers.
+422 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -662,6 +662,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `seo` `audit` `marketing` `remote` `oauth`
 - **<a href="https://github.com/ozko00/setsuzei" target="_blank" rel="noopener noreferrer">setsuzei</a>** `TypeScript` — Local server that estimates Japanese income tax and resident tax for tax year 2026, including the furusato nozei limit, iDeCo, blue-return, medical and life insurance deductions, with results in Japanese or English.  
   `tax` `japan` `finance` `furusato-nozei` `local`
+- **<a href="https://shamaon.com/connect/claude" target="_blank" rel="noopener noreferrer">Shamaon</a>** `Vendor` `Other` — Finds B2B leads that show a dated buying signal, with the source quoted and linked, grades them, and keeps the outreach plan and pipeline.  
+  `leads` `sales` `prospecting` `remote`
 - **<a href="https://shipfunnels.app/connect" target="_blank" rel="noopener noreferrer">ShipFunnels</a>** `Vendor` `Other` — Hosted MCP server that lets AI agents build, publish and analyse sales funnels with checkout, upsells, CRM, email sequences and A/B tests.  
   `sales-funnels` `marketing` `ecommerce` `remote` `oauth`
 - **<a href="https://nobi.ai/shop" target="_blank" rel="noopener noreferrer">Shop Nobi</a>** `Vendor` `Java` — Read-only product search across independent stores and exact-topic shopping page lookup; purchases happen on merchant sites, where some links may earn Nobi a commission.  
