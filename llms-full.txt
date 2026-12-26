@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1942 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -14874,6 +14874,22 @@ Scrape iOS App Store reviews across 150+ storefronts with deterministic 7-bucket
 - Repository: https://github.com/little7-qaq/app-store-reviews-pain-analyzer
 - License: MIT
 - Pricing: free
+
+### AskSERP
+
+Hosted server with read-only access to your Google Search Console, Google Analytics 4 and Bing Webmaster data, plus URL inspection and PageSpeed checks; 15 free lookups, then $99 once.
+
+- URL: https://askserp.com/docs
+- Language: TypeScript
+- Provider: AskSERP
+- Backing: vendor
+- Tags: seo, google-search-console, analytics, remote, oauth
+- Category: Data, Analytics, and BI
+- License: proprietary
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://mcp.askserp.com/mcp
 
 ### ats-jobs-mcp
 
