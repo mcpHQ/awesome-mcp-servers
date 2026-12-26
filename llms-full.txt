@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1942 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -2578,6 +2578,21 @@ Start, seed, clock, inspect and diff local stateful simulators of real APIs such
 - Backing: vendor
 - Tags: testing, simulators, api-mocking, agents
 - Category: Developer Tools and Code Intelligence
+
+### SafeCLI
+
+Checks public DNS and website entry after deployment without a key, with scoped OAuth for paid monitoring of DNS-verified hosts.
+
+- URL: https://safecli.org/docs/agents
+- Language: JavaScript
+- Provider: SafeCLI
+- Backing: vendor
+- Tags: deployment, dns, https, monitoring
+- Category: Developer Tools and Code Intelligence
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: none, oauth
+- Streamable HTTP endpoint: https://safecli.org/mcp
 
 ### SanctionsKit Developer MCP
 
