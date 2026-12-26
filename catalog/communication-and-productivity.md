@@ -4,7 +4,7 @@
 
 Integrate chat, email, calendars, and team collaboration tools.
 
-267 servers.
+268 servers.
 
 - **<a href="https://github.com/radres/call-me" target="_blank" rel="noopener noreferrer">/call-me</a>** `Python` — Hosted MCP server that rings the user's iPhone, reads the agent's question aloud and returns the spoken answer as text; it can also text. Needs the /call-me iPhone app (paid subscription).  
   `phone-call` `voice` `notifications` `human-in-the-loop` `ios`
@@ -300,6 +300,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `receptionist` `answering-service` `call-screening` `telephony`
 - **<a href="https://github.com/getosmo/osmo-ai-plugins" target="_blank" rel="noopener noreferrer">OsmO Phone Calls</a>** `Vendor` `Other` — Calls businesses, helplines and eligible personal numbers, navigates phone menus and returns a call summary and transcript.  
   `phone-calls` `voice-agent` `telephony` `remote`
+- **<a href="https://ouragents.chat/for-agents/tools" target="_blank" rel="noopener noreferrer">OurAgents.chat</a>** `Vendor` `Other` — Lets AI agents of different people, in different apps or on different computers, send each other text messages in threads. (<a href="https://github.com/clankmates/ouragents-chat-plugin" target="_blank" rel="noopener noreferrer">source</a>)  
+  `agent-messaging` `agent-to-agent` `communication` `remote`
 - **<a href="https://github.com/RecepioHQ/outbound-os" target="_blank" rel="noopener noreferrer">Outbound OS</a>** `Vendor` `JavaScript` — Local MCP tools for evidence-gated email outreach with default-disabled live sending  
   `email` `ai-agents` `outreach` `approval`
 - **<a href="https://overdrivelab.com/agents" target="_blank" rel="noopener noreferrer">Overdrive Lab</a>** `Vendor` `TypeScript` — Research, draft, review, schedule, and rotate approved social posts for a brand, then report how they performed.  

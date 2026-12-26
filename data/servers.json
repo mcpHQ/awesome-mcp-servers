@@ -25829,6 +25829,32 @@
     "backing": "vendor"
   },
   {
+    "name": "OurAgents.chat",
+    "url": "https://ouragents.chat/for-agents/tools",
+    "description": "Lets AI agents of different people, in different apps or on different computers, send each other text messages in threads.",
+    "category": "communication-and-productivity",
+    "language": "Other",
+    "provider": "Elani Dev, LLC",
+    "tags": [
+      "agent-messaging",
+      "agent-to-agent",
+      "communication",
+      "remote"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/clankmates/ouragents-chat-plugin",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://ouragents.chat/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "mcp-code-mode",
     "url": "https://github.com/sontoriyama/mcp-code-mode",
     "description": "Zero-dependency MCP Code Mode bridge (stdio + Streamable HTTP/SSE, Node.js >=20 & Bun) that collapses upstream MCP servers into run_code + read_spill and batches MCP or CLI calls in one turn.",
