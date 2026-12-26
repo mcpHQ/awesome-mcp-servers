@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1941 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1942 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -237,6 +237,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Spinnaker MCP Server](https://github.com/GeiserX/spinnaker-mcp): Read and operate a Spinnaker instance through its Gate API: 37 tools for applications, pipelines, executions, deployment strategies, and infrastructure, plus a read-only toolset. (Go)
 - [SrcLog](https://github.com/srclogcom/srclog-mcp): Search open-source GitHub repositories, find alternatives to any project, browse curated topics, and rank top developers and organizations by language and country. (PHP, vendor)
 - [SURESOFT CT](https://apps.suresofttech.com/ct/): Read-only remote MCP server that answers questions about Suresoft CT, a C/C++ unit and integration testing tool, from its official product page, citing source URLs. (JavaScript, vendor)
+- [Suzhe AI Pricing MCP](https://github.com/suzhe-ai/ai-pricing-mcp): Read-only MCP server comparing live LLM API token rates (>272K context cliffs, prompt-cache break-evens), subscription plans, uptime status, and HTTP 400/429/529 error codes across major AI providers. (Python, vendor)
 - [Tavero](https://github.com/baccaraaa/tavero): Scans a running React 19 app (Vite or Next.js) for UI drift in buttons, cards, colors, and spacing, and returns fixes with file and line references to the coding agent. (TypeScript)
 - [Tech Stack Detector MCP](https://apify.com/publicrecords/tech-stack-detector): Find what any website is built with: CMS, frameworks, analytics, CDN, hosting and more, with evidence for each match. (JavaScript)
 - [Tekyous](https://tekyous.dev/mcp): Read-only search and comparison over a scored developer tools catalogue and curated tech stacks, with stack recommendations and tech stack diagrams that open editable in the Tekyous builder. (Python, vendor)
