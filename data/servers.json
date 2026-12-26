@@ -29822,6 +29822,29 @@
     "backing": "vendor"
   },
   {
+    "name": "rstream",
+    "url": "https://rstream.io/docs/integrations/agent-native",
+    "description": "Inspect tunnel projects and WebTTY servers, or use the local CLI to call MCP tools on a remote device through a private tunnel.",
+    "category": "cloud-and-infrastructure",
+    "language": "Go",
+    "provider": "rstream",
+    "tags": [
+      "tunnels",
+      "remote-access",
+      "webtty",
+      "device-management"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/rstreamlabs/rstream-go",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://rstream.io/api/mcp"
+    }
+  },
+  {
     "name": "Riemann Wiki",
     "url": "https://riemann.wiki/about",
     "description": "Track claimed Riemann Hypothesis proof status, independent verifications, mathematician reactions, and daily updates.",
