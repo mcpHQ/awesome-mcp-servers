@@ -14727,6 +14727,35 @@
     "backing": "community"
   },
   {
+    "name": "SwapRail",
+    "url": "https://swaprail.aiutino-sfida.workers.dev",
+    "description": "Non-custodial DEX swap aggregator for AI agents: best-route quotes and unsigned swap transactions across 10 EVM chains, with an optional TxGuard pre-sign safety check.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "tags": [
+      "defi",
+      "swap",
+      "crypto",
+      "evm",
+      "x402"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://swaprail.aiutino-sfida.workers.dev/mcp"
+    },
+    "repository": "https://github.com/idioma/swaprail",
+    "provider": "idioma",
+    "backing": "vendor",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Lead Scorer",
     "url": "https://lead-scorer.com/mcp-server",
     "description": "Monitor market posts, prepare content, schedule approved LinkedIn posts, qualify prospects, and track opportunities.",
