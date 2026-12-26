@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-421 servers.
+422 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -152,6 +152,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `finance` `backtesting` `statistics` `quant` `remote`
 - **<a href="https://aicarvideo.com/mcp/" target="_blank" rel="noopener noreferrer">Car Listing Check</a>** `Vendor` `TypeScript` — Checks a vehicle listing you supply and returns a 0-100 completeness score, missing fields and prioritised fixes, plus listing checklists for Germany, the US, the UK or a generic market. (<a href="https://github.com/TRW123123/car-listing-check-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `automotive` `car-dealer` `listings` `checklist` `remote`
+- **<a href="https://carbium.sh/sdk/mcp" target="_blank" rel="noopener noreferrer">Carbium MCP</a>** `Vendor` `TypeScript` — Solana RPC and DAS reads, swap quotes and prices, unsigned swap and DCA transactions, token data and account usage from Carbium; it never signs or sends a transaction. (<a href="https://github.com/carbium-sh/carbium-js" target="_blank" rel="noopener noreferrer">source</a>)  
+  `solana` `rpc` `blockchain` `swap`
 - **<a href="https://cardweather.com/developers.html" target="_blank" rel="noopener noreferrer">Card Weather</a>** `Vendor` `Other` — Hosted MCP server with dated, sourced rules for crypto debit and credit cards: fees, FX, cashback, limits, countries and recent changes. (<a href="https://github.com/hello-zveno/card-weather-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `crypto` `cards` `fintech` `remote`
 - **<a href="https://api.carsxe.com" target="_blank" rel="noopener noreferrer">CarsXE</a>** `Vendor` `TypeScript` — Vehicle data for AI agents: VIN decoding, international VIN, license plate decoding, specs, market value, history, recalls, lien and theft checks, images, and OBD code diagnosis. (<a href="https://github.com/carsxe/carsxe-mcp-server" target="_blank" rel="noopener noreferrer">source</a>)  

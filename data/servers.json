@@ -16360,6 +16360,35 @@
     "backing": "vendor"
   },
   {
+    "name": "Carbium MCP",
+    "url": "https://carbium.sh/sdk/mcp",
+    "description": "Solana RPC and DAS reads, swap quotes and prices, unsigned swap and DCA transactions, token data and account usage from Carbium; it never signs or sends a transaction.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "Carbium",
+    "tags": [
+      "solana",
+      "rpc",
+      "blockchain",
+      "swap"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/carbium-sh/carbium-js",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@carbium/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ]
+  },
+  {
     "name": "CryptoKeyhole",
     "url": "https://cryptokeyhole.com/mcp/",
     "description": "Read-only crypto market and on-chain data for Bitcoin, Ethereum and more, with on-chain metrics calculated from its own full nodes; free data needs no account or API key.",
