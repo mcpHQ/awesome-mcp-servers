@@ -4,7 +4,7 @@
 
 Court records, legal research, case search, and judicial workflow data.
 
-25 servers.
+26 servers.
 
 - **<a href="https://yellowstake.com/tools/agent-desk" target="_blank" rel="noopener noreferrer">Agent Desk</a>** `Vendor` `JavaScript` — Checks whether a US insurance lead can be called, autodialed or texted now, citing TCPA, Do Not Call and state calling-hours rules. (<a href="https://github.com/yellowstake/agent-desk" target="_blank" rel="noopener noreferrer">source</a>)  
   `tcpa` `compliance` `insurance` `telemarketing` `remote`
@@ -40,6 +40,8 @@ Court records, legal research, case search, and judicial workflow data.
   `immigration` `visa` `spain` `schengen` `remote`
 - **<a href="https://mylaw.my/legal-ai" target="_blank" rel="noopener noreferrer">MyLaw.my</a>** `Vendor` `Other` — Hosted MCP server for Malaysian federal and state legislation (English and Malay) and judgments with section-level reads, statutory definitions, and official source links. (<a href="https://github.com/Aturio/aturio-readers" target="_blank" rel="noopener noreferrer">source</a>)  
   `legal` `malaysia` `legislation` `judgments` `remote`
+- **<a href="https://github.com/orbidlegal/cross-border-legal-playbooks" target="_blank" rel="noopener noreferrer">Orbid Cross-Border Legal MCP</a>** `Vendor` `JavaScript` — Zero-dependency stdio MCP server and CLI exposing 20 bilingual (EN/ZH) B2B contract templates, 20 primary-source statutory checklists across 8 jurisdictions, and the 2026 Cross-Border Legal Benchmark dataset.  
+  `legal` `contracts` `compliance` `cross-border` `stdio`
 - **<a href="https://www.pandex.io/docs" target="_blank" rel="noopener noreferrer">Pandex</a>** `Vendor` `Python` — Official legislation and case law for AI agents (EU, UK, DE, FR, ES, NL, AT, CH and more): every past version with dates, citations linked to the passage. Remote MCP, free tier. (<a href="https://github.com/pandex-io/pandex-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `legal` `legislation` `case-law` `citations` `streamable-http`
 - **<a href="https://pasal.id/en/hubungkan" target="_blank" rel="noopener noreferrer">Pasal.id</a>** `Vendor` `Python` — Hosted MCP server for 200,000+ Indonesian national and regional regulations (4.2M+ articles) and Constitutional Court decisions with force status and official source links. (<a href="https://github.com/Aturio/pasal-id-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
