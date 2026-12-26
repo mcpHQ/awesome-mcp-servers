@@ -28302,6 +28302,37 @@
     "verified": "2026-12-19"
   },
   {
+    "name": "Purili Search",
+    "url": "https://www.npmjs.com/package/@purili/mcp-server",
+    "description": "Read-only web search and stored page context from an independent web index, with no API key required.",
+    "category": "browsers-search-and-web-automation",
+    "language": "TypeScript",
+    "provider": "Purili",
+    "tags": [
+      "search",
+      "web",
+      "research",
+      "rag"
+    ],
+    "backing": "vendor",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://puri.li/mcp"
+    },
+    "install": {
+      "command": "npx",
+      "package": "@purili/mcp-server"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Snowflake MCP Server",
     "url": "https://github.com/Snowflake-Labs/mcp",
     "description": "Query Snowflake warehouses and manage data platform resources.",

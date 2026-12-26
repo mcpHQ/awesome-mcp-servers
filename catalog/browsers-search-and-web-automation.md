@@ -4,7 +4,7 @@
 
 Browse the web, scrape content, search, and automate browser interactions.
 
-193 servers.
+194 servers.
 
 - **<a href="https://github.com/2captcha/2captcha-mcp" target="_blank" rel="noopener noreferrer">2Captcha MCP</a>** `Vendor` `JavaScript` — Scrape pages past anti-bot protection, parse marketplaces into JSON, automate a browser, and solve CAPTCHAs.  
   `scraping` `web` `browser-automation` `captcha`
@@ -268,6 +268,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `proxies` `web-scraping` `data-collection` `remote`
 - **<a href="https://github.com/merajmehrabi/puppeteer-mcp-server" target="_blank" rel="noopener noreferrer">Puppeteer MCP Server</a>** `TypeScript` — Headless Chrome automation using Puppeteer for scraping and testing.  
   `puppeteer` `browser` `scraping`
+- **<a href="https://www.npmjs.com/package/@purili/mcp-server" target="_blank" rel="noopener noreferrer">Purili Search</a>** `Vendor` `TypeScript` — Read-only web search and stored page context from an independent web index, with no API key required.  
+  `search` `web` `research` `rag`
 - **<a href="https://github.com/masakaai/rea-captcha" target="_blank" rel="noopener noreferrer">rea-captcha</a>** `Vendor` `TypeScript` — MCP server that completes authorized test or owned verification flows in an agent's existing Playwright or CDP session, then resumes after fresh server validation.  
   `browser-automation` `agent-completion` `playwright` `cdp` `verification`
 - **<a href="https://recordhtml.com/mcp" target="_blank" rel="noopener noreferrer">RecordHTML</a>** `Vendor` `TypeScript` — Record public web pages or HTML5 creatives (banners, ads, animations) to MP4, WebM or GIF in a real browser and get a signed video link; remote Streamable HTTP with OAuth 2.1 or an API key.  
