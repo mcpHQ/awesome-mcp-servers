@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1942 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -22732,6 +22732,20 @@ Read-only bilingual finance news server covering China and global markets with h
 - Auth: none
 - Verified: 2026-12-02
 - Streamable HTTP endpoint: https://finhot.wangdada8208.xyz/api/mcp
+
+### Fintel
+
+Stock research data for AI assistants: short interest, insider trades, institutional ownership and 13F holdings, options flow, and analyst estimates.
+
+- URL: https://mcp.fintel.io
+- Language: Java
+- Provider: Fintel
+- Backing: vendor
+- Tags: market-data, stock-research, institutional-ownership
+- Category: Finance, Commerce, and Business Apps
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://mcp.fintel.io/mcp
 
 ### Firmkit
 
