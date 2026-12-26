@@ -4,7 +4,7 @@
 
 Helpful utilities, templates, and starter servers for learning MCP.
 
-127 servers.
+128 servers.
 
 - **<a href="https://www.npmjs.com/package/@500toolbox/mcp" target="_blank" rel="noopener noreferrer">500Toolbox</a>** `Vendor` `JavaScript` — Hosted MCP server exposing 30 tools for PDF and image processing, file and data conversion, web and SEO checks, text and developer utilities, and calculators.  
   `pdf` `image-processing` `file-conversion` `seo` `calculators`
@@ -26,6 +26,8 @@ Helpful utilities, templates, and starter servers for learning MCP.
   `unit-conversion` `text-analysis` `readability` `accessibility` `color`
 - **<a href="https://askingfate.com/mcp-integration" target="_blank" rel="noopener noreferrer">AskingFate</a>** `Vendor` `Other` — Deterministic Western, Vedic (Lahiri), Chinese BaZi (true solar time), and Thai Suriyayat astrology charts on a NASA JPL DE440s ephemeris plus 78-card Rider-Waite tarot, synastry, and auspicious calendars. (<a href="https://github.com/askingfate/askingfate-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `astrology` `tarot` `bazi` `ephemeris`
+- **<a href="https://atlavoy.com/for-agents" target="_blank" rel="noopener noreferrer">Atlavoy</a>** `Vendor` `JavaScript` — Zero-auth Remote MCP server & Node.js Stdio bridge for Southeast Asia snorkeling, PADI/AIDA diving, 4K underwater shoots, 12-month monsoon visibility, transparent USD/EUR/THB quotes & mixed-group boat plans. (<a href="https://github.com/shijie617/atlavoy-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `travel` `diving` `southeast-asia` `remote` `zero-auth`
 - **<a href="https://actnow.dev/audiosmith" target="_blank" rel="noopener noreferrer">AudioSmith</a>** `Go` — Local Apple Silicon (MLX) macOS app and built-in MCP server for text-to-speech, voice cloning, multi-speaker stories, audiobooks, dubbing, and transcription. (<a href="https://github.com/hehehai/AudioSmith" target="_blank" rel="noopener noreferrer">source</a>)  
   `tts` `voice-cloning` `audio` `transcription` `macos`
 - **<a href="https://biggervs.com/.well-known/mcp.json" target="_blank" rel="noopener noreferrer">Bigger vs Measurements</a>** `Vendor` `TypeScript` — Search real-world dimensions, read the original measurement source and scope, or compare two objects using published data.  

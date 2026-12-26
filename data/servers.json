@@ -1,5 +1,32 @@
 [
   {
+    "name": "Atlavoy",
+    "url": "https://atlavoy.com/for-agents",
+    "description": "Zero-auth Remote MCP server & Node.js Stdio bridge for Southeast Asia snorkeling, PADI/AIDA diving, 4K underwater shoots, 12-month monsoon visibility, transparent USD/EUR/THB quotes & mixed-group boat plans.",
+    "category": "utilities-and-examples",
+    "language": "JavaScript",
+    "provider": "Atlavoy",
+    "tags": [
+      "travel",
+      "diving",
+      "southeast-asia",
+      "remote",
+      "zero-auth"
+    ],
+    "repository": "https://github.com/shijie617/atlavoy-mcp",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://atlavoy.com/api/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Yirla",
     "url": "https://github.com/sschnaars/yirla-mcp",
     "description": "AI paid media analyst: competitor ad intelligence across over 20 million advertisers plus read-only analysis of your LinkedIn, Google, Meta, Reddit, TikTok, and OpenAI ad accounts.",

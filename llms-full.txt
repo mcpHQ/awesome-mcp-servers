@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1942 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -26968,6 +26968,21 @@ Deterministic Western, Vedic (Lahiri), Chinese BaZi (true solar time), and Thai 
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://mcp.askingfate.com/mcp
+
+### Atlavoy
+
+Zero-auth Remote MCP server & Node.js Stdio bridge for Southeast Asia snorkeling, PADI/AIDA diving, 4K underwater shoots, 12-month monsoon visibility, transparent USD/EUR/THB quotes & mixed-group boat plans.
+
+- URL: https://atlavoy.com/for-agents
+- Language: JavaScript
+- Provider: Atlavoy
+- Backing: vendor
+- Tags: travel, diving, southeast-asia, remote, zero-auth
+- Category: Utilities and Examples
+- Repository: https://github.com/shijie617/atlavoy-mcp
+- Transport: streamable-http, stdio
+- Auth: none
+- Streamable HTTP endpoint: https://atlavoy.com/api/mcp
 
 ### AudioSmith
 
