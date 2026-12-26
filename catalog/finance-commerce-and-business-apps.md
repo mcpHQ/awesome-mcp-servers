@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-421 servers.
+422 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -758,6 +758,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `consumer-fees` `return-policies` `retail` `offline`
 - **<a href="https://teraads.co/connect" target="_blank" rel="noopener noreferrer">Tera Ads</a>** `Vendor` `Python` — Meta Ads from Claude, ChatGPT, Cursor or Claude Code with approval before changes, undo for pauses and budgets, and Shopify profit after returns.  
   `meta-ads` `advertising` `shopify` `ecommerce` `remote`
+- **<a href="https://terrycalls.com/developers?utm_source=mcphq&amp;utm_campaign=mcp" target="_blank" rel="noopener noreferrer">TerryCalls</a>** `Vendor` `Other` — Remote MCP server for live Up or Down markets on Polymarket US and Kalshi: Terry's Bitcoin calls and their public record, plus coins, gold, silver, oil and gas. Read-only. Not affiliated with Polymarket or Kalshi. (<a href="https://github.com/mfk0402/terrycalls-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `prediction-markets` `polymarket` `kalshi` `bitcoin` `remote`
 - **<a href="https://testedpromos.com/mcp/" target="_blank" rel="noopener noreferrer">TestedPromos</a>** `Vendor` `Other` — Hosted, read-only promo codes and referral links (Quince, ClassPass, Eight Sleep, Rakuten and more), with each fact checked daily against the brand's own site and returned with its source URL.  
   `promo-codes` `referrals` `shopping` `coupons` `remote`
 - **<a href="https://therapymatched.com/ai" target="_blank" rel="noopener noreferrer">TherapyMatched</a>** `Vendor` `Other` — Free, read-only search of about 193,000 US therapists and counselling practices by location, what the person wants help with, insurance or sliding-scale fees, with full profiles covering methods, telehealth states and licence. (<a href="https://github.com/williamhsu/therapymatched-mcp" target="_blank" rel="noopener noreferrer">source</a>)  

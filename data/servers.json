@@ -26928,6 +26928,35 @@
     "backing": "vendor"
   },
   {
+    "name": "TerryCalls",
+    "url": "https://terrycalls.com/developers?utm_source=mcphq&utm_campaign=mcp",
+    "description": "Remote MCP server for live Up or Down markets on Polymarket US and Kalshi: Terry's Bitcoin calls and their public record, plus coins, gold, silver, oil and gas. Read-only. Not affiliated with Polymarket or Kalshi.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "TerryCalls",
+    "tags": [
+      "prediction-markets",
+      "polymarket",
+      "kalshi",
+      "bitcoin",
+      "remote"
+    ],
+    "repository": "https://github.com/mfk0402/terrycalls-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://terrycalls.com/api/mcp"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "FindMyBedding",
     "url": "https://findmybedding.com/mcp",
     "description": "Remote read-only server for finding bedding on AliExpress by exact bed size in any language, with prices for the delivery country and honest labels, plus a mattress size converter between countries and the site's guides.",

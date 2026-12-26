@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1941 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1942 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1816,6 +1816,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Tenmomo](https://github.com/tenmomo-sokui): Search US stores for cashback rates and coupon codes, and get a tracked activation link. (PHP, vendor)
 - [Tenmomo Consumer Fees](https://github.com/ts7fx/tenmomo-consumer-fee-datasets-2026): Query 26 CC BY 4.0 datasets on US consumer fees and retail return policies with an offline Node.js MCP server and CLI. (TypeScript, vendor)
 - [Tera Ads](https://teraads.co/connect): Meta Ads from Claude, ChatGPT, Cursor or Claude Code with approval before changes, undo for pauses and budgets, and Shopify profit after returns. (Python, vendor)
+- [TerryCalls](https://terrycalls.com/developers?utm_source=mcphq&utm_campaign=mcp): Remote MCP server for live Up or Down markets on Polymarket US and Kalshi: Terry's Bitcoin calls and their public record, plus coins, gold, silver, oil and gas. Read-only. Not affiliated with Polymarket or Kalshi. (Other, vendor)
 - [TestedPromos](https://testedpromos.com/mcp/): Hosted, read-only promo codes and referral links (Quince, ClassPass, Eight Sleep, Rakuten and more), with each fact checked daily against the brand's own site and returned with its source URL. (Other, vendor)
 - [TherapyMatched](https://therapymatched.com/ai): Free, read-only search of about 193,000 US therapists and counselling practices by location, what the person wants help with, insurance or sliding-scale fees, with full profiles covering methods, telehealth states and licence. (Other, vendor)
 - [Thred MCP](https://www.npmjs.com/package/thred-mcp): Lets Claude, ChatGPT and other MCP clients read and work with a Thred Ledger: invoices, bills, payments, bank transactions, journal entries and reports. (TypeScript, vendor)
