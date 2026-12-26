@@ -23993,6 +23993,29 @@
     "backing": "vendor"
   },
   {
+    "name": "Fintel",
+    "url": "https://mcp.fintel.io",
+    "description": "Stock research data for AI assistants: short interest, insider trades, institutional ownership and 13F holdings, options flow, and analyst estimates.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Java",
+    "provider": "Fintel",
+    "tags": [
+      "market-data",
+      "stock-research",
+      "institutional-ownership"
+    ],
+    "backing": "vendor",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.fintel.io/mcp"
+    }
+  },
+  {
     "name": "Spacesheep",
     "url": "https://spacesheep.dev/setup",
     "description": "Publish pages your agent writes to a private, shareable URL, then read, comment on and update them.",
