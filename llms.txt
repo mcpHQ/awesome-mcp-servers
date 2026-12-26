@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1941 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1942 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1469,6 +1469,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [AlphaGrowth](https://alphagrowth.io/mcp-server): Free, read-only crypto market data for AI agents: DeFi TVL, chains, fees, funding rounds, DAO treasuries, yield pools, token unlocks and grants. (Elixir, vendor)
 - [AlphaSift](https://alphasift.zhulinsen.tech/): Multi-market quantitative stock screening and empirical pattern validation MCP server with purged walk-forward track records across 7 equity markets. (Python, vendor)
 - [AMZ Downloader MCP](https://amzdownloader.com/mcp-server): Collect available Amazon product and variant images and listing videos, and check extraction job results. (TypeScript, vendor)
+- [Analogues](https://analogues.com/ai-connector/): Public read-only remote MCP server providing US equities and options research context across 138 covered tickers (dealer gamma, max pain, market regime, 4 tools, no auth required; research and education only). (Python, vendor)
 - [APISign](https://apisign.io/docs/api/mcp): Hosted MCP server for legally binding e-signature: create contracts from Markdown templates or .docx, email them to signers, track views and signatures, and get signed PDFs with a SHA-256 seal and audit trail. (TypeScript, vendor)
 - [Apiwren Amazon Data MCP](https://apiwren.com/mcp): Search Amazon products and retrieve details, ratings, reviews, seller offers, deals, and best sellers across 23 marketplaces. (TypeScript)
 - [Apogee](https://www.apogee.ad/developers/mcp/): The agentic ad system: AI agents launch & scale Meta, TikTok, Snapchat ads in bulk. Pinterest stats. (Other, vendor)

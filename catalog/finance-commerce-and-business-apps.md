@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-421 servers.
+422 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -64,6 +64,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `finance` `quant` `stock-screening` `walk-forward` `equities`
 - **<a href="https://amzdownloader.com/mcp-server" target="_blank" rel="noopener noreferrer">AMZ Downloader MCP</a>** `Vendor` `TypeScript` — Collect available Amazon product and variant images and listing videos, and check extraction job results. (<a href="https://github.com/ecom-crawl/amzdownloader-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `amazon` `images` `video` `remote`
+- **<a href="https://analogues.com/ai-connector/" target="_blank" rel="noopener noreferrer">Analogues</a>** `Vendor` `Python` — Public read-only remote MCP server providing US equities and options research context across 138 covered tickers (dealer gamma, max pain, market regime, 4 tools, no auth required; research and education only).  
+  `stocks` `options` `gamma-exposure` `market-data` `remote`
 - **<a href="https://apisign.io/docs/api/mcp" target="_blank" rel="noopener noreferrer">APISign</a>** `Vendor` `TypeScript` — Hosted MCP server for legally binding e-signature: create contracts from Markdown templates or .docx, email them to signers, track views and signatures, and get signed PDFs with a SHA-256 seal and audit trail.  
   `e-signature` `contracts` `documents` `remote` `api-key`
 - **<a href="https://apiwren.com/mcp" target="_blank" rel="noopener noreferrer">Apiwren Amazon Data MCP</a>** `TypeScript` — Search Amazon products and retrieve details, ratings, reviews, seller offers, deals, and best sellers across 23 marketplaces. (<a href="https://github.com/apiwren/amazon-data-api" target="_blank" rel="noopener noreferrer">source</a>)  
