@@ -23127,6 +23127,32 @@
     "backing": "vendor"
   },
   {
+    "name": "OddsSocket",
+    "url": "https://oddssocket.com/docs/mcp/",
+    "description": "Hosted Streamable HTTP MCP server for read-only sports odds from 765 bookmakers in 54 countries, with a free plan.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "OddsSocket",
+    "tags": [
+      "sports",
+      "odds",
+      "mcp",
+      "remote"
+    ],
+    "repository": "https://github.com/oddssocket/oddssocket-examples",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "api-key"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.oddssocket.com/mcp"
+    },
+    "backing": "vendor"
+  },
+  {
     "name": "Tentek Poster",
     "url": "https://tentekposter.ru",
     "description": "Draft, edit and publish posts on vc.ru, Habr and Dzen through a companion browser extension.",
