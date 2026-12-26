@@ -7620,7 +7620,7 @@ Official read-only MCP server and AI agent skills for Rixl media infrastructure 
 
 ### rstream
 
-Inspect tunnel projects and WebTTY servers, or use the local CLI to call MCP tools on a remote device through a private tunnel.
+Inspect projects and WebTTY servers through hosted MCP or use the workstation server to call device tools over private tunnels.
 
 - URL: https://rstream.io/docs/integrations/agent-native
 - Language: Go

@@ -98,7 +98,7 @@ Manage cloud resources, deploy services, and operate infrastructure.
   `remote-shell` `relay` `command-execution` `stdio`
 - **<a href="https://developers.rixl.com" target="_blank" rel="noopener noreferrer">Rixl</a>** `Vendor` `Other` — Official read-only MCP server and AI agent skills for Rixl media infrastructure — search API endpoints and query videos, images, feeds, analytics, and project resources. (<a href="https://github.com/rixlhq/skills" target="_blank" rel="noopener noreferrer">source</a>)  
   `media` `video` `analytics` `remote` `read-only`
-- **<a href="https://rstream.io/docs/integrations/agent-native" target="_blank" rel="noopener noreferrer">rstream</a>** `Vendor` `Go` — Inspect tunnel projects and WebTTY servers, or use the local CLI to call MCP tools on a remote device through a private tunnel. (<a href="https://github.com/rstreamlabs/rstream-go" target="_blank" rel="noopener noreferrer">source</a>)  
+- **<a href="https://rstream.io/docs/integrations/agent-native" target="_blank" rel="noopener noreferrer">rstream</a>** `Vendor` `Go` — Inspect projects and WebTTY servers through hosted MCP or use the workstation server to call device tools over private tunnels. (<a href="https://github.com/rstreamlabs/rstream-go" target="_blank" rel="noopener noreferrer">source</a>)  
   `tunnels` `remote-access` `webtty` `device-management`
 - **<a href="https://www.npmjs.com/package/@sakupa/mcp" target="_blank" rel="noopener noreferrer">Sakupa</a>** `Vendor` `TypeScript` — Create, deploy and manage static company websites through a local stdio MCP server, with a 30-day free preview and optional paid hosting.  
   `website-hosting` `deployment` `static-sites` `small-business`

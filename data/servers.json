@@ -29824,7 +29824,7 @@
   {
     "name": "rstream",
     "url": "https://rstream.io/docs/integrations/agent-native",
-    "description": "Inspect tunnel projects and WebTTY servers, or use the local CLI to call MCP tools on a remote device through a private tunnel.",
+    "description": "Inspect projects and WebTTY servers through hosted MCP or use the workstation server to call device tools over private tunnels.",
     "category": "cloud-and-infrastructure",
     "language": "Go",
     "provider": "rstream",
