@@ -23311,6 +23311,34 @@
     ]
   },
   {
+    "name": "Trifecta Signals",
+    "url": "https://docs.trifectasignals.com/api/mcp",
+    "description": "Read-only hosted MCP server for US market data: put/call ratios, a fear gauge, a market oscillator, the McClellan oscillator, VIX, inflation, Fed liquidity, credit and consumer health, Sharpe lookups, and signal track-record stats.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "Sappen LLC",
+    "tags": [
+      "stocks",
+      "market-data",
+      "sentiment",
+      "finance",
+      "remote"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/trifectasignals/public-api",
+    "license": "proprietary",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://trifectasignals.com/mcp"
+    }
+  },
+  {
     "name": "FoxPlug free tools",
     "url": "https://foxplug.com/tools/",
     "description": "14 keyless tools for shipping software: changelog from a GitHub repo, changelog grader, Show HN title check, pre-launch site check, launch directories, churn and downtime math. Fixed rules.",
