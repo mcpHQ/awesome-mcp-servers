@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1943 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -19716,6 +19716,24 @@ Agent trust layer: a dated receipt on a named entity. REST lookup plus MCP disco
 - Tags: trust, receipts, agents, security
 - Category: Security and Identity
 
+### Lukas Labs Vibe-Security & RLS MCP
+
+MIT zero-build stdio MCP bridge forwarding to a hosted Pay-Per-Event Apify Actor for read-only client JS secret scans and zero-PII Supabase PostgREST RLS probes, plus a free local browser-RAM playground.
+
+- URL: https://lukaslabs.top/playground?tab=rls
+- Language: JavaScript
+- Provider: Lukas Labs
+- Backing: vendor
+- Tags: security, supabase, rls, apify, secrets
+- Category: Security and Identity
+- Repository: https://github.com/oneguo-boop/lukaslabs-vibe-security-mcp
+- License: MIT
+- Pricing: freemium
+- Transport: stdio, streamable-http
+- Auth: api-key
+- Install: npx github:oneguo-boop/lukaslabs-vibe-security-mcp
+- Streamable HTTP endpoint: https://mcp.apify.com/?tools=lukaslabs/vibe-security-rls-auditor
+
 ### MCP Security Token Auditor
 
 Zero-trust MIT Node.js stdio and Apify remote MCP server auditing mcp.json least-privilege scopes, leaked API tokens (masked SHA-256 digests), ANSI/base64 tool-poisoning signals, and prompt-cache waste.
@@ -23961,6 +23979,24 @@ Real-time tennis match state — score, current server, three-valued break-point
 - Tags: tennis, sports, live-scores, fixtures, event-markets
 - Category: Finance, Commerce, and Business Apps
 - Install: npx livetennisapi-mcp
+
+### Lukas Labs E-Commerce Guardrails MCP
+
+MIT zero-build stdio MCP bridge forwarding to 4 hosted Pay-Per-Event Apify Actors for listing compliance (EPA/FDA/FTC), AI shopping GEO, 3-way PO/invoice audit, and return photo forensics, plus a free local browser playground.
+
+- URL: https://lukaslabs.top/playground
+- Language: JavaScript
+- Provider: Lukas Labs
+- Backing: vendor
+- Tags: ecommerce, compliance, apify, geo, forensics
+- Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/oneguo-boop/lukaslabs-ecommerce-mcp
+- License: MIT
+- Pricing: freemium
+- Transport: stdio, streamable-http
+- Auth: api-key
+- Install: npx github:oneguo-boop/lukaslabs-ecommerce-mcp
+- Streamable HTTP endpoint: https://mcp.apify.com/?tools=lukaslabs/ecommerce-listing-compliance-auditor,lukaslabs/ai-shopping-geo-probe,lukaslabs/landedguard-3way-invoice-auditor,lukaslabs/claimshield-return-photo-forensics
 
 ### Mach GTM MCP
 

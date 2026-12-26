@@ -22456,6 +22456,78 @@
     "license": "MIT"
   },
   {
+    "name": "Lukas Labs E-Commerce Guardrails MCP",
+    "url": "https://lukaslabs.top/playground",
+    "description": "MIT zero-build stdio MCP bridge forwarding to 4 hosted Pay-Per-Event Apify Actors for listing compliance (EPA/FDA/FTC), AI shopping GEO, 3-way PO/invoice audit, and return photo forensics, plus a free local browser playground.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "Lukas Labs",
+    "tags": [
+      "ecommerce",
+      "compliance",
+      "apify",
+      "geo",
+      "forensics"
+    ],
+    "repository": "https://github.com/oneguo-boop/lukaslabs-ecommerce-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "github:oneguo-boop/lukaslabs-ecommerce-mcp",
+      "env": {
+        "APIFY_TOKEN": "<your-apify-api-token>"
+      }
+    },
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com/?tools=lukaslabs/ecommerce-listing-compliance-auditor,lukaslabs/ai-shopping-geo-probe,lukaslabs/landedguard-3way-invoice-auditor,lukaslabs/claimshield-return-photo-forensics"
+    },
+    "auth": [
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
+    "name": "Lukas Labs Vibe-Security & RLS MCP",
+    "url": "https://lukaslabs.top/playground?tab=rls",
+    "description": "MIT zero-build stdio MCP bridge forwarding to a hosted Pay-Per-Event Apify Actor for read-only client JS secret scans and zero-PII Supabase PostgREST RLS probes, plus a free local browser-RAM playground.",
+    "category": "security-and-identity",
+    "language": "JavaScript",
+    "provider": "Lukas Labs",
+    "tags": [
+      "security",
+      "supabase",
+      "rls",
+      "apify",
+      "secrets"
+    ],
+    "repository": "https://github.com/oneguo-boop/lukaslabs-vibe-security-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "github:oneguo-boop/lukaslabs-vibe-security-mcp",
+      "env": {
+        "APIFY_TOKEN": "<your-apify-api-token>"
+      }
+    },
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com/?tools=lukaslabs/vibe-security-rls-auditor"
+    },
+    "auth": [
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "DOT Verdict",
     "url": "https://dotverdict.com/docs",
     "description": "Free hosted read-only MCP server for U.S. FMCSA motor carrier census and authority checks, DOL OSHA establishment citations, and USCG vessel documentation lookups.",
