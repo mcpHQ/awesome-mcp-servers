@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1942 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -21540,6 +21540,23 @@ Checks a vehicle listing you supply and returns a 0-100 completeness score, miss
 - Transport: streamable-http
 - Auth: none
 - Streamable HTTP endpoint: https://mcp.aicarvideo.com/mcp
+
+### Carbium MCP
+
+Solana RPC and DAS reads, swap quotes and prices, unsigned swap and DCA transactions, token data and account usage from Carbium; it never signs or sends a transaction.
+
+- URL: https://carbium.sh/sdk/mcp
+- Language: TypeScript
+- Provider: Carbium
+- Backing: vendor
+- Tags: solana, rpc, blockchain, swap
+- Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/carbium-sh/carbium-js
+- License: MIT
+- Pricing: freemium
+- Transport: stdio
+- Auth: none, api-key
+- Install: npx @carbium/mcp
 
 ### Card Weather
 
