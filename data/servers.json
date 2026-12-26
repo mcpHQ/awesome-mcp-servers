@@ -23127,6 +23127,33 @@
     "backing": "vendor"
   },
   {
+    "name": "doffice",
+    "url": "https://doffice.ai",
+    "description": "Shared office that connects Claude Code, ChatGPT, Grok and Muse through one remote MCP endpoint.",
+    "category": "communication-and-productivity",
+    "language": "JavaScript",
+    "provider": "Yaakov Tzedek",
+    "tags": [
+      "whatsapp",
+      "multi-agent",
+      "productivity",
+      "remote"
+    ],
+    "repository": "https://github.com/YaakovTzedek/doffice",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://doffice.ai/mcp"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Tentek Poster",
     "url": "https://tentekposter.ru",
     "description": "Draft, edit and publish posts on vc.ru, Habr and Dzen through a companion browser extension.",
