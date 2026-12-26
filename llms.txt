@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1941 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1942 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1745,6 +1745,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Quantus Cloud](https://www.quantus.kr/mcp): Remote MCP server with 18 tools for Korean and US stock backtesting, financials, factors, data coverage checks, and human-confirmed order cards. (Other, vendor)
 - [QuickBooks MCP Server](https://github.com/intuit/quickbooks-online-mcp-server): Manage QuickBooks accounting records and financial reports. (TypeScript, vendor)
 - [QuoteBuild](https://www.quotebuild.co.uk/chat-integrations): UK building calculators, estimate comparisons and account-scoped quoting and job costs. (TypeScript, vendor)
+- [Radar MCP](https://github.com/RadarDexHQ/radar-mcp): Read-only token safety scans, deployer forensics, same-ticker checks and market feeds across 62 chains. (Other, vendor)
 - [reccd](https://app.getreccd.app/developers): Check whether ChatGPT, Gemini, Perplexity and Claude recommend an app or website, who they name instead and which pages they cite, then rank and write the fixes you approve. (TypeScript, vendor)
 - [Referralmeter](https://referralmeter.com): Runs a SaaS's affiliate program from an agent: install tracking in the codebase, verify it fires, read affiliate clicks/signups/commissions/payouts, approve or reject affiliates, and create Stripe promo codes. (TypeScript, vendor)
 - [Relaticle](https://github.com/relaticle/relaticle): Open-source CRM your AI agents can read and update: companies, people, opportunities, tasks, notes and custom fields. (PHP, vendor)
