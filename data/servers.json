@@ -23127,6 +23127,31 @@
     "backing": "vendor"
   },
   {
+    "name": "Donezo Inbox",
+    "url": "https://donezoinbox.com/integrations/claude-and-codex/docs/",
+    "description": "Search and organize Gmail and Outlook messages, draft replies, and use dedicated agent inboxes with OAuth and send approval by default.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "Donezo",
+    "tags": [
+      "email",
+      "gmail",
+      "outlook",
+      "oauth"
+    ],
+    "backing": "vendor",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://donezoinbox.com/mcp"
+    }
+  },
+  {
     "name": "Tentek Poster",
     "url": "https://tentekposter.ru",
     "description": "Draft, edit and publish posts on vc.ru, Habr and Dzen through a companion browser extension.",
