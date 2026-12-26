@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-421 servers.
+422 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -158,6 +158,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `automotive` `vehicle-data` `vin` `api` `remote`
 - **<a href="https://cartviral.com/mcp" target="_blank" rel="noopener noreferrer">CartViral</a>** `Vendor` `TypeScript` — Hosted server that imports products from a store or product link and makes AI product videos for TikTok, Reels and Shorts, product photos, carousels, static ads and listing copy, returning download links. (<a href="https://github.com/artemecom/cartviral-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `ecommerce` `video` `marketing` `remote` `oauth`
+- **<a href="https://www.ceibo.me/connect-ai" target="_blank" rel="noopener noreferrer">Ceibo Travel</a>** `Vendor` `TypeScript` — Official Ceibo Travel remote server: visa and entry requirements by passport with official sources, saved trips, and walking tour search with stops.  
+  `travel` `visa` `walking-tours` `remote`
 - **<a href="https://kcbsolutions.org/x402/mcp-guide" target="_blank" rel="noopener noreferrer">ChainIQ Crypto Cost Basis</a>** `Vendor` `Other` — Preview a fictional crypto cost-basis CSV and request a quote for a FIFO workpaper from supplied USD spot fills, with optional x402 checkout on Base.  
   `crypto` `cost-basis` `tax` `x402` `remote`
 - **<a href="https://cheapcarent.com/developers" target="_blank" rel="noopener noreferrer">CheapCarRent search</a>** `Vendor` `JavaScript` — Read-only remote MCP server that lists CheapCarRent pickup cities and airports and searches live car rental offers from local rental companies (15,000 pickup points in 46 countries). (<a href="https://github.com/aleksandrjefimov4-crypto/cheapcarent-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
