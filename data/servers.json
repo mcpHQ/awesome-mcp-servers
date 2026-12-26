@@ -19638,6 +19638,41 @@
     "backing": "vendor"
   },
   {
+    "name": "Homebox MCP",
+    "url": "https://github.com/bartbaszt/homebox-mcp",
+    "description": "Unofficial MCP server for a self-hosted Homebox inventory: search and edit items, locations, tags, photos and maintenance records, and run bulk imports. Includes a read-only mode.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "Community",
+    "tags": [
+      "homebox",
+      "home-inventory",
+      "self-hosted",
+      "asset-management"
+    ],
+    "backing": "community",
+    "repository": "https://github.com/bartbaszt/homebox-mcp",
+    "license": "AGPL-3.0",
+    "pricing": "free",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@bartbaszt/homebox-mcp",
+      "env": {
+        "HOMEBOX_MCP_TRANSPORT": "stdio",
+        "HOMEBOX_BASE_URL": "http://localhost:7745",
+        "HOMEBOX_TOKEN": "your-homebox-api-token"
+      }
+    },
+    "auth": [
+      "api-key",
+      "oauth"
+    ]
+  },
+  {
     "name": "AI Site Builder",
     "url": "https://sitebuilder.adcreator-ai.com/",
     "description": "Turns a one-sentence description of a small local business into a link to a complete website preview that can be claimed and published on a paid plan.",
