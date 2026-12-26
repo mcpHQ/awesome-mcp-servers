@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-421 servers.
+422 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -738,6 +738,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `marketplace` `x402` `nano` `datasets` `remote`
 - **<a href="https://github.com/alexandre-sarfati/supacrm" target="_blank" rel="noopener noreferrer">supacrm</a>** `Vendor` `TypeScript` — Open-source CRM an AI assistant reads and writes: one row per person, everything said with them and the reminders you set, through two tools (ask and log); it never sends a message.  
   `crm` `contacts` `sales` `memory` `remote`
+- **<a href="https://swaprail.aiutino-sfida.workers.dev" target="_blank" rel="noopener noreferrer">SwapRail</a>** `Vendor` `JavaScript` — Non-custodial DEX swap aggregator for AI agents: best-route quotes and unsigned swap transactions across 10 EVM chains, with an optional TxGuard pre-sign safety check. (<a href="https://github.com/idioma/swaprail" target="_blank" rel="noopener noreferrer">source</a>)  
+  `defi` `swap` `crypto` `evm` `x402`
 - **<a href="https://github.com/SwapWallet/swapwallet-mcp" target="_blank" rel="noopener noreferrer">SwapWallet</a>** `Vendor` `Kotlin` — Crypto exchange account: balances, P&L, history and deposit addresses, plus swaps, transfers and withdrawals the user approves in Telegram.  
   `crypto` `wallet` `finance` `oauth` `remote`
 - **<a href="https://github.com/synciio/synci-mcp" target="_blank" rel="noopener noreferrer">Synci</a>** `Vendor` `Other` — Read-only bank, brokerage, and crypto accounts: balances, transactions, holdings, and connection health.  
