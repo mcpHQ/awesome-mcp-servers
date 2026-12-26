@@ -23127,6 +23127,41 @@
     "backing": "vendor"
   },
   {
+    "name": "XRPC MCP",
+    "url": "https://xrpc.sh/llms-full.txt",
+    "description": "Zero-KYC multi-chain blockchain RPC and Bot Suite across 15 networks with 21 MCP tools, free Gas Oracle, Anti-Drainer simulation, Anti-Honeypot checks, Anti-MEV relays, HMAC webhooks, and autonomous L402/x402 top-ups.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "XRPC.sh",
+    "tags": [
+      "blockchain",
+      "rpc",
+      "ethereum",
+      "bitcoin",
+      "x402",
+      "l402"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/juanmenesesxcom-sudo/xrpc-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://xrpc.sh/mcp"
+    },
+    "install": {
+      "command": "npx",
+      "package": "xrpc-mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ]
+  },
+  {
     "name": "Tentek Poster",
     "url": "https://tentekposter.ru",
     "description": "Draft, edit and publish posts on vc.ru, Habr and Dzen through a companion browser extension.",
