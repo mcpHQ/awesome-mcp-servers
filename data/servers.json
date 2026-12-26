@@ -24515,6 +24515,31 @@
     "backing": "vendor"
   },
   {
+    "name": "Shamaon",
+    "url": "https://shamaon.com/connect/claude",
+    "description": "Finds B2B leads that show a dated buying signal, with the source quoted and linked, grades them, and keeps the outreach plan and pipeline.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "Shamaon",
+    "tags": [
+      "leads",
+      "sales",
+      "prospecting",
+      "remote"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.shamaon.com/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "backing": "vendor",
+    "pricing": "freemium"
+  },
+  {
     "name": "Google Trends Scraper MCP",
     "url": "https://github.com/mambalabsdev/mcp-google-trends-scraper",
     "description": "Interest over time, regions, metros, and related queries per search term, with up to 5 terms compared.",
