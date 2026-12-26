@@ -4251,6 +4251,33 @@
     "backing": "community"
   },
   {
+    "name": "AskSERP",
+    "url": "https://askserp.com/docs",
+    "description": "Hosted server with read-only access to your Google Search Console, Google Analytics 4 and Bing Webmaster data, plus URL inspection and PageSpeed checks; 15 free lookups, then a one-time payment.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "AskSERP",
+    "tags": [
+      "seo",
+      "google-search-console",
+      "analytics",
+      "remote",
+      "oauth"
+    ],
+    "license": "proprietary",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.askserp.com/mcp"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "GSCmate",
     "url": "https://gscmate.com",
     "description": "Read-only access to Google Search Console properties, Search Analytics, sitemaps, and URL inspection through user-authorized OAuth 2.1.",
