@@ -4,7 +4,7 @@
 
 Repositories, CI/CD, observability, and coding workflows for software teams.
 
-194 servers.
+195 servers.
 
 - **<a href="https://github.com/harness/mcp-server" target="_blank" rel="noopener noreferrer">Harness MCP Server</a>** `Vendor` `TypeScript` — Official Harness.io MCP server for CI/CD pipelines, deployments, GitOps, and platform engineering workflows.  
   `harness` `cicd` `devops`
@@ -306,6 +306,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `cron` `scheduling` `webhooks` `remote`
 - **<a href="https://www.rystic.ai/docs/mcp-server" target="_blank" rel="noopener noreferrer">Rystic</a>** `Vendor` `Go` — Start, seed, clock, inspect and diff local stateful simulators of real APIs such as GitHub and Stripe, so agents can be tested without touching live accounts.  
   `testing` `simulators` `api-mocking` `agents`
+- **<a href="https://safecli.org/docs/agents" target="_blank" rel="noopener noreferrer">SafeCLI</a>** `Vendor` `JavaScript` — Checks public DNS, HTTPS and sign-in links after a deployment and identifies the next step the site owner needs to verify.  
+  `deployment` `dns` `https` `monitoring`
 - **<a href="https://www.sanctionskit.com/resources/mcp" target="_blank" rel="noopener noreferrer">SanctionsKit Developer MCP</a>** `Vendor` `Other` — Public SanctionsKit documentation, API schemas, and request validation, with authenticated synthetic sandbox tools for building sanctions screening integrations.  
   `api` `documentation` `sanctions` `sandbox`
 - **<a href="https://sandscale.dev/sandboxes/mcp" target="_blank" rel="noopener noreferrer">Sandscale</a>** `Vendor` `Other` — Hosted MCP server that lets an agent create a Firecracker microVM sandbox, run commands in it, move files in and out, and stop it, with every call recorded in an audit log.  

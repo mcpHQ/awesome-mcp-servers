@@ -27682,6 +27682,32 @@
     "backing": "community"
   },
   {
+    "name": "SafeCLI",
+    "url": "https://safecli.org/docs/agents",
+    "description": "Checks public DNS, HTTPS and sign-in links after a deployment and identifies the next step the site owner needs to verify.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "JavaScript",
+    "provider": "SafeCLI",
+    "tags": [
+      "deployment",
+      "dns",
+      "https",
+      "monitoring"
+    ],
+    "backing": "vendor",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://safecli.org/mcp"
+    },
+    "auth": [
+      "none",
+      "oauth"
+    ]
+  },
+  {
     "name": "Orizn Visa",
     "url": "https://github.com/MattJeff/orizn-mcp-server",
     "description": "Visa and entry requirements for 49,750 passport-destination pairs (199 passports, 250 destinations) in 15 languages; two tools work without a key, a free API key unlocks transit rules, comparisons and source URLs.",

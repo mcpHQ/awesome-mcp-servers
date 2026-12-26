@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1941 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1942 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -218,6 +218,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Runheed](https://runheed.com/mcp-server?ref=mcphq): Error tracking your coding agent can read: search production errors, read stack traces and breadcrumbs, and resolve them with the fixing commit. Hosted remote server with OAuth 2.1. (TypeScript, vendor)
 - [RunLater](https://runlater.app): Hosted MCP server that schedules HTTP requests from an agent: once at an exact time or on a cron schedule, with retries and a log of every run. (TypeScript, vendor)
 - [Rystic](https://www.rystic.ai/docs/mcp-server): Start, seed, clock, inspect and diff local stateful simulators of real APIs such as GitHub and Stripe, so agents can be tested without touching live accounts. (Go, vendor)
+- [SafeCLI](https://safecli.org/docs/agents): Checks public DNS, HTTPS and sign-in links after a deployment and identifies the next step the site owner needs to verify. (JavaScript, vendor)
 - [SanctionsKit Developer MCP](https://www.sanctionskit.com/resources/mcp): Public SanctionsKit documentation, API schemas, and request validation, with authenticated synthetic sandbox tools for building sanctions screening integrations. (Other, vendor)
 - [Sandscale](https://sandscale.dev/sandboxes/mcp): Hosted MCP server that lets an agent create a Firecracker microVM sandbox, run commands in it, move files in and out, and stop it, with every call recorded in an audit log. (Other, vendor)
 - [Screenery](https://screeneryui.com/docs): Search UI templates, components and animations, then fetch their HTML, CSS and JavaScript source code. (Other, vendor)
