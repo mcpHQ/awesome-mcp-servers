@@ -48497,5 +48497,33 @@
       "none"
     ],
     "backing": "vendor"
+  },
+  {
+    "name": "PrognosX MCP",
+    "url": "https://prognosx.com/en/mcp",
+    "description": "Free remote MCP server for Polymarket sports analytics: big-money trades, wallet checks, match money flow and a public 5-AI forecast record. No sign-in required.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "PrognosX",
+    "tags": [
+      "sports",
+      "polymarket",
+      "prediction-markets",
+      "analytics",
+      "remote"
+    ],
+    "repository": "https://github.com/prognosx-grok/prognosx-mcp-examples",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://prognosx.com/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
   }
 ]
