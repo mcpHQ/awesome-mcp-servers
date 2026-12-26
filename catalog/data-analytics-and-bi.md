@@ -4,7 +4,7 @@
 
 Analytics platforms, monitoring, and business intelligence tooling.
 
-275 servers.
+276 servers.
 
 - **<a href="https://github.com/10ml-com/perfume-finder-mcp" target="_blank" rel="noopener noreferrer">10ML Perfume Finder</a>** `Vendor` `Other` — Free perfume knowledge for AI assistants: notes, accords and families for 6,000+ perfumes, similar scents and decant prices. Remote, read-only, no key.  
   `perfume` `fragrance` `reference-data` `remote`
@@ -72,6 +72,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `data-pipelines` `orchestration` `remote` `oauth`
 - **<a href="https://getbruin.com/docs/bruin/getting-started/bruin-mcp.html" target="_blank" rel="noopener noreferrer">Bruin MCP</a>** `Vendor` `Go` — Local MCP server in the open-source Bruin CLI that lets agents query databases, ingest data, compare tables, and build SQL and Python data pipelines.  
   `data-pipelines` `etl` `sql` `data-quality`
+- **<a href="https://github.com/mdostal/business-checkup-mcp" target="_blank" rel="noopener noreferrer">Business Checkup by Dostal Technology</a>** `Vendor` `Other` — Outside-in business case study of one business: rivals, their prices, whether AI assistants name it, and what to fix first, with free quotes and site checks and paid PDF reports.  
+  `competitor-analysis` `pricing` `ai-visibility` `business` `remote`
 - **<a href="https://getcaffeineiq.com/mcp/" target="_blank" rel="noopener noreferrer">CaffeineIQ</a>** `Vendor` `Other` — Free, read-only caffeine lookup for about 10,000 drinks, foods and supplements from brand, USDA and DailyMed sources, with side-by-side comparisons and the latest time to have caffeine before bed. (<a href="https://github.com/williamhsu/caffeineiq-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `health` `caffeine` `nutrition` `sleep` `remote`
 - **<a href="https://apify.com/apifmcpfactory/career-board-feed" target="_blank" rel="noopener noreferrer">Career Board Feed</a>** `Other` — Combine named Greenhouse, Lever and Ashby boards into one feed with per-board coverage.  
