@@ -27684,7 +27684,7 @@
   {
     "name": "SafeCLI",
     "url": "https://safecli.org/docs/agents",
-    "description": "Checks public DNS, HTTPS and sign-in links after a deployment and identifies the next step the site owner needs to verify.",
+    "description": "Checks public DNS and website entry after deployment without a key, with scoped OAuth for paid monitoring of DNS-verified hosts.",
     "category": "developer-tools-and-code-intelligence",
     "language": "JavaScript",
     "provider": "SafeCLI",

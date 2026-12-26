@@ -306,7 +306,7 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `cron` `scheduling` `webhooks` `remote`
 - **<a href="https://www.rystic.ai/docs/mcp-server" target="_blank" rel="noopener noreferrer">Rystic</a>** `Vendor` `Go` — Start, seed, clock, inspect and diff local stateful simulators of real APIs such as GitHub and Stripe, so agents can be tested without touching live accounts.  
   `testing` `simulators` `api-mocking` `agents`
-- **<a href="https://safecli.org/docs/agents" target="_blank" rel="noopener noreferrer">SafeCLI</a>** `Vendor` `JavaScript` — Checks public DNS, HTTPS and sign-in links after a deployment and identifies the next step the site owner needs to verify.  
+- **<a href="https://safecli.org/docs/agents" target="_blank" rel="noopener noreferrer">SafeCLI</a>** `Vendor` `JavaScript` — Checks public DNS and website entry after deployment without a key, with scoped OAuth for paid monitoring of DNS-verified hosts.  
   `deployment` `dns` `https` `monitoring`
 - **<a href="https://www.sanctionskit.com/resources/mcp" target="_blank" rel="noopener noreferrer">SanctionsKit Developer MCP</a>** `Vendor` `Other` — Public SanctionsKit documentation, API schemas, and request validation, with authenticated synthetic sandbox tools for building sanctions screening integrations.  
   `api` `documentation` `sanctions` `sandbox`

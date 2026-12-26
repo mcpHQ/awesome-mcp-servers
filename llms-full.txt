@@ -2581,7 +2581,7 @@ Start, seed, clock, inspect and diff local stateful simulators of real APIs such
 
 ### SafeCLI
 
-Checks public DNS, HTTPS and sign-in links after a deployment and identifies the next step the site owner needs to verify.
+Checks public DNS and website entry after deployment without a key, with scoped OAuth for paid monitoring of DNS-verified hosts.
 
 - URL: https://safecli.org/docs/agents
 - Language: JavaScript
