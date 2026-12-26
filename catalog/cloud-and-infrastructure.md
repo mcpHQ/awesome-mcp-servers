@@ -4,7 +4,7 @@
 
 Manage cloud resources, deploy services, and operate infrastructure.
 
-61 servers.
+62 servers.
 
 - **<a href="https://www.12hpy.com/mcp?utm_source=mcphq&amp;utm_medium=list&amp;utm_campaign=listings-2026-11" target="_blank" rel="noopener noreferrer">12happy</a>** `Vendor` `TypeScript` — Manage 12happy uptime monitoring from an AI assistant: create monitors, read incidents, uptime and response times, and open maintenance windows. (<a href="https://github.com/12happyhq/12happy-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `uptime` `monitoring` `status` `incidents`
@@ -98,6 +98,8 @@ Manage cloud resources, deploy services, and operate infrastructure.
   `remote-shell` `relay` `command-execution` `stdio`
 - **<a href="https://developers.rixl.com" target="_blank" rel="noopener noreferrer">Rixl</a>** `Vendor` `Other` — Official read-only MCP server and AI agent skills for Rixl media infrastructure — search API endpoints and query videos, images, feeds, analytics, and project resources. (<a href="https://github.com/rixlhq/skills" target="_blank" rel="noopener noreferrer">source</a>)  
   `media` `video` `analytics` `remote` `read-only`
+- **<a href="https://rstream.io/docs/integrations/agent-native" target="_blank" rel="noopener noreferrer">rstream</a>** `Vendor` `Go` — Inspect projects and WebTTY servers through hosted MCP or use the workstation server to call device tools over private tunnels. (<a href="https://github.com/rstreamlabs/rstream-go" target="_blank" rel="noopener noreferrer">source</a>)  
+  `tunnels` `remote-access` `webtty` `device-management`
 - **<a href="https://www.npmjs.com/package/@sakupa/mcp" target="_blank" rel="noopener noreferrer">Sakupa</a>** `Vendor` `TypeScript` — Create, deploy and manage static company websites through a local stdio MCP server, with a 30-day free preview and optional paid hosting.  
   `website-hosting` `deployment` `static-sites` `small-business`
 - **<a href="https://github.com/SalyyS1/serverdoctor" target="_blank" rel="noopener noreferrer">serverdoctor</a>** `Kotlin` — Offline diagnostic MCP server for Minecraft Paper, Folia, and Spigot server logs, JVM G1GC and ZGC flags, crash reports, region worlds, and cross-file configs across 111 rules.  

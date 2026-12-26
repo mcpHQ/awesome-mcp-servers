@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1941 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1942 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -568,6 +568,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [RemoteCmd](https://github.com/nks-hub/remote-cmd): Run PowerShell or bash commands, move files and capture screenshots on paired Windows, Linux and macOS machines through a self-hosted relay that agents reach over Streamable HTTP after OAuth approval. (C#, vendor)
 - [remotify-mcp](https://github.com/onlsol/relay.remotify.run): Local stdio MCP server that executes shell commands on remote computers through an HTTP relay, with optional per-command approval. (JavaScript)
 - [Rixl](https://developers.rixl.com): Official read-only MCP server and AI agent skills for Rixl media infrastructure — search API endpoints and query videos, images, feeds, analytics, and project resources. (Other, vendor)
+- [rstream](https://rstream.io/docs/integrations/agent-native): Inspect projects and WebTTY servers through hosted MCP or use the workstation server to call device tools over private tunnels. (Go, vendor)
 - [Sakupa](https://www.npmjs.com/package/@sakupa/mcp): Create, deploy and manage static company websites through a local stdio MCP server, with a 30-day free preview and optional paid hosting. (TypeScript, vendor)
 - [serverdoctor](https://github.com/SalyyS1/serverdoctor): Offline diagnostic MCP server for Minecraft Paper, Folia, and Spigot server logs, JVM G1GC and ZGC flags, crash reports, region worlds, and cross-file configs across 111 rules. (Kotlin)
 - [Shipvela](https://shipvela.com/integrations/codex): Create website projects, deploy supported GitHub repositories, and inspect deployment status, build logs, and usage via a remote OAuth MCP server. (TypeScript, vendor)
