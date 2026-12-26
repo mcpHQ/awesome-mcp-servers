@@ -9873,15 +9873,16 @@
   {
     "name": "Hail",
     "url": "https://hail.so/mcp",
-    "description": "Give your AI assistant a phone number and an email inbox to handle calls, texts, and email.",
+    "description": "Get an AI agent that answers calls, texts, and email.",
     "category": "communication-and-productivity",
     "language": "Python",
     "provider": "Hail",
     "tags": [
       "voice",
-      "sms",
       "email",
-      "remote"
+      "receptionist",
+      "customer-support",
+      "sales"
     ],
     "endpoints": {
       "streamableHttp": "https://mcp.hail.so"
