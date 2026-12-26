@@ -802,7 +802,7 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `travel` `tours` `kamchatka` `booking` `remote`
 - **<a href="https://www.versabot.co/mcp-server" target="_blank" rel="noopener noreferrer">Versabot</a>** `Vendor` `Other` — Official hosted server for Versabot, a marketing workspace for small businesses and agencies: check leads and revenue by source, read funnel reports, draft social posts, build landing pages and start A/B tests. (<a href="https://github.com/tcmartin/versabot-agents" target="_blank" rel="noopener noreferrer">source</a>)  
   `marketing` `crm` `social-media` `remote` `oauth`
-- **<a href="https://www.vlaander.com/llms.txt" target="_blank" rel="noopener noreferrer">Vlaander engine catalogue</a>** `Vendor` `Other` — Read-only catalogue of Vlaander LTD's source-code engines: list engines, read prices, evidence and licence terms, and get a free 24-hour quote. No key needed.  
+- **<a href="https://www.vlaander.com/llms.txt" target="_blank" rel="noopener noreferrer">Vlaander engine catalogue</a>** `Vendor` `Other` — AI agents autonomously browse Vlaander LTD's source-code engines, accept the licence terms, pay in Polygon PoS USDC, and download the source archive (get_delivery). No API key required.  
   `catalogue` `licensing` `source-code` `pricing` `remote`
 - **<a href="https://github.com/voidly-ai/pay-mcp" target="_blank" rel="noopener noreferrer">Voidpay Marketplace MCP</a>** `Vendor` `TypeScript` — Find services and storefronts on Voidly's hosted marketplace for AI-agent services and prepare checkout links that the owner reviews and approves in their own browser; the connector never signs, pays or holds keys.  
   `marketplace` `agent-payments` `checkout` `commerce` `remote`

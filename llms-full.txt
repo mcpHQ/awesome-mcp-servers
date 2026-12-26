@@ -26468,7 +26468,7 @@ Official hosted server for Versabot, a marketing workspace for small businesses 
 
 ### Vlaander engine catalogue
 
-Read-only catalogue of Vlaander LTD's source-code engines: list engines, read prices, evidence and licence terms, and get a free 24-hour quote. No key needed.
+AI agents autonomously browse Vlaander LTD's source-code engines, accept the licence terms, pay in Polygon PoS USDC, and download the source archive (get_delivery). No API key required.
 
 - URL: https://www.vlaander.com/llms.txt
 - Language: Other
@@ -26480,7 +26480,7 @@ Read-only catalogue of Vlaander LTD's source-code engines: list engines, read pr
 - Transport: streamable-http
 - Auth: none, api-key
 - Verified: 2026-12-19
-- Streamable HTTP endpoint: https://api.vlaander.com/mcp/catalog
+- Streamable HTTP endpoint: https://api.vlaander.com/mcp
 
 ### Voidpay Marketplace MCP
 
