@@ -18785,6 +18785,30 @@
     "backing": "vendor"
   },
   {
+    "name": "Upwatchly",
+    "url": "https://upwatchly.com/mcp/",
+    "description": "Inspect uptime checks, review incident history and manage website monitors over Streamable HTTP.",
+    "category": "cloud-and-infrastructure",
+    "language": "TypeScript",
+    "provider": "Upwatchly",
+    "tags": [
+      "uptime",
+      "monitoring",
+      "incidents"
+    ],
+    "backing": "vendor",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.upwatchly.com/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "HeightPair",
     "url": "https://heightpair.com/llms-full.txt",
     "description": "Compare heights, convert units, calculate reference-based height percentiles, and look up sourced dimensions.",

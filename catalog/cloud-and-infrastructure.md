@@ -4,7 +4,7 @@
 
 Manage cloud resources, deploy services, and operate infrastructure.
 
-61 servers.
+62 servers.
 
 - **<a href="https://www.12hpy.com/mcp?utm_source=mcphq&amp;utm_medium=list&amp;utm_campaign=listings-2026-11" target="_blank" rel="noopener noreferrer">12happy</a>** `Vendor` `TypeScript` — Manage 12happy uptime monitoring from an AI assistant: create monitors, read incidents, uptime and response times, and open maintenance windows. (<a href="https://github.com/12happyhq/12happy-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `uptime` `monitoring` `status` `incidents`
@@ -116,6 +116,8 @@ Manage cloud resources, deploy services, and operate infrastructure.
   `finops` `cloud-costs` `databricks` `snowflake` `aws`
 - **<a href="https://tovahub.com/mcp-guide/" target="_blank" rel="noopener noreferrer">TovaHub VPS</a>** `Vendor` `Other` — Check Linux VPS prices and supported USDC and USDT deposit networks without a token, or use a team member token with the required permissions to order and manage servers.  
   `vps` `hosting` `usdc` `usdt` `remote`
+- **<a href="https://upwatchly.com/mcp/" target="_blank" rel="noopener noreferrer">Upwatchly</a>** `Vendor` `TypeScript` — Inspect uptime checks, review incident history and manage website monitors over Streamable HTTP.  
+  `uptime` `monitoring` `incidents`
 - **<a href="https://vercel.com/docs/agent-resources/vercel-mcp" target="_blank" rel="noopener noreferrer">Vercel MCP Server</a>** `Vendor` `Other` — Deploy and manage Vercel projects and deployments from AI clients.  
   `vercel` `deploy` `frontend`
 - **<a href="https://webprompter.ai" target="_blank" rel="noopener noreferrer">Webprompter.ai MCP</a>** `Vendor` `TypeScript` — Deploy static sites and connect custom domains from coding agents over hosted MCP.  
