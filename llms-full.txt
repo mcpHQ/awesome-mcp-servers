@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1942 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -20879,6 +20879,21 @@ Collect available Amazon product and variant images and listing videos, and chec
 - Auth: api-key
 - Verified: 2026-12-19
 - Streamable HTTP endpoint: https://amzdownloader.com/mcp
+
+### Analogues
+
+Public read-only remote MCP server providing US equities and options research context across 138 covered tickers (dealer gamma, max pain, market regime, 4 tools, no auth required; research and education only).
+
+- URL: https://analogues.com/ai-connector/
+- Language: Python
+- Provider: Analogues
+- Backing: vendor
+- Tags: stocks, options, gamma-exposure, market-data, remote
+- Category: Finance, Commerce, and Business Apps
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://analogues.com/app/api/mcp/public
 
 ### APISign
 
