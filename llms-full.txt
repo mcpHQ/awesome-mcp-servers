@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1942 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -21588,6 +21588,22 @@ Hosted server that imports products from a store or product link and makes AI pr
 - Transport: streamable-http
 - Auth: oauth, api-key
 - Streamable HTTP endpoint: https://app.cartviral.com/mcp
+
+### Ceibo Travel
+
+Official Ceibo Travel remote server: visa and entry requirements by passport with official sources, saved trips, and walking tour search with stops.
+
+- URL: https://www.ceibo.me/connect-ai
+- Language: TypeScript
+- Provider: Ceibo Travel
+- Backing: vendor
+- Tags: travel, visa, walking-tours, remote
+- Category: Finance, Commerce, and Business Apps
+- License: proprietary
+- Pricing: free
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://app-api.ceibo.me/v1/mcp
 
 ### ChainIQ Crypto Cost Basis
 

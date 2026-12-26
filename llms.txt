@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1941 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1942 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1516,6 +1516,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Card Weather](https://cardweather.com/developers.html): Hosted MCP server with dated, sourced rules for crypto debit and credit cards: fees, FX, cashback, limits, countries and recent changes. (Other, vendor)
 - [CarsXE](https://api.carsxe.com): Vehicle data for AI agents: VIN decoding, international VIN, license plate decoding, specs, market value, history, recalls, lien and theft checks, images, and OBD code diagnosis. (TypeScript, vendor)
 - [CartViral](https://cartviral.com/mcp): Hosted server that imports products from a store or product link and makes AI product videos for TikTok, Reels and Shorts, product photos, carousels, static ads and listing copy, returning download links. (TypeScript, vendor)
+- [Ceibo Travel](https://www.ceibo.me/connect-ai): Official Ceibo Travel remote server: visa and entry requirements by passport with official sources, saved trips, and walking tour search with stops. (TypeScript, vendor)
 - [ChainIQ Crypto Cost Basis](https://kcbsolutions.org/x402/mcp-guide): Preview a fictional crypto cost-basis CSV and request a quote for a FIFO workpaper from supplied USD spot fills, with optional x402 checkout on Base. (Other, vendor)
 - [CheapCarRent search](https://cheapcarent.com/developers): Read-only remote MCP server that lists CheapCarRent pickup cities and airports and searches live car rental offers from local rental companies (15,000 pickup points in 46 countries). (JavaScript, vendor)
 - [Checkout Outcome Index](https://github.com/GoodOutcomes/checkout-outcome-index): Read-only MCP server and JSON API for a 32-store US retailer guest-checkout reachability index, with check_checkout and list_stores tools. (JavaScript)

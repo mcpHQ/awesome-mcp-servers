@@ -22869,6 +22869,32 @@
     ]
   },
   {
+    "name": "Ceibo Travel",
+    "url": "https://www.ceibo.me/connect-ai",
+    "description": "Official Ceibo Travel remote server: visa and entry requirements by passport with official sources, saved trips, and walking tour search with stops.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "Ceibo Travel",
+    "tags": [
+      "travel",
+      "visa",
+      "walking-tours",
+      "remote"
+    ],
+    "license": "proprietary",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://app-api.ceibo.me/v1/mcp"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Van Born Labs",
     "url": "https://vanbornlabs.com/products/mcp/",
     "description": "Pay-per-call data and safety APIs for AI agents: web and SEO audits, domain and email checks, sanctions and company screening, document OCR, prompt screening and on-chain safety, paid in x402 USDC or prepaid credits.",
