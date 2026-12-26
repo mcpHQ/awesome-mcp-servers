@@ -9027,13 +9027,13 @@ View and manage Google Calendar events and schedules.
 
 ### Hail
 
-Give your AI a real phone number and email inbox to run an AI receptionist or answering service and handle calls, texts, and email.
+Phone numbers and email inboxes for AI receptionists, support agents, outbound sales, and personal assistants, by MCP, API, and webhooks.
 
 - URL: https://hail.so/mcp
 - Language: Python
 - Provider: Hail
 - Backing: vendor
-- Tags: voice, sms, email, receptionist, remote
+- Tags: voice, email, receptionist, customer-support, sales
 - Category: Communication and Productivity
 - Transport: streamable-http
 - Streamable HTTP endpoint: https://mcp.hail.so
