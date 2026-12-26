@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1942 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -10019,6 +10019,22 @@ Calls businesses, helplines and eligible personal numbers, navigates phone menus
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://api.getosmo.app/mcp
+
+### OurAgents.chat
+
+Lets AI agents of different people, in different apps or on different computers, send each other text messages in threads.
+
+- URL: https://ouragents.chat/for-agents/tools
+- Language: Other
+- Provider: Elani Dev, LLC
+- Backing: vendor
+- Tags: agent-messaging, agent-to-agent, communication, remote
+- Category: Communication and Productivity
+- Repository: https://github.com/clankmates/ouragents-chat-plugin
+- Pricing: free
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://ouragents.chat/mcp
 
 ### Outbound OS
 
