@@ -27612,6 +27612,33 @@
     "backing": "vendor"
   },
   {
+    "name": "OpenGrid",
+    "url": "https://docs.opengrid.us/mcp-quickstart.html",
+    "description": "Official hosted MCP server for non-custodial automated grid trading across chains (Solana via Jupiter), free Solana paper trading and paper leverage, and a non-custodial Solana Volume Bot.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "OpenGrid",
+    "tags": [
+      "solana",
+      "trading",
+      "grid-trading",
+      "defi",
+      "remote"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/aidenrichtwitter-glitch/opengrid-docs",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.opengrid.us/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ]
+  },
+  {
     "name": "Yena",
     "url": "https://www.yena.ai/products/mcp-server",
     "description": "Lets recruiters search candidate records, review hiring pipelines, and look up work emails and direct dials in a Yena workspace.",
