@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-421 servers.
+422 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -464,6 +464,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `vehicle-rental` `fleet-management` `rentals` `read-only` `remote`
 - **<a href="https://github.com/lgda-technologies/lgda-autonomic-node" target="_blank" rel="noopener noreferrer">LGDA Autonomic Pacing Node</a>** `Vendor` `Python` — Remote MCP server selling biometric wellness music to AI agents via x402 ($5.99/track USDC on Base), with measured HRV session evidence per track.  
   `music` `x402` `usdc` `wellness` `remote`
+- **<a href="https://liebreichsoftware.com/agents/" target="_blank" rel="noopener noreferrer">Liebreich EU Compliance &amp; XRechnung MCP</a>** `Vendor` `JavaScript` — 14 read-only zero-storage EU compliance MCP tools: KoSIT v1.6.3 XRechnung 3.0.2 & ZUGFeRD 2.3 validation, 26 EN 16931 auto-fix rules, EU VAT/VIES, GLEIF LEI, and GDPR audits. (<a href="https://github.com/Liebreich-Software/liebreich-mcp-compliance" target="_blank" rel="noopener noreferrer">source</a>)  
+  `e-invoicing` `xrechnung` `zugferd` `eu-compliance` `gdpr`
 - **<a href="https://alphaosint.com/sources/linkedin-people-search-api/" target="_blank" rel="noopener noreferrer">LinkedIn People Search (AlphaOSINT)</a>** `Python` — Searches LinkedIn people by title, company, location and keywords and returns structured profile rows, served as a remote MCP tool on Apify.  
   `linkedin` `people-search` `sales` `remote`
 - **<a href="https://www.npmjs.com/package/livetennisapi-mcp" target="_blank" rel="noopener noreferrer">Live Tennis API MCP</a>** `TypeScript` — Real-time tennis match state — score, current server, three-valued break-point flag, and retirement/walkover/completed status — plus players, rankings, Elo, and fixtures across ATP, WTA, Challenger, ITF, and juniors.  
