@@ -23128,7 +23128,7 @@
   },
   {
     "name": "Orbid Cross-Border Legal MCP",
-    "url": "https://github.com/lui8998/cross-border-legal-playbooks",
+    "url": "https://github.com/orbidlegal/cross-border-legal-playbooks",
     "description": "Zero-dependency stdio MCP server and CLI exposing 20 bilingual (EN/ZH) B2B contract templates, 20 primary-source statutory checklists across 8 jurisdictions, and the 2026 Cross-Border Legal Benchmark dataset.",
     "category": "legal-and-court-data",
     "language": "JavaScript",
@@ -23141,7 +23141,7 @@
       "stdio"
     ],
     "backing": "vendor",
-    "repository": "https://github.com/lui8998/cross-border-legal-playbooks",
+    "repository": "https://github.com/orbidlegal/cross-border-legal-playbooks",
     "license": "MIT",
     "pricing": "free",
     "transport": [

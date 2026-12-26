@@ -19055,7 +19055,7 @@ Hosted MCP server for Malaysian federal and state legislation (English and Malay
 
 Zero-dependency stdio MCP server and CLI exposing 20 bilingual (EN/ZH) B2B contract templates, 20 primary-source statutory checklists across 8 jurisdictions, and the 2026 Cross-Border Legal Benchmark dataset.
 
-- URL: https://github.com/lui8998/cross-border-legal-playbooks
+- URL: https://github.com/orbidlegal/cross-border-legal-playbooks
 - Language: JavaScript
 - Provider: Orbid Legal
 - Backing: vendor
