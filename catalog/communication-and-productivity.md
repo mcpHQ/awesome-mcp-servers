@@ -169,7 +169,7 @@ Integrate chat, email, calendars, and team collaboration tools.
 - **<a href="https://github.com/nspady/google-calendar-mcp" target="_blank" rel="noopener noreferrer">Google Calendar MCP Server</a>** `TypeScript` — View and manage Google Calendar events and schedules.  
   `calendar` `scheduling` `google`
 - **<a href="https://hail.so/mcp" target="_blank" rel="noopener noreferrer">Hail</a>** `Vendor` `Python` — Give your AI a real phone number and email inbox to run an AI receptionist or answering service and handle calls, texts, and email.  
-  `voice` `sms` `email` `remote`
+  `voice` `sms` `email` `receptionist` `remote`
 - **<a href="https://heyreagent.com/linkedin-mcp?utm_source=mcphq&amp;utm_medium=listing" target="_blank" rel="noopener noreferrer">HeyReagent</a>** `Vendor` `JavaScript` — Hosted LinkedIn MCP server for your own LinkedIn account: read the inbox, send messages and connection invitations, search people, and read profiles and posts; OAuth or API key, free plan available. Not affiliated with LinkedIn.  
   `linkedin` `sales` `remote` `oauth`
 - **<a href="https://f0rr0.github.io/hinge-mcp/" target="_blank" rel="noopener noreferrer">Hinge MCP</a>** `TypeScript` — Local MCP dating assistant that reviews Hinge profile prompts, reads your matches and conversations, and drafts replies in your writing style. (<a href="https://github.com/f0rr0/hinge-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
