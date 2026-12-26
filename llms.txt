@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1941 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1942 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1774,6 +1774,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Shopify MCP Server](https://github.com/GeLi2001/shopify-mcp): Community-maintained integration for Shopify products, orders, and store operations. (TypeScript)
 - [Shopify Store Intel](https://apify.com/salmon_chaparral/shopify-store-intel): Verify Shopify storefronts, detect 120+ installed apps and pixels, analyze catalog pricing and inventory, and export products via MCP. (TypeScript, vendor)
 - [Shopify Store Intelligence Scraper](https://little7-qaq.github.io/shopify-store-intelligence-scraper/): Extract Shopify product catalogs, SKU pricing, compare-at discounts, 90-day new launches, installed marketing apps, and public contacts via Apify MCP. (JavaScript)
+- [Sidechair MCP](https://sidechair.trading/mcp): Read-only hosted server for price bars, watchlists, trading lessons and backtested strategies, with no order tools. (Other, vendor)
 - [Signal8](https://signal8.ai/mcp): Read-only SEC filing data and market data for US-listed companies: dilution snapshots, insider and institutional ownership, congressional trades, FEC campaign finance, float, short interest and trading halts. (TypeScript, vendor)
 - [Silicon Floor](https://github.com/Baptoshi/silicon-floor): Ownership, insider trades, short interest and financial statements as filed for listed AI and semiconductor companies, each figure dated and linked to its SEC or FINRA source. (TypeScript, vendor)
 - [SimOwl](https://simowl.com/ai-assistants): Find prepaid travel eSIM plans for 148 countries and 10 regions, check if a phone supports eSIM, and estimate trip data, through a hosted read-only MCP server with no sign-in. (TypeScript, vendor)

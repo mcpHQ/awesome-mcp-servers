@@ -19161,6 +19161,32 @@
     "backing": "vendor"
   },
   {
+    "name": "Sidechair MCP",
+    "url": "https://sidechair.trading/mcp",
+    "description": "Read-only hosted server for price bars, watchlists, trading lessons and backtested strategies, with no order tools.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "Sidechair",
+    "tags": [
+      "trading",
+      "market-data",
+      "backtesting",
+      "education"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/xozxro/sidechair-mcp",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://sidechair.trading/edu-api/mcp"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
     "name": "Taskade MCP Server",
     "url": "https://github.com/taskade/mcp",
     "description": "Official Taskade MCP server for projects, tasks, AI agents, automations and Taskade Genesis apps. Hosted server with OAuth sign-in, or a local stdio package. Works on every Taskade plan, Free included.",
