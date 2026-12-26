@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1941 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1942 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -396,6 +396,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Proxies.sx](https://agents.proxies.sx/mcp/): Mobile and residential proxies for agents, metered per GB: check live stock by country, build rotating or sticky HTTP and SOCKS5 proxy URLs, rotate IPs, read usage and gateway errors, and rent a dedicated 4G/5G modem by day, week or month. (TypeScript, vendor)
 - [proxy.monster](https://proxy.monster/mcp): Buy and manage residential, ISP, datacenter and IPv6 proxies with no KYC: check the balance, list products and prices, get quotes, generate proxy lines and connection code, and buy or renew only when the user allows spending. (Other, vendor)
 - [Puppeteer MCP Server](https://github.com/merajmehrabi/puppeteer-mcp-server): Headless Chrome automation using Puppeteer for scraping and testing. (TypeScript)
+- [Purili Search](https://www.npmjs.com/package/@purili/mcp-server): Read-only web search and stored page context from an independent web index, with no API key required. (TypeScript, vendor)
 - [rea-captcha](https://github.com/masakaai/rea-captcha): MCP server that completes authorized test or owned verification flows in an agent's existing Playwright or CDP session, then resumes after fresh server validation. (TypeScript, vendor)
 - [RecordHTML](https://recordhtml.com/mcp): Record public web pages or HTML5 creatives (banners, ads, animations) to MP4, WebM or GIF in a real browser and get a signed video link; remote Streamable HTTP with OAuth 2.1 or an API key. (TypeScript, vendor)
 - [Reddit Thread Evidence Review](https://apify.com/apifmcpfactory/reddit-thread-evidence-review): Find Reddit threads cited by Wikipedia or compare metrics in authorised dated datasets. (Other)
