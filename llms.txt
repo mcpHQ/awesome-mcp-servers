@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1941 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1942 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -671,6 +671,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [HeyReagent](https://heyreagent.com/linkedin-mcp?utm_source=mcphq&utm_medium=listing): Hosted LinkedIn MCP server for your own LinkedIn account: read the inbox, send messages and connection invitations, search people, and read profiles and posts; OAuth or API key, free plan available. Not affiliated with LinkedIn. (JavaScript, vendor)
 - [Hinge MCP](https://f0rr0.github.io/hinge-mcp/): Local MCP dating assistant that reviews Hinge profile prompts, reads your matches and conversations, and drafts replies in your writing style. (TypeScript)
 - [Hireex](https://github.com/sipyourdrink-ltd/hireex): Search a job seeker's saved openings and return roles for review from a local Hireex installation. (Python, vendor)
+- [Homebox MCP](https://github.com/bartbaszt/homebox-mcp): Unofficial MCP server for a self-hosted Homebox inventory: search and edit items, locations, tags, photos and maintenance records, and run bulk imports. Includes a read-only mode. (TypeScript)
 - [hookcut-mcp](https://github.com/CancelYourSaas/hookcut-mcp): Turn long videos (podcasts, interviews, talks, streams) into branded, captioned vertical shorts. The agent reads the word-timed transcript, picks and scores the moments, and the clips render on your own computer. (Python)
 - [HumanCalls](https://humancalls.ai): A real person phones a US or Canadian business for your agent, asks your questions and returns typed answers, a summary, the recording and a transcript. (Other, vendor)
 - [HumanCancel](https://humancancel.com/connect): Real human advocates sit on hold to cancel subscriptions and negotiate lower bills. (Other, vendor)

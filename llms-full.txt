@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1942 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -9083,6 +9083,22 @@ Search a job seeker's saved openings and return roles for review from a local Hi
 - Transport: stdio
 - Auth: none
 - Verified: 2026-12-19
+
+### Homebox MCP
+
+Unofficial MCP server for a self-hosted Homebox inventory: search and edit items, locations, tags, photos and maintenance records, and run bulk imports. Includes a read-only mode.
+
+- URL: https://github.com/bartbaszt/homebox-mcp
+- Language: TypeScript
+- Provider: Community
+- Backing: community
+- Tags: homebox, home-inventory, self-hosted, asset-management
+- Category: Communication and Productivity
+- License: AGPL-3.0
+- Pricing: free
+- Transport: stdio, streamable-http
+- Auth: api-key, oauth
+- Install: npx @bartbaszt/homebox-mcp
 
 ### hookcut-mcp
 
