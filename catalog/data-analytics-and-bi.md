@@ -4,7 +4,7 @@
 
 Analytics platforms, monitoring, and business intelligence tooling.
 
-275 servers.
+276 servers.
 
 - **<a href="https://github.com/10ml-com/perfume-finder-mcp" target="_blank" rel="noopener noreferrer">10ML Perfume Finder</a>** `Vendor` `Other` — Free perfume knowledge for AI assistants: notes, accords and families for 6,000+ perfumes, similar scents and decant prices. Remote, read-only, no key.  
   `perfume` `fragrance` `reference-data` `remote`
@@ -556,3 +556,5 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `seo` `geo` `google-search-console` `google-analytics` `remote`
 - **<a href="https://www.zip-codes.com/api/mcp" target="_blank" rel="noopener noreferrer">Zip-Codes.com ZIP &amp; Postal Code MCP</a>** `Vendor` `C#` — Validates and standardizes US street addresses to ZIP+4 and looks up US ZIP Codes and Canadian postal codes, with optional census tract demographics, county and district overlaps, radius search and distance.  
   `zip-codes` `address-validation` `postal-codes` `geocoding`
+- **<a href="https://github.com/blureshot/zondex-mcp" target="_blank" rel="noopener noreferrer">Zondex</a>** `Vendor` `JavaScript` — Counts websites by platform, hosting country, mail provider and SaaS named in DNS TXT/SPF records, and looks up one domain's technologies and scan date.  
+  `websites` `technology-lookup` `dns` `lead-generation` `remote`

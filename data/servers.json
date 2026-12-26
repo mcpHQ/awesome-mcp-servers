@@ -22065,6 +22065,35 @@
     }
   },
   {
+    "name": "Zondex",
+    "url": "https://github.com/blureshot/zondex-mcp",
+    "description": "Counts websites by platform, hosting country, mail provider and SaaS named in DNS TXT/SPF records, and looks up one domain's technologies and scan date.",
+    "category": "data-analytics-and-bi",
+    "language": "JavaScript",
+    "provider": "Zondex",
+    "tags": [
+      "websites",
+      "technology-lookup",
+      "dns",
+      "lead-generation",
+      "remote"
+    ],
+    "repository": "https://github.com/blureshot/zondex-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://zondex.io/mcp/"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "BookWithHuman",
     "url": "https://bookwithhuman.com/connect",
     "description": "Real human assistants call venues that do not offer online booking and lock in your slot.",
