@@ -4,7 +4,7 @@
 
 Integrate chat, email, calendars, and team collaboration tools.
 
-267 servers.
+268 servers.
 
 - **<a href="https://github.com/radres/call-me" target="_blank" rel="noopener noreferrer">/call-me</a>** `Python` — Hosted MCP server that rings the user's iPhone, reads the agent's question aloud and returns the spoken answer as text; it can also text. Needs the /call-me iPhone app (paid subscription).  
   `phone-call` `voice` `notifications` `human-in-the-loop` `ios`
@@ -104,6 +104,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `product-management` `product-memory` `remote` `oauth`
 - **<a href="https://github.com/SaseQ/discord-mcp" target="_blank" rel="noopener noreferrer">Discord MCP Server</a>** `Python` — Read and send messages in Discord servers and channels.  
   `discord` `chat` `community`
+- **<a href="https://doffice.ai" target="_blank" rel="noopener noreferrer">doffice</a>** `Vendor` `JavaScript` — Shared office that connects Claude Code, ChatGPT, Grok and Muse through one remote MCP endpoint. (<a href="https://github.com/YaakovTzedek/doffice" target="_blank" rel="noopener noreferrer">source</a>)  
+  `whatsapp` `multi-agent` `productivity` `remote`
 - **<a href="https://github.com/DropSlop/dropslop-mcp" target="_blank" rel="noopener noreferrer">DropSlop</a>** `Vendor` `Python` — Hosted AI-writing checker that marks the sentences and phrases in a text that read as AI-written, so a person can fix them; the repo adds a stdio bridge that forwards to the hosted server; no key needed for a few calls a day.  
   `writing` `ai-detection` `editing` `content` `remote`
 - **<a href="https://easymailpro.tech/mcp" target="_blank" rel="noopener noreferrer">EasyMail Pro</a>** `Vendor` `JavaScript` — Local-first MCP server for EasyMail Pro that lets AI assistants search, read, extract attachments, draft, snooze, organize, and send email across Gmail, Outlook, and IMAP. (<a href="https://github.com/mdsolutionsdk/easymailpro-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
