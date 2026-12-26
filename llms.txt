@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1941 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1942 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -635,6 +635,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [depot.fitness](https://depot.fitness/): Hosted MCP server for strength training: search 101 written-out programs and 539 exercises, read training guides, and save programs or read recent workouts for signed-in users. (TypeScript, vendor)
 - [Devplan (devplan.com)](https://docs.devplan.com/mcp-integration/): Product memory for AI agents: what customers asked for, what the team decided and what actually shipped, with every answer traced to its source. (Other, vendor)
 - [Discord MCP Server](https://github.com/SaseQ/discord-mcp): Read and send messages in Discord servers and channels. (Python)
+- [Donezo Inbox](https://donezoinbox.com/integrations/claude-and-codex/docs/): Search and organize Gmail and Outlook messages, draft replies, and use dedicated agent inboxes with OAuth and send approval by default. (TypeScript, vendor)
 - [DropSlop](https://github.com/DropSlop/dropslop-mcp): Hosted AI-writing checker that marks the sentences and phrases in a text that read as AI-written, so a person can fix them; the repo adds a stdio bridge that forwards to the hosted server; no key needed for a few calls a day. (Python, vendor)
 - [EasyMail Pro](https://easymailpro.tech/mcp): Local-first MCP server for EasyMail Pro that lets AI assistants search, read, extract attachments, draft, snooze, organize, and send email across Gmail, Outlook, and IMAP. (JavaScript, vendor)
 - [EazyReader](https://eazyreader.ai/agents/setup/): Hosted MCP server that lets an agent show long Markdown in a reading view, make an Open in EazyReader link, or publish an unlisted link that expires. Streamable HTTP, no sign-in. (Other, vendor)
