@@ -14739,6 +14739,9 @@
       "evm",
       "x402"
     ],
+    "endpoints": {
+      "streamableHttp": "https://swaprail.aiutino-sfida.workers.dev/mcp"
+    },
     "repository": "https://github.com/idioma/swaprail",
     "provider": "idioma",
     "backing": "vendor",

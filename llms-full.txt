@@ -25994,6 +25994,7 @@ Non-custodial DEX swap aggregator for AI agents: best-route quotes and unsigned 
 - Pricing: freemium
 - Transport: streamable-http, stdio
 - Auth: none
+- Streamable HTTP endpoint: https://swaprail.aiutino-sfida.workers.dev/mcp
 
 ### SwapWallet
 
