@@ -4,7 +4,7 @@
 
 Manage cloud resources, deploy services, and operate infrastructure.
 
-61 servers.
+62 servers.
 
 - **<a href="https://www.12hpy.com/mcp?utm_source=mcphq&amp;utm_medium=list&amp;utm_campaign=listings-2026-11" target="_blank" rel="noopener noreferrer">12happy</a>** `Vendor` `TypeScript` — Manage 12happy uptime monitoring from an AI assistant: create monitors, read incidents, uptime and response times, and open maintenance windows. (<a href="https://github.com/12happyhq/12happy-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `uptime` `monitoring` `status` `incidents`
@@ -60,6 +60,8 @@ Manage cloud resources, deploy services, and operate infrastructure.
   `websites` `hosting` `website-builder` `small-business`
 - **<a href="https://gpu.nz/en/docs/mcp" target="_blank" rel="noopener noreferrer">gpu.nz GPU Cloud</a>** `Vendor` `TypeScript` — Find live cloud GPU offers, estimate model VRAM needs, and launch, stop, or delete per-minute GPU servers on gpu.nz.  
   `gpu` `cloud` `ai-infrastructure`
+- **<a href="https://gpyou.ai/mcp" target="_blank" rel="noopener noreferrer">GPYou</a>** `Vendor` `Python` — Check GPU availability and hourly prices across clouds or use a computer key to control a shared Linux desktop.  
+  `gpu` `linux` `desktop` `remote`
 - **<a href="https://gridrocket.dev/connect" target="_blank" rel="noopener noreferrer">GridRocket</a>** `Vendor` `Other` — Official remote MCP server for GridRocket: browse 45 cloud server plans, launch, reboot, or destroy Hermes, Paperclip, PasClaw, OpenClaw, and OpenCode agent servers, and send HTTP requests; plans from $99/mo.  
   `cloud-hosting` `ai-agents` `provisioning` `remote` `oauth`
 - **<a href="https://infrarabbit.com" target="_blank" rel="noopener noreferrer">InfraRabbit</a>** `Vendor` `Other` — Free remote MCP server with dated list prices of VPS, GPU and LLM API plans, price history, change feeds and price indices. (<a href="https://github.com/InfraRabbit/mcp" target="_blank" rel="noopener noreferrer">source</a>)  
