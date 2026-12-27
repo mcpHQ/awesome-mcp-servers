@@ -4,7 +4,7 @@
 
 Integrate chat, email, calendars, and team collaboration tools.
 
-267 servers.
+268 servers.
 
 - **<a href="https://github.com/radres/call-me" target="_blank" rel="noopener noreferrer">/call-me</a>** `Python` — Hosted MCP server that rings the user's iPhone, reads the agent's question aloud and returns the spoken answer as text; it can also text. Needs the /call-me iPhone app (paid subscription).  
   `phone-call` `voice` `notifications` `human-in-the-loop` `ios`
@@ -168,6 +168,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `gmail` `email` `local` `oauth` `productivity`
 - **<a href="https://github.com/nspady/google-calendar-mcp" target="_blank" rel="noopener noreferrer">Google Calendar MCP Server</a>** `TypeScript` — View and manage Google Calendar events and schedules.  
   `calendar` `scheduling` `google`
+- **<a href="https://rec.2brain.pro/help/mcp" target="_blank" rel="noopener noreferrer">GRAF</a>** `Vendor` `Python` — Search and read your GRAF meeting summaries, action items, and speaker-attributed transcripts over a strictly read-only remote MCP server. (<a href="https://github.com/yshishenya/graf-mcp-plugin" target="_blank" rel="noopener noreferrer">source</a>)  
+  `meetings` `transcription` `transcripts` `oauth` `remote`
 - **<a href="https://hail.so/mcp" target="_blank" rel="noopener noreferrer">Hail</a>** `Vendor` `Python` — Give your AI assistant a phone number and an email inbox to handle calls, texts, and email.  
   `voice` `sms` `email` `remote`
 - **<a href="https://heyreagent.com/linkedin-mcp?utm_source=mcphq&amp;utm_medium=listing" target="_blank" rel="noopener noreferrer">HeyReagent</a>** `Vendor` `JavaScript` — Hosted LinkedIn MCP server for your own LinkedIn account: read the inbox, send messages and connection invitations, search people, and read profiles and posts; OAuth or API key, free plan available. Not affiliated with LinkedIn.  
