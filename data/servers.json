@@ -20347,6 +20347,33 @@
     "backing": "vendor"
   },
   {
+    "name": "Globus CZ MCP",
+    "url": "https://github.com/slenky/globus-cz-mcp",
+    "description": "Search Czech Globus Online groceries, compare unit and loyalty prices, and manage a cart in a local browser.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Python",
+    "provider": "Community",
+    "tags": [
+      "groceries",
+      "shopping",
+      "czechia",
+      "playwright"
+    ],
+    "repository": "https://github.com/slenky/globus-cz-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "globus-cz-mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "community"
+  },
+  {
     "name": "DARWIN Income",
     "url": "https://github.com/ryder777777/darwin-omega-wealth-swarm",
     "description": "Pay-per-call MCP server for EVM risk digests, drainer signatures, scam screening, and intel packs, billed in USDC on Base over x402.",

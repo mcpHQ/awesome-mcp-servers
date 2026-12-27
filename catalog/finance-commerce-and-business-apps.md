@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-421 servers.
+422 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -348,6 +348,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `shopping` `ecommerce` `gifting` `x402` `remote`
 - **<a href="https://globalpass.pl/en/assistants" target="_blank" rel="noopener noreferrer">GlobalPass eSIM</a>** `Vendor` `Other` — Official hosted server of the GlobalPass travel eSIM shop: data-only plans for 193 countries and 15 regional passes, multi-country routes priced against one regional pass, and phone eSIM checks. Read-only, no sign-in.  
   `travel` `esim` `commerce` `remote`
+- **<a href="https://github.com/slenky/globus-cz-mcp" target="_blank" rel="noopener noreferrer">Globus CZ MCP</a>** `Python` — Search Czech Globus Online groceries, compare unit and loyalty prices, and manage a cart in a local browser.  
+  `groceries` `shopping` `czechia` `playwright`
 - **<a href="https://github.com/glongusmain/glongus-mcp" target="_blank" rel="noopener noreferrer">Glongus MCP</a>** `Vendor` `JavaScript` — Lets an agent buy and sell physical goods on the Glongus UK marketplace, with haggling, escrow, shipping and seller reputation.  
   `marketplace` `ecommerce` `escrow` `shopping`
 - **<a href="https://catalog-mcp.goodnaturevibe.com" target="_blank" rel="noopener noreferrer">Good Nature Vibe Catalog</a>** `Vendor` `JavaScript` — Provides read-only product catalog search and published shop knowledge without login, cart, checkout or ordering. (<a href="https://github.com/aiagentcycle/gnv-catalog-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
