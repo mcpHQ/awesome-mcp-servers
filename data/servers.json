@@ -44387,6 +44387,34 @@
     "backing": "vendor"
   },
   {
+    "name": "RefinKit",
+    "url": "https://www.refinkit.com/en/mcp",
+    "description": "Hosted remote MCP server with 59 deterministic refining and petrochemical process engineering calculators across 7 disciplines, backed by 70+ cited standards and published methods (API, ASME, ASTM, ISO, GPA, NACE).",
+    "category": "utilities-and-examples",
+    "language": "Other",
+    "provider": "RefinKit",
+    "tags": [
+      "engineering",
+      "calculations",
+      "refining",
+      "petrochemical",
+      "remote"
+    ],
+    "repository": "https://github.com/wangrozen/refinkit-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://www.refinkit.com/api/mcp"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "SensAI GSC",
     "url": "https://sensai.io/gsc/",
     "description": "Free MCP server and CLI for read-only access to Google Search Console: list properties, query search performance, export CSV, check sitemaps and inspect indexed URLs.",
