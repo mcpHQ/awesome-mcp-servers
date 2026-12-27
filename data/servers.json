@@ -19278,6 +19278,36 @@
     "backing": "vendor"
   },
   {
+    "name": "MentionMCP",
+    "url": "https://mentionmcp.com",
+    "description": "Remote MCP server for brand and competitor mention monitoring across 19 live sources, with 21 tools and a keyless trial of 3 searches per day.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "MentionMCP",
+    "tags": [
+      "brand-monitoring",
+      "social-listening",
+      "mentions",
+      "reviews",
+      "remote"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/smocke20-lab/mentionmcp-plugin",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mentionmcp.com/api/mcp"
+    },
+    "auth": [
+      "none",
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "HeightPair",
     "url": "https://heightpair.com/llms-full.txt",
     "description": "Compare heights, convert units, calculate reference-based height percentiles, and look up sourced dimensions.",
