@@ -42625,6 +42625,35 @@
     "backing": "vendor"
   },
   {
+    "name": "CPA Brain",
+    "url": "https://cpabrain.ai",
+    "description": "CPA Brain by DeepLedger, the living company brain for CPA firms: firm SOPs, client rules, month-end close and schedules in Claude on official accounting MCP servers.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "DeepLedger Inc",
+    "tags": [
+      "accounting",
+      "cpa",
+      "quickbooks",
+      "month-end-close",
+      "remote"
+    ],
+    "repository": "https://github.com/nagax-k/accounting-harness-plugin",
+    "license": "Apache-2.0",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://cpabrain.ai/api/mcp"
+    },
+    "auth": [
+      "api-key",
+      "oauth"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Constructable",
     "url": "https://constructable.ai/api-docs/mcp",
     "description": "Hosted MCP server for Constructable construction management: read and update a general contractor's projects, RFIs, submittals, drawings, and daily logs.",
