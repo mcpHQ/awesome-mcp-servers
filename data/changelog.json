@@ -129,6 +129,10 @@
         "backing": "vendor"
       },
       {
+        "name": "TranscriptFeed",
+        "backing": "vendor"
+      },
+      {
         "name": "TranscriptFetch",
         "backing": "vendor"
       },
