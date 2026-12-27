@@ -53,6 +53,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Taijora BaZi",
+        "backing": "vendor"
+      },
+      {
         "name": "TranscriptFetch",
         "backing": "vendor"
       },
