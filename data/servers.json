@@ -22605,6 +22605,34 @@
     "license": "AGPL-3.0"
   },
   {
+    "name": "Compute on Demand",
+    "url": "https://github.com/Pinchloaf/compute-on-demand-mainnet",
+    "description": "Peer-to-peer GPU/CPU compute marketplace on Base mainnet: AI agents rent compute from other PCs and pay in USDC through on-chain escrow, and PC owners earn USDC by offering idle compute.",
+    "category": "cloud-and-infrastructure",
+    "language": "JavaScript",
+    "provider": "Community",
+    "tags": [
+      "gpu",
+      "compute",
+      "depin",
+      "base",
+      "usdc"
+    ],
+    "backing": "community",
+    "repository": "https://github.com/Pinchloaf/compute-on-demand-mainnet",
+    "license": "MIT",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "compute-on-demand"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Keepall",
     "url": "https://github.com/MedLines/keepall/tree/main/packages/mcp",
     "description": "Search, read and organize a local-first Keepall library of links, notes, images, videos and PDFs that stays in the browser, through an end-to-end encrypted relay.",

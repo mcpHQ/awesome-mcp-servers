@@ -4,7 +4,7 @@
 
 Manage cloud resources, deploy services, and operate infrastructure.
 
-61 servers.
+62 servers.
 
 - **<a href="https://www.12hpy.com/mcp?utm_source=mcphq&amp;utm_medium=list&amp;utm_campaign=listings-2026-11" target="_blank" rel="noopener noreferrer">12happy</a>** `Vendor` `TypeScript` — Manage 12happy uptime monitoring from an AI assistant: create monitors, read incidents, uptime and response times, and open maintenance windows. (<a href="https://github.com/12happyhq/12happy-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `uptime` `monitoring` `status` `incidents`
@@ -34,6 +34,8 @@ Manage cloud resources, deploy services, and operate infrastructure.
   `gpu` `cloud` `ai-infrastructure`
 - **<a href="https://cockatoo.com.au/docs/" target="_blank" rel="noopener noreferrer">Cockatoo</a>** `Vendor` `TypeScript` — Create, edit and publish hosted business websites with owner-approved access.  
   `websites` `hosting` `oauth` `remote`
+- **<a href="https://github.com/Pinchloaf/compute-on-demand-mainnet" target="_blank" rel="noopener noreferrer">Compute on Demand</a>** `JavaScript` — Peer-to-peer GPU/CPU compute marketplace on Base mainnet: AI agents rent compute from other PCs and pay in USDC through on-chain escrow, and PC owners earn USDC by offering idle compute.  
+  `gpu` `compute` `depin` `base` `usdc`
 - **<a href="https://connecty.nl/en/ai-assistant?utm_source=mcphq&amp;utm_medium=directory" target="_blank" rel="noopener noreferrer">Connecty</a>** `Vendor` `TypeScript` — Free public status pages for up to five HTTPS sites with a daily check: read any page without signing in, or list, add and remove your own sites after OAuth sign-in.  
   `status-page` `uptime` `monitoring` `oauth` `remote`
 - **<a href="https://docs.costory.io/features/mcp" target="_blank" rel="noopener noreferrer">Costory</a>** `Vendor` `Other` — Official hosted FinOps server for platform teams: query allocated cloud, Kubernetes and AI spend read only, explain cost changes, and set alerts and reports. Costory recommends changes and never applies them. (<a href="https://github.com/costory-io/finops-skills" target="_blank" rel="noopener noreferrer">source</a>)  
