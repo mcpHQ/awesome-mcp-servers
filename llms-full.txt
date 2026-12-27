@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1983 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1984 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -1210,6 +1210,23 @@ Verification for AI coding agents: works out which tests and checks a change aff
 - Auth: none
 - Install: npx @diffci.com/diffci
 - Streamable HTTP endpoint: https://diffci.com/mcp/v1
+
+### DigMyName Domain Check
+
+Checks domain availability across 50+ TLDs, compares registration and renewal prices at 6 registrars, and looks up domain age.
+
+- URL: https://digmyname.com/mcp
+- Language: TypeScript
+- Provider: DigMyName
+- Backing: vendor
+- Tags: domains, rdap, whois, registrar-prices
+- Category: Developer Tools and Code Intelligence
+- Repository: https://github.com/seomarlboro/digmyname
+- License: MIT
+- Pricing: free
+- Transport: stdio
+- Auth: none
+- Install: npx domain-check-skills-mcp
 
 ### DIYPets
 
