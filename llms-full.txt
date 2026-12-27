@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1983 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1984 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -17265,6 +17265,23 @@ The unofficial API for any website, as MCP tools: search ready site APIs, read t
 - Auth: none, api-key, oauth
 - Install: npx @maviapi/mcp
 - Streamable HTTP endpoint: https://mcp.maviapi.com/mcp
+
+### MentionMCP
+
+Remote MCP server for brand and competitor mention monitoring across 19 live sources, with 21 tools and a keyless trial of 3 searches per day.
+
+- URL: https://mentionmcp.com
+- Language: TypeScript
+- Provider: MentionMCP
+- Backing: vendor
+- Tags: brand-monitoring, social-listening, mentions, reviews, remote
+- Category: Data, Analytics, and BI
+- Repository: https://github.com/smocke20-lab/mentionmcp-plugin
+- License: MIT
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: none, oauth, api-key
+- Streamable HTTP endpoint: https://mentionmcp.com/api/mcp
 
 ### MentionsAPI
 

@@ -4,7 +4,7 @@
 
 Analytics platforms, monitoring, and business intelligence tooling.
 
-278 servers.
+279 servers.
 
 - **<a href="https://github.com/10ml-com/perfume-finder-mcp" target="_blank" rel="noopener noreferrer">10ML Perfume Finder</a>** `Vendor` `Other` — Free perfume knowledge for AI assistants: notes, accords and families for 6,000+ perfumes, similar scents and decant prices. Remote, read-only, no key.  
   `perfume` `fragrance` `reference-data` `remote`
@@ -318,6 +318,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `morocco` `public-procurement` `tenders` `public-data` `remote`
 - **<a href="https://maviapi.com/docs#mcp" target="_blank" rel="noopener noreferrer">maviapi</a>** `Vendor` `TypeScript` — The unofficial API for any website, as MCP tools: search ready site APIs, read their endpoints, call them for live structured JSON, or have a new one built. Data only; it never acts on the target sites. (<a href="https://github.com/kuzenlabs/maviapi-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `structured-data` `json` `site-apis` `remote`
+- **<a href="https://mentionmcp.com" target="_blank" rel="noopener noreferrer">MentionMCP</a>** `Vendor` `TypeScript` — Remote MCP server for brand and competitor mention monitoring across 19 live sources, with 21 tools and a keyless trial of 3 searches per day. (<a href="https://github.com/smocke20-lab/mentionmcp-plugin" target="_blank" rel="noopener noreferrer">source</a>)  
+  `brand-monitoring` `social-listening` `mentions` `reviews` `remote`
 - **<a href="https://mentionsapi.com/docs/mcp" target="_blank" rel="noopener noreferrer">MentionsAPI</a>** `Vendor` `TypeScript` — Hosted MCP server that tracks brand mentions, rank, and citations across ChatGPT, Claude, Gemini, and Perplexity. OAuth or API key; 300 free credits on signup.  
   `ai-visibility` `brand-monitoring` `geo` `remote` `oauth`
 - **<a href="https://apify.com/apifmcpfactory/meta-ad-change-review" target="_blank" rel="noopener noreferrer">Meta Ad Library Change Review</a>** `Other` — Compare two dated Meta Ad Library samples and review changes with source evidence.  
