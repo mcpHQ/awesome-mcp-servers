@@ -19998,6 +19998,33 @@
     "backing": "community"
   },
   {
+    "name": "TranscriptFeed",
+    "url": "https://transcriptfeed.com/mcp-guide",
+    "description": "YouTube Transcript API and Streamable HTTP MCP server with 9 read-only tools for JSON, Markdown, SRT, text, chapter-aware RAG chunks, batching, metadata, search, playlists, comments, and 0-credit RSS polling.",
+    "category": "browsers-search-and-web-automation",
+    "language": "TypeScript",
+    "provider": "TranscriptFeed",
+    "tags": [
+      "youtube",
+      "transcripts",
+      "rag",
+      "search",
+      "mcp"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/transcriptfeed/transcriptfeed-mcp",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "api-key"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://transcriptfeed.com/mcp"
+    }
+  },
+  {
     "name": "BabyShowerDress Storefront MCP",
     "url": "https://babyshowerdress.com/.well-known/mcp/server-card.json",
     "description": "Public zero-auth Shopify UCP Streamable HTTP MCP server for searching 210+ maternity and baby shower dresses, checking live sizing and pricing, inspecting store policies, and querying cart details.",
