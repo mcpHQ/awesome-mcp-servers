@@ -16145,6 +16145,33 @@
     "backing": "vendor"
   },
   {
+    "name": "Taijora BaZi",
+    "url": "https://github.com/taijora/bazi-mcp",
+    "description": "Calculate BaZi (Four Pillars) charts with true solar time and solar term boundaries, compare Chinese zodiac signs, and query the daily Chinese almanac.",
+    "category": "utilities-and-examples",
+    "language": "TypeScript",
+    "provider": "Taijora",
+    "tags": [
+      "bazi",
+      "true-solar-time",
+      "chinese-calendar"
+    ],
+    "repository": "https://github.com/taijora/bazi-mcp",
+    "license": "MIT",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@taijora/bazi-mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Referralmeter",
     "url": "https://referralmeter.com",
     "description": "Runs a SaaS's affiliate program from an agent: install tracking in the codebase, verify it fires, read affiliate clicks/signups/commissions/payouts, approve or reject affiliates, and create Stripe promo codes.",

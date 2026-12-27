@@ -4,7 +4,7 @@
 
 Helpful utilities, templates, and starter servers for learning MCP.
 
-127 servers.
+128 servers.
 
 - **<a href="https://www.npmjs.com/package/@500toolbox/mcp" target="_blank" rel="noopener noreferrer">500Toolbox</a>** `Vendor` `JavaScript` — Hosted MCP server exposing 30 tools for PDF and image processing, file and data conversion, web and SEO checks, text and developer utilities, and calculators.  
   `pdf` `image-processing` `file-conversion` `seo` `calculators`
@@ -214,6 +214,8 @@ Helpful utilities, templates, and starter servers for learning MCP.
   `weather` `geocoding` `data-api` `remote`
 - **<a href="https://github.com/lewismvaughan/tablejourney-mcp" target="_blank" rel="noopener noreferrer">TableJourney</a>** `Vendor` `Python` — Where to eat in 222 cities, signature dishes, and dates of the next edition of 1,480 food festivals, each place with the source it was checked against; hosted, no auth.  
   `travel` `food` `restaurants` `festivals` `remote`
+- **<a href="https://github.com/taijora/bazi-mcp" target="_blank" rel="noopener noreferrer">Taijora BaZi</a>** `Vendor` `TypeScript` — Calculate BaZi (Four Pillars) charts with true solar time and solar term boundaries, compare Chinese zodiac signs, and query the daily Chinese almanac.  
+  `bazi` `true-solar-time` `chinese-calendar`
 - **<a href="https://telo.ferryman.app/" target="_blank" rel="noopener noreferrer">Telo</a>** `Vendor` `Python` — Answer questions about synced Apple Health sleep, workouts, daily readiness, and health log data the user has authorized.  
   `health` `apple-health` `sleep` `remote`
 - **<a href="https://tentek.pro/claude-image" target="_blank" rel="noopener noreferrer">Tentek Image Generator</a>** `Vendor` `JavaScript` — Generate images and split icon sheets into separate PNG files using ChatGPT or Gemini through a browser extension. (<a href="https://github.com/kaicex/tentek-image-releases" target="_blank" rel="noopener noreferrer">source</a>)  
