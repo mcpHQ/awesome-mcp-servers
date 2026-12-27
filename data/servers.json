@@ -21813,6 +21813,35 @@
     "backing": "vendor"
   },
   {
+    "name": "TranscriptFetch",
+    "url": "https://transcriptfetch.com/docs/mcp",
+    "description": "Timestamped transcripts of YouTube, TikTok and Instagram videos, video and channel search, channel and playlist listings and new-video monitors, through a hosted MCP server.",
+    "category": "browsers-search-and-web-automation",
+    "language": "Other",
+    "provider": "TranscriptFetch",
+    "tags": [
+      "youtube",
+      "tiktok",
+      "instagram",
+      "transcripts",
+      "remote"
+    ],
+    "repository": "https://github.com/TranscriptFetch/youtube-tiktok-instagram-transcript-mcp",
+    "endpoints": {
+      "streamableHttp": "https://transcriptfetch.com/mcp"
+    },
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth",
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "VOYGR: Local Business Leads",
     "url": "https://github.com/voygr-tech/local-business-leads",
     "description": "Finds US local businesses by type and city and returns the owner's name, business email and phone number, plus open/closed status and hours. Builds lead lists and fills in a CSV you bring.",

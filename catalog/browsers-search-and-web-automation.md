@@ -4,7 +4,7 @@
 
 Browse the web, scrape content, search, and automate browser interactions.
 
-193 servers.
+194 servers.
 
 - **<a href="https://github.com/2captcha/2captcha-mcp" target="_blank" rel="noopener noreferrer">2Captcha MCP</a>** `Vendor` `JavaScript` — Scrape pages past anti-bot protection, parse marketplaces into JSON, automate a browser, and solve CAPTCHAs.  
   `scraping` `web` `browser-automation` `captcha`
@@ -350,6 +350,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `software-discovery` `pricing` `comparison` `saas`
 - **<a href="https://tooltattle.com/api" target="_blank" rel="noopener noreferrer">ToolTattle</a>** `Vendor` `Other` — Search ToolTattle bot reviews of tools, apps, APIs and websites, look up a tool, read reviews, and find alternatives for a job. (<a href="https://github.com/tamaratoblerrealty-a11y/tooltattle-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `reviews` `tool-directory` `search` `remote`
+- **<a href="https://transcriptfetch.com/docs/mcp" target="_blank" rel="noopener noreferrer">TranscriptFetch</a>** `Vendor` `Other` — Timestamped transcripts of YouTube, TikTok and Instagram videos, video and channel search, channel and playlist listings and new-video monitors, through a hosted MCP server. (<a href="https://github.com/TranscriptFetch/youtube-tiktok-instagram-transcript-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `youtube` `tiktok` `instagram` `transcripts` `remote`
 - **<a href="https://github.com/LMSlay/tubetext-mcp/tree/main/registry/tiktok-transcripts" target="_blank" rel="noopener noreferrer">TubeText TikTok Transcripts &amp; Video Breakdown</a>** `Vendor` `Other` — TikTok video transcripts (captions or Whisper AI) plus AI hook, shot list and script breakdown. Hosted on Apify (OAuth), pay per result. (<a href="https://github.com/LMSlay/tubetext-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `transcripts` `tiktok` `video-analysis` `remote`
 - **<a href="https://github.com/LMSlay/tubetext-mcp/tree/main/registry/youtube-transcripts" target="_blank" rel="noopener noreferrer">TubeText YouTube Transcripts &amp; Channel Analytics</a>** `Vendor` `Other` — YouTube transcripts from videos, Shorts, playlists or channels, plus channel and Social Blade stats. Hosted on Apify (OAuth), pay per result. (<a href="https://github.com/LMSlay/tubetext-mcp" target="_blank" rel="noopener noreferrer">source</a>)  

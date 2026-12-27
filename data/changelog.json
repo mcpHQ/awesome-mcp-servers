@@ -37,6 +37,10 @@
         "backing": "vendor"
       },
       {
+        "name": "TranscriptFetch",
+        "backing": "vendor"
+      },
+      {
         "name": "UpWill",
         "backing": "vendor"
       }
