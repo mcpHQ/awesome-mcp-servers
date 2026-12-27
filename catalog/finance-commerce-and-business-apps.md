@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-435 servers.
+436 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -788,6 +788,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `accounting` `bookkeeping` `invoices` `finance`
 - **<a href="https://toolboxpod.com/docs/mcp" target="_blank" rel="noopener noreferrer">Toolbox POD</a>** `Vendor` `TypeScript` — Design custom tees and hoodies, see mockups, and order prints made and shipped from Utah: price an order and get a checkout link to pay on toolboxpod.com. (<a href="https://github.com/Toolbox-POD/toolbox-pod-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `print-on-demand` `apparel` `mockups` `ecommerce` `oauth`
+- **<a href="https://www.topvacaturebank.nl/developers/mcp" target="_blank" rel="noopener noreferrer">TopVacaturebank</a>** `Vendor` `PHP` — Official hosted server for the Dutch job board TopVacaturebank: search current vacancies in the Netherlands, read the full text, compare average salaries, and look up job descriptions and employers.  
+  `jobs` `vacancies` `salary` `netherlands` `dutch`
 - **<a href="https://tradermarketcap.com/llms.txt" target="_blank" rel="noopener noreferrer">TraderMarketCap</a>** `Vendor` `JavaScript` — Crypto prices, market caps and volume refreshed about every 10 seconds, with a public source URL for every market; market data needs no API key, and an optional free key adds price alerts. (<a href="https://github.com/tradermarketcap/tradermarketcap-open" target="_blank" rel="noopener noreferrer">source</a>)  
   `crypto` `prices` `market-data` `remote`
 - **<a href="https://github.com/target1m/traderspy-mcp" target="_blank" rel="noopener noreferrer">TraderSpy</a>** `Vendor` `Other` — Read-only crypto futures market data: AI signals, top-trader positions on Hyperliquid, Binance, Bybit and OKX, indicators, funding, open interest, a screener and backtests. No order or withdrawal tools.  
