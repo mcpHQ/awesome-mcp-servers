@@ -17,6 +17,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Cape",
+        "backing": "vendor"
+      },
+      {
         "name": "Comando1 ERP",
         "backing": "vendor"
       },
