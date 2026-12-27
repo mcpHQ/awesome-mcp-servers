@@ -6,7 +6,7 @@ Weekly notes for protocol and vendor servers added to the catalog, and for every
 
 2026-12-28 to 2027-01-03
 
-Added 0 protocol and 6 vendor servers. Removed 0.
+Added 0 protocol and 7 vendor servers. Removed 0.
 
 ### New vendor servers
 
@@ -15,6 +15,7 @@ Added 0 protocol and 6 vendor servers. Removed 0.
 - Bitpont
 - Comando1 ERP
 - Owbase
+- SafeSlice
 - UpWill
 
 ## 2026-W51
