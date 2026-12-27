@@ -6,6 +6,26 @@ Weekly notes for protocol and vendor servers added to the catalog, and for every
 
 2026-12-21 to 2026-12-27
 
+Added 0 protocol and 18 vendor servers. Removed 0.
+
+### New vendor servers
+
+18 vendor servers: AgencyX, Alertadata, Allgas, BIMproxy, BrowserGPT Agent by Nova (CIVAI), CipherHouse x402 Payer Classifier, Code Interpreter Agent by Nova (CIVAI), Hitet, Lobu, Maestro B2B Ad Library, Panawe, RefinKit, ReplyNodes, Riffkit, Skinify, SupaSEO MCP, TournamentStudio, WorldMoney Board
+
+## 2026-W53
+
+2026-12-28 to 2027-01-03
+
+Added 0 protocol and 0 vendor servers. Removed 1.
+
+### Removals
+
+- AgencyX
+
+## 2026-W52
+
+2026-12-21 to 2026-12-27
+
 Added 0 protocol and 19 vendor servers. Removed 0.
 
 ### New vendor servers

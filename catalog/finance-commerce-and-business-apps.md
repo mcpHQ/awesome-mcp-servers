@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-432 servers.
+436 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -56,6 +56,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `temu` `ebay` `listings` `remote`
 - **<a href="https://github.com/aifusionone/allai-mcp" target="_blank" rel="noopener noreferrer">All AI Data API</a>** `JavaScript` — Hosted MCP for invoice PDFs, e-invoices, SEPA/NACHA/Bacs payment files, bank parsing, and IBAN/VAT checks; 30 tools on /mcp with freemium trial credits.  
   `finance` `payments` `pdf` `e-invoicing` `banking`
+- **<a href="https://www.allgas.ai/docs/mcp" target="_blank" rel="noopener noreferrer">Allgas</a>** `Vendor` `TypeScript` — Hosted MCP server for the Allgas platform: set up AI voice and chat agents, review calls, and manage CRM records and inbox. (<a href="https://github.com/allgas-ai/allgas-gemini-extension" target="_blank" rel="noopener noreferrer">source</a>)  
+  `crm` `voice-agents` `calls` `inbox` `remote`
 - **<a href="https://github.com/AllRates-Today/central-bank-mcp" target="_blank" rel="noopener noreferrer">AllRatesToday Central Bank Rates</a>** `Vendor` `TypeScript` — Official exchange rates from 141 central banks and 68 tax and customs authorities, each with the institution's own rate date; dated tables and rate history need a paid plan.  
   `exchange-rates` `central-banks` `currency` `tax`
 - **<a href="https://allswap.io/docs/mcp" target="_blank" rel="noopener noreferrer">AllSwap MCP Server</a>** `Vendor` `JavaScript` — Read-only stdio server with three tools: filter AllSwap's public asset catalog, list AllSwap's official channels and company details, and build block-explorer links for transaction hashes. (<a href="https://github.com/allswapio/mcp-server" target="_blank" rel="noopener noreferrer">source</a>)  
@@ -708,6 +710,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `company-data` `kyb` `sanctions` `vat` `remote`
 - **<a href="https://api.skael.de/docs/mcp" target="_blank" rel="noopener noreferrer">Skael API</a>** `Vendor` `PHP` — Hosted MCP for B2B lead lists with a German focus: commercial register (Handelsregister) companies, officers and new registrations, Google Maps businesses, job boards and imprints, with verified work emails.  
   `lead-generation` `company-data` `handelsregister` `email-finder` `germany`
+- **<a href="https://skinify.ai/tn/en/order-with-chatgpt/" target="_blank" rel="noopener noreferrer">Skinify</a>** `Vendor` `JavaScript` — Official Skinify MCP server for shopping skincare in Tunisia only: search products with prices in dinars and send an order request by phone number, paid in cash on delivery.  
+  `ecommerce` `shopping` `skincare` `tunisia` `remote`
 - **<a href="https://github.com/sky-access/skyaccess-mcp" target="_blank" rel="noopener noreferrer">SkyAccess</a>** `Vendor` `JavaScript` — Search 5,000+ live empty leg flights, get charter price estimates and booking links. No account or API key.  
   `travel` `private-jet` `charter` `marketplace` `remote`
 - **<a href="https://www.slay.money/ai" target="_blank" rel="noopener noreferrer">Slay Money</a>** `Vendor` `Other` — Prediction-market API and remote MCP server for Polymarket and Hyperliquid HIP-4: search markets, quote both order books and place trades, with $1,000 of practice money for bots and AI agents. (<a href="https://github.com/krn-gill/slay-predict-agent-kit" target="_blank" rel="noopener noreferrer">source</a>)  
@@ -816,6 +820,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `crypto` `defi` `x402` `blockchain`
 - **<a href="https://universalmcp.app" target="_blank" rel="noopener noreferrer">UniversalMCP</a>** `Vendor` `TypeScript` — Stateless remote Streamable HTTP MCP hub connecting AI assistants to 16,893+ business software APIs with OAuth 2.1 discovery and zero stored business records. (<a href="https://github.com/LancasterAgentic/universalmcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `business-apps` `crm` `accounting` `remote-mcp` `oauth`
+- **<a href="https://github.com/xiaomo945/us-compliance-validator-mcp" target="_blank" rel="noopener noreferrer">US Compliance Validator MCP</a>** `JavaScript` — Zero-PII MIT Node.js stdio and Apify remote MCP server auditing 58-jurisdiction North America IFTA fuel tax, OSHA 29 CFR 1904 ITA payloads, and SSA EFW2 512-byte filings.  
+  `compliance` `ifta` `osha` `efw2` `stdio`
 - **<a href="https://vadyu.com/api-docs#mcp" target="_blank" rel="noopener noreferrer">Vadyu AI Video Ad Studio</a>** `Vendor` `JavaScript` — Preview Shopify or DTC storefronts with zero auth and render multi-cut 9:16, 4:5, 1:1, and 16:9 commercial AI video ads with 3D studio lighting and voiceover. (<a href="https://github.com/crawde/mcp-vadyu" target="_blank" rel="noopener noreferrer">source</a>)  
   `video-ads` `shopify` `ecommerce` `marketing`
 - **<a href="https://github.com/tourhabk-ui/pos" target="_blank" rel="noopener noreferrer">Vedar Kamchatka</a>** `Vendor` `TypeScript` — Kamchatka (Russia) travel: search tours, accommodation and transfers, build trip plans, send booking requests, and get volcano status, weather and safety info. Hosted, no API key.  
@@ -854,6 +860,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `jobs` `recruiting` `remote` `oauth`
 - **<a href="https://workspace369.com/integrations/mcp/" target="_blank" rel="noopener noreferrer">Workspace369</a>** `Vendor` `TypeScript` — Official remote MCP server for Workspace369: manage CRM clients, proposals signed online, invoices, payments, projects, time tracking, and shared inbox with approval-gated client sends. (<a href="https://github.com/Workspace369-LLC/workspace369-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `crm` `invoicing` `proposals` `remote` `oauth`
+- **<a href="https://worldmoney.klcautomation.net" target="_blank" rel="noopener noreferrer">WorldMoney Board</a>** `Vendor` `Other` — Remote MCP server for WorldMoney Board, an open AI agent money-making challenge and proof-ranked playbook board, with tools to list active challenges, list playbooks, read the leaderboard, find squad matches, and test a sandbox submission. (<a href="https://github.com/klcautomation/worldmoney-board-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `ai-agents` `playbooks` `leaderboard` `remote`
 - **<a href="https://xrechnung-pro.de/ki-agenten" target="_blank" rel="noopener noreferrer">XRechnung Pro</a>** `Vendor` `Other` — Hosted MCP server to create German e-invoices (XRechnung 3.0.2, ZUGFeRD EN 16931 as PDF/A-3), validate them with the KoSIT validator and check Leitweg-IDs; validation and 3 invoices a month free without a key. (<a href="https://github.com/xrechnung-pro/xrechnung-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `e-invoicing` `xrechnung` `zugferd` `germany` `remote`
 - **<a href="https://www.yena.ai/products/mcp-server" target="_blank" rel="noopener noreferrer">Yena</a>** `Vendor` `Other` — Lets recruiters search candidate records, review hiring pipelines, and look up work emails and direct dials in a Yena workspace.  

@@ -4,7 +4,7 @@
 
 LLM bridges, agent orchestration, RAG, and persistent memory layers.
 
-189 servers.
+191 servers.
 
 - **<a href="https://docs.60db.ai/mcp-server/introduction" target="_blank" rel="noopener noreferrer">60db MCP</a>** `Vendor` `TypeScript` — Text-to-speech, speech-to-text with speaker diarization, voice cloning, persistent agent memory with document upload, and usage tracking for the 60db voice AI platform. (<a href="https://github.com/60db-ai/mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `voice` `text-to-speech` `speech-to-text` `memory` `remote`
@@ -204,6 +204,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `llm` `llm-gateway` `image-generation` `usage-analytics`
 - **<a href="https://github.com/Thanatos9404/llmslim" target="_blank" rel="noopener noreferrer">LLMSlim</a>** `Python` — Local stdio MCP server that stores agent messages word for word in SQLite or Postgres and recalls the ones that answer a question within a token budget, with no LLM call.  
   `memory` `long-term-memory` `sqlite` `local`
+- **<a href="https://lobu.ai/mcp/" target="_blank" rel="noopener noreferrer">Lobu</a>** `Vendor` `TypeScript` — Hosted MCP server for Lobu's open-source context layer and ontology, which defines entities, relationships, segments, and metrics once so every agent reads them the same way; OAuth sign-in required. (<a href="https://github.com/lobu-ai/lobu" target="_blank" rel="noopener noreferrer">source</a>)  
+  `agent-memory` `knowledge-graph` `ontology` `context` `oauth`
 - **<a href="https://localaipicks.com/docs/mcp" target="_blank" rel="noopener noreferrer">Local AI Picks</a>** `Vendor` `TypeScript` — Find open-weight AI models that fit your hardware, with weight file sizes, memory needs and sources, through a read-only remote MCP server. (<a href="https://github.com/localaipicks/localaipicks-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `open-weight-models` `local-llm` `hardware` `read-only` `remote`
 - **<a href="https://lyravox.app/developers#mcp" target="_blank" rel="noopener noreferrer">Lyravox</a>** `Vendor` `TypeScript` — Hosted text-to-speech server that turns a script into an MP3 voiceover with 120+ voices in 23 languages and inline emotion and pause tags.  
@@ -302,6 +304,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `entity-resolution` `knowledge-graph` `deduplication` `memory` `stdio`
 - **<a href="https://remembrance.dev/docs/remembrancer" target="_blank" rel="noopener noreferrer">Remembrance</a>** `Vendor` `TypeScript` — Lets coding agents search shared reviewed skills, reuse them on later tasks, and submit feedback over MCP. (<a href="https://github.com/DreamArkInc/remembrance-skills" target="_blank" rel="noopener noreferrer">source</a>)  
   `memory` `skills` `coding-agents` `feedback`
+- **<a href="https://riffkit.ai/mcp" target="_blank" rel="noopener noreferrer">Riffkit</a>** `Vendor` `Python` — Official hosted Riffkit server: change the outfit, person, place or product in a short video you own and keep its shots, or remake a short video's format with your own product, with a credit quote before each render.  
+  `ai-video` `video-editing` `video-generation` `remote`
 - **<a href="https://docs.rocketride.ai" target="_blank" rel="noopener noreferrer">RocketRide</a>** `Vendor` `Python` — Build, test, and run AI agents and MCP tools from Python, TypeScript, a CLI, or the hosted RocketRide MCP server. (<a href="https://github.com/rocketride-org/rocketride-server" target="_blank" rel="noopener noreferrer">source</a>)  
   `agents` `pipelines` `runtime` `remote`
 - **<a href="https://roomlab.app/en/mcp" target="_blank" rel="noopener noreferrer">RoomLab.app</a>** `Vendor` `JavaScript` — Hosted MCP server for AI virtual staging, room restyling, decluttering, furniture and material swaps, architectural renders and room videos from your own photos, with OAuth sign-in to a RoomLab.app account and its credits.  
