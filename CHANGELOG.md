@@ -6,7 +6,7 @@ Weekly notes for protocol and vendor servers added to the catalog, and for every
 
 2026-12-28 to 2027-01-03
 
-Added 0 protocol and 10 vendor servers. Removed 0.
+Added 0 protocol and 11 vendor servers. Removed 0.
 
 ### New vendor servers
 
@@ -14,6 +14,7 @@ Added 0 protocol and 10 vendor servers. Removed 0.
 - Backify
 - Bitpont
 - Comando1 ERP
+- CPA Brain
 - Offhand MCP
 - Owbase
 - SafeSlice
