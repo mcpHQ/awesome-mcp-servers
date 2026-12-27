@@ -31351,6 +31351,33 @@
     "backing": "vendor"
   },
   {
+    "name": "BIMproxy",
+    "url": "https://github.com/bimproxy/bimproxy-mcp",
+    "description": "Read, model and document the Autodesk Revit model open on Windows, with anonymization on by default and every write verified and undoable.",
+    "category": "utilities-and-examples",
+    "language": "C#",
+    "provider": "BIMproxy",
+    "tags": [
+      "revit",
+      "bim",
+      "aec",
+      "cad"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/bimproxy/bimproxy-mcp",
+    "license": "Apache-2.0",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "BIMproxy.Server.exe"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Vedar Kamchatka",
     "url": "https://github.com/tourhabk-ui/pos",
     "description": "Kamchatka (Russia) travel: search tours, accommodation and transfers, build trip plans, send booking requests, and get volcano status, weather and safety info. Hosted, no API key.",
