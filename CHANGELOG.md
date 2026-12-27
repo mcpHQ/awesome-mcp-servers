@@ -2,6 +2,16 @@
 
 Weekly notes for protocol and vendor servers added to the catalog, and for every removal. Generated from `data/servers.json` history.
 
+## 2026-W52
+
+2026-12-21 to 2026-12-27
+
+Added 0 protocol and 1 vendor servers. Removed 0.
+
+### New vendor servers
+
+- RaiseKit: Find Investors
+
 ## 2026-W53
 
 2026-12-28 to 2027-01-03
