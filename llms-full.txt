@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1942 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -19157,6 +19157,23 @@ Read-only U.S. Code search, section retrieval, and title browsing with citations
 - Backing: community
 - Tags: legal, statutes, us-code, citations
 - Category: Legal and Court Data
+
+### US FDA & CPSC Product Recall Monitor MCP
+
+Official US FDA (food, drug, medical device via openFDA) and CPSC SaferProducts.gov recall screening with GS1 UPC/EAN matching and 100-SKU compliance alerts over Streamable HTTP MCP.
+
+- URL: https://apify.com/recallradar-hq/recall-radar-us-gov-monitor
+- Language: JavaScript
+- Provider: RecallRadar Labs
+- Backing: vendor
+- Tags: fda, cpsc, recalls, compliance, remote
+- Category: Legal and Court Data
+- Repository: https://github.com/Maffiay/us-cpsc-fda-recall-mcp
+- License: MIT
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://mcp.apify.com/?actors=recallradar-hq/recall-radar-us-gov-monitor
 
 ### ZeroLog Public Records Observatory
 
