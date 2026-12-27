@@ -33,6 +33,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Maestro B2B Ad Library",
+        "backing": "vendor"
+      },
+      {
         "name": "MyHandReading Palmistry",
         "backing": "vendor"
       },
