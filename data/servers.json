@@ -23044,6 +23044,33 @@
     }
   },
   {
+    "name": "secrets-mcp",
+    "url": "https://github.com/FernandoCelmer/secrets-mcp",
+    "description": "Runs commands with secrets from the OS keychain and redacts them from the output.",
+    "category": "security-and-identity",
+    "language": "Python",
+    "provider": "Community",
+    "tags": [
+      "secrets",
+      "keychain",
+      "security"
+    ],
+    "backing": "community",
+    "repository": "https://github.com/FernandoCelmer/secrets-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "pipx",
+      "package": "secrets-mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "X402 Router",
     "url": "https://router-production-ab89.up.railway.app/integrations/mcp",
     "description": "Find, compare and preflight-check live x402 pay-per-call APIs and route agents to the best match with backups.",
