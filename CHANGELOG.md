@@ -2,6 +2,16 @@
 
 Weekly notes for protocol and vendor servers added to the catalog, and for every removal. Generated from `data/servers.json` history.
 
+## 2026-W52
+
+2026-12-21 to 2026-12-27
+
+Added 0 protocol and 19 vendor servers. Removed 0.
+
+### New vendor servers
+
+19 vendor servers: AgencyX, Amply, B2B Influencers, Backify, Bitpont, Cape, Comando1 ERP, CPA Brain, MyHandReading Palmistry, Nano Banana MCP by Ace Data Cloud, Offhand MCP, Owbase, Pileby, SafeSlice, Shopbo, Taijora BaZi, TranscriptFetch, UpWill, ZecBlock
+
 ## 2026-W51
 
 2026-12-14 to 2026-12-20

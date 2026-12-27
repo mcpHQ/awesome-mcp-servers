@@ -4,7 +4,7 @@
 
 Repositories, CI/CD, observability, and coding workflows for software teams.
 
-194 servers.
+197 servers.
 
 - **<a href="https://github.com/harness/mcp-server" target="_blank" rel="noopener noreferrer">Harness MCP Server</a>** `Vendor` `TypeScript` — Official Harness.io MCP server for CI/CD pipelines, deployments, GitOps, and platform engineering workflows.  
   `harness` `cicd` `devops`
@@ -44,6 +44,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `localization` `translation` `ios` `android` `remote`
 - **<a href="https://api.market/mcp" target="_blank" rel="noopener noreferrer">API.market MCP Gateway</a>** `Vendor` `TypeScript` — Proprietary hosted OAuth gateway with five tools for API discovery, schemas, execution, usage and subscriptions; free tiers and paid plans vary by API.  
   `api` `gateway` `oauth` `hosted`
+- **<a href="https://github.com/Avi1405/apibridge" target="_blank" rel="noopener noreferrer">APIBridge</a>** `Java` — Java Spring Boot bridge for approved OpenAPI-to-MCP operations, with a synthetic Orders demo, bounded execution, per-client quotas, and audit. Clone the repository and generate separate tokens to run locally.  
+  `openapi` `rest-api` `java` `approval` `security`
 - **<a href="https://github.com/Alekla0126/app-console-mcp" target="_blank" rel="noopener noreferrer">app-console-mcp</a>** `Python` — Manage Google Play Console, App Store Connect and AdMob through their official APIs: listings, reviews, releases, rollouts, vitals and ad reports, with every change a dry run by default.  
   `google-play` `app-store-connect` `admob` `mobile` `local-stdio`
 - **<a href="https://wwdcmcp.smatdesigns.com" target="_blank" rel="noopener noreferrer">AppDev Atlas</a>** `Vendor` `TypeScript` — Apple developer intelligence for coding agents: WWDC sessions, Swift and SwiftUI, HIG and App Review guidance across 45 read-only tools. (<a href="https://github.com/jabbertones-cloud/wwdc-mcp-server" target="_blank" rel="noopener noreferrer">source</a>)  
@@ -80,6 +82,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `error-tracking` `monitoring` `debugging` `remote` `oauth`
 - **<a href="https://github.com/flatlogic/cadground" target="_blank" rel="noopener noreferrer">CADground</a>** `Vendor` `TypeScript` — Give agents a virtual drone and MCP tools to inspect real-world scans, take measurements, and reconstruct editable CAD geometry.  
   `cad` `3d` `measurement` `stdio`
+- **<a href="https://cape.so/docs/remote-mcp" target="_blank" rel="noopener noreferrer">Cape</a>** `Vendor` `Other` — Read and edit HTML and CSS design frames remotely while Cape is open on an awake Mac signed in to the same account.  
+  `design` `html` `css` `macos`
 - **<a href="https://capgo.app/docs/ai/mcp/" target="_blank" rel="noopener noreferrer">Capgo</a>** `Vendor` `TypeScript` — Capgo: push fixes to your Capacitor users in minutes, build signed iOS and Android apps without a Mac, and roll back in one click. (<a href="https://github.com/Cap-go/mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `capacitor` `mobile` `live-updates` `ota`
 - **<a href="https://github.com/Chain-Love/chain.love-mcp" target="_blank" rel="noopener noreferrer">Chain.Love MCP</a>** `Vendor` `Other` — Hosted MCP gateway for searching and comparing Web3 infrastructure services, such as RPC, indexing, and oracle providers, by blockchain network.  
@@ -306,6 +310,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `cron` `scheduling` `webhooks` `remote`
 - **<a href="https://www.rystic.ai/docs/mcp-server" target="_blank" rel="noopener noreferrer">Rystic</a>** `Vendor` `Go` — Start, seed, clock, inspect and diff local stateful simulators of real APIs such as GitHub and Stripe, so agents can be tested without touching live accounts.  
   `testing` `simulators` `api-mocking` `agents`
+- **<a href="https://vitalfew.dev" target="_blank" rel="noopener noreferrer">SafeSlice</a>** `Vendor` `JavaScript` — Hosted Streamable-HTTP MCP server and stdio bridge for verbatim web/docs slicing, GitHub thread collapsing, CI log root-cause extraction, and prompt-injection screening. (<a href="https://github.com/riceharvest/safeslice-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `context-compression` `prompt-injection` `rerank` `ci-logs` `remote`
 - **<a href="https://www.sanctionskit.com/resources/mcp" target="_blank" rel="noopener noreferrer">SanctionsKit Developer MCP</a>** `Vendor` `Other` — Public SanctionsKit documentation, API schemas, and request validation, with authenticated synthetic sandbox tools for building sanctions screening integrations.  
   `api` `documentation` `sanctions` `sandbox`
 - **<a href="https://sandscale.dev/sandboxes/mcp" target="_blank" rel="noopener noreferrer">Sandscale</a>** `Vendor` `Other` — Hosted MCP server that lets an agent create a Firecracker microVM sandbox, run commands in it, move files in and out, and stop it, with every call recorded in an audit log.  
