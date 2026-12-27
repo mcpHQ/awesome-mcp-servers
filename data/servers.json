@@ -28654,6 +28654,34 @@
     "backing": "vendor"
   },
   {
+    "name": "US FDA & CPSC Product Recall Monitor MCP",
+    "url": "https://apify.com/recallradar-hq/recall-radar-us-gov-monitor",
+    "description": "Official US FDA (food, drug, medical device via openFDA) and CPSC SaferProducts.gov recall screening with GS1 UPC/EAN matching and 100-SKU compliance alerts over Streamable HTTP MCP.",
+    "category": "legal-and-court-data",
+    "language": "JavaScript",
+    "provider": "RecallRadar Labs",
+    "tags": [
+      "fda",
+      "cpsc",
+      "recalls",
+      "compliance",
+      "remote"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/Maffiay/us-cpsc-fda-recall-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com/?actors=recallradar-hq/recall-radar-us-gov-monitor"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "H1DR4",
     "url": "https://h1dr4.dev/docs.md",
     "description": "Hosted MCP server for finding public investigation reports, reading source-linked evidence and comparing sampled street-incident data by area. Public case reads require no account, and advanced research uses prepaid credits.",
