@@ -4,7 +4,7 @@
 
 Analytics platforms, monitoring, and business intelligence tooling.
 
-275 servers.
+276 servers.
 
 - **<a href="https://github.com/10ml-com/perfume-finder-mcp" target="_blank" rel="noopener noreferrer">10ML Perfume Finder</a>** `Vendor` `Other` — Free perfume knowledge for AI assistants: notes, accords and families for 6,000+ perfumes, similar scents and decant prices. Remote, read-only, no key.  
   `perfume` `fragrance` `reference-data` `remote`
@@ -302,6 +302,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `job-listings` `change-detection` `remote`
 - **<a href="https://github.com/MadeOnSol/mcp-server-madeonsol" target="_blank" rel="noopener noreferrer">MadeOnSol MCP Server</a>** `Vendor` `TypeScript` — Solana KOL trades, wallet analytics, token and deployer intelligence, and DEX data via an API key or keyless x402 pay-per-call in USDC.  
   `solana` `crypto` `analytics` `x402`
+- **<a href="https://maestrogtm.com/b2b-ad-library/connect/" target="_blank" rel="noopener noreferrer">Maestro B2B Ad Library</a>** `Vendor` `Other` — Search B2B ads by brand or platform and compare the offers and ad formats competitors use.  
+  `advertising` `b2b` `competitive-research` `marketing`
 - **<a href="https://github.com/mambalabsdev/mcp-gtm-suite" target="_blank" rel="noopener noreferrer">Mamba Labs GTM Suite MCP Server</a>** `Vendor` `TypeScript` — 21 account intelligence tools for sales research: company identity, firmographics, hiring, tech stack, funding signals and ICP scoring, with Clay-ready JSON output.  
   `sales-research` `lead-enrichment` `firmographics` `apify` `local`
 - **<a href="https://www.manifoldmcp.com" target="_blank" rel="noopener noreferrer">Manifold MCP</a>** `Vendor` `Other` — An MCP for marketers that gives agents tools for SEO, AEO, socials and ads data, from keywords, backlinks and Search Console to AI answer visibility, ad libraries and social platforms, with a generous free tier.  

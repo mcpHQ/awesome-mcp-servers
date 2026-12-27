@@ -11080,6 +11080,31 @@
     "backing": "vendor"
   },
   {
+    "name": "Maestro B2B Ad Library",
+    "url": "https://maestrogtm.com/b2b-ad-library/connect/",
+    "description": "Search B2B ads by brand or platform and compare the offers and ad formats competitors use.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "Maestro",
+    "tags": [
+      "advertising",
+      "b2b",
+      "competitive-research",
+      "marketing"
+    ],
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://library.maestrogtm.com/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Agentik",
     "url": "https://www.agentik.cc",
     "description": "Hosted MCP gateway that connects Claude, ChatGPT, Codex and Cursor to tools from 165 providers through one connection, with the price shown before each call, billed at the provider's price from one prepaid balance.",
