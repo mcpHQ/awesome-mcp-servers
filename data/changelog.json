@@ -101,6 +101,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Skinify",
+        "backing": "vendor"
+      },
+      {
         "name": "SupaSEO MCP",
         "backing": "vendor"
       },
