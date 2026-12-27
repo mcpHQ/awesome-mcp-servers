@@ -4,7 +4,7 @@
 
 Integrate chat, email, calendars, and team collaboration tools.
 
-267 servers.
+268 servers.
 
 - **<a href="https://github.com/radres/call-me" target="_blank" rel="noopener noreferrer">/call-me</a>** `Python` — Hosted MCP server that rings the user's iPhone, reads the agent's question aloud and returns the spoken answer as text; it can also text. Needs the /call-me iPhone app (paid subscription).  
   `phone-call` `voice` `notifications` `human-in-the-loop` `ios`
@@ -508,6 +508,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `email` `sms` `transactional-email` `remote` `oauth`
 - **<a href="https://github.com/Shipped-Studio/unsora" target="_blank" rel="noopener noreferrer">Unsora</a>** `Vendor` `TypeScript` — AI content generation and social media scheduling: generate images, video, talking avatars, music and voiceovers, clip long videos into shorts, and schedule posts to YouTube, TikTok, Instagram, LinkedIn and more.  
   `video` `image-generation` `social-media` `scheduling` `remote`
+- **<a href="https://upwillapp.com/claude" target="_blank" rel="noopener noreferrer">UpWill</a>** `Vendor` `Other` — Tell Claude or Grok how your day went, and your UpWill plans update. Add diary notes, read plans and recorded days, search notes, and change a plan when asked. Free plan: 1 goal, daily check-in, 3 plan changes a week.  
+  `planning` `productivity` `diary` `remote`
 - **<a href="https://vertov.app/docs/mcp" target="_blank" rel="noopener noreferrer">Vertov MCP</a>** `Vendor` `TypeScript` — Search workspace recordings, read timestamped transcripts, and upload videos for sharing.  
   `video` `screen-recording` `transcripts`
 - **<a href="https://github.com/tsahospital-beep/wa-mcp" target="_blank" rel="noopener noreferrer">WA MCP</a>** `Python` — Search messages and voice transcripts from a linked WhatsApp account through a local bridge, with sending off by default.  
