@@ -73,6 +73,10 @@
         "backing": "vendor"
       },
       {
+        "name": "RefinKit",
+        "backing": "vendor"
+      },
+      {
         "name": "Riffkit",
         "backing": "vendor"
       },
