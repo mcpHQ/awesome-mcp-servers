@@ -21125,6 +21125,32 @@
     "backing": "vendor"
   },
   {
+    "name": "ZecBlock",
+    "url": "https://zecblock.com/docs/mcp",
+    "description": "Read-only Zcash mainnet data: blocks, transactions, transparent addresses, mempool, shielded pools, network stats and cross-chain swaps. No API key.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "ZecBlock",
+    "tags": [
+      "zcash",
+      "blockchain",
+      "explorer"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/Kenbak/zecblock",
+    "license": "MIT",
+    "pricing": "free",
+    "endpoints": {
+      "streamableHttp": "https://api.zecblock.com/v1/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Clay to Instantly Smartlead Push MCP",
     "url": "https://github.com/mambalabsdev/mcp-clay-to-instantly-smartlead-push",
     "description": "Pushes enriched lead rows into an Instantly or Smartlead campaign with ICP score gating, deduplication and a zero-write dry run.",
