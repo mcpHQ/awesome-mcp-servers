@@ -9,6 +9,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Backify",
+        "backing": "vendor"
+      },
+      {
         "name": "Bitpont",
         "backing": "vendor"
       },
