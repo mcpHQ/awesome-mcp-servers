@@ -4,7 +4,7 @@
 
 Secrets, vulnerability scanning, authentication, and security operations.
 
-84 servers.
+85 servers.
 
 - **<a href="https://www.1password.dev/environments/mcp-server" target="_blank" rel="noopener noreferrer">1Password MCP Server</a>** `Vendor` `Other` — Official 1Password server for Developer Environments, secret names, and local .env mounts.  
   `secrets` `passwords` `vault`
@@ -132,6 +132,8 @@ Secrets, vulnerability scanning, authentication, and security operations.
   `phishing` `url-scanning` `threat-intelligence` `osint` `remote`
 - **<a href="https://api.leanupjs.org/docs" target="_blank" rel="noopener noreferrer">Scavenger Security Labs</a>** `Vendor` `Python` — Pay-per-call x402 v2 Base USDC security audit MCP server exposing 8 live checks ($0.01-$0.05): EVM/Solana rug & hook audits, wallet risk, URL safety, npm/PyPI supply-chain, MCP server, and domain DNS/RDAP/TLS audits.  
   `security` `web3` `solana` `evm` `x402`
+- **<a href="https://github.com/FernandoCelmer/secrets-mcp" target="_blank" rel="noopener noreferrer">secrets-mcp</a>** `Python` — Runs commands with secrets from the OS keychain and redacts them from the output.  
+  `secrets` `keychain` `security`
 - **<a href="https://app.secuveri.com/docs/mcp" target="_blank" rel="noopener noreferrer">secuveri</a>** `Vendor` `Other` — Official hosted MCP server for secuveri identity and age verification: create verification links, read verification outcomes, build verification workflows, manage block and allow lists and run sanctions/PEP screenings.  
   `identity-verification` `kyc` `age-verification` `aml` `remote`
 - **<a href="https://shipreadymetrics.com/mcp-docs" target="_blank" rel="noopener noreferrer">ShipReady Metrics</a>** `Vendor` `Other` — Scans AI-built and vibe-coded apps for security and vulnerability gaps and turns the results into one fix-first queue. Reads public repositories only. (<a href="https://github.com/persooninc/shipreadymetrics-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
