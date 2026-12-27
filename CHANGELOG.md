@@ -6,12 +6,13 @@ Weekly notes for protocol and vendor servers added to the catalog, and for every
 
 2026-12-28 to 2027-01-03
 
-Added 0 protocol and 4 vendor servers. Removed 0.
+Added 0 protocol and 5 vendor servers. Removed 0.
 
 ### New vendor servers
 
 - Amply
 - Bitpont
+- Comando1 ERP
 - Owbase
 - UpWill
 

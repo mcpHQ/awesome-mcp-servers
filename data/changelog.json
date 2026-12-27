@@ -13,6 +13,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Comando1 ERP",
+        "backing": "vendor"
+      },
+      {
         "name": "Owbase",
         "backing": "vendor"
       },

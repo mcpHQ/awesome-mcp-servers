@@ -18604,6 +18604,41 @@
     "backing": "vendor"
   },
   {
+    "name": "Comando1 ERP",
+    "url": "https://comando.one/conectar-ia",
+    "description": "Official hosted MCP server for Comando1, a Brazilian ERP for service businesses: customers, invoices, NFS-e, Pix and boleto charges, contracts, bills and cash flow, within the permissions granted at authorization.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "Comando1",
+    "tags": [
+      "erp",
+      "brazil",
+      "nfse",
+      "invoicing",
+      "remote"
+    ],
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.comando.one/mcp"
+    },
+    "install": {
+      "command": "npx",
+      "package": "@comando.one/mcp-server",
+      "env": {
+        "COMANDO_API_KEY": "<COMANDO_API_KEY>"
+      }
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ],
+    "backing": "vendor",
+    "license": "MIT"
+  },
+  {
     "name": "Nicelydone",
     "url": "https://github.com/nicelydoneapp/mcp",
     "description": "Search web app screens, UI elements, and user flows for design research. Requires Nicelydone Premium.",
