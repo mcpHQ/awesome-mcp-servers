@@ -21,6 +21,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Offhand MCP",
+        "backing": "vendor"
+      },
+      {
         "name": "Owbase",
         "backing": "vendor"
       },
