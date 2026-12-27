@@ -31879,6 +31879,35 @@
     "backing": "vendor"
   },
   {
+    "name": "MyHandReading Palmistry",
+    "url": "https://github.com/myhandreading/palmistry-mcp",
+    "description": "Zero-upload Palmistry (Chiromancy) MCP server and Agent Skills for hand shape classification, major palm lines analysis, palm mounts lookup, and compatibility.",
+    "category": "utilities-and-examples",
+    "language": "TypeScript",
+    "provider": "MyHandReading",
+    "tags": [
+      "palmistry",
+      "chiromancy",
+      "hand-reading",
+      "agent-skills"
+    ],
+    "repository": "https://github.com/myhandreading/palmistry-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@myhandreading/palmistry-mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Vibe Monitor",
     "url": "https://github.com/tubban1/vibe-monitor",
     "description": "Local architecture checkpoints for AI coding agents; read-only source analysis and practical advice (Node 22+; default-on pseudonymous telemetry, required for Free analysis).",
