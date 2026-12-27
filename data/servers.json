@@ -36755,7 +36755,7 @@
   },
   {
     "name": "Telo",
-    "url": "https://telo.ferryman.app/",
+    "url": "https://telo.blynkai.app/",
     "description": "Answer questions about synced Apple Health sleep, workouts, daily readiness, and health log data the user has authorized.",
     "category": "utilities-and-examples",
     "language": "Python",
