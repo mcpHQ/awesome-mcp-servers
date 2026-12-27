@@ -27731,6 +27731,34 @@
     "backing": "vendor"
   },
   {
+    "name": "DepShield Oracle",
+    "url": "https://github.com/northstar-venture-studio/depshield-oracle",
+    "description": "Pre-install security check for coding agents that flags slopsquatted, typosquatted, vulnerable, and malicious npm, PyPI, Cargo, Go, and MCP server packages, returning Ed25519-signed ALLOW/WARN/BLOCK verdicts with safe alternatives.",
+    "category": "security-and-identity",
+    "language": "TypeScript",
+    "provider": "Northstar Venture Studio",
+    "tags": [
+      "security",
+      "supply-chain",
+      "slopsquatting",
+      "typosquatting",
+      "x402"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/northstar-venture-studio/depshield-oracle",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://depshield-oracle.northstarventurestudiohq.workers.dev/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Stax Labs",
     "url": "https://github.com/Stax-app/stax-skill",
     "description": "Screen equities by date and simulate portfolio rules with explicit costs, trade history, and drawdown.",

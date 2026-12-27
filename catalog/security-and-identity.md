@@ -4,7 +4,7 @@
 
 Secrets, vulnerability scanning, authentication, and security operations.
 
-84 servers.
+85 servers.
 
 - **<a href="https://www.1password.dev/environments/mcp-server" target="_blank" rel="noopener noreferrer">1Password MCP Server</a>** `Vendor` `Other` — Official 1Password server for Developer Environments, secret names, and local .env mounts.  
   `secrets` `passwords` `vault`
@@ -44,6 +44,8 @@ Secrets, vulnerability scanning, authentication, and security operations.
   `endpoint` `security` `soc`
 - **<a href="https://github.com/ASCIT31/darkmoon-mcp-server" target="_blank" rel="noopener noreferrer">Darkmoon MCP Server</a>** `Vendor` `TypeScript` — Start autonomous AI pentest runs, poll status, list campaigns and read findings on a self-hosted Darkmoon Pro instance over stdio.  
   `pentest` `vulnerabilities` `security` `stdio`
+- **<a href="https://github.com/northstar-venture-studio/depshield-oracle" target="_blank" rel="noopener noreferrer">DepShield Oracle</a>** `Vendor` `TypeScript` — Pre-install security check for coding agents that flags slopsquatted, typosquatted, vulnerable, and malicious npm, PyPI, Cargo, Go, and MCP server packages, returning Ed25519-signed ALLOW/WARN/BLOCK verdicts with safe alternatives.  
+  `security` `supply-chain` `slopsquatting` `typosquatting` `x402`
 - **<a href="https://doc.cheap/mcp" target="_blank" rel="noopener noreferrer">doc.cheap</a>** `Vendor` `TypeScript` — Reads passports, ID cards and driver's licences from an image and returns the printed fields and the MRZ as structured JSON, hosted or over stdio. (<a href="https://github.com/cheap-doc/ocr-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `passport` `ocr` `mrz` `id-card` `remote`
 - **<a href="https://tools.openkrill.app/#mailcheck" target="_blank" rel="noopener noreferrer">Domain Mail Check</a>** `Vendor` `TypeScript` — Checks a domain's SPF, DKIM and DMARC records, whether Gmail and Outlook will accept its mail, and its DNS and registration data; hosted, no key or sign-up.  

@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1942 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -19448,6 +19448,22 @@ Start autonomous AI pentest runs, poll status, list campaigns and read findings 
 - Tags: pentest, vulnerabilities, security, stdio
 - Category: Security and Identity
 - Transport: stdio
+
+### DepShield Oracle
+
+Pre-install security check for coding agents that flags slopsquatted, typosquatted, vulnerable, and malicious npm, PyPI, Cargo, Go, and MCP server packages, returning Ed25519-signed ALLOW/WARN/BLOCK verdicts with safe alternatives.
+
+- URL: https://github.com/northstar-venture-studio/depshield-oracle
+- Language: TypeScript
+- Provider: Northstar Venture Studio
+- Backing: vendor
+- Tags: security, supply-chain, slopsquatting, typosquatting, x402
+- Category: Security and Identity
+- License: MIT
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://depshield-oracle.northstarventurestudiohq.workers.dev/mcp
 
 ### doc.cheap
 
