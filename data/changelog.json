@@ -5,6 +5,10 @@
     "end": "2027-01-03",
     "added": [
       {
+        "name": "Bitpont",
+        "backing": "vendor"
+      },
+      {
         "name": "UpWill",
         "backing": "vendor"
       }
