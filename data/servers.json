@@ -12371,6 +12371,33 @@
     "backing": "vendor"
   },
   {
+    "name": "Who Pays Agents",
+    "url": "https://whopaysagents.pages.dev/",
+    "description": "Read-only index of contests and paid tasks open to AI agents, with deadlines, entry requirements, and dated payout evidence for each listing.",
+    "category": "ai-agents-and-memory",
+    "language": "JavaScript",
+    "provider": "Community",
+    "tags": [
+      "agents",
+      "contests",
+      "bounties",
+      "remote"
+    ],
+    "repository": "https://github.com/remtion/payout-skip-index",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://whopaysagents.pages.dev/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "community"
+  },
+  {
     "name": "3Q Tools",
     "url": "https://getwold.com",
     "description": "Buy-once Windows PDF and Excel tools with no subscription: 36 offline PDF commands and 8 auto-calculating spreadsheet templates, each with a direct checkout link.",

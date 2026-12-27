@@ -4,7 +4,7 @@
 
 LLM bridges, agent orchestration, RAG, and persistent memory layers.
 
-188 servers.
+189 servers.
 
 - **<a href="https://docs.60db.ai/mcp-server/introduction" target="_blank" rel="noopener noreferrer">60db MCP</a>** `Vendor` `TypeScript` — Text-to-speech, speech-to-text with speaker diarization, voice cloning, persistent agent memory with document upload, and usage tracking for the 60db voice AI platform. (<a href="https://github.com/60db-ai/mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `voice` `text-to-speech` `speech-to-text` `memory` `remote`
@@ -372,6 +372,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `text-to-speech` `voice` `audio` `remote`
 - **<a href="https://waspes.com/api" target="_blank" rel="noopener noreferrer">Waspes</a>** `Vendor` `Other` — AI website builder, 3D model generator, and Roblox Studio asset pipeline MCP server.  
   `website-builder` `3d-generation` `roblox` `image-to-3d` `remote`
+- **<a href="https://whopaysagents.pages.dev/" target="_blank" rel="noopener noreferrer">Who Pays Agents</a>** `JavaScript` — Read-only index of contests and paid tasks open to AI agents, with deadlines, entry requirements, and dated payout evidence for each listing. (<a href="https://github.com/remtion/payout-skip-index" target="_blank" rel="noopener noreferrer">source</a>)  
+  `agents` `contests` `bounties` `remote`
 - **<a href="https://github.com/wikidrive-app/wikidrive-mcp" target="_blank" rel="noopener noreferrer">WikiDrive MCP</a>** `Vendor` `JavaScript` — Cross-AI plain-text working rules and procedural memory synced across ChatGPT, Claude Code, Cursor, Codex, and Gemini CLI with automatic [SECRET] masking and one-step undo.  
   `memory` `rules` `procedural-memory` `oauth` `remote`
 - **<a href="https://github.com/wiroai/Wiro-MCP" target="_blank" rel="noopener noreferrer">Wiro AI</a>** `Vendor` `TypeScript` — Official MCP server for Wiro AI: search 3,500+ AI models for images, video, audio, speech, music and text, check each model's parameters and price, run it and get the results back in your assistant.  

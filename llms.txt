@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1941 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1942 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1039,6 +1039,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [ViralForge](https://github.com/fendouai/ViralForge): Stdio MCP tools for local video structure analysis, demo inspection, and editable VFML project exports. (JavaScript, vendor)
 - [Voicefinder](https://voicefinder.io/en/mcp): Text to speech from an MCP client: pick from 800+ voices in 55+ languages, add emotion tags and sound effects, see a quote, then generate studio audio. (Other, vendor)
 - [Waspes](https://waspes.com/api): AI website builder, 3D model generator, and Roblox Studio asset pipeline MCP server. (Other, vendor)
+- [Who Pays Agents](https://whopaysagents.pages.dev/): Read-only index of contests and paid tasks open to AI agents, with deadlines, entry requirements, and dated payout evidence for each listing. (JavaScript)
 - [WikiDrive MCP](https://github.com/wikidrive-app/wikidrive-mcp): Cross-AI plain-text working rules and procedural memory synced across ChatGPT, Claude Code, Cursor, Codex, and Gemini CLI with automatic [SECRET] masking and one-step undo. (JavaScript, vendor)
 - [Wiro AI](https://github.com/wiroai/Wiro-MCP): Official MCP server for Wiro AI: search 3,500+ AI models for images, video, audio, speech, music and text, check each model's parameters and price, run it and get the results back in your assistant. (TypeScript, vendor)
 - [Zambo](https://zambo.dev): The verifiable work layer for AI: 153 tools behind one remote MCP endpoint, continuity across AIs, and a verifiable AER-1 receipt for every job. (Other)
