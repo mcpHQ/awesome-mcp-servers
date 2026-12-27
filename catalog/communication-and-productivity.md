@@ -4,7 +4,7 @@
 
 Integrate chat, email, calendars, and team collaboration tools.
 
-273 servers.
+274 servers.
 
 - **<a href="https://github.com/radres/call-me" target="_blank" rel="noopener noreferrer">/call-me</a>** `Python` — Hosted MCP server that rings the user's iPhone, reads the agent's question aloud and returns the spoken answer as text; it can also text. Needs the /call-me iPhone app (paid subscription).  
   `phone-call` `voice` `notifications` `human-in-the-loop` `ios`
@@ -260,6 +260,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `email` `whatsapp` `marketing-automation` `sms` `remote`
 - **<a href="https://github.com/maceip/model-tools-mcp" target="_blank" rel="noopener noreferrer">model.tools</a>** `Vendor` `JavaScript` — Zero-auth email OTP extraction, KV state checkpoints, webhook receiver bins, delayed HTTP wakeup callbacks, and URL-to-Markdown reader for AI agents.  
   `email` `inbox` `otp` `webhook` `remote`
+- **<a href="https://morsefeed.com/mcp-social-media-posting" target="_blank" rel="noopener noreferrer">Morse Feed</a>** `Vendor` `Other` — Remote MCP server for multi-platform social media drafting, scheduling and social inbox replies across 10 networks plus X, with 8 tools and draft-only defaults. (<a href="https://github.com/smocke20-lab/morse-feed-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `social-media` `scheduling` `publishing` `social-inbox` `remote`
 - **<a href="https://msg91.com/" target="_blank" rel="noopener noreferrer">MSG91</a>** `Vendor` `Other` — MSG91 is a cloud communication platform that helps businesses improve customer engagement, streamline communication workflows, and increase operational efficiency through reliable, multi-channel communication solutions. (<a href="https://github.com/walkover-mcp/msg91" target="_blank" rel="noopener noreferrer">source</a>)  
   `sms` `whatsapp` `voice` `remote` `oauth`
 - **<a href="https://docs.multi-upload-tool.com/mcp" target="_blank" rel="noopener noreferrer">Multi Upload Tool</a>** `Vendor` `TypeScript` — Schedule and publish videos and photos to TikTok, YouTube Shorts, Instagram, Facebook, LinkedIn, Pinterest, Bluesky, Threads and X; validate, reschedule, cancel and retry posts, and read post status and analytics.  

@@ -17084,6 +17084,35 @@
     "backing": "vendor"
   },
   {
+    "name": "Morse Feed",
+    "url": "https://morsefeed.com/mcp-social-media-posting",
+    "description": "Remote MCP server for multi-platform social media drafting, scheduling and social inbox replies across 10 networks plus X, with 8 tools and draft-only defaults.",
+    "category": "communication-and-productivity",
+    "language": "Other",
+    "provider": "Morse Feed",
+    "tags": [
+      "social-media",
+      "scheduling",
+      "publishing",
+      "social-inbox",
+      "remote"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/smocke20-lab/morse-feed-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://morsefeed.com/api/mcp"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "Feminiq Rides",
     "url": "https://www.feminiqrides.nl/llms.txt",
     "description": "Remote server for an Amsterdam chauffeur service with a female driver option: list routes, tours and cars, get a price quote and send a ride request.",
