@@ -19634,6 +19634,37 @@
     "backing": "vendor"
   },
   {
+    "name": "SupaSEO MCP",
+    "url": "https://github.com/Learnmore-smart/supaseo-mcp",
+    "description": "Open-source local GEO/SEO audit MCP server (AI crawler robots.txt, llms.txt, sitemap, Meta/JSON-LD/SSR) with optional SupaSEO Cloud AI citation tracking and Fix Packs.",
+    "category": "browsers-search-and-web-automation",
+    "language": "TypeScript",
+    "provider": "SupaSEO",
+    "tags": [
+      "seo",
+      "geo",
+      "ai-search",
+      "audit",
+      "crawler"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/Learnmore-smart/supaseo-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "supaseo-mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ]
+  },
+  {
     "name": "Holosol x402 SuperRPC",
     "url": "https://holosol.xyz",
     "description": "Multi-chain pay-per-call x402 v2 SuperRPC MCP server for Solana and 13 EVM chains with 100x+ auto-chunked reads and zero API keys.",

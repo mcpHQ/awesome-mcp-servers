@@ -4,7 +4,7 @@
 
 Browse the web, scrape content, search, and automate browser interactions.
 
-194 servers.
+195 servers.
 
 - **<a href="https://github.com/2captcha/2captcha-mcp" target="_blank" rel="noopener noreferrer">2Captcha MCP</a>** `Vendor` `JavaScript` — Scrape pages past anti-bot protection, parse marketplaces into JSON, automate a browser, and solve CAPTCHAs.  
   `scraping` `web` `browser-automation` `captcha`
@@ -330,6 +330,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `monitoring` `change-detection` `alerts` `remote`
 - **<a href="https://github.com/mambalabsdev/mcp-substack-scraper" target="_blank" rel="noopener noreferrer">Substack Scraper MCP</a>** `Vendor` `TypeScript` — Read Substack publications and posts, or search Substack by keyword: subscriber counts, paid plan prices, and every post with date, paid flag, likes, comments, and restacks.  
   `substack` `scraper` `apify` `mamba-labs`
+- **<a href="https://github.com/Learnmore-smart/supaseo-mcp" target="_blank" rel="noopener noreferrer">SupaSEO MCP</a>** `Vendor` `TypeScript` — Open-source local GEO/SEO audit MCP server (AI crawler robots.txt, llms.txt, sitemap, Meta/JSON-LD/SSR) with optional SupaSEO Cloud AI citation tracking and Fix Packs.  
+  `seo` `geo` `ai-search` `audit` `crawler`
 - **<a href="https://tabgecko.com/documentation/mcp/" target="_blank" rel="noopener noreferrer">TabGecko</a>** `Vendor` `JavaScript` — Open test pages, manage tabs, and compare screenshots across separate Chromium and Firefox profiles in the TabGecko desktop app. (<a href="https://github.com/Sucukdeluxe/tabgecko-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `browser` `testing` `screenshots` `stdio`
 - **<a href="https://tapline.sh/docs/mcp" target="_blank" rel="noopener noreferrer">Tapline</a>** `Vendor` `Other` — Structured JSON from YouTube, Airbnb, TikTok, Instagram, Facebook, LinkedIn, Zillow and Google Maps. (<a href="https://github.com/TaplineData/tapline-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
