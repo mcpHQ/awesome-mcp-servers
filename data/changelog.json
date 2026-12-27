@@ -51,6 +51,10 @@
       {
         "name": "UpWill",
         "backing": "vendor"
+      },
+      {
+        "name": "ZecBlock",
+        "backing": "vendor"
       }
     ],
     "removed": []
