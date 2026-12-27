@@ -24825,6 +24825,28 @@
     "backing": "vendor"
   },
   {
+    "name": "Weixin Bridge MCP",
+    "url": "https://github.com/joinwell52-AI/weixin-bridge",
+    "description": "Continue a desktop Codex conversation from WeChat and retrieve files from an online PC.",
+    "category": "communication-and-productivity",
+    "language": "JavaScript",
+    "provider": "Community",
+    "tags": [
+      "wechat",
+      "codex",
+      "messaging"
+    ],
+    "backing": "community",
+    "license": "MIT",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "weixin-bridge-mcp"
+    }
+  },
+  {
     "name": "FoxAway",
     "url": "https://getfoxaway.com/developers/",
     "description": "Hosted MCP server for cheap flights worldwide: fares by date or month, price calendars, deals below usual prices and price alerts.",

@@ -4,7 +4,7 @@
 
 Integrate chat, email, calendars, and team collaboration tools.
 
-267 servers.
+268 servers.
 
 - **<a href="https://github.com/radres/call-me" target="_blank" rel="noopener noreferrer">/call-me</a>** `Python` — Hosted MCP server that rings the user's iPhone, reads the agent's question aloud and returns the spoken answer as text; it can also text. Needs the /call-me iPhone app (paid subscription).  
   `phone-call` `voice` `notifications` `human-in-the-loop` `ios`
@@ -520,6 +520,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `social-media` `tiktok` `instagram` `remote` `oauth`
 - **<a href="https://webresume.live/connect" target="_blank" rel="noopener noreferrer">WebResume</a>** `Vendor` `Other` — Resume builder and job tracker that writes resumes and cover letters, publishes an online CV, and tracks job applications.  
   `resume` `cover-letter` `job-search`
+- **<a href="https://github.com/joinwell52-AI/weixin-bridge" target="_blank" rel="noopener noreferrer">Weixin Bridge MCP</a>** `JavaScript` — Continue a desktop Codex conversation from WeChat and retrieve files from an online PC.  
+  `wechat` `codex` `messaging`
 - **<a href="https://github.com/turnnoblindeye/wellness-project-mcp" target="_blank" rel="noopener noreferrer">Wellness Project</a>** `Vendor` `TypeScript` — Read and log personal workouts, nutrition, sleep, recovery, goals, and wearable data through a hosted MCP server.  
   `health` `fitness` `nutrition` `sleep` `wearables`
 - **<a href="https://whispermemos.com/mcp" target="_blank" rel="noopener noreferrer">Whisper Memos</a>** `Vendor` `TypeScript` — List and read transcripts, summaries and labels of voice memos from the Whisper Memos iPhone and Apple Watch app, view account details, and delete memos.  
