@@ -20053,6 +20053,31 @@
     "backing": "vendor"
   },
   {
+    "name": "Tentek Maps",
+    "url": "https://github.com/kaicex/tentek-maps",
+    "description": "Export business listings from 2GIS and Yandex Maps to Excel or CSV using paired Tentek browser extensions (beta).",
+    "category": "browsers-search-and-web-automation",
+    "language": "JavaScript",
+    "provider": "Tentek",
+    "tags": [
+      "maps",
+      "2gis",
+      "yandex",
+      "csv",
+      "excel"
+    ],
+    "backing": "vendor",
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "https://github.com/kaicex/tentek-maps/releases/download/v0.1.0/tentek-maps-mcp-0.1.0.tgz"
+    }
+  },
+  {
     "name": "GlobalPass eSIM",
     "url": "https://globalpass.pl/en/assistants",
     "description": "Official hosted server of the GlobalPass travel eSIM shop: data-only plans for 193 countries and 15 regional passes, multi-country routes priced against one regional pass, and phone eSIM checks. Read-only, no sign-in.",

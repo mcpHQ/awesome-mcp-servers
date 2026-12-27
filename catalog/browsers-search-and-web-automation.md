@@ -4,7 +4,7 @@
 
 Browse the web, scrape content, search, and automate browser interactions.
 
-194 servers.
+195 servers.
 
 - **<a href="https://github.com/2captcha/2captcha-mcp" target="_blank" rel="noopener noreferrer">2Captcha MCP</a>** `Vendor` `JavaScript` — Scrape pages past anti-bot protection, parse marketplaces into JSON, automate a browser, and solve CAPTCHAs.  
   `scraping` `web` `browser-automation` `captcha`
@@ -336,6 +336,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `web-scraping` `data-extraction` `hosted` `oauth`
 - **<a href="https://github.com/tavily-ai/tavily-mcp" target="_blank" rel="noopener noreferrer">Tavily MCP Server</a>** `Vendor` `Python` — AI-native search and content extraction for research agents.  
   `search` `research` `agents`
+- **<a href="https://github.com/kaicex/tentek-maps" target="_blank" rel="noopener noreferrer">Tentek Maps</a>** `Vendor` `JavaScript` — Export business listings from 2GIS and Yandex Maps to Excel or CSV using paired Tentek browser extensions (beta).  
+  `maps` `2gis` `yandex` `csv` `excel`
 - **<a href="https://www.theseoagent.ai/connect/mcp" target="_blank" rel="noopener noreferrer">The SEO Agent MCP</a>** `Vendor` `TypeScript` — Technical SEO audits, keyword research, Search Console data, and CMS publishing for AI assistants, with free local audit tools and a hosted workspace. (<a href="https://github.com/jeremy665/theseoagent-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `seo` `search` `audit` `content`
 - **<a href="https://docs.tinyfish.ai/mcp-integration" target="_blank" rel="noopener noreferrer">TinyFish</a>** `Vendor` `TypeScript` — Hosted MCP server for live web search, reading pages as Markdown, and a web agent that runs multi-step tasks in a real browser. (<a href="https://github.com/tinyfish-io/tinyfish-mcp-server" target="_blank" rel="noopener noreferrer">source</a>)  
