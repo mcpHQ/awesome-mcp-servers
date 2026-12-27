@@ -4,7 +4,7 @@
 
 Integrate chat, email, calendars, and team collaboration tools.
 
-267 servers.
+268 servers.
 
 - **<a href="https://github.com/radres/call-me" target="_blank" rel="noopener noreferrer">/call-me</a>** `Python` — Hosted MCP server that rings the user's iPhone, reads the agent's question aloud and returns the spoken answer as text; it can also text. Needs the /call-me iPhone app (paid subscription).  
   `phone-call` `voice` `notifications` `human-in-the-loop` `ios`
@@ -232,6 +232,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `workflow-automation` `integrations` `automation` `remote` `oauth`
 - **<a href="https://www.mailcoach.app/resources/learn-mailcoach/integrations/mcp-server/" target="_blank" rel="noopener noreferrer">Mailcoach</a>** `Vendor` `PHP` — Read Mailcoach email lists, subscribers, campaigns, statistics and transactional mail logs, and create draft campaigns, templates and test sends; it cannot send a campaign to a full list.  
   `email-marketing` `newsletters` `campaigns` `oauth`
+- **<a href="https://mailmanapi.com/assistants" target="_blank" rel="noopener noreferrer">Mailman API</a>** `Vendor` `TypeScript` — Drafts real US letters, Certified Mail and postcards with prices and page previews; a person approves and pays on a private link before anything is printed and mailed by USPS. (<a href="https://github.com/mailmanapi/postal-mail-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `postal-mail` `letters` `certified-mail` `usps` `remote`
 - **<a href="https://github.com/mailtrap/mailtrap-mcp" target="_blank" rel="noopener noreferrer">Mailtrap MCP</a>** `Vendor` `TypeScript` — Official Mailtrap server to send transactional and bulk email, manage templates, contacts, domains, webhooks and suppressions, and read email logs and sending stats.  
   `email` `transactional-email` `bulk-email` `email-logs`
 - **<a href="https://github.com/mailveri/mailveri-mcp" target="_blank" rel="noopener noreferrer">MailVeri MCP</a>** `Python` — Verify single emails or bulk lists (valid, invalid, disposable, catch-all, role) from an AI agent through the MailVeri API.  

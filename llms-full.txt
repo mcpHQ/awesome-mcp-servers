@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1942 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -9522,6 +9522,24 @@ Read Mailcoach email lists, subscribers, campaigns, statistics and transactional
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://mcp.mailcoach.app
+
+### Mailman API
+
+Drafts real US letters, Certified Mail and postcards with prices and page previews; a person approves and pays on a private link before anything is printed and mailed by USPS.
+
+- URL: https://mailmanapi.com/assistants
+- Language: TypeScript
+- Provider: Mailman API
+- Backing: vendor
+- Tags: postal-mail, letters, certified-mail, usps, remote
+- Category: Communication and Productivity
+- Repository: https://github.com/mailmanapi/postal-mail-mcp
+- License: MIT
+- Pricing: paid
+- Transport: stdio, streamable-http
+- Auth: none
+- Install: npx postal-mail-mcp
+- Streamable HTTP endpoint: https://mailmanapi.com/mcp
 
 ### Mailtrap MCP
 
