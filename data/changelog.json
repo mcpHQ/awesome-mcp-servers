@@ -41,6 +41,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Pileby",
+        "backing": "vendor"
+      },
+      {
         "name": "SafeSlice",
         "backing": "vendor"
       },
