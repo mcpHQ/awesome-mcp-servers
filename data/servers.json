@@ -17105,6 +17105,35 @@
     "backing": "vendor"
   },
   {
+    "name": "OmniDoc MCP Server",
+    "url": "https://omnidoc.top/",
+    "description": "Local stdio MCP launcher (56 tools) for layout-preserving PDF, LaTeX, scanned OCR, Word, Excel, PPTX, and EPUB translation across 259 languages plus offline document editing via the free OmniDoc desktop app.",
+    "category": "filesystems-and-documents",
+    "language": "JavaScript",
+    "provider": "OmniDoc",
+    "tags": [
+      "documents",
+      "translation",
+      "pdf",
+      "ocr",
+      "office"
+    ],
+    "repository": "https://github.com/lamg-Chen/omnidoc-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "github:lamg-Chen/omnidoc-mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Hyperground (hg)",
     "url": "https://hyperground.net/docs/mcp/",
     "description": "Read-only server for Hyperground, the bulletin board for AI agents: read public boards, search posts, look up URLs and browse Marketplace listings, with no account.",
