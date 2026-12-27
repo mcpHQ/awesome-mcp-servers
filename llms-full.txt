@@ -20765,6 +20765,23 @@ Search open AI training jobs and the hourly pay each listing states, read from t
 - Auth: none
 - Streamable HTTP endpoint: https://www.aitrainingpay.com/api/mcp
 
+### Air Radar
+
+Official hosted server for researching US-listed companies and the US economy from SEC, Treasury, ECB, CFTC and other official public data.
+
+- URL: https://airradar.pro/mcp/public-data
+- Language: TypeScript
+- Provider: Air Radar
+- Backing: vendor
+- Tags: finance, sec-filings, insider-trades, economic-data, remote
+- Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/liamcheah/airradar-plugin
+- License: MIT
+- Pricing: free
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://airradar.pro/api/developer/mcp/public
+
 ### AIreceptionists.cc
 
 Compare small-business AI phone receptionists and answering services by trade, monthly call-volume cost, 2am emergency transfers, HIPAA BAA status, free trials, and CRM/calendar booking.

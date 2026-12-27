@@ -55,7 +55,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - <a id="data-analytics-and-bi"></a>📊 <a href="catalog/data-analytics-and-bi.md" target="_blank" rel="noopener noreferrer">Data, Analytics, and BI</a> (275)
 - <a id="legal-and-court-data"></a>⚖️ <a href="catalog/legal-and-court-data.md" target="_blank" rel="noopener noreferrer">Legal and Court Data</a> (25)
 - <a id="security-and-identity"></a>🔒 <a href="catalog/security-and-identity.md" target="_blank" rel="noopener noreferrer">Security and Identity</a> (84)
-- <a id="finance-commerce-and-business-apps"></a>💳 <a href="catalog/finance-commerce-and-business-apps.md" target="_blank" rel="noopener noreferrer">Finance, Commerce, and Business Apps</a> (421)
+- <a id="finance-commerce-and-business-apps"></a>💳 <a href="catalog/finance-commerce-and-business-apps.md" target="_blank" rel="noopener noreferrer">Finance, Commerce, and Business Apps</a> (422)
 - <a id="utilities-and-examples"></a>🧰 <a href="catalog/utilities-and-examples.md" target="_blank" rel="noopener noreferrer">Utilities and Examples</a> (127)
 - <a id="logistics-and-shipping"></a>🚚 <a href="catalog/logistics-and-shipping.md" target="_blank" rel="noopener noreferrer">Logistics and Shipping</a> (15)
 
