@@ -19248,6 +19248,39 @@
     "backing": "vendor"
   },
   {
+    "name": "ParlayAPI MCP Server",
+    "url": "https://parlay-api.com/mcp",
+    "description": "Read sports odds, game lines and player props from an AI client; keyless discovery tools, data tools use your own key, and it places no bets.",
+    "category": "data-analytics-and-bi",
+    "language": "Python",
+    "provider": "ParlayAPI",
+    "tags": [
+      "sports",
+      "sports-odds",
+      "player-props",
+      "remote"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/JacobiusMakes/parlay-api-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": {
+      "command": "uvx",
+      "package": "parlayapi-mcp"
+    },
+    "endpoints": {
+      "streamableHttp": "https://parlay-api.com/mcp/http"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ]
+  },
+  {
     "name": "MakersMCP",
     "url": "https://makersmcp.com",
     "description": "Local stdio MCP for maker kits covering brand, fonts, screenshots, launch films, reframes, captions, music, and voiceover. A hosted OAuth endpoint is also available.",
