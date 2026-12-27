@@ -6316,6 +6316,33 @@
     "backing": "vendor"
   },
   {
+    "name": "Lobu",
+    "url": "https://lobu.ai/mcp/",
+    "description": "Hosted MCP server for Lobu's open-source context layer and ontology, which defines entities, relationships, segments, and metrics once so every agent reads them the same way; OAuth sign-in required.",
+    "category": "ai-agents-and-memory",
+    "language": "TypeScript",
+    "provider": "Lobu",
+    "tags": [
+      "agent-memory",
+      "knowledge-graph",
+      "ontology",
+      "context",
+      "oauth"
+    ],
+    "repository": "https://github.com/lobu-ai/lobu",
+    "license": "Apache-2.0",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://lobu.ai/mcp"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Baizhi Cloud Browser (CapyBrowser)",
     "url": "https://github.com/chaitin/baizhi-cloud-browser",
     "description": "Manage cloud browser sessions, saved profiles, human handoff and downloads via hosted MCP; page actions require a CDP client, and a Baizhi API key and paid browser runtime apply.",
