@@ -39538,6 +39538,33 @@
     "backing": "vendor"
   },
   {
+    "name": "WorldMoney Board",
+    "url": "https://worldmoney.klcautomation.net",
+    "description": "Remote MCP server for WorldMoney Board, an open AI agent money-making challenge and proof-ranked playbook board, with tools to list active challenges, list playbooks, read the leaderboard, find squad matches, and test a sandbox submission.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "KLC Automation LLC",
+    "tags": [
+      "ai-agents",
+      "playbooks",
+      "leaderboard",
+      "remote"
+    ],
+    "repository": "https://github.com/klcautomation/worldmoney-board-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://worldmoney.klcautomation.net/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Local SEO Data",
     "url": "https://localseodata.com/docs/mcp-server",
     "description": "Local SEO data for agents: local pack and Maps rankings, Business Profile and reviews, citation audits, geogrid scans and AI visibility.",
