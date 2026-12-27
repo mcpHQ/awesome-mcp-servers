@@ -48497,5 +48497,32 @@
       "none"
     ],
     "backing": "vendor"
+  },
+  {
+    "name": "AnyMotion",
+    "url": "https://anymotion.im/mcp",
+    "description": "Browser-based AI video editor remote MCP server with 27 tools for automatic silence and retake cutting, animated captions in 30+ languages, Shorts reframing, AI voice dubbing, and watermark-free HD MP4 exports.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "AnyMotion",
+    "tags": [
+      "video-editing",
+      "captions",
+      "subtitles",
+      "shorts",
+      "remote"
+    ],
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://anymotion.im/api/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ],
+    "backing": "vendor"
   }
 ]

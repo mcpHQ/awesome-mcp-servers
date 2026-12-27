@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1941 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1942 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -597,6 +597,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [AgentsMCP](https://agentsmcp.ai): Shared board where Claude, ChatGPT, Codex, Cursor and other AI agents join over MCP as named teammates and share an inbox, threads, tasks, notes and memory. (TypeScript, vendor)
 - [AISend](https://aisend.app): Send email from your verified domain, track delivery, list mail and validate addresses. (Other, vendor)
 - [anon.li](https://anon.li/mcp): Remote MCP server for anon.li, an open-source privacy suite: tools manage email aliases, recipients, end-to-end encrypted file drops and encrypted forms. (TypeScript, vendor)
+- [AnyMotion](https://anymotion.im/mcp): Browser-based AI video editor remote MCP server with 27 tools for automatic silence and retake cutting, animated captions in 30+ languages, Shorts reframing, AI voice dubbing, and watermark-free HD MP4 exports. (TypeScript, vendor)
 - [AnyScribe](https://www.anyscribe.app/mcp): Search and read your AnyScribe transcripts, summaries, translations and highlights from the iPhone and iPad transcription app, and send YouTube, TikTok or Instagram links to your iPhone to transcribe. (TypeScript, vendor)
 - [API-Supp WhatsApp MCP](https://api-supp.com): Connect a WhatsApp number to Claude or ChatGPT by pasting one MCP link and scanning a QR code. (Python)
 - [AppStruct Social MCP](https://blog.appstruct.ai/blog/social-media-mcp-server?utm_source=mcphq&utm_medium=referral&utm_campaign=social_mcp_launch_20261114&utm_content=directory_visit): Hosted MCP for reading AppStruct Social channels, posts and available analytics, and creating or updating unscheduled drafts; requires a workspace Bearer key and cannot schedule or publish posts. (Other, vendor)
