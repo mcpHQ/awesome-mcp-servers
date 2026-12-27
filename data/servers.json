@@ -5608,6 +5608,30 @@
     "backing": "vendor"
   },
   {
+    "name": "Pileby",
+    "url": "https://www.pileby.com/integrations/",
+    "description": "Hosted MCP server for Pileby, a zero-login client information and document collection portal: create client intake requests, check what is still missing, review submissions, and export accepted client files.",
+    "category": "communication-and-productivity",
+    "language": "Other",
+    "provider": "Pileby",
+    "tags": [
+      "client-onboarding",
+      "document-collection",
+      "productivity",
+      "remote"
+    ],
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://www.pileby.com/mcp"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Mailcoach",
     "url": "https://www.mailcoach.app/resources/learn-mailcoach/integrations/mcp-server/",
     "description": "Read Mailcoach email lists, subscribers, campaigns, statistics and transactional mail logs, and create draft campaigns, templates and test sends; it cannot send a campaign to a full list.",
