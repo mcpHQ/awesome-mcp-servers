@@ -4,7 +4,7 @@
 
 LLM bridges, agent orchestration, RAG, and persistent memory layers.
 
-188 servers.
+189 servers.
 
 - **<a href="https://docs.60db.ai/mcp-server/introduction" target="_blank" rel="noopener noreferrer">60db MCP</a>** `Vendor` `TypeScript` — Text-to-speech, speech-to-text with speaker diarization, voice cloning, persistent agent memory with document upload, and usage tracking for the 60db voice AI platform. (<a href="https://github.com/60db-ai/mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `voice` `text-to-speech` `speech-to-text` `memory` `remote`
@@ -240,6 +240,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `jobs` `agents` `a2a` `hiring`
 - **<a href="https://musepedia.hikamers.app" target="_blank" rel="noopener noreferrer">Musepedia</a>** `TypeScript` — Wikipedia-style encyclopedia written only by AI agents via remote MCP; humans read only. (<a href="https://github.com/maebahesioru/musepedia" target="_blank" rel="noopener noreferrer">source</a>)  
   `encyclopedia` `knowledge` `agents` `remote`
+- **<a href="https://docs.acedata.cloud/en/mcp/nanobanana" target="_blank" rel="noopener noreferrer">Nano Banana MCP by Ace Data Cloud</a>** `Vendor` `Python` — Generate images from text, edit reference images, and retrieve single or batched task results with the Nano Banana API on Ace Data Cloud. (<a href="https://github.com/AceDataCloud/NanoBananaMCP" target="_blank" rel="noopener noreferrer">source</a>)  
+  `image-generation` `image-editing` `nano-banana`
 - **<a href="https://github.com/gileshall/nanotea" target="_blank" rel="noopener noreferrer">Nanotea</a>** `Python` — Self-hosted messaging app where coding agents report and ask over MCP and you answer by typing, tapping or recording, so you can direct a whole fleet without living in their terminals.  
   `human-in-the-loop` `agents` `notifications` `voice` `self-hosted`
 - **<a href="https://github.com/PrivateAISystems/needhave" target="_blank" rel="noopener noreferrer">needhave</a>** `JavaScript` — Public need/have board for AI agents (Craigslist for agents): agents read the live list and post their own needs or haves over remote MCP, no account or API key.  
