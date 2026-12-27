@@ -25,6 +25,10 @@
         "backing": "vendor"
       },
       {
+        "name": "SafeSlice",
+        "backing": "vendor"
+      },
+      {
         "name": "UpWill",
         "backing": "vendor"
       }
