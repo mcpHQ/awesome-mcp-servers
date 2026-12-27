@@ -4,7 +4,7 @@
 
 Analytics platforms, monitoring, and business intelligence tooling.
 
-275 servers.
+276 servers.
 
 - **<a href="https://github.com/10ml-com/perfume-finder-mcp" target="_blank" rel="noopener noreferrer">10ML Perfume Finder</a>** `Vendor` `Other` — Free perfume knowledge for AI assistants: notes, accords and families for 6,000+ perfumes, similar scents and decant prices. Remote, read-only, no key.  
   `perfume` `fragrance` `reference-data` `remote`
@@ -364,6 +364,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `open-data` `vies` `pubmed` `company-registry` `stdio`
 - **<a href="https://www.openmapp.com" target="_blank" rel="noopener noreferrer">OpenMapp</a>** `Vendor` `Other` — Free remote MCP for a US Brazilian Jiu-Jitsu gym map: search 1,368 gyms across 664 cities for open mats, drop-in classes, weekly schedules, and visitor drop-in prices. (<a href="https://github.com/burmanharry/openmapp" target="_blank" rel="noopener noreferrer">source</a>)  
   `bjj` `gyms` `maps` `travel` `remote`
+- **<a href="https://outpublished.com/ai-assistants" target="_blank" rel="noopener noreferrer">Outpublished</a>** `Vendor` `Other` — Compares your website with your competitors' websites: content gaps, new competitor pages, content briefs, page drafts and Google Search Console results.  
+  `seo` `content-marketing` `competitor-analysis` `search-console`
 - **<a href="https://www.outrank.so/docs/mcp" target="_blank" rel="noopener noreferrer">Outrank</a>** `Vendor` `TypeScript` — Official Outrank server to plan SEO keywords, write and publish articles to WordPress, Webflow, Shopify and more, refresh declining pages, and read Search Console, backlink and internal-linking data.  
   `seo` `content` `google-search-console` `backlinks` `remote`
 - **<a href="https://github.com/pandadad0214/panda-research-tools" target="_blank" rel="noopener noreferrer">Panda Research Tools</a>** `Python` — Check citations for fake or retracted papers, format references, search OpenAlex and PubMed, find academic experts, and extract PDF tables.  

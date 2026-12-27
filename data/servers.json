@@ -24318,6 +24318,31 @@
     "backing": "vendor"
   },
   {
+    "name": "Outpublished",
+    "url": "https://outpublished.com/ai-assistants",
+    "description": "Compares your website with your competitors' websites: content gaps, new competitor pages, content briefs, page drafts and Google Search Console results.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "Outpublished",
+    "tags": [
+      "seo",
+      "content-marketing",
+      "competitor-analysis",
+      "search-console"
+    ],
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://outpublished.com/mcp"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "FundedThisWeek",
     "url": "https://fundedthisweek.com/",
     "description": "Zero-dependency Python MCP server exposing daily verified U.S. SEC EDGAR Form D operating startup raises with fund noise stripped and live ATS hiring counts.",
