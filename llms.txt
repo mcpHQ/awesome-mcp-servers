@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1941 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1942 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -2008,6 +2008,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Strong Tower Consulting Freight & AI](https://strongtoweronline.com/mcp-server): Zero-auth remote freight engineering MCP server by Strong Tower Consulting (since 2008): FMCSA carrier safety, 12-point fraud audit, Class 7/8 VIN recalls, weekly EIA diesel FSC, ANSI X12 EDI, and LTL density. (JavaScript, vendor)
 - [tariffmonitor-mcp](https://github.com/daleweaver1981/tariffmonitor-mcp): Looks up US HTS codes and estimates stacked US import duty (MFN, Section 301 and Section 232) by country of origin. (JavaScript, vendor)
 - [TruckerFetch](https://github.com/truckerfetch/truckerfetch-mcp): Research U.S. motor carriers, published operating authority, and observed insurance filings with source dates. (JavaScript, vendor)
+- [USDOTRadar](https://github.com/blureshot/usdotradar-mcp): Looks up FMCSA motor carriers by USDOT or MC number with operating status, fleet size, safety rating and 24-month crashes, searches carriers by name and lists new trucking authorities by state. (JavaScript, vendor)
 - [Weeple Logistics Tools](https://www.weeple.in/tools/mcp-server): Free hosted MCP server with 217 logistics calculators (CFT, CBM, freight, customs duty), India pincode search, and transport quote links. (JavaScript, vendor)
 
 ## Optional

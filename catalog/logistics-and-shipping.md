@@ -4,7 +4,7 @@
 
 Freight and parcel shipping, carrier rates, shipment tracking, and supply chain operations.
 
-15 servers.
+16 servers.
 
 - **<a href="https://atlasverified.ai" target="_blank" rel="noopener noreferrer">Atlas Verified</a>** `Vendor` `TypeScript` — Verify suppliers and certifications, review trade documents, and track shipments across global trade and logistics through Atlas Verified’s hosted MCP endpoint.  
   `trade` `logistics` `suppliers` `certifications` `shipments`
@@ -34,5 +34,7 @@ Freight and parcel shipping, carrier rates, shipment tracking, and supply chain 
   `tariffs` `hts` `customs` `trade` `import`
 - **<a href="https://github.com/truckerfetch/truckerfetch-mcp" target="_blank" rel="noopener noreferrer">TruckerFetch</a>** `Vendor` `JavaScript` — Research U.S. motor carriers, published operating authority, and observed insurance filings with source dates.  
   `logistics` `fmcsa` `carrier-research` `insurance`
+- **<a href="https://github.com/blureshot/usdotradar-mcp" target="_blank" rel="noopener noreferrer">USDOTRadar</a>** `Vendor` `JavaScript` — Looks up FMCSA motor carriers by USDOT or MC number with operating status, fleet size, safety rating and 24-month crashes, searches carriers by name and lists new trucking authorities by state.  
+  `fmcsa` `usdot` `trucking` `carrier-lookup` `remote`
 - **<a href="https://www.weeple.in/tools/mcp-server" target="_blank" rel="noopener noreferrer">Weeple Logistics Tools</a>** `Vendor` `JavaScript` — Free hosted MCP server with 217 logistics calculators (CFT, CBM, freight, customs duty), India pincode search, and transport quote links. (<a href="https://github.com/peeyushx/weeple-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `logistics` `freight` `calculators` `india` `pincode`
