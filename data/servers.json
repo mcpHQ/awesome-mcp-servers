@@ -42936,6 +42936,33 @@
     "backing": "community"
   },
   {
+    "name": "CipherHouse x402 Payer Classifier",
+    "url": "https://x402.ratingplay.cc/lookup/?src=mcphq&utm_source=mcphq&utm_medium=directory&utm_campaign=x402-classifier",
+    "description": "Read-only Base x402 seller lookup that estimates human, agent, script, and operator-test payer shares from public onchain USDC transfers.",
+    "category": "data-analytics-and-bi",
+    "language": "Python",
+    "provider": "CipherHouse",
+    "tags": [
+      "x402",
+      "base",
+      "usdc",
+      "analytics",
+      "payments"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/cipherhouse-hq/x402-traffic-classifier",
+    "license": "MIT",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://x402.ratingplay.cc/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Subnano",
     "url": "https://subnano.ai/mcp",
     "description": "Search free and paid digital work, datasets, templates, and open Requests on Subnano via keyless Streamable HTTP MCP or local stdio with Nano (XNO) and Base USDC (x402).",
