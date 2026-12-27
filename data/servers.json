@@ -21454,6 +21454,32 @@
     "backing": "vendor"
   },
   {
+    "name": "Allgas",
+    "url": "https://www.allgas.ai/docs/mcp",
+    "description": "Hosted MCP server for the Allgas platform: set up AI voice and chat agents, review calls, and manage CRM records and inbox.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "Allgas",
+    "tags": [
+      "crm",
+      "voice-agents",
+      "calls",
+      "inbox",
+      "remote"
+    ],
+    "repository": "https://github.com/allgas-ai/allgas-gemini-extension",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.allgas.ai/mcp"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "TestMu Embody",
     "url": "https://www.testmuai.com/embody/",
     "description": "Leases macOS, Linux, Android emulator, iOS Simulator and real phone machines to AI agents.",

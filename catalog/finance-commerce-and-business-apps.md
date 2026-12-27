@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-432 servers.
+433 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -54,6 +54,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `temu` `ebay` `listings` `remote`
 - **<a href="https://github.com/aifusionone/allai-mcp" target="_blank" rel="noopener noreferrer">All AI Data API</a>** `JavaScript` — Hosted MCP for invoice PDFs, e-invoices, SEPA/NACHA/Bacs payment files, bank parsing, and IBAN/VAT checks; 30 tools on /mcp with freemium trial credits.  
   `finance` `payments` `pdf` `e-invoicing` `banking`
+- **<a href="https://www.allgas.ai/docs/mcp" target="_blank" rel="noopener noreferrer">Allgas</a>** `Vendor` `TypeScript` — Hosted MCP server for the Allgas platform: set up AI voice and chat agents, review calls, and manage CRM records and inbox. (<a href="https://github.com/allgas-ai/allgas-gemini-extension" target="_blank" rel="noopener noreferrer">source</a>)  
+  `crm` `voice-agents` `calls` `inbox` `remote`
 - **<a href="https://github.com/AllRates-Today/central-bank-mcp" target="_blank" rel="noopener noreferrer">AllRatesToday Central Bank Rates</a>** `Vendor` `TypeScript` — Official exchange rates from 141 central banks and 68 tax and customs authorities, each with the institution's own rate date; dated tables and rate history need a paid plan.  
   `exchange-rates` `central-banks` `currency` `tax`
 - **<a href="https://allswap.io/docs/mcp" target="_blank" rel="noopener noreferrer">AllSwap MCP Server</a>** `Vendor` `JavaScript` — Read-only stdio server with three tools: filter AllSwap's public asset catalog, list AllSwap's official channels and company details, and build block-explorer links for transaction hashes. (<a href="https://github.com/allswapio/mcp-server" target="_blank" rel="noopener noreferrer">source</a>)  
