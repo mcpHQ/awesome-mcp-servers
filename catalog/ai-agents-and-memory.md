@@ -4,7 +4,7 @@
 
 LLM bridges, agent orchestration, RAG, and persistent memory layers.
 
-188 servers.
+189 servers.
 
 - **<a href="https://docs.60db.ai/mcp-server/introduction" target="_blank" rel="noopener noreferrer">60db MCP</a>** `Vendor` `TypeScript` — Text-to-speech, speech-to-text with speaker diarization, voice cloning, persistent agent memory with document upload, and usage tracking for the 60db voice AI platform. (<a href="https://github.com/60db-ai/mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `voice` `text-to-speech` `speech-to-text` `memory` `remote`
@@ -266,6 +266,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `gateway` `apis` `models` `remote`
 - **<a href="https://oranoai.com/mcp" target="_blank" rel="noopener noreferrer">ORANO</a>** `Vendor` `Python` — Read-only access to a user's ORANO library: projects built from saved Reels, videos, articles and PDFs, selectable video context, ordered tasks and curated memory facts.  
   `memory` `knowledge` `video` `remote`
+- **<a href="https://overchat.ai/mcp" target="_blank" rel="noopener noreferrer">Overchat</a>** `Vendor` `Other` — Hosted MCP server for generating and editing images and videos with 60 AI models.  
+  `image-generation` `video-generation` `image-editing` `remote`
 - **<a href="https://developers.phasoric.com/mcp-client-setup" target="_blank" rel="noopener noreferrer">Phasoric</a>** `Vendor` `JavaScript` — Search, read, and safely update Markdown notes in explicitly connected Phasoric knowledge vaults.  
   `memory` `knowledge` `markdown` `oauth` `remote`
 - **<a href="https://app.photo2skin.com/agents" target="_blank" rel="noopener noreferrer">Photo2Skin</a>** `Vendor` `Python` — AI tools for Minecraft, focused on AI skins: make and edit Minecraft skins from a photo or a description just by chatting. Plus AI builds, real places as playable worlds, AI textures and more. (<a href="https://github.com/photo2skin/photo2skin-mcp" target="_blank" rel="noopener noreferrer">source</a>)  

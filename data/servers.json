@@ -29349,6 +29349,33 @@
     "backing": "vendor"
   },
   {
+    "name": "Overchat",
+    "url": "https://overchat.ai/mcp",
+    "description": "Hosted MCP server for generating and editing images and videos with 60 AI models.",
+    "category": "ai-agents-and-memory",
+    "language": "Other",
+    "provider": "Overchat",
+    "tags": [
+      "image-generation",
+      "video-generation",
+      "image-editing",
+      "remote"
+    ],
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.overchat.ai/mcp"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "I2v.ai MCP Server",
     "url": "https://i2v.ai/docs/mcp",
     "description": "Generate images and videos with 12 image models and 16 video models through 13 tools covering cost estimates, capped job submission, polling, and usage.",
