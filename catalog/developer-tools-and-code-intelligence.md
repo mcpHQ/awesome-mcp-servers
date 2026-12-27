@@ -4,7 +4,7 @@
 
 Repositories, CI/CD, observability, and coding workflows for software teams.
 
-198 servers.
+199 servers.
 
 - **<a href="https://github.com/harness/mcp-server" target="_blank" rel="noopener noreferrer">Harness MCP Server</a>** `Vendor` `TypeScript` — Official Harness.io MCP server for CI/CD pipelines, deployments, GitOps, and platform engineering workflows.  
   `harness` `cicd` `devops`
@@ -116,6 +116,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `csharp` `dotnet` `roslyn` `code-analysis`
 - **<a href="https://diffci.com/mcp-server" target="_blank" rel="noopener noreferrer">DiffCI</a>** `Vendor` `TypeScript` — Verification for AI coding agents: works out which tests and checks a change affects, runs them before push, and falls back to the full suite when the evidence is incomplete. (<a href="https://github.com/DiffCI/core" target="_blank" rel="noopener noreferrer">source</a>)  
   `testing` `ci` `test-selection` `coding-agents` `remote`
+- **<a href="https://digmyname.com/mcp" target="_blank" rel="noopener noreferrer">DigMyName Domain Check</a>** `Vendor` `TypeScript` — Checks domain availability across 50+ TLDs, compares registration and renewal prices at 6 registrars, and looks up domain age. (<a href="https://github.com/seomarlboro/digmyname" target="_blank" rel="noopener noreferrer">source</a>)  
+  `domains` `rdap` `whois` `registrar-prices`
 - **<a href="https://github.com/smresponsibilities/diypets" target="_blank" rel="noopener noreferrer">DIYPets</a>** `Rust` — Desktop mascot engine in Rust with a built-in stdio MCP server for agent-driven pet reactions, speech bubbles, toys, SVG mascot creation, and herds of up to eight pets.  
   `desktop-pets` `rust` `claude-code` `cursor` `codex`
 - **<a href="https://apify.com/publicrecords/dns-lookup" target="_blank" rel="noopener noreferrer">DNS Lookup MCP</a>** `JavaScript` — Bulk DNS lookup for a list of domains: A, MX, NS, TXT, SPF, DMARC and email provider, one row per domain. (<a href="https://github.com/GeminiGeorge22/publicrecords-mcp" target="_blank" rel="noopener noreferrer">source</a>)  

@@ -21346,6 +21346,34 @@
     "backing": "vendor"
   },
   {
+    "name": "DigMyName Domain Check",
+    "url": "https://digmyname.com/mcp",
+    "description": "Checks domain availability across 50+ TLDs, compares registration and renewal prices at 6 registrars, and looks up domain age.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "TypeScript",
+    "provider": "DigMyName",
+    "tags": [
+      "domains",
+      "rdap",
+      "whois",
+      "registrar-prices"
+    ],
+    "repository": "https://github.com/seomarlboro/digmyname",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "domain-check-skills-mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Domain Deliverability Checker MCP",
     "url": "https://github.com/mambalabsdev/mcp-domain-deliverability-checker",
     "description": "Audit a domain's email deliverability: SPF, DKIM, DMARC, MX, mail provider, catch-all, blacklist, domain age, and a 0 to 100 health score.",
