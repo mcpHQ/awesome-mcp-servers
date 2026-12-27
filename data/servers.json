@@ -11822,6 +11822,33 @@
     "backing": "protocol"
   },
   {
+    "name": "Alertadata",
+    "url": "https://alertadata.com/",
+    "description": "Remote MCP server for structured public data across 27 countries: employer job postings, public tenders and contract awards, company registry changes, and official economic calendar and rates.",
+    "category": "data-analytics-and-bi",
+    "language": "JavaScript",
+    "provider": "Alertadata",
+    "tags": [
+      "open-data",
+      "tenders",
+      "jobs",
+      "remote"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/alertadata/alertadata-mcp",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://alertadata.com/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ]
+  },
+  {
     "name": "helloasso-mcp",
     "url": "https://github.com/edouard-claude/helloasso-mcp",
     "description": "HelloAsso for French associations: members, event tickets, donations, payments, refunds and checkout links, covering all 36 routes of the v5 API.",
