@@ -27572,6 +27572,22 @@ Searches 25,000+ free fonts by style, language and license, and shows whether ea
 - Auth: none
 - Streamable HTTP endpoint: https://www.heyfonts.com/mcp
 
+### HOF Migration
+
+Search US, Canada and Australia visa routes from Dubai, total the full cost in AED, calculate CRS and Australia points, and request a consultation.
+
+- URL: https://www.hofmigration.com/integrations
+- Language: TypeScript
+- Provider: HOF Migration
+- Backing: vendor
+- Tags: immigration, visas, canada-crs, dubai, remote
+- Category: Utilities and Examples
+- License: proprietary
+- Pricing: free
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://www.hofmigration.com/mcp
+
 ### Ignav Flights
 
 Search live flight prices, compare departure dates, resolve airports, and get booking links.
