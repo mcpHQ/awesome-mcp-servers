@@ -21,7 +21,15 @@
         "backing": "vendor"
       },
       {
+        "name": "BrowserGPT Agent by Nova (CIVAI)",
+        "backing": "vendor"
+      },
+      {
         "name": "Cape",
+        "backing": "vendor"
+      },
+      {
+        "name": "Code Interpreter Agent by Nova (CIVAI)",
         "backing": "vendor"
       },
       {
