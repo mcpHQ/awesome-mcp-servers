@@ -28187,6 +28187,31 @@
     "backing": "vendor"
   },
   {
+    "name": "Backify",
+    "url": "https://backify.app/docs/mcp",
+    "description": "Official hosted MCP server for Backify: list backup jobs, executions and snapshots, run or pause backups, test connections and, with the right permission level, create, edit and restore backups.",
+    "category": "cloud-and-infrastructure",
+    "language": "TypeScript",
+    "provider": "Backify",
+    "tags": [
+      "backup",
+      "restore",
+      "database",
+      "remote"
+    ],
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://srv.backify.app/mcp"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "x402-mcp (Kopachelli API Fleet)",
     "url": "https://github.com/Kopachelli/x402-mcp",
     "description": "Pay-per-call x402 MCP server with 140 curated tools over USDC on Base, Polygon, Arbitrum, and World\u2014government, science, finance, weather, and geocoding APIs via a local wallet.",
