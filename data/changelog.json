@@ -97,6 +97,10 @@
         "backing": "vendor"
       },
       {
+        "name": "TournamentStudio",
+        "backing": "vendor"
+      },
+      {
         "name": "TranscriptFetch",
         "backing": "vendor"
       },
