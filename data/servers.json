@@ -26826,6 +26826,31 @@
     "backing": "vendor"
   },
   {
+    "name": "B2B Influencers",
+    "url": "https://b2binfluencer.marketing/for-agents/",
+    "description": "Search B2B creators, newsletters and podcasts by topic and check which creators have mentioned a brand.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "B2B Influencers",
+    "tags": [
+      "creator-research",
+      "marketing",
+      "sponsorships",
+      "remote"
+    ],
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://b2binfluencer.marketing/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Lansary Company Intelligence",
     "url": "https://lansary.com/agents/",
     "description": "Hosted company intelligence on 328,886 companies across 29 sectors: dossiers, events, contracts, grants and subsidies, patents and IP, officers, filings and screening.",
