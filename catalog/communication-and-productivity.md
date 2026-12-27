@@ -4,7 +4,7 @@
 
 Integrate chat, email, calendars, and team collaboration tools.
 
-267 servers.
+268 servers.
 
 - **<a href="https://github.com/radres/call-me" target="_blank" rel="noopener noreferrer">/call-me</a>** `Python` — Hosted MCP server that rings the user's iPhone, reads the agent's question aloud and returns the spoken answer as text; it can also text. Needs the /call-me iPhone app (paid subscription).  
   `phone-call` `voice` `notifications` `human-in-the-loop` `ios`
@@ -28,6 +28,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `email` `delivery` `agents` `remote` `oauth`
 - **<a href="https://anon.li/mcp" target="_blank" rel="noopener noreferrer">anon.li</a>** `Vendor` `TypeScript` — Remote MCP server for anon.li, an open-source privacy suite: tools manage email aliases, recipients, end-to-end encrypted file drops and encrypted forms.  
   `email-alias` `privacy` `file-sharing` `encryption` `remote`
+- **<a href="https://anymotion.im/mcp" target="_blank" rel="noopener noreferrer">AnyMotion</a>** `Vendor` `TypeScript` — Browser-based AI video editor remote MCP server with 27 tools for automatic silence and retake cutting, animated captions in 30+ languages, Shorts reframing, AI voice dubbing, and watermark-free HD MP4 exports.  
+  `video-editing` `captions` `subtitles` `shorts` `remote`
 - **<a href="https://www.anyscribe.app/mcp" target="_blank" rel="noopener noreferrer">AnyScribe</a>** `Vendor` `TypeScript` — Search and read your AnyScribe transcripts, summaries, translations and highlights from the iPhone and iPad transcription app, and send YouTube, TikTok or Instagram links to your iPhone to transcribe. (<a href="https://github.com/KELiON/anyscribe-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `transcription` `transcripts` `youtube` `oauth` `remote`
 - **<a href="https://api-supp.com" target="_blank" rel="noopener noreferrer">API-Supp WhatsApp MCP</a>** `Python` — Connect a WhatsApp number to Claude or ChatGPT by pasting one MCP link and scanning a QR code. (<a href="https://github.com/yehudashtein/wa-bridge-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
