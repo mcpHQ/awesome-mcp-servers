@@ -7232,6 +7232,29 @@
     "backing": "vendor"
   },
   {
+    "name": "Cape",
+    "url": "https://cape.so/docs/remote-mcp",
+    "description": "Read and edit HTML and CSS design frames remotely while Cape is open on an awake Mac signed in to the same account.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Other",
+    "provider": "HeroUI",
+    "tags": [
+      "design",
+      "html",
+      "css",
+      "macos"
+    ],
+    "license": "proprietary",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.cape.so/mcp"
+    },
+    "backing": "vendor"
+  },
+  {
     "name": "Agent Payment Node",
     "url": "https://github.com/nuanu-ai/agent-payment-node",
     "description": "Local CLI and stdio MCP payment tools for AI agents on macOS Apple Silicon, with foreground human approval for signing.",
