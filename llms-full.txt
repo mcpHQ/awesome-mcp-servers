@@ -28419,7 +28419,7 @@ Where to eat in 222 cities, signature dishes, and dates of the next edition of 1
 
 Answer questions about synced Apple Health sleep, workouts, daily readiness, and health log data the user has authorized.
 
-- URL: https://telo.ferryman.app/
+- URL: https://telo.blynkai.app/
 - Language: Python
 - Provider: BlynkAI
 - Backing: vendor
