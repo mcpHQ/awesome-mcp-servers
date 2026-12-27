@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1941 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1942 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1452,6 +1452,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Adgent](https://adgent.app): Hosted MCP server for Google Ads and Meta Ads accounts: answers from Adgent's own record of decisions, brand memory, change history and metrics, and ad changes that run only after Adgent's approval question is answered. (Other, vendor)
 - [AdMakeAI](https://github.com/mesmerlord/admakeai-mcp): Hosted MCP server for AdMakeAI: generate Meta and TikTok ad images and UGC-style video ads, pull competitors' live Meta Ad Library ads, and draft and report on Meta campaigns. (TypeScript, vendor)
 - [Aethel](https://aethel.pro/mcp): What 42 companies' own pages say about their AI and video interviews, each fact with its source page and the day it was read. Read-only; no sign-in. (JavaScript, vendor)
+- [AgencyX](https://agencyx.dev/developers): Hosted MCP server for the AgencyX website builder: create and edit pages, blog posts, forms and SEO settings, and publish small-business websites. (Other, vendor)
 - [Agent Payment Node](https://github.com/nuanu-ai/agent-payment-node): Local CLI and stdio MCP payment tools for AI agents on macOS Apple Silicon, with foreground human approval for signing. (TypeScript, vendor)
 - [AgentRoute](https://route.monis.dpdns.org): Non-custodial multi-chain DEX swap and cross-chain bridge routing MCP server across Base, Arbitrum, Ethereum, Optimism, Polygon, BSC, and Solana. (JavaScript)
 - [AgentServices](https://github.com/vbkotecha/agentservices-api): Paid API platform for AI agents — crypto prices, DeFi yields, market indicators, dispute resolution, and on-chain analytics via x402 micropayments. (Python)

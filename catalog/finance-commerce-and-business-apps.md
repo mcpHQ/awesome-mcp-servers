@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-421 servers.
+422 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -30,6 +30,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `advertising` `ad-creative` `meta-ads` `remote` `oauth`
 - **<a href="https://aethel.pro/mcp" target="_blank" rel="noopener noreferrer">Aethel</a>** `Vendor` `JavaScript` — What 42 companies' own pages say about their AI and video interviews, each fact with its source page and the day it was read. Read-only; no sign-in.  
   `interviews` `jobs` `hiring` `read-only` `remote`
+- **<a href="https://agencyx.dev/developers" target="_blank" rel="noopener noreferrer">AgencyX</a>** `Vendor` `Other` — Hosted MCP server for the AgencyX website builder: create and edit pages, blog posts, forms and SEO settings, and publish small-business websites.  
+  `website-builder` `cms` `small-business` `remote`
 - **<a href="https://github.com/nuanu-ai/agent-payment-node" target="_blank" rel="noopener noreferrer">Agent Payment Node</a>** `Vendor` `TypeScript` — Local CLI and stdio MCP payment tools for AI agents on macOS Apple Silicon, with foreground human approval for signing.  
   `payments` `agent-payments` `local-stdio` `macos`
 - **<a href="https://route.monis.dpdns.org" target="_blank" rel="noopener noreferrer">AgentRoute</a>** `JavaScript` — Non-custodial multi-chain DEX swap and cross-chain bridge routing MCP server across Base, Arbitrum, Ethereum, Optimism, Polygon, BSC, and Solana. (<a href="https://github.com/adityawirawan002/agentroute" target="_blank" rel="noopener noreferrer">source</a>)  
