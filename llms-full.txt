@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1942 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -11576,6 +11576,21 @@ Search workspace recordings, read timestamped transcripts, and upload videos for
 - Transport: streamable-http
 - Auth: oauth, api-key
 - Streamable HTTP endpoint: https://vertov.app/mcp
+
+### VideoTranslator.org
+
+Remote MCP server for translating videos up to 2 hours / 2 GB into 31 languages with Whisper transcription, bilingual subtitle editing, SRT/VTT/TXT export, burned-in or soft-muxed MP4 rendering, and AI voice dubbing.
+
+- URL: https://videotranslator.org/docs/mcp
+- Language: TypeScript
+- Provider: VideoTranslator.org
+- Backing: vendor
+- Tags: video-translation, subtitles, dubbing, transcription, remote
+- Category: Communication and Productivity
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://videotranslator.org/mcp
 
 ### WA MCP
 
