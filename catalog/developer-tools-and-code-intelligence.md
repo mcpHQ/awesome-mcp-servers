@@ -4,7 +4,7 @@
 
 Repositories, CI/CD, observability, and coding workflows for software teams.
 
-198 servers.
+199 servers.
 
 - **<a href="https://github.com/harness/mcp-server" target="_blank" rel="noopener noreferrer">Harness MCP Server</a>** `Vendor` `TypeScript` — Official Harness.io MCP server for CI/CD pipelines, deployments, GitOps, and platform engineering workflows.  
   `harness` `cicd` `devops`
@@ -136,6 +136,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `eda` `pcb` `altium` `kicad` `electronics`
 - **<a href="https://github.com/Protremix/erius-phone-mcp" target="_blank" rel="noopener noreferrer">ERIUS PHONE MCP</a>** `Vendor` `Python` — Drive an ERIUS PHONE hosted Android phone or tablet: read the screen, tap, type, swipe, launch apps, install APKs, and pull crash logs.  
   `android` `mobile` `testing` `automation`
+- **<a href="https://fabair-agents.com/docs/" target="_blank" rel="noopener noreferrer">FABA MCP</a>** `Vendor` `Python` — Zero-auth remote Streamable HTTP MCP server and Python CLI for Base USDC x402 API discovery, sub-cent utilities, free trials, and agent arenas. (<a href="https://github.com/jacobhopping/faba-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `x402` `mcp` `verification` `remote` `utilities`
 - **<a href="https://ghostreports.com/llms.txt" target="_blank" rel="noopener noreferrer">Fact-Check API for AI Agents by Ghost Reports</a>** `Vendor` `Other` — Checks npm/PyPI packages, vulnerabilities, papers, citations, statutes, companies, and OFAC crypto addresses, and returns a SHA-256 receipt for each successful check. (<a href="https://github.com/ghostreports/ghost-reports" target="_blank" rel="noopener noreferrer">source</a>)  
   `verification` `citations` `vulnerabilities` `x402` `remote`
 - **<a href="https://github.com/finogeeks/fintether" target="_blank" rel="noopener noreferrer">FinTether</a>** `Rust` — Self-hosted MCP gateway and outbound device daemon so an agent can use allowlisted tools and files on one paired machine, with browser write approvals and hash-chained audit.  
