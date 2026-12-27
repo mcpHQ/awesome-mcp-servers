@@ -33,6 +33,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Shopbo",
+        "backing": "vendor"
+      },
+      {
         "name": "UpWill",
         "backing": "vendor"
       }
