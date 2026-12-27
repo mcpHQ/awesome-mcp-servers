@@ -26928,6 +26928,33 @@
     "backing": "vendor"
   },
   {
+    "name": "IntentHound",
+    "url": "https://getintenthound.com/mcp-guide",
+    "description": "Hosted MCP server with 27 tools to monitor public and private Facebook groups, Reddit, and X for buying-intent leads, score posts 0-100 with AI, and draft replies.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Python",
+    "provider": "IntentHound",
+    "tags": [
+      "social-listening",
+      "lead-generation",
+      "reddit",
+      "facebook-groups",
+      "remote"
+    ],
+    "backing": "vendor",
+    "license": "proprietary",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://app.getintenthound.com/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "FindMyBedding",
     "url": "https://findmybedding.com/mcp",
     "description": "Remote read-only server for finding bedding on AliExpress by exact bed size in any language, with prices for the delivery country and honest labels, plus a mattress size converter between countries and the site's guides.",
