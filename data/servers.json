@@ -31975,6 +31975,33 @@
     "backing": "vendor"
   },
   {
+    "name": "Skinify",
+    "url": "https://skinify.ai/tn/en/order-with-chatgpt/",
+    "description": "Official Skinify MCP server for shopping skincare in Tunisia only: search products with prices in dinars and send an order request by phone number, paid in cash on delivery.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "Skinify",
+    "tags": [
+      "ecommerce",
+      "shopping",
+      "skincare",
+      "tunisia",
+      "remote"
+    ],
+    "license": "proprietary",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.skinify.ai/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Zovo Invoice Generator",
     "url": "https://mcp.zovo.one/mcp/invoice",
     "description": "Invoice creation, line items, totals, and PDF-ready billing documents over MCP; also available as a hosted Streamable HTTP endpoint.",
