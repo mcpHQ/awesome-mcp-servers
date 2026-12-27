@@ -16878,6 +16878,35 @@
     "backing": "vendor"
   },
   {
+    "name": "CAGELookup",
+    "url": "https://github.com/blureshot/cagelookup-mcp",
+    "description": "Looks up SAM.gov entity registrations by CAGE code or UEI, checks parties against active SAM.gov exclusions, searches registered entities by name and state, lists new federal contractors and screens vendor lists.",
+    "category": "legal-and-court-data",
+    "language": "JavaScript",
+    "provider": "CAGELookup",
+    "tags": [
+      "sam-gov",
+      "cage-code",
+      "government-contracting",
+      "exclusions",
+      "remote"
+    ],
+    "repository": "https://github.com/blureshot/cagelookup-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://cagelookup.com/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "PDF MCP Server",
     "url": "https://github.com/jztan/pdf-mcp",
     "description": "Extract text and metadata from PDF documents for analysis.",

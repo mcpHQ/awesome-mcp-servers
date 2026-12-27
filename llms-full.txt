@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1983 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1984 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -19221,6 +19221,22 @@ Hosted MCP server for Brunei Darussalam legislation (Constitution, Acts, Orders,
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://bruneilaws.com/mcp
+
+### CAGELookup
+
+Looks up SAM.gov entity registrations by CAGE code or UEI, checks parties against active SAM.gov exclusions, searches registered entities by name and state, lists new federal contractors and screens vendor lists.
+
+- URL: https://github.com/blureshot/cagelookup-mcp
+- Language: JavaScript
+- Provider: CAGELookup
+- Backing: vendor
+- Tags: sam-gov, cage-code, government-contracting, exclusions, remote
+- Category: Legal and Court Data
+- License: MIT
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: none, api-key
+- Streamable HTTP endpoint: https://cagelookup.com/mcp
 
 ### Court Rules MCP
 

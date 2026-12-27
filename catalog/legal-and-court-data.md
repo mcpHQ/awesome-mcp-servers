@@ -4,7 +4,7 @@
 
 Court records, legal research, case search, and judicial workflow data.
 
-25 servers.
+26 servers.
 
 - **<a href="https://yellowstake.com/tools/agent-desk" target="_blank" rel="noopener noreferrer">Agent Desk</a>** `Vendor` `JavaScript` — Checks whether a US insurance lead can be called, autodialed or texted now, citing TCPA, Do Not Call and state calling-hours rules. (<a href="https://github.com/yellowstake/agent-desk" target="_blank" rel="noopener noreferrer">source</a>)  
   `tcpa` `compliance` `insurance` `telemarketing` `remote`
@@ -16,6 +16,8 @@ Court records, legal research, case search, and judicial workflow data.
   `spain` `company-registry` `insolvency` `remote` `oauth`
 - **<a href="https://bruneilaws.com/legal-ai" target="_blank" rel="noopener noreferrer">BruneiLaws</a>** `Vendor` `Other` — Hosted MCP server for Brunei Darussalam legislation (Constitution, Acts, Orders, subsidiary legislation) and Judiciary published judgments with official source links. (<a href="https://github.com/Aturio/aturio-readers" target="_blank" rel="noopener noreferrer">source</a>)  
   `legal` `brunei` `legislation` `judgments` `remote`
+- **<a href="https://github.com/blureshot/cagelookup-mcp" target="_blank" rel="noopener noreferrer">CAGELookup</a>** `Vendor` `JavaScript` — Looks up SAM.gov entity registrations by CAGE code or UEI, checks parties against active SAM.gov exclusions, searches registered entities by name and state, lists new federal contractors and screens vendor lists.  
+  `sam-gov` `cage-code` `government-contracting` `exclusions` `remote`
 - **<a href="https://github.com/foklepoint/court-rules-mcp" target="_blank" rel="noopener noreferrer">Court Rules MCP</a>** `Other` — Read U.S. federal and state court filing rules, local rules, judge standing orders, and court holiday calendars, with a citation back to the source document.  
   `legal` `court-rules` `standing-orders` `citations` `remote`
 - **<a href="https://depositrefundkit.com/developers" target="_blank" rel="noopener noreferrer">DepositRefundKit</a>** `Vendor` `JavaScript` — Free remote MCP and REST API for US security-deposit return rules, deadlines, tenant repair rights, and judgment-collection info across 50 states and DC. (<a href="https://github.com/dominiclifuchun-cell/security-deposit-rules" target="_blank" rel="noopener noreferrer">source</a>)  
