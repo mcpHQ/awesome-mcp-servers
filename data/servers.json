@@ -29558,6 +29558,31 @@
     "verified": "2026-12-20"
   },
   {
+    "name": "GPYou",
+    "url": "https://gpyou.ai/mcp",
+    "description": "Check GPU availability and hourly prices across clouds or use a computer key to control a shared Linux desktop.",
+    "category": "cloud-and-infrastructure",
+    "language": "Python",
+    "provider": "GPYou",
+    "tags": [
+      "gpu",
+      "linux",
+      "desktop",
+      "remote"
+    ],
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://app.gpyou.ai/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Formgong",
     "url": "https://formgong.com/en/docs/mcp/",
     "description": "Create contact forms on Formgong, get HTML, React, or Next.js snippets, and read recent submissions.",
