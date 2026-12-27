@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1941 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1942 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1226,6 +1226,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Open Health Sync](https://github.com/soma-intelligence/open-health-sync): Read-only MCP server, over stdio or Streamable HTTP, for a self-hosted store of wearable and health data synced from Apple Health, Health Connect, Oura, WHOOP, Withings and 8 other sources. (Go, vendor)
 - [open-data-mcp](https://github.com/markatdataandbeyond/open-data-mcp): Free local stdio MCP with ten tools on official open data: EU VAT/LEI, TED tenders, PubMed, ClinicalTrials.gov, company registries, VIN recalls and weather. (JavaScript)
 - [OpenMapp](https://www.openmapp.com): Free remote MCP for a US Brazilian Jiu-Jitsu gym map: search 1,368 gyms across 664 cities for open mats, drop-in classes, weekly schedules, and visitor drop-in prices. (Other, vendor)
+- [Outpublished](https://outpublished.com/ai-assistants): Compares your website with your competitors' websites: content gaps, new competitor pages, content briefs, page drafts and Google Search Console results. (Other, vendor)
 - [Outrank](https://www.outrank.so/docs/mcp): Official Outrank server to plan SEO keywords, write and publish articles to WordPress, Webflow, Shopify and more, refresh declining pages, and read Search Console, backlink and internal-linking data. (TypeScript, vendor)
 - [Panda Research Tools](https://github.com/pandadad0214/panda-research-tools): Check citations for fake or retracted papers, format references, search OpenAlex and PubMed, find academic experts, and extract PDF tables. (Python)
 - [ParcelPermit](https://parcelpermit.com/docs): Free hosted read-only MCP server for public US municipal building permit lookups, contractor filing histories, and zoning summaries across major US metros. (Other, vendor)

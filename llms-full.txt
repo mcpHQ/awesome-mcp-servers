@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1942 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -17302,6 +17302,21 @@ Free remote MCP for a US Brazilian Jiu-Jitsu gym map: search 1,368 gyms across 6
 - Transport: streamable-http
 - Auth: none
 - Streamable HTTP endpoint: https://www.openmapp.com/mcp
+
+### Outpublished
+
+Compares your website with your competitors' websites: content gaps, new competitor pages, content briefs, page drafts and Google Search Console results.
+
+- URL: https://outpublished.com/ai-assistants
+- Language: Other
+- Provider: Outpublished
+- Backing: vendor
+- Tags: seo, content-marketing, competitor-analysis, search-console
+- Category: Data, Analytics, and BI
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://outpublished.com/mcp
 
 ### Outrank
 
