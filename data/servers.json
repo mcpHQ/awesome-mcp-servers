@@ -24125,6 +24125,34 @@
     "backing": "vendor"
   },
   {
+    "name": "GRAF",
+    "url": "https://rec.2brain.pro/help/mcp",
+    "description": "Search and read your GRAF meeting summaries, action items, and speaker-attributed transcripts over a strictly read-only remote MCP server.",
+    "category": "communication-and-productivity",
+    "language": "Python",
+    "provider": "GRAF",
+    "tags": [
+      "meetings",
+      "transcription",
+      "transcripts",
+      "oauth",
+      "remote"
+    ],
+    "repository": "https://github.com/yshishenya/graf-mcp-plugin",
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://rec.2brain.pro/mcp"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "StayedLive",
     "url": "https://stayedlive.com/connect",
     "description": "24/7 website, competitor change, restock, and backlink takedown monitor.",

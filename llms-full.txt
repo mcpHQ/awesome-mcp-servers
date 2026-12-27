@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1942 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -9024,6 +9024,23 @@ View and manage Google Calendar events and schedules.
 - Backing: community
 - Tags: calendar, scheduling, google
 - Category: Communication and Productivity
+
+### GRAF
+
+Search and read your GRAF meeting summaries, action items, and speaker-attributed transcripts over a strictly read-only remote MCP server.
+
+- URL: https://rec.2brain.pro/help/mcp
+- Language: Python
+- Provider: GRAF
+- Backing: vendor
+- Tags: meetings, transcription, transcripts, oauth, remote
+- Category: Communication and Productivity
+- Repository: https://github.com/yshishenya/graf-mcp-plugin
+- License: proprietary
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://rec.2brain.pro/mcp
 
 ### Hail
 
