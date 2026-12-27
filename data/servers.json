@@ -28478,6 +28478,30 @@
     "backing": "vendor"
   },
   {
+    "name": "RaiseKit: Find Investors",
+    "url": "https://raisekit.co/mcp",
+    "description": "Fundraising CRM for founders: find investors, track your pipeline, draft follow-ups you approve.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "RaiseKit",
+    "tags": [
+      "fundraising",
+      "crm",
+      "investors",
+      "remote"
+    ],
+    "backing": "vendor",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://raisekit.co/api/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "Semgrep MCP Server",
     "url": "https://github.com/semgrep/semgrep/tree/develop/cli/src/semgrep/mcp",
     "description": "Run static analysis and security scans on codebases via Semgrep.",

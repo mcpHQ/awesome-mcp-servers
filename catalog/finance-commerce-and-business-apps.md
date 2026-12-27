@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-435 servers.
+436 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -634,6 +634,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `accounting` `finance` `bookkeeping`
 - **<a href="https://www.quotebuild.co.uk/chat-integrations" target="_blank" rel="noopener noreferrer">QuoteBuild</a>** `Vendor` `TypeScript` — UK building calculators, estimate comparisons and account-scoped quoting and job costs.  
   `construction` `estimating` `quoting`
+- **<a href="https://raisekit.co/mcp" target="_blank" rel="noopener noreferrer">RaiseKit: Find Investors</a>** `Vendor` `Other` — Fundraising CRM for founders: find investors, track your pipeline, draft follow-ups you approve.  
+  `fundraising` `crm` `investors` `remote`
 - **<a href="https://app.getreccd.app/developers" target="_blank" rel="noopener noreferrer">reccd</a>** `Vendor` `TypeScript` — Check whether ChatGPT, Gemini, Perplexity and Claude recommend an app or website, who they name instead and which pages they cite, then rank and write the fixes you approve.  
   `marketing` `seo` `aeo` `ai-visibility` `remote`
 - **<a href="https://referralmeter.com" target="_blank" rel="noopener noreferrer">Referralmeter</a>** `Vendor` `TypeScript` — Runs a SaaS's affiliate program from an agent: install tracking in the codebase, verify it fires, read affiliate clicks/signups/commissions/payouts, approve or reject affiliates, and create Stripe promo codes.  
