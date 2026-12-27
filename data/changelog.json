@@ -121,6 +121,10 @@
         "backing": "vendor"
       },
       {
+        "name": "WorldMoney Board",
+        "backing": "vendor"
+      },
+      {
         "name": "ZecBlock",
         "backing": "vendor"
       }
