@@ -24641,6 +24641,32 @@
     "backing": "vendor"
   },
   {
+    "name": "Humanizer PRO",
+    "url": "https://texthumanizer.pro/mcp-docs",
+    "description": "Rewrite text you may edit, check how AI-like it reads, and see your word balance.",
+    "category": "communication-and-productivity",
+    "language": "Other",
+    "provider": "Humanizer PRO",
+    "tags": [
+      "writing",
+      "rewriting",
+      "remote"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/khadinakbarlabs/humanizer-pro-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://texthumanizer.pro/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "Tentek Poster",
     "url": "https://tentekposter.ru",
     "description": "Draft, edit and publish posts on vc.ru, Habr and Dzen through a companion browser extension.",

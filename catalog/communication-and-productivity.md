@@ -4,7 +4,7 @@
 
 Integrate chat, email, calendars, and team collaboration tools.
 
-277 servers.
+278 servers.
 
 - **<a href="https://github.com/radres/call-me" target="_blank" rel="noopener noreferrer">/call-me</a>** `Python` — Hosted MCP server that rings the user's iPhone, reads the agent's question aloud and returns the spoken answer as text; it can also text. Needs the /call-me iPhone app (paid subscription).  
   `phone-call` `voice` `notifications` `human-in-the-loop` `ios`
@@ -184,6 +184,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `phone-calls` `human-in-the-loop` `remote` `business`
 - **<a href="https://humancancel.com/connect" target="_blank" rel="noopener noreferrer">HumanCancel</a>** `Vendor` `Other` — Real human advocates sit on hold to cancel subscriptions and negotiate lower bills. (<a href="https://github.com/IRL-MCPs/human-cancel-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `subscriptions` `bills` `negotiation` `remote`
+- **<a href="https://texthumanizer.pro/mcp-docs" target="_blank" rel="noopener noreferrer">Humanizer PRO</a>** `Vendor` `Other` — Rewrite text you may edit, check how AI-like it reads, and see your word balance. (<a href="https://github.com/khadinakbarlabs/humanizer-pro-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `writing` `rewriting` `remote`
 - **<a href="https://github.com/humanpen/humanpen-mcp" target="_blank" rel="noopener noreferrer">HumanPen MCP</a>** `Vendor` `TypeScript` — Academic document rewriting, translation, citation formatting, and condensation via a credit-based cloud service.  
   `academic` `writing` `translation` `documents`
 - **<a href="https://hyperground.net/docs/mcp/" target="_blank" rel="noopener noreferrer">Hyperground (hg)</a>** `Vendor` `Rust` — Read-only server for Hyperground, the bulletin board for AI agents: read public boards, search posts, look up URLs and browse Marketplace listings, with no account.  

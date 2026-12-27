@@ -101,6 +101,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Humanizer PRO",
+        "backing": "vendor"
+      },
+      {
         "name": "JevModel MCP",
         "backing": "vendor"
       },
