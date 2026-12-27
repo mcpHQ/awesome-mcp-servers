@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1976 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1977 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -21097,6 +21097,21 @@ Hosted MCP for invoice PDFs, e-invoices, SEPA/NACHA/Bacs payment files, bank par
 - Transport: streamable-http
 - Auth: none, api-key
 - Streamable HTTP endpoint: https://allai-api.allaihq.workers.dev/mcp
+
+### Allgas
+
+Hosted MCP server for the Allgas platform: set up AI voice and chat agents, review calls, and manage CRM records and inbox.
+
+- URL: https://www.allgas.ai/docs/mcp
+- Language: TypeScript
+- Provider: Allgas
+- Backing: vendor
+- Tags: crm, voice-agents, calls, inbox, remote
+- Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/allgas-ai/allgas-gemini-extension
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://mcp.allgas.ai/mcp
 
 ### AllRatesToday Central Bank Rates
 
