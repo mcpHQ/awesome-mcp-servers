@@ -4,7 +4,7 @@
 
 Repositories, CI/CD, observability, and coding workflows for software teams.
 
-194 servers.
+195 servers.
 
 - **<a href="https://github.com/harness/mcp-server" target="_blank" rel="noopener noreferrer">Harness MCP Server</a>** `Vendor` `TypeScript` — Official Harness.io MCP server for CI/CD pipelines, deployments, GitOps, and platform engineering workflows.  
   `harness` `cicd` `devops`
@@ -310,6 +310,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `api` `documentation` `sanctions` `sandbox`
 - **<a href="https://sandscale.dev/sandboxes/mcp" target="_blank" rel="noopener noreferrer">Sandscale</a>** `Vendor` `Other` — Hosted MCP server that lets an agent create a Firecracker microVM sandbox, run commands in it, move files in and out, and stop it, with every call recorded in an audit log.  
   `sandbox` `microvm` `code-execution` `remote`
+- **<a href="https://scratchdb.com/mcp/" target="_blank" rel="noopener noreferrer">ScratchDB</a>** `Vendor` `Other` — Search and compare developer and AI tools by checked pricing, GitHub stars and npm downloads, and find alternatives and new launches.  
+  `developer-tools` `tool-directory` `comparisons` `ai-tools`
 - **<a href="https://screeneryui.com/docs" target="_blank" rel="noopener noreferrer">Screenery</a>** `Vendor` `Other` — Search UI templates, components and animations, then fetch their HTML, CSS and JavaScript source code.  
   `frontend` `ui-design` `templates` `components` `animations`
 - **<a href="https://scriptsold.com/scan/" target="_blank" rel="noopener noreferrer">Scriptsold</a>** `Vendor` `JavaScript` — Checks whether a third-party API has shut down, is scheduled to end, moved or is deprecated, with the date and the vendor notice, and lists replacements and rewrites dead calls; keyless remote server. (<a href="https://github.com/OsakaSaul/sunset-watch" target="_blank" rel="noopener noreferrer">source</a>)  

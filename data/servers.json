@@ -14626,6 +14626,31 @@
     "backing": "community"
   },
   {
+    "name": "ScratchDB",
+    "url": "https://scratchdb.com/mcp/",
+    "description": "Search and compare developer and AI tools by checked pricing, GitHub stars and npm downloads, and find alternatives and new launches.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Other",
+    "provider": "ScratchDB",
+    "tags": [
+      "developer-tools",
+      "tool-directory",
+      "comparisons",
+      "ai-tools"
+    ],
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://scratchdb.com/mcp/"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "QuoteMem",
     "url": "https://quotemem.github.io/QuoteMem/",
     "description": "Local long-term memory for AI agents where each memory keeps the exact quote it came from, with versioned updates, history and provenance lookup, and a two-step forget.",
