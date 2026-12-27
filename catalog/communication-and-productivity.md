@@ -4,7 +4,7 @@
 
 Integrate chat, email, calendars, and team collaboration tools.
 
-267 servers.
+268 servers.
 
 - **<a href="https://github.com/radres/call-me" target="_blank" rel="noopener noreferrer">/call-me</a>** `Python` — Hosted MCP server that rings the user's iPhone, reads the agent's question aloud and returns the spoken answer as text; it can also text. Needs the /call-me iPhone app (paid subscription).  
   `phone-call` `voice` `notifications` `human-in-the-loop` `ios`
@@ -510,6 +510,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `video` `image-generation` `social-media` `scheduling` `remote`
 - **<a href="https://vertov.app/docs/mcp" target="_blank" rel="noopener noreferrer">Vertov MCP</a>** `Vendor` `TypeScript` — Search workspace recordings, read timestamped transcripts, and upload videos for sharing.  
   `video` `screen-recording` `transcripts`
+- **<a href="https://videotranslator.org/docs/mcp" target="_blank" rel="noopener noreferrer">VideoTranslator.org</a>** `Vendor` `TypeScript` — Remote MCP server for translating videos up to 2 hours / 2 GB into 31 languages with Whisper transcription, bilingual subtitle editing, SRT/VTT/TXT export, burned-in or soft-muxed MP4 rendering, and AI voice dubbing.  
+  `video-translation` `subtitles` `dubbing` `transcription` `remote`
 - **<a href="https://github.com/tsahospital-beep/wa-mcp" target="_blank" rel="noopener noreferrer">WA MCP</a>** `Python` — Search messages and voice transcripts from a linked WhatsApp account through a local bridge, with sending off by default.  
   `whatsapp` `messaging` `transcription`
 - **<a href="https://github.com/warmerly" target="_blank" rel="noopener noreferrer">Warmerly</a>** `Vendor` `TypeScript` — Warm up mailboxes, check SPF, DKIM and DMARC, run placement tests, search leads, build draft cold email campaigns and triage replies in Warmerly; campaigns are launched by the person in the dashboard, not by the assistant.  
