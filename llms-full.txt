@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1942 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -19909,6 +19909,23 @@ Hosted MCP server that lists lookalike domains of a brand's website and shows wh
 - Category: Security and Identity
 - Transport: streamable-http
 - Streamable HTTP endpoint: https://openbait.com/api/mcp
+
+### OutboundArmor B2B Domain KYB MCP
+
+Bulk B2B email syntax verifier, Mimecast/Proofpoint email security gateway detector, DMARC/SPF hygiene checker, 95+ DNS SaaS fingerprinter, RDAP age and TLS OV/EV probe over Streamable HTTP MCP.
+
+- URL: https://apify.com/recallradar-hq/outbound-armor-domain-kyb-probe
+- Language: JavaScript
+- Provider: RecallRadar Labs
+- Backing: vendor
+- Tags: email-verification, dns, dmarc, kyb, remote
+- Category: Security and Identity
+- Repository: https://github.com/Maffiay/outbound-armor-b2b-domain-kyb-mcp
+- License: MIT
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://mcp.apify.com/?actors=recallradar-hq/outbound-armor-domain-kyb-probe
 
 ### Penetration Test Services MCP
 

@@ -14550,6 +14550,34 @@
     "backing": "vendor"
   },
   {
+    "name": "OutboundArmor B2B Domain KYB MCP",
+    "url": "https://apify.com/recallradar-hq/outbound-armor-domain-kyb-probe",
+    "description": "Bulk B2B email syntax verifier, Mimecast/Proofpoint email security gateway detector, DMARC/SPF hygiene checker, 95+ DNS SaaS fingerprinter, RDAP age and TLS OV/EV probe over Streamable HTTP MCP.",
+    "category": "security-and-identity",
+    "language": "JavaScript",
+    "provider": "RecallRadar Labs",
+    "tags": [
+      "email-verification",
+      "dns",
+      "dmarc",
+      "kyb",
+      "remote"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/Maffiay/outbound-armor-b2b-domain-kyb-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com/?actors=recallradar-hq/outbound-armor-domain-kyb-probe"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "ZeroAi MCP",
     "url": "https://github.com/shaodianzuo-code/zeroai-mcp",
     "description": "Read-only stdio MCP server for the ZeroAi storefront: search AI membership and CDK products, check stock, get purchase links. No orders or payments, no API key. 质保订阅，不保封号.",
