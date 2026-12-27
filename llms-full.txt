@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1941 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1942 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -7429,6 +7429,22 @@ Deploy and manage apps and databases, read logs and run code in Lizard Sandboxes
 - Transport: streamable-http, stdio
 - Auth: oauth, api-key
 - Streamable HTTP endpoint: https://lizard.build/mcp
+
+### MOTSELL VPS Catalog
+
+Read-only Go MCP server for filtering live MOTSELL Linux VPS plans by CPU, RAM, disk, and rental term from motsell.com/catalog.json.
+
+- URL: https://github.com/motsell/vps-catalog-mcp
+- Language: Go
+- Provider: MOTSELL
+- Backing: vendor
+- Tags: vps, hosting, catalog, go, stdio
+- Category: Cloud and Infrastructure
+- License: MIT
+- Pricing: free
+- Transport: stdio
+- Auth: none
+- Install: go github.com/motsell/vps-catalog-mcp@v0.1.0
 
 ### mountable.io
 

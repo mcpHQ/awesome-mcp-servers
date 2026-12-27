@@ -23127,6 +23127,35 @@
     "backing": "vendor"
   },
   {
+    "name": "MOTSELL VPS Catalog",
+    "url": "https://github.com/motsell/vps-catalog-mcp",
+    "description": "Read-only Go MCP server for filtering live MOTSELL Linux VPS plans by CPU, RAM, disk, and rental term from motsell.com/catalog.json.",
+    "category": "cloud-and-infrastructure",
+    "language": "Go",
+    "provider": "MOTSELL",
+    "tags": [
+      "vps",
+      "hosting",
+      "catalog",
+      "go",
+      "stdio"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/motsell/vps-catalog-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "go",
+      "package": "github.com/motsell/vps-catalog-mcp@v0.1.0"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Tentek Poster",
     "url": "https://tentekposter.ru",
     "description": "Draft, edit and publish posts on vc.ru, Habr and Dzen through a companion browser extension.",
