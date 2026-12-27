@@ -23127,6 +23127,32 @@
     "backing": "vendor"
   },
   {
+    "name": "Overbuilt Tasks",
+    "url": "https://tasks.overbuilt.sh",
+    "description": "Shared to-do list for people and AI agents, with atomic task claims so two agents do not take the same task.",
+    "category": "communication-and-productivity",
+    "language": "Rust",
+    "provider": "Overbuilt",
+    "tags": [
+      "tasks",
+      "todo",
+      "agents",
+      "productivity"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/overbuilt-sh/overbuilt.sh",
+    "license": "AGPL-3.0",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.overbuilt.sh/tasks/v1/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "Tentek Poster",
     "url": "https://tentekposter.ru",
     "description": "Draft, edit and publish posts on vc.ru, Habr and Dzen through a companion browser extension.",
