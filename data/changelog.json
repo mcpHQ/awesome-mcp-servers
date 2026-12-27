@@ -17,6 +17,10 @@
         "backing": "vendor"
       },
       {
+        "name": "BIMproxy",
+        "backing": "vendor"
+      },
+      {
         "name": "Bitpont",
         "backing": "vendor"
       },
