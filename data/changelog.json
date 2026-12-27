@@ -93,6 +93,10 @@
         "backing": "vendor"
       },
       {
+        "name": "ReplyNodes",
+        "backing": "vendor"
+      },
+      {
         "name": "Riffkit",
         "backing": "vendor"
       },
