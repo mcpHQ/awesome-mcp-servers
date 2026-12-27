@@ -81,6 +81,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Panawe",
+        "backing": "vendor"
+      },
+      {
         "name": "Pileby",
         "backing": "vendor"
       },
