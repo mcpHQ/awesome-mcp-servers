@@ -2,6 +2,16 @@
 
 Weekly notes for protocol and vendor servers added to the catalog, and for every removal. Generated from `data/servers.json` history.
 
+## 2026-W53
+
+2026-12-28 to 2027-01-03
+
+Added 0 protocol and 1 vendor servers. Removed 0.
+
+### New vendor servers
+
+- UpWill
+
 ## 2026-W51
 
 2026-12-14 to 2026-12-20
