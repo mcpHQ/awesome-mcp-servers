@@ -37662,6 +37662,33 @@
     "backing": "community"
   },
   {
+    "name": "Panawe",
+    "url": "https://panawe.com/en/mcp",
+    "description": "Official hosted MCP server for Panawe: search and read your own transcripts and meeting notes, get summaries and action items, transcribe uploaded audio and video files, translate, and export SRT or VTT.",
+    "category": "communication-and-productivity",
+    "language": "Other",
+    "provider": "Panawe",
+    "tags": [
+      "transcription",
+      "meeting-notes",
+      "speech-to-text",
+      "subtitles",
+      "remote"
+    ],
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.panawe.com/mcp"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Telo",
     "url": "https://telo.ferryman.app/",
     "description": "Answer questions about synced Apple Health sleep, workouts, daily readiness, and health log data the user has authorized.",
