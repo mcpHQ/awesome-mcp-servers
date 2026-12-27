@@ -29304,6 +29304,39 @@
     "backing": "vendor"
   },
   {
+    "name": "Mailman API",
+    "url": "https://mailmanapi.com/assistants",
+    "description": "Drafts real US letters, Certified Mail and postcards with prices and page previews; a person approves and pays on a private link before anything is printed and mailed by USPS.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "Mailman API",
+    "tags": [
+      "postal-mail",
+      "letters",
+      "certified-mail",
+      "usps",
+      "remote"
+    ],
+    "repository": "https://github.com/mailmanapi/postal-mail-mcp",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mailmanapi.com/mcp"
+    },
+    "install": {
+      "command": "npx",
+      "package": "postal-mail-mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Symbioza",
     "url": "https://symbioza.dev/agent",
     "description": "Symbioza runs your containerized GPU job on a rented cloud machine and hands back the files it writes, under a spending limit you set.",
