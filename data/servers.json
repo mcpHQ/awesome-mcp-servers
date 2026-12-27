@@ -26732,6 +26732,35 @@
     "backing": "vendor"
   },
   {
+    "name": "USDOTRadar",
+    "url": "https://github.com/blureshot/usdotradar-mcp",
+    "description": "Looks up FMCSA motor carriers by USDOT or MC number with operating status, fleet size, safety rating and 24-month crashes, searches carriers by name and lists new trucking authorities by state.",
+    "category": "logistics-and-shipping",
+    "language": "JavaScript",
+    "provider": "USDOTRadar",
+    "tags": [
+      "fmcsa",
+      "usdot",
+      "trucking",
+      "carrier-lookup",
+      "remote"
+    ],
+    "repository": "https://github.com/blureshot/usdotradar-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://usdotradar.com/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Nuzzle Baby Tracker",
     "url": "https://nuzzle.mom/en/mcp",
     "description": "Official remote MCP server for Nuzzle Baby Tracker to read and log feeds, sleep, diapers, growth, and milestones over OAuth 2.1, plus a local CSV/ZIP export inspector.",
