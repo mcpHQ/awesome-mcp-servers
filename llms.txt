@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1941 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1942 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -408,6 +408,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Scrapewise MCP](https://scrapewise.ai/mcp): Hosted MCP server for clean, matched product and price data from any shop or Amazon, with Google search, page fetch and scraper building. (Other, vendor)
 - [ScrapingBee MCP Server](https://mcp.scrapingbee.com/): Fetch any page as text, markdown, HTML or a screenshot with JavaScript rendering and anti-bot handling, extract structured data, and get Google, Amazon, Walmart and YouTube results as JSON. (Python, vendor)
 - [ScrapingRabbit MCP](https://github.com/pushkarsingh32/scrapingrabbit-mcp): Read-only web data for AI agents: YouTube transcripts and comments, TikTok, Instagram, X, Amazon, Walmart, Google and SEO data through one API key. (TypeScript, vendor)
+- [Screenmint Capture Planner](https://registry.modelcontextprotocol.io/v0.1/servers/dev.screenmint%2Fplanner/versions/latest): Estimate monthly credits for website screenshots, PDFs, social cards and scrolling videos, compare plans and build example API requests without rendering. (JavaScript, vendor)
 - [search-console-mcp](https://github.com/sudomichael/search-console-mcp): Google Search Console for any MCP client - 30-second login, no Google Cloud project. Read-only. (TypeScript, vendor)
 - [SearchApi](https://www.searchapi.io/integrations/mcp): Official hosted MCP server with 300+ tools for real-time search results from Google (web, Maps, Shopping, Flights, Hotels, News, Scholar, Jobs, Trends), Bing, YouTube, Amazon and other sites. (Other, vendor)
 - [Selan MCP Extension](https://selan.ai/browser?utm_source=mcphq&utm_medium=directory&utm_campaign=extension-mcp): Chrome extension plus hosted MCP server that lets MCP clients open and use tabs in your own signed-in Chrome, only in its own tab group and only on sites you allow; free, no account. (Other, vendor)
