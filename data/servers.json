@@ -3882,6 +3882,33 @@
     "backing": "vendor"
   },
   {
+    "name": "Hitet",
+    "url": "https://hitet.com/docs/mcp",
+    "description": "Official hosted MCP server for Hitet, a visual workspace with whiteboard, flowcharts, mind maps, kanban, forms, and docs.",
+    "category": "communication-and-productivity",
+    "language": "Other",
+    "provider": "Hitet",
+    "tags": [
+      "whiteboard",
+      "mind-maps",
+      "kanban",
+      "forms",
+      "docs"
+    ],
+    "repository": "https://github.com/Hitet/mcp",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://hitet.com/mcp"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Fly.io MCP Server",
     "url": "https://github.com/superfly/flymcp",
     "description": "Manage Fly.io apps, machines, and deployments via MCP.",
