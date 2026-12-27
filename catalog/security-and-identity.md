@@ -4,7 +4,7 @@
 
 Secrets, vulnerability scanning, authentication, and security operations.
 
-84 servers.
+85 servers.
 
 - **<a href="https://www.1password.dev/environments/mcp-server" target="_blank" rel="noopener noreferrer">1Password MCP Server</a>** `Vendor` `Other` — Official 1Password server for Developer Environments, secret names, and local .env mounts.  
   `secrets` `passwords` `vault`
@@ -106,6 +106,8 @@ Secrets, vulnerability scanning, authentication, and security operations.
   `security` `dns` `dmarc` `supabase` `devtools`
 - **<a href="https://openbait.com/tools/typosquat-check" target="_blank" rel="noopener noreferrer">OpenBait Lookalike Domains</a>** `Vendor` `Go` — Hosted MCP server that lists lookalike domains of a brand's website and shows which resolve in DNS and what their front page shows.  
   `security` `domains` `typosquatting` `remote`
+- **<a href="https://apify.com/recallradar-hq/outbound-armor-domain-kyb-probe" target="_blank" rel="noopener noreferrer">OutboundArmor B2B Domain KYB MCP</a>** `Vendor` `JavaScript` — Bulk B2B email syntax verifier, Mimecast/Proofpoint email security gateway detector, DMARC/SPF hygiene checker, 95+ DNS SaaS fingerprinter, RDAP age and TLS OV/EV probe over Streamable HTTP MCP. (<a href="https://github.com/Maffiay/outbound-armor-b2b-domain-kyb-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `email-verification` `dns` `dmarc` `kyb` `remote`
 - **<a href="https://penetrationtestservices.com/developers/" target="_blank" rel="noopener noreferrer">Penetration Test Services MCP</a>** `Vendor` `JavaScript` — Check HTTP security headers, search penetration testing guides, and request a penetration test. (<a href="https://github.com/Excession-Labs/mcp-servers" target="_blank" rel="noopener noreferrer">source</a>)  
   `penetration-testing` `security-headers` `security-audit` `remote`
 - **<a href="https://pentestcompare.com/developers/" target="_blank" rel="noopener noreferrer">PentestCompare MCP</a>** `Vendor` `JavaScript` — Search and read PentestCompare, filter penetration testing providers, and read provider profiles. (<a href="https://github.com/Excession-Labs/mcp-servers" target="_blank" rel="noopener noreferrer">source</a>)  
