@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1983 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1984 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -16068,6 +16068,20 @@ MLB since 2015 plus college baseball: pitch-by-pitch data, plate appearances, bo
 - Transport: streamable-http
 - Auth: oauth, api-key
 - Streamable HTTP endpoint: https://mcp.fastballapi.com/mcp
+
+### FDA Orange Book via Apify MCP
+
+Hosted MCP server to query FDA Orange Book patents, exclusivity dates and calculated loss-of-exclusivity dates by product strength, ingredient or application number.
+
+- URL: https://github.com/legion-factory/open-regulatory-datasets
+- Language: Other
+- Provider: Legion Factory
+- Backing: vendor
+- Tags: fda, orange-book, drug-patents, regulatory-data, remote
+- Category: Data, Analytics, and BI
+- Transport: streamable-http
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://mcp.apify.com?tools=viktorov_aa/fda-orange-book
 
 ### Fetchproof
 

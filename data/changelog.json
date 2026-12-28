@@ -57,6 +57,10 @@
         "backing": "vendor"
       },
       {
+        "name": "FDA Orange Book via Apify MCP",
+        "backing": "vendor"
+      },
+      {
         "name": "Hitet",
         "backing": "vendor"
       },
