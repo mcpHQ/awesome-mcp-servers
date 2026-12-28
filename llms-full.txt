@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1983 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1984 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -1192,6 +1192,22 @@ Extracts structural C# context with Roslyn and builds an incremental knowledge g
 - Backing: community
 - Tags: csharp, dotnet, roslyn, code-analysis
 - Category: Developer Tools and Code Intelligence
+
+### ctxbuf
+
+Local indexed context buffer in Rust with SQLite FTS5/zstd storage, secret/SSRF/IPI guards, diagnostic diffs, and bounded <= 8.8 KB MCP output.
+
+- URL: https://github.com/chronostrophe/ctxbuf
+- Language: Rust
+- Provider: Community
+- Backing: community
+- Tags: context, sqlite, fts5, diagnostics, cli
+- Category: Developer Tools and Code Intelligence
+- License: MIT
+- Pricing: free
+- Transport: stdio
+- Auth: none
+- Install: cargo ctxbuf
 
 ### DiffCI
 
