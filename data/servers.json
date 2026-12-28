@@ -19654,6 +19654,37 @@
     "backing": "vendor"
   },
   {
+    "name": "API Tester UI Review",
+    "url": "https://api-tester.com/mcp/",
+    "description": "Hosted MCP server that gives AI agents a headless browser to screenshot public web pages and audit accessibility, performance, SEO, security and console errors.",
+    "category": "browsers-search-and-web-automation",
+    "language": "TypeScript",
+    "provider": "API Tester",
+    "tags": [
+      "browser",
+      "screenshots",
+      "accessibility",
+      "ui-testing",
+      "remote"
+    ],
+    "repository": "https://github.com/api-tester-com/mcp-ui-review",
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http",
+      "sse"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api-tester.com/mcp/http",
+      "sse": "https://api-tester.com/mcp/sse"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Taskade MCP Server",
     "url": "https://github.com/taskade/mcp",
     "description": "Official Taskade MCP server for projects, tasks, AI agents, automations and Taskade Genesis apps. Hosted server with OAuth sign-in, or a local stdio package. Works on every Taskade plan, Free included.",
