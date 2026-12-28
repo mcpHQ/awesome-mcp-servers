@@ -16878,6 +16878,33 @@
     "backing": "vendor"
   },
   {
+    "name": "OpenGrid",
+    "url": "https://docs.opengrid.us/mcp-quickstart.html",
+    "description": "Official hosted MCP server (52 tools) for non-custodial automated trading across multi-chain crypto and stocks, with free paper trading and devnet paper leverage; keys stay in the user's own AWS KMS Policy Signer.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "OpenGrid",
+    "tags": [
+      "solana",
+      "trading",
+      "grid-trading",
+      "defi",
+      "remote"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/aidenrichtwitter-glitch/opengrid-docs",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.opengrid.us/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ]
+  },
+  {
     "name": "PDF MCP Server",
     "url": "https://github.com/jztan/pdf-mcp",
     "description": "Extract text and metadata from PDF documents for analysis.",
