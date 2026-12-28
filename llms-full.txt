@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1983 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1984 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -28744,6 +28744,22 @@ Hosted MCP server for making a personalized illustrated book in a chat, with the
 - Auth: oauth
 - Verified: 2026-12-19
 - Streamable HTTP endpoint: https://papergarden.ai/mcp
+
+### Parkawhile
+
+Street parking in Sydney, Australia: how long a car can stay, what the meter costs, when a clearway starts, and what an NSW parking sign means.
+
+- URL: https://parkawhile.app/parking/chatgpt-and-claude/
+- Language: TypeScript
+- Provider: Parkawhile
+- Backing: vendor
+- Tags: parking, maps, travel, sydney, remote
+- Category: Utilities and Examples
+- Repository: https://github.com/Merkost/sydney-parking
+- Pricing: free
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://parkawhile.app/mcp
 
 ### Patzer
 
