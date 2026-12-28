@@ -24849,6 +24849,35 @@
     "backing": "community"
   },
   {
+    "name": "Storefront Compliance Audit",
+    "url": "https://eaafixpack.com/",
+    "description": "Zero-dependency Node.js stdio MCP server that audits public storefront URLs or raw HTML for WCAG 2.2 AA / EAA, GDPR Consent Mode v2, Core Web Vitals, and Schema.org SEO.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "EaaFixPack",
+    "tags": [
+      "accessibility",
+      "ecommerce",
+      "gdpr",
+      "wcag",
+      "seo"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/limbslayer5/mcp-storefront-compliance",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "mcp-storefront-compliance"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "SubmitMyDir",
     "url": "https://submitmydir.com/connect",
     "description": "Launch your product across 50+ startup & AI directories.",

@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1983 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1984 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1833,6 +1833,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [StickerByVIN](https://stickerbyvin.com/developers): Check whether a car's original window sticker (Monroney label) is on file for a VIN, with vehicle decode and recall count. (TypeScript, vendor)
 - [Stock Analysis by ValuEdge](https://github.com/kkfir13/stock-analysis): Look up listed stocks and review available fundamentals, model-based fair value, daily technical indicators, and comparisons. (TypeScript, vendor)
 - [Storefront Catalog Review](https://apify.com/apifmcpfactory/storefront-catalog-review): Review public Shopify and WooCommerce prices and availability with source and currency. (Other)
+- [Storefront Compliance Audit](https://eaafixpack.com/): Zero-dependency Node.js stdio MCP server that audits public storefront URLs or raw HTML for WCAG 2.2 AA / EAA, GDPR Consent Mode v2, Core Web Vitals, and Schema.org SEO. (JavaScript, vendor)
 - [StoreMundi MCP](https://storemundi.eu/api-docs/mcp/): Search European webshops by country, ecommerce platform and installed technologies, enrich company domains, find lookalikes and track technology changes and migrations through a hosted MCP server. (Other, vendor)
 - [StrictScore](https://strictscore.com/developers): Hosted MCP server and REST API for STRICT scores, AI-rated 0-100 crypto fundamentals for 970 assets on six pillars; needs an Enterprise plan API key (Bearer). (TypeScript, vendor)
 - [Stripe MCP Server](https://docs.stripe.com/mcp): Official Stripe server for payments, customers, subscriptions, and Stripe docs. (Other, vendor)

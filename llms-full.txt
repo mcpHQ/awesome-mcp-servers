@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1983 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1984 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -26407,6 +26407,23 @@ Review public Shopify and WooCommerce prices and availability with source and cu
 - Transport: streamable-http
 - Auth: oauth, api-key
 - Streamable HTTP endpoint: https://mcp.apify.com?tools=apifmcpfactory/storefront-catalog-review
+
+### Storefront Compliance Audit
+
+Zero-dependency Node.js stdio MCP server that audits public storefront URLs or raw HTML for WCAG 2.2 AA / EAA, GDPR Consent Mode v2, Core Web Vitals, and Schema.org SEO.
+
+- URL: https://eaafixpack.com/
+- Language: JavaScript
+- Provider: EaaFixPack
+- Backing: vendor
+- Tags: accessibility, ecommerce, gdpr, wcag, seo
+- Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/limbslayer5/mcp-storefront-compliance
+- License: MIT
+- Pricing: freemium
+- Transport: stdio
+- Auth: none
+- Install: npx mcp-storefront-compliance
 
 ### StoreMundi MCP
 
