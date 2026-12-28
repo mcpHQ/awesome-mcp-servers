@@ -24168,6 +24168,34 @@
     "backing": "vendor"
   },
   {
+    "name": "MCP Server Trust Oracle",
+    "url": "https://github.com/northstar-venture-studio/mcp-trust-oracle",
+    "description": "Live MCP server identity, tool-poisoning drift, and mcp.json config audits for AI agents, returning Ed25519-signed trust verdicts.",
+    "category": "security-and-identity",
+    "language": "TypeScript",
+    "provider": "Northstar Venture Studio",
+    "tags": [
+      "security",
+      "mcp",
+      "tool-poisoning",
+      "rug-pull",
+      "x402"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/northstar-venture-studio/mcp-trust-oracle",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcptrust.northstarventurestudio.com/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Gradually AI Benchmarks",
     "url": "https://www.gradually.ai/",
     "description": "Look up the Gradually Meta-Score for language models and GraduallyBench results for image generation, decisions, speech to text and text to speech.",
