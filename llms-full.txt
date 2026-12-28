@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1983 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1984 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -14671,6 +14671,22 @@ Turn a portrait and script into a lip-synced talking video, or a product photo i
 - Auth: oauth
 - Verified: 2026-12-19
 - Streamable HTTP endpoint: https://www.talkpix.ai/api/mcp
+
+### Telegraph Protocol
+
+Open intelligence marketplace with one Ask tool for live data, research, financial intelligence and specialist checks from performance-ranked providers, with free discovery and pay-per-request access.
+
+- URL: https://github.com/telegraphprotocol/telegraph-mcp
+- Language: TypeScript
+- Provider: Telegraph Protocol
+- Backing: vendor
+- Tags: ai-agents, intelligence-marketplace, live-data, research, provider-routing
+- Category: AI, Agents, and Memory
+- License: MIT
+- Pricing: paid
+- Transport: stdio, streamable-http
+- Auth: api-key
+- Install: npx @telegraphprotocol/telegraph-protocol-mcp
 
 ### ThreadShelf
 

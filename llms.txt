@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1983 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1984 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1050,6 +1050,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Straitly MCP](https://github.com/Straitly-ai/straitly-mcp): Official local MCP server for Straitly that lists its 100+ models, shows each maker's list price next to the Straitly price, compares 2 to 5 models side by side, and runs chat completions through Straitly's OpenAI-compatible API. (JavaScript, vendor)
 - [Takibi Base](https://takibibase.com/docs/connector): Ask your Takibi Base collections anything; get answers with cited passages and a support score. (Other, vendor)
 - [TalkPix MCP Server](https://www.talkpix.ai/chatgpt): Turn a portrait and script into a lip-synced talking video, or a product photo into a short presenter-led video ad. (TypeScript, vendor)
+- [Telegraph Protocol](https://github.com/telegraphprotocol/telegraph-mcp): Open intelligence marketplace with one Ask tool for live data, research, financial intelligence and specialist checks from performance-ranked providers, with free discovery and pay-per-request access. (TypeScript, vendor)
 - [ThreadShelf](https://github.com/ChrystianSchutz/ThreadShelf): Local-first archive with semantic and exact search over exported ChatGPT, Claude, Google AI Studio, OpenRouter, LM Studio and Grok chats, with tools to list collections, search and read full threads. (TypeScript)
 - [TuneSizzle](https://tunesizzle.com/connect): Official remote MCP server for TuneSizzle: generate AI songs and music videos, search the public catalog, read lyrics and style tags, and manage your library; 100 free credits on signup, plans from $10/mo. (Other, vendor)
 - [ValorBrain](https://github.com/ValorBrain/valorbrain-cli): Shared memory for AI agent teams over MCP: dated facts, handoffs and reusable context across agents. (JavaScript)
