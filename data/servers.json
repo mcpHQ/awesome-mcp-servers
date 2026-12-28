@@ -19090,6 +19090,34 @@
     "backing": "vendor"
   },
   {
+    "name": "Plinda",
+    "url": "https://app.plinda.com/docs/mcp",
+    "description": "Checks whether ChatGPT, Claude, Gemini, Perplexity and other AI assistants recommend a brand, who they name instead, which sites AI cites, and whether AI crawlers may read a website.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "Plinda",
+    "tags": [
+      "ai-visibility",
+      "geo",
+      "seo",
+      "marketing",
+      "remote"
+    ],
+    "repository": "https://github.com/plindacom/plinda-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://app.plinda.com/mcp"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Skald",
     "url": "https://github.com/spcaeo/skald",
     "description": "Self-hosted web analytics from your server access log, with a mostly read-only MCP server so an agent can ask which pages AI assistants fetched, how periods compare, and which days were withheld.",
