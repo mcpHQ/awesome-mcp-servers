@@ -4,7 +4,7 @@
 
 Repositories, CI/CD, observability, and coding workflows for software teams.
 
-198 servers.
+199 servers.
 
 - **<a href="https://github.com/harness/mcp-server" target="_blank" rel="noopener noreferrer">Harness MCP Server</a>** `Vendor` `TypeScript` — Official Harness.io MCP server for CI/CD pipelines, deployments, GitOps, and platform engineering workflows.  
   `harness` `cicd` `devops`
@@ -138,6 +138,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `android` `mobile` `testing` `automation`
 - **<a href="https://ghostreports.com/llms.txt" target="_blank" rel="noopener noreferrer">Fact-Check API for AI Agents by Ghost Reports</a>** `Vendor` `Other` — Checks npm/PyPI packages, vulnerabilities, papers, citations, statutes, companies, and OFAC crypto addresses, and returns a SHA-256 receipt for each successful check. (<a href="https://github.com/ghostreports/ghost-reports" target="_blank" rel="noopener noreferrer">source</a>)  
   `verification` `citations` `vulnerabilities` `x402` `remote`
+- **<a href="https://favicontools.com/mcp" target="_blank" rel="noopener noreferrer">Favicon Tools</a>** `Vendor` `TypeScript` — Checks a live site's favicon and app-icon coverage, and generates a complete ICO, PNG, Apple touch and PWA icon kit from an image, URL, text or emoji. Free, no account or API key. (<a href="https://github.com/mewc/favicontools-plugin" target="_blank" rel="noopener noreferrer">source</a>)  
+  `favicon` `icons` `devtools` `remote`
 - **<a href="https://github.com/finogeeks/fintether" target="_blank" rel="noopener noreferrer">FinTether</a>** `Rust` — Self-hosted MCP gateway and outbound device daemon so an agent can use allowlisted tools and files on one paired machine, with browser write approvals and hash-chained audit.  
   `gateway` `self-hosted` `agents` `audit`
 - **<a href="https://flareapp.io/docs/flare/general/our-mcp-server" target="_blank" rel="noopener noreferrer">Flare</a>** `Vendor` `PHP` — Investigate, resolve, snooze and assign errors, search logs, and find slow routes, queries and jobs in Flare, Spatie's error tracking and performance monitoring for Laravel and PHP.  
