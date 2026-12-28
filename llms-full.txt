@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1983 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1984 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -7067,6 +7067,23 @@ Hosted MCP server that runs saved PDF and office file flows, converts Korean HWP
 - Transport: streamable-http
 - Auth: none, api-key
 - Streamable HTTP endpoint: https://toolsthatdontupload.com/mcp
+
+### Uglo
+
+One remote MCP server for 20 cloud storage services with cross-drive search, file operations and agent governance.
+
+- URL: https://uglohub.com/docs/quickstart
+- Language: TypeScript
+- Provider: Uglo
+- Backing: vendor
+- Tags: cloud-storage, files, mcp, oauth
+- Category: Filesystems and Documents
+- Pricing: freemium
+- Transport: stdio, streamable-http
+- Auth: oauth, api-key
+- Install: npx @uglo/cli
+- Verified: 2026-12-28
+- Streamable HTTP endpoint: https://api.uglohub.com/mcp
 
 ### VectoSolve
 
