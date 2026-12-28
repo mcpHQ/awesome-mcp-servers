@@ -14356,6 +14356,31 @@
     "backing": "community"
   },
   {
+    "name": "Screenmint Capture Planner",
+    "url": "https://registry.modelcontextprotocol.io/v0.1/servers/dev.screenmint%2Fplanner/versions/latest",
+    "description": "Estimate monthly credits for website screenshots, PDFs, social cards and scrolling videos, compare plans and build example API requests without rendering.",
+    "category": "browsers-search-and-web-automation",
+    "language": "JavaScript",
+    "provider": "Screenmint",
+    "tags": [
+      "screenshots",
+      "video",
+      "pdf",
+      "cost-estimation"
+    ],
+    "backing": "vendor",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://screenmint.dev/mcp"
+    }
+  },
+  {
     "name": "Branching Story MCP",
     "url": "https://github.com/ouba-studio/branching-story-mcp",
     "description": "Zero-dependency stdio MCP server that validates branching story graphs, runs deterministic state transitions with a verifiable trace hash, detects memory drift in transcripts, and exposes the 2026 AI Story Continuity Benchmark dataset.",

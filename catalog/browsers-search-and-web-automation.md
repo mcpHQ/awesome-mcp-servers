@@ -4,7 +4,7 @@
 
 Browse the web, scrape content, search, and automate browser interactions.
 
-197 servers.
+198 servers.
 
 - **<a href="https://github.com/2captcha/2captcha-mcp" target="_blank" rel="noopener noreferrer">2Captcha MCP</a>** `Vendor` `JavaScript` — Scrape pages past anti-bot protection, parse marketplaces into JSON, automate a browser, and solve CAPTCHAs.  
   `scraping` `web` `browser-automation` `captcha`
@@ -296,6 +296,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `scraping` `web` `search` `extraction` `remote`
 - **<a href="https://github.com/pushkarsingh32/scrapingrabbit-mcp" target="_blank" rel="noopener noreferrer">ScrapingRabbit MCP</a>** `Vendor` `TypeScript` — Read-only web data for AI agents: YouTube transcripts and comments, TikTok, Instagram, X, Amazon, Walmart, Google and SEO data through one API key.  
   `web-scraping` `youtube-transcript` `tiktok` `seo` `api`
+- **<a href="https://registry.modelcontextprotocol.io/v0.1/servers/dev.screenmint%2Fplanner/versions/latest" target="_blank" rel="noopener noreferrer">Screenmint Capture Planner</a>** `Vendor` `JavaScript` — Estimate monthly credits for website screenshots, PDFs, social cards and scrolling videos, compare plans and build example API requests without rendering.  
+  `screenshots` `video` `pdf` `cost-estimation`
 - **<a href="https://github.com/sudomichael/search-console-mcp" target="_blank" rel="noopener noreferrer">search-console-mcp</a>** `Vendor` `TypeScript` — Google Search Console for any MCP client - 30-second login, no Google Cloud project. Read-only.  
   `claude` `cursor` `google-search-console` `seo`
 - **<a href="https://www.searchapi.io/integrations/mcp" target="_blank" rel="noopener noreferrer">SearchApi</a>** `Vendor` `Other` — Official hosted MCP server with 300+ tools for real-time search results from Google (web, Maps, Shopping, Flights, Hotels, News, Scholar, Jobs, Trends), Bing, YouTube, Amazon and other sites. (<a href="https://github.com/SearchApi/searchapi-mcp" target="_blank" rel="noopener noreferrer">source</a>)  

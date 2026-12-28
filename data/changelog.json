@@ -109,6 +109,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Screenmint Capture Planner",
+        "backing": "vendor"
+      },
+      {
         "name": "Shopbo",
         "backing": "vendor"
       },
