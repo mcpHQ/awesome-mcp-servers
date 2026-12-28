@@ -137,6 +137,10 @@
         "backing": "vendor"
       },
       {
+        "name": "WaiverKit",
+        "backing": "vendor"
+      },
+      {
         "name": "WorldMoney Board",
         "backing": "vendor"
       },
