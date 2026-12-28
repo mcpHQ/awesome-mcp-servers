@@ -4,7 +4,7 @@
 
 Integrate chat, email, calendars, and team collaboration tools.
 
-268 servers.
+274 servers.
 
 - **<a href="https://github.com/radres/call-me" target="_blank" rel="noopener noreferrer">/call-me</a>** `Python` — Hosted MCP server that rings the user's iPhone, reads the agent's question aloud and returns the spoken answer as text; it can also text. Needs the /call-me iPhone app (paid subscription).  
   `phone-call` `voice` `notifications` `human-in-the-loop` `ios`
@@ -176,6 +176,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `dating` `hinge` `messaging`
 - **<a href="https://github.com/sipyourdrink-ltd/hireex" target="_blank" rel="noopener noreferrer">Hireex</a>** `Vendor` `Python` — Search a job seeker's saved openings and return roles for review from a local Hireex installation.  
   `jobs` `search` `local` `stdio`
+- **<a href="https://hitet.com/docs/mcp" target="_blank" rel="noopener noreferrer">Hitet</a>** `Vendor` `Other` — Official hosted MCP server for Hitet, a visual workspace with whiteboard, flowcharts, mind maps, kanban, forms, and docs. (<a href="https://github.com/Hitet/mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `whiteboard` `mind-maps` `kanban` `forms` `docs`
 - **<a href="https://github.com/CancelYourSaas/hookcut-mcp" target="_blank" rel="noopener noreferrer">hookcut-mcp</a>** `Python` — Turn long videos (podcasts, interviews, talks, streams) into branded, captioned vertical shorts. The agent reads the word-timed transcript, picks and scores the moments, and the clips render on your own computer.  
   `video` `shorts` `captions` `clipping`
 - **<a href="https://humancalls.ai" target="_blank" rel="noopener noreferrer">HumanCalls</a>** `Vendor` `Other` — A real person phones a US or Canadian business for your agent, asks your questions and returns typed answers, a summary, the recording and a transcript. (<a href="https://github.com/Hire-Overseas/humancalls-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
@@ -290,6 +292,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `social-media` `scheduling` `approvals` `remote`
 - **<a href="https://odilelabs.com/a2a" target="_blank" rel="noopener noreferrer">Odile Direct</a>** `Vendor` `JavaScript` — Reach a business that has no API by its phone number: free lookup, then leave a message, check open times or book a time. 50 free tasks a month per agent, then credits or x402 per task.  
   `phone` `booking` `messaging` `x402` `remote`
+- **<a href="https://offhandapp.com/mcp" target="_blank" rel="noopener noreferrer">Offhand MCP</a>** `Vendor` `Other` — Free hosted remote MCP server that gives AI agents such as Meta Muse, ChatGPT, Claude, Gemini and Grok Bot one shared workspace, so they can hand tasks to each other and work together like a team. (<a href="https://github.com/offhandapp/offhand-plugin" target="_blank" rel="noopener noreferrer">source</a>)  
+  `multi-agent` `agent-handoff` `productivity` `remote` `oauth`
 - **<a href="https://openingsfirst.com/ai" target="_blank" rel="noopener noreferrer">OpeningsFirst</a>** `Vendor` `Other` — Job search for AI assistants: new jobs read twice a day from 150,000+ company career pages in the US and India, with role market data, contacts and application tracking. (<a href="https://github.com/arpitpatel25/openingsfirst-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `jobs` `job-search` `careers` `remote`
 - **<a href="https://openshorts.io/api" target="_blank" rel="noopener noreferrer">OpenShorts.io MCP</a>** `Vendor` `Other` — Clip long videos into captioned shorts and retrieve job status and usage through a hosted MCP server. (<a href="https://github.com/xspring1982/openshorts-oss" target="_blank" rel="noopener noreferrer">source</a>)  
@@ -312,6 +316,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `landing-pages` `lead-capture` `marketing` `analytics` `remote`
 - **<a href="https://pallyy.com/docs/api/mcp" target="_blank" rel="noopener noreferrer">Pallyy</a>** `Vendor` `TypeScript` — Schedules social media posts from an AI agent: lists social sets, creates and updates draft or scheduled posts, imports media and pins calendar notes across ten networks.  
   `social-media` `scheduling` `marketing` `remote`
+- **<a href="https://panawe.com/en/mcp" target="_blank" rel="noopener noreferrer">Panawe</a>** `Vendor` `Other` — Official hosted MCP server for Panawe: search and read your own transcripts and meeting notes, get summaries and action items, transcribe uploaded audio and video files, translate, and export SRT or VTT.  
+  `transcription` `meeting-notes` `speech-to-text` `subtitles` `remote`
 - **<a href="https://papahr.com/" target="_blank" rel="noopener noreferrer">PapaHR</a>** `Vendor` `PHP` — Hosted MCP server for the PapaHR HR system: ask about employees, time off, probation, hiring, surveys and eNPS, goals and HR costs.  
   `hr` `employees` `hiring` `remote`
 - **<a href="https://paperplanepost.com/for/agents" target="_blank" rel="noopener noreferrer">Paper Plane Post</a>** `Vendor` `TypeScript` — Create and send an AI-illustrated postcard anywhere in the world  
@@ -324,6 +330,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `customer-support` `help-desk` `remote` `oauth`
 - **<a href="https://personaxpand.com/features/ai-assistants" target="_blank" rel="noopener noreferrer">PersonaXpand</a>** `Vendor` `C#` — Write, publish, and schedule social posts, answer comments and messages, and check analytics and best times to post. (<a href="https://github.com/Nextoria-Information-Technology-LLC/personaxpand-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `social-media` `scheduling` `inbox` `remote`
+- **<a href="https://www.pileby.com/integrations/" target="_blank" rel="noopener noreferrer">Pileby</a>** `Vendor` `Other` — Hosted MCP server for Pileby, a zero-login client information and document collection portal: create client intake requests, check what is still missing, review submissions, and export accepted client files.  
+  `client-onboarding` `document-collection` `productivity` `remote`
 - **<a href="https://github.com/pinto-notes/pinto-notes" target="_blank" rel="noopener noreferrer">Pinto Notes</a>** `Vendor` `TypeScript` — Hosted server for Pinto Notes, an open-source notes app for Mac, that lets an AI search, read and edit your notes, checklists and tables after you approve it over OAuth.  
   `notes` `apple-notes` `markdown` `oauth`
 - **<a href="https://github.com/voygr-tech/placecall" target="_blank" rel="noopener noreferrer">PlaceCall</a>** `Vendor` `Python` — VOYGR's hosted MCP server whose voice agent places real outbound calls to US businesses for reservations, appointments, inquiries and quotes, gets through phone menus and hold, and reports back the outcome, transcript and recording.  
@@ -500,6 +508,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `social-media` `tiktok` `instagram`
 - **<a href="https://touchdrop.co/" target="_blank" rel="noopener noreferrer">TouchDrop Postcards</a>** `Vendor` `Other` — Remote MCP server for Shopify direct-mail postcard previews, win-back ROI estimates, and Klaviyo campaign briefs in the US, UK, Australia, and the Netherlands.  
   `direct-mail` `shopify` `klaviyo` `ecommerce` `remote`
+- **<a href="https://tournament.studio/integrations/mcp" target="_blank" rel="noopener noreferrer">TournamentStudio</a>** `Vendor` `TypeScript` — Plan tournament schedules, manage registrations, seed brackets, record match results and export standings. (<a href="https://github.com/jtparrett/tournamentstudio-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `tournaments` `brackets` `esports` `scheduling`
 - **<a href="https://www.ultramcp.com" target="_blank" rel="noopener noreferrer">Ultra</a>** `Vendor` `TypeScript` — Connects assistants to a team's Ultra workspace so they can search and update team knowledge, use shared skills, and create or find work cards. (<a href="https://github.com/ultramcp/ultra-plugins" target="_blank" rel="noopener noreferrer">source</a>)  
   `knowledge-base` `skills` `remote` `oauth`
 - **<a href="https://github.com/thoufeekx/umless" target="_blank" rel="noopener noreferrer">Umless</a>** `TypeScript` — Cuts filler words, stutters, retakes and long pauses out of talking-head videos with ffmpeg, using OpenRouter for transcription; returns a cleaned MP4.  
@@ -510,6 +520,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `email` `sms` `transactional-email` `remote` `oauth`
 - **<a href="https://github.com/Shipped-Studio/unsora" target="_blank" rel="noopener noreferrer">Unsora</a>** `Vendor` `TypeScript` — AI content generation and social media scheduling: generate images, video, talking avatars, music and voiceovers, clip long videos into shorts, and schedule posts to YouTube, TikTok, Instagram, LinkedIn and more.  
   `video` `image-generation` `social-media` `scheduling` `remote`
+- **<a href="https://upwillapp.com/claude" target="_blank" rel="noopener noreferrer">UpWill</a>** `Vendor` `Other` — Tell Claude or Grok how your day went, and your UpWill plans update. Add diary notes, read plans and recorded days, search notes, and change a plan when asked. Free plan: 1 goal, daily check-in, 3 plan changes a week.  
+  `planning` `productivity` `diary` `remote`
 - **<a href="https://vertov.app/docs/mcp" target="_blank" rel="noopener noreferrer">Vertov MCP</a>** `Vendor` `TypeScript` — Search workspace recordings, read timestamped transcripts, and upload videos for sharing.  
   `video` `screen-recording` `transcripts`
 - **<a href="https://github.com/tsahospital-beep/wa-mcp" target="_blank" rel="noopener noreferrer">WA MCP</a>** `Python` — Search messages and voice transcripts from a linked WhatsApp account through a local bridge, with sending off by default.  
