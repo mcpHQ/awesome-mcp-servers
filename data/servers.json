@@ -23712,6 +23712,34 @@
     }
   },
   {
+    "name": "AdClaw",
+    "url": "https://adclaw-mcp.sbae36175.workers.dev",
+    "description": "Remote MCP server that generates studio product shots, ad creatives, three-placement campaign packs with ad copy, and shot-by-shot commercial storyboards inside Claude, ChatGPT and Cursor.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "Autolinkfa",
+    "tags": [
+      "advertising",
+      "image-generation",
+      "product-photography",
+      "marketing",
+      "remote"
+    ],
+    "repository": "https://github.com/BAESY2/adclaw-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://adclaw-mcp.sbae36175.workers.dev/mcp"
+    },
+    "auth": [
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "X402 Router",
     "url": "https://x402route.com/integrations/mcp",
     "description": "Find, compare and preflight-check live x402 pay-per-call APIs and route agents to the best match with backups.",

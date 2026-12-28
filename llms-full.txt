@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1983 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1984 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -20893,6 +20893,23 @@ Canadian tax research: searches CRA guidance, reads Income Tax Act, Excise Tax A
 - Transport: streamable-http
 - Auth: none
 - Streamable HTTP endpoint: https://tax.acquill.com/mcp
+
+### AdClaw
+
+Remote MCP server that generates studio product shots, ad creatives, three-placement campaign packs with ad copy, and shot-by-shot commercial storyboards inside Claude, ChatGPT and Cursor.
+
+- URL: https://adclaw-mcp.sbae36175.workers.dev
+- Language: JavaScript
+- Provider: Autolinkfa
+- Backing: vendor
+- Tags: advertising, image-generation, product-photography, marketing, remote
+- Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/BAESY2/adclaw-mcp
+- License: MIT
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: api-key
+- Streamable HTTP endpoint: https://adclaw-mcp.sbae36175.workers.dev/mcp
 
 ### AdCreator AI
 
