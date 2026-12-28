@@ -33998,6 +33998,35 @@
     "backing": "community"
   },
   {
+    "name": "suspect",
+    "url": "https://github.com/KhomDev/suspect",
+    "description": "Lists what checks every account or state item at each entry point of a smart contract, and names entry points that disagree about a check. Reads Solana, Solidity, Vyper, Move and CosmWasm source offline.",
+    "category": "security-and-identity",
+    "language": "Rust",
+    "provider": "KhomDev",
+    "tags": [
+      "security",
+      "static-analysis",
+      "smart-contracts",
+      "access-control",
+      "solana"
+    ],
+    "repository": "https://github.com/KhomDev/suspect",
+    "license": "source-available",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "cargo",
+      "package": "suspect"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "community"
+  },
+  {
     "name": "Skael API",
     "url": "https://api.skael.de/docs/mcp",
     "description": "Hosted MCP for B2B lead lists with a German focus: commercial register (Handelsregister) companies, officers and new registrations, Google Maps businesses, job boards and imprints, with verified work emails.",
