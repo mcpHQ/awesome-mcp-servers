@@ -27367,6 +27367,34 @@
     "backing": "vendor"
   },
   {
+    "name": "OPTYRON Fiber Tether Tools",
+    "url": "https://www.fiberopticlinks.com/tools/",
+    "description": "Fiber tether calculators for ROVs, pipe crawlers and ground robots: fiber length, optical link budget, cable drag, battery range and link faults, plus supplier parts lookup and quote requests.",
+    "category": "utilities-and-examples",
+    "language": "JavaScript",
+    "provider": "OPTYRON",
+    "tags": [
+      "robotics",
+      "rov",
+      "fiber-optics",
+      "calculators",
+      "engineering"
+    ],
+    "repository": "https://github.com/zbl1998-sdjn/rov-fiber-tether-tools",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://www.fiberopticlinks.com/api/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "NKS-Web MCP",
     "url": "https://github.com/nks-hub/nksweb-mcp",
     "description": "Manage pages, articles, news, files, users, redirects and analytics of an NKS-Web CMS site, with tenant switching on multi-tenant installs, using an NKS-Web API key.",
