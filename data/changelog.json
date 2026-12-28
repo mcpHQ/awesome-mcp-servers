@@ -77,6 +77,10 @@
         "backing": "vendor"
       },
       {
+        "name": "NPIPulse",
+        "backing": "vendor"
+      },
+      {
         "name": "Offhand MCP",
         "backing": "vendor"
       },
