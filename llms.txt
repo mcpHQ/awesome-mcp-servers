@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1983 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1984 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -550,6 +550,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [deed.page](https://deed.page/docs): Publishes HTML or a static folder to a permanent HTTPS URL with no account; update, version, restore and delete sites through a remote MCP server. (TypeScript, vendor)
 - [Domain Discovery MCP](https://domain-discovery.remotify.run): Bulk-check domain availability and retrieve registry RDAP registration records and DNS data. (JavaScript)
 - [Domain Health Audit](https://apify.com/apifmcpfactory/domain-health-audit): Review DNS, WHOIS, TLS, HTTP and email-authentication problems, with exportable reports. (Other)
+- [DownAlert](https://downalert.ai/developers): Public, read-only MCP server for live status and outages across 71 AI services, remote MCP servers, and AI infrastructure services. (TypeScript, vendor)
 - [Droply](https://docs.droply.so/#mcp): Hosted MCP server that publishes HTML pages, documents and files as shareable links on name.droply.page and updates them without changing the link. (TypeScript, vendor)
 - [DropTheHassle](https://github.com/bosmdavid-gif/dropthehassle-mcp): Publishes a site on a free HTTPS link (no account to start) or a .com (€19/$19) that goes live with no DNS after the human pays. Also Edit files, Restore, Collect leads (form messages to your mailbox), a site password and Hide from Google. (JavaScript, vendor)
 - [Duplicacy MCP Server](https://github.com/GeiserX/duplicacy-mcp): Reads Duplicacy backup metrics from a duplicacy-exporter Prometheus endpoint: backup status, history, snapshots and prune status. (Go)

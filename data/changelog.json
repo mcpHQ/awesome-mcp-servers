@@ -57,6 +57,10 @@
         "backing": "vendor"
       },
       {
+        "name": "DownAlert",
+        "backing": "vendor"
+      },
+      {
         "name": "Hitet",
         "backing": "vendor"
       },
