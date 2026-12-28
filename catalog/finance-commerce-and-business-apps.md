@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-435 servers.
+436 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -524,6 +524,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `blockchain` `json-rpc` `defi` `swap` `crypto`
 - **<a href="https://naildupe.com/mcp" target="_blank" rel="noopener noreferrer">NailDupe</a>** `JavaScript` — Remote read-only server for finding nail products on AliExpress by colour, finish or look, with prices for the delivery country and labels for what a listing needs or cannot prove, plus search and full text of the site's nail guides. (<a href="https://github.com/skazi1976/naildupe" target="_blank" rel="noopener noreferrer">source</a>)  
   `nails` `beauty` `shopping` `aliexpress` `remote`
+- **<a href="https://github.com/kilkelly/nano-currency-mcp-server" target="_blank" rel="noopener noreferrer">Nano Currency MCP Server</a>** `JavaScript` — Send Nano (XNO) under a per-send cap, read accounts and blocks through any Nano node RPC, and create Nano x402 payment signatures.  
+  `nano` `xno` `crypto` `payments` `x402`
 - **<a href="https://www.neblex.com/integration-fabric/docs/guide/mcp" target="_blank" rel="noopener noreferrer">Neblex Integration Fabric</a>** `Vendor` `Other` — Official MCP server for the Neblex integration platform: build, test and run integration flows, read run history and fix failed runs across 300+ connectors. (<a href="https://github.com/neblexhq/neblex-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `integration` `ipaas` `automation` `workflows` `data-quality`
 - **<a href="https://neurlead.com/connect" target="_blank" rel="noopener noreferrer">NeurLead AI CRM</a>** `Vendor` `JavaScript` — Hosted MCP server for a home-service business CRM: see who is waiting for a reply, draft replies and estimates from your price list, check the schedule, technicians and unpaid invoices.  

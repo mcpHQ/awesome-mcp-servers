@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1983 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1984 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -24749,6 +24749,21 @@ Remote read-only server for finding nail products on AliExpress by colour, finis
 - Transport: streamable-http
 - Auth: none
 - Streamable HTTP endpoint: https://naildupe.com/mcp
+
+### Nano Currency MCP Server
+
+Send Nano (XNO) under a per-send cap, read accounts and blocks through any Nano node RPC, and create Nano x402 payment signatures.
+
+- URL: https://github.com/kilkelly/nano-currency-mcp-server
+- Language: JavaScript
+- Provider: Community
+- Backing: community
+- Tags: nano, xno, crypto, payments, x402
+- Category: Finance, Commerce, and Business Apps
+- License: MIT
+- Pricing: free
+- Transport: stdio
+- Install: node nano-currency.js
 
 ### Neblex Integration Fabric
 
