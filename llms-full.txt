@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1983 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1984 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -453,6 +453,20 @@ Score websites and CLI tools against the agent-native standard, read stored scor
 - Transport: streamable-http
 - Auth: none
 - Streamable HTTP endpoint: https://anc.dev/mcp
+
+### Agent Parts
+
+Find AI development tools by interface and check which MCP clients support Streamable HTTP and OAuth using dated links to publisher documentation.
+
+- URL: https://agentparts.dev/data/mcp/
+- Language: JavaScript
+- Provider: Agent Parts
+- Backing: vendor
+- Tags: directory, discovery, devtools, remote
+- Category: Developer Tools and Code Intelligence
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://agentparts.dev/api/mcp
 
 ### Agent QA
 
