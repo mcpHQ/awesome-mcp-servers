@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1983 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1984 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -3571,6 +3571,24 @@ Scrape, crawl, map, and search public web pages, PDFs, and DOCX files as Markdow
 - Auth: api-key
 - Verified: 2026-12-19
 - Streamable HTTP endpoint: https://webscraper.apexflowlabs.com/v1/mcp
+
+### API Tester UI Review
+
+Hosted MCP server that gives AI agents a headless browser to screenshot public web pages and audit accessibility, performance, SEO, security and console errors.
+
+- URL: https://api-tester.com/mcp/
+- Language: TypeScript
+- Provider: API Tester
+- Backing: vendor
+- Tags: browser, screenshots, accessibility, ui-testing, remote
+- Category: Browsers, Search, and Web Automation
+- Repository: https://github.com/api-tester-com/mcp-ui-review
+- License: proprietary
+- Pricing: freemium
+- Transport: streamable-http, sse
+- Auth: oauth, api-key
+- SSE endpoint: https://api-tester.com/mcp/sse
+- Streamable HTTP endpoint: https://api-tester.com/mcp/http
 
 ### Apify MCP Server
 

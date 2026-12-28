@@ -17,6 +17,10 @@
         "backing": "vendor"
       },
       {
+        "name": "API Tester UI Review",
+        "backing": "vendor"
+      },
+      {
         "name": "B2B Influencers",
         "backing": "vendor"
       },

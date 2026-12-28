@@ -4,7 +4,7 @@
 
 Browse the web, scrape content, search, and automate browser interactions.
 
-197 servers.
+198 servers.
 
 - **<a href="https://github.com/2captcha/2captcha-mcp" target="_blank" rel="noopener noreferrer">2Captcha MCP</a>** `Vendor` `JavaScript` — Scrape pages past anti-bot protection, parse marketplaces into JSON, automate a browser, and solve CAPTCHAs.  
   `scraping` `web` `browser-automation` `captcha`
@@ -44,6 +44,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `screenshot` `web-capture` `remote`
 - **<a href="https://webscraper.apexflowlabs.com" target="_blank" rel="noopener noreferrer">Apex Flow Web Scraper</a>** `Vendor` `Python` — Scrape, crawl, map, and search public web pages, PDFs, and DOCX files as Markdown or JSON, with change tracking. (<a href="https://github.com/Apexflowlabsllc/apex-flow-web-scraper" target="_blank" rel="noopener noreferrer">source</a>)  
   `scraping` `crawling` `markdown` `remote`
+- **<a href="https://api-tester.com/mcp/" target="_blank" rel="noopener noreferrer">API Tester UI Review</a>** `Vendor` `TypeScript` — Hosted MCP server that gives AI agents a headless browser to screenshot public web pages and audit accessibility, performance, SEO, security and console errors. (<a href="https://github.com/api-tester-com/mcp-ui-review" target="_blank" rel="noopener noreferrer">source</a>)  
+  `browser` `screenshots` `accessibility` `ui-testing` `remote`
 - **<a href="https://github.com/apify/apify-mcp-server" target="_blank" rel="noopener noreferrer">Apify MCP Server</a>** `Vendor` `TypeScript` — Run Apify Actors and extract web datasets at scale.  
   `scraping` `actors` `data`
 - **<a href="https://github.com/bigidulka/apify-mcp-servers" target="_blank" rel="noopener noreferrer">Apify MCP Servers (19 Data &amp; Intelligence Actors)</a>** `Other` — 19 hosted Streamable HTTP MCP servers and n8n workflows on Apify Store for Travel, Real Estate, ATS Jobs, SEO, Events, CVE Audit, Biopharma, KYB, Wellfound, Substack, Craigslist, and Google News.  
