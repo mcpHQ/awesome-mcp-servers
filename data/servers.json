@@ -22339,6 +22339,33 @@
     "backing": "vendor"
   },
   {
+    "name": "VergabeMeister",
+    "url": "https://vergabemeister.de",
+    "description": "Finds German and EU public tenders, checks whether one fits your company, records requirements and deadlines with quotes, prepares forms and the ESPD, and checks what is missing before submission.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "KI Katapult",
+    "tags": [
+      "public-procurement",
+      "tenders",
+      "germany",
+      "eu",
+      "remote"
+    ],
+    "repository": "https://github.com/krautdawg/vergabemeister-plugin",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.vergabemeister.de/mcp"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Semrush Domain Metrics MCP",
     "url": "https://github.com/mambalabsdev/mcp-semrush-domain-metrics",
     "description": "Return public Semrush traffic and authority metrics for a domain as rows.",

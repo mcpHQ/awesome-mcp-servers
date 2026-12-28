@@ -137,6 +137,10 @@
         "backing": "vendor"
       },
       {
+        "name": "VergabeMeister",
+        "backing": "vendor"
+      },
+      {
         "name": "WorldMoney Board",
         "backing": "vendor"
       },
