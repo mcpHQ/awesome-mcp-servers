@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1983 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1984 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -17566,6 +17566,22 @@ Cookieless web analytics MCP: list sites, read totals, time series and breakdown
 - Auth: api-key, oauth
 - Verified: 2026-12-19
 - Streamable HTTP endpoint: https://app.nordtally.com/api/mcp
+
+### NPIPulse
+
+Looks up US healthcare providers by NPI number in public CMS NPPES data, searches providers by name and state, checks parties against the HHS-OIG LEIE exclusion list and lists organizations with a new NPI by state.
+
+- URL: https://github.com/blureshot/npipulse-mcp
+- Language: JavaScript
+- Provider: NPIPulse
+- Backing: vendor
+- Tags: healthcare, npi, nppes, oig-exclusions, remote
+- Category: Data, Analytics, and BI
+- License: MIT
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: none, api-key
+- Streamable HTTP endpoint: https://npipulse.com/mcp
 
 ### OffMedian
 
