@@ -137,6 +137,10 @@
         "backing": "vendor"
       },
       {
+        "name": "ViewPortal",
+        "backing": "vendor"
+      },
+      {
         "name": "WorldMoney Board",
         "backing": "vendor"
       },

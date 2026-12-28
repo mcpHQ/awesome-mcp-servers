@@ -28925,6 +28925,33 @@
     "backing": "vendor"
   },
   {
+    "name": "ViewPortal",
+    "url": "https://viewport.al/mcp",
+    "description": "Checks a web page at phone, tablet and desktop sizes on a Mac and returns screenshots and numbered issues with CSS selectors; needs the paid ViewPortal for Mac app, which has a free 7-day trial.",
+    "category": "browsers-search-and-web-automation",
+    "language": "JavaScript",
+    "provider": "Flavr Web Dev Ltd",
+    "tags": [
+      "responsive-design",
+      "screenshots",
+      "testing",
+      "macos"
+    ],
+    "repository": "https://github.com/flavrwebdev/viewportal-mcp",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "viewportal-mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Nuttle",
     "url": "https://nuttle.dev/en/claude-code-mcp/",
     "description": "Searches a local library of the posts with full reply threads, group chats and video transcripts you opened while browsing, and returns the original quotes; needs the Nuttle desktop app running.",
