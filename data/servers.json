@@ -22309,6 +22309,32 @@
     "backing": "vendor"
   },
   {
+    "name": "ContentOS",
+    "url": "https://trycos.ai/docs/mcp",
+    "description": "Plan, draft and schedule LinkedIn and X posts and review engagement in a ContentOS workspace.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "ContentOS",
+    "tags": [
+      "linkedin",
+      "social-media",
+      "analytics",
+      "scheduling"
+    ],
+    "repository": "https://github.com/Ada-The-AI-Secretary-For-Phones/contentos-mcp",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://trycos.ai/api/mcp"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "NetAPI",
     "url": "https://netapi.com/help/mcp/",
     "description": "Hosted domain and IP intelligence: checks against a compromised list, keyword search over domains registered in the last 7 days, Top 1M ranks, TLD and registrar figures, and registrar, dates and reverse IP with an account.",
