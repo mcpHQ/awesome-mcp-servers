@@ -23297,6 +23297,37 @@
     "backing": "vendor"
   },
   {
+    "name": "Yuxuan Zhang Citation Hub",
+    "url": "https://yuxuan.world/citation/",
+    "description": "Search a curated catalog of 50 AI research papers by title, citekey, arXiv ID or DOI and retrieve abstracts, paper links and original BibTeX entries.",
+    "category": "filesystems-and-documents",
+    "language": "JavaScript",
+    "provider": "Community",
+    "tags": [
+      "bibtex",
+      "citations",
+      "research",
+      "arxiv"
+    ],
+    "backing": "community",
+    "repository": "https://github.com/reacher-z/citation",
+    "license": "MIT",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "https://github.com/reacher-z/citation/releases/download/v2026.12.28/yuxuan-citation-hub-1.0.1.tgz"
+    },
+    "endpoints": {
+      "streamableHttp": "https://agperry-citation-mcp.hf.space/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Inventory Management - ILP",
     "url": "https://ilovepurchasing.com/support",
     "description": "Inventory Management For SMBs \u2014 demand forecasting, deterministic buy lists, and native purchase orders across 79 verified ERP and inventory systems.",

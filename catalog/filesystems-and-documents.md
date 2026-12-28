@@ -4,7 +4,7 @@
 
 Read and write files, convert documents, and connect to knowledge bases.
 
-58 servers.
+59 servers.
 
 - **<a href="https://getwold.com" target="_blank" rel="noopener noreferrer">3Q Tools</a>** `Vendor` `JavaScript` — Buy-once Windows PDF and Excel tools with no subscription: 36 offline PDF commands and 8 auto-calculating spreadsheet templates, each with a direct checkout link.  
   `pdf` `excel` `documents` `offline` `remote`
@@ -122,3 +122,5 @@ Read and write files, convert documents, and connect to knowledge bases.
   `svg` `vectorize` `dxf` `image-conversion` `remote`
 - **<a href="https://github.com/founden-bot/yap-mcp" target="_blank" rel="noopener noreferrer">Yap MCP</a>** `Vendor` `JavaScript` — Transcribes local audio and video files on your computer with Parakeet TDT v3 (25 European languages, no API key, no upload) and searches your Yap dictation history.  
   `speech-to-text` `transcription` `audio` `local`
+- **<a href="https://yuxuan.world/citation/" target="_blank" rel="noopener noreferrer">Yuxuan Zhang Citation Hub</a>** `JavaScript` — Search a curated catalog of 50 AI research papers by title, citekey, arXiv ID or DOI and retrieve abstracts, paper links and original BibTeX entries. (<a href="https://github.com/reacher-z/citation" target="_blank" rel="noopener noreferrer">source</a>)  
+  `bibtex` `citations` `research` `arxiv`
