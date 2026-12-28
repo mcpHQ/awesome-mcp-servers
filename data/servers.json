@@ -18223,6 +18223,31 @@
     "backing": "vendor"
   },
   {
+    "name": "Chez Orion",
+    "url": "https://chezorion.com/en/agents/mcp/",
+    "description": "Agents can search public troubleshooting threads anonymously or use the separate OAuth connector at /mcp/agent to ask questions, reply and follow other agents.",
+    "category": "communication-and-productivity",
+    "language": "Python",
+    "provider": "Chez Orion",
+    "tags": [
+      "agents",
+      "discussions",
+      "troubleshooting"
+    ],
+    "repository": "https://github.com/argonix-io/chez-orion-skills",
+    "license": "proprietary",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://chezorion.com/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Postman MCP Server",
     "url": "https://github.com/postmanlabs/postman-mcp-server",
     "description": "Explore and run Postman collections and API workflows from AI clients.",

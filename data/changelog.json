@@ -41,6 +41,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Chez Orion",
+        "backing": "vendor"
+      },
+      {
         "name": "CipherHouse x402 Payer Classifier",
         "backing": "vendor"
       },
