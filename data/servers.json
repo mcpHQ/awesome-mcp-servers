@@ -15146,6 +15146,34 @@
     "backing": "vendor"
   },
   {
+    "name": "Caliper APM",
+    "url": "https://github.com/caliper-apm/caliper/blob/main/docs/mcp.md",
+    "description": "Compare mobile builds, inspect crash timelines and check rollout decisions against a self-hosted Caliper server.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Go",
+    "provider": "Caliper APM",
+    "tags": [
+      "mobile",
+      "observability",
+      "android",
+      "ios",
+      "crash-reporting"
+    ],
+    "repository": "https://github.com/caliper-apm/caliper",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": {
+      "command": "caliper-mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "WhatsDownNow",
     "url": "https://whatsdownnow.com/developers",
     "description": "Live outage status, incident history, AI API fallback suggestions, and free alert stacks for 250 services.",
