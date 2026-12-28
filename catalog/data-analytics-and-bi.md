@@ -4,7 +4,7 @@
 
 Analytics platforms, monitoring, and business intelligence tooling.
 
-278 servers.
+279 servers.
 
 - **<a href="https://github.com/10ml-com/perfume-finder-mcp" target="_blank" rel="noopener noreferrer">10ML Perfume Finder</a>** `Vendor` `Other` — Free perfume knowledge for AI assistants: notes, accords and families for 6,000+ perfumes, similar scents and decant prices. Remote, read-only, no key.  
   `perfume` `fragrance` `reference-data` `remote`
@@ -532,6 +532,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `jobs` `switzerland` `careers` `remote`
 - **<a href="https://apify.com/apifmcpfactory/wellsfargo-jobs-api" target="_blank" rel="noopener noreferrer">Wells Fargo Jobs API</a>** `Other` — Collect Wells Fargo job listings as JSON or CSV, with change detection and hiring reports.  
   `job-listings` `change-detection` `remote`
+- **<a href="https://wenshijian.cn/mcp-hub" target="_blank" rel="noopener noreferrer">WenXianJi</a>** `Vendor` `Other` — Remote Streamable HTTP MCP server for China B2B company intelligence, 7-sector public org charts (governance isolated), 6 real-date business signals, roster matching, and cloud lead collections (zero personal contact info). (<a href="https://github.com/JianingFulio/wenxianji-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `china-b2b` `company-intelligence` `org-chart` `lead-discovery` `remote`
 - **<a href="https://westkite.com/mcp" target="_blank" rel="noopener noreferrer">West Kite</a>** `Vendor` `Other` — The data API for the physical world: US land, buildings, ownership, energy, transport, environmental risk and economic activity from 13,000+ sources, every fact sourced. (<a href="https://github.com/west-kite-org/west-kite-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `geospatial` `real-estate` `property-data` `location-intelligence` `remote`
 - **<a href="https://github.com/workblock100/whoop-mcp" target="_blank" rel="noopener noreferrer">WHOOP MCP</a>** `Python` — Read-only MCP server for your own WHOOP recovery, HRV, sleep, strain and workouts, with 90-day trends and weekly summaries.  
