@@ -113,6 +113,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Site Launch Audit",
+        "backing": "vendor"
+      },
+      {
         "name": "Skinify",
         "backing": "vendor"
       },

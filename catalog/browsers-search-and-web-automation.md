@@ -4,7 +4,7 @@
 
 Browse the web, scrape content, search, and automate browser interactions.
 
-197 servers.
+198 servers.
 
 - **<a href="https://github.com/2captcha/2captcha-mcp" target="_blank" rel="noopener noreferrer">2Captcha MCP</a>** `Vendor` `JavaScript` — Scrape pages past anti-bot protection, parse marketplaces into JSON, automate a browser, and solve CAPTCHAs.  
   `scraping` `web` `browser-automation` `captcha`
@@ -308,6 +308,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `saas` `software-discovery` `search` `remote`
 - **<a href="https://silklinedata.com/docs/mcp" target="_blank" rel="noopener noreferrer">Silkline</a>** `Vendor` `Other` — Hosted MCP server that fetches live public data from Xiaohongshu, Douyin, Weibo, WeChat, Taobao and 30 more platforms as JSON, through 300+ endpoints billed per record returned. (<a href="https://github.com/silklinedata/silkline-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `xiaohongshu` `douyin` `weibo` `chinese-social-media` `remote`
+- **<a href="https://github.com/yfdcbigb/site-launch-audit-mcp" target="_blank" rel="noopener noreferrer">Site Launch Audit</a>** `Vendor` `Other` — Read-only website audits covering AI crawler access and llms.txt, SPF, DKIM and DMARC records, and HTTP security headers, with a combined score out of 300.  
+  `website-audit` `llms-txt` `dmarc` `security-headers` `remote`
 - **<a href="https://sitepatent.com/mcp" target="_blank" rel="noopener noreferrer">SitePatent</a>** `Vendor` `TypeScript` — Read-only MCP server for the SitePatent product discovery directory: search the websites, SaaS and AI tools listed there, read full listing profiles, find alternatives to a product and see what is trending; no API key, no account.  
   `search` `directory` `startups` `remote`
 - **<a href="https://github.com/GeminiGeorge22/publicrecords-mcp" target="_blank" rel="noopener noreferrer">Skool Community Scraper</a>** `JavaScript` — Search Skool communities by keyword. Members, price, rating and estimated monthly revenue for each, plus daily growth tracking.  

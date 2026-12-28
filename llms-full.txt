@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1983 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1984 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -5541,6 +5541,22 @@ Hosted MCP server that fetches live public data from Xiaohongshu, Douyin, Weibo,
 - Transport: streamable-http
 - Auth: api-key
 - Streamable HTTP endpoint: https://api.silklinedata.com/mcp
+
+### Site Launch Audit
+
+Read-only website audits covering AI crawler access and llms.txt, SPF, DKIM and DMARC records, and HTTP security headers, with a combined score out of 300.
+
+- URL: https://github.com/yfdcbigb/site-launch-audit-mcp
+- Language: Other
+- Provider: yfdcbigb
+- Backing: vendor
+- Tags: website-audit, llms-txt, dmarc, security-headers, remote
+- Category: Browsers, Search, and Web Automation
+- License: MIT
+- Pricing: free
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://aeo-fixer.dafen5285.workers.dev/mcp
 
 ### SitePatent
 
