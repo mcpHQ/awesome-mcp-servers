@@ -4,7 +4,7 @@
 
 Manage cloud resources, deploy services, and operate infrastructure.
 
-63 servers.
+64 servers.
 
 - **<a href="https://www.12hpy.com/mcp?utm_source=mcphq&amp;utm_medium=list&amp;utm_campaign=listings-2026-11" target="_blank" rel="noopener noreferrer">12happy</a>** `Vendor` `TypeScript` — Manage 12happy uptime monitoring from an AI assistant: create monitors, read incidents, uptime and response times, and open maintenance windows. (<a href="https://github.com/12happyhq/12happy-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `uptime` `monitoring` `status` `incidents`
@@ -46,6 +46,8 @@ Manage cloud resources, deploy services, and operate infrastructure.
   `domains` `dns` `rdap` `remote`
 - **<a href="https://apify.com/apifmcpfactory/domain-health-audit" target="_blank" rel="noopener noreferrer">Domain Health Audit</a>** `Other` — Review DNS, WHOIS, TLS, HTTP and email-authentication problems, with exportable reports.  
   `dns` `tls` `remote`
+- **<a href="https://downalert.ai/developers" target="_blank" rel="noopener noreferrer">DownAlert</a>** `Vendor` `TypeScript` — Public, read-only MCP server for live status and outages across 71 AI services, remote MCP servers, and AI infrastructure services.  
+  `monitoring` `outages` `status` `ai` `remote`
 - **<a href="https://docs.droply.so/#mcp" target="_blank" rel="noopener noreferrer">Droply</a>** `Vendor` `TypeScript` — Hosted MCP server that publishes HTML pages, documents and files as shareable links on name.droply.page and updates them without changing the link.  
   `hosting` `publishing` `static-sites` `remote` `oauth`
 - **<a href="https://github.com/bosmdavid-gif/dropthehassle-mcp" target="_blank" rel="noopener noreferrer">DropTheHassle</a>** `Vendor` `JavaScript` — Publishes a site on a free HTTPS link (no account to start) or a .com (€19/$19) that goes live with no DNS after the human pays. Also Edit files, Restore, Collect leads (form messages to your mailbox), a site password and Hide from Google.  
