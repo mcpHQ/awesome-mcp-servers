@@ -23712,6 +23712,31 @@
     }
   },
   {
+    "name": "AgentFirmware",
+    "url": "https://agentfirmware.com/connect",
+    "description": "Remote MCP server that gives AI agents one-use tools: it builds a tool from ready-made parts, runs it once in a sandbox, returns the answer with a receipt, and throws the tool away.",
+    "category": "ai-agents-and-memory",
+    "language": "Other",
+    "provider": "PromptFluid",
+    "tags": [
+      "ai-agents",
+      "tools",
+      "receipts",
+      "remote"
+    ],
+    "backing": "vendor",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://agentfirmware.com/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "X402 Router",
     "url": "https://x402route.com/integrations/mcp",
     "description": "Find, compare and preflight-check live x402 pay-per-call APIs and route agents to the best match with backups.",
