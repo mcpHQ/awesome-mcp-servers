@@ -27759,6 +27759,33 @@
     "backing": "vendor"
   },
   {
+    "name": "Autovella MCP Server",
+    "url": "https://autovella.com/knowledge-base/connecting-claude-chatgpt-grok-and-gemini-to-autovella",
+    "description": "Hosted server for Autovella accounts that reads and updates projects, CRM records, timesheets and invoices.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "Autovella",
+    "tags": [
+      "project-management",
+      "crm",
+      "timesheets",
+      "invoicing"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/yashaswigarg-tech/autovella-mcp-registry",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.autovella.cloud/mcp"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "MyDramaDB",
     "url": "https://mydramadb.com/connect",
     "description": "Look up a Korean drama, match a character to an actor, or look up an episode with a spoiler limit.",
