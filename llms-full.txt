@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1983 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1984 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -1283,6 +1283,21 @@ Retrieve version-specific developer documentation and original source links thro
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://docsy.remcp.site/mcp/registry
+
+### dot-agents-mcp
+
+Inspect, lint, preview, and sync AI coding agent rules and MCP configuration.
+
+- URL: https://github.com/hidsp/dot-agents-mcp
+- Language: TypeScript
+- Provider: Community
+- Backing: protocol
+- Tags: ai-agents, configuration, developer-tools, mcp
+- Category: Developer Tools and Code Intelligence
+- License: MIT
+- Pricing: free
+- Transport: stdio
+- Auth: none
 
 ### Dotslug
 

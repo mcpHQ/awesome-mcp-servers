@@ -24849,6 +24849,30 @@
     "backing": "community"
   },
   {
+    "name": "dot-agents-mcp",
+    "url": "https://github.com/hidsp/dot-agents-mcp",
+    "description": "Inspect, lint, preview, and sync AI coding agent rules and MCP configuration.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "TypeScript",
+    "provider": "Community",
+    "tags": [
+      "ai-agents",
+      "configuration",
+      "developer-tools",
+      "mcp"
+    ],
+    "repository": "https://github.com/hidsp/dot-agents-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "none"
+    ],
+    "backing": "protocol"
+  },
+  {
     "name": "SubmitMyDir",
     "url": "https://submitmydir.com/connect",
     "description": "Launch your product across 50+ startup & AI directories.",
