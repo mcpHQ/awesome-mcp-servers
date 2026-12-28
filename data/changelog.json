@@ -61,6 +61,10 @@
         "backing": "vendor"
       },
       {
+        "name": "keelboard",
+        "backing": "vendor"
+      },
+      {
         "name": "Lobu",
         "backing": "vendor"
       },

@@ -27759,6 +27759,33 @@
     "backing": "vendor"
   },
   {
+    "name": "keelboard",
+    "url": "https://github.com/innovestrum/keelboard",
+    "description": "Puts the questions of AI agents on a board on your own computer, where you decide and the agents read your answers; needs the keelboard program for Mac or Linux and a running board.",
+    "category": "ai-agents-and-memory",
+    "language": "Rust",
+    "provider": "InnoVestrum",
+    "tags": [
+      "human-in-the-loop",
+      "local-first",
+      "claude-code"
+    ],
+    "repository": "https://github.com/innovestrum/keelboard",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "keelboard",
+      "package": "mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "MyDramaDB",
     "url": "https://mydramadb.com/connect",
     "description": "Look up a Korean drama, match a character to an actor, or look up an episode with a spoiler limit.",
