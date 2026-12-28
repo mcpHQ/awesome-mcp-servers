@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-435 servers.
+436 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -394,6 +394,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `jobs` `recruiting` `resumes` `self-hosted`
 - **<a href="https://github.com/HireLayer/hirelayer-mcp" target="_blank" rel="noopener noreferrer">HireLayer</a>** `Vendor` `TypeScript` — Parse resumes and CVs into structured JSON, extract weighted criteria from a job description, match and rank candidates with per-criterion explanations, and normalize skills.  
   `recruiting` `resume-parsing` `hiring` `remote` `oauth`
+- **<a href="https://www.hlnapparel.com/mcp" target="_blank" rel="noopener noreferrer">HLN Apparel</a>** `Vendor` `TypeScript` — Search past custom apparel samples, compare fabrics and decoration methods, check minimum quantities per style and color, review tech packs and send buyer-confirmed inquiries. (<a href="https://github.com/apoi15/hlnapparel-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `apparel` `manufacturing` `sourcing` `textiles`
 - **<a href="https://holosol.xyz" target="_blank" rel="noopener noreferrer">Holosol x402 SuperRPC</a>** `TypeScript` — Multi-chain pay-per-call x402 v2 SuperRPC MCP server for Solana and 13 EVM chains with 100x+ auto-chunked reads and zero API keys. (<a href="https://github.com/staccDOTsol/holosol-iaas" target="_blank" rel="noopener noreferrer">source</a>)  
   `solana` `evm` `rpc` `x402` `web3`
 - **<a href="https://homefaircost.com/" target="_blank" rel="noopener noreferrer">HomeFairCost MCP</a>** `Vendor` `JavaScript` — Zero-dependency local MCP server and CLI for US home repair cost estimation (BLS May 2025 50-state wages), contractor quote auditing, and 8-provider 3-year home warranty vs. cash reserve math. (<a href="https://github.com/usoftglobal/homefaircost-mcp" target="_blank" rel="noopener noreferrer">source</a>)  

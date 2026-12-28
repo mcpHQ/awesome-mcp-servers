@@ -22809,6 +22809,32 @@
     "backing": "vendor"
   },
   {
+    "name": "HLN Apparel",
+    "url": "https://www.hlnapparel.com/mcp",
+    "description": "Search past custom apparel samples, compare fabrics and decoration methods, check minimum quantities per style and color, review tech packs and send buyer-confirmed inquiries.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "HLN Apparel",
+    "tags": [
+      "apparel",
+      "manufacturing",
+      "sourcing",
+      "textiles"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/apoi15/hlnapparel-mcp",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://www.hlnapparel.com/api/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "HumanCancel",
     "url": "https://humancancel.com/connect",
     "description": "Real human advocates sit on hold to cancel subscriptions and negotiate lower bills.",
