@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1983 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1984 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -24858,6 +24858,24 @@ Launch a product on Noonlaunch, search its product directory and weekly winners,
 - Transport: streamable-http
 - Auth: none, api-key
 - Streamable HTTP endpoint: https://noonlaunch.com/mcp
+
+### NormAPI
+
+Validate, generate and read XRechnung, ZUGFeRD, Factur-X, French EN 16931 and Peppol BIS e-invoices against the official rules, with a plain-language explanation for every business-rule finding.
+
+- URL: https://normapi.com/en/docs/mcp
+- Language: TypeScript
+- Provider: NormAPI
+- Backing: vendor
+- Tags: e-invoicing, xrechnung, zugferd, peppol, en16931
+- Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/normapi-com/mcp
+- License: MIT
+- Pricing: freemium
+- Transport: stdio, streamable-http
+- Auth: none, api-key, oauth
+- Install: npx @normapi/mcp
+- Streamable HTTP endpoint: https://normapi.com/mcp
 
 ### NotFair
 
