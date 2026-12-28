@@ -20245,6 +20245,34 @@
     "backing": "vendor"
   },
   {
+    "name": "Site Launch Audit",
+    "url": "https://github.com/yfdcbigb/site-launch-audit-mcp",
+    "description": "Read-only website audits covering AI crawler access and llms.txt, SPF, DKIM and DMARC records, and HTTP security headers, with a combined score out of 300.",
+    "category": "browsers-search-and-web-automation",
+    "language": "Other",
+    "provider": "yfdcbigb",
+    "tags": [
+      "website-audit",
+      "llms-txt",
+      "dmarc",
+      "security-headers",
+      "remote"
+    ],
+    "repository": "https://github.com/yfdcbigb/site-launch-audit-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://aeo-fixer.dafen5285.workers.dev/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "WearableEvents",
     "url": "https://wearableevents.com/apps",
     "description": "Remote MCP server that turns a guest count into an order quantity, price per band and total for custom engraved NFC event wristbands, and matches up to three brand colors to the closest bead materials.",
