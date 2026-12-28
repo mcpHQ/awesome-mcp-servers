@@ -23744,6 +23744,33 @@
     "backing": "community"
   },
   {
+    "name": "WenXianJi",
+    "url": "https://wenshijian.cn/mcp-hub",
+    "description": "Remote Streamable HTTP MCP server for China B2B company intelligence, 7-sector public org charts (governance isolated), 6 real-date business signals, roster matching, and cloud lead collections (zero personal contact info).",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "WenXianJi",
+    "tags": [
+      "china-b2b",
+      "company-intelligence",
+      "org-chart",
+      "lead-discovery",
+      "remote"
+    ],
+    "repository": "https://github.com/JianingFulio/wenxianji-mcp",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://wenshijian.cn/mcp"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "County X-Dates",
     "url": "https://countyxdates.com",
     "description": "Finds businesses whose insurance policy ends soon, with the current insurer and a call plan on every row, for commercial insurance agents.",
