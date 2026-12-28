@@ -1286,7 +1286,7 @@ Retrieve version-specific developer documentation and original source links thro
 
 ### dot-agents-mcp
 
-Inspect, lint, preview, and sync AI coding agent rules and MCP configuration.
+Inspect, lint, preview, and sync AI coding agent rules and MCP configuration. Install: npx -y dot-agents-mcp.
 
 - URL: https://github.com/hidsp/dot-agents-mcp
 - Language: TypeScript

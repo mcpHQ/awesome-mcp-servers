@@ -24851,7 +24851,7 @@
   {
     "name": "dot-agents-mcp",
     "url": "https://github.com/hidsp/dot-agents-mcp",
-    "description": "Inspect, lint, preview, and sync AI coding agent rules and MCP configuration.",
+    "description": "Inspect, lint, preview, and sync AI coding agent rules and MCP configuration. Install: npx -y dot-agents-mcp.",
     "category": "developer-tools-and-code-intelligence",
     "language": "TypeScript",
     "provider": "Community",
