@@ -27508,6 +27508,31 @@
     "backing": "vendor"
   },
   {
+    "name": "MCP bridge for kSuite",
+    "url": "https://github.com/sherySJ/mcp-bridge-for-ksuite",
+    "description": "Unofficial self-hosted connector for Infomaniak kSuite mail, calendar, contacts, kChat and kDrive, with a sign-in for each person.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "Community",
+    "tags": ["email", "calendar", "self-hosted", "infomaniak"],
+    "backing": "community",
+    "repository": "https://github.com/sherySJ/mcp-bridge-for-ksuite",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": ["streamable-http"],
+    "install": {
+      "command": "docker",
+      "package": "ghcr.io/sherysj/mcp-bridge-for-ksuite:0.1.1",
+      "env": {
+        "INFOMANIAK_CLIENT_ID": "YOUR_CLIENT_ID",
+        "INFOMANIAK_CLIENT_SECRET": "YOUR_CLIENT_SECRET",
+        "BRIDGE_ENCRYPTION_KEY": "YOUR_32_BYTE_BASE64_KEY",
+        "ALLOWED_EMAIL_DOMAINS": "example.com"
+      }
+    },
+    "auth": ["oauth"]
+  },
+  {
     "name": "Symlink Data",
     "url": "https://github.com/kimoribot/symlink-mcp",
     "description": "Hosted remote MCP server for the Symlink Data API: weather, ZIP lookup, geocoding, holidays, VIN decode, recalls, FX, and tides through a free bring-your-own API key.",
