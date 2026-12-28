@@ -23979,6 +23979,34 @@
     ]
   },
   {
+    "name": "jhu-ui",
+    "url": "https://github.com/Johau91/johau-ui",
+    "description": "Hosted, read-only shadcn registry built on Base UI: search 81 React and Tailwind components, read component source with install commands, and get OKLCH design tokens and rules; no API key, docs in Korean.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "TypeScript",
+    "provider": "jhu.kr",
+    "tags": [
+      "shadcn",
+      "base-ui",
+      "react",
+      "design-system",
+      "remote"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/Johau91/johau-ui",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://ui.jhu.kr/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "FoxPlug free tools",
     "url": "https://foxplug.com/tools/",
     "description": "14 keyless tools for shipping software: changelog from a GitHub repo, changelog grader, Show HN title check, pre-launch site check, launch directories, churn and downtime math. Fixed rules.",
