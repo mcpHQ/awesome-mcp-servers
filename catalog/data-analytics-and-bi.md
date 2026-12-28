@@ -4,7 +4,7 @@
 
 Analytics platforms, monitoring, and business intelligence tooling.
 
-278 servers.
+279 servers.
 
 - **<a href="https://github.com/10ml-com/perfume-finder-mcp" target="_blank" rel="noopener noreferrer">10ML Perfume Finder</a>** `Vendor` `Other` — Free perfume knowledge for AI assistants: notes, accords and families for 6,000+ perfumes, similar scents and decant prices. Remote, read-only, no key.  
   `perfume` `fragrance` `reference-data` `remote`
@@ -162,6 +162,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `facebook` `change-detection` `remote`
 - **<a href="https://fastballapi.com" target="_blank" rel="noopener noreferrer">FastballAPI</a>** `Vendor` `JavaScript` — MLB since 2015 plus college baseball: pitch-by-pitch data, plate appearances, box scores, ratings and sportsbook odds history. (<a href="https://github.com/noahowsh/fastballapi-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `mlb` `baseball` `sports` `pitch-data` `remote`
+- **<a href="https://github.com/legion-factory/open-regulatory-datasets" target="_blank" rel="noopener noreferrer">FDA Orange Book via Apify MCP</a>** `Vendor` `Other` — Hosted MCP server to query FDA Orange Book patents, exclusivity dates and calculated loss-of-exclusivity dates by product strength, ingredient or application number.  
+  `fda` `orange-book` `drug-patents` `regulatory-data` `remote`
 - **<a href="https://docs.fetchproof.com/mcp" target="_blank" rel="noopener noreferrer">Fetchproof</a>** `JavaScript` — Read-only public data from TikTok, Instagram, Facebook (including the Meta Ad Library) and YouTube with video transcripts, one tool per published API operation. (<a href="https://github.com/slurpsyrup/fetchproof-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `social-media` `youtube` `tiktok` `ad-library` `transcripts`
 - **<a href="https://docs.fictura.co/connections/outgoing/mcp-server" target="_blank" rel="noopener noreferrer">Fictura</a>** `Vendor` `TypeScript` — Hosted MCP server for Fictura: paywalls, onboarding, subscription analytics, A/B experiments, attribution and errors for Expo and React Native apps, with draft-only editing.  

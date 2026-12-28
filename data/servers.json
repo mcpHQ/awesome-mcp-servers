@@ -11289,6 +11289,33 @@
     "backing": "vendor"
   },
   {
+    "name": "FDA Orange Book via Apify MCP",
+    "url": "https://github.com/legion-factory/open-regulatory-datasets",
+    "description": "Hosted MCP server to query FDA Orange Book patents, exclusivity dates and calculated loss-of-exclusivity dates by product strength, ingredient or application number.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "Legion Factory",
+    "tags": [
+      "fda",
+      "orange-book",
+      "drug-patents",
+      "regulatory-data",
+      "remote"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/legion-factory/open-regulatory-datasets",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=viktorov_aa/fda-orange-book"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "MCP Everything",
     "url": "https://github.com/modelcontextprotocol/servers/tree/main/src/everything",
     "description": "Reference server exposing prompts, resources, and tools for protocol testing.",
