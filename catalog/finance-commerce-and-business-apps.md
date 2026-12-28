@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-435 servers.
+436 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -52,6 +52,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `ai-receptionist` `smb` `pricing` `voice-ai` `remote`
 - **<a href="https://www.airmerce.software/ai-assistant/" target="_blank" rel="noopener noreferrer">Airmerce</a>** `Vendor` `Python` — Find Temu products, estimate margin after eBay fees, and prepare eBay listing drafts for review.  
   `temu` `ebay` `listings` `remote`
+- **<a href="https://airscale.io/mcp" target="_blank" rel="noopener noreferrer">Airscale</a>** `Vendor` `Other` — Official hosted MCP server for B2B sales prospecting and data enrichment: build lead lists, find verified emails and phone numbers across 30+ data providers, and run AI lead research.  
+  `b2b-data` `lead-generation` `sales` `enrichment` `remote`
 - **<a href="https://github.com/aifusionone/allai-mcp" target="_blank" rel="noopener noreferrer">All AI Data API</a>** `JavaScript` — Hosted MCP for invoice PDFs, e-invoices, SEPA/NACHA/Bacs payment files, bank parsing, and IBAN/VAT checks; 30 tools on /mcp with freemium trial credits.  
   `finance` `payments` `pdf` `e-invoicing` `banking`
 - **<a href="https://www.allgas.ai/docs/mcp" target="_blank" rel="noopener noreferrer">Allgas</a>** `Vendor` `TypeScript` — Hosted MCP server for the Allgas platform: set up AI voice and chat agents, review calls, and manage CRM records and inbox. (<a href="https://github.com/allgas-ai/allgas-gemini-extension" target="_blank" rel="noopener noreferrer">source</a>)  

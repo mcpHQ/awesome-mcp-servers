@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1983 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1984 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -21147,6 +21147,21 @@ Find Temu products, estimate margin after eBay fees, and prepare eBay listing dr
 - Auth: oauth
 - Verified: 2026-12-19
 - Streamable HTTP endpoint: https://mcp.airmerce.software/mcp
+
+### Airscale
+
+Official hosted MCP server for B2B sales prospecting and data enrichment: build lead lists, find verified emails and phone numbers across 30+ data providers, and run AI lead research.
+
+- URL: https://airscale.io/mcp
+- Language: Other
+- Provider: Airscale
+- Backing: vendor
+- Tags: b2b-data, lead-generation, sales, enrichment, remote
+- Category: Finance, Commerce, and Business Apps
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://mcp.airscale.io/mcp
 
 ### All AI Data API
 
