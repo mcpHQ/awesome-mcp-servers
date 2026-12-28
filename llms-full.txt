@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1983 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1984 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -22340,6 +22340,23 @@ Delegate work to an AI agent that runs your small business (products, orders, cu
 - Category: Finance, Commerce, and Business Apps
 - Transport: streamable-http
 - Streamable HTTP endpoint: https://mcp.crevio.co/mcp
+
+### Crossly
+
+Crosslisting and inventory for resellers: list once to eBay, Poshmark, Mercari, Depop, Grailed, Etsy and more, and manage inventory, orders, shipping, offers and sales from an agent.
+
+- URL: https://crossly.net/docs/mcp-agent
+- Language: TypeScript
+- Provider: Crossly
+- Backing: vendor
+- Tags: ecommerce, reselling, crosslisting, inventory, remote
+- Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/crossly-dev/crossly-mcp
+- License: MIT
+- Transport: streamable-http, stdio
+- Auth: oauth, api-key
+- Install: npx @crossly/mcp
+- Streamable HTTP endpoint: https://crossly.net/mcp
 
 ### CrowdWisdom Trading
 

@@ -57,6 +57,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Crossly",
+        "backing": "vendor"
+      },
+      {
         "name": "Hitet",
         "backing": "vendor"
       },
