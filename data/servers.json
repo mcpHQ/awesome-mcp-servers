@@ -23795,6 +23795,34 @@
     "backing": "vendor"
   },
   {
+    "name": "Clayton Cybersecurity MCP",
+    "url": "https://claytoncyber.com/agents.md",
+    "description": "Free, zero-auth Streamable HTTP cybersecurity, DevSecOps, SecOps, passive DNS/OSINT, and compliance auditing server with dedicated vertical scopes.",
+    "category": "security-and-identity",
+    "language": "TypeScript",
+    "provider": "Clayton Cybersecurity",
+    "tags": [
+      "security",
+      "devsecops",
+      "osint",
+      "compliance",
+      "remote"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/claytoncybersecurity/claytoncyber-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://claytoncyber.com/mcp"
+    }
+  },
+  {
     "name": "Tentek Poster",
     "url": "https://tentekposter.ru",
     "description": "Draft, edit and publish posts on vc.ru, Habr and Dzen through a companion browser extension.",
