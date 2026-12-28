@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1983 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1984 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -23862,6 +23862,22 @@ Access HubSpot contacts, deals, and marketing automation data.
 - Backing: vendor
 - Tags: crm, marketing, sales
 - Category: Finance, Commerce, and Business Apps
+
+### Hyperliquid API MCP Server
+
+Read-only TypeScript MCP server for Hyperliquid market data: mid prices, L2 order books, perp summaries, funding history, predicted funding, candles, recent trades and public account state. No API key needed.
+
+- URL: https://github.com/harbourlark/hyperliquid-api-mcp
+- Language: TypeScript
+- Provider: harbourlark
+- Backing: community
+- Tags: hyperliquid, crypto, market-data, trading, read-only
+- Category: Finance, Commerce, and Business Apps
+- License: MIT
+- Pricing: free
+- Transport: stdio
+- Auth: none
+- Install: npx hyperliquid-api-mcp
 
 ### IBAN Validator
 

@@ -23712,6 +23712,35 @@
     }
   },
   {
+    "name": "Hyperliquid API MCP Server",
+    "url": "https://github.com/harbourlark/hyperliquid-api-mcp",
+    "description": "Read-only TypeScript MCP server for Hyperliquid market data: mid prices, L2 order books, perp summaries, funding history, predicted funding, candles, recent trades and public account state. No API key needed.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "harbourlark",
+    "tags": [
+      "hyperliquid",
+      "crypto",
+      "market-data",
+      "trading",
+      "read-only"
+    ],
+    "backing": "community",
+    "repository": "https://github.com/harbourlark/hyperliquid-api-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "hyperliquid-api-mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "X402 Router",
     "url": "https://x402route.com/integrations/mcp",
     "description": "Find, compare and preflight-check live x402 pay-per-call APIs and route agents to the best match with backups.",
