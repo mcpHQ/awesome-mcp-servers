@@ -4,7 +4,7 @@
 
 Integrate chat, email, calendars, and team collaboration tools.
 
-273 servers.
+274 servers.
 
 - **<a href="https://github.com/radres/call-me" target="_blank" rel="noopener noreferrer">/call-me</a>** `Python` — Hosted MCP server that rings the user's iPhone, reads the agent's question aloud and returns the spoken answer as text; it can also text. Needs the /call-me iPhone app (paid subscription).  
   `phone-call` `voice` `notifications` `human-in-the-loop` `ios`
@@ -244,6 +244,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `video-generation` `image-generation` `social-media` `remote` `oauth`
 - **<a href="https://hub.masjidbox.com/docs/mcp" target="_blank" rel="noopener noreferrer">Masjidbox</a>** `Vendor` `TypeScript` — Hosted read-only MCP server to find a masjid (mosque) by name or place and read its prayer times, jumu'ah times and donation campaigns. (<a href="https://github.com/masjidbox/mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `prayer-times` `mosque` `masjid` `read-only`
+- **<a href="https://github.com/sherySJ/mcp-bridge-for-ksuite" target="_blank" rel="noopener noreferrer">MCP bridge for kSuite</a>** `TypeScript` — Unofficial self-hosted connector for Infomaniak kSuite mail, calendar, contacts, kChat and kDrive, with a sign-in for each person.  
+  `email` `calendar` `self-hosted` `infomaniak`
 - **<a href="https://github.com/quietstack-labs/mcp-support-quote-starter" target="_blank" rel="noopener noreferrer">MCP Support &amp; Quote Starter</a>** `JavaScript` — Zero-dependency local stdio MCP server (Node.js 22+) for support ticket triage, exact minor-unit multi-currency quote calculation, English or Korean reply drafts, and UTC daily CSV/Markdown reports.  
   `customer-support` `ticket-triage` `quotes` `korean` `stdio`
 - **<a href="https://www.npmjs.com/package/@theluckystrike/mcp-time-tracker" target="_blank" rel="noopener noreferrer">MCP Time Tracker</a>** `TypeScript` — Billable time tracking from an AI chat: timers, time entries, reports, CSV export and invoice links.  
