@@ -28381,6 +28381,35 @@
     "backing": "vendor"
   },
   {
+    "name": "SkyDesk",
+    "url": "https://github.com/Apartman36/skydesk",
+    "description": "Native Windows 10/11 desktop automation bridge (112.5 KB C#, 0 pip deps) supporting local TCP, OpenSSH Session 0 bypass, CUIAutomation8 patterns, and parallel SSH fleets.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Python",
+    "provider": "Community",
+    "tags": [
+      "windows",
+      "desktop-automation",
+      "gui",
+      "ssh",
+      "computer-use"
+    ],
+    "backing": "community",
+    "repository": "https://github.com/Apartman36/skydesk",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "pip",
+      "package": "skydesk"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "getByte",
     "url": "https://getbyte.co/mcp",
     "description": "Official hosted MCP server for getByte's Brazilian data lookups: vehicle plates (registration, FIPE, liens, theft/robbery), CPF, CNPJ and credit data, plus account usage, invoices and team management. Lookups are billed per query.",
