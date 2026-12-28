@@ -16893,6 +16893,34 @@
     "backing": "community"
   },
   {
+    "name": "GSC Wizard",
+    "url": "https://www.gscwizard.com/docs/mcp-and-chatgpt.html",
+    "description": "Hosted MCP server for SEO analysis of your own Google Search Console, GA4 and Bing Webmaster Tools data.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "GSC Wizard",
+    "tags": [
+      "seo",
+      "google-search-console",
+      "ga4",
+      "analytics",
+      "remote"
+    ],
+    "repository": "https://github.com/jbobbink/seo-gsc-wizard",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.gscwizard.com/mcp"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "PDFtoMarkdown.ai",
     "url": "https://github.com/happywpco/pdftomarkdown-mcp",
     "description": "Convert local PDF, DOCX, PPTX, XLSX, image, HTML and EPUB files into structured Markdown with headings, tables and optional OCR via the PDFtoMarkdown.ai API; free pages, then pay-per-page credits.",

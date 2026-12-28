@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1983 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1984 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1172,6 +1172,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Grafana MCP Server](https://github.com/grafana/mcp-grafana): Explore Grafana dashboards, alerts, and observability data. (Go, vendor)
 - [Growo child growth](https://usegrowo.com/mcp): Child growth reference tools for AI assistants: WHO and CDC percentiles, BMI-for-age, birth size for gestational age, corrected age and mid-parental height. Read-only and no auth; results carry no interpretation. (TypeScript, vendor)
 - [GSC PAP](https://gscpap.com): Hosted, read-only access to the signed-in user's own Google Search Console, Google Analytics 4 and PageSpeed Insights data, with a Search Console archive kept past Google's 16-month limit. (Python)
+- [GSC Wizard](https://www.gscwizard.com/docs/mcp-and-chatgpt.html): Hosted MCP server for SEO analysis of your own Google Search Console, GA4 and Bing Webmaster Tools data. (TypeScript, vendor)
 - [GSCmate](https://gscmate.com): Read-only access to Google Search Console properties, Search Analytics, sitemaps, and URL inspection through user-authorized OAuth 2.1. (JavaScript, vendor)
 - [GTM Signals Aggregator MCP](https://github.com/mambalabsdev/mcp-gtm-signals-aggregator): Combines hiring and tech stack detection into one composite GTM score via Apify. (TypeScript, vendor)
 - [GWIX](https://gwix.ai/mcp): Hosted MCP server for curated market intelligence with citations: pay, hiring, workforce and government economic data for over 240 countries and major territories. (Other, vendor)

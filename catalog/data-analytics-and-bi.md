@@ -4,7 +4,7 @@
 
 Analytics platforms, monitoring, and business intelligence tooling.
 
-278 servers.
+279 servers.
 
 - **<a href="https://github.com/10ml-com/perfume-finder-mcp" target="_blank" rel="noopener noreferrer">10ML Perfume Finder</a>** `Vendor` `Other` — Free perfume knowledge for AI assistants: notes, accords and families for 6,000+ perfumes, similar scents and decant prices. Remote, read-only, no key.  
   `perfume` `fragrance` `reference-data` `remote`
@@ -218,6 +218,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `health` `pediatrics` `growth-charts` `remote` `read-only`
 - **<a href="https://gscpap.com" target="_blank" rel="noopener noreferrer">GSC PAP</a>** `Python` — Hosted, read-only access to the signed-in user's own Google Search Console, Google Analytics 4 and PageSpeed Insights data, with a Search Console archive kept past Google's 16-month limit. (<a href="https://github.com/aliarifsoydas/gsc-pap-claude-plugin" target="_blank" rel="noopener noreferrer">source</a>)  
   `seo` `google-search-console` `google-analytics` `read-only` `remote`
+- **<a href="https://www.gscwizard.com/docs/mcp-and-chatgpt.html" target="_blank" rel="noopener noreferrer">GSC Wizard</a>** `Vendor` `TypeScript` — Hosted MCP server for SEO analysis of your own Google Search Console, GA4 and Bing Webmaster Tools data. (<a href="https://github.com/jbobbink/seo-gsc-wizard" target="_blank" rel="noopener noreferrer">source</a>)  
+  `seo` `google-search-console` `ga4` `analytics` `remote`
 - **<a href="https://gscmate.com" target="_blank" rel="noopener noreferrer">GSCmate</a>** `Vendor` `JavaScript` — Read-only access to Google Search Console properties, Search Analytics, sitemaps, and URL inspection through user-authorized OAuth 2.1.  
   `google-search-console` `seo` `analytics` `oauth` `remote`
 - **<a href="https://github.com/mambalabsdev/mcp-gtm-signals-aggregator" target="_blank" rel="noopener noreferrer">GTM Signals Aggregator MCP</a>** `Vendor` `TypeScript` — Combines hiring and tech stack detection into one composite GTM score via Apify.  
