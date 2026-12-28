@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-435 servers.
+436 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -746,6 +746,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `stocks` `valuation` `fundamentals` `remote`
 - **<a href="https://apify.com/apifmcpfactory/storefront-catalog-review" target="_blank" rel="noopener noreferrer">Storefront Catalog Review</a>** `Other` — Review public Shopify and WooCommerce prices and availability with source and currency.  
   `shopify` `woocommerce` `remote`
+- **<a href="https://eaafixpack.com/" target="_blank" rel="noopener noreferrer">Storefront Compliance Audit</a>** `Vendor` `JavaScript` — Zero-dependency Node.js stdio MCP server that audits public storefront URLs or raw HTML for WCAG 2.2 AA / EAA, GDPR Consent Mode v2, Core Web Vitals, and Schema.org SEO. (<a href="https://github.com/limbslayer5/mcp-storefront-compliance" target="_blank" rel="noopener noreferrer">source</a>)  
+  `accessibility` `ecommerce` `gdpr` `wcag` `seo`
 - **<a href="https://storemundi.eu/api-docs/mcp/" target="_blank" rel="noopener noreferrer">StoreMundi MCP</a>** `Vendor` `Other` — Search European webshops by country, ecommerce platform and installed technologies, enrich company domains, find lookalikes and track technology changes and migrations through a hosted MCP server. (<a href="https://github.com/storemundi/storemundi-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `ecommerce` `market-research` `lead-generation` `technographics` `remote`
 - **<a href="https://strictscore.com/developers" target="_blank" rel="noopener noreferrer">StrictScore</a>** `Vendor` `TypeScript` — Hosted MCP server and REST API for STRICT scores, AI-rated 0-100 crypto fundamentals for 970 assets on six pillars; needs an Enterprise plan API key (Bearer).  
