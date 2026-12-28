@@ -4,7 +4,7 @@
 
 Secrets, vulnerability scanning, authentication, and security operations.
 
-85 servers.
+86 servers.
 
 - **<a href="https://www.1password.dev/environments/mcp-server" target="_blank" rel="noopener noreferrer">1Password MCP Server</a>** `Vendor` `Other` — Official 1Password server for Developer Environments, secret names, and local .env mounts.  
   `secrets` `passwords` `vault`
@@ -78,6 +78,8 @@ Secrets, vulnerability scanning, authentication, and security operations.
   `security` `agent-skills` `supply-chain` `static-analysis` `local`
 - **<a href="https://www.ismscopilot.com/mcp?ref=mcphq" target="_blank" rel="noopener noreferrer">ISMS Copilot</a>** `Vendor` `TypeScript` — The compliance specialist your AI calls: ISO 27001, SOC 2, GDPR, NIS 2, DORA and more, as a hosted MCP server with OAuth sign-in (free plan available).  
   `compliance` `grc` `iso-27001` `soc-2` `remote`
+- **<a href="https://github.com/ldc861117/jev-perspective-video-safety-gate-mcp" target="_blank" rel="noopener noreferrer">JEV Perspective Migration &amp; Video Safety Gate MCP</a>** `JavaScript` — Drop-in Google Perspective API migration and multimodal short-video safety gate MCP server supporting local stdio and Apify pay-per-event execution.  
+  `content-moderation` `perspective-api` `video-safety` `compliance`
 - **<a href="https://docs.kosa8.com/guides/cloud-mcp/" target="_blank" rel="noopener noreferrer">kosa8 Cloud MCP</a>** `Vendor` `Other` — Remote MCP server that runs agent code in sealed microVM sandboxes with host-enforced egress rules, secrets the sandbox never holds, snapshots, forks and a hash-chained audit log. (<a href="https://github.com/kosa8ai/kosa8-claude-plugin" target="_blank" rel="noopener noreferrer">source</a>)  
   `sandbox` `microvm` `code-execution` `zero-trust` `agents`
 - **<a href="https://lodestarstamp.com" target="_blank" rel="noopener noreferrer">Lodestar Stamp</a>** `Vendor` `TypeScript` — Agent trust layer: a dated receipt on a named entity. REST lookup plus MCP discovery card. We attest; we do not approve the booking.  

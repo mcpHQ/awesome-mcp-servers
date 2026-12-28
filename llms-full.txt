@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1983 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1987 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -19325,6 +19325,22 @@ Look up US foreclosure resources by city and state: county sale schedules, notic
 - Transport: streamable-http
 - Streamable HTTP endpoint: https://foreclosurelistings.fyi/mcp
 
+### Industrial CPSC eFiling Lab Scope & CAS Compliance MCP
+
+MCP server for US CPSC eFiling accredited lab scope verification and multi-region CAS chemical compliance checks across EU REACH, RoHS, and US TSCA.
+
+- URL: https://github.com/ldc861117/industrial-compliance-lab-cas-mcp
+- Language: JavaScript
+- Provider: MetaMirror
+- Backing: community
+- Tags: cpsc, cas, reach, compliance
+- Category: Legal and Court Data
+- License: MIT
+- Pricing: freemium
+- Transport: stdio
+- Auth: none
+- Install: node undefined
+
 ### Laws.sg
 
 Hosted MCP server for Singapore legislation (Constitution, Acts, subsidiary legislation) and court judgments with section-level reads, statutory definitions, and official source links.
@@ -20055,6 +20071,22 @@ The compliance specialist your AI calls: ISO 27001, SOC 2, GDPR, NIS 2, DORA and
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://account.ismscopilot.com/v1/account/mcp
+
+### JEV Perspective Migration & Video Safety Gate MCP
+
+Drop-in Google Perspective API migration and multimodal short-video safety gate MCP server supporting local stdio and Apify pay-per-event execution.
+
+- URL: https://github.com/ldc861117/jev-perspective-video-safety-gate-mcp
+- Language: JavaScript
+- Provider: MetaMirror
+- Backing: community
+- Tags: content-moderation, perspective-api, video-safety, compliance
+- Category: Security and Identity
+- License: MIT
+- Pricing: freemium
+- Transport: stdio
+- Auth: none
+- Install: node undefined
 
 ### kosa8 Cloud MCP
 
@@ -23537,6 +23569,22 @@ Remote AI gift finder MCP and HTTP x402 server that analyzes public social profi
 - Verified: 2026-12-19
 - Streamable HTTP endpoint: https://giftanalyzer.com/mcp
 
+### Global B2B FX, EU VIES VAT & Federal Register MCP
+
+Zero-key B2B compliance MCP server querying official Brazil BCB PTAX exchange rates, EU VIES VAT validation, and US Federal Register notices.
+
+- URL: https://github.com/ldc861117/global-b2b-compliance-mcp
+- Language: JavaScript
+- Provider: MetaMirror
+- Backing: community
+- Tags: eu-vies, vat, fx-rates, compliance
+- Category: Finance, Commerce, and Business Apps
+- License: MIT
+- Pricing: freemium
+- Transport: stdio
+- Auth: none
+- Install: node undefined
+
 ### GlobalPass eSIM
 
 Official hosted server of the GlobalPass travel eSIM shop: data-only plans for 193 countries and 15 regional passes, multi-country routes priced against one regional pass, and phone eSIM checks. Read-only, no sign-in.
@@ -24655,6 +24703,21 @@ Search live jobs pulled straight from employer career sites, read postings, and 
 - Transport: streamable-http
 - Auth: none
 - Streamable HTTP endpoint: https://www.metaintro.com/api/mcp/public
+
+### Mexico DOF Official Gazette & Daily FX/UDIS/TIIE MCP
+
+Hosted Apify MCP server for official Mexico Diario Oficial de la Federacion (DOF) FIX exchange rates, UDIS, and TIIE financial benchmarks.
+
+- URL: https://apify.com/andy_lyu/mexico-dof-official-gazette-fx-mcp
+- Language: JavaScript
+- Provider: MetaMirror
+- Backing: community
+- Tags: mexico, fx-rates, dof, compliance
+- Category: Finance, Commerce, and Business Apps
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: api-key
+- Streamable HTTP endpoint: https://mcp.apify.com/?tools=andy_lyu/mexico-dof-official-gazette-fx-mcp
 
 ### MimikFlow
 

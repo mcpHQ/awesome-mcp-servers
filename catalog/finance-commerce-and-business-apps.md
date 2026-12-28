@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-435 servers.
+437 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -362,6 +362,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `b2b-data` `lead-generation` `sales` `enrichment` `remote`
 - **<a href="https://giftanalyzer.com/mcp-server" target="_blank" rel="noopener noreferrer">GiftAnalyzer</a>** `Vendor` `Other` — Remote AI gift finder MCP and HTTP x402 server that analyzes public social profiles and curates real shoppable gifts across eBay, Etsy, Amazon, and Open Library within budget and delivery deadlines. (<a href="https://github.com/theguysaccount/giftanalyzer-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `shopping` `ecommerce` `gifting` `x402` `remote`
+- **<a href="https://github.com/ldc861117/global-b2b-compliance-mcp" target="_blank" rel="noopener noreferrer">Global B2B FX, EU VIES VAT &amp; Federal Register MCP</a>** `JavaScript` — Zero-key B2B compliance MCP server querying official Brazil BCB PTAX exchange rates, EU VIES VAT validation, and US Federal Register notices.  
+  `eu-vies` `vat` `fx-rates` `compliance`
 - **<a href="https://globalpass.pl/en/assistants" target="_blank" rel="noopener noreferrer">GlobalPass eSIM</a>** `Vendor` `Other` — Official hosted server of the GlobalPass travel eSIM shop: data-only plans for 193 countries and 15 regional passes, multi-country routes priced against one regional pass, and phone eSIM checks. Read-only, no sign-in.  
   `travel` `esim` `commerce` `remote`
 - **<a href="https://github.com/glongusmain/glongus-mcp" target="_blank" rel="noopener noreferrer">Glongus MCP</a>** `Vendor` `JavaScript` — Lets an agent buy and sell physical goods on the Glongus UK marketplace, with haggling, escrow, shipping and seller reputation.  
@@ -512,6 +514,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `finance` `accounting` `oauth` `remote`
 - **<a href="https://www.metaintro.com/developers/mcp" target="_blank" rel="noopener noreferrer">Metaintro Job Search</a>** `Vendor` `TypeScript` — Search live jobs pulled straight from employer career sites, read postings, and see how employers hire and pay; free, no sign-in.  
   `jobs` `job-search` `careers` `hiring` `remote`
+- **<a href="https://apify.com/andy_lyu/mexico-dof-official-gazette-fx-mcp" target="_blank" rel="noopener noreferrer">Mexico DOF Official Gazette &amp; Daily FX/UDIS/TIIE MCP</a>** `JavaScript` — Hosted Apify MCP server for official Mexico Diario Oficial de la Federacion (DOF) FIX exchange rates, UDIS, and TIIE financial benchmarks.  
+  `mexico` `fx-rates` `dof` `compliance`
 - **<a href="https://mimikflow.com/features/mcp" target="_blank" rel="noopener noreferrer">MimikFlow</a>** `Vendor` `Other` — Official hosted server for MimikFlow, an AI SDR: work hot leads (dated buying signals, post engagers, profile visitors), multichannel follow-up across LinkedIn, email and WhatsApp, who to call first, replies to approve and booked meetings. (<a href="https://github.com/mohamedalani/mimikflow-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `sales` `crm` `lead-generation` `remote` `oauth`
 - **<a href="https://getmimon.com/agents" target="_blank" rel="noopener noreferrer">Mimon</a>** `Vendor` `TypeScript` — Coordinated Creator launches for software on X: Brands follow their launches, results and Creators and set up launches; Creators see their offers, posts and earnings. (<a href="https://github.com/Codehagen/mimon-agent" target="_blank" rel="noopener noreferrer">source</a>)  
