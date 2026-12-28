@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-435 servers.
+436 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -506,6 +506,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `yandex` `yandex-direct` `remote`
 - **<a href="https://mcpkit.ru/mcp-yandex-metrika?utm_source=mcphq&amp;utm_medium=mcp_directory&amp;utm_campaign=yandex_metrica" target="_blank" rel="noopener noreferrer">MCPKit — Yandex Metrica MCP</a>** `Python` — Analyze Yandex Metrica traffic and conversions with read-only access in ChatGPT.  
   `yandex` `yandex-metrica` `remote`
+- **<a href="https://mealprepfinder.com/mcp/" target="_blank" rel="noopener noreferrer">MealPrepFinder True Cost</a>** `Vendor` `TypeScript` — Read-only remote MCP server with 6 tools for all-in US meal delivery True Cost pricing across 54 verified brands, cook-vs-buy math, and 655 services and meal planning apps (CC BY 4.0). (<a href="https://github.com/TommyTurboTech/mealprepfinder-open-data" target="_blank" rel="noopener noreferrer">source</a>)  
+  `meal-delivery` `pricing` `food` `open-data` `remote`
 - **<a href="https://medbillanalyzer.com" target="_blank" rel="noopener noreferrer">MedBillAnalyzer</a>** `Vendor` `TypeScript` — Checks a medical bill against the insurer's Explanation of Benefits and reports where they disagree; free summary, optional $10-per-bill unlock for full detail and a dispute letter.  
   `health` `medical-bills` `billing` `insurance` `remote`
 - **<a href="https://docs.melso.ai/mcp/overview" target="_blank" rel="noopener noreferrer">Melso</a>** `Vendor` `Other` — OAuth-protected remote MCP for Spanish fiscal records, invoices, expenses and tax calendars in Melso.  

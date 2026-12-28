@@ -27932,6 +27932,34 @@
     "backing": "community"
   },
   {
+    "name": "MealPrepFinder True Cost",
+    "url": "https://mealprepfinder.com/mcp/",
+    "description": "Read-only remote MCP server with 6 tools for all-in US meal delivery True Cost pricing across 54 verified brands, cook-vs-buy math, and 655 services and meal planning apps (CC BY 4.0).",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "MealPrepFinder",
+    "tags": [
+      "meal-delivery",
+      "pricing",
+      "food",
+      "open-data",
+      "remote"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/TommyTurboTech/mealprepfinder-open-data",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mealprepfinder.com/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "SandBase CLI",
     "url": "https://github.com/sandbaseai/cli",
     "description": "Local MCP server that lets AI clients discover and run 2,000+ AI models and APIs through six tools.",
