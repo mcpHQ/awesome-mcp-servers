@@ -4,7 +4,7 @@
 
 Analytics platforms, monitoring, and business intelligence tooling.
 
-278 servers.
+279 servers.
 
 - **<a href="https://github.com/10ml-com/perfume-finder-mcp" target="_blank" rel="noopener noreferrer">10ML Perfume Finder</a>** `Vendor` `Other` — Free perfume knowledge for AI assistants: notes, accords and families for 6,000+ perfumes, similar scents and decant prices. Remote, read-only, no key.  
   `perfume` `fragrance` `reference-data` `remote`
@@ -268,6 +268,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `job-search` `change-detection` `remote`
 - **<a href="https://apify.com/apifmcpfactory/keyword-demand-evidence" target="_blank" rel="noopener noreferrer">Keyword Planner Export Review</a>** `JavaScript` — Review authorised Google Keyword Planner exports, preserve the supplied source settings, and flag gaps in the keyword evidence.  
   `keyword-planner` `seo` `analytics` `remote`
+- **<a href="https://github.com/kjgservices/kg-services-mcp" target="_blank" rel="noopener noreferrer">KG SERVICES MCP</a>** `Vendor` `TypeScript` — Search live UK and EU public tenders, clinical trials, UK planning data, CQC care providers, and FSA food hygiene ratings. No API key required.  
+  `public-data` `tenders` `uk-data` `clinical-trials`
 - **<a href="https://github.com/colinize/kineticist-mcp" target="_blank" rel="noopener noreferrer">Kineticist</a>** `Vendor` `TypeScript` — Pinball news, games and editions, designers, places to play and the Hype Index from Kineticist, with a free hosted endpoint and a local npm package.  
   `pinball` `games` `news` `remote`
 - **<a href="https://kissmypost.com/mcp" target="_blank" rel="noopener noreferrer">KissMyPost</a>** `Vendor` `TypeScript` — Hosted read-only server for Reddit audience research: subreddit search by topic, member growth, audience demographics, best time to post, posting rules and brand mention counts. (<a href="https://github.com/krutytskyi/kissmypost-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
