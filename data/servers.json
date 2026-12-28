@@ -31044,6 +31044,33 @@
     "backing": "vendor"
   },
   {
+    "name": "APIMaster MCP",
+    "url": "https://apimaster.ai/mcp/setup",
+    "description": "List image and video models, generate images and video clips, and retrieve existing jobs by task ID.",
+    "category": "ai-agents-and-memory",
+    "language": "JavaScript",
+    "provider": "APIMaster",
+    "tags": [
+      "image-generation",
+      "video-generation",
+      "oauth"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/apimaster-ai/apimaster-mcp",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://apimaster.ai/mcp"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "TubeText YouTube Transcripts & Channel Analytics",
     "url": "https://github.com/LMSlay/tubetext-mcp/tree/main/registry/youtube-transcripts",
     "description": "YouTube transcripts from videos, Shorts, playlists or channels, plus channel and Social Blade stats. Hosted on Apify (OAuth), pay per result.",

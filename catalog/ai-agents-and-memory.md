@@ -4,7 +4,7 @@
 
 LLM bridges, agent orchestration, RAG, and persistent memory layers.
 
-191 servers.
+192 servers.
 
 - **<a href="https://docs.60db.ai/mcp-server/introduction" target="_blank" rel="noopener noreferrer">60db MCP</a>** `Vendor` `TypeScript` — Text-to-speech, speech-to-text with speaker diarization, voice cloning, persistent agent memory with document upload, and usage tracking for the 60db voice AI platform. (<a href="https://github.com/60db-ai/mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `voice` `text-to-speech` `speech-to-text` `memory` `remote`
@@ -54,6 +54,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `memory` `sqlite` `onnx` `gemini` `stdio`
 - **<a href="https://apiko.app/mcp" target="_blank" rel="noopener noreferrer">APIKO</a>** `Vendor` `TypeScript` — Find and price image and video models, start generation jobs, and track results and credit usage. (<a href="https://github.com/tong0619453646-dev/apiko-ai-api-examples" target="_blank" rel="noopener noreferrer">source</a>)  
   `image-generation` `video` `models` `stdio`
+- **<a href="https://apimaster.ai/mcp/setup" target="_blank" rel="noopener noreferrer">APIMaster MCP</a>** `Vendor` `JavaScript` — List image and video models, generate images and video clips, and retrieve existing jobs by task ID. (<a href="https://github.com/apimaster-ai/apimaster-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `image-generation` `video-generation` `oauth`
 - **<a href="https://apimodels.app/docs/mcp" target="_blank" rel="noopener noreferrer">apimodels.app MCP Server</a>** `Vendor` `TypeScript` — Official MCP server for apimodels.app: generate and edit images, create videos, synthesize speech and chat through one account with 150+ models; hosted Streamable HTTP with OAuth, or local stdio via npx.  
   `image-generation` `ai-video` `text-to-speech` `remote` `oauth`
 - **<a href="https://github.com/vishalbg02/AppWeft" target="_blank" rel="noopener noreferrer">App Weft</a>** `Python` — Pass selected files and questions between Claude Code and Codex, then save replies or generated images in a project on macOS or Windows.  
