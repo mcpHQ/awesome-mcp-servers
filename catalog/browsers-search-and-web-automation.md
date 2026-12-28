@@ -4,7 +4,7 @@
 
 Browse the web, scrape content, search, and automate browser interactions.
 
-197 servers.
+198 servers.
 
 - **<a href="https://github.com/2captcha/2captcha-mcp" target="_blank" rel="noopener noreferrer">2Captcha MCP</a>** `Vendor` `JavaScript` — Scrape pages past anti-bot protection, parse marketplaces into JSON, automate a browser, and solve CAPTCHAs.  
   `scraping` `web` `browser-automation` `captcha`
@@ -230,6 +230,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `testing` `browser` `qa` `remote` `oauth`
 - **<a href="https://motionvideo.xyz/docs/mcp" target="_blank" rel="noopener noreferrer">MotionVideo</a>** `Vendor` `TypeScript` — Hosted MCP server for searching the motionvideo.xyz catalog of AI-made motion videos, pulling the original prompt behind an entry, and browsing motion tools and studios. (<a href="https://github.com/motionvideohq/motionvideo-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `video` `motion-design` `prompts` `animation` `remote`
+- **<a href="https://mtg.deck-with.com/developers" target="_blank" rel="noopener noreferrer">MTG Deck With</a>** `Vendor` `TypeScript` — Finds competitive Magic: The Gathering tournament decks that play given cards, plus format metagames and full decklists.  
+  `magic-the-gathering` `card-games` `decklists` `remote`
 - **<a href="https://apify.com/salmon_chaparral/ats-career-jobs-mcp" target="_blank" rel="noopener noreferrer">Multi-ATS Career Jobs MCP</a>** `Vendor` `TypeScript` — Auto-detect ATS boards (Greenhouse, Lever, Ashby, Workable, SmartRecruiters) and extract live open jobs via Streamable HTTP MCP. (<a href="https://github.com/CraftCamp1/apify-mcp-servers" target="_blank" rel="noopener noreferrer">source</a>)  
   `jobs` `ats` `recruiting` `remote` `oauth`
 - **<a href="https://neeed.directory/docs/api" target="_blank" rel="noopener noreferrer">Neeed Directory</a>** `Vendor` `TypeScript` — Search curated software and digital products, create private listing drafts, and manage your own listings with OAuth.  

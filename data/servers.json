@@ -22224,6 +22224,31 @@
     "backing": "vendor"
   },
   {
+    "name": "MTG Deck With",
+    "url": "https://mtg.deck-with.com/developers",
+    "description": "Finds competitive Magic: The Gathering tournament decks that play given cards, plus format metagames and full decklists.",
+    "category": "browsers-search-and-web-automation",
+    "language": "TypeScript",
+    "provider": "Kaitos",
+    "tags": [
+      "magic-the-gathering",
+      "card-games",
+      "decklists",
+      "remote"
+    ],
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mtg.deck-with.com/api/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "VOYGR: Local Business Leads",
     "url": "https://github.com/voygr-tech/local-business-leads",
     "description": "Finds US local businesses by type and city and returns the owner's name, business email and phone number, plus open/closed status and hours. Builds lead lists and fills in a CSV you bring.",
