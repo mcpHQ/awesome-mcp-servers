@@ -31441,6 +31441,38 @@
     "backing": "vendor"
   },
   {
+    "name": "Socketlist",
+    "url": "https://socketlist.com/",
+    "description": "Hosted read-only MCP server and directory scoring MCP servers 0-100 on maintenance, security hygiene, and adoption from the official MCP Registry.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "JavaScript",
+    "provider": "Socketlist",
+    "tags": [
+      "mcp-directory",
+      "search",
+      "registry",
+      "read-only"
+    ],
+    "repository": "https://github.com/socketlist/socketlist-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "github:socketlist/socketlist-mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://socketlist.com/mcp"
+    },
+    "backing": "vendor"
+  },
+  {
     "name": "BIMproxy",
     "url": "https://github.com/bimproxy/bimproxy-mcp",
     "description": "Read, model and document the Autodesk Revit model open on Windows, with anonymization on by default and every write verified and undoable.",
