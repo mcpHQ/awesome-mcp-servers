@@ -69,6 +69,10 @@
         "backing": "vendor"
       },
       {
+        "name": "MealPrepFinder True Cost",
+        "backing": "vendor"
+      },
+      {
         "name": "MyHandReading Palmistry",
         "backing": "vendor"
       },
