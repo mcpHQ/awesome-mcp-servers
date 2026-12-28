@@ -49669,5 +49669,111 @@
       "none"
     ],
     "backing": "vendor"
+  },
+  {
+    "name": "JEV Perspective Migration & Video Safety Gate MCP",
+    "url": "https://github.com/ldc861117/jev-perspective-video-safety-gate-mcp",
+    "description": "Drop-in Google Perspective API migration and multimodal short-video safety gate MCP server supporting local stdio and Apify pay-per-event execution.",
+    "category": "security-and-identity",
+    "language": "JavaScript",
+    "provider": "MetaMirror",
+    "tags": [
+      "content-moderation",
+      "perspective-api",
+      "video-safety",
+      "compliance"
+    ],
+    "backing": "community",
+    "repository": "https://github.com/ldc861117/jev-perspective-video-safety-gate-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "node"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
+    "name": "Global B2B FX, EU VIES VAT & Federal Register MCP",
+    "url": "https://github.com/ldc861117/global-b2b-compliance-mcp",
+    "description": "Zero-key B2B compliance MCP server querying official Brazil BCB PTAX exchange rates, EU VIES VAT validation, and US Federal Register notices.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "MetaMirror",
+    "tags": [
+      "eu-vies",
+      "vat",
+      "fx-rates",
+      "compliance"
+    ],
+    "backing": "community",
+    "repository": "https://github.com/ldc861117/global-b2b-compliance-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "node"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
+    "name": "Industrial CPSC eFiling Lab Scope & CAS Compliance MCP",
+    "url": "https://github.com/ldc861117/industrial-compliance-lab-cas-mcp",
+    "description": "MCP server for US CPSC eFiling accredited lab scope verification and multi-region CAS chemical compliance checks across EU REACH, RoHS, and US TSCA.",
+    "category": "legal-and-court-data",
+    "language": "JavaScript",
+    "provider": "MetaMirror",
+    "tags": [
+      "cpsc",
+      "cas",
+      "reach",
+      "compliance"
+    ],
+    "backing": "community",
+    "repository": "https://github.com/ldc861117/industrial-compliance-lab-cas-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "node"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
+    "name": "Mexico DOF Official Gazette & Daily FX/UDIS/TIIE MCP",
+    "url": "https://apify.com/andy_lyu/mexico-dof-official-gazette-fx-mcp",
+    "description": "Hosted Apify MCP server for official Mexico Diario Oficial de la Federacion (DOF) FIX exchange rates, UDIS, and TIIE financial benchmarks.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "MetaMirror",
+    "tags": [
+      "mexico",
+      "fx-rates",
+      "dof",
+      "compliance"
+    ],
+    "backing": "community",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com/?tools=andy_lyu/mexico-dof-official-gazette-fx-mcp"
+    },
+    "auth": [
+      "api-key"
+    ]
   }
 ]

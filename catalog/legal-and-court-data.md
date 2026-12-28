@@ -4,7 +4,7 @@
 
 Court records, legal research, case search, and judicial workflow data.
 
-25 servers.
+26 servers.
 
 - **<a href="https://yellowstake.com/tools/agent-desk" target="_blank" rel="noopener noreferrer">Agent Desk</a>** `Vendor` `JavaScript` — Checks whether a US insurance lead can be called, autodialed or texted now, citing TCPA, Do Not Call and state calling-hours rules. (<a href="https://github.com/yellowstake/agent-desk" target="_blank" rel="noopener noreferrer">source</a>)  
   `tcpa` `compliance` `insurance` `telemarketing` `remote`
@@ -30,6 +30,8 @@ Court records, legal research, case search, and judicial workflow data.
   `ndpa` `data-protection` `compliance` `nigeria` `privacy`
 - **<a href="https://foreclosurelistings.fyi" target="_blank" rel="noopener noreferrer">ForeclosureListings</a>** `TypeScript` — Look up US foreclosure resources by city and state: county sale schedules, notice postings, HUD-approved counselors and legal aid, each fact citing its public source.  
   `foreclosure` `public-records` `legal-aid` `housing`
+- **<a href="https://github.com/ldc861117/industrial-compliance-lab-cas-mcp" target="_blank" rel="noopener noreferrer">Industrial CPSC eFiling Lab Scope &amp; CAS Compliance MCP</a>** `JavaScript` — MCP server for US CPSC eFiling accredited lab scope verification and multi-region CAS chemical compliance checks across EU REACH, RoHS, and US TSCA.  
+  `cpsc` `cas` `reach` `compliance`
 - **<a href="https://laws.sg/legal-ai" target="_blank" rel="noopener noreferrer">Laws.sg</a>** `Vendor` `Other` — Hosted MCP server for Singapore legislation (Constitution, Acts, subsidiary legislation) and court judgments with section-level reads, statutory definitions, and official source links. (<a href="https://github.com/Aturio/aturio-readers" target="_blank" rel="noopener noreferrer">source</a>)  
   `legal` `singapore` `legislation` `judgments` `remote`
 - **<a href="https://apify.com/apifmcpfactory/legal-entity-identity-review" target="_blank" rel="noopener noreferrer">Legal Entity Identity Review</a>** `Other` — Review legal names and countries against LEI records, with ambiguity flags and dated evidence.  
