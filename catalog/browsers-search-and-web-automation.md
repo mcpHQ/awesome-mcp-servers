@@ -4,12 +4,14 @@
 
 Browse the web, scrape content, search, and automate browser interactions.
 
-197 servers.
+198 servers.
 
 - **<a href="https://github.com/2captcha/2captcha-mcp" target="_blank" rel="noopener noreferrer">2Captcha MCP</a>** `Vendor` `JavaScript` — Scrape pages past anti-bot protection, parse marketplaces into JSON, automate a browser, and solve CAPTCHAs.  
   `scraping` `web` `browser-automation` `captcha`
 - **<a href="https://402registry.com" target="_blank" rel="noopener noreferrer">402registry</a>** `Vendor` `TypeScript` — Remote MCP server (streamable HTTP, no key) to look up whether AI crawlers can see a website, with prices, docs and service status; the paid check ($0.01 over x402) stays plain HTTP.  
   `ai-crawlers` `robots` `seo` `remote`
+- **<a href="https://www.shiqu.net/mcp" target="_blank" rel="noopener noreferrer">识趣 MCP (Shiqu MCP)</a>** `Vendor` `TypeScript` — Official hosted MCP server for searching curated tech products on shiqu.net, with OAuth-protected tools to draft and submit products. (<a href="https://github.com/reenva/shiqu-MCP" target="_blank" rel="noopener noreferrer">source</a>)  
+  `products` `search` `curated` `remote`
 - **<a href="https://app.adscrawl.net/install/mcp.md" target="_blank" rel="noopener noreferrer">AdsCrawl</a>** `Vendor` `Other` — Hosted MCP server for web scraping, screenshots, and cloud browser management through Streamable HTTP.  
   `browser` `web-scraping` `extraction` `remote`
 - **<a href="https://agbrowser.shveik.dev" target="_blank" rel="noopener noreferrer">agbrowser</a>** `Vendor` `Go` — Hosted browser sessions for agents: navigate, interact, read pages and take screenshots. Session purchases and extensions use stablecoins over x402 or MPP on Base; browser operations use session credentials.  
@@ -32,14 +34,14 @@ Browse the web, scrape content, search, and automate browser interactions.
   `proxy` `residential-proxy` `x402` `remote`
 - **<a href="https://github.com/Drix10/ai-resources/tree/main/mcp" target="_blank" rel="noopener noreferrer">AI Resources</a>** `Vendor` `JavaScript` — Search and read dated AI news briefings on model releases, dev tools, funding rounds and research, each linking to the original post; no API key. (<a href="https://github.com/Drix10/ai-resources" target="_blank" rel="noopener noreferrer">source</a>)  
   `ai-news` `search` `research` `citations`
+- **<a href="https://aiguanchao.com/en/agent" target="_blank" rel="noopener noreferrer">AI观潮 News MCP</a>** `Vendor` `Go` — Curated AI news, daily briefs, trending stories and an LLM leaderboard; summaries in Chinese with source links. Needs a personal token (free daily quota).  
+  `news` `ai-news` `chinese` `remote`
 - **<a href="https://github.com/aidrivelab/ai-news-mcp" target="_blank" rel="noopener noreferrer">AIDriveLab AI News</a>** `TypeScript` — Searches AI industry news and retrieves daily, weekly, and monthly briefings with trending topics.  
   `news` `search` `chinese` `remote`
 - **<a href="https://aihot.news/agent?tab=mcp" target="_blank" rel="noopener noreferrer">AIHOT</a>** `Vendor` `TypeScript` — Searches Chinese-language AI industry news and retrieves daily, weekly, and monthly briefings. (<a href="https://github.com/KKKKhazix/AIHOT" target="_blank" rel="noopener noreferrer">source</a>)  
   `news` `search` `chinese` `remote`
 - **<a href="https://aipaygen.com/start" target="_blank" rel="noopener noreferrer">AIPayGen</a>** `Vendor` `TypeScript` — Pay-per-call tools for agents: web and company intel, crypto, media. Free API key with no card, or pay per call in USDC with x402. (<a href="https://github.com/Damien829/aipaygen" target="_blank" rel="noopener noreferrer">source</a>)  
   `web-search` `company-intel` `x402` `remote`
-- **<a href="https://aiguanchao.com/en/agent" target="_blank" rel="noopener noreferrer">AI观潮 News MCP</a>** `Vendor` `Go` — Curated AI news, daily briefs, trending stories and an LLM leaderboard; summaries in Chinese with source links. Needs a personal token (free daily quota).  
-  `news` `ai-news` `chinese` `remote`
 - **<a href="https://github.com/allscreenshots/allscreenshots-plugin" target="_blank" rel="noopener noreferrer">Allscreenshots</a>** `Vendor` `Python` — Captures website screenshots, runs bulk captures, and manages screenshot schedules and history via the Allscreenshots API; available as a local Python server or a remote endpoint.  
   `screenshot` `web-capture` `remote`
 - **<a href="https://webscraper.apexflowlabs.com" target="_blank" rel="noopener noreferrer">Apex Flow Web Scraper</a>** `Vendor` `Python` — Scrape, crawl, map, and search public web pages, PDFs, and DOCX files as Markdown or JSON, with change tracking. (<a href="https://github.com/Apexflowlabsllc/apex-flow-web-scraper" target="_blank" rel="noopener noreferrer">source</a>)  

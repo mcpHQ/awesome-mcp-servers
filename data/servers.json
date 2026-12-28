@@ -18499,6 +18499,34 @@
     "backing": "vendor"
   },
   {
+    "name": "识趣 MCP (Shiqu MCP)",
+    "url": "https://www.shiqu.net/mcp",
+    "description": "Official hosted MCP server for searching curated tech products on shiqu.net, with OAuth-protected tools to draft and submit products.",
+    "category": "browsers-search-and-web-automation",
+    "language": "TypeScript",
+    "provider": "Shiqu",
+    "tags": [
+      "products",
+      "search",
+      "curated",
+      "remote"
+    ],
+    "repository": "https://github.com/reenva/shiqu-MCP",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://www.shiqu.net/api/mcp"
+    },
+    "auth": [
+      "none",
+      "oauth"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Korean Romanize",
     "url": "https://korean-romanize.pages.dev/mcp",
     "description": "Remote MCP server with one romanize tool that converts Korean Hangul addresses, place names and personal names to the official Revised Romanization of Korean; free and needs no account.",
