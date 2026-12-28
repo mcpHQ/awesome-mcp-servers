@@ -1,11 +1,147 @@
 [
   {
-    "week": "2026-W52",
-    "start": "2026-12-21",
-    "end": "2026-12-27",
+    "week": "2026-W53",
+    "start": "2026-12-28",
+    "end": "2027-01-03",
     "added": [
       {
-        "name": "DepShield Oracle",
+        "name": "Alertadata",
+        "backing": "vendor"
+      },
+      {
+        "name": "Allgas",
+        "backing": "vendor"
+      },
+      {
+        "name": "Amply",
+        "backing": "vendor"
+      },
+      {
+        "name": "B2B Influencers",
+        "backing": "vendor"
+      },
+      {
+        "name": "Backify",
+        "backing": "vendor"
+      },
+      {
+        "name": "BIMproxy",
+        "backing": "vendor"
+      },
+      {
+        "name": "Bitpont",
+        "backing": "vendor"
+      },
+      {
+        "name": "BrowserGPT Agent by Nova (CIVAI)",
+        "backing": "vendor"
+      },
+      {
+        "name": "Cape",
+        "backing": "vendor"
+      },
+      {
+        "name": "CipherHouse x402 Payer Classifier",
+        "backing": "vendor"
+      },
+      {
+        "name": "Code Interpreter Agent by Nova (CIVAI)",
+        "backing": "vendor"
+      },
+      {
+        "name": "Comando1 ERP",
+        "backing": "vendor"
+      },
+      {
+        "name": "CPA Brain",
+        "backing": "vendor"
+      },
+      {
+        "name": "Hitet",
+        "backing": "vendor"
+      },
+      {
+        "name": "Lobu",
+        "backing": "vendor"
+      },
+      {
+        "name": "Maestro B2B Ad Library",
+        "backing": "vendor"
+      },
+      {
+        "name": "MyHandReading Palmistry",
+        "backing": "vendor"
+      },
+      {
+        "name": "Nano Banana MCP by Ace Data Cloud",
+        "backing": "vendor"
+      },
+      {
+        "name": "Offhand MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Owbase",
+        "backing": "vendor"
+      },
+      {
+        "name": "Panawe",
+        "backing": "vendor"
+      },
+      {
+        "name": "Pileby",
+        "backing": "vendor"
+      },
+      {
+        "name": "RefinKit",
+        "backing": "vendor"
+      },
+      {
+        "name": "ReplyNodes",
+        "backing": "vendor"
+      },
+      {
+        "name": "Riffkit",
+        "backing": "vendor"
+      },
+      {
+        "name": "SafeSlice",
+        "backing": "vendor"
+      },
+      {
+        "name": "Shopbo",
+        "backing": "vendor"
+      },
+      {
+        "name": "Skinify",
+        "backing": "vendor"
+      },
+      {
+        "name": "SupaSEO MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Taijora BaZi",
+        "backing": "vendor"
+      },
+      {
+        "name": "TournamentStudio",
+        "backing": "vendor"
+      },
+      {
+        "name": "TranscriptFetch",
+        "backing": "vendor"
+      },
+      {
+        "name": "UpWill",
+        "backing": "vendor"
+      },
+      {
+        "name": "WorldMoney Board",
+        "backing": "vendor"
+      },
+      {
+        "name": "ZecBlock",
         "backing": "vendor"
       }
     ],
