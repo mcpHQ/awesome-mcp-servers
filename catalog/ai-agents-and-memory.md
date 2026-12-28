@@ -4,7 +4,7 @@
 
 LLM bridges, agent orchestration, RAG, and persistent memory layers.
 
-191 servers.
+192 servers.
 
 - **<a href="https://docs.60db.ai/mcp-server/introduction" target="_blank" rel="noopener noreferrer">60db MCP</a>** `Vendor` `TypeScript` — Text-to-speech, speech-to-text with speaker diarization, voice cloning, persistent agent memory with document upload, and usage tracking for the 60db voice AI platform. (<a href="https://github.com/60db-ai/mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `voice` `text-to-speech` `speech-to-text` `memory` `remote`
@@ -172,6 +172,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `judgment` `classification` `grading` `remote`
 - **<a href="https://joxo.ai" target="_blank" rel="noopener noreferrer">Joxo</a>** `Vendor` `TypeScript` — Shared team project for coding agents: read and claim board tasks, post handoffs and decisions, and message teammates and their agents.  
   `agents` `collaboration` `tasks` `remote` `oauth`
+- **<a href="https://github.com/innovestrum/keelboard" target="_blank" rel="noopener noreferrer">keelboard</a>** `Vendor` `Rust` — Puts the questions of AI agents on a board on your own computer, where you decide and the agents read your answers; needs the keelboard program for Mac or Linux and a running board.  
+  `human-in-the-loop` `local-first` `claude-code`
 - **<a href="https://github.com/MedLines/keepall/tree/main/packages/mcp" target="_blank" rel="noopener noreferrer">Keepall</a>** `Vendor` `TypeScript` — Search, read and organize a local-first Keepall library of links, notes, images, videos and PDFs that stays in the browser, through an end-to-end encrypted relay. (<a href="https://github.com/MedLines/keepall" target="_blank" rel="noopener noreferrer">source</a>)  
   `bookmarks` `knowledge` `local-first` `notes`
 - **<a href="https://kleooai.com/video-generation-mcp/" target="_blank" rel="noopener noreferrer">Kleo</a>** `Vendor` `Other` — Hosted MCP server for making videos (Seedance 2.5, Kling 4.0, Wan 3.0), pictures (Nano Banana Pro, GPT Image 2.5, FLUX 3), voiceovers, music and narrated films; each generation first returns its credit price.  
