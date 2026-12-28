@@ -16878,6 +16878,26 @@
     "backing": "vendor"
   },
   {
+    "name": "DelivApp: Food Delivery & Online Ordering for Restaurants",
+    "url": "https://registry.modelcontextprotocol.io/?q=com.delivapp%2Ffood-delivery-restaurant-online-ordering",
+    "description": "Build and run restaurant food delivery: online ordering website, menu, delivery zones and reports.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "DelivApp",
+    "tags": [
+      "restaurants",
+      "food-delivery",
+      "online-ordering"
+    ],
+    "backing": "vendor",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://ai.delivapp.com/mcp"
+    }
+  },
+  {
     "name": "PDF MCP Server",
     "url": "https://github.com/jztan/pdf-mcp",
     "description": "Extract text and metadata from PDF documents for analysis.",

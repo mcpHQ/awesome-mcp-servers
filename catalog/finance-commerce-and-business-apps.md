@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-435 servers.
+436 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -232,6 +232,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `ecommerce` `product-search` `prices` `remote` `oauth`
 - **<a href="https://deepbluealpha.io/mcp" target="_blank" rel="noopener noreferrer">Deep Blue Alpha</a>** `Vendor` `Python` — Read-only Ethereum whale-flow data from 20,000+ tracked whale wallets: per-token flows, recent large moves and a daily sentiment index, each move labelled as an exchange deposit, exchange withdrawal or DEX swap.  
   `ethereum` `on-chain` `whale-tracking` `crypto` `remote`
+- **<a href="https://registry.modelcontextprotocol.io/?q=com.delivapp%2Ffood-delivery-restaurant-online-ordering" target="_blank" rel="noopener noreferrer">DelivApp: Food Delivery &amp; Online Ordering for Restaurants</a>** `Vendor` `Other` — Build and run restaurant food delivery: online ordering website, menu, delivery zones and reports.  
+  `restaurants` `food-delivery` `online-ordering`
 - **<a href="https://github.com/coinpaprika/dexpaprika-mcp" target="_blank" rel="noopener noreferrer">DexPaprika</a>** `Vendor` `JavaScript` — On-chain DEX data across 30+ chains: networks, DEXes, pool and token search, token prices, pool OHLCV and swaps.  
   `crypto` `defi` `dex` `ohlcv` `remote`
 - **<a href="https://github.com/dexra-dev/mcp" target="_blank" rel="noopener noreferrer">Dexra</a>** `Vendor` `JavaScript` — Read-only Solana risk verdicts for launches, tokens, wallets, pools and swaps; analytical tools need a registered account and API key, while service_stats and score_performance are public.  
