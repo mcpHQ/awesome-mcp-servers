@@ -77,6 +77,10 @@
         "backing": "vendor"
       },
       {
+        "name": "NormAPI",
+        "backing": "vendor"
+      },
+      {
         "name": "Offhand MCP",
         "backing": "vendor"
       },

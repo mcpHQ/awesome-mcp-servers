@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-435 servers.
+436 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -538,6 +538,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `crm` `invoicing` `time-tracking` `self-hosted` `factur-x`
 - **<a href="https://github.com/mukund1158/noonlaunch-mcp" target="_blank" rel="noopener noreferrer">Noonlaunch</a>** `Vendor` `PHP` — Launch a product on Noonlaunch, search its product directory and weekly winners, and find 333 startup launch directories; hosted, no API key or account needed to connect.  
   `product-launch` `startups` `directory` `marketing` `remote`
+- **<a href="https://normapi.com/en/docs/mcp" target="_blank" rel="noopener noreferrer">NormAPI</a>** `Vendor` `TypeScript` — Validate, generate and read XRechnung, ZUGFeRD, Factur-X, French EN 16931 and Peppol BIS e-invoices against the official rules, with a plain-language explanation for every business-rule finding. (<a href="https://github.com/normapi-com/mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `e-invoicing` `xrechnung` `zugferd` `peppol` `en16931`
 - **<a href="https://github.com/nowork-studio/NotFair" target="_blank" rel="noopener noreferrer">NotFair</a>** `TypeScript` — Open-source Claude Code agent skills for SEO, GEO, Google Ads, and Meta Ads, connecting to live data via Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP.  
   `seo` `google-ads` `meta-ads` `marketing`
 - **<a href="https://novicheck.com/api" target="_blank" rel="noopener noreferrer">NoviCheck</a>** `Vendor` `Other` — Remote MCP server with on-chain rug alarms for Pump.fun and Flap tokens (first-block bundles, linked wallet clusters, volume bots, dev sells), real versus fake volume, and evidence-backed labels for Solana wallets. (<a href="https://github.com/b-turi/novicheck-api" target="_blank" rel="noopener noreferrer">source</a>)  

@@ -20699,6 +20699,41 @@
     "backing": "vendor"
   },
   {
+    "name": "NormAPI",
+    "url": "https://normapi.com/en/docs/mcp",
+    "description": "Validate, generate and read XRechnung, ZUGFeRD, Factur-X, French EN 16931 and Peppol BIS e-invoices against the official rules, with a plain-language explanation for every business-rule finding.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "NormAPI",
+    "tags": [
+      "e-invoicing",
+      "xrechnung",
+      "zugferd",
+      "peppol",
+      "en16931"
+    ],
+    "repository": "https://github.com/normapi-com/mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@normapi/mcp"
+    },
+    "endpoints": {
+      "streamableHttp": "https://normapi.com/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key",
+      "oauth"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "CaffeineIQ",
     "url": "https://getcaffeineiq.com/mcp/",
     "description": "Free, read-only caffeine lookup for about 10,000 drinks, foods and supplements from brand, USDA and DailyMed sources, with side-by-side comparisons and the latest time to have caffeine before bed.",
