@@ -4,7 +4,7 @@
 
 Analytics platforms, monitoring, and business intelligence tooling.
 
-278 servers.
+279 servers.
 
 - **<a href="https://github.com/10ml-com/perfume-finder-mcp" target="_blank" rel="noopener noreferrer">10ML Perfume Finder</a>** `Vendor` `Other` — Free perfume knowledge for AI assistants: notes, accords and families for 6,000+ perfumes, similar scents and decant prices. Remote, read-only, no key.  
   `perfume` `fragrance` `reference-data` `remote`
@@ -426,6 +426,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `seo` `keywords` `backlinks` `rank-tracking` `remote`
 - **<a href="https://github.com/robot-speed/mcp" target="_blank" rel="noopener noreferrer">Robot Speed</a>** `Vendor` `TypeScript` — SEO tools for AI agents: audits, Core Web Vitals, keywords, AI visibility, traffic, backlinks, and CMS publishing.  
   `seo` `analytics` `keywords` `content`
+- **<a href="https://www.runsby.ai/mcp/" target="_blank" rel="noopener noreferrer">RunsBy.ai</a>** `Vendor` `Python` — Read-only MCP server with 7 tools for querying 244 tracked AI businesses, verified open-dashboard revenue vs. founder-reported figures, benchmarks, and A0-A5 autonomy grades (CC BY 4.0). (<a href="https://github.com/TommyTurboTech/runsby-open-data" target="_blank" rel="noopener noreferrer">source</a>)  
+  `ai-businesses` `revenue` `benchmarks` `open-data` `remote`
 - **<a href="https://www.scento.com/developers" target="_blank" rel="noopener noreferrer">Scento Perfume API</a>** `Vendor` `Other` — Perfume knowledge for AI assistants: 1,400+ designer and niche perfumes with notes and families, 400+ raw materials, similar scents. Remote, read-only, no key.  
   `perfume` `fragrance` `reference-data` `remote`
 - **<a href="https://github.com/nateslabach/scoopkit-mcp" target="_blank" rel="noopener noreferrer">Scoopkit</a>** `Vendor` `Python` — Hosted AI-industry news server: returns each story once as a taxonomy-classified event with sources and correction history; no key needed to start, Pro adds semantic search.  
