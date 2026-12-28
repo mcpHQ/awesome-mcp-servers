@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-435 servers.
+436 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -406,6 +406,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `travel` `hotels` `pets` `dogs` `remote`
 - **<a href="https://developers.hubspot.com/docs/apps/developer-platform/build-apps/integrate-with-the-remote-hubspot-mcp-server" target="_blank" rel="noopener noreferrer">HubSpot MCP Server</a>** `Vendor` `TypeScript` — Access HubSpot contacts, deals, and marketing automation data.  
   `crm` `marketing` `sales`
+- **<a href="https://github.com/harbourlark/hyperliquid-api-mcp" target="_blank" rel="noopener noreferrer">Hyperliquid API MCP Server</a>** `TypeScript` — Read-only TypeScript MCP server for Hyperliquid market data: mid prices, L2 order books, perp summaries, funding history, predicted funding, candles, recent trades and public account state. No API key needed.  
+  `hyperliquid` `crypto` `market-data` `trading` `read-only`
 - **<a href="https://apify.com/apifmcpfactory/iban-validator" target="_blank" rel="noopener noreferrer">IBAN Validator</a>** `Other` — Bulk-check IBAN checksums and country structures for customer or supplier payment review.  
   `iban` `banking` `remote`
 - **<a href="https://inboxesim.com/mcp-docs" target="_blank" rel="noopener noreferrer">Inbox eSIM</a>** `Vendor` `TypeScript` — Find travel eSIM plans for about 200 places, compare brands' prices, check a phone for eSIM support and get a checkout link the traveller pays on.  
