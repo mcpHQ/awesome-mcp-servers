@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1983 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1984 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -11228,6 +11228,21 @@ Social media MCP server: write posts in a brand's voice, generate short video, a
 - Transport: streamable-http
 - Auth: oauth, api-key
 - Streamable HTTP endpoint: https://www.socialfaktory.com/mcp
+
+### Sophiie
+
+Official hosted MCP server for trade and service businesses to read FAQs, services, leads, inquiries, appointments, and team details, and manage leads or archive inquiries via OAuth.
+
+- URL: https://docs.sophiie.ai/docs/guides/mcp
+- Language: Other
+- Provider: Sophiie AI Pty Ltd
+- Backing: vendor
+- Tags: home-services, leads, appointments, remote
+- Category: Communication and Productivity
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://api.sophiie.ai/mcp
 
 ### Spaces
 
