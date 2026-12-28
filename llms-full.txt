@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1983 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1984 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -12194,6 +12194,21 @@ Looks up whether an AI agent can really use a software product (sign-up, API key
 - Transport: streamable-http
 - Auth: none
 - Streamable HTTP endpoint: https://agentdrives.com/api/mcp
+
+### AgentFirmware
+
+Remote MCP server that gives AI agents one-use tools: it builds a tool from ready-made parts, runs it once in a sandbox, returns the answer with a receipt, and throws the tool away.
+
+- URL: https://agentfirmware.com/connect
+- Language: Other
+- Provider: PromptFluid
+- Backing: vendor
+- Tags: ai-agents, tools, receipts, remote
+- Category: AI, Agents, and Memory
+- Pricing: free
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://agentfirmware.com/mcp
 
 ### Agentik
 

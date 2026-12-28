@@ -4,7 +4,7 @@
 
 LLM bridges, agent orchestration, RAG, and persistent memory layers.
 
-191 servers.
+192 servers.
 
 - **<a href="https://docs.60db.ai/mcp-server/introduction" target="_blank" rel="noopener noreferrer">60db MCP</a>** `Vendor` `TypeScript` — Text-to-speech, speech-to-text with speaker diarization, voice cloning, persistent agent memory with document upload, and usage tracking for the 60db voice AI platform. (<a href="https://github.com/60db-ai/mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `voice` `text-to-speech` `speech-to-text` `memory` `remote`
@@ -26,6 +26,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `memory` `remote` `oauth`
 - **<a href="https://agentdrives.com/data#mcp" target="_blank" rel="noopener noreferrer">AgentDrives</a>** `Vendor` `TypeScript` — Looks up whether an AI agent can really use a software product (sign-up, API key, the core tasks, paying, leaving), with levels 0 to 5 from real agent test drives.  
   `agents` `directory` `saas` `remote`
+- **<a href="https://agentfirmware.com/connect" target="_blank" rel="noopener noreferrer">AgentFirmware</a>** `Vendor` `Other` — Remote MCP server that gives AI agents one-use tools: it builds a tool from ready-made parts, runs it once in a sandbox, returns the answer with a receipt, and throws the tool away.  
+  `ai-agents` `tools` `receipts` `remote`
 - **<a href="https://www.agentik.cc" target="_blank" rel="noopener noreferrer">Agentik</a>** `Vendor` `Other` — Hosted MCP gateway that connects Claude, ChatGPT, Codex and Cursor to tools from 165 providers through one connection, with the price shown before each call, billed at the provider's price from one prepaid balance.  
   `gateway` `hosted` `remote` `oauth` `pay-per-call`
 - **<a href="https://github.com/emirhannavdar/AgentMemory" target="_blank" rel="noopener noreferrer">AgentMemory</a>** `Python` — Local-first SQLite/FTS5 project memory and Git Intelligence stdio MCP server for coding agents, offering SHA-256-verified decisions, Error Memory, session checkpoints, Decision Guardrails, historical file risk, and diff preflight checks.  
