@@ -53,6 +53,10 @@
         "backing": "vendor"
       },
       {
+        "name": "ContentOS",
+        "backing": "vendor"
+      },
+      {
         "name": "CPA Brain",
         "backing": "vendor"
       },

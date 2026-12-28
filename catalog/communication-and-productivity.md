@@ -4,7 +4,7 @@
 
 Integrate chat, email, calendars, and team collaboration tools.
 
-273 servers.
+274 servers.
 
 - **<a href="https://github.com/radres/call-me" target="_blank" rel="noopener noreferrer">/call-me</a>** `Python` — Hosted MCP server that rings the user's iPhone, reads the agent's question aloud and returns the spoken answer as text; it can also text. Needs the /call-me iPhone app (paid subscription).  
   `phone-call` `voice` `notifications` `human-in-the-loop` `ios`
@@ -88,6 +88,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `website-builder` `seo` `cms` `remote`
 - **<a href="https://constructable.ai/api-docs/mcp" target="_blank" rel="noopener noreferrer">Constructable</a>** `Vendor` `Ruby` — Hosted MCP server for Constructable construction management: read and update a general contractor's projects, RFIs, submittals, drawings, and daily logs.  
   `construction` `project-management` `graphql` `remote`
+- **<a href="https://trycos.ai/docs/mcp" target="_blank" rel="noopener noreferrer">ContentOS</a>** `Vendor` `TypeScript` — Plan, draft and schedule LinkedIn and X posts and review engagement in a ContentOS workspace. (<a href="https://github.com/Ada-The-AI-Secretary-For-Phones/contentos-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `linkedin` `social-media` `analytics` `scheduling`
 - **<a href="https://cooperemail.com/docs/mcp" target="_blank" rel="noopener noreferrer">Cooper Email</a>** `Vendor` `TypeScript` — Gives AI agents their own email inbox: send, read, reply, and wait for the next message or a sign-up code over a hosted MCP server. API key or OAuth; free tier.  
   `email` `inbox` `agents` `otp` `remote`
 - **<a href="https://crispy.sh" target="_blank" rel="noopener noreferrer">Crispy</a>** `TypeScript` — Hosted LinkedIn MCP server. Sign in with OAuth, or use a Bearer API key. Search people and companies, read profile and company data, and send and read messages.  

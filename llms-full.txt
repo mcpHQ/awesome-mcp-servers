@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1983 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1984 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -8595,6 +8595,21 @@ Hosted MCP server for Constructable construction management: read and update a g
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://api.constructable.ai/mcp
+
+### ContentOS
+
+Plan, draft and schedule LinkedIn and X posts and review engagement in a ContentOS workspace.
+
+- URL: https://trycos.ai/docs/mcp
+- Language: TypeScript
+- Provider: ContentOS
+- Backing: vendor
+- Tags: linkedin, social-media, analytics, scheduling
+- Category: Communication and Productivity
+- Repository: https://github.com/Ada-The-AI-Secretary-For-Phones/contentos-mcp
+- Transport: streamable-http
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://trycos.ai/api/mcp
 
 ### Cooper Email
 
