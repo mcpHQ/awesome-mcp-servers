@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-435 servers.
+436 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -94,6 +94,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `australia` `compliance` `abn` `gst` `privacy-act`
 - **<a href="https://www.autotouch.ai/docs/api/connect-chatgpt-claude" target="_blank" rel="noopener noreferrer">Autotouch AI</a>** `Vendor` `Python` — Outbound harness for sales teams: find your best accounts and prospects showing intent, research and enrich them, and run sequences and tasks from any MCP client.  
   `sales` `outbound` `prospecting` `crm` `remote`
+- **<a href="https://autovella.com/knowledge-base/connecting-claude-chatgpt-grok-and-gemini-to-autovella" target="_blank" rel="noopener noreferrer">Autovella MCP Server</a>** `Vendor` `Other` — Hosted server for Autovella accounts that reads and updates projects, CRM records, timesheets and invoices. (<a href="https://github.com/yashaswigarg-tech/autovella-mcp-registry" target="_blank" rel="noopener noreferrer">source</a>)  
+  `project-management` `crm` `timesheets` `invoicing`
 - **<a href="https://github.com/AwardTravelFinder/mcp" target="_blank" rel="noopener noreferrer">Award Travel Finder</a>** `Vendor` `Other` — Search award flight availability and points pricing across 27 airlines and 23 loyalty programs from any MCP client.  
   `travel` `flights` `airlines` `award-travel` `points`
 - **<a href="https://www.awardclaw.com/mcp" target="_blank" rel="noopener noreferrer">AwardClaw Points Data</a>** `Vendor` `Other` — Free, read-only US credit card welcome offer history, live transfer bonuses, every transfer bonus since 2016, and transfer partners with ratios for Chase, Amex, Citi, Capital One, Bilt and Wells Fargo. (<a href="https://github.com/williamhsu/awardclaw-points-data-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
