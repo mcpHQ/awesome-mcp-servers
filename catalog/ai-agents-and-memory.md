@@ -4,7 +4,7 @@
 
 LLM bridges, agent orchestration, RAG, and persistent memory layers.
 
-191 servers.
+192 servers.
 
 - **<a href="https://docs.60db.ai/mcp-server/introduction" target="_blank" rel="noopener noreferrer">60db MCP</a>** `Vendor` `TypeScript` — Text-to-speech, speech-to-text with speaker diarization, voice cloning, persistent agent memory with document upload, and usage tracking for the 60db voice AI platform. (<a href="https://github.com/60db-ai/mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `voice` `text-to-speech` `speech-to-text` `memory` `remote`
@@ -88,6 +88,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `memory` `session-history` `coding-agents` `sqlite` `local-first`
 - **<a href="https://github.com/ColdStack-dev/coldstack" target="_blank" rel="noopener noreferrer">ColdMemory</a>** `Vendor` `Python` — Local-first, zero-dependency Python MCP memory server for plain Markdown notes and Obsidian vaults with live file:line citations, keyed decision overrides, secret redaction, and instant rm forget.  
   `memory` `markdown` `obsidian` `local` `knowledge-base`
+- **<a href="https://www.contextely.com" target="_blank" rel="noopener noreferrer">Contextely</a>** `Vendor` `TypeScript` — Company knowledge over MCP, with per-person access controls and source freshness checks for AI agents. (<a href="https://github.com/maxbeech/contextely" target="_blank" rel="noopener noreferrer">source</a>)  
+  `company-knowledge` `agent-memory` `remote` `oauth`
 - **<a href="https://contextnest.ai" target="_blank" rel="noopener noreferrer">ContextNest MCP Server</a>** `Vendor` `TypeScript` — Reads versioned, approved Markdown knowledge from a ContextNest nest, with approvals on changes. (<a href="https://github.com/PromptOwl/ContextNest" target="_blank" rel="noopener noreferrer">source</a>)  
   `context` `memory` `knowledge-base` `governance`
 - **<a href="https://github.com/contextstream/mcp-server" target="_blank" rel="noopener noreferrer">ContextStream</a>** `Vendor` `TypeScript` — Shared project memory that both developers and AI agents read and write across Cursor, Claude Code, Codex, Grok, Windsurf and the rest.  
