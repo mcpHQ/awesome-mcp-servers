@@ -38328,6 +38328,38 @@
     "backing": "community"
   },
   {
+    "name": "ArchLang",
+    "url": "https://github.com/ChanMeng666/archlang",
+    "description": "Open-source floor-plan DSL and MCP server (hosted at https://mcp.archlang.uk/mcp or stdio via @chanmeng666/archlang-mcp) that compiles plain-text .arch files into dimensioned SVGs and runs layout/clearance checks.",
+    "category": "utilities-and-examples",
+    "language": "TypeScript",
+    "provider": "Community",
+    "tags": [
+      "floor-plans",
+      "architecture",
+      "svg",
+      "remote"
+    ],
+    "repository": "https://github.com/ChanMeng666/archlang",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@chanmeng666/archlang-mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.archlang.uk/mcp"
+    },
+    "backing": "community"
+  },
+  {
     "name": "ClipLink MCP",
     "url": "https://apps.xfeixie.com/cliplink/",
     "description": "Turn authorized Douyin and WeChat Channels share links into downloadable MP4 files and return a direct media URL.",

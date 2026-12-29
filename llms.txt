@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 2014 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 2015 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1938,6 +1938,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Alloy MCP](https://github.com/argonrobotics-ai/alloy): Lets coding agents build and run multi-material physics simulations (rigid robots, cloth, soft bodies, sand and liquids) through local stdio tools via the alloy mcp command. (Python, vendor)
 - [Anyquery](https://github.com/julien040/anyquery): Query 40+ apps and databases with SQL from a single local binary. (Go)
 - [Appy Smart Links](https://appy.to/docs/mcp): Create and edit device-aware smart links and inspect click analytics from MCP clients; install attribution requires an Enterprise plan. (Go, vendor)
+- [ArchLang](https://github.com/ChanMeng666/archlang): Open-source floor-plan DSL and MCP server (hosted at https://mcp.archlang.uk/mcp or stdio via @chanmeng666/archlang-mcp) that compiles plain-text .arch files into dimensioned SVGs and runs layout/clearance checks. (TypeScript)
 - [Arteon Tools](https://arteontools.com/ai-assistants): Hosted read-only server that converts units, counts words, scores readability, checks WCAG contrast and converts colors and Roman numerals. (TypeScript, vendor)
 - [Ascendant Chart](https://ascendantchart.com/connect?utm_source=mcphq&utm_medium=directory): Astrology calculators: birth chart, transits, synastry, Vedic, returns and astrocartography. (Other, vendor)
 - [AskingFate](https://askingfate.com/mcp-integration): Deterministic Western, Vedic (Lahiri), Chinese BaZi (true solar time), and Thai Suriyayat astrology charts on a NASA JPL DE440s ephemeris plus 78-card Rider-Waite tarot, synastry, and auspicious calendars. (Other, vendor)
