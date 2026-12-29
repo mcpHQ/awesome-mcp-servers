@@ -57,6 +57,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Gameprijs.nl",
+        "backing": "vendor"
+      },
+      {
         "name": "Hitet",
         "backing": "vendor"
       },
