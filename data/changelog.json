@@ -105,6 +105,10 @@
         "backing": "vendor"
       },
       {
+        "name": "runnerID by Torchrunner",
+        "backing": "vendor"
+      },
+      {
         "name": "SafeSlice",
         "backing": "vendor"
       },

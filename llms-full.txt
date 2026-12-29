@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1983 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1984 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -20405,6 +20405,22 @@ Official hosted MCP server for Resync team secrets on OpenBao: list projects, en
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://app.resyncsecrets.com/api/mcp
+
+### runnerID by Torchrunner
+
+runnerID by Torchrunner is cross-platform agent identity for AI browser agents: it logs the agent in, catches the code, keeps the session and asks the owner before anything risky.
+
+- URL: https://runnerid.torchrunner.ai/
+- Language: Other
+- Provider: Torchrunner, Inc.
+- Backing: vendor
+- Tags: identity, authentication, credentials, browser-agents, remote
+- Category: Security and Identity
+- Repository: https://github.com/runnerid/runnerid-mcp
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: api-key, oauth
+- Streamable HTTP endpoint: https://api.runnerid.torchrunner.ai/mcp
 
 ### SafeToCall
 
