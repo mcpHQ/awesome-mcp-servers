@@ -21916,6 +21916,33 @@
     "backing": "vendor"
   },
   {
+    "name": "Surfacing Feelings",
+    "url": "https://surfacingapp.com/mcp.html",
+    "description": "Helps people name what they feel with 859 feeling words and 544 body sensations in 60 languages, plus report layouts for 47 mental health conditions; read-only and stores nothing.",
+    "category": "utilities-and-examples",
+    "language": "JavaScript",
+    "provider": "Knight Developers",
+    "tags": [
+      "mental-health",
+      "feelings",
+      "vocabulary",
+      "i18n",
+      "remote"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/ckmoonunit/surfacing-feelings-mcp",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.surfacingapp.com/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Forthcast Inventory",
     "url": "https://www.forthcast.io/",
     "description": "Shopify inventory demand forecasting, reorder points, safety stock, and purchase-order planning remote MCP server.",
