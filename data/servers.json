@@ -19773,6 +19773,39 @@
     "backing": "vendor"
   },
   {
+    "name": "Levea AI Video Editor",
+    "url": "https://github.com/brajendrak00068/agentic-ai-video-production",
+    "description": "Hosted video editor for AI agents: cuts, captions, vertical reframes, color, motion graphics and MP4 export, with rendered preview frames.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "Levea",
+    "tags": [
+      "video-editing",
+      "captions",
+      "remote",
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.livecore.ai/api/v1/misc/mcp"
+    },
+    "repository": "https://github.com/brajendrak00068/agentic-ai-video-production",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "levea-mcp-server"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "SanctionsKit Developer MCP",
     "url": "https://www.sanctionskit.com/resources/mcp",
     "description": "Public SanctionsKit documentation, API schemas, and request validation, with authenticated synthetic sandbox tools for building sanctions screening integrations.",
