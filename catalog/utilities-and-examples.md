@@ -4,7 +4,7 @@
 
 Helpful utilities, templates, and starter servers for learning MCP.
 
-133 servers.
+134 servers.
 
 - **<a href="https://www.npmjs.com/package/@500toolbox/mcp" target="_blank" rel="noopener noreferrer">500Toolbox</a>** `Vendor` `JavaScript` — Hosted MCP server exposing 30 tools for PDF and image processing, file and data conversion, web and SEO checks, text and developer utilities, and calculators.  
   `pdf` `image-processing` `file-conversion` `seo` `calculators`
@@ -30,6 +30,8 @@ Helpful utilities, templates, and starter servers for learning MCP.
   `astrology` `tarot` `bazi` `ephemeris`
 - **<a href="https://actnow.dev/audiosmith" target="_blank" rel="noopener noreferrer">AudioSmith</a>** `Go` — Local Apple Silicon (MLX) macOS app and built-in MCP server for text-to-speech, voice cloning, multi-speaker stories, audiobooks, dubbing, and transcription. (<a href="https://github.com/hehehai/AudioSmith" target="_blank" rel="noopener noreferrer">source</a>)  
   `tts` `voice-cloning` `audio` `transcription` `macos`
+- **<a href="https://github.com/bazibrief/bazi-brief-mcp" target="_blank" rel="noopener noreferrer">BaZi Brief MCP</a>** `Vendor` `TypeScript` — Calculates traditional Four Pillars (BaZi) charts corrected to true solar time using longitude, the equation of time and historical IANA time-zone/DST rules, and compares clock-time and corrected pillars.  
+  `bazi` `four-pillars` `true-solar-time` `calendar`
 - **<a href="https://biggervs.com/.well-known/mcp.json" target="_blank" rel="noopener noreferrer">Bigger vs Measurements</a>** `Vendor` `TypeScript` — Search real-world dimensions, read the original measurement source and scope, or compare two objects using published data.  
   `measurements` `dimensions` `comparison` `remote`
 - **<a href="https://github.com/bimproxy/bimproxy-mcp" target="_blank" rel="noopener noreferrer">BIMproxy</a>** `Vendor` `C#` — Read, model and document the Autodesk Revit model open on Windows, with anonymization on by default and every write verified and undoable.  
