@@ -101,6 +101,10 @@
         "backing": "vendor"
       },
       {
+        "name": "ReSeorch.AI",
+        "backing": "vendor"
+      },
+      {
         "name": "Riffkit",
         "backing": "vendor"
       },
