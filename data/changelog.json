@@ -21,6 +21,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Attify",
+        "backing": "vendor"
+      },
+      {
         "name": "AuthFix",
         "backing": "vendor"
       },
