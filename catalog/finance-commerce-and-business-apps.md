@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-435 servers.
+436 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -826,6 +826,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `travel` `tours` `kamchatka` `booking` `remote`
 - **<a href="https://www.versabot.co/mcp-server" target="_blank" rel="noopener noreferrer">Versabot</a>** `Vendor` `Other` — Official hosted server for Versabot, a marketing workspace for small businesses and agencies: check leads and revenue by source, read funnel reports, draft social posts, build landing pages and start A/B tests. (<a href="https://github.com/tcmartin/versabot-agents" target="_blank" rel="noopener noreferrer">source</a>)  
   `marketing` `crm` `social-media` `remote` `oauth`
+- **<a href="https://vitela.ai/en/mcp/" target="_blank" rel="noopener noreferrer">Vitela</a>** `Vendor` `TypeScript` — Remote MCP server (streamable HTTP) with the annual accounts of more than 25,000 companies in about 120 countries, from official filings: income statement, balance sheet, cash flow, ratios, rankings and comparisons, in euros. (<a href="https://github.com/alfonsoguv/vitela-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `finance` `annual-accounts` `xbrl` `companies` `remote`
 - **<a href="https://www.vlaander.com/llms.txt" target="_blank" rel="noopener noreferrer">Vlaander engine catalogue</a>** `Vendor` `Other` — Read-only catalogue of Vlaander LTD's source-code engines: list engines, read prices, evidence and licence terms, and get a free 24-hour quote. No key needed.  
   `catalogue` `licensing` `source-code` `pricing` `remote`
 - **<a href="https://github.com/voidly-ai/pay-mcp" target="_blank" rel="noopener noreferrer">Voidpay Marketplace MCP</a>** `Vendor` `TypeScript` — Find services and storefronts on Voidly's hosted marketplace for AI-agent services and prepare checkout links that the owner reviews and approves in their own browser; the connector never signs, pays or holds keys.  

@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1983 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1984 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -27022,6 +27022,22 @@ Official hosted server for Versabot, a marketing workspace for small businesses 
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://www.versabot.co/api/growth/v2/mcp
+
+### Vitela
+
+Remote MCP server (streamable HTTP) with the annual accounts of more than 25,000 companies in about 120 countries, from official filings: income statement, balance sheet, cash flow, ratios, rankings and comparisons, in euros.
+
+- URL: https://vitela.ai/en/mcp/
+- Language: TypeScript
+- Provider: Vitela
+- Backing: vendor
+- Tags: finance, annual-accounts, xbrl, companies, remote
+- Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/alfonsoguv/vitela-mcp
+- Pricing: free
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://vitela.ai/mcp
 
 ### Vlaander engine catalogue
 

@@ -29864,6 +29864,33 @@
     "backing": "vendor"
   },
   {
+    "name": "Vitela",
+    "url": "https://vitela.ai/en/mcp/",
+    "description": "Remote MCP server (streamable HTTP) with the annual accounts of more than 25,000 companies in about 120 countries, from official filings: income statement, balance sheet, cash flow, ratios, rankings and comparisons, in euros.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "Vitela",
+    "tags": [
+      "finance",
+      "annual-accounts",
+      "xbrl",
+      "companies",
+      "remote"
+    ],
+    "repository": "https://github.com/alfonsoguv/vitela-mcp",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://vitela.ai/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Stripe MCP Server",
     "url": "https://docs.stripe.com/mcp",
     "description": "Official Stripe server for payments, customers, subscriptions, and Stripe docs.",
