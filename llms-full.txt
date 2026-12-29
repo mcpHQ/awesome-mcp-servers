@@ -28760,6 +28760,22 @@ Hosted MCP server for making a personalized illustrated book in a chat, with the
 - Verified: 2026-12-19
 - Streamable HTTP endpoint: https://papergarden.ai/mcp
 
+### Parkawhile
+
+Street parking in Sydney, Australia: how long a car can stay, what the meter costs, when a clearway starts, and what an NSW parking sign means.
+
+- URL: https://parkawhile.app/parking/chatgpt-and-claude/
+- Language: TypeScript
+- Provider: Parkawhile
+- Backing: vendor
+- Tags: parking, maps, travel, sydney, remote
+- Category: Utilities and Examples
+- Repository: https://github.com/Merkost/sydney-parking
+- Pricing: free
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://parkawhile.app/mcp
+
 ### Patzer
 
 Read-only local MCP server for a self-hosted Patzer instance: list your saved chess games, read game details with the bundled Stockfish analysis, and fetch an existing review.

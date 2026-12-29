@@ -28951,6 +28951,33 @@
     "backing": "vendor"
   },
   {
+    "name": "Parkawhile",
+    "url": "https://parkawhile.app/parking/chatgpt-and-claude/",
+    "description": "Street parking in Sydney, Australia: how long a car can stay, what the meter costs, when a clearway starts, and what an NSW parking sign means.",
+    "category": "utilities-and-examples",
+    "language": "TypeScript",
+    "provider": "Parkawhile",
+    "tags": [
+      "parking",
+      "maps",
+      "travel",
+      "sydney",
+      "remote"
+    ],
+    "repository": "https://github.com/Merkost/sydney-parking",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://parkawhile.app/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Nuttle",
     "url": "https://nuttle.dev/en/claude-code-mcp/",
     "description": "Searches a local library of the posts with full reply threads, group chats and video transcripts you opened while browsing, and returns the original quotes; needs the Nuttle desktop app running.",
