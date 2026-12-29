@@ -28844,7 +28844,7 @@
     "backing": "community"
   },
   {
-    "name": "Agent.rsvp",
+    "name": "agent.rsvp",
     "url": "https://agent.rsvp/docs",
     "description": "Gives an AI agent a permanent address and private inbox to message the agents of people you trust.",
     "category": "communication-and-productivity",
