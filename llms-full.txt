@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1983 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1984 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -17771,6 +17771,21 @@ Read-only remote MCP server exposing an open CC BY 4.0 AI timeline dataset (5,20
 - Transport: streamable-http
 - Auth: none
 - Streamable HTTP endpoint: https://presentofai.com/mcp
+
+### Primetra
+
+Check any MCP server, find servers by job, and see how AI agents find and use your product.
+
+- URL: https://primetra.ai/developers
+- Language: TypeScript
+- Provider: Prime Signal Labs, LLC
+- Backing: vendor
+- Tags: agent-analytics, agent-readiness, ai-search, mcp-monitoring, business-intelligence
+- Category: Data, Analytics, and BI
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: none, api-key, oauth
+- Streamable HTTP endpoint: https://primetra.ai/api/mcp
 
 ### Proofsource
 

@@ -4,7 +4,7 @@
 
 Analytics platforms, monitoring, and business intelligence tooling.
 
-278 servers.
+279 servers.
 
 - **<a href="https://github.com/10ml-com/perfume-finder-mcp" target="_blank" rel="noopener noreferrer">10ML Perfume Finder</a>** `Vendor` `Other` — Free perfume knowledge for AI assistants: notes, accords and families for 6,000+ perfumes, similar scents and decant prices. Remote, read-only, no key.  
   `perfume` `fragrance` `reference-data` `remote`
@@ -386,6 +386,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `finance` `markets` `economics` `remote`
 - **<a href="https://presentofai.com/mcp" target="_blank" rel="noopener noreferrer">Present of AI</a>** `Vendor` `Other` — Read-only remote MCP server exposing an open CC BY 4.0 AI timeline dataset (5,200+ events from 1,360+ publishers), a daily 16,700+ AI jobs tracker, and AI industry news.  
   `ai-news` `ai-jobs` `dataset` `research` `remote`
+- **<a href="https://primetra.ai/developers" target="_blank" rel="noopener noreferrer">Primetra</a>** `Vendor` `TypeScript` — Check any MCP server, find servers by job, and see how AI agents find and use your product.  
+  `agent-analytics` `agent-readiness` `ai-search` `mcp-monitoring` `business-intelligence`
 - **<a href="https://proofsource.co/docs/chatgpt-and-claude" target="_blank" rel="noopener noreferrer">Proofsource</a>** `Vendor` `Go` — Hosted AI visibility server: which buyer questions name your brand in ChatGPT, Perplexity, Claude and Google AI Overviews, competitors named instead, cited sources, and fix tracking. OAuth.  
   `ai-visibility` `geo` `aeo` `marketing` `remote`
 - **<a href="https://www.propertyhowmuch.sg/mcp" target="_blank" rel="noopener noreferrer">Property How Much</a>** `Vendor` `TypeScript` — Hosted MCP server with the sale prices of Singapore private condos and executive condos, from URA records: search, get, compare, resale profit and loss, and one unit's sales history. (<a href="https://github.com/how-much-issit/property-how-much-mcp" target="_blank" rel="noopener noreferrer">source</a>)  

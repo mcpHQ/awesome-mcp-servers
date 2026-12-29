@@ -16445,6 +16445,34 @@
     "backing": "vendor"
   },
   {
+    "name": "Primetra",
+    "url": "https://primetra.ai/developers",
+    "description": "Check any MCP server, find servers by job, and see how AI agents find and use your product.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "Prime Signal Labs, LLC",
+    "tags": [
+      "agent-analytics",
+      "agent-readiness",
+      "ai-search",
+      "mcp-monitoring",
+      "business-intelligence"
+    ],
+    "backing": "vendor",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://primetra.ai/api/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key",
+      "oauth"
+    ]
+  },
+  {
     "name": "AutoCat Scan",
     "url": "https://autocatsol.com/mcp",
     "description": "Read-only Solana token risk checks over stdio: mint and freeze authority, holder concentration, liquidity and the RugCheck score, with no API key or wallet connection.",
