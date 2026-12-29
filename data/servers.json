@@ -6038,6 +6038,34 @@
     "backing": "vendor"
   },
   {
+    "name": "Veselo AI",
+    "url": "https://veselo.ai/connect",
+    "description": "Remote MCP server connecting AI clients to 205 models across LLMs, video, image, TTS, STT, music, embeddings, and rerank via OAuth 2.1 or API key.",
+    "category": "ai-agents-and-memory",
+    "language": "Other",
+    "provider": "Veselo AI",
+    "tags": [
+      "multimodal",
+      "llm",
+      "video",
+      "audio",
+      "remote"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/KOLAYDER69/veselo-ai",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://veselo.ai/mcp"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "Markovo",
     "url": "https://github.com/fisher-byte/markovo",
     "description": "Convert PDF, DOCX, PPTX, XLSX and authorized public HTTPS pages into clean Markdown for agent context; hosted Streamable HTTP with OAuth 2.1 plus sandboxed local stdio.",
