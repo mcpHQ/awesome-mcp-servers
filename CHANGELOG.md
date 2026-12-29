@@ -6,11 +6,11 @@ Weekly notes for protocol and vendor servers added to the catalog, and for every
 
 2026-12-28 to 2027-01-03
 
-Added 0 protocol and 60 vendor servers. Removed 0.
+Added 0 protocol and 61 vendor servers. Removed 0.
 
 ### New vendor servers
 
-60 vendor servers: Alertadata, Allgas, Amply, Ascendant Chart, Attify, AuthFix, B2B Influencers, Backify, BaZi Brief MCP, BIMproxy, Bitpont, Browser.lol, BrowserGPT Agent by Nova (CIVAI), Cape, CheckDomainRating.com, CipherHouse x402 Payer Classifier, Code Interpreter Agent by Nova (CIVAI), Comando1 ERP, CPA Brain, Datapipe, Firmowid, HARD, Hitet, JevModel MCP, Levea AI Video Editor, Lobu, Maestro B2B Ad Library, Mario Radar, Marly Studio, MyHandReading Palmistry, Nano Banana MCP by Ace Data Cloud, NeoMundi Measurement MCP, Offhand MCP, Owbase, Panawe, Pileby, QuickAds, RefinKit, ReplyNodes, ReviewCensus, Riffkit, SafeSlice, Shopbo, Skinify, SkipCalls, Spotify Data, SpriteAI MCP Server, SupaSEO MCP, Taijora BaZi, Tickwire for MetaTrader, TournamentStudio, TraceKeel, TranscriptFetch, UpWill, Velio Labs FIX Validator, Veselo AI, VisualMade, WhatsApp Data API, WorldMoney Board, ZecBlock
+61 vendor servers: Alertadata, Allgas, Amply, Ascendant Chart, Attify, AuthFix, B2B Influencers, Backify, BaZi Brief MCP, BIMproxy, Bitpont, Browser.lol, BrowserGPT Agent by Nova (CIVAI), Cape, CheckDomainRating.com, CipherHouse x402 Payer Classifier, Code Interpreter Agent by Nova (CIVAI), Comando1 ERP, CPA Brain, Datapipe, Firmowid, HARD, Hitet, JevModel MCP, Levea AI Video Editor, Lobu, Maestro B2B Ad Library, Mario Radar, Marly Studio, MyHandReading Palmistry, Nano Banana MCP by Ace Data Cloud, NeoMundi Measurement MCP, Offhand MCP, Open Medical Reasoning MCP, Owbase, Panawe, Pileby, QuickAds, RefinKit, ReplyNodes, ReviewCensus, Riffkit, SafeSlice, Shopbo, Skinify, SkipCalls, Spotify Data, SpriteAI MCP Server, SupaSEO MCP, Taijora BaZi, Tickwire for MetaTrader, TournamentStudio, TraceKeel, TranscriptFetch, UpWill, Velio Labs FIX Validator, Veselo AI, VisualMade, WhatsApp Data API, WorldMoney Board, ZecBlock
 
 ## 2026-W51
 
