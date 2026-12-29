@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1983 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1984 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1318,6 +1318,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [TubeText Meta Ad Library & Video Ad Analyzer](https://github.com/LMSlay/tubetext-mcp/tree/main/registry/ad-intelligence): Facebook/Instagram ads from Meta Ad Library plus AI teardowns of Meta and YouTube video ads. Hosted on Apify (OAuth), pay per result. (Other, vendor)
 - [Twilio Jobs API](https://apify.com/apifmcpfactory/twilio-jobs-api): Collect Twilio job listings as JSON or CSV, with change detection and hiring reports. (Other)
 - [UPS Jobs API](https://apify.com/apifmcpfactory/ups-jobs-api): Collect UPS job listings as JSON or CSV, with change detection and hiring reports. (Other)
+- [UpvotePulse](https://upvotepulse.com/mcp/): Read-only public Reddit data MCP server for subreddit posts, nested comments, search, author snapshots, and saved monitor events (unaffiliated with Reddit, Inc.). (TypeScript, vendor)
 - [Vaneform](https://github.com/vaneform/vaneform-mcp): Hosted MCP for website traffic estimates, domain compare, registry facts and keyword briefs; API key required. (TypeScript, vendor)
 - [Variafy](https://www.variafy.com): Hosted MCP server that lets AI assistants read Meta Ads, Google Ads, Amazon Ads and GA4 results, match CRM payments to ads, and make Meta ad changes only after a preview and confirmation. (TypeScript, vendor)
 - [Verand](https://verand.ai/mcp): Your site's rankings, AI-answer visibility and compliance checks, plus drafts and fixes you approve, from any AI assistant. (TypeScript, vendor)
