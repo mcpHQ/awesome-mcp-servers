@@ -4,7 +4,7 @@
 
 Analytics platforms, monitoring, and business intelligence tooling.
 
-278 servers.
+279 servers.
 
 - **<a href="https://github.com/10ml-com/perfume-finder-mcp" target="_blank" rel="noopener noreferrer">10ML Perfume Finder</a>** `Vendor` `Other` — Free perfume knowledge for AI assistants: notes, accords and families for 6,000+ perfumes, similar scents and decant prices. Remote, read-only, no key.  
   `perfume` `fragrance` `reference-data` `remote`
@@ -510,6 +510,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `job-listings` `change-detection` `remote`
 - **<a href="https://apify.com/apifmcpfactory/ups-jobs-api" target="_blank" rel="noopener noreferrer">UPS Jobs API</a>** `Other` — Collect UPS job listings as JSON or CSV, with change detection and hiring reports.  
   `job-listings` `change-detection` `remote`
+- **<a href="https://upvotepulse.com/mcp/" target="_blank" rel="noopener noreferrer">UpvotePulse</a>** `Vendor` `TypeScript` — Read-only public Reddit data MCP server for subreddit posts, nested comments, search, author snapshots, and saved monitor events (unaffiliated with Reddit, Inc.). (<a href="https://github.com/upvotepulse/upvotepulse-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `reddit` `social-media` `monitoring` `research`
 - **<a href="https://github.com/vaneform/vaneform-mcp" target="_blank" rel="noopener noreferrer">Vaneform</a>** `Vendor` `TypeScript` — Hosted MCP for website traffic estimates, domain compare, registry facts and keyword briefs; API key required.  
   `traffic` `analytics` `seo` `remote` `api-key`
 - **<a href="https://www.variafy.com" target="_blank" rel="noopener noreferrer">Variafy</a>** `Vendor` `TypeScript` — Hosted MCP server that lets AI assistants read Meta Ads, Google Ads, Amazon Ads and GA4 results, match CRM payments to ads, and make Meta ad changes only after a preview and confirmation. (<a href="https://github.com/DenysVolynskyi/variafy-plugins" target="_blank" rel="noopener noreferrer">source</a>)  

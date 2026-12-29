@@ -23744,6 +23744,33 @@
     "backing": "community"
   },
   {
+    "name": "UpvotePulse",
+    "url": "https://upvotepulse.com/mcp/",
+    "description": "Read-only public Reddit data MCP server for subreddit posts, nested comments, search, author snapshots, and saved monitor events (unaffiliated with Reddit, Inc.).",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "UpvotePulse",
+    "tags": [
+      "reddit",
+      "social-media",
+      "monitoring",
+      "research"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/upvotepulse/upvotepulse-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://upvotepulse.com/mcp"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
     "name": "County X-Dates",
     "url": "https://countyxdates.com",
     "description": "Finds businesses whose insurance policy ends soon, with the current insurer and a call plan on every row, for commercial insurance agents.",
