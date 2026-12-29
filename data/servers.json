@@ -23767,7 +23767,7 @@
       "command": "node",
       "package": "nano-currency.js",
       "env": {
-        "NANO_RPC_URL": "https://your-nano-node.example/rpc"
+        "NANO_RPC_URL": "<your Nano node RPC URL>"
       }
     },
     "backing": "community"
