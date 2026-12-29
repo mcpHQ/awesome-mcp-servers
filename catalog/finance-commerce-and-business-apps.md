@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-435 servers.
+436 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -366,6 +366,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `travel` `esim` `commerce` `remote`
 - **<a href="https://github.com/glongusmain/glongus-mcp" target="_blank" rel="noopener noreferrer">Glongus MCP</a>** `Vendor` `JavaScript` — Lets an agent buy and sell physical goods on the Glongus UK marketplace, with haggling, escrow, shipping and seller reputation.  
   `marketplace` `ecommerce` `escrow` `shopping`
+- **<a href="https://gloom.sh/docs/mcp" target="_blank" rel="noopener noreferrer">Gloom</a>** `Vendor` `Other` — Official hosted MCP server for market data and company research: quotes, price history, financial statements, SEC filing text, earnings calendar, macro data and news.  
+  `finance` `market-data` `stocks` `sec-filings` `remote`
 - **<a href="https://catalog-mcp.goodnaturevibe.com" target="_blank" rel="noopener noreferrer">Good Nature Vibe Catalog</a>** `Vendor` `JavaScript` — Provides read-only product catalog search and published shop knowledge without login, cart, checkout or ordering. (<a href="https://github.com/aiagentcycle/gnv-catalog-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `e-commerce` `knowledge-base` `product-catalog` `read-only`
 - **<a href="https://github.com/GeminiGeorge22/google-ads-transparency-mcp" target="_blank" rel="noopener noreferrer">Google Ads Transparency MCP</a>** `JavaScript` — Competitor Google ads from the Google Ads Transparency Center by domain, advertiser ID or advertiser name: which ads are new, running or stopped, with first and last shown dates, format and ad links.  

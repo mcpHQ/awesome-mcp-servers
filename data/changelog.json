@@ -57,6 +57,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Gloom",
+        "backing": "vendor"
+      },
+      {
         "name": "Hitet",
         "backing": "vendor"
       },
