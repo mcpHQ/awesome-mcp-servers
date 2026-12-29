@@ -18649,6 +18649,32 @@
     "backing": "vendor"
   },
   {
+    "name": "SkipCalls",
+    "url": "https://skipcalls.com/for-agents",
+    "description": "Official hosted MCP server for managing a SkipCalls AI phone receptionist: calls, transcripts, contacts, greetings, business facts, texts, and one-time outbound calls.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "SkipCalls",
+    "tags": [
+      "phone-calls",
+      "receptionist",
+      "telephony",
+      "sms",
+      "remote"
+    ],
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://be.skipcalls.com/mcp"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Process Street MCP Server",
     "url": "https://github.com/process-street/process-street-mcp",
     "description": "Connect AI clients to Process Street workflows, workflow runs, tasks, users, data sets, and operational records.",
