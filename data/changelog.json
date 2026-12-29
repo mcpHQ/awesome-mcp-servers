@@ -137,6 +137,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Voice Infra",
+        "backing": "vendor"
+      },
+      {
         "name": "WorldMoney Board",
         "backing": "vendor"
       },

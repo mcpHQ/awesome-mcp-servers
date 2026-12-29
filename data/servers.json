@@ -27759,6 +27759,22 @@
     "backing": "vendor"
   },
   {
+    "name": "Voice Infra",
+    "url": "https://docs.miraiminds.co/connect-claude-chatgpt",
+    "description": "Official Voice Infra MCP server for building and testing AI phone agents in 10 Indian languages, running outbound calling campaigns and reading call transcripts.",
+    "category": "communication-and-productivity",
+    "language": "Other",
+    "provider": "Mirai Minds",
+    "tags": ["voice-ai", "phone-calls", "campaigns", "india", "remote"],
+    "repository": "https://github.com/infinite-inference/voice-infra-mcp",
+    "transport": ["streamable-http"],
+    "endpoints": {
+      "streamableHttp": "https://console.voice.miraiminds.co/mcp"
+    },
+    "auth": ["oauth"],
+    "backing": "vendor"
+  },
+  {
     "name": "MyDramaDB",
     "url": "https://mydramadb.com/connect",
     "description": "Look up a Korean drama, match a character to an actor, or look up an episode with a spoiler limit.",
