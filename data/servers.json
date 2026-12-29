@@ -28160,7 +28160,35 @@
       "api-key"
     ],
     "backing": "community"
+  },  {
+    "name": "fs-sandbox-mcp",
+    "url": "https://github.com/cardinelabs/fs-sandbox-mcp",
+    "description": "Filesystem access limited to allow-listed read-only or read-write folders, with symlink-safe path checks, default-denied secrets, a tamper-evident audit log, dry-run writes and undo.",
+    "category": "filesystems-and-documents",
+    "language": "TypeScript",
+    "provider": "Cardine Labs",
+    "tags": [
+      "filesystem",
+      "sandbox",
+      "audit-log",
+      "security"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/cardinelabs/fs-sandbox-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@cardinelabs/fs-sandbox-mcp"
+    },
+    "auth": [
+      "none"
+    ]
   },
+
   {
     "name": "RemoteCmd",
     "url": "https://github.com/nks-hub/remote-cmd",

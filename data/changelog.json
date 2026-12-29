@@ -93,6 +93,10 @@
         "backing": "vendor"
       },
       {
+        "name": "fs-sandbox-mcp",
+        "backing": "vendor"
+      },
+      {
         "name": "HARD",
         "backing": "vendor"
       },
