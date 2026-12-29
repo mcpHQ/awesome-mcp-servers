@@ -4,7 +4,7 @@
 
 Browse the web, scrape content, search, and automate browser interactions.
 
-197 servers.
+198 servers.
 
 - **<a href="https://github.com/2captcha/2captcha-mcp" target="_blank" rel="noopener noreferrer">2Captcha MCP</a>** `Vendor` `JavaScript` — Scrape pages past anti-bot protection, parse marketplaces into JSON, automate a browser, and solve CAPTCHAs.  
   `scraping` `web` `browser-automation` `captcha`
@@ -286,6 +286,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `travel` `events` `sao-paulo` `remote` `streamable-http`
 - **<a href="https://github.com/yuki4266/ruin-everything" target="_blank" rel="noopener noreferrer">Ruin Everything</a>** `Python` — Inspects application verification prompts in local Chrome and retrieves saved Ashby submission receipts by job URL.  
   `chrome` `browser-automation` `playwright`
+- **<a href="https://scopefind-pilot.up.railway.app/home-services-api" target="_blank" rel="noopener noreferrer">Scopefind</a>** `Vendor` `JavaScript` — Compare US home service and interior rendering offers by published fee, scope and location with source links. (<a href="https://github.com/olgaselivanisheva-del/scopefind-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `search` `home-services` `rendering` `remote`
 - **<a href="https://scrape.ly/docs/mcp" target="_blank" rel="noopener noreferrer">Scrape.ly</a>** `Vendor` `Python` — Search 500+ ready-made web scrapers, run them in the cloud and read their structured results, logs and datasets. (<a href="https://github.com/scrapely-app/scrapely-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `web-scraping` `data-extraction` `scrapers` `remote` `oauth`
 - **<a href="https://github.com/ScrapeUnblocker/scrapeunblocker-mcp" target="_blank" rel="noopener noreferrer">ScrapeUnblocker MCP Server</a>** `Vendor` `TypeScript` — Fetch any web page as HTML, Markdown or parsed JSON with real-browser rendering and anti-bot handling, run Google searches, and use ready-made plugins for sites such as Amazon, Google Maps and YouTube.  
