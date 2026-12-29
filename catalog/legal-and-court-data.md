@@ -4,7 +4,7 @@
 
 Court records, legal research, case search, and judicial workflow data.
 
-25 servers.
+26 servers.
 
 - **<a href="https://yellowstake.com/tools/agent-desk" target="_blank" rel="noopener noreferrer">Agent Desk</a>** `Vendor` `JavaScript` — Checks whether a US insurance lead can be called, autodialed or texted now, citing TCPA, Do Not Call and state calling-hours rules. (<a href="https://github.com/yellowstake/agent-desk" target="_blank" rel="noopener noreferrer">source</a>)  
   `tcpa` `compliance` `insurance` `telemarketing` `remote`
@@ -54,5 +54,7 @@ Court records, legal research, case search, and judicial workflow data.
   `archives` `foia` `records` `remote`
 - **<a href="https://github.com/lrehmann/uscode-mcp" target="_blank" rel="noopener noreferrer">US Code MCP</a>** `TypeScript` — Read-only U.S. Code search, section retrieval, and title browsing with citations linked to uscode.ecfr.io and published OLRC release metadata; independent OLRC corpus mirror, not a government service.  
   `legal` `statutes` `us-code` `citations`
+- **<a href="https://github.com/outsmall/gpsr-mcp" target="_blank" rel="noopener noreferrer">Xiaochu GPSR MCP</a>** `Vendor` `Python` — Checks EU product listings and labels for missing GPSR information and searches indexed EU legislation and historical Safety Gate alerts.  
+  `gpsr` `product-safety` `eu` `ecommerce`
 - **<a href="https://records.zerolog.ch/api" target="_blank" rel="noopener noreferrer">ZeroLog Public Records Observatory</a>** `Vendor` `Other` — Read-only MCP server for searching Swiss and European public procurement notices, parliamentary items, legal publications, and official gazettes with source provenance links.  
   `public-records` `procurement` `legislation` `switzerland` `remote`

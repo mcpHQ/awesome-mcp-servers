@@ -29972,6 +29972,30 @@
     "backing": "vendor"
   },
   {
+    "name": "Xiaochu GPSR MCP",
+    "url": "https://github.com/outsmall/gpsr-mcp",
+    "description": "Checks EU product listings and labels for missing GPSR information and searches indexed EU legislation and historical Safety Gate alerts.",
+    "category": "legal-and-court-data",
+    "language": "Python",
+    "provider": "Xiaochu Compliance",
+    "tags": [
+      "gpsr",
+      "product-safety",
+      "eu",
+      "ecommerce"
+    ],
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://xiaochucompliance.com/mcp/combined"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "SwapWallet",
     "url": "https://github.com/SwapWallet/swapwallet-mcp",
     "description": "Crypto exchange account: balances, P&L, history and deposit addresses, plus swaps, transfers and withdrawals the user approves in Telegram.",
