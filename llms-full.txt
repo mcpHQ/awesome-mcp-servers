@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1983 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1984 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -26710,6 +26710,20 @@ Lets Claude, ChatGPT and other MCP clients read and work with a Thred Ledger: in
 - Transport: stdio
 - Auth: api-key
 - Install: npx thred-mcp
+
+### tokensto.cash
+
+Read-only tools for checking AI API market prices and estimating the value of spare API credit sold for USDC.
+
+- URL: https://tokensto.cash/llms.txt
+- Language: Other
+- Provider: tokensto.cash
+- Backing: vendor
+- Tags: finance, ai-credits, marketplace
+- Category: Finance, Commerce, and Business Apps
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://tokensto.cash/mcp
 
 ### Toolbox POD
 
