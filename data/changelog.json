@@ -209,6 +209,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Veselo AI",
+        "backing": "vendor"
+      },
+      {
         "name": "VisualMade",
         "backing": "vendor"
       },
