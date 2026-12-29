@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 2026 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 2027 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -569,6 +569,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [InternetVitals](https://github.com/internetvitals/mcp-server): Real-time status, recent incidents and an overall health score for 41 internet backbone services such as AWS, Cloudflare, GitHub and OpenAI. (TypeScript, vendor)
 - [Lantern Works](https://thelanternworks.com/for-agents/?ref=fg-mcphq): GPU rental price comparison across providers with cited rates, each price's age and job-cost estimates. Keyless MCP: the local uvx package is read-only; the hosted endpoint adds optional price watches and alerts. (Python, vendor)
 - [Lizard MCP](https://github.com/lizard-build/lizard-mcp): Deploy and manage apps and databases, read logs and run code in Lizard Sandboxes (Firecracker microVMs) on Lizard (lizard.build); hosted at https://lizard.build/mcp with OAuth or an API key. (TypeScript, vendor)
+- [MOTSELL VPS Catalog](https://github.com/motsell/vps-catalog-mcp): Read-only Go MCP server for filtering live MOTSELL Linux VPS plans by CPU, RAM, disk, and rental term from motsell.com/catalog.json. (Go, vendor)
 - [mountable.io](https://github.com/writeitai/mountable): Manage persistent agent filesystems, issue mount tickets and revoke mount sessions through a local stdio server for the paid mountable.io service. (Go, vendor)
 - [NetActuate MCP Server](https://netactuate.com/mcp): Answers from NetActuate's own published data: data centers and specs, compliance by site, internet exchanges, products and pricing, marketplace apps, docs and API, each linked to its source page. (TypeScript, vendor)
 - [Network Sketcher](https://github.com/cisco-open/network-sketcher): Local-first MCP server for AI-driven network design, L1/L2/L3 topology diagrams, device tables, and AI Context generation. (Python, vendor)

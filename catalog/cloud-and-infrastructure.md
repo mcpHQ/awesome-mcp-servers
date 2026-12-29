@@ -4,7 +4,7 @@
 
 Manage cloud resources, deploy services, and operate infrastructure.
 
-63 servers.
+64 servers.
 
 - **<a href="https://www.12hpy.com/mcp?utm_source=mcphq&amp;utm_medium=list&amp;utm_campaign=listings-2026-11" target="_blank" rel="noopener noreferrer">12happy</a>** `Vendor` `TypeScript` — Manage 12happy uptime monitoring from an AI assistant: create monitors, read incidents, uptime and response times, and open maintenance windows. (<a href="https://github.com/12happyhq/12happy-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `uptime` `monitoring` `status` `incidents`
@@ -72,6 +72,8 @@ Manage cloud resources, deploy services, and operate infrastructure.
   `gpu` `cloud` `pricing`
 - **<a href="https://github.com/lizard-build/lizard-mcp" target="_blank" rel="noopener noreferrer">Lizard MCP</a>** `Vendor` `TypeScript` — Deploy and manage apps and databases, read logs and run code in Lizard Sandboxes (Firecracker microVMs) on Lizard (lizard.build); hosted at https://lizard.build/mcp with OAuth or an API key.  
   `sandbox` `code-execution` `deploy` `paas` `remote`
+- **<a href="https://github.com/motsell/vps-catalog-mcp" target="_blank" rel="noopener noreferrer">MOTSELL VPS Catalog</a>** `Vendor` `Go` — Read-only Go MCP server for filtering live MOTSELL Linux VPS plans by CPU, RAM, disk, and rental term from motsell.com/catalog.json.  
+  `vps` `hosting` `catalog` `go` `stdio`
 - **<a href="https://github.com/writeitai/mountable" target="_blank" rel="noopener noreferrer">mountable.io</a>** `Vendor` `Go` — Manage persistent agent filesystems, issue mount tickets and revoke mount sessions through a local stdio server for the paid mountable.io service.  
   `filesystem` `storage` `stdio`
 - **<a href="https://netactuate.com/mcp" target="_blank" rel="noopener noreferrer">NetActuate MCP Server</a>** `Vendor` `TypeScript` — Answers from NetActuate's own published data: data centers and specs, compliance by site, internet exchanges, products and pricing, marketplace apps, docs and API, each linked to its source page.  
