@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 2014 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 2015 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -27996,6 +27996,23 @@ Create and edit device-aware smart links and inspect click analytics from MCP cl
 - Transport: streamable-http
 - Auth: api-key
 - Streamable HTTP endpoint: https://mcp.appy.to
+
+### ArchLang
+
+Open-source floor-plan DSL and MCP server (hosted at https://mcp.archlang.uk/mcp or stdio via @chanmeng666/archlang-mcp) that compiles plain-text .arch files into dimensioned SVGs and runs layout/clearance checks.
+
+- URL: https://github.com/ChanMeng666/archlang
+- Language: TypeScript
+- Provider: Community
+- Backing: community
+- Tags: floor-plans, architecture, svg, remote
+- Category: Utilities and Examples
+- License: MIT
+- Pricing: free
+- Transport: stdio, streamable-http
+- Auth: none
+- Install: npx @chanmeng666/archlang-mcp
+- Streamable HTTP endpoint: https://mcp.archlang.uk/mcp
 
 ### Arteon Tools
 
