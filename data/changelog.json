@@ -69,6 +69,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Datapipe",
+        "backing": "vendor"
+      },
+      {
         "name": "Hitet",
         "backing": "vendor"
       },
