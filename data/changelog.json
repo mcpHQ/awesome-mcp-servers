@@ -57,6 +57,10 @@
         "backing": "vendor"
       },
       {
+        "name": "CheckDomainRating.com",
+        "backing": "vendor"
+      },
+      {
         "name": "CipherHouse x402 Payer Classifier",
         "backing": "vendor"
       },
