@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1983 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1984 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -5365,6 +5365,22 @@ Inspects application verification prompts in local Chrome and retrieves saved As
 - Transport: stdio
 - Auth: none
 - Install: uvx ruin-everything
+
+### Scopefind
+
+Compare US home service and interior rendering offers by published fee, scope and location with source links.
+
+- URL: https://scopefind-pilot.up.railway.app/home-services-api
+- Language: JavaScript
+- Provider: Oakfold Studio
+- Backing: vendor
+- Tags: search, home-services, rendering, remote
+- Category: Browsers, Search, and Web Automation
+- Repository: https://github.com/olgaselivanisheva-del/scopefind-mcp
+- Pricing: free
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://scopefind-pilot.up.railway.app/mcp
 
 ### Scrape.ly
 

@@ -22195,6 +22195,32 @@
     "backing": "vendor"
   },
   {
+    "name": "Scopefind",
+    "url": "https://scopefind-pilot.up.railway.app/home-services-api",
+    "description": "Compare US home service and interior rendering offers by published fee, scope and location with source links.",
+    "category": "browsers-search-and-web-automation",
+    "language": "JavaScript",
+    "provider": "Oakfold Studio",
+    "tags": [
+      "search",
+      "home-services",
+      "rendering",
+      "remote"
+    ],
+    "repository": "https://github.com/olgaselivanisheva-del/scopefind-mcp",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://scopefind-pilot.up.railway.app/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor",
+    "pricing": "free"
+  },
+  {
     "name": "TranscriptFetch",
     "url": "https://transcriptfetch.com/docs/mcp",
     "description": "Timestamped transcripts of YouTube, TikTok and Instagram videos, video and channel search, channel and playlist listings and new-video monitors, through a hosted MCP server.",
