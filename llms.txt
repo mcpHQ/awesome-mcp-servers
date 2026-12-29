@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 2026 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 2027 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -200,6 +200,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [OpenFigma MCP](https://github.com/mishafyi/OpenFigma-MCP): Read and edit Figma and FigJam files through a desktop plugin, including layers, components, styles, variables, and image exports. (TypeScript)
 - [Openhook](https://github.com/openhook-dev/openhook-inbox): Open-source webhook inbox for AI agents to capture callbacks, inspect payloads, and wait for events over MCP; hosted or self-hosted, with private per-inbox access tokens. (Python, vendor)
 - [Oppi Digital Products](https://github.com/Reggiebro/oppi-digital-products): MCP server for browsing sample-first digital products, crypto payment instructions, read-only on-chain verification, and delivery requests. (JavaScript)
+- [outprinted](https://outprinted.com): Local-first parametric CAD desktop app and MCP server for 3D printing via build123d, with MuJoCo physics, linear-elastic FEA, parametric sliders, and Bambu/Prusa slicing. (TypeScript, vendor)
 - [OverlayQA](https://github.com/OverlayQA/mcp): Runs WCAG accessibility (axe-core), color-contrast and design-token audits on any public URL and files the findings as QA issues in OverlayQA. (TypeScript, vendor)
 - [Persqo](https://github.com/YaakovTzedek/persqo-mcp): AI personas test a web app in a real browser and return findings and fix prompts; start runs, read findings, and pull fix prompts from MCP clients. (JavaScript, vendor)
 - [Playbook MCP](https://playbookmcp.com): Hosted MCP server with field-tested playbooks on launching, growing and shipping software that a coding agent can list, search and read chapter by chapter. (Other, vendor)

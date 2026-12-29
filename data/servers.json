@@ -5047,6 +5047,35 @@
     "backing": "vendor"
   },
   {
+    "name": "outprinted",
+    "url": "https://outprinted.com",
+    "description": "Local-first parametric CAD desktop app and MCP server for 3D printing via build123d, with MuJoCo physics, linear-elastic FEA, parametric sliders, and Bambu/Prusa slicing.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "TypeScript",
+    "provider": "outprinted",
+    "tags": [
+      "cad",
+      "3d-printing",
+      "build123d",
+      "parametric",
+      "physics"
+    ],
+    "repository": "https://github.com/outprinted/outprinted",
+    "license": "AGPL-3.0",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "outprinted"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Invompt",
     "url": "https://github.com/Invompt/invompt-mcp",
     "description": "Turn AI-host work into invoices you review before send, with guest checkout or OAuth through the hosted MCP.",
