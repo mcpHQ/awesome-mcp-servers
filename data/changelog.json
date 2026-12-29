@@ -125,6 +125,10 @@
         "backing": "vendor"
       },
       {
+        "name": "TossMap",
+        "backing": "vendor"
+      },
+      {
         "name": "TournamentStudio",
         "backing": "vendor"
       },

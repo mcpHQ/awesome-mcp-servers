@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1983 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1984 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1312,6 +1312,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Tennis Match Data MCP](https://github.com/mambalabsdev/mcp-tennis-match-data): ATP and WTA results, schedules, and rankings by date as flat rows. (TypeScript, vendor)
 - [TikTok Comment Question Review](https://apify.com/apifmcpfactory/tiktok-comment-question-review): Rank questions found in permitted saved TikTok comments for content planning. (Other)
 - [TikTok Discovery Change Review](https://apify.com/apifmcpfactory/tiktok-discovery-review): Compare two dated TikTok samples, with engagement changes and original source links. (Other)
+- [TossMap](https://api.tossmap.com/llms.txt): Find household drop-off sites for paint, tires, e-waste, batteries, motor oil and household chemicals in 54 US metros, with the official source URL and last-checked date on every record. (Other, vendor)
 - [Trending Now Region Review](https://apify.com/apifmcpfactory/trending-now-region-review): Review current Google Trends topics by country and compare matching titles across regions. (Other)
 - [Trends MCP](https://trendsmcp.ai): Gives AI assistants trend data (search interest over time, growth percentages and live top-trends boards) from Google Search, YouTube, TikTok, Reddit, Amazon, Wikipedia, news, npm, Steam and app stores through one remote MCP server. (Python, vendor)
 - [Tripadvisor Jobs API](https://apify.com/apifmcpfactory/tripadvisor-jobs-api): Collect Tripadvisor job listings as JSON or CSV, with change detection and hiring reports. (Other)
