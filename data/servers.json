@@ -43810,6 +43810,35 @@
     "backing": "vendor"
   },
   {
+    "name": "kdev",
+    "url": "https://github.com/kongxiaoan/kdev",
+    "description": "Checks a coding agent's plan against one mobile architecture before code is written, and finds classes and test cases across Android, iOS, Flutter, and React Native.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "TypeScript",
+    "provider": "Community",
+    "tags": [
+      "mobile",
+      "architecture",
+      "android",
+      "ios",
+      "flutter"
+    ],
+    "backing": "community",
+    "repository": "https://github.com/kongxiaoan/kdev",
+    "license": "Apache-2.0",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@kongpingan/kdev"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "cocomem",
     "url": "https://github.com/cocoindex-io/cocomem",
     "description": "Local full-text search over Claude Code, Codex, Gemini CLI, opencode and Cursor session logs: SQLite FTS5 over the logs already on disk, nothing uploaded; CLI and stdio MCP server.",
