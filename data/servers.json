@@ -7060,6 +7060,33 @@
     "backing": "vendor"
   },
   {
+    "name": "Firmowid",
+    "url": "https://firmowid.pl/pomoc/narzedzia-mcp",
+    "description": "Polish KSeF e-invoicing, bank transfer matching, time tracking and leave management for small companies in Poland.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Elixir",
+    "provider": "Alergeek Ventures",
+    "tags": [
+      "invoicing",
+      "ksef",
+      "accounting",
+      "poland"
+    ],
+    "repository": "https://github.com/Alergeek-Ventures/firmowid",
+    "license": "AGPL-3.0",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://firmowid.pl/mcp"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "GenPPT",
     "url": "https://genppt.com",
     "description": "Generate AI slide decks and pitch decks from a prompt and export native PowerPoint (.pptx) and PDF files.",
