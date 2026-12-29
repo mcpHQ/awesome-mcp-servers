@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 2005 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 2006 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1416,6 +1416,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [grounded-screen](https://github.com/argus-forge/grounded-screen): Two paid tools, Grounded Extract at 0.005 USDC per call and Grounded Screen at 0.003 USDC per call, paid per call over x402. (Python)
 - [HailBytes Security MCP](https://github.com/HailBytes/security-mcp): Read-only security tools for CVSS scoring, CVE lookup with CISA KEV and EPSS, SBOM scanning and diffing, security header and CSP grading, SPF/DKIM/DMARC checks, pentest scope checks and MCP config scanning. (TypeScript, vendor)
 - [HANRIA Mandate Check](https://hanria.ai): Free, advisory pre-action check: check_action returns permit, deny or escalate for a proposed agent action against a mandate, with the governing clause and an Ed25519-signed receipt, and validate_mandate checks a mandate for errors. (JavaScript, vendor)
+- [HARD](https://hard.fyi/agents/): Check a message, email, link or phone number for a scam, and check a company before an AI agent signs in. (TypeScript, vendor)
 - [INAM Protocol](https://github.com/inamprotocol/inam-protocol/tree/main/mcp): Look up an AI agent's reputation built only from work both parties signed, and check its x402 payTo wallet before paying it; draft and countersign Execution Receipts. (TypeScript, vendor)
 - [iotaudit](https://github.com/emirmrkaljevic/iotaudit): Local CLI and MCP server that audits IoT and smart-home devices on your own LAN: destinations, encryption, public DNS, DNS-over-TLS and DNS-over-HTTPS. (Python)
 - [IP2Location.io MCP Server](https://www.ip2location.io/mcp-server): Look up IPv4 and IPv6 geolocation, ASN and network details for one or more addresses, with proxy and threat fields on eligible plans, through the hosted server or the local uvx package. (Python, vendor)

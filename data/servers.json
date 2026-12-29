@@ -45538,6 +45538,31 @@
     "backing": "vendor"
   },
   {
+    "name": "HARD",
+    "url": "https://hard.fyi/agents/",
+    "description": "Check a message, email, link or phone number for a scam, and check a company before an AI agent signs in.",
+    "category": "security-and-identity",
+    "language": "TypeScript",
+    "provider": "HARD",
+    "tags": [
+      "security",
+      "scam",
+      "phishing"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/flindev/hard-mcp",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.hard.fyi/mcp"
+    }
+  },
+  {
     "name": "March\u00e9s du Maroc",
     "url": "https://marchesdumaroc.com/mcp",
     "description": "Hosted read-only MCP server for Moroccan public procurement: tenders, purchase orders, buyers, winning companies and price benchmarks.",

@@ -4,7 +4,7 @@
 
 Secrets, vulnerability scanning, authentication, and security operations.
 
-87 servers.
+88 servers.
 
 - **<a href="https://www.1password.dev/environments/mcp-server" target="_blank" rel="noopener noreferrer">1Password MCP Server</a>** `Vendor` `Other` — Official 1Password server for Developer Environments, secret names, and local .env mounts.  
   `secrets` `passwords` `vault`
@@ -66,6 +66,8 @@ Secrets, vulnerability scanning, authentication, and security operations.
   `security` `vulnerability-management` `sbom` `email-security` `remote`
 - **<a href="https://hanria.ai" target="_blank" rel="noopener noreferrer">HANRIA Mandate Check</a>** `Vendor` `JavaScript` — Free, advisory pre-action check: check_action returns permit, deny or escalate for a proposed agent action against a mandate, with the governing clause and an Ed25519-signed receipt, and validate_mandate checks a mandate for errors.  
   `mandates` `authorization` `agent-safety` `receipts` `remote`
+- **<a href="https://hard.fyi/agents/" target="_blank" rel="noopener noreferrer">HARD</a>** `Vendor` `TypeScript` — Check a message, email, link or phone number for a scam, and check a company before an AI agent signs in. (<a href="https://github.com/flindev/hard-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `security` `scam` `phishing`
 - **<a href="https://github.com/inamprotocol/inam-protocol/tree/main/mcp" target="_blank" rel="noopener noreferrer">INAM Protocol</a>** `Vendor` `TypeScript` — Look up an AI agent's reputation built only from work both parties signed, and check its x402 payTo wallet before paying it; draft and countersign Execution Receipts. (<a href="https://github.com/inamprotocol/inam-protocol" target="_blank" rel="noopener noreferrer">source</a>)  
   `reputation` `x402` `receipts` `identity` `remote`
 - **<a href="https://github.com/emirmrkaljevic/iotaudit" target="_blank" rel="noopener noreferrer">iotaudit</a>** `Python` — Local CLI and MCP server that audits IoT and smart-home devices on your own LAN: destinations, encryption, public DNS, DNS-over-TLS and DNS-over-HTTPS.  
