@@ -23712,6 +23712,34 @@
     }
   },
   {
+    "name": "runnerID by Torchrunner",
+    "url": "https://runnerid.torchrunner.ai/",
+    "description": "runnerID by Torchrunner is cross-platform agent identity for AI browser agents: it logs the agent in, catches the code, keeps the session and asks the owner before anything risky.",
+    "category": "security-and-identity",
+    "language": "Other",
+    "provider": "Torchrunner, Inc.",
+    "tags": [
+      "identity",
+      "authentication",
+      "credentials",
+      "browser-agents",
+      "remote"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/runnerid/runnerid-mcp",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.runnerid.torchrunner.ai/mcp"
+    },
+    "auth": [
+      "api-key",
+      "oauth"
+    ]
+  },
+  {
     "name": "X402 Router",
     "url": "https://x402route.com/integrations/mcp",
     "description": "Find, compare and preflight-check live x402 pay-per-call APIs and route agents to the best match with backups.",
