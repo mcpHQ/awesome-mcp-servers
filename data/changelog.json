@@ -49,6 +49,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Browser.lol",
+        "backing": "vendor"
+      },
+      {
         "name": "BrowserGPT Agent by Nova (CIVAI)",
         "backing": "vendor"
       },
