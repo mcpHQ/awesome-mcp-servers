@@ -77,6 +77,10 @@
         "backing": "vendor"
       },
       {
+        "name": "HARD",
+        "backing": "vendor"
+      },
+      {
         "name": "Hitet",
         "backing": "vendor"
       },
