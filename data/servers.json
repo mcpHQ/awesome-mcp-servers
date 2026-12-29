@@ -44671,6 +44671,30 @@
     "backing": "vendor"
   },
   {
+    "name": "WhatsApp Data API",
+    "url": "https://whatsapp.checkleaked.cc/docs",
+    "description": "Checks whether phone numbers are on WhatsApp, reads public and business profiles, runs bulk checks, searches a number database and adds carrier and Telegram lookups. Sends no messages.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "CheckLeaked",
+    "tags": [
+      "whatsapp",
+      "phone-lookup",
+      "phone-validation"
+    ],
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://whatsapp-mcp.checkleaked.com/mcp"
+    },
+    "auth": [
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "H\u00e0bil",
     "url": "https://github.com/bartomeuagusti-prog/habil-api",
     "description": "Remote MCP server for public holidays, business-day maths and business-hours SLA deadlines in 250 countries and 70+ market calendars, plus Spanish legal deadlines.",

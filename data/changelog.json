@@ -201,6 +201,10 @@
         "backing": "vendor"
       },
       {
+        "name": "WhatsApp Data API",
+        "backing": "vendor"
+      },
+      {
         "name": "WorldMoney Board",
         "backing": "vendor"
       },
