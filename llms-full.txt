@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1983 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1984 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -11830,6 +11830,21 @@ Search workspace recordings, read timestamped transcripts, and upload videos for
 - Transport: streamable-http
 - Auth: oauth, api-key
 - Streamable HTTP endpoint: https://vertov.app/mcp
+
+### Voice Infra
+
+Official Voice Infra MCP server for building and testing AI phone agents in 10 Indian languages, running outbound calling campaigns and reading call transcripts.
+
+- URL: https://docs.miraiminds.co/connect-claude-chatgpt
+- Language: Other
+- Provider: Mirai Minds
+- Backing: vendor
+- Tags: voice-ai, phone-calls, campaigns, india, remote
+- Category: Communication and Productivity
+- Repository: https://github.com/infinite-inference/voice-infra-mcp
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://console.voice.miraiminds.co/mcp
 
 ### WA MCP
 
