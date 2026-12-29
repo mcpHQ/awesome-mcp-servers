@@ -4,7 +4,7 @@
 
 Read and write files, convert documents, and connect to knowledge bases.
 
-59 servers.
+60 servers.
 
 - **<a href="https://getwold.com" target="_blank" rel="noopener noreferrer">3Q Tools</a>** `Vendor` `JavaScript` — Buy-once Windows PDF and Excel tools with no subscription: 36 offline PDF commands and 8 auto-calculating spreadsheet templates, each with a direct checkout link.  
   `pdf` `excel` `documents` `offline` `remote`
@@ -46,6 +46,8 @@ Read and write files, convert documents, and connect to knowledge bases.
   `pptx` `docx` `xlsx` `charts` `documents`
 - **<a href="https://github.com/fastocr-org/fastocr-mcp" target="_blank" rel="noopener noreferrer">FastOCR MCP</a>** `Vendor` `Python` — OCR local PDF files through the FastOCR API and check API balance from MCP clients.  
   `ocr` `pdf` `documents`
+- **<a href="https://github.com/cardinelabs/fs-sandbox-mcp" target="_blank" rel="noopener noreferrer">fs-sandbox-mcp</a>** `Vendor` `TypeScript` — Filesystem access limited to allow-listed read-only or read-write folders, with symlink-safe path checks, default-denied secrets, a tamper-evident audit log, dry-run writes and undo.  
+  `filesystem` `sandbox` `audit-log` `security`
 - **<a href="https://genppt.com" target="_blank" rel="noopener noreferrer">GenPPT</a>** `Vendor` `TypeScript` — Generate AI slide decks and pitch decks from a prompt and export native PowerPoint (.pptx) and PDF files. (<a href="https://github.com/Illyism/genppt-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `presentations` `powerpoint` `pptx` `slides` `remote`
 - **<a href="https://github.com/wescorp/grandpasai-mcp" target="_blank" rel="noopener noreferrer">Grandpa's AI</a>** `Vendor` `JavaScript` — Search and retrieve a curated research corpus on longevity, robotics, AI, and space colonization.  
