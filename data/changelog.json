@@ -145,6 +145,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Tickwire for MetaTrader",
+        "backing": "vendor"
+      },
+      {
         "name": "TournamentStudio",
         "backing": "vendor"
       },
