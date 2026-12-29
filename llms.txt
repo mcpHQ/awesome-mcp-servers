@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1983 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1984 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1794,6 +1794,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [ScentVerdict](https://scentverdict.com/connect): Look up fragrances with verdicts, similarity scores, scent profiles, drydowns and local prices; free hosted read-only server, no authentication. (C#, vendor)
 - [Screwtape.ai](https://screwtape.ai): Spend guardrails for AI agents: check payments, track budgets, catch duplicates, and issue signed receipts. (TypeScript, vendor)
 - [SDSentry](https://sdsentry.0xpi.com/): Searches manufacturer safety data sheets (SDS) with each sheet's printed revision date, explains GHS pictograms, and gives OSHA HazCom 2024 compliance dates; customers can read their own SDS binder with a personal token. (JavaScript, vendor)
+- [SecBot](https://secbot.trade/agents): Hosted read-only MCP server for SEC filings, insider trades, 13F holdings, congressional trades, lobbying, FDA dates and analyst ratings. (TypeScript, vendor)
 - [SecureLend Underwriting](https://github.com/SecureLend/mcp-underwriting): Remote MCP for credit desks: open a credit file, chase gaps, screen sanctions, draft a cited memo. Person decides. (TypeScript, vendor)
 - [send21](https://github.com/send21io/mcp): Create non-custodial crypto pay links and payment drafts in BTC, USDC, USDT, EURC, SOL or ETH; the payer signs in their own wallet. (Other, vendor)
 - [Sendable](https://docs.getsendable.io/integrations/mcp): Finds LinkedIn prospects showing buying intent, qualifies them against an ideal customer profile, and manages Sendable outreach campaigns, leads and LinkedIn inbox. (TypeScript, vendor)
