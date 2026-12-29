@@ -21040,6 +21040,33 @@
     "backing": "community"
   },
   {
+    "name": "PostLightning",
+    "url": "https://postlightning.com/#mcp",
+    "description": "Hosted MCP server that finds real short videos that took off, by kind of business, and turns three to five finished posts into a link that opens them as drafts in a free web planner, without posting anything.",
+    "category": "communication-and-productivity",
+    "language": "JavaScript",
+    "provider": "PostLightning",
+    "tags": [
+      "social-media",
+      "content-planning",
+      "video-ideas",
+      "small-business",
+      "remote"
+    ],
+    "license": "proprietary",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://postlightning.com/connect"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "SeoByAgents",
     "url": "https://seobyagents.com/docs",
     "description": "Hosted keyword research, SERP analysis, rank tracking and AI visibility tools with per-call prices and account spending limits.",
