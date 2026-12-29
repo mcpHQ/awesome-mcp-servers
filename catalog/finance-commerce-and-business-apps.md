@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-446 servers.
+447 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -844,6 +844,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `video-ads` `shopify` `ecommerce` `marketing`
 - **<a href="https://github.com/tourhabk-ui/pos" target="_blank" rel="noopener noreferrer">Vedar Kamchatka</a>** `Vendor` `TypeScript` — Kamchatka (Russia) travel: search tours, accommodation and transfers, build trip plans, send booking requests, and get volcano status, weather and safety info. Hosted, no API key.  
   `travel` `tours` `kamchatka` `booking` `remote`
+- **<a href="https://github.com/vehicleimagery/vehicleimagery-mcp" target="_blank" rel="noopener noreferrer">Vehicle Imagery</a>** `Vendor` `TypeScript` — Search a vehicle catalog by brand, model and year, and get signed URLs of studio car images by view and paint color.  
+  `automotive` `vehicle-data` `images` `api`
 - **<a href="https://veliolabs.com/tools/fix-validator/" target="_blank" rel="noopener noreferrer">Velio Labs FIX Validator</a>** `Vendor` `Other` — Validate Financial Information eXchange (FIX) 4.2, 4.4, 5.0 SP2, and FIX Latest messages field by field with actionable error guidance for trading and exchange developers.  
   `fix-protocol` `trading` `finance` `validation` `developer-tools`
 - **<a href="https://www.versabot.co/mcp-server" target="_blank" rel="noopener noreferrer">Versabot</a>** `Vendor` `Other` — Official hosted server for Versabot, a marketing workspace for small businesses and agencies: check leads and revenue by source, read funnel reports, draft social posts, build landing pages and start A/B tests. (<a href="https://github.com/tcmartin/versabot-agents" target="_blank" rel="noopener noreferrer">source</a>)  
