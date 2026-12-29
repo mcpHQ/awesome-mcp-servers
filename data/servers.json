@@ -42201,7 +42201,7 @@
   },
   {
     "name": "NENE Video",
-    "url": "https://github.com/tengbot/nene-video-mcp",
+    "url": "https://nene.video/can-claude-make-videos",
     "description": "Zero-auth remote MCP server for generating AI videos (Kling 4.0, Seedance 2.5, MiniMax H3, Gemini Omni 1.2), free preview images, and 60fps motion graphics storyboards.",
     "category": "utilities-and-examples",
     "language": "TypeScript",
