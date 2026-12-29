@@ -117,6 +117,10 @@
         "backing": "vendor"
       },
       {
+        "name": "SocialScrape",
+        "backing": "vendor"
+      },
+      {
         "name": "SupaSEO MCP",
         "backing": "vendor"
       },
