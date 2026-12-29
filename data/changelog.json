@@ -85,6 +85,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Oya Browser",
+        "backing": "vendor"
+      },
+      {
         "name": "Panawe",
         "backing": "vendor"
       },

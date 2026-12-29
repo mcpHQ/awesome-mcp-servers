@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1983 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1984 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -390,6 +390,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Open Backlink Kit](https://github.com/Alexanderhe1212/open-backlink-kit): Zero-dependency local stdio MCP server with 7 tools for SEO and GEO auditing, whole-site crawling, official search standards sync, and white-hat backlink discovery. (JavaScript)
 - [OpenData Best Web Data](https://github.com/kaneliu120/opendata-best-web-data-mcp): Remote MCP server with 298 tools for real-time structured data from 170 public websites (ecommerce, travel, jobs, real estate, local business). Pay per call in USDC via x402, priced per row; no account or API key. (Python, vendor)
 - [Outscraper MCP](https://mcp.outscraper.com/): Business catalog search, Google Maps scraping, reviews, and enrichment through a local Node bridge using an API key or the hosted OAuth MCP endpoint. (TypeScript, vendor)
+- [Oya Browser](https://oyabrowser.com/docs/mcp): Lets agents navigate websites, fill forms, hand control to a person for sign-in and replay recorded browser tasks. (TypeScript, vendor)
 - [Page Finder and Extractor MCP](https://github.com/mambalabsdev/mcp-page-finder-extractor): Company domain in, the named page type located on that company's own website out, with the method that found it and a confidence for that method. (TypeScript, vendor)
 - [Perceptlayer](https://docs.perceptlayer.com/ai-agents): Searches and calls 1,659 data endpoints across 248 websites (maps, real estate, jobs, travel, search) over a hosted MCP endpoint and returns structured JSON; free tier included. (JavaScript, vendor)
 - [Person Linkedin URL Resolver MCP](https://github.com/mambalabsdev/mcp-person-linkedin-url-resolver): Find a person's LinkedIn profile URL from their name and company, with a match confidence and a current or former employer flag, read from Google result pages. (TypeScript, vendor)

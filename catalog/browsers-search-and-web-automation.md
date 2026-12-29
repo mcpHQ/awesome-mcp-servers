@@ -4,7 +4,7 @@
 
 Browse the web, scrape content, search, and automate browser interactions.
 
-197 servers.
+198 servers.
 
 - **<a href="https://github.com/2captcha/2captcha-mcp" target="_blank" rel="noopener noreferrer">2Captcha MCP</a>** `Vendor` `JavaScript` — Scrape pages past anti-bot protection, parse marketplaces into JSON, automate a browser, and solve CAPTCHAs.  
   `scraping` `web` `browser-automation` `captcha`
@@ -248,6 +248,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `web-data` `structured-data` `x402` `ecommerce` `real-estate`
 - **<a href="https://mcp.outscraper.com/" target="_blank" rel="noopener noreferrer">Outscraper MCP</a>** `Vendor` `TypeScript` — Business catalog search, Google Maps scraping, reviews, and enrichment through a local Node bridge using an API key or the hosted OAuth MCP endpoint. (<a href="https://github.com/outscraper/outscraper-mcp-server" target="_blank" rel="noopener noreferrer">source</a>)  
   `business-data` `google-maps` `reviews` `enrichment` `web-scraping`
+- **<a href="https://oyabrowser.com/docs/mcp" target="_blank" rel="noopener noreferrer">Oya Browser</a>** `Vendor` `TypeScript` — Lets agents navigate websites, fill forms, hand control to a person for sign-in and replay recorded browser tasks. (<a href="https://github.com/oya-browser/oya-browser" target="_blank" rel="noopener noreferrer">source</a>)  
+  `browser-automation` `playwright` `web-forms` `remote`
 - **<a href="https://github.com/mambalabsdev/mcp-page-finder-extractor" target="_blank" rel="noopener noreferrer">Page Finder and Extractor MCP</a>** `Vendor` `TypeScript` — Company domain in, the named page type located on that company's own website out, with the method that found it and a confidence for that method.  
   `page` `finder` `extractor` `apify` `mamba-labs`
 - **<a href="https://docs.perceptlayer.com/ai-agents" target="_blank" rel="noopener noreferrer">Perceptlayer</a>** `Vendor` `JavaScript` — Searches and calls 1,659 data endpoints across 248 websites (maps, real estate, jobs, travel, search) over a hosted MCP endpoint and returns structured JSON; free tier included.  
