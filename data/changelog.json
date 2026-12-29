@@ -85,6 +85,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Firmowid",
+        "backing": "vendor"
+      },
+      {
         "name": "HARD",
         "backing": "vendor"
       },
