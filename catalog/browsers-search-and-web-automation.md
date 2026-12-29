@@ -4,7 +4,7 @@
 
 Browse the web, scrape content, search, and automate browser interactions.
 
-197 servers.
+198 servers.
 
 - **<a href="https://github.com/2captcha/2captcha-mcp" target="_blank" rel="noopener noreferrer">2Captcha MCP</a>** `Vendor` `JavaScript` — Scrape pages past anti-bot protection, parse marketplaces into JSON, automate a browser, and solve CAPTCHAs.  
   `scraping` `web` `browser-automation` `captcha`
@@ -42,6 +42,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `news` `ai-news` `chinese` `remote`
 - **<a href="https://github.com/allscreenshots/allscreenshots-plugin" target="_blank" rel="noopener noreferrer">Allscreenshots</a>** `Vendor` `Python` — Captures website screenshots, runs bulk captures, and manages screenshot schedules and history via the Allscreenshots API; available as a local Python server or a remote endpoint.  
   `screenshot` `web-capture` `remote`
+- **<a href="https://altworthy.com/agents" target="_blank" rel="noopener noreferrer">Altworthy</a>** `Vendor` `Rust` — Find alternatives to Big Tech apps and compare software ownership, licensing and pricing with dated sources.  
+  `software` `search` `ownership` `alternatives`
 - **<a href="https://webscraper.apexflowlabs.com" target="_blank" rel="noopener noreferrer">Apex Flow Web Scraper</a>** `Vendor` `Python` — Scrape, crawl, map, and search public web pages, PDFs, and DOCX files as Markdown or JSON, with change tracking. (<a href="https://github.com/Apexflowlabsllc/apex-flow-web-scraper" target="_blank" rel="noopener noreferrer">source</a>)  
   `scraping` `crawling` `markdown` `remote`
 - **<a href="https://github.com/apify/apify-mcp-server" target="_blank" rel="noopener noreferrer">Apify MCP Server</a>** `Vendor` `TypeScript` — Run Apify Actors and extract web datasets at scale.  
