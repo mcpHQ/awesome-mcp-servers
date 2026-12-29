@@ -89,6 +89,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Mario Radar",
+        "backing": "vendor"
+      },
+      {
         "name": "Marly Studio",
         "backing": "vendor"
       },
