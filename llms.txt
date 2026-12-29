@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1983 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1984 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1746,6 +1746,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [OutreachGenie](https://github.com/Outreachgenie/outreachgenie-linkedin-mcp): Manage saved prospects, lists, outreach flows and campaign drafts in an OutreachGenie workspace over hosted MCP; requires an account and OAuth or a bearer API key, with broader permissions for API keys. (TypeScript, vendor)
 - [Overhearly](https://overhearly.com/assistants): Find people on X who need your product right now, and get the reply or DM to send them, in your own voice. You send every message yourself. (TypeScript, vendor)
 - [OverseasSalary](https://overseassalary.com/connect): Global 2026 offshore salary benchmark estimates and hiring plans. (Other, vendor)
+- [Paidwork Ads](https://ads.paidwork.com/developers): Official hosted MCP server to pay real people for visits, sign-ups, app installs, answer comparisons and data labels, and to read the accepted results. (Other, vendor)
 - [Panda Greetings](https://www.pandagreetings.com/ai-assistants): Finds ready-made greeting card designs for an occasion with your message placed inside, each linking to its page to order it printed and mailed in the US; free hosted server, no sign-in. (JavaScript, vendor)
 - [PandaStock](https://github.com/D-Asce/pandastocksdk): A-share real-time market data MCP server with NATS-pushed quotes, Level2, DDX big orders, money flow and AI stock screening; 176 server-side endpoints, 22 open endpoints, free public test account. (Python)
 - [Pathmint](https://pathmint.edge.report): Remote MCP server (streamable HTTP) that checks an x402 seller before an agent pays: live-vs-ghost ping, listing-check, seller-payments and a Messari gate; paid calls settle per call in USDC on Base via x402. (TypeScript, vendor)

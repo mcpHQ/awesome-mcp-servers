@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-435 servers.
+436 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -572,6 +572,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `lead-generation` `sales` `marketing` `x` `remote`
 - **<a href="https://overseassalary.com/connect" target="_blank" rel="noopener noreferrer">OverseasSalary</a>** `Vendor` `Other` — Global 2026 offshore salary benchmark estimates and hiring plans. (<a href="https://github.com/IRL-MCPs/overseas-salary-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `salaries` `compensation` `benchmarks` `remote`
+- **<a href="https://ads.paidwork.com/developers" target="_blank" rel="noopener noreferrer">Paidwork Ads</a>** `Vendor` `Other` — Official hosted MCP server to pay real people for visits, sign-ups, app installs, answer comparisons and data labels, and to read the accepted results. (<a href="https://github.com/Paidwork-com/paidwork-ads-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `advertising` `human-in-the-loop` `data-labeling` `remote`
 - **<a href="https://www.pandagreetings.com/ai-assistants" target="_blank" rel="noopener noreferrer">Panda Greetings</a>** `Vendor` `JavaScript` — Finds ready-made greeting card designs for an occasion with your message placed inside, each linking to its page to order it printed and mailed in the US; free hosted server, no sign-in.  
   `greeting-cards` `shopping` `printing` `read-only` `remote`
 - **<a href="https://github.com/D-Asce/pandastocksdk" target="_blank" rel="noopener noreferrer">PandaStock</a>** `Python` — A-share real-time market data MCP server with NATS-pushed quotes, Level2, DDX big orders, money flow and AI stock screening; 176 server-side endpoints, 22 open endpoints, free public test account.  
