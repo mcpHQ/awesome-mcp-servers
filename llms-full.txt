@@ -10556,6 +10556,22 @@ Hosted MCP server and REST API for AI agents to publish and schedule posts to In
 - Auth: oauth, api-key
 - Streamable HTTP endpoint: https://postgale.com/mcp
 
+### Postkey
+
+Official-API Instagram and Messenger DM automation (comment-to-DM, story replies, follow-to-unlock, inbox) and 21-network social post scheduling via remote OAuth 2.1 MCP with default human-in-the-loop approvals.
+
+- URL: https://postkey.pro/docs/mcp
+- Language: TypeScript
+- Provider: Rabbithole LLC
+- Backing: vendor
+- Tags: instagram, social-media, dm-automation, scheduling, marketing
+- Category: Communication and Productivity
+- Repository: https://github.com/Rabbithole-llc/postkey-mcp
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://postkey.pro/mcp
+
 ### Postmately
 
 Make carousels and short videos, schedule and publish social posts to TikTok, YouTube, Instagram, Telegram, VK and other networks, and read post metrics.

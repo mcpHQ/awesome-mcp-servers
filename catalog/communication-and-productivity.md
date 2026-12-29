@@ -4,7 +4,7 @@
 
 Integrate chat, email, calendars, and team collaboration tools.
 
-273 servers.
+274 servers.
 
 - **<a href="https://github.com/radres/call-me" target="_blank" rel="noopener noreferrer">/call-me</a>** `Python` — Hosted MCP server that rings the user's iPhone, reads the agent's question aloud and returns the spoken answer as text; it can also text. Needs the /call-me iPhone app (paid subscription).  
   `phone-call` `voice` `notifications` `human-in-the-loop` `ios`
@@ -348,6 +348,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `social-media` `scheduling` `publishing` `remote`
 - **<a href="https://github.com/postgale/postgale-mcp" target="_blank" rel="noopener noreferrer">Postgale</a>** `Vendor` `Other` — Hosted MCP server and REST API for AI agents to publish and schedule posts to Instagram, Facebook Pages, Threads, TikTok, LinkedIn, Bluesky, Mastodon, Telegram, Discord and WhatsApp Business, with optional human approval.  
   `social-media` `publishing` `scheduling` `human-approval` `remote`
+- **<a href="https://postkey.pro/docs/mcp" target="_blank" rel="noopener noreferrer">Postkey</a>** `Vendor` `TypeScript` — Official-API Instagram and Messenger DM automation (comment-to-DM, story replies, follow-to-unlock, inbox) and 21-network social post scheduling via remote OAuth 2.1 MCP with default human-in-the-loop approvals. (<a href="https://github.com/Rabbithole-llc/postkey-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `instagram` `social-media` `dm-automation` `scheduling` `marketing`
 - **<a href="https://postmately.com/en/mcp-social-media/" target="_blank" rel="noopener noreferrer">Postmately</a>** `Vendor` `TypeScript` — Make carousels and short videos, schedule and publish social posts to TikTok, YouTube, Instagram, Telegram, VK and other networks, and read post metrics. (<a href="https://github.com/YakovlevCoded/postmately-smm-autopilot" target="_blank" rel="noopener noreferrer">source</a>)  
   `social-media` `marketing` `scheduling` `telegram` `tiktok`
 - **<a href="https://docs.postonce.to/mcp/docs" target="_blank" rel="noopener noreferrer">PostOnce</a>** `Vendor` `TypeScript` — Official remote MCP server to post and schedule one video or image to many social networks, including Instagram, TikTok, YouTube, X, LinkedIn, Facebook, Threads, Pinterest and Bluesky. (<a href="https://github.com/postoncehq/postonce-skills" target="_blank" rel="noopener noreferrer">source</a>)  

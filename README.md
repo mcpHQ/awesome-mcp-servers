@@ -50,7 +50,7 @@ If this list saves you time, please ⭐ star the repo. It helps other people fin
 - <a id="browsers-search-and-web-automation"></a>🌐 <a href="catalog/browsers-search-and-web-automation.md" target="_blank" rel="noopener noreferrer">Browsers, Search, and Web Automation</a> (197)
 - <a id="filesystems-and-documents"></a>📁 <a href="catalog/filesystems-and-documents.md" target="_blank" rel="noopener noreferrer">Filesystems and Documents</a> (58)
 - <a id="cloud-and-infrastructure"></a>☁️ <a href="catalog/cloud-and-infrastructure.md" target="_blank" rel="noopener noreferrer">Cloud and Infrastructure</a> (63)
-- <a id="communication-and-productivity"></a>💬 <a href="catalog/communication-and-productivity.md" target="_blank" rel="noopener noreferrer">Communication and Productivity</a> (273)
+- <a id="communication-and-productivity"></a>💬 <a href="catalog/communication-and-productivity.md" target="_blank" rel="noopener noreferrer">Communication and Productivity</a> (274)
 - <a id="ai-agents-and-memory"></a>🤖 <a href="catalog/ai-agents-and-memory.md" target="_blank" rel="noopener noreferrer">AI, Agents, and Memory</a> (191)
 - <a id="data-analytics-and-bi"></a>📊 <a href="catalog/data-analytics-and-bi.md" target="_blank" rel="noopener noreferrer">Data, Analytics, and BI</a> (278)
 - <a id="legal-and-court-data"></a>⚖️ <a href="catalog/legal-and-court-data.md" target="_blank" rel="noopener noreferrer">Legal and Court Data</a> (25)

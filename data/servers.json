@@ -27534,6 +27534,33 @@
     "backing": "vendor"
   },
   {
+    "name": "Postkey",
+    "url": "https://postkey.pro/docs/mcp",
+    "description": "Official-API Instagram and Messenger DM automation (comment-to-DM, story replies, follow-to-unlock, inbox) and 21-network social post scheduling via remote OAuth 2.1 MCP with default human-in-the-loop approvals.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "Rabbithole LLC",
+    "tags": [
+      "instagram",
+      "social-media",
+      "dm-automation",
+      "scheduling",
+      "marketing"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/Rabbithole-llc/postkey-mcp",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://postkey.pro/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "Symlink Data",
     "url": "https://github.com/kimoribot/symlink-mcp",
     "description": "Hosted remote MCP server for the Symlink Data API: weather, ZIP lookup, geocoding, holidays, VIN decode, recalls, FX, and tides through a free bring-your-own API key.",
