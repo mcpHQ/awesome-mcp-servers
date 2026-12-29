@@ -4,7 +4,7 @@
 
 Browse the web, scrape content, search, and automate browser interactions.
 
-197 servers.
+199 servers.
 
 - **<a href="https://github.com/2captcha/2captcha-mcp" target="_blank" rel="noopener noreferrer">2Captcha MCP</a>** `Vendor` `JavaScript` — Scrape pages past anti-bot protection, parse marketplaces into JSON, automate a browser, and solve CAPTCHAs.  
   `scraping` `web` `browser-automation` `captcha`
@@ -72,6 +72,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `browser` `cloud` `automation` `agents`
 - **<a href="https://github.com/hahahahahahahahah6/browser-buddy" target="_blank" rel="noopener noreferrer">browser-buddy</a>** `Python` — MCP server plus Chrome extension that lets coding agents read the user's real, logged-in browser pages.  
   `chrome` `browser-automation` `local`
+- **<a href="https://browser.lol/en/docs/mcp" target="_blank" rel="noopener noreferrer">Browser.lol</a>** `Vendor` `TypeScript` — Hosted cloud browser for AI agents: open pages, click, type, fill in forms and take screenshots in an isolated session, with a live view where a person can watch and take over. (<a href="https://github.com/BrowserProject/browserlol-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `cloud-browser` `browser-automation` `live-view` `remote`
 - **<a href="https://github.com/browserbase/mcp-server-browserbase" target="_blank" rel="noopener noreferrer">Browserbase MCP Server</a>** `Vendor` `TypeScript` — Cloud browser automation for navigation, scraping, and form filling.  
   `browser` `cloud` `automation`
 - **<a href="https://nova.civai.co/agent/browsergpt-agent" target="_blank" rel="noopener noreferrer">BrowserGPT Agent by Nova (CIVAI)</a>** `Vendor` `Other` — Hosted MCP server that hands a web task to a cloud browser agent, then tracks its progress and returns the session history. (<a href="https://github.com/civai-technologies/browsergpt-agent-mcp-by-nova-civai" target="_blank" rel="noopener noreferrer">source</a>)  
@@ -146,8 +148,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `search` `directory` `ai-tools` `remote`
 - **<a href="https://finedata.ai/mcp/" target="_blank" rel="noopener noreferrer">FineData MCP Server</a>** `Vendor` `Python` — Scrape pages with JavaScript rendering and residential proxies, run batch jobs, and return structured Google Search results. (<a href="https://github.com/quality-network/finedata-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `scraping` `proxies` `search` `remote`
-- **<a href="https://github.com/mendableai/firecrawl-mcp-server" target="_blank" rel="noopener noreferrer">Firecrawl MCP Server</a>** `Vendor` `TypeScript` — Scrape, crawl, and extract structured web data with Firecrawl.  
-  `scraping` `crawl` `web`
+- **<a href="https://github.com/firecrawl/firecrawl-mcp-server" target="_blank" rel="noopener noreferrer">Firecrawl</a>** `Vendor` `TypeScript` — Search, Scrape, Parse, Crawl, Map, Interact, Agent, and Monitor web pages into Markdown or structured JSON, plus data providers in Firecrawl Alexandria (https://alexandria.firecrawl.dev/categories/developer).  
+  `search` `scraping` `crawl` `web-data` `remote`
 - **<a href="https://github.com/rocosen/flashdata-mcp" target="_blank" rel="noopener noreferrer">FlashData Google Search, YouTube Data &amp; Download</a>** `Vendor` `TypeScript` — Fast, affordable access to Google search, YouTube data, and YouTube video/audio downloads via MCP, with a free trial.  
   `google-search` `youtube` `transcripts` `research` `data-api`
 - **<a href="https://github.com/geekflare/geekflare-api-mcp" target="_blank" rel="noopener noreferrer">Geekflare MCP Server</a>** `Vendor` `TypeScript` — Web scraping, web and Google SERP search, site crawling, screenshots and website checks through the Geekflare API.  
@@ -240,6 +242,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `news` `media` `mention` `apify` `mamba-labs`
 - **<a href="https://nostairsplease.com/mcp" target="_blank" rel="noopener noreferrer">No Stairs Please</a>** `Vendor` `TypeScript` — Search 4,300+ under-400-capacity North American live music venues, room capacities, booking contacts, and tour routing via Streamable HTTP.  
   `live-music` `venues` `touring` `directory` `remote`
+- **<a href="https://github.com/Utkarsh-Sinha0/noca-desktop-mcp" target="_blank" rel="noopener noreferrer">noca-desktop-mcp</a>** `Python` — Local-first stdio MCP server for NVIDIA NOCA that unifies desktop, browser CDP and terminal control with focusless semantic actions, local WinRT OCR, DLP redaction, HMAC approvals and SHA-256 audit logs. Run: `noca-desktop-mcp serve`.  
+  `computer-use` `desktop-automation` `browser-automation` `noca` `nvidia`
 - **<a href="https://okdata.online/mcp/?src=gh-list-mcphq" target="_blank" rel="noopener noreferrer">okdata</a>** `Vendor` `TypeScript` — Remote MCP server for public posts, comments, profiles, search results and trending lists from TikTok, YouTube, X, Instagram, Reddit, RedNote, Douyin, WeChat and other platforms, paid per call. (<a href="https://github.com/okdataapi/okdata" target="_blank" rel="noopener noreferrer">source</a>)  
   `social-media` `tiktok` `xiaohongshu` `douyin` `remote`
 - **<a href="https://github.com/Alexanderhe1212/open-backlink-kit" target="_blank" rel="noopener noreferrer">Open Backlink Kit</a>** `JavaScript` — Zero-dependency local stdio MCP server with 7 tools for SEO and GEO auditing, whole-site crawling, official search standards sync, and white-hat backlink discovery.  
