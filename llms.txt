@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1983 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1984 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1439,6 +1439,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Scanify](https://scanify.to/developers/agents): Checks a link before an AI agent opens it, and a sign-in or payment page before it types a password or pays, answering allow, review or block with the reasons. (JavaScript, vendor)
 - [ScanMalware](https://mcp.scanmalware.com/): Submits URLs for analysis in isolated environments and searches the public scan archive by domain, IP, ASN, JARM or favicon hash, with AI classification of suspicious pages by scam type. (Python, vendor)
 - [Scavenger Security Labs](https://api.leanupjs.org/docs): Pay-per-call x402 v2 Base USDC security audit MCP server exposing 8 live checks ($0.01-$0.05): EVM/Solana rug & hook audits, wallet risk, URL safety, npm/PyPI supply-chain, MCP server, and domain DNS/RDAP/TLS audits. (Python, vendor)
+- [Security ID Systems Access Card Tools](https://securityidsystems.com/apps/): Decode Wiegand access card values into format, facility code and card number, check card-number ranges, and identify proximity and smart cards by part number. (JavaScript, vendor)
 - [secuveri](https://app.secuveri.com/docs/mcp): Official hosted MCP server for secuveri identity and age verification: create verification links, read verification outcomes, build verification workflows, manage block and allow lists and run sanctions/PEP screenings. (Other, vendor)
 - [ShipReady Metrics](https://shipreadymetrics.com/mcp-docs): Scans AI-built and vibe-coded apps for security and vulnerability gaps and turns the results into one fix-first queue. Reads public repositories only. (Other, vendor)
 - [Snyk MCP Server](https://github.com/snyk/studio-mcp): Scan dependencies and code for vulnerabilities with Snyk. (TypeScript, vendor)

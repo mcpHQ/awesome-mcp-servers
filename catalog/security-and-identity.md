@@ -4,7 +4,7 @@
 
 Secrets, vulnerability scanning, authentication, and security operations.
 
-85 servers.
+86 servers.
 
 - **<a href="https://www.1password.dev/environments/mcp-server" target="_blank" rel="noopener noreferrer">1Password MCP Server</a>** `Vendor` `Other` — Official 1Password server for Developer Environments, secret names, and local .env mounts.  
   `secrets` `passwords` `vault`
@@ -134,6 +134,8 @@ Secrets, vulnerability scanning, authentication, and security operations.
   `phishing` `url-scanning` `threat-intelligence` `osint` `remote`
 - **<a href="https://api.leanupjs.org/docs" target="_blank" rel="noopener noreferrer">Scavenger Security Labs</a>** `Vendor` `Python` — Pay-per-call x402 v2 Base USDC security audit MCP server exposing 8 live checks ($0.01-$0.05): EVM/Solana rug & hook audits, wallet risk, URL safety, npm/PyPI supply-chain, MCP server, and domain DNS/RDAP/TLS audits.  
   `security` `web3` `solana` `evm` `x402`
+- **<a href="https://securityidsystems.com/apps/" target="_blank" rel="noopener noreferrer">Security ID Systems Access Card Tools</a>** `Vendor` `JavaScript` — Decode Wiegand access card values into format, facility code and card number, check card-number ranges, and identify proximity and smart cards by part number.  
+  `access-control` `wiegand` `rfid` `access-cards` `remote`
 - **<a href="https://app.secuveri.com/docs/mcp" target="_blank" rel="noopener noreferrer">secuveri</a>** `Vendor` `Other` — Official hosted MCP server for secuveri identity and age verification: create verification links, read verification outcomes, build verification workflows, manage block and allow lists and run sanctions/PEP screenings.  
   `identity-verification` `kyc` `age-verification` `aml` `remote`
 - **<a href="https://shipreadymetrics.com/mcp-docs" target="_blank" rel="noopener noreferrer">ShipReady Metrics</a>** `Vendor` `Other` — Scans AI-built and vibe-coded apps for security and vulnerability gaps and turns the results into one fix-first queue. Reads public repositories only. (<a href="https://github.com/persooninc/shipreadymetrics-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
