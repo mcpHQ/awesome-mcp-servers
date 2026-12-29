@@ -73,6 +73,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Marly Studio",
+        "backing": "vendor"
+      },
+      {
         "name": "MyHandReading Palmistry",
         "backing": "vendor"
       },
