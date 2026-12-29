@@ -6,15 +6,25 @@ Weekly notes for protocol and vendor servers added to the catalog, and for every
 
 2026-12-28 to 2027-01-03
 
-Added 0 protocol and 66 vendor servers. Removed 1.
+Added 0 protocol and 31 vendor servers. Removed 1.
 
 ### New vendor servers
 
-66 vendor servers: Alertadata, Allgas, Amply, Ascendant Chart, Attify, AuthFix, B2B Influencers, Backify, BaZi Brief MCP, BIMproxy, Bitpont, Browser.lol, BrowserGPT Agent by Nova (CIVAI), Cape, CheckDomainRating.com, CipherHouse x402 Payer Classifier, Code Interpreter Agent by Nova (CIVAI), Comando1 ERP, CPA Brain, Datapipe, Firecrawl, Firmowid, HARD, Hitet, JevModel MCP, Levea AI Video Editor, Lobu, Maestro B2B Ad Library, Mario Radar, Marly Studio, Mirabase, MyHandReading Palmistry, Nano Banana MCP by Ace Data Cloud, NeoMundi Measurement MCP, Offhand MCP, Open Medical Reasoning MCP, Owbase, Panawe, Pileby, QuickAds, RefinKit, ReplyNodes, ReviewCensus, Riffkit, SafeSlice, Shopbo, Skinify, SkipCalls, Spotify Data, SpriteAI MCP Server, SupaSEO MCP, Switchboard Chat, Taijora BaZi, Tapetide Backtesting, Tickwire for MetaTrader, TournamentStudio, TraceKeel, TranscriptFetch, UpWill, Vehicle Imagery, Velio Labs FIX Validator, Veselo AI, VisualMade, WhatsApp Data API, WorldMoney Board, ZecBlock
+31 vendor servers: Ascendant Chart, Attify, AuthFix, BaZi Brief MCP, Browser.lol, CheckDomainRating.com, Datapipe, Firecrawl, Firmowid, HARD, JevModel MCP, Levea AI Video Editor, Mario Radar, Marly Studio, Mirabase, NeoMundi Measurement MCP, Open Medical Reasoning MCP, QuickAds, ReviewCensus, SkipCalls, Spotify Data, SpriteAI MCP Server, Switchboard Chat, Tapetide Backtesting, Tickwire for MetaTrader, TraceKeel, Vehicle Imagery, Velio Labs FIX Validator, Veselo AI, VisualMade, WhatsApp Data API
 
 ### Removals
 
 - Firecrawl MCP Server
+
+## 2026-W52
+
+2026-12-21 to 2026-12-27
+
+Added 0 protocol and 36 vendor servers. Removed 0.
+
+### New vendor servers
+
+36 vendor servers: AgencyX, Alertadata, Allgas, Amply, B2B Influencers, Backify, BIMproxy, Bitpont, BrowserGPT Agent by Nova (CIVAI), Cape, CipherHouse x402 Payer Classifier, Code Interpreter Agent by Nova (CIVAI), Comando1 ERP, CPA Brain, Hitet, Lobu, Maestro B2B Ad Library, MyHandReading Palmistry, Nano Banana MCP by Ace Data Cloud, Offhand MCP, Owbase, Panawe, Pileby, RefinKit, ReplyNodes, Riffkit, SafeSlice, Shopbo, Skinify, SupaSEO MCP, Taijora BaZi, TournamentStudio, TranscriptFetch, UpWill, WorldMoney Board, ZecBlock
 
 ## 2026-W51
 

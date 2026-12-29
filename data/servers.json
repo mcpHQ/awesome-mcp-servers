@@ -15576,6 +15576,33 @@
     "backing": "vendor"
   },
   {
+    "name": "AgencyX",
+    "url": "https://agencyx.dev/developers",
+    "description": "Hosted MCP server for the AgencyX website builder: create and edit pages, blog posts, forms and SEO settings, and publish small-business websites.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "AgencyX",
+    "tags": [
+      "website-builder",
+      "cms",
+      "small-business",
+      "remote"
+    ],
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://cms.agencyx.dev/api/mcp"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "crawlbrulee mcp server",
     "url": "https://github.com/crawlbrulee/crawlbrulee-mcp",
     "description": "Scrape any page into clean markdown, screenshots, metadata and links, or map a site's urls, with an EU-hosted web scraping api.",
