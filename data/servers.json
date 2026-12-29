@@ -7484,7 +7484,7 @@
       "oauth"
     ],
     "license": "proprietary",
-    "pricing": "paid",
+    "pricing": "freemium",
     "transport": [
       "streamable-http"
     ],
@@ -7495,7 +7495,7 @@
       "oauth"
     ],
     "repository": "https://github.com/John-Rood/memoryrouter-sdk",
-    "verified": "2026-12-09",
+    "verified": "2026-12-29",
     "backing": "vendor"
   },
   {

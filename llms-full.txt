@@ -13672,10 +13672,10 @@ Hosted memory vault shared across the AI clients a person connects: search, save
 - Category: AI, Agents, and Memory
 - Repository: https://github.com/John-Rood/memoryrouter-sdk
 - License: proprietary
-- Pricing: paid
+- Pricing: freemium
 - Transport: streamable-http
 - Auth: oauth
-- Verified: 2026-12-09
+- Verified: 2026-12-29
 - Streamable HTTP endpoint: https://mcp.memoryrouter.ai/mcp
 
 ### MindPal
