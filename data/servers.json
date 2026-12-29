@@ -24590,6 +24590,35 @@
     "backing": "community"
   },
   {
+    "name": "Nano Currency MCP Server",
+    "url": "https://github.com/kilkelly/nano-currency-mcp-server",
+    "description": "Send Nano (XNO) under a per-send cap, read accounts and blocks through any Nano node RPC, and create Nano x402 payment signatures.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "Community",
+    "tags": [
+      "nano",
+      "xno",
+      "crypto",
+      "payments",
+      "x402"
+    ],
+    "repository": "https://github.com/kilkelly/nano-currency-mcp-server",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "node",
+      "package": "nano-currency.js",
+      "env": {
+        "NANO_RPC_URL": "<your Nano node RPC URL>"
+      }
+    },
+    "backing": "community"
+  },
+  {
     "name": "County X-Dates",
     "url": "https://countyxdates.com",
     "description": "Finds businesses whose insurance policy ends soon, with the current insurer and a call plan on every row, for commercial insurance agents.",
