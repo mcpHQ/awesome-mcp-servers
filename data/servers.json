@@ -27731,6 +27731,31 @@
     "backing": "vendor"
   },
   {
+    "name": "MyBX",
+    "url": "https://mybx.io/connect",
+    "description": "Find people, work and services that fit you; nothing goes ahead until you approve it.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "MyBX",
+    "tags": [
+      "business",
+      "matching",
+      "services",
+      "remote"
+    ],
+    "repository": "https://github.com/mybx-io/mcp",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mybx.io/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Voicefinder",
     "url": "https://voicefinder.io/en/mcp",
     "description": "Text to speech from an MCP client: pick from 800+ voices in 55+ languages, add emotion tags and sound effects, see a quote, then generate studio audio.",
