@@ -26726,6 +26726,29 @@
     "backing": "vendor"
   },
   {
+    "name": "tokensto.cash",
+    "url": "https://tokensto.cash/llms.txt",
+    "description": "Read-only tools for checking AI API market prices and estimating the value of spare API credit sold for USDC.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "tokensto.cash",
+    "tags": [
+      "finance",
+      "ai-credits",
+      "marketplace"
+    ],
+    "backing": "vendor",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://tokensto.cash/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Universal Computer Use (UCU)",
     "url": "https://github.com/betoxf/universal-computer-use",
     "description": "Local macOS MCP server that lets Claude Code, Codex, opencode and other agents read, click and type in Mac apps in the background, without moving the pointer or taking focus.",
