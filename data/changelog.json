@@ -17,6 +17,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Ascendant Chart",
+        "backing": "vendor"
+      },
+      {
         "name": "AuthFix",
         "backing": "vendor"
       },
