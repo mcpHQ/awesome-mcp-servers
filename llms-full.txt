@@ -24141,14 +24141,15 @@ Look up Russian companies and sole proprietors by INN, including status, financi
 - Language: Python
 - Provider: KontragentPro
 - Backing: vendor
-- Tags: russia, companies, inn, stdio
+- Tags: russia, companies, inn, remote
 - Category: Finance, Commerce, and Business Apps
 - Repository: https://github.com/kontragentpro/kontragentpro-mcp
 - License: MIT
 - Pricing: freemium
-- Transport: stdio
+- Transport: streamable-http, stdio
 - Auth: none, api-key
 - Install: uvx kontragentpro-mcp
+- Streamable HTTP endpoint: https://kontragentpro.ru/mcp
 - Verified: 2026-12-19
 
 ### Konverter Pro

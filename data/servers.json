@@ -28517,12 +28517,13 @@
       "russia",
       "companies",
       "inn",
-      "stdio"
+      "remote"
     ],
     "repository": "https://github.com/kontragentpro/kontragentpro-mcp",
     "license": "MIT",
     "pricing": "freemium",
     "transport": [
+      "streamable-http",
       "stdio"
     ],
     "install": {
@@ -28533,6 +28534,9 @@
       "none",
       "api-key"
     ],
+    "endpoints": {
+      "streamableHttp": "https://kontragentpro.ru/mcp"
+    },
     "verified": "2026-12-19",
     "backing": "vendor"
   },
