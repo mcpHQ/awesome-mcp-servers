@@ -205,6 +205,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Switchboard Chat",
+        "backing": "vendor"
+      },
+      {
         "name": "Taijora BaZi",
         "backing": "vendor"
       },
