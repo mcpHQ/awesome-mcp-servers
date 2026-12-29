@@ -233,6 +233,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Vehicle Imagery",
+        "backing": "vendor"
+      },
+      {
         "name": "Velio Labs FIX Validator",
         "backing": "vendor"
       },
