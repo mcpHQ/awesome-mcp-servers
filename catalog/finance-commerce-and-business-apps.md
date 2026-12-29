@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-435 servers.
+436 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -668,6 +668,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `spend` `budget` `receipts` `agents` `guardrails`
 - **<a href="https://sdsentry.0xpi.com/" target="_blank" rel="noopener noreferrer">SDSentry</a>** `Vendor` `JavaScript` — Searches manufacturer safety data sheets (SDS) with each sheet's printed revision date, explains GHS pictograms, and gives OSHA HazCom 2024 compliance dates; customers can read their own SDS binder with a personal token.  
   `sds` `osha` `hazcom` `safety` `compliance`
+- **<a href="https://secbot.trade/agents" target="_blank" rel="noopener noreferrer">SecBot</a>** `Vendor` `TypeScript` — Hosted read-only MCP server for SEC filings, insider trades, 13F holdings, congressional trades, lobbying, FDA dates and analyst ratings.  
+  `stocks` `sec-filings` `13f` `remote`
 - **<a href="https://github.com/SecureLend/mcp-underwriting" target="_blank" rel="noopener noreferrer">SecureLend Underwriting</a>** `Vendor` `TypeScript` — Remote MCP for credit desks: open a credit file, chase gaps, screen sanctions, draft a cited memo. Person decides.  
   `underwriting` `lending` `credit` `finance` `remote`
 - **<a href="https://github.com/send21io/mcp" target="_blank" rel="noopener noreferrer">send21</a>** `Vendor` `Other` — Create non-custodial crypto pay links and payment drafts in BTC, USDC, USDT, EURC, SOL or ETH; the payer signs in their own wallet.  
