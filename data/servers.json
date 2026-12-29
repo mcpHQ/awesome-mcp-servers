@@ -23744,6 +23744,22 @@
     "backing": "community"
   },
   {
+    "name": "Turbolift Strength Standards",
+    "url": "https://getturbolift.com/mcp/",
+    "description": "Free read-only remote MCP server for Epley and Brzycki barbell 1RM math, lb/kg per-side plate loading, and OpenPowerlifting CC0 strength standards across 323,617 drug-tested raw adult lifters.",
+    "category": "utilities-and-examples",
+    "language": "Other",
+    "provider": "Turbolift (AuraLogic Inc.)",
+    "tags": ["fitness", "barbell", "calculators", "openpowerlifting", "remote"],
+    "pricing": "free",
+    "transport": ["streamable-http"],
+    "endpoints": {
+      "streamableHttp": "https://getturbolift.com/mcp"
+    },
+    "auth": ["none"],
+    "backing": "vendor"
+  },
+  {
     "name": "County X-Dates",
     "url": "https://countyxdates.com",
     "description": "Finds businesses whose insurance policy ends soon, with the current insurer and a call plan on every row, for commercial insurance agents.",
