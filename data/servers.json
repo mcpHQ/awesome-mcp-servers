@@ -28429,6 +28429,31 @@
     "backing": "vendor"
   },
   {
+    "name": "Cutout QA",
+    "url": "https://github.com/yixiao-lab/cutout-qa",
+    "description": "Check local product photos for off-white borders, transparent PNGs for dark fringes and passport photos for minimum pixel dimensions.",
+    "category": "utilities-and-examples",
+    "language": "Python",
+    "provider": "Community",
+    "tags": [
+      "image",
+      "ecommerce",
+      "quality-control"
+    ],
+    "backing": "community",
+    "license": "MIT",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "uvx",
+      "package": "cutout-qa"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "SemanticHub",
     "url": "https://semantichub.app/docs",
     "description": "Official remote server that monitors news sources, clusters articles by topic and generates texts from them; OAuth 2 or Bearer token, free plan.",
