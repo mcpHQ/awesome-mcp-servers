@@ -121,6 +121,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Mirabase",
+        "backing": "vendor"
+      },
+      {
         "name": "MyHandReading Palmistry",
         "backing": "vendor"
       },
