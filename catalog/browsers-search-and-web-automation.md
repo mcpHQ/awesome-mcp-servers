@@ -4,7 +4,7 @@
 
 Browse the web, scrape content, search, and automate browser interactions.
 
-198 servers.
+199 servers.
 
 - **<a href="https://github.com/2captcha/2captcha-mcp" target="_blank" rel="noopener noreferrer">2Captcha MCP</a>** `Vendor` `JavaScript` — Scrape pages past anti-bot protection, parse marketplaces into JSON, automate a browser, and solve CAPTCHAs.  
   `scraping` `web` `browser-automation` `captcha`
@@ -72,6 +72,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `browser` `cloud` `automation` `agents`
 - **<a href="https://github.com/hahahahahahahahah6/browser-buddy" target="_blank" rel="noopener noreferrer">browser-buddy</a>** `Python` — MCP server plus Chrome extension that lets coding agents read the user's real, logged-in browser pages.  
   `chrome` `browser-automation` `local`
+- **<a href="https://browser.lol/en/docs/mcp" target="_blank" rel="noopener noreferrer">Browser.lol</a>** `Vendor` `TypeScript` — Hosted cloud browser for AI agents: open pages, click, type, fill in forms and take screenshots in an isolated session, with a live view where a person can watch and take over. (<a href="https://github.com/BrowserProject/browserlol-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `cloud-browser` `browser-automation` `live-view` `remote`
 - **<a href="https://github.com/browserbase/mcp-server-browserbase" target="_blank" rel="noopener noreferrer">Browserbase MCP Server</a>** `Vendor` `TypeScript` — Cloud browser automation for navigation, scraping, and form filling.  
   `browser` `cloud` `automation`
 - **<a href="https://nova.civai.co/agent/browsergpt-agent" target="_blank" rel="noopener noreferrer">BrowserGPT Agent by Nova (CIVAI)</a>** `Vendor` `Other` — Hosted MCP server that hands a web task to a cloud browser agent, then tracks its progress and returns the session history. (<a href="https://github.com/civai-technologies/browsergpt-agent-mcp-by-nova-civai" target="_blank" rel="noopener noreferrer">source</a>)  
