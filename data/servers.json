@@ -6715,6 +6715,32 @@
     "backing": "community"
   },
   {
+    "name": "ReviewCensus",
+    "url": "https://reviewcensus.com/trustpilot-mcp-server",
+    "description": "Reads public Trustpilot data: a company's score, star split and recent reviews, filtered review search, company search and category listings by country. Unofficial.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "ReviewCensus",
+    "tags": [
+      "trustpilot",
+      "reviews",
+      "reputation",
+      "market-research"
+    ],
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.reviewcensus.com/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "PopNow MCP Server",
     "url": "https://popnow.ai/docs/mcp",
     "description": "Remote MCP server for creating images, videos, music and speech with hosted AI models, quoting a USD price before each paid task and running any catalog model by its API ID.",
