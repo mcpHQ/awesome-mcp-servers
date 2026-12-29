@@ -4,7 +4,7 @@
 
 Integrate chat, email, calendars, and team collaboration tools.
 
-277 servers.
+278 servers.
 
 - **<a href="https://github.com/radres/call-me" target="_blank" rel="noopener noreferrer">/call-me</a>** `Python` — Hosted MCP server that rings the user's iPhone, reads the agent's question aloud and returns the spoken answer as text; it can also text. Needs the /call-me iPhone app (paid subscription).  
   `phone-call` `voice` `notifications` `human-in-the-loop` `ios`
@@ -126,6 +126,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `education` `school` `france` `messaging` `parents`
 - **<a href="https://everyapp.pro/mcp" target="_blank" rel="noopener noreferrer">EveryApp</a>** `Vendor` `TypeScript` — Run 300+ EveryApp tools from your AI assistant, such as compressing a PDF, converting a video or making an image, and build your own apps.  
   `productivity` `pdf` `image` `video` `remote`
+- **<a href="https://mcp.exhibitday.com/" target="_blank" rel="noopener noreferrer">ExhibitDay</a>** `Vendor` `C#` — Official hosted server for planning trade shows and conferences: find and update events, tasks, booth services, staff travel, shipments, booth assets and budgets. (<a href="https://github.com/exhibitday/exhibitday-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `trade-shows` `event-planning` `project-management` `remote` `oauth`
 - **<a href="https://expiryregister.com/docs" target="_blank" rel="noopener noreferrer">ExpiryRegister</a>** `Vendor` `TypeScript` — Hosted register of business expiry and renewal dates that emails each item's named owner before it is due and escalates to the next contact until someone acknowledges. (<a href="https://github.com/expiryregister/expiryregister-mcp-server" target="_blank" rel="noopener noreferrer">source</a>)  
   `reminders` `compliance` `renewals` `remote`
 - **<a href="https://faceless.so" target="_blank" rel="noopener noreferrer">Faceless</a>** `Vendor` `TypeScript` — Create AI faceless videos from a script, run automated series, and publish to YouTube, TikTok, Instagram, X, Facebook, LinkedIn, and Threads. Remote Streamable HTTP at https://faceless.so/api/v1/mcp (Authorization: Bearer fl_live_...).  

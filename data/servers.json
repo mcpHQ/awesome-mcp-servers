@@ -29113,6 +29113,33 @@
     "backing": "vendor"
   },
   {
+    "name": "ExhibitDay",
+    "url": "https://mcp.exhibitday.com/",
+    "repository": "https://github.com/exhibitday/exhibitday-mcp",
+    "description": "Official hosted server for planning trade shows and conferences: find and update events, tasks, booth services, staff travel, shipments, booth assets and budgets.",
+    "category": "communication-and-productivity",
+    "language": "C#",
+    "provider": "ExhibitDay, Inc.",
+    "tags": [
+      "trade-shows",
+      "event-planning",
+      "project-management",
+      "remote",
+      "oauth"
+    ],
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.exhibitday.com/mcp"
+    },
+    "backing": "vendor"
+  },
+  {
     "name": "Selvedge",
     "url": "https://github.com/masondelan/selvedge",
     "description": "Local SQLite decision memory for coding agents to save and retrieve rationale, rejected approaches, and entity history.",
