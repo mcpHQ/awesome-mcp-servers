@@ -4,7 +4,7 @@
 
 Repositories, CI/CD, observability, and coding workflows for software teams.
 
-198 servers.
+199 servers.
 
 - **<a href="https://github.com/harness/mcp-server" target="_blank" rel="noopener noreferrer">Harness MCP Server</a>** `Vendor` `TypeScript` — Official Harness.io MCP server for CI/CD pipelines, deployments, GitOps, and platform engineering workflows.  
   `harness` `cicd` `devops`
@@ -234,6 +234,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `discovery` `registry` `search` `install-config` `devtools`
 - **<a href="https://github.com/sudomichael/mcpserverlist-mcp" target="_blank" rel="noopener noreferrer">mcpserverlist-mcp</a>** `Vendor` `TypeScript` — Check if your MCP server is ready for MCP directories, then get it submitted and keep every listing up to date.  
   `developer-tools` `directory-submission` `remote`
+- **<a href="https://mettle.sh/guide#mcp-integration" target="_blank" rel="noopener noreferrer">METTLE Reverse CAPTCHA</a>** `Vendor` `Python` — Run timed agent screenings, check session progress and review signed badges for qualifying sessions. (<a href="https://github.com/Creed-Space/METTLE" target="_blank" rel="noopener noreferrer">source</a>)  
+  `agents` `evaluation` `benchmarking`
 - **<a href="https://github.com/SalyyS1/minecraftkit" target="_blank" rel="noopener noreferrer">minecraftkit</a>** `Python` — Offline Minecraft Paper, Folia, Gradle build, pack overlay, and RPG plugin API catalog MCP server with Folia migration and server log diagnostics.  
   `minecraft` `paper` `folia` `gradle` `code-intelligence`
 - **<a href="https://docs.mobilejoe.dev/mcp/" target="_blank" rel="noopener noreferrer">Mobile Joe</a>** `Vendor` `Ruby` — Hosted server to manage a mobile app's FAQs, translations, feature plans and in-app alerts; OAuth with per-app permissions, Mobile Joe account required (14-day free trial).  
