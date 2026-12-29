@@ -4403,6 +4403,32 @@
     "backing": "vendor"
   },
   {
+    "name": "NeoMundi Measurement MCP",
+    "url": "https://github.com/neomundi-io/neomundi-measurement-mcp",
+    "description": "MCP server for measuring AI application responses and returning structured observations through the hosted NeoMundi measurement API.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "JavaScript",
+    "provider": "NeoMundi",
+    "tags": [
+      "observability",
+      "evaluation",
+      "measurement"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/neomundi-io/neomundi-measurement-mcp",
+    "license": "MIT",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "node",
+      "package": "runtime/stdio.mjs"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
     "name": "HANRIA Mandate Check",
     "url": "https://hanria.ai",
     "description": "Free, advisory pre-action check: check_action returns permit, deny or escalate for a proposed agent action against a mandate, with the governing clause and an Ed25519-signed receipt, and validate_mandate checks a mandate for errors.",
