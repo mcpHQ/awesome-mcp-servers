@@ -22444,6 +22444,22 @@ Create and manage checkout pages, events, forms, products, coupons, customers, p
 - Auth: oauth
 - Streamable HTTP endpoint: https://mcp.checkoutpage.com
 
+### ChefOS
+
+Official hosted MCP server for restaurant operators to ask about sales, inventory, recipe costs, purchasing and waste in ChefOS, with the signed-in user's permissions.
+
+- URL: https://usechefos.com/mcp-server
+- Language: Other
+- Provider: Counter Hospitality Labs
+- Backing: vendor
+- Tags: restaurants, inventory, food-cost, remote
+- Category: Finance, Commerce, and Business Apps
+- License: proprietary
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://mcp.chefos.us/v1/mcp
+
 ### Chord
 
 Hosted MCP server with no API key for data: best-route DEX swap quotes and unsigned transactions on 7 EVM chains (Base, Monad, BNB Chain, Arbitrum and more), plus token boards, candles, wallet PnL and smart money. Non-custodial.
