@@ -30111,6 +30111,24 @@
     "backing": "vendor"
   },
   {
+    "name": "NY Latin Dance Directory",
+    "url": "https://dance-directory.com/mcp/",
+    "description": "Free read-only remote MCP server for live approved NYC and Long Island salsa, bachata, cumbia, and merengue socials, classes, live music, and weekend schedules in 12-hour Eastern Time.",
+    "category": "utilities-and-examples",
+    "language": "Other",
+    "provider": "NY Latin Dance Directory (AuraLogic Inc.)",
+    "tags": ["events", "nyc", "dance", "schedule", "remote"],
+    "repository": "https://github.com/TommyTurboTech/ny-latin-dance-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": ["streamable-http"],
+    "endpoints": {
+      "streamableHttp": "https://dance-directory.com/mcp"
+    },
+    "auth": ["none"],
+    "backing": "vendor"
+  },
+  {
     "name": "Symbioza",
     "url": "https://symbioza.dev/agent",
     "description": "Symbioza runs your containerized GPU job on a rented cloud machine and hands back the files it writes, under a spending limit you set.",
