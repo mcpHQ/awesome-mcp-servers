@@ -4,7 +4,7 @@
 
 Repositories, CI/CD, observability, and coding workflows for software teams.
 
-198 servers.
+199 servers.
 
 - **<a href="https://github.com/harness/mcp-server" target="_blank" rel="noopener noreferrer">Harness MCP Server</a>** `Vendor` `TypeScript` — Official Harness.io MCP server for CI/CD pipelines, deployments, GitOps, and platform engineering workflows.  
   `harness` `cicd` `devops`
@@ -60,6 +60,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `context-engineering` `spec-driven-development` `adr` `coding-agents` `git`
 - **<a href="https://github.com/Katta041/asitis-agent-tools" target="_blank" rel="noopener noreferrer">AsItIs</a>** `Vendor` `TypeScript` — Read-only server that lints CLAUDE.md, AGENTS.md and SKILL.md against vendor rules, estimates the tokens they load per session, and flags hidden instructions such as comments addressed to the AI and invisible Unicode.  
   `claude-md` `agents-md` `linting` `prompt-injection` `markdown`
+- **<a href="https://github.com/Moresyl/AstraDesk" target="_blank" rel="noopener noreferrer">AstraDesk</a>** `C++` — Inspect UI Automation elements, capture screenshots and send input to applications in a separate Windows child session over local stdio.  
+  `computer-use` `desktop-automation` `ui-automation` `windows`
 - **<a href="https://github.com/diego-alexsander/auttickn-skill" target="_blank" rel="noopener noreferrer">auttickn</a>** `Vendor` `TypeScript` — Hosted MCP server that records a narrated tutorial video and a help article with one screenshot per step of a feature, on your published app, from steps your coding agent declares.  
   `tutorial` `documentation` `video` `remote` `oauth`
 - **<a href="https://github.com/sandikodev/awesome-virtualbox-mcp" target="_blank" rel="noopener noreferrer">awesome-virtualbox-mcp</a>** `TypeScript` — Read-only MCP discovery server that compares community VirtualBox MCP servers by activity, features, client support, and blind spots.  

@@ -29117,6 +29117,31 @@
     "backing": "vendor"
   },
   {
+    "name": "AstraDesk",
+    "url": "https://github.com/Moresyl/AstraDesk",
+    "description": "Inspect UI Automation elements, capture screenshots and send input to applications in a separate Windows child session over local stdio.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "C++",
+    "provider": "Community",
+    "tags": [
+      "computer-use",
+      "desktop-automation",
+      "ui-automation",
+      "windows"
+    ],
+    "backing": "community",
+    "repository": "https://github.com/Moresyl/AstraDesk",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "AstraDesk.exe",
+      "package": "mcp"
+    }
+  },
+  {
     "name": "CompanyGraph EU",
     "url": "https://github.com/stephanet88/companygraph-eu",
     "description": "Zero-dependency European company registry (FR SIRENE/BODACC, NO Brreg, FI PRH, CZ ARES), EU27 VIES VAT, and GLEIF LEI MCP server with SHA-256 provenance and watch diffing.",
