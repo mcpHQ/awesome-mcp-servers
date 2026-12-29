@@ -1,5 +1,32 @@
 [
   {
+    "name": "Rentshelf",
+    "url": "https://rentshelf.app/integrations/claude-mcp",
+    "description": "Official Rentshelf remote MCP server for Shopify product rentals: 23 tools (11 read, 12 write) for availability, quotes, pickups, overdue returns, bookings, blackouts and deposits.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "Rentshelf",
+    "tags": [
+      "shopify",
+      "ecommerce",
+      "rentals",
+      "bookings",
+      "remote"
+    ],
+    "repository": "https://github.com/yavuzoktay/rentshelf-mcp",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.rentshelf.app/mcp"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Yirla",
     "url": "https://github.com/sschnaars/yirla-mcp",
     "description": "AI paid media analyst: competitor ad intelligence across over 20 million advertisers plus read-only analysis of your LinkedIn, Google, Meta, Reddit, TikTok, and OpenAI ad accounts.",
