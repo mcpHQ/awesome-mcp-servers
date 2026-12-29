@@ -170,7 +170,7 @@ Helpful utilities, templates, and starter servers for learning MCP.
   `palmistry` `chiromancy` `hand-reading` `agent-skills`
 - **<a href="https://myrlin.io/docs/mcp" target="_blank" rel="noopener noreferrer">Myrlin Studio</a>** `Vendor` `Other` — Remote MCP server for building, editing, animating, and exporting 3D models for Minecraft, Hytale, and 3D printing via Myrlin Core 2.8.  
   `3d-models` `minecraft` `hytale` `3d-printing` `remote`
-- **<a href="https://github.com/tengbot/nene-video-mcp" target="_blank" rel="noopener noreferrer">NENE Video</a>** `Vendor` `TypeScript` — Zero-auth remote MCP server for generating AI videos (Kling 4.0, Seedance 2.5, MiniMax H3, Gemini Omni 1.2), free preview images, and 60fps motion graphics storyboards.  
+- **<a href="https://nene.video/can-claude-make-videos" target="_blank" rel="noopener noreferrer">NENE Video</a>** `Vendor` `TypeScript` — Zero-auth remote MCP server for generating AI videos (Kling 4.0, Seedance 2.5, MiniMax H3, Gemini Omni 1.2), free preview images, and 60fps motion graphics storyboards. (<a href="https://github.com/tengbot/nene-video-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `ai-video` `motion-graphics` `image-generation` `remote`
 - **<a href="https://github.com/skulitom/Nestbolt" target="_blank" rel="noopener noreferrer">Nestbolt</a>** `Rust` — Nests 2D SVG/DXF parts on fixed sheets for laser, CNC, plasma and waterjet cutting, with validated layouts and per-sheet SVG/DXF export.  
   `nesting` `dxf` `svg` `laser-cutting` `cnc`
