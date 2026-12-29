@@ -45767,6 +45767,32 @@
     "backing": "vendor"
   },
   {
+    "name": "VisualMade",
+    "url": "https://visualmade.ai/en/developers/mcp",
+    "description": "Get a per-run quote and generate images or videos from an MCP client using a shared VisualMade balance.",
+    "category": "ai-agents-and-memory",
+    "language": "Other",
+    "provider": "VisualMade",
+    "tags": [
+      "image-generation",
+      "video-generation",
+      "remote",
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://visualmade.ai/mcp"
+    },
+    "repository": "https://github.com/visualmade-ai/visualmade-mcp",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Masjidbox",
     "url": "https://hub.masjidbox.com/docs/mcp",
     "description": "Hosted read-only MCP server to find a masjid (mosque) by name or place and read its prayer times, jumu'ah times and donation campaigns.",
