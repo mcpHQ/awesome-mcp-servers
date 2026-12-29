@@ -4,7 +4,7 @@
 
 Secrets, vulnerability scanning, authentication, and security operations.
 
-84 servers.
+85 servers.
 
 - **<a href="https://www.1password.dev/environments/mcp-server" target="_blank" rel="noopener noreferrer">1Password MCP Server</a>** `Vendor` `Other` — Official 1Password server for Developer Environments, secret names, and local .env mounts.  
   `secrets` `passwords` `vault`
@@ -50,6 +50,8 @@ Secrets, vulnerability scanning, authentication, and security operations.
   `email` `dns` `dmarc` `deliverability`
 - **<a href="https://excessionlabs.ai/cve-intelligence/" target="_blank" rel="noopener noreferrer">Excession Labs CVE Intelligence</a>** `Vendor` `TypeScript` — Read-only CVE intelligence tools with CISA KEV and FIRST EPSS data and source version evidence; a keyless CVE-only endpoint is available and a separate action needs an agent key.  
   `cve` `vulnerabilities` `threat-intelligence` `security-research` `remote`
+- **<a href="https://databrokers.dev/" target="_blank" rel="noopener noreferrer">f*ck_data_brokers</a>** `Python` — Local Python stdio MCP server that generates and tracks jurisdiction-specific data-broker deletion and opt-out requests while keeping user state local. (<a href="https://github.com/gary23w/f-ck_data_brokers" target="_blank" rel="noopener noreferrer">source</a>)  
+  `privacy` `data-brokers` `opt-out` `deletion`
 - **<a href="https://www.npmjs.com/package/@fractalai/agent-passport-mcp" target="_blank" rel="noopener noreferrer">FractalAI Agent Passport</a>** `Vendor` `TypeScript` — Verifies ML-DSA-65 (FIPS 204) signed agent receipts offline and exposes pay-per-call x402 tools (USDC on Base) that return post-quantum signed receipts.  
   `post-quantum` `ml-dsa` `x402` `identity` `receipts`
 - **<a href="https://github.com/nickgeorgeseo/gatehouse-issuer" target="_blank" rel="noopener noreferrer">gatehouse-issuer</a>** `Python` — Self-hosted OAuth token issuer for MCP servers and AI agents: agents trade the user's token (RFC 8693) for a 5-minute ES256 token bound to one MCP server, which the server checks offline against the issuer's JWKS.  
