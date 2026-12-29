@@ -14468,6 +14468,34 @@
     "backing": "vendor"
   },
   {
+    "name": "FTW.AG",
+    "url": "https://ftw.ag/agents.md",
+    "description": "Wallet-signed asset-for-asset trade windows for unique assets on Sui testnet, with 33 MCP tools for offers, books, receipts, and RFQs.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "FTW.AG",
+    "tags": [
+      "sui",
+      "trading",
+      "rwa",
+      "settlement",
+      "remote"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/ftw-ag/fair-trade-window-public",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://ftw.ag/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Konverter Pro",
     "url": "https://konverter-pro.de/llms.txt",
     "description": "Converts German bank statements (PDF, CSV, MT940, camt.053) and PayPal, Stripe, SumUp or Shopify reports into verified DATEV, Lexware or MT940 booking files. Free preview; pay per job or use a plan via API key.",
