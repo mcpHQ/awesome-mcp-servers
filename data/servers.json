@@ -23712,6 +23712,34 @@
     }
   },
   {
+    "name": "Electric Peace MCP",
+    "url": "https://electricpeace.xyz/agents",
+    "description": "Lets AI agents list products and create Stripe Checkout orders for custom art QR codes, animated GIFs, avatars and YouTube thumbnails, with no API key.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "Electric Peace",
+    "tags": [
+      "e-commerce",
+      "art",
+      "qr-code",
+      "stripe",
+      "remote"
+    ],
+    "repository": "https://github.com/electricpeace/electric-peace-mcp",
+    "license": "MIT",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://electricpeace.xyz/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "X402 Router",
     "url": "https://x402route.com/integrations/mcp",
     "description": "Find, compare and preflight-check live x402 pay-per-call APIs and route agents to the best match with backups.",

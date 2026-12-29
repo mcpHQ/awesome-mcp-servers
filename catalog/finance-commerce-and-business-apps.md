@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-435 servers.
+436 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -262,6 +262,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `ecommerce` `marketing` `crm` `analytics`
 - **<a href="https://el7.ai/en/mcp" target="_blank" rel="noopener noreferrer">EL7.AI</a>** `Vendor` `TypeScript` — Financial market intelligence for your AI: markets news, economic calendar, 8 central banks, COT positioning, stocks, earnings, gold and oil, with sources and dates; 85 read-only tools, English first with full Arabic support. (<a href="https://github.com/walidelhelw/el7-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `finance` `markets` `central-banks` `economic-calendar` `remote`
+- **<a href="https://electricpeace.xyz/agents" target="_blank" rel="noopener noreferrer">Electric Peace MCP</a>** `Vendor` `JavaScript` — Lets AI agents list products and create Stripe Checkout orders for custom art QR codes, animated GIFs, avatars and YouTube thumbnails, with no API key. (<a href="https://github.com/electricpeace/electric-peace-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `e-commerce` `art` `qr-code` `stripe` `remote`
 - **<a href="https://github.com/elori-debug/elori-mcp" target="_blank" rel="noopener noreferrer">Elori</a>** `Vendor` `TypeScript` — Hosted sales pipeline, contacts and meeting workflows via approved Elori actions; OAuth and a verified Director or Autopilot account required.  
   `crm` `sales` `meetings` `oauth`
 - **<a href="https://github.com/yeongjunyoo/elsinore-tiktok-shop-alerts" target="_blank" rel="noopener noreferrer">Elsinore TikTok Shop Alerts</a>** `Vendor` `JavaScript` — Tracks US TikTok Shop price drops, promotions and new products as daily diffs over a zero-auth Streamable HTTP endpoint with 5 tools, 3 prompts and 2 resources.  

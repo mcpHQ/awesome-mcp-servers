@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1983 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1984 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -22761,6 +22761,22 @@ Financial market intelligence for your AI: markets news, economic calendar, 8 ce
 - Transport: streamable-http
 - Auth: oauth, api-key
 - Streamable HTTP endpoint: https://mcp.el7.ai/mcp
+
+### Electric Peace MCP
+
+Lets AI agents list products and create Stripe Checkout orders for custom art QR codes, animated GIFs, avatars and YouTube thumbnails, with no API key.
+
+- URL: https://electricpeace.xyz/agents
+- Language: JavaScript
+- Provider: Electric Peace
+- Backing: vendor
+- Tags: e-commerce, art, qr-code, stripe, remote
+- Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/electricpeace/electric-peace-mcp
+- License: MIT
+- Transport: stdio, streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://electricpeace.xyz/mcp
 
 ### Elori
 
