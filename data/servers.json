@@ -23297,6 +23297,33 @@
     "backing": "vendor"
   },
   {
+    "name": "Claap",
+    "url": "https://docs.claap.io/mcp/setup",
+    "description": "Official hosted Claap server: search and read meeting recordings, transcripts, deals, companies, contacts and emails, and update deals, contacts, views and folders within your Claap permissions; OAuth or API key.",
+    "category": "communication-and-productivity",
+    "language": "Other",
+    "provider": "Claap",
+    "tags": [
+      "meetings",
+      "transcripts",
+      "sales",
+      "crm",
+      "remote"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.claap.io/mcp"
+    },
+    "repository": "https://github.com/claap-app/claap-plugin",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth",
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Inventory Management - ILP",
     "url": "https://ilovepurchasing.com/support",
     "description": "Inventory Management For SMBs \u2014 demand forecasting, deterministic buy lists, and native purchase orders across 79 verified ERP and inventory systems.",
