@@ -209,6 +209,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Tapetide Backtesting",
+        "backing": "vendor"
+      },
+      {
         "name": "Tickwire for MetaTrader",
         "backing": "vendor"
       },
