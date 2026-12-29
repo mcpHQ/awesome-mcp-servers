@@ -16022,6 +16022,40 @@
     "backing": "vendor"
   },
   {
+    "name": "Billbee MCP (ShipOfficial)",
+    "url": "https://github.com/shipofficial/billbee-mcp",
+    "description": "Unofficial hosted Billbee MCP server with 21 curated, safety-annotated tools for multichannel orders, invoices, products, stock, customers and shipments.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Python",
+    "provider": "ShipOfficial",
+    "tags": [
+      "billbee",
+      "e-commerce",
+      "orders",
+      "invoices",
+      "remote"
+    ],
+    "backing": "community",
+    "repository": "https://github.com/shipofficial/billbee-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": {
+      "command": "uvx",
+      "package": "git+https://github.com/shipofficial/billbee-mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.shipofficial.dev/billbee/mcp"
+    }
+  },
+  {
     "name": "Kleo",
     "url": "https://kleooai.com/video-generation-mcp/",
     "description": "Hosted MCP server for making videos (Seedance 2.5, Kling 4.0, Wan 3.0), pictures (Nano Banana Pro, GPT Image 2.5, FLUX 3), voiceovers, music and narrated films; each generation first returns its credit price.",
@@ -16222,6 +16256,39 @@
       "none"
     ],
     "backing": "community"
+  },
+  {
+    "name": "sevDesk MCP (ShipOfficial)",
+    "url": "https://github.com/shipofficial/sevdesk-mcp",
+    "description": "Unofficial hosted sevDesk MCP server with 22 curated, safety-annotated tools for contacts, invoices, vouchers, bank transactions and products.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Python",
+    "provider": "ShipOfficial",
+    "tags": [
+      "sevdesk",
+      "accounting",
+      "invoices",
+      "remote"
+    ],
+    "backing": "community",
+    "repository": "https://github.com/shipofficial/sevdesk-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": {
+      "command": "uvx",
+      "package": "git+https://github.com/shipofficial/sevdesk-mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.shipofficial.dev/sevdesk/mcp"
+    }
   },
   {
     "name": "Browz",
@@ -16438,6 +16505,39 @@
       "oauth"
     ],
     "backing": "vendor"
+  },
+  {
+    "name": "Increase MCP (ShipOfficial)",
+    "url": "https://github.com/shipofficial/increase-mcp",
+    "description": "Unofficial hosted Increase MCP server with 22 curated, safety-annotated tools for accounts, balances, transactions, and ACH and wire transfers.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Python",
+    "provider": "ShipOfficial",
+    "tags": [
+      "increase",
+      "banking",
+      "payments",
+      "remote"
+    ],
+    "backing": "community",
+    "repository": "https://github.com/shipofficial/increase-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": {
+      "command": "uvx",
+      "package": "git+https://github.com/shipofficial/increase-mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.shipofficial.dev/increase/mcp"
+    }
   },
   {
     "name": "Siren Affiliates",
@@ -19091,6 +19191,39 @@
     "backing": "vendor"
   },
   {
+    "name": "Printful MCP (ShipOfficial)",
+    "url": "https://github.com/shipofficial/printful-mcp",
+    "description": "Unofficial hosted Printful MCP server with 21 curated, safety-annotated tools for the print-on-demand catalog, store products, orders, shipping rates and cost estimates.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Python",
+    "provider": "ShipOfficial",
+    "tags": [
+      "printful",
+      "print-on-demand",
+      "e-commerce",
+      "remote"
+    ],
+    "backing": "community",
+    "repository": "https://github.com/shipofficial/printful-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": {
+      "command": "uvx",
+      "package": "git+https://github.com/shipofficial/printful-mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.shipofficial.dev/printful/mcp"
+    }
+  },
+  {
     "name": "ReadGZH",
     "url": "https://github.com/sweesama/readgzh",
     "description": "Read public WeChat Official Account articles as Markdown for AI agents over remote MCP and REST.",
@@ -20625,6 +20758,39 @@
     ],
     "verified": "2026-12-19",
     "backing": "community"
+  },
+  {
+    "name": "Together AI MCP (ShipOfficial)",
+    "url": "https://github.com/shipofficial/together-mcp",
+    "description": "Unofficial hosted Together AI MCP server with 22 curated, safety-annotated tools for usage, fine-tuning jobs, files, batch jobs, evaluations and dedicated deployments.",
+    "category": "ai-agents-and-memory",
+    "language": "Python",
+    "provider": "ShipOfficial",
+    "tags": [
+      "together-ai",
+      "fine-tuning",
+      "batch-jobs",
+      "remote"
+    ],
+    "backing": "community",
+    "repository": "https://github.com/shipofficial/together-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": {
+      "command": "uvx",
+      "package": "git+https://github.com/shipofficial/together-mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.shipofficial.dev/together/mcp"
+    }
   },
   {
     "name": "IncoDesk",
@@ -30922,6 +31088,39 @@
     "backing": "vendor"
   },
   {
+    "name": "Column MCP (ShipOfficial)",
+    "url": "https://github.com/shipofficial/column-mcp",
+    "description": "Unofficial hosted Column MCP server with 22 curated, safety-annotated tools for bank accounts, counterparties, and ACH, wire and book transfers.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Python",
+    "provider": "ShipOfficial",
+    "tags": [
+      "column",
+      "banking",
+      "payments",
+      "remote"
+    ],
+    "backing": "community",
+    "repository": "https://github.com/shipofficial/column-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": {
+      "command": "uvx",
+      "package": "git+https://github.com/shipofficial/column-mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.shipofficial.dev/column/mcp"
+    }
+  },
+  {
     "name": "Terraform MCP Server",
     "url": "https://github.com/hashicorp/terraform-mcp-server",
     "description": "Generate and validate Terraform configurations with HashiCorp tooling.",
@@ -32493,6 +32692,39 @@
       "streamable-http"
     ],
     "backing": "vendor"
+  },
+  {
+    "name": "Flutterwave MCP (ShipOfficial)",
+    "url": "https://github.com/shipofficial/flutterwave-mcp",
+    "description": "Unofficial hosted Flutterwave MCP server with 22 curated, safety-annotated tools for payments, refunds, settlements, payouts and wallet balances.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Python",
+    "provider": "ShipOfficial",
+    "tags": [
+      "flutterwave",
+      "payments",
+      "refunds",
+      "remote"
+    ],
+    "backing": "community",
+    "repository": "https://github.com/shipofficial/flutterwave-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": {
+      "command": "uvx",
+      "package": "git+https://github.com/shipofficial/flutterwave-mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.shipofficial.dev/flutterwave/mcp"
+    }
   },
   {
     "name": "Instaseer MCP",
