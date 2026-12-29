@@ -24580,6 +24580,42 @@
     "backing": "vendor"
   },
   {
+    "name": "PageFacet",
+    "url": "https://pagefacet.dev/docs#mcp",
+    "description": "Public web rendering and document extraction MCP server returning desktop and mobile screenshots, clean Markdown, ComputedDesign tokens, DNS/TLS site checks, and multi-page site dossiers with per-request USD budget caps.",
+    "category": "browsers-search-and-web-automation",
+    "language": "TypeScript",
+    "provider": "PageFacet",
+    "tags": [
+      "screenshots",
+      "markdown",
+      "design-tokens",
+      "site-check",
+      "remote"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/pagefacet/pagefacet-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.pagefacet.dev/mcp"
+    },
+    "install": {
+      "command": "npx",
+      "package": "github:pagefacet/pagefacet-mcp",
+      "env": {
+        "PAGEFACET_API_KEY": "pgf_your_api_key"
+      }
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
     "name": "Screenery",
     "url": "https://screeneryui.com/docs",
     "description": "Search UI templates, components and animations, then fetch their HTML, CSS and JavaScript source code.",

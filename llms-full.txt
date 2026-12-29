@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1983 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1984 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -5089,6 +5089,24 @@ Company domain in, the named page type located on that company's own website out
 - Transport: stdio
 - Auth: api-key
 - Install: npx @mambalabsdev/mcp-page-finder-extractor
+
+### PageFacet
+
+Public web rendering and document extraction MCP server returning desktop and mobile screenshots, clean Markdown, ComputedDesign tokens, DNS/TLS site checks, and multi-page site dossiers with per-request USD budget caps.
+
+- URL: https://pagefacet.dev/docs#mcp
+- Language: TypeScript
+- Provider: PageFacet
+- Backing: vendor
+- Tags: screenshots, markdown, design-tokens, site-check, remote
+- Category: Browsers, Search, and Web Automation
+- Repository: https://github.com/pagefacet/pagefacet-mcp
+- License: MIT
+- Pricing: freemium
+- Transport: stdio, streamable-http
+- Auth: api-key
+- Install: npx github:pagefacet/pagefacet-mcp
+- Streamable HTTP endpoint: https://mcp.pagefacet.dev/mcp
 
 ### Perceptlayer
 
