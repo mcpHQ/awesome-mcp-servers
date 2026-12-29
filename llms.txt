@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1983 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1984 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -869,6 +869,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Zoom MCP Server](https://developers.zoom.us/docs/mcp/): Official hosted Zoom MCP servers for meetings, chat, docs, and whiteboards. (Other, vendor)
 - [Zovo Office Suite](https://zovo.one): Local-first MCP bundle for freelance paperwork: invoicing, expenses, time tracking, spreadsheets, PDFs and resumes; 30 servers also reachable as hosted Streamable HTTP endpoints. (TypeScript)
 - [Zovo Time Tracker](https://mcp.zovo.one/mcp/time-tracker): Track billable time from chat: start and stop timers, log entries against jobs, and produce timesheets and billable summaries; hosted endpoint uses a free anonymous token from https://mcp.zovo.one/mcp/token. (TypeScript)
+- [Zumpo](https://registry.modelcontextprotocol.io/v0.1/servers/io.zumpo%2Fzumpo/versions/latest): Inspect connected social accounts and preview proposed posts before a user confirms each write. (TypeScript, vendor)
 
 ## AI, Agents, and Memory
 

@@ -143,6 +143,10 @@
       {
         "name": "ZecBlock",
         "backing": "vendor"
+      },
+      {
+        "name": "Zumpo",
+        "backing": "vendor"
       }
     ],
     "removed": []

@@ -28586,6 +28586,28 @@
     "backing": "vendor"
   },
   {
+    "name": "Zumpo",
+    "url": "https://registry.modelcontextprotocol.io/v0.1/servers/io.zumpo%2Fzumpo/versions/latest",
+    "description": "Inspect connected social accounts and preview proposed posts before a user confirms each write.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "Zumpo",
+    "tags": [
+      "social-media",
+      "publishing"
+    ],
+    "backing": "vendor",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.zumpo.io/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "Sequential",
     "url": "https://www.usesequential.com/docs/agent-tools.md",
     "description": "Hosted MCP server for Sequential session replay and product analytics: query sessions, AI-judge findings, events, funnels, flows and retention, with OAuth sign-in.",

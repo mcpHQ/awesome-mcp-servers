@@ -4,7 +4,7 @@
 
 Integrate chat, email, calendars, and team collaboration tools.
 
-273 servers.
+274 servers.
 
 - **<a href="https://github.com/radres/call-me" target="_blank" rel="noopener noreferrer">/call-me</a>** `Python` — Hosted MCP server that rings the user's iPhone, reads the agent's question aloud and returns the spoken answer as text; it can also text. Needs the /call-me iPhone app (paid subscription).  
   `phone-call` `voice` `notifications` `human-in-the-loop` `ios`
@@ -552,3 +552,5 @@ Integrate chat, email, calendars, and team collaboration tools.
   `productivity` `invoice` `expenses` `spreadsheet` `pdf`
 - **<a href="https://mcp.zovo.one/mcp/time-tracker" target="_blank" rel="noopener noreferrer">Zovo Time Tracker</a>** `TypeScript` — Track billable time from chat: start and stop timers, log entries against jobs, and produce timesheets and billable summaries; hosted endpoint uses a free anonymous token from https://mcp.zovo.one/mcp/token.  
   `time-tracking` `billable-hours` `timesheet` `hosted`
+- **<a href="https://registry.modelcontextprotocol.io/v0.1/servers/io.zumpo%2Fzumpo/versions/latest" target="_blank" rel="noopener noreferrer">Zumpo</a>** `Vendor` `TypeScript` — Inspect connected social accounts and preview proposed posts before a user confirms each write.  
+  `social-media` `publishing`
