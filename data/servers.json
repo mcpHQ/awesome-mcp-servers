@@ -18173,6 +18173,33 @@
     "backing": "community"
   },
   {
+    "name": "FbatchEx",
+    "url": "https://pypi.org/project/fbatchex-mcp/",
+    "description": "Read the BTC/USDT market and manage limit orders on the FbatchEx pilot with test money only.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Python",
+    "provider": "FbatchEx",
+    "tags": [
+      "bitcoin",
+      "trading",
+      "paper-trading"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/rahulgurjar1983/fbx-exchange",
+    "license": "Apache-2.0",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "uvx",
+      "package": "fbatchex-mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ]
+  },
+  {
     "name": "TradingAIHub directory",
     "url": "https://tradingaihub.com/developers/",
     "description": "Read-only, no-auth remote MCP server for searching TradingAIHub's directory of finance and trading MCP servers, agent skills and APIs.",
