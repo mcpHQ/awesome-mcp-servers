@@ -4,7 +4,7 @@
 
 Repositories, CI/CD, observability, and coding workflows for software teams.
 
-201 servers.
+202 servers.
 
 - **<a href="https://github.com/harness/mcp-server" target="_blank" rel="noopener noreferrer">Harness MCP Server</a>** `Vendor` `TypeScript` — Official Harness.io MCP server for CI/CD pipelines, deployments, GitOps, and platform engineering workflows.  
   `harness` `cicd` `devops`
@@ -270,6 +270,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `webhooks` `testing` `callbacks` `agents`
 - **<a href="https://github.com/Reggiebro/oppi-digital-products" target="_blank" rel="noopener noreferrer">Oppi Digital Products</a>** `JavaScript` — MCP server for browsing sample-first digital products, crypto payment instructions, read-only on-chain verification, and delivery requests.  
   `mcp` `e-commerce` `crypto` `digital-products`
+- **<a href="https://outprinted.com" target="_blank" rel="noopener noreferrer">outprinted</a>** `Vendor` `TypeScript` — Local-first parametric CAD desktop app and MCP server for 3D printing via build123d, with MuJoCo physics, linear-elastic FEA, parametric sliders, and Bambu/Prusa slicing. (<a href="https://github.com/outprinted/outprinted" target="_blank" rel="noopener noreferrer">source</a>)  
+  `cad` `3d-printing` `build123d` `parametric` `physics`
 - **<a href="https://github.com/OverlayQA/mcp" target="_blank" rel="noopener noreferrer">OverlayQA</a>** `Vendor` `TypeScript` — Runs WCAG accessibility (axe-core), color-contrast and design-token audits on any public URL and files the findings as QA issues in OverlayQA.  
   `accessibility` `wcag` `design-qa` `qa` `issue-tracking`
 - **<a href="https://github.com/YaakovTzedek/persqo-mcp" target="_blank" rel="noopener noreferrer">Persqo</a>** `Vendor` `JavaScript` — AI personas test a web app in a real browser and return findings and fix prompts; start runs, read findings, and pull fix prompts from MCP clients.  

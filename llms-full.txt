@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 2026 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 2027 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -2325,6 +2325,23 @@ MCP server for browsing sample-first digital products, crypto payment instructio
 - Transport: stdio
 - Auth: none
 - Install: npx oppi-digital-products-mcp
+
+### outprinted
+
+Local-first parametric CAD desktop app and MCP server for 3D printing via build123d, with MuJoCo physics, linear-elastic FEA, parametric sliders, and Bambu/Prusa slicing.
+
+- URL: https://outprinted.com
+- Language: TypeScript
+- Provider: outprinted
+- Backing: vendor
+- Tags: cad, 3d-printing, build123d, parametric, physics
+- Category: Developer Tools and Code Intelligence
+- Repository: https://github.com/outprinted/outprinted
+- License: AGPL-3.0
+- Pricing: free
+- Transport: stdio
+- Auth: none
+- Install: npx outprinted
 
 ### OverlayQA
 
