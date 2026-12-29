@@ -28629,12 +28629,13 @@ Remote MCP server for building, editing, animating, and exporting 3D models for 
 
 Zero-auth remote MCP server for generating AI videos (Kling 4.0, Seedance 2.5, MiniMax H3, Gemini Omni 1.2), free preview images, and 60fps motion graphics storyboards.
 
-- URL: https://github.com/tengbot/nene-video-mcp
+- URL: https://nene.video/can-claude-make-videos
 - Language: TypeScript
 - Provider: NENE Video
 - Backing: vendor
 - Tags: ai-video, motion-graphics, image-generation, remote
 - Category: Utilities and Examples
+- Repository: https://github.com/tengbot/nene-video-mcp
 - License: MIT
 - Pricing: freemium
 - Transport: streamable-http
