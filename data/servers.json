@@ -18905,6 +18905,30 @@
     "backing": "vendor"
   },
   {
+    "name": "SeenCat",
+    "url": "https://www.seencat.com/mcp",
+    "description": "See where AI search recommends or cites your website.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "T4S Labs",
+    "tags": [
+      "ai-search",
+      "visibility",
+      "analytics"
+    ],
+    "backing": "vendor",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://www.seencat.com/api/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "Redis MCP Server",
     "url": "https://github.com/redis/mcp-redis",
     "description": "Read and write Redis keys, lists, and data structures through MCP.",

@@ -4,7 +4,7 @@
 
 Analytics platforms, monitoring, and business intelligence tooling.
 
-278 servers.
+279 servers.
 
 - **<a href="https://github.com/10ml-com/perfume-finder-mcp" target="_blank" rel="noopener noreferrer">10ML Perfume Finder</a>** `Vendor` `Other` — Free perfume knowledge for AI assistants: notes, accords and families for 6,000+ perfumes, similar scents and decant prices. Remote, read-only, no key.  
   `perfume` `fragrance` `reference-data` `remote`
@@ -438,6 +438,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `seo` `analytics` `search-console` `remote`
 - **<a href="https://github.com/searswilliam/healthcare-costs-mcp" target="_blank" rel="noopener noreferrer">Sears William U.S. Healthcare Costs</a>** `Vendor` `Other` — Read-only MCP server for published U.S. healthcare costs, including drug prices, Medicare procedure costs, hospital profiles, Marketplace networks, and denial rates.  
   `healthcare` `drug-prices` `medicare` `hospitals` `remote`
+- **<a href="https://www.seencat.com/mcp" target="_blank" rel="noopener noreferrer">SeenCat</a>** `Vendor` `TypeScript` — See where AI search recommends or cites your website.  
+  `ai-search` `visibility` `analytics`
 - **<a href="https://github.com/mambalabsdev/mcp-semrush-domain-metrics" target="_blank" rel="noopener noreferrer">Semrush Domain Metrics MCP</a>** `Vendor` `TypeScript` — Return public Semrush traffic and authority metrics for a domain as rows.  
   `semrush` `domain` `metrics` `apify` `mamba-labs`
 - **<a href="https://sensai.io/gsc/" target="_blank" rel="noopener noreferrer">SensAI GSC</a>** `Vendor` `TypeScript` — Free MCP server and CLI for read-only access to Google Search Console: list properties, query search performance, export CSV, check sitemaps and inspect indexed URLs. (<a href="https://github.com/sensai-academy/sensai-gsc" target="_blank" rel="noopener noreferrer">source</a>)  
