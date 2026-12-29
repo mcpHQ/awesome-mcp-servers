@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1983 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1984 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -15117,6 +15117,22 @@ Analyze product analytics events and user behavior in Amplitude.
 - Backing: vendor
 - Tags: product-analytics, events, bi
 - Category: Data, Analytics, and BI
+
+### ApiRufy
+
+Managed remote Streamable HTTP MCP gateway exposing 218 Russian web services and 443 methods across e-commerce, finance, jobs, business registries, maps, and media via 6 compact discovery tools (~743 tokens).
+
+- URL: https://apirufy.ru/docs
+- Language: Other
+- Provider: ApiRufy
+- Backing: vendor
+- Tags: russia, ecommerce, open-data, remote, api-gateway
+- Category: Data, Analytics, and BI
+- Repository: https://github.com/kiryazb/apirufy-mcp-examples
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: api-key
+- Streamable HTTP endpoint: https://api.apirufy.ru/mcp
 
 ### App Store & Google Play Review Intelligence
 

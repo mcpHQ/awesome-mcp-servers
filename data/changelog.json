@@ -17,6 +17,10 @@
         "backing": "vendor"
       },
       {
+        "name": "ApiRufy",
+        "backing": "vendor"
+      },
+      {
         "name": "B2B Influencers",
         "backing": "vendor"
       },
