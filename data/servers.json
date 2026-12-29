@@ -4920,6 +4920,34 @@
     "backing": "vendor"
   },
   {
+    "name": "JevModel MCP",
+    "url": "https://jevmodel.org/mcp",
+    "description": "Independent Streamable HTTP MCP gateway (jev_decide, jev_noul, jev_choice, jev_score) across 11 live System One decision models with $0 output tokens. Not affiliated with upstream model labs.",
+    "category": "ai-agents-and-memory",
+    "language": "Other",
+    "provider": "JevModel",
+    "tags": [
+      "decision-models",
+      "system-one",
+      "routing",
+      "guardrails",
+      "remote"
+    ],
+    "repository": "https://github.com/ACs-del/jev-mcp-starter",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://jevmodel.org/mcp"
+    },
+    "auth": [
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Invokely",
     "url": "https://invokely.ai/docs",
     "description": "Query source-cited official statistics by indicator, place and period; retrieve values and time series, compare places, and rank regions. No-account MCP trial allows 25 calls per IP per day.",
