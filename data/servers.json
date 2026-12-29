@@ -17590,6 +17590,34 @@
     "backing": "vendor"
   },
   {
+    "name": "Spotify Data",
+    "url": "https://spotify.checkleaked.cc/spotify-mcp-server",
+    "description": "Reads public Spotify data: track play counts, artist monthly listeners, albums, playlists, charts by country, daily play-count history and ISRC lookup. Unofficial.",
+    "category": "data-analytics-and-bi",
+    "language": "Python",
+    "provider": "CheckLeaked",
+    "tags": [
+      "spotify",
+      "music",
+      "charts",
+      "play-counts"
+    ],
+    "repository": "https://github.com/eduair94/spotify-data-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://spotify-proxy.checkleaked.cc/mcp"
+    },
+    "auth": [
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "gptenv x402 Service Catalog",
     "url": "https://gptenv-x402-catalog.defcronyke.workers.dev/",
     "description": "Find deterministic data and release QA checks, inspect free worked examples, and get x402 purchase links for custom API results.",
