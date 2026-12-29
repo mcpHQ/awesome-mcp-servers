@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1983 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1984 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -12047,6 +12047,20 @@ Track billable time from chat: start and stop timers, log entries against jobs, 
 - Category: Communication and Productivity
 - Transport: streamable-http
 - Streamable HTTP endpoint: https://mcp.zovo.one/mcp/time-tracker
+
+### Zumpo
+
+Inspect connected social accounts and preview proposed posts before a user confirms each write.
+
+- URL: https://registry.modelcontextprotocol.io/v0.1/servers/io.zumpo%2Fzumpo/versions/latest
+- Language: TypeScript
+- Provider: Zumpo
+- Backing: vendor
+- Tags: social-media, publishing
+- Category: Communication and Productivity
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://api.zumpo.io/mcp
 
 ## AI, Agents, and Memory
 
