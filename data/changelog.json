@@ -133,6 +133,10 @@
         "backing": "vendor"
       },
       {
+        "name": "UpvotePulse",
+        "backing": "vendor"
+      },
+      {
         "name": "UpWill",
         "backing": "vendor"
       },
