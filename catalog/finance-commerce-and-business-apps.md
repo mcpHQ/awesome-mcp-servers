@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-443 servers.
+444 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -176,6 +176,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `ecommerce` `checkout` `retail` `remote`
 - **<a href="https://checkoutpage.com/mcp?utm_source=mcphq&amp;utm_medium=listing" target="_blank" rel="noopener noreferrer">Checkout Page</a>** `Vendor` `TypeScript` — Create and manage checkout pages, events, forms, products, coupons, customers, payments and subscriptions on Checkout Page, a checkout platform on Stripe Connect, over remote Streamable HTTP with OAuth.  
   `payments` `ecommerce` `events` `stripe` `remote`
+- **<a href="https://usechefos.com/mcp-server" target="_blank" rel="noopener noreferrer">ChefOS</a>** `Vendor` `Other` — Official hosted MCP server for restaurant operators to ask about sales, inventory, recipe costs, purchasing and waste in ChefOS, with the signed-in user's permissions.  
+  `restaurants` `inventory` `food-cost` `remote`
 - **<a href="https://github.com/getchordlabs/chord" target="_blank" rel="noopener noreferrer">Chord</a>** `Vendor` `TypeScript` — Hosted MCP server with no API key for data: best-route DEX swap quotes and unsigned transactions on 7 EVM chains (Base, Monad, BNB Chain, Arbitrum and more), plus token boards, candles, wallet PnL and smart money. Non-custodial.  
   `blockchain` `defi` `swap` `trading` `crypto`
 - **<a href="https://chordsi.xyz" target="_blank" rel="noopener noreferrer">ChordSI</a>** `Vendor` `Other` — Hosted MCP server for Chord's store of web3 Agent Skills: search and install skills for token safety checks, wallet PnL, smart money, market maps and swaps the user's own wallet signs. (<a href="https://github.com/tuantqse90/chordsi" target="_blank" rel="noopener noreferrer">source</a>)  

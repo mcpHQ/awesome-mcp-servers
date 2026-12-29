@@ -25739,6 +25739,32 @@
     "backing": "vendor"
   },
   {
+    "name": "ChefOS",
+    "url": "https://usechefos.com/mcp-server",
+    "description": "Official hosted MCP server for restaurant operators to ask about sales, inventory, recipe costs, purchasing and waste in ChefOS, with the signed-in user's permissions.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "Counter Hospitality Labs",
+    "tags": [
+      "restaurants",
+      "inventory",
+      "food-cost",
+      "remote"
+    ],
+    "license": "proprietary",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.chefos.us/v1/mcp"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "prod-code",
     "url": "https://prod.codes/prod-code/",
     "description": "Navigate source code and run builds and tests on a remote development machine.",
