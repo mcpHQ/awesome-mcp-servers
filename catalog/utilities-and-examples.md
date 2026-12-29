@@ -4,7 +4,7 @@
 
 Helpful utilities, templates, and starter servers for learning MCP.
 
-132 servers.
+133 servers.
 
 - **<a href="https://www.npmjs.com/package/@500toolbox/mcp" target="_blank" rel="noopener noreferrer">500Toolbox</a>** `Vendor` `JavaScript` — Hosted MCP server exposing 30 tools for PDF and image processing, file and data conversion, web and SEO checks, text and developer utilities, and calculators.  
   `pdf` `image-processing` `file-conversion` `seo` `calculators`
@@ -264,6 +264,8 @@ Helpful utilities, templates, and starter servers for learning MCP.
   `maps` `geocoding` `places` `directions` `remote`
 - **<a href="https://wordsearchclub.com/developers/mcp/" target="_blank" rel="noopener noreferrer">WordSearchClub MCP</a>** `Vendor` `TypeScript` — Search a published word-search catalogue and return source pages, fixed puzzles, and Letter or A4 puzzle and answer PDFs.  
   `puzzles` `word-search` `pdf` `remote`
+- **<a href="https://github.com/zestifym1771-sketch/wowstudents-gpa-calc" target="_blank" rel="noopener noreferrer">WowStudents GPA Calculator</a>** `Vendor` `JavaScript` — Zero-dependency local stdio MCP server that computes unweighted and weighted GPAs (regular, honors, AP, IB) and final exam scores needed to hit a target grade.  
+  `education` `gpa` `calculator` `students`
 - **<a href="https://github.com/Kopachelli/x402-mcp" target="_blank" rel="noopener noreferrer">x402-mcp (Kopachelli API Fleet)</a>** `JavaScript` — Pay-per-call x402 MCP server with 140 curated tools over USDC on Base, Polygon, Arbitrum, and World—government, science, finance, weather, and geocoding APIs via a local wallet.  
   `x402` `usdc` `micropayments` `api-aggregator` `data-apis`
 - **<a href="https://selfark.com/xshots/support" target="_blank" rel="noopener noreferrer">XShots MCP</a>** `Vendor` `Other` — Local stdio server bundled with XShots on macOS 14+ to list templates and device frames and render app-store screenshot sets. Requires an active three-day trial, paid pass, or lifetime license.  

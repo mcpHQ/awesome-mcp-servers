@@ -24580,6 +24580,34 @@
     "backing": "vendor"
   },
   {
+    "name": "WowStudents GPA Calculator",
+    "url": "https://github.com/zestifym1771-sketch/wowstudents-gpa-calc",
+    "description": "Zero-dependency local stdio MCP server that computes unweighted and weighted GPAs (regular, honors, AP, IB) and final exam scores needed to hit a target grade.",
+    "category": "utilities-and-examples",
+    "language": "JavaScript",
+    "provider": "WowStudents",
+    "tags": [
+      "education",
+      "gpa",
+      "calculator",
+      "students"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/zestifym1771-sketch/wowstudents-gpa-calc",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "github:zestifym1771-sketch/wowstudents-gpa-calc"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Screenery",
     "url": "https://screeneryui.com/docs",
     "description": "Search UI templates, components and animations, then fetch their HTML, CSS and JavaScript source code.",
