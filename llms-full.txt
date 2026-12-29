@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1983 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1984 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -12922,6 +12922,21 @@ Generate video, images, voice and music and use your characters and library on y
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://eroq.ai/mcp
+
+### Evidova
+
+Read quality scores, failed rules and the conversations behind them for live AI agents. Hosted remote server with OAuth; workspaces by invitation.
+
+- URL: https://evidova.com/docs/mcp
+- Language: Other
+- Provider: Evidova
+- Backing: vendor
+- Tags: monitoring, evals, ai-agents, oauth, remote
+- Category: AI, Agents, and Memory
+- Repository: https://github.com/Evidova/mcp
+- Transport: streamable-http
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://app.evidova.com/mcp
 
 ### fal.ai
 

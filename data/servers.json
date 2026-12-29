@@ -19741,6 +19741,33 @@
     "backing": "vendor"
   },
   {
+    "name": "Evidova",
+    "url": "https://evidova.com/docs/mcp",
+    "description": "Read quality scores, failed rules and the conversations behind them for live AI agents. Hosted remote server with OAuth; workspaces by invitation.",
+    "category": "ai-agents-and-memory",
+    "language": "Other",
+    "provider": "Evidova",
+    "tags": [
+      "monitoring",
+      "evals",
+      "ai-agents",
+      "oauth",
+      "remote"
+    ],
+    "repository": "https://github.com/Evidova/mcp",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://app.evidova.com/mcp"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "MakersMCP",
     "url": "https://makersmcp.com",
     "description": "Local stdio MCP for maker kits covering brand, fonts, screenshots, launch films, reframes, captions, music, and voiceover. A hosted OAuth endpoint is also available.",

@@ -4,7 +4,7 @@
 
 LLM bridges, agent orchestration, RAG, and persistent memory layers.
 
-191 servers.
+192 servers.
 
 - **<a href="https://docs.60db.ai/mcp-server/introduction" target="_blank" rel="noopener noreferrer">60db MCP</a>** `Vendor` `TypeScript` — Text-to-speech, speech-to-text with speaker diarization, voice cloning, persistent agent memory with document upload, and usage tracking for the 60db voice AI platform. (<a href="https://github.com/60db-ai/mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `voice` `text-to-speech` `speech-to-text` `memory` `remote`
@@ -124,6 +124,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `ai-video` `image-generation` `audio-generation` `remote` `oauth`
 - **<a href="https://eroq.ai/mcp" target="_blank" rel="noopener noreferrer">eroq</a>** `Vendor` `Other` — Generate video, images, voice and music and use your characters and library on your eroq account through the hosted eroq MCP server.  
   `generative-media` `video` `images` `remote` `oauth`
+- **<a href="https://evidova.com/docs/mcp" target="_blank" rel="noopener noreferrer">Evidova</a>** `Vendor` `Other` — Read quality scores, failed rules and the conversations behind them for live AI agents. Hosted remote server with OAuth; workspaces by invitation. (<a href="https://github.com/Evidova/mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `monitoring` `evals` `ai-agents` `oauth` `remote`
 - **<a href="https://fal.ai/mcp" target="_blank" rel="noopener noreferrer">fal.ai</a>** `Vendor` `Other` — Discover models and prices, then generate or edit images, video, audio, and 3D through the hosted fal MCP server.  
   `generative-media` `images` `video` `remote` `oauth`
 - **<a href="https://github.com/hahahahahahahahah6/fitlog-mcp" target="_blank" rel="noopener noreferrer">fitlog-mcp</a>** `Python` — Self-hosted MCP server that gives Alexa+ a memory for your training: log sets by voice, track personal records, and get workout plans.  
