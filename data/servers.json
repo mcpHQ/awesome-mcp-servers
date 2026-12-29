@@ -36193,6 +36193,32 @@
     "backing": "vendor"
   },
   {
+    "name": "Browser.lol",
+    "url": "https://browser.lol/en/docs/mcp",
+    "description": "Hosted cloud browser for AI agents: open pages, click, type, fill in forms and take screenshots in an isolated session, with a live view where a person can watch and take over.",
+    "category": "browsers-search-and-web-automation",
+    "language": "TypeScript",
+    "provider": "Browser.lol",
+    "tags": [
+      "cloud-browser",
+      "browser-automation",
+      "live-view",
+      "remote"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/BrowserProject/browserlol-mcp",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.browser.lol/mcp"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "Agent Browser Use",
     "url": "https://github.com/cavaldos/agent-browser-use",
     "description": "Let AI coding agents drive a real browser over MCP (Playwright-style element refs) while you watch every step live in a web viewer and take over at any time.",
