@@ -4,7 +4,7 @@
 
 Analytics platforms, monitoring, and business intelligence tooling.
 
-278 servers.
+279 servers.
 
 - **<a href="https://github.com/10ml-com/perfume-finder-mcp" target="_blank" rel="noopener noreferrer">10ML Perfume Finder</a>** `Vendor` `Other` — Free perfume knowledge for AI assistants: notes, accords and families for 6,000+ perfumes, similar scents and decant prices. Remote, read-only, no key.  
   `perfume` `fragrance` `reference-data` `remote`
@@ -498,6 +498,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `tiktok` `content-planning` `remote`
 - **<a href="https://apify.com/apifmcpfactory/tiktok-discovery-review" target="_blank" rel="noopener noreferrer">TikTok Discovery Change Review</a>** `Other` — Compare two dated TikTok samples, with engagement changes and original source links.  
   `tiktok` `change-detection` `remote`
+- **<a href="https://api.tossmap.com/llms.txt" target="_blank" rel="noopener noreferrer">TossMap</a>** `Vendor` `Other` — Find household drop-off sites for paint, tires, e-waste, batteries, motor oil and household chemicals in 54 US metros, with the official source URL and last-checked date on every record.  
+  `recycling` `waste-disposal` `open-data` `local-government` `remote`
 - **<a href="https://apify.com/apifmcpfactory/trending-now-region-review" target="_blank" rel="noopener noreferrer">Trending Now Region Review</a>** `Other` — Review current Google Trends topics by country and compare matching titles across regions.  
   `google-trends` `regional-analysis` `remote`
 - **<a href="https://trendsmcp.ai" target="_blank" rel="noopener noreferrer">Trends MCP</a>** `Vendor` `Python` — Gives AI assistants trend data (search interest over time, growth percentages and live top-trends boards) from Google Search, YouTube, TikTok, Reddit, Amazon, Wikipedia, news, npm, Steam and app stores through one remote MCP server.  

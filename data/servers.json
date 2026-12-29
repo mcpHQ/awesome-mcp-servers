@@ -24278,6 +24278,32 @@
     "license": "MIT"
   },
   {
+    "name": "TossMap",
+    "url": "https://api.tossmap.com/llms.txt",
+    "description": "Find household drop-off sites for paint, tires, e-waste, batteries, motor oil and household chemicals in 54 US metros, with the official source URL and last-checked date on every record.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "TossMap",
+    "tags": [
+      "recycling",
+      "waste-disposal",
+      "open-data",
+      "local-government",
+      "remote"
+    ],
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.tossmap.com/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "SriLaws",
     "url": "https://srilaws.com/legal-ai",
     "description": "Hosted MCP server for Sri Lanka Acts of Parliament and Constitution in official English translation with section-level reads, definitions, and official source links.",

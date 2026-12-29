@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1983 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1984 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -18634,6 +18634,21 @@ Compare two dated TikTok samples, with engagement changes and original source li
 - Transport: streamable-http
 - Auth: oauth, api-key
 - Streamable HTTP endpoint: https://mcp.apify.com?tools=apifmcpfactory/tiktok-discovery-review
+
+### TossMap
+
+Find household drop-off sites for paint, tires, e-waste, batteries, motor oil and household chemicals in 54 US metros, with the official source URL and last-checked date on every record.
+
+- URL: https://api.tossmap.com/llms.txt
+- Language: Other
+- Provider: TossMap
+- Backing: vendor
+- Tags: recycling, waste-disposal, open-data, local-government, remote
+- Category: Data, Analytics, and BI
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://api.tossmap.com/mcp
 
 ### Trending Now Region Review
 
