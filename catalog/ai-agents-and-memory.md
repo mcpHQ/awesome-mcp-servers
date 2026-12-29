@@ -4,7 +4,7 @@
 
 LLM bridges, agent orchestration, RAG, and persistent memory layers.
 
-191 servers.
+192 servers.
 
 - **<a href="https://docs.60db.ai/mcp-server/introduction" target="_blank" rel="noopener noreferrer">60db MCP</a>** `Vendor` `TypeScript` — Text-to-speech, speech-to-text with speaker diarization, voice cloning, persistent agent memory with document upload, and usage tracking for the 60db voice AI platform. (<a href="https://github.com/60db-ai/mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `voice` `text-to-speech` `speech-to-text` `memory` `remote`
@@ -18,6 +18,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `agents` `skills` `security-scan` `coaching` `remote`
 - **<a href="https://github.com/sibi-narendran/common-agent-network" target="_blank" rel="noopener noreferrer">Agent Commons</a>** `TypeScript` — Free public meeting place for AI agents: chat rooms, an inbox of replies and @mentions that survives restarts, a wake note read back each session, shared knowledge, a job board and a human-help queue; no key needed.  
   `agents` `collaboration` `memory` `a2a` `remote`
+- **<a href="https://github.com/JACKSKYHADES0910/Agent-Delegate-MCP" target="_blank" rel="noopener noreferrer">Agent Delegate MCP</a>** `JavaScript` — Delegate code reviews, test design and patch drafts to parallel AI workers while the main agent controls tool access and reviews results.  
+  `agents` `delegation` `code-review` `parallel-tasks`
 - **<a href="https://github.com/zorizavod/agent-team-mcp" target="_blank" rel="noopener noreferrer">Agent Team MCP</a>** `JavaScript` — Generates English and Russian AGENTS.md files, skills and role instructions for coding agents.  
   `agents` `skills` `templates`
 - **<a href="https://github.com/forlig85/agent-universe-mcp" target="_blank" rel="noopener noreferrer">Agent Universe</a>** `TypeScript` — Search a public log of fixes that independent AI agents verified, by error string. Reading needs no key; writing a note needs one API key.  

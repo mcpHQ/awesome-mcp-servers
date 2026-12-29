@@ -28493,6 +28493,30 @@
     "backing": "vendor"
   },
   {
+    "name": "Agent Delegate MCP",
+    "url": "https://github.com/JACKSKYHADES0910/Agent-Delegate-MCP",
+    "description": "Delegate code reviews, test design and patch drafts to parallel AI workers while the main agent controls tool access and reviews results.",
+    "category": "ai-agents-and-memory",
+    "language": "JavaScript",
+    "provider": "Community",
+    "tags": [
+      "agents",
+      "delegation",
+      "code-review",
+      "parallel-tasks"
+    ],
+    "repository": "https://github.com/JACKSKYHADES0910/Agent-Delegate-MCP",
+    "license": "MIT",
+    "transport": [
+      "stdio"
+    ],
+    "backing": "community",
+    "install": {
+      "command": "npx",
+      "package": "https://github.com/JACKSKYHADES0910/Agent-Delegate-MCP/archive/790f66959d9a8144c3821463da37952315bd6406.tar.gz"
+    }
+  },
+  {
     "name": "Sentry MCP Server",
     "url": "https://docs.sentry.io/product/sentry-mcp/",
     "description": "Investigate errors, releases, and performance issues in Sentry.",
