@@ -37,6 +37,10 @@
         "backing": "vendor"
       },
       {
+        "name": "BaZi Brief MCP",
+        "backing": "vendor"
+      },
+      {
         "name": "BIMproxy",
         "backing": "vendor"
       },

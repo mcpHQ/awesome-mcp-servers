@@ -6,11 +6,11 @@ Weekly notes for protocol and vendor servers added to the catalog, and for every
 
 2026-12-28 to 2027-01-03
 
-Added 0 protocol and 43 vendor servers. Removed 0.
+Added 0 protocol and 44 vendor servers. Removed 0.
 
 ### New vendor servers
 
-43 vendor servers: Alertadata, Allgas, Amply, Ascendant Chart, Attify, AuthFix, B2B Influencers, Backify, BIMproxy, Bitpont, BrowserGPT Agent by Nova (CIVAI), Cape, CipherHouse x402 Payer Classifier, Code Interpreter Agent by Nova (CIVAI), Comando1 ERP, CPA Brain, Datapipe, Hitet, Lobu, Maestro B2B Ad Library, Marly Studio, MyHandReading Palmistry, Nano Banana MCP by Ace Data Cloud, NeoMundi Measurement MCP, Offhand MCP, Owbase, Panawe, Pileby, RefinKit, ReplyNodes, Riffkit, SafeSlice, Shopbo, Skinify, SupaSEO MCP, Taijora BaZi, Tickwire for MetaTrader, TournamentStudio, TranscriptFetch, UpWill, VisualMade, WorldMoney Board, ZecBlock
+44 vendor servers: Alertadata, Allgas, Amply, Ascendant Chart, Attify, AuthFix, B2B Influencers, Backify, BaZi Brief MCP, BIMproxy, Bitpont, BrowserGPT Agent by Nova (CIVAI), Cape, CipherHouse x402 Payer Classifier, Code Interpreter Agent by Nova (CIVAI), Comando1 ERP, CPA Brain, Datapipe, Hitet, Lobu, Maestro B2B Ad Library, Marly Studio, MyHandReading Palmistry, Nano Banana MCP by Ace Data Cloud, NeoMundi Measurement MCP, Offhand MCP, Owbase, Panawe, Pileby, RefinKit, ReplyNodes, Riffkit, SafeSlice, Shopbo, Skinify, SupaSEO MCP, Taijora BaZi, Tickwire for MetaTrader, TournamentStudio, TranscriptFetch, UpWill, VisualMade, WorldMoney Board, ZecBlock
 
 ## 2026-W51
 
