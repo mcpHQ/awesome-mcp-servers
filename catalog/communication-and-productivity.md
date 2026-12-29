@@ -4,7 +4,7 @@
 
 Integrate chat, email, calendars, and team collaboration tools.
 
-273 servers.
+274 servers.
 
 - **<a href="https://github.com/radres/call-me" target="_blank" rel="noopener noreferrer">/call-me</a>** `Python` — Hosted MCP server that rings the user's iPhone, reads the agent's question aloud and returns the spoken answer as text; it can also text. Needs the /call-me iPhone app (paid subscription).  
   `phone-call` `voice` `notifications` `human-in-the-loop` `ios`
@@ -76,6 +76,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `social-media` `scheduling` `linkedin` `remote` `oauth`
 - **<a href="https://citewing.com/docs" target="_blank" rel="noopener noreferrer">CiteWing</a>** `Vendor` `TypeScript` — Find AI-cited publisher prospects, review outreach and publisher replies, and draft emails requesting brand mentions.  
   `marketing` `seo` `outreach` `email` `oauth`
+- **<a href="https://docs.claap.io/mcp/setup" target="_blank" rel="noopener noreferrer">Claap</a>** `Vendor` `Other` — Official hosted Claap server: search and read meeting recordings, transcripts, deals, companies, contacts and emails, and update deals, contacts, views and folders within your Claap permissions; OAuth or API key. (<a href="https://github.com/claap-app/claap-plugin" target="_blank" rel="noopener noreferrer">source</a>)  
+  `meetings` `transcripts` `sales` `crm` `remote`
 - **<a href="https://clearprose.ai/developers" target="_blank" rel="noopener noreferrer">ClearProse</a>** `Vendor` `JavaScript` — Paragraph-level AI and synonym-spinner detector plus 5-pass fact-locked prose rewriter with zero-signup MCP onboarding. (<a href="https://github.com/crazyleg/clearprose-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `writing` `ai-detector` `prose` `editing`
 - **<a href="https://github.com/billxfan/clinko-plugin" target="_blank" rel="noopener noreferrer">Clinko</a>** `Vendor` `Other` — Hosted Streamable HTTP MCP server with OAuth 2.1 for finding people and messaging mutual connections from an AI agent.  
