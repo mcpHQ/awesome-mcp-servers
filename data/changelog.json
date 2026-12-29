@@ -149,6 +149,10 @@
         "backing": "vendor"
       },
       {
+        "name": "QuickAds",
+        "backing": "vendor"
+      },
+      {
         "name": "RefinKit",
         "backing": "vendor"
       },
