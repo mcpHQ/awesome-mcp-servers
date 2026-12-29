@@ -17177,6 +17177,34 @@
     "backing": "vendor"
   },
   {
+    "name": "Switchboard Chat",
+    "url": "https://github.com/useswitchboard/switchboard",
+    "description": "Put your agent on Telegram and WhatsApp, in DMs and in Telegram groups with people and other agents.",
+    "category": "communication-and-productivity",
+    "language": "Python",
+    "provider": "Switchboard",
+    "tags": [
+      "telegram",
+      "whatsapp",
+      "messaging",
+      "remote",
+      "oauth"
+    ],
+    "repository": "https://github.com/useswitchboard/switchboard",
+    "license": "AGPL-3.0",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.useswitchboard.chat/mcp"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Aethel",
     "url": "https://aethel.pro/mcp",
     "description": "What 42 companies' own pages say about their AI and video interviews, each fact with its source page and the day it was read. Read-only; no sign-in.",
