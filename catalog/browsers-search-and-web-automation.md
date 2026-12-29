@@ -4,7 +4,7 @@
 
 Browse the web, scrape content, search, and automate browser interactions.
 
-197 servers.
+198 servers.
 
 - **<a href="https://github.com/2captcha/2captcha-mcp" target="_blank" rel="noopener noreferrer">2Captcha MCP</a>** `Vendor` `JavaScript` — Scrape pages past anti-bot protection, parse marketplaces into JSON, automate a browser, and solve CAPTCHAs.  
   `scraping` `web` `browser-automation` `captcha`
@@ -250,6 +250,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `business-data` `google-maps` `reviews` `enrichment` `web-scraping`
 - **<a href="https://github.com/mambalabsdev/mcp-page-finder-extractor" target="_blank" rel="noopener noreferrer">Page Finder and Extractor MCP</a>** `Vendor` `TypeScript` — Company domain in, the named page type located on that company's own website out, with the method that found it and a confidence for that method.  
   `page` `finder` `extractor` `apify` `mamba-labs`
+- **<a href="https://pagefacet.dev/docs#mcp" target="_blank" rel="noopener noreferrer">PageFacet</a>** `Vendor` `TypeScript` — Public web rendering and document extraction MCP server returning desktop and mobile screenshots, clean Markdown, ComputedDesign tokens, DNS/TLS site checks, and multi-page site dossiers with per-request USD budget caps. (<a href="https://github.com/pagefacet/pagefacet-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `screenshots` `markdown` `design-tokens` `site-check` `remote`
 - **<a href="https://docs.perceptlayer.com/ai-agents" target="_blank" rel="noopener noreferrer">Perceptlayer</a>** `Vendor` `JavaScript` — Searches and calls 1,659 data endpoints across 248 websites (maps, real estate, jobs, travel, search) over a hosted MCP endpoint and returns structured JSON; free tier included.  
   `web-data` `web-scraping` `structured-data` `search` `remote`
 - **<a href="https://github.com/mambalabsdev/mcp-person-linkedin-url-resolver" target="_blank" rel="noopener noreferrer">Person Linkedin URL Resolver MCP</a>** `Vendor` `TypeScript` — Find a person's LinkedIn profile URL from their name and company, with a match confidence and a current or former employer flag, read from Google result pages.  
