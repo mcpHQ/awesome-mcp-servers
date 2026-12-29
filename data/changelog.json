@@ -97,6 +97,10 @@
         "backing": "vendor"
       },
       {
+        "name": "RemMap",
+        "backing": "vendor"
+      },
+      {
         "name": "ReplyNodes",
         "backing": "vendor"
       },

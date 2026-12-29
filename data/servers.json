@@ -24278,6 +24278,33 @@
     "license": "MIT"
   },
   {
+    "name": "RemMap",
+    "url": "https://github.com/remmapai/remmap",
+    "description": "Local MCP server and CLI that finds AI agent, MCP and skill configs and audits them offline, along with CI workflows and infrastructure files.",
+    "category": "security-and-identity",
+    "language": "Python",
+    "provider": "RemMap",
+    "tags": [
+      "mcp-security",
+      "agent-security",
+      "skills",
+      "static-analysis"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/remmapai/remmap",
+    "license": "MIT",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "uvx",
+      "package": "remmap"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "SriLaws",
     "url": "https://srilaws.com/legal-ai",
     "description": "Hosted MCP server for Sri Lanka Acts of Parliament and Constitution in official English translation with section-level reads, definitions, and official source links.",
