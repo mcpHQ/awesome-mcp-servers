@@ -109,6 +109,10 @@
         "backing": "vendor"
       },
       {
+        "name": "SeenCat",
+        "backing": "vendor"
+      },
+      {
         "name": "Shopbo",
         "backing": "vendor"
       },

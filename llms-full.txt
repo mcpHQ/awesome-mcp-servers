@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1983 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1984 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -18181,6 +18181,21 @@ Read-only MCP server for published U.S. healthcare costs, including drug prices,
 - Auth: none
 - Verified: 2026-12-19
 - Streamable HTTP endpoint: https://searswilliam.com/mcp
+
+### SeenCat
+
+See where AI search recommends or cites your website.
+
+- URL: https://www.seencat.com/mcp
+- Language: TypeScript
+- Provider: T4S Labs
+- Backing: vendor
+- Tags: ai-search, visibility, analytics
+- Category: Data, Analytics, and BI
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://www.seencat.com/api/mcp
 
 ### Semrush Domain Metrics MCP
 
