@@ -19814,6 +19814,38 @@
     "backing": "vendor"
   },
   {
+    "name": "ReadAnyDoc",
+    "url": "https://github.com/arpitpatel25/ReadAnyDoc",
+    "description": "Parse local PDFs, scans, photos and Office files to Markdown, or extract fields as JSON with the page and position for most values, using your own model API key.",
+    "category": "filesystems-and-documents",
+    "language": "Python",
+    "provider": "Community",
+    "tags": [
+      "pdf",
+      "documents",
+      "ocr",
+      "extraction",
+      "stdio"
+    ],
+    "backing": "community",
+    "repository": "https://github.com/arpitpatel25/ReadAnyDoc",
+    "license": "Apache-2.0",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "pip",
+      "package": "readanydoc[engine,mcp]",
+      "env": {
+        "ANTHROPIC_API_KEY": "<your-anthropic-api-key>"
+      }
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "IQFluence MCP",
     "url": "https://iqfluence.io/docs/mcp",
     "description": "Hosted MCP server for influencer analytics: search 455M+ Instagram, TikTok and YouTube creators, open audience reports with fake-follower checks, check audience overlap and build media plans.",
