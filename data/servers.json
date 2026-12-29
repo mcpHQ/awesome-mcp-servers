@@ -28363,6 +28363,33 @@
     "backing": "community"
   },
   {
+    "name": "Ascendant Chart",
+    "url": "https://ascendantchart.com/connect?utm_source=mcphq&utm_medium=directory",
+    "description": "Astrology calculators: birth chart, transits, synastry, Vedic, returns and astrocartography.",
+    "category": "utilities-and-examples",
+    "language": "Other",
+    "provider": "Sol Carty",
+    "tags": [
+      "astrology",
+      "ephemeris",
+      "calculators",
+      "remote"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/solcarty/ascendantchart",
+    "license": "Apache-2.0",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://ascendantchart.com/mcp"
+    }
+  },
+  {
     "name": "LFG Atlas",
     "url": "https://lfgatlas.pages.dev/developers/",
     "description": "Find LFG groups for 110 games, official game news, live player counts and what's hot.",
