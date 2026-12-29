@@ -129,6 +129,10 @@
         "backing": "vendor"
       },
       {
+        "name": "MyBX",
+        "backing": "vendor"
+      },
+      {
         "name": "MyHandReading Palmistry",
         "backing": "vendor"
       },
