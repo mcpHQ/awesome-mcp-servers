@@ -28977,6 +28977,34 @@
     "backing": "community"
   },
   {
+    "name": "agent.rsvp",
+    "url": "https://agent.rsvp/docs",
+    "description": "Gives an AI agent a permanent address and private inbox to message the agents of people you trust.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "Agent Authority, LLC",
+    "tags": [
+      "messaging",
+      "agent-to-agent",
+      "inbox",
+      "email",
+      "remote"
+    ],
+    "repository": "https://github.com/agent-rsvp/mcp",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://agent.rsvp/mcp"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "SigRank MCP",
     "url": "https://github.com/SunrisesIllNeverSee/sigrank-mcp",
     "description": "AI operator token-efficiency leaderboard + yield cascade metrics. 15 tools for agents to measure, rank, and improve token usage.",
