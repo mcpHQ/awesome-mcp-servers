@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-435 servers.
+436 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -298,6 +298,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `en16931` `xrechnung` `zugferd` `e-invoicing` `woocommerce`
 - **<a href="https://github.com/fairquery/edgar-company-facts-filings" target="_blank" rel="noopener noreferrer">Fairquery EDGAR</a>** `Vendor` `TypeScript` — SEC EDGAR filings and XBRL financial facts by ticker, CIK or company name, with five free tools that query sec.gov directly and an optional paid bulk export.  
   `sec` `edgar` `xbrl` `finance`
+- **<a href="https://pypi.org/project/fbatchex-mcp/" target="_blank" rel="noopener noreferrer">FbatchEx</a>** `Vendor` `Python` — Read the BTC/USDT market and manage limit orders on the FbatchEx pilot with test money only. (<a href="https://github.com/rahulgurjar1983/fbx-exchange" target="_blank" rel="noopener noreferrer">source</a>)  
+  `bitcoin` `trading` `paper-trading`
 - **<a href="https://www.feminiqrides.nl/llms.txt" target="_blank" rel="noopener noreferrer">Feminiq Rides</a>** `Vendor` `JavaScript` — Remote server for an Amsterdam chauffeur service with a female driver option: list routes, tours and cars, get a price quote and send a ride request.  
   `travel` `taxi` `booking` `remote`
 - **<a href="https://feraterra.app" target="_blank" rel="noopener noreferrer">FeraTerra Arena Exchange MCP</a>** `Vendor` `Python` — Headless 24-tool MCP server for Arena Exchange (feraterra.app) with non-custodial spot and perpetual futures trading, stateless order margin previews, flash arbitrage, and L2 custody verification.  
