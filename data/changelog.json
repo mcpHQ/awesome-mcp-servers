@@ -77,6 +77,10 @@
         "backing": "vendor"
       },
       {
+        "name": "NeoMundi Measurement MCP",
+        "backing": "vendor"
+      },
+      {
         "name": "Offhand MCP",
         "backing": "vendor"
       },
