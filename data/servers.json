@@ -24093,6 +24093,33 @@
     "pricing": "freemium"
   },
   {
+    "name": "Oya Browser",
+    "url": "https://oyabrowser.com/docs/mcp",
+    "description": "Lets agents navigate websites, fill forms, hand control to a person for sign-in and replay recorded browser tasks.",
+    "category": "browsers-search-and-web-automation",
+    "language": "TypeScript",
+    "provider": "Oya Browser",
+    "tags": [
+      "browser-automation",
+      "playwright",
+      "web-forms",
+      "remote"
+    ],
+    "repository": "https://github.com/oya-browser/oya-browser",
+    "license": "source-available",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://oyabrowser.com/mcp/pool"
+    },
+    "auth": [
+      "api-key",
+      "oauth"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Open Shop",
     "url": "https://buyopenshop.com/for-agents",
     "description": "Remote MCP server for the Open Shop online store for replacement parts. Lets an agent find parts matched to a specific car, garage door opener or device, check fit, quote an order, create a checkout link and check order status.",
