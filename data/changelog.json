@@ -149,6 +149,10 @@
         "backing": "vendor"
       },
       {
+        "name": "SkipCalls",
+        "backing": "vendor"
+      },
+      {
         "name": "SupaSEO MCP",
         "backing": "vendor"
       },
