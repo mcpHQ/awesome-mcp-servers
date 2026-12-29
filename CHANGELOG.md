@@ -6,11 +6,11 @@ Weekly notes for protocol and vendor servers added to the catalog, and for every
 
 2026-12-28 to 2027-01-03
 
-Added 0 protocol and 37 vendor servers. Removed 0.
+Added 0 protocol and 38 vendor servers. Removed 0.
 
 ### New vendor servers
 
-37 vendor servers: Alertadata, Allgas, Amply, AuthFix, B2B Influencers, Backify, BIMproxy, Bitpont, BrowserGPT Agent by Nova (CIVAI), Cape, CipherHouse x402 Payer Classifier, Code Interpreter Agent by Nova (CIVAI), Comando1 ERP, CPA Brain, Hitet, Lobu, Maestro B2B Ad Library, MyHandReading Palmistry, Nano Banana MCP by Ace Data Cloud, NeoMundi Measurement MCP, Offhand MCP, Owbase, Panawe, Pileby, RefinKit, ReplyNodes, Riffkit, SafeSlice, Shopbo, Skinify, SupaSEO MCP, Taijora BaZi, TournamentStudio, TranscriptFetch, UpWill, WorldMoney Board, ZecBlock
+38 vendor servers: Alertadata, Allgas, Amply, AuthFix, B2B Influencers, Backify, BIMproxy, Bitpont, BrowserGPT Agent by Nova (CIVAI), Cape, CipherHouse x402 Payer Classifier, Code Interpreter Agent by Nova (CIVAI), Comando1 ERP, CPA Brain, Hitet, Lobu, Maestro B2B Ad Library, Marly Studio, MyHandReading Palmistry, Nano Banana MCP by Ace Data Cloud, NeoMundi Measurement MCP, Offhand MCP, Owbase, Panawe, Pileby, RefinKit, ReplyNodes, Riffkit, SafeSlice, Shopbo, Skinify, SupaSEO MCP, Taijora BaZi, TournamentStudio, TranscriptFetch, UpWill, WorldMoney Board, ZecBlock
 
 ## 2026-W51
 

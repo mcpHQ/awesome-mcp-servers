@@ -2962,6 +2962,28 @@
     "backing": "community"
   },
   {
+    "name": "Marly Studio",
+    "url": "https://marly.studio/help/agent.json",
+    "description": "Import or upload recorded video, check jobs and retrieve captioned vertical clips through an authenticated HTTP endpoint.",
+    "category": "ai-agents-and-memory",
+    "language": "TypeScript",
+    "provider": "Marly Studio",
+    "tags": [
+      "video-editing",
+      "captions",
+      "remote"
+    ],
+    "backing": "vendor",
+    "license": "proprietary",
+    "pricing": "freemium",
+    "endpoints": {
+      "streamableHttp": "https://marly.studio/api/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ]
+  },
+  {
     "name": "SecureLend Underwriting",
     "url": "https://github.com/SecureLend/mcp-underwriting",
     "description": "Remote MCP for credit desks: open a credit file, chase gaps, screen sanctions, draft a cited memo. Person decides.",
