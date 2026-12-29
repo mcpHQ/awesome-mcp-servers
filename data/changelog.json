@@ -161,6 +161,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Spotify Data",
+        "backing": "vendor"
+      },
+      {
         "name": "SpriteAI MCP Server",
         "backing": "vendor"
       },
