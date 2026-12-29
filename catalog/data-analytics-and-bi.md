@@ -4,7 +4,7 @@
 
 Analytics platforms, monitoring, and business intelligence tooling.
 
-278 servers.
+279 servers.
 
 - **<a href="https://github.com/10ml-com/perfume-finder-mcp" target="_blank" rel="noopener noreferrer">10ML Perfume Finder</a>** `Vendor` `Other` — Free perfume knowledge for AI assistants: notes, accords and families for 6,000+ perfumes, similar scents and decant prices. Remote, read-only, no key.  
   `perfume` `fragrance` `reference-data` `remote`
@@ -38,6 +38,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `seo` `content` `marketing` `remote` `oauth`
 - **<a href="https://amplitude.com/docs/amplitude-ai/amplitude-mcp" target="_blank" rel="noopener noreferrer">Amplitude MCP Server</a>** `Vendor` `TypeScript` — Analyze product analytics events and user behavior in Amplitude.  
   `product-analytics` `events` `bi`
+- **<a href="https://apirufy.ru/docs" target="_blank" rel="noopener noreferrer">ApiRufy</a>** `Vendor` `Other` — Managed remote Streamable HTTP MCP gateway exposing 218 Russian web services and 443 methods across e-commerce, finance, jobs, business registries, maps, and media via 6 compact discovery tools (~743 tokens). (<a href="https://github.com/kiryazb/apirufy-mcp-examples" target="_blank" rel="noopener noreferrer">source</a>)  
+  `russia` `ecommerce` `open-data` `remote` `api-gateway`
 - **<a href="https://github.com/gunnargray-dev/app-store-review-intelligence-mcp" target="_blank" rel="noopener noreferrer">App Store &amp; Google Play Review Intelligence</a>** `TypeScript` — Searches the Apple App Store and Google Play, pulls recent reviews, and returns top complaints with quotes, rating by app version, what got worse in the latest update, and iOS-vs-Android or competitor comparisons.  
   `app-store` `google-play` `app-reviews` `product-research` `remote`
 - **<a href="https://volutiontechnology.com/apps/guides/app-store-mcp-in-claude-cursor-vs-code/" target="_blank" rel="noopener noreferrer">App Store Tools by Volution Technology</a>** `Vendor` `Other` — Hosted MCP tools for App Store keyword ranks, review insights, top charts and competitor app changes, pay per result on Apify.  
