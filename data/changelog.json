@@ -85,6 +85,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Firecrawl",
+        "backing": "vendor"
+      },
+      {
         "name": "Firmowid",
         "backing": "vendor"
       },
@@ -265,7 +269,12 @@
         "backing": "vendor"
       }
     ],
-    "removed": []
+    "removed": [
+      {
+        "name": "Firecrawl MCP Server",
+        "backing": "vendor"
+      }
+    ]
   },
   {
     "week": "2026-W51",
