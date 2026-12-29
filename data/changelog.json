@@ -161,6 +161,10 @@
         "backing": "vendor"
       },
       {
+        "name": "TraceKeel",
+        "backing": "vendor"
+      },
+      {
         "name": "TranscriptFetch",
         "backing": "vendor"
       },
