@@ -2664,6 +2664,33 @@
     "backing": "vendor"
   },
   {
+    "name": "Attify",
+    "url": "https://attify.app/docs/agents",
+    "description": "Read-only hosted MCP server for looking up AI support-agent outcome audits, published standards, metric definitions, and signed attestations.",
+    "category": "ai-agents-and-memory",
+    "language": "Other",
+    "provider": "Attify",
+    "tags": [
+      "ai-audit",
+      "evaluation",
+      "customer-support",
+      "attestations",
+      "remote"
+    ],
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://attify.app/mcp"
+    },
+    "auth": [
+      "none",
+      "oauth"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "CompanyProof",
     "url": "https://companyproof.ai/docs/mcp",
     "description": "Hosted company search, registry profiles and verification of six company identity fields with source evidence, OAuth or API key access, and shared account credits.",

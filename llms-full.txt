@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 1989 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 1990 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -12493,6 +12493,21 @@ Generate images, videos, 3D models, speech and music, transcribe audio, chat wit
 - Auth: api-key, oauth
 - Install: npx atlascloud-mcp
 - Streamable HTTP endpoint: https://mcp.atlascloud.ai/mcp
+
+### Attify
+
+Read-only hosted MCP server for looking up AI support-agent outcome audits, published standards, metric definitions, and signed attestations.
+
+- URL: https://attify.app/docs/agents
+- Language: Other
+- Provider: Attify
+- Backing: vendor
+- Tags: ai-audit, evaluation, customer-support, attestations, remote
+- Category: AI, Agents, and Memory
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: none, oauth
+- Streamable HTTP endpoint: https://attify.app/mcp
 
 ### battle.training
 

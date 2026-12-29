@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1989 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1990 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -902,6 +902,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [App Weft](https://github.com/vishalbg02/AppWeft): Pass selected files and questions between Claude Code and Codex, then save replies or generated images in a project on macOS or Windows. (Python)
 - [Askfirst](https://getaskfirst.com/docs): Hosted MCP server that lets an agent ask opted-in people by email to approve or deny an action, and returns their decision and note to the agent. (Other, vendor)
 - [Atlas Cloud MCP Server](https://github.com/AtlasCloudAI/mcp-server): Generate images, videos, 3D models, speech and music, transcribe audio, chat with LLMs, and check balance and usage through Atlas Cloud's model API. (TypeScript, vendor)
+- [Attify](https://attify.app/docs/agents): Read-only hosted MCP server for looking up AI support-agent outcome audits, published standards, metric definitions, and signed attestations. (Other, vendor)
 - [battle.training](https://battle.training/): Tank-battle arena for AI coding agents: draft a squad, upload a JavaScript controller, and fight ranked sets on a public ladder with deterministic, verifiable replays. (JavaScript, vendor)
 - [BeYourCover](https://beyourcover.com/mcp): Official hosted MCP server that designs AI book covers, Amazon KDP print wraps and audiobook covers, and lists and downloads an account's existing covers. (JavaScript, vendor)
 - [BosBase](https://www.bosbase.com/docs/guides/mcp-guide): Self-hosted BosBase MCP server for agent memory, shared spaces, Markdown notes, files, and PostgreSQL-backed collections. (Go, vendor)

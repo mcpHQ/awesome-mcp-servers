@@ -4,7 +4,7 @@
 
 LLM bridges, agent orchestration, RAG, and persistent memory layers.
 
-193 servers.
+194 servers.
 
 - **<a href="https://docs.60db.ai/mcp-server/introduction" target="_blank" rel="noopener noreferrer">60db MCP</a>** `Vendor` `TypeScript` — Text-to-speech, speech-to-text with speaker diarization, voice cloning, persistent agent memory with document upload, and usage tracking for the 60db voice AI platform. (<a href="https://github.com/60db-ai/mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `voice` `text-to-speech` `speech-to-text` `memory` `remote`
@@ -62,6 +62,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `human-in-the-loop` `approvals` `agents` `remote`
 - **<a href="https://github.com/AtlasCloudAI/mcp-server" target="_blank" rel="noopener noreferrer">Atlas Cloud MCP Server</a>** `Vendor` `TypeScript` — Generate images, videos, 3D models, speech and music, transcribe audio, chat with LLMs, and check balance and usage through Atlas Cloud's model API.  
   `image-generation` `video-generation` `llm` `text-to-speech`
+- **<a href="https://attify.app/docs/agents" target="_blank" rel="noopener noreferrer">Attify</a>** `Vendor` `Other` — Read-only hosted MCP server for looking up AI support-agent outcome audits, published standards, metric definitions, and signed attestations.  
+  `ai-audit` `evaluation` `customer-support` `attestations` `remote`
 - **<a href="https://battle.training/" target="_blank" rel="noopener noreferrer">battle.training</a>** `Vendor` `JavaScript` — Tank-battle arena for AI coding agents: draft a squad, upload a JavaScript controller, and fight ranked sets on a public ladder with deterministic, verifiable replays.  
   `ai-agents` `coding-agents` `games` `benchmark` `remote`
 - **<a href="https://beyourcover.com/mcp" target="_blank" rel="noopener noreferrer">BeYourCover</a>** `Vendor` `JavaScript` — Official hosted MCP server that designs AI book covers, Amazon KDP print wraps and audiobook covers, and lists and downloads an account's existing covers.  
