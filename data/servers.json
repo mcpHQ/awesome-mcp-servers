@@ -23712,6 +23712,35 @@
     }
   },
   {
+    "name": "Agent Shield Lite MCP",
+    "url": "https://github.com/qkrgusdn1/agent-shield-mcp-lite",
+    "description": "Local stdio MCP server that scans untrusted email and text for prompt injection and secret-exfiltration lures with eight deterministic rules, returning a verdict, risk score, findings, an advisory and an optional redacted copy.",
+    "category": "security-and-identity",
+    "language": "Python",
+    "provider": "Hyunwoo Park",
+    "tags": [
+      "mcp",
+      "security",
+      "prompt-injection",
+      "email",
+      "dlp"
+    ],
+    "backing": "community",
+    "repository": "https://github.com/qkrgusdn1/agent-shield-mcp-lite",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "pip",
+      "package": "git+https://github.com/qkrgusdn1/agent-shield-mcp-lite.git"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "X402 Router",
     "url": "https://x402route.com/integrations/mcp",
     "description": "Find, compare and preflight-check live x402 pay-per-call APIs and route agents to the best match with backups.",
