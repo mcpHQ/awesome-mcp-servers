@@ -137,6 +137,10 @@
         "backing": "vendor"
       },
       {
+        "name": "ReviewCensus",
+        "backing": "vendor"
+      },
+      {
         "name": "Riffkit",
         "backing": "vendor"
       },
