@@ -157,6 +157,10 @@
         "backing": "vendor"
       },
       {
+        "name": "SpriteAI MCP Server",
+        "backing": "vendor"
+      },
+      {
         "name": "SupaSEO MCP",
         "backing": "vendor"
       },
