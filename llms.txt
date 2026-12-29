@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 1983 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 1984 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1371,6 +1371,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [SriLaws](https://srilaws.com/legal-ai): Hosted MCP server for Sri Lanka Acts of Parliament and Constitution in official English translation with section-level reads, definitions, and official source links. (Other, vendor)
 - [The Octopus Files Open Records](https://mcp.theoctopusfiles.com/): Search declassified government records and return the source PDF and page for every hit. (JavaScript, vendor)
 - [US Code MCP](https://github.com/lrehmann/uscode-mcp): Read-only U.S. Code search, section retrieval, and title browsing with citations linked to uscode.ecfr.io and published OLRC release metadata; independent OLRC corpus mirror, not a government service. (TypeScript)
+- [Xiaochu GPSR MCP](https://github.com/outsmall/gpsr-mcp): Checks EU product listings and labels for missing GPSR information and searches indexed EU legislation and historical Safety Gate alerts. (Python, vendor)
 - [ZeroLog Public Records Observatory](https://records.zerolog.ch/api): Read-only MCP server for searching Swiss and European public procurement notices, parliamentary items, legal publications, and official gazettes with source provenance links. (Other, vendor)
 
 ## Security and Identity
