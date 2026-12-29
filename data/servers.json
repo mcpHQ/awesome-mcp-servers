@@ -152,6 +152,34 @@
     "backing": "vendor"
   },
   {
+    "name": "DOMA CATCHER",
+    "url": "https://www.crytoedge.xyz/",
+    "description": "Free browser-based Web3 game with a hosted 17-tool read-only MCP for agent missions, domain-catalog search, Knowledge Vault articles, public DNS/RDAP lookups and DNS-security reviews.",
+    "category": "ai-agents-and-memory",
+    "language": "JavaScript",
+    "provider": "Community",
+    "tags": [
+      "agent-tools",
+      "domain-research",
+      "knowledge",
+      "dns",
+      "remote"
+    ],
+    "backing": "community",
+    "repository": "https://github.com/ogeth777/DOMACATCHER",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://www.crytoedge.xyz/api/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "verified": "2026-12-21"
+  },
+  {
     "name": "IPO Radar MCP",
     "url": "https://github.com/songiangvan40006-boop/ipo-radar-mcp",
     "description": "Free hosted MCP with live India IPO GMP, subscription, upcoming IPOs, and GMP accuracy for Claude/ChatGPT/Cursor.",
