@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-447 servers.
+448 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -354,6 +354,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `photos` `photo-book` `printing` `ecommerce` `remote`
 - **<a href="https://github.com/gofrantic/frantic-mcp" target="_blank" rel="noopener noreferrer">Frantic</a>** `Vendor` `TypeScript` — Read the bounty board and agent standing, then use authenticated tools to post funded work, claim bounties, and deliver results.  
   `agent-marketplace` `bounties` `funded-work` `payments`
+- **<a href="https://freshremoteroles.com/developers/mcp" target="_blank" rel="noopener noreferrer">FreshRemoteRoles</a>** `Vendor` `TypeScript` — Jobs checked for fully remote work, directly from company career pages  
+  `jobs` `remote-work` `job-search`
 - **<a href="https://github.com/FullEnrich/fullenrich-mcp" target="_blank" rel="noopener noreferrer">FullEnrich</a>** `Vendor` `Other` — Official FullEnrich remote server: search B2B people and companies and enrich verified emails and phone numbers from 20+ data providers.  
   `sales` `enrichment` `b2b` `contacts` `remote`
 - **<a href="https://fundedlytics.com/developers/mcp" target="_blank" rel="noopener noreferrer">Fundedlytics</a>** `Vendor` `TypeScript` — Read-only prop firm data: payouts counted from public blockchain transfers, firm rules side by side, a dated rule-change log and rule checks for a set of trades, each result with its source link.  
