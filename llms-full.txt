@@ -20654,6 +20654,8 @@ Remote MCP server for deterministic US federal compliance checks across OFAC/BIS
 - Backing: vendor
 - Tags: compliance, sanctions, sec-edgar, healthcare, remote
 - Category: Security and Identity
+- Repository: https://github.com/NeuramanceHQ/neuramance-verify-cli
+- License: MIT
 - Pricing: freemium
 - Transport: streamable-http
 - Auth: none, api-key
