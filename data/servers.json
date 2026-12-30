@@ -24171,6 +24171,32 @@
     "backing": "vendor"
   },
   {
+    "name": "Libo MCP",
+    "url": "https://libokang.com/mcp/",
+    "description": "Calculate BaZi, Zi Wei Dou Shu, Qi Men Dun Jia and Liu Yao charts, convert local time to solar time, and retrieve saved readings.",
+    "category": "utilities-and-examples",
+    "language": "TypeScript",
+    "provider": "Libo",
+    "tags": [
+      "chinese-astrology",
+      "bazi",
+      "solar-time",
+      "remote"
+    ],
+    "repository": "https://github.com/AskKumptenchen/libo-mcp",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://libo.libokang.com/mcp"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "SealedIn MCP",
     "url": "https://sealedin.ai/mcp",
     "description": "Discover models, prices and API documentation for a privacy-focused AI router without registration, including uncensored models and abliterated routes.",
