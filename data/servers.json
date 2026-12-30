@@ -31950,6 +31950,32 @@
     "backing": "vendor"
   },
   {
+    "name": "Yearbound US Homeschool Laws",
+    "url": "https://yearbound.org/mcp-server",
+    "description": "Looks up and compares homeschool rules for all 50 US states and DC, such as notice, subjects, hours, testing and records, with the official source and exact quote for each.",
+    "category": "legal-and-court-data",
+    "language": "TypeScript",
+    "provider": "Yearbound",
+    "tags": [
+      "homeschool",
+      "education",
+      "state-law",
+      "open-data"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/Year-bound/homeschool-laws",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://yearbound.org/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "TubeText TikTok Transcripts & Video Breakdown",
     "url": "https://github.com/LMSlay/tubetext-mcp/tree/main/registry/tiktok-transcripts",
     "description": "TikTok video transcripts (captions or Whisper AI) plus AI hook, shot list and script breakdown. Hosted on Apify (OAuth), pay per result.",
