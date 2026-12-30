@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-447 servers.
+448 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -504,6 +504,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `stone` `materials` `quotes` `remote`
 - **<a href="https://github.com/takashidoyle/crypto-news-x402-examples" target="_blank" rel="noopener noreferrer">Market News API</a>** `Vendor` `JavaScript` — Hosted MCP for crypto and market news headlines with AI crypto-impact scores: free discovery tools, and news data paid per call in USDC over x402.  
   `market-news` `crypto` `x402` `remote`
+- **<a href="https://marsedge.vip/en/spread/mcp/" target="_blank" rel="noopener noreferrer">MarsEdge</a>** `Vendor` `TypeScript` — Scan live 1-second cross-exchange perpetual futures spreads, 8h-normalized delta-neutral funding rate carry APR, funding-trap alerts, and 4-leg net PnL simulations across 15 CEX and Perp DEX venues. (<a href="https://github.com/akgod/marsedge-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `crypto` `arbitrage` `perpetual-futures` `funding-rates` `finance`
 - **<a href="https://github.com/ihouse-corp/maru-japan-hands" target="_blank" rel="noopener noreferrer">MARU Japan Hands</a>** `Vendor` `Python` — Human services in Japan for AI agents: Japanese phone calls, reservations, shopping and on-site checks.  
   `japan` `human-services` `reservations`
 - **<a href="https://mcp-ads.com" target="_blank" rel="noopener noreferrer">MCP Ads</a>** `Vendor` `Python` — Read and manage Google Ads, Meta Ads, TikTok, LinkedIn and Microsoft Ads plus GA4, Search Console and Tag Manager: reports, audits and campaign edits (new campaigns start paused), over Streamable HTTP with OAuth.  

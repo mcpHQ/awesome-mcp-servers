@@ -125,6 +125,10 @@
         "backing": "vendor"
       },
       {
+        "name": "MarsEdge",
+        "backing": "vendor"
+      },
+      {
         "name": "Mirabase",
         "backing": "vendor"
       },

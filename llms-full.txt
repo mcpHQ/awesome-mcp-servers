@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 2026 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 2027 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -25060,6 +25060,23 @@ Hosted MCP for crypto and market news headlines with AI crypto-impact scores: fr
 - Transport: streamable-http
 - Auth: none
 - Streamable HTTP endpoint: https://goat-lighthouse.site/mcp
+
+### MarsEdge
+
+Scan live 1-second cross-exchange perpetual futures spreads, 8h-normalized delta-neutral funding rate carry APR, funding-trap alerts, and 4-leg net PnL simulations across 15 CEX and Perp DEX venues.
+
+- URL: https://marsedge.vip/en/spread/mcp/
+- Language: TypeScript
+- Provider: MarsEdge
+- Backing: vendor
+- Tags: crypto, arbitrage, perpetual-futures, funding-rates, finance
+- Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/akgod/marsedge-mcp
+- License: MIT
+- Pricing: free
+- Transport: streamable-http, stdio
+- Auth: none
+- Streamable HTTP endpoint: https://marsedge.vip/mcp
 
 ### MARU Japan Hands
 
