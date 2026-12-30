@@ -4,7 +4,7 @@
 
 Query, manage, and explore databases, vector stores, and data warehouses.
 
-22 servers.
+23 servers.
 
 - **<a href="https://github.com/chroma-core/chroma-mcp" target="_blank" rel="noopener noreferrer">Chroma MCP Server</a>** `Vendor` `Python` — Vector search and embedding storage with Chroma collections.  
   `vector` `embeddings` `rag`
@@ -40,6 +40,8 @@ Query, manage, and explore databases, vector stores, and data warehouses.
   `redis` `cache` `kv`
 - **<a href="https://github.com/rowsafe/rowsafe" target="_blank" rel="noopener noreferrer">RowSafe</a>** `Vendor` `Go` — Database health, backups, recovery and provisioning via local stdio or remote Streamable HTTP; requires a RowSafe account for the separate hosted service, with an Apache-2.0 agent, CLI and MCP server.  
   `postgresql` `backups` `migrations`
+- **<a href="https://github.com/darkrishabh/simple-agent-store" target="_blank" rel="noopener noreferrer">Simple Agent Store</a>** `TypeScript` — Store and retrieve notes, tasks, and JSON objects across MCP clients using local SQLite or an optional hosted endpoint.  
+  `sqlite` `notes` `local-first`
 - **<a href="https://github.com/Snowflake-Labs/mcp" target="_blank" rel="noopener noreferrer">Snowflake MCP Server</a>** `Vendor` `Python` — Query Snowflake warehouses and manage data platform resources.  
   `warehouse` `sql` `analytics`
 - **<a href="https://github.com/Kopachelli/socrata-mcp" target="_blank" rel="noopener noreferrer">socrata-mcp</a>** `TypeScript` — Query 88 Socrata government open-data portals through one server: discover datasets, inspect schemas, and run SoQL queries. Free upstream APIs, no keys or accounts.  
