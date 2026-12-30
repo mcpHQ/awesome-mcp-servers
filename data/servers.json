@@ -50918,5 +50918,35 @@
       "none"
     ],
     "backing": "vendor"
+  },
+  {
+    "name": "FieldGrid",
+    "url": "https://fieldgrid-mcp.pages.dev",
+    "description": "Key-free remote Streamable HTTP MCP server with 18 read-only live data tools for Apple App Store reviews, Google Play, Shopify stores and App Store, Greenhouse/Lever/Ashby ATS jobs, Chrome Web Store, Y Combinator, Hacker News, and Bluesky.",
+    "category": "data-analytics-and-bi",
+    "language": "JavaScript",
+    "provider": "FieldGrid",
+    "tags": [
+      "app-store",
+      "shopify",
+      "jobs",
+      "scraping",
+      "remote"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/fieldgridapi/fieldgrid-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://fg-api.viewcourier.com/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ]
   }
 ]
