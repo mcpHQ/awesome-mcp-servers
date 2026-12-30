@@ -20221,6 +20221,31 @@
     ]
   },
   {
+    "name": "Opportify",
+    "url": "https://www.opportify.ai/integrations/mcp",
+    "description": "Check sign-ups, leads, emails and IPs for fraud and get a risk score with reasons, one at a time or in batches.",
+    "category": "security-and-identity",
+    "language": "Other",
+    "provider": "Opportify",
+    "tags": [
+      "fraud-detection",
+      "risk-score",
+      "email-validation",
+      "ip-reputation",
+      "remote"
+    ],
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.opportify.ai/mcp"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "IQFluence MCP",
     "url": "https://iqfluence.io/docs/mcp",
     "description": "Hosted MCP server for influencer analytics: search 455M+ Instagram, TikTok and YouTube creators, open audience reports with fake-follower checks, check audience overlap and build media plans.",

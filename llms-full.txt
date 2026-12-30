@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 2026 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 2027 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -20728,6 +20728,20 @@ Hosted MCP server that lists lookalike domains of a brand's website and shows wh
 - Category: Security and Identity
 - Transport: streamable-http
 - Streamable HTTP endpoint: https://openbait.com/api/mcp
+
+### Opportify
+
+Check sign-ups, leads, emails and IPs for fraud and get a risk score with reasons, one at a time or in batches.
+
+- URL: https://www.opportify.ai/integrations/mcp
+- Language: Other
+- Provider: Opportify
+- Backing: vendor
+- Tags: fraud-detection, risk-score, email-validation, ip-reputation, remote
+- Category: Security and Identity
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://mcp.opportify.ai/mcp
 
 ### Penetration Test Services MCP
 
