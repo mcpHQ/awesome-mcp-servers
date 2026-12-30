@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 2026 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 2027 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -13606,6 +13606,24 @@ Search project decisions and record incident resolutions in a Git-backed knowled
 - License: MIT
 - Transport: streamable-http
 - Install: cargo knowyourbusiness
+
+### Kylrix
+
+Local-first workspace with an encrypted vault and persistent memory for AI agents over MCP.
+
+- URL: https://kylrix.tech
+- Language: TypeScript
+- Provider: Kylrix
+- Backing: vendor
+- Tags: mcp, agent-memory, secrets, vault
+- Category: AI, Agents, and Memory
+- Repository: https://github.com/Kylrix/kylrix
+- License: AGPL-3.0
+- Pricing: freemium
+- Transport: stdio, streamable-http
+- Auth: api-key, oauth
+- Install: npx @kylrix/cli
+- Streamable HTTP endpoint: https://kylrix.tech/mcp
 
 ### LangGraph MCP Server
 

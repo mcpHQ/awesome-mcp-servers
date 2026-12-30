@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 2026 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 2027 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -976,6 +976,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [KreatorFlow](https://github.com/stevensons-28/kreatorflow-mcp): Hosted MCP server that makes AI videos, images, voiceovers, music, sound effects and lip sync in your own KreatorFlow account, with templates, saved characters and a free 3D shot planner. (Other, vendor)
 - [Kunavo MCP](https://github.com/cooldk/kunavo-mcp): List model prices, generate text and media, poll tasks, and inspect API-key usage through Kunavo. (TypeScript, vendor)
 - [KYB](https://kybmemory.com/): Search project decisions and record incident resolutions in a Git-backed knowledge base shared by coding agents. (Rust)
+- [Kylrix](https://kylrix.tech): Local-first workspace with an encrypted vault and persistent memory for AI agents over MCP. (TypeScript, vendor)
 - [LangGraph MCP Server](https://docs.langchain.com/langsmith/server-mcp): Expose deployed LangGraph agents as MCP tools through the Agent Server MCP endpoint. (Other, vendor)
 - [Launchry MCP](https://launchry.dev/install/agent.md): Official local MCP server for connecting Launchry accounts and browsing, checking access to, and installing versioned video production Skills. (TypeScript, vendor)
 - [LEGION EPOCH](https://github.com/zerogemo/legion-epoch): Evidence-led meta-agent control plane for AI-agent fleet inventory, capabilities, lifecycle governance and audit verification. (Python)

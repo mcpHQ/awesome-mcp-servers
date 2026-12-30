@@ -105,6 +105,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Kylrix",
+        "backing": "vendor"
+      },
+      {
         "name": "Levea AI Video Editor",
         "backing": "vendor"
       },
