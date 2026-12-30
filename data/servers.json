@@ -24357,6 +24357,34 @@
     "backing": "vendor"
   },
   {
+    "name": "MileArc Flight Miles & Aircraft Range",
+    "url": "https://flightmilecalculator.com/mcp/",
+    "description": "Free no-key remote MCP server computing WGS-84 Vincenty flight distances across 4,080+ airports, nearest airport lookup, aircraft range checks, and EU261/UK261 tiers.",
+    "category": "logistics-and-shipping",
+    "language": "JavaScript",
+    "provider": "MileArc",
+    "tags": [
+      "aviation",
+      "travel",
+      "geodesic",
+      "eu261",
+      "remote"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/victorjones2027/flight-miles-geodesic",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://flightmilecalculator.com/api/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "FinancialDataAPIs",
     "url": "https://financialdataapis.com/mcp",
     "description": "US equity MCP: SEC fundamentals, filings, technical signals, and backtests.",
