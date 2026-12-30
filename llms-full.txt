@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 2026 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 2027 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -7185,6 +7185,22 @@ Converts a PNG, JPG or WebP image into a clean SVG, DXF or EPS file for design t
 - Auth: none, api-key
 - Install: npx @vectosolve/mcp
 - Streamable HTTP endpoint: https://vectosolve.com/api/mcp
+
+### Willtoon
+
+Edit comics translated in the open-source Willtoon app on the same computer: lines, names, lettering and artwork, with undo. The app must be running.
+
+- URL: https://github.com/willtoon-app/willtoon
+- Language: JavaScript
+- Provider: Willtoon
+- Backing: vendor
+- Tags: comics, translation, lettering, psd, local
+- Category: Filesystems and Documents
+- License: AGPL-3.0
+- Pricing: free
+- Transport: stdio
+- Auth: none
+- Install: npx willtoon-mcp
 
 ### Yap MCP
 

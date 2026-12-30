@@ -4,7 +4,7 @@
 
 Read and write files, convert documents, and connect to knowledge bases.
 
-59 servers.
+60 servers.
 
 - **<a href="https://getwold.com" target="_blank" rel="noopener noreferrer">3Q Tools</a>** `Vendor` `JavaScript` — Buy-once Windows PDF and Excel tools with no subscription: 36 offline PDF commands and 8 auto-calculating spreadsheet templates, each with a direct checkout link.  
   `pdf` `excel` `documents` `offline` `remote`
@@ -122,5 +122,7 @@ Read and write files, convert documents, and connect to knowledge bases.
   `pdf` `hwp` `documents` `korean` `remote`
 - **<a href="https://vectosolve.com/integrations/mcp" target="_blank" rel="noopener noreferrer">VectoSolve</a>** `Vendor` `TypeScript` — Converts a PNG, JPG or WebP image into a clean SVG, DXF or EPS file for design tools, Cricut, laser cutters and CNC routers. (<a href="https://github.com/Vectosolve/vectosolve-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `svg` `vectorize` `dxf` `image-conversion` `remote`
+- **<a href="https://github.com/willtoon-app/willtoon" target="_blank" rel="noopener noreferrer">Willtoon</a>** `Vendor` `JavaScript` — Edit comics translated in the open-source Willtoon app on the same computer: lines, names, lettering and artwork, with undo. The app must be running.  
+  `comics` `translation` `lettering` `psd` `local`
 - **<a href="https://github.com/founden-bot/yap-mcp" target="_blank" rel="noopener noreferrer">Yap MCP</a>** `Vendor` `JavaScript` — Transcribes local audio and video files on your computer with Parakeet TDT v3 (25 European languages, no API key, no upload) and searches your Yap dictation history.  
   `speech-to-text` `transcription` `audio` `local`

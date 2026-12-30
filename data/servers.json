@@ -19594,6 +19594,35 @@
     }
   },
   {
+    "name": "Willtoon",
+    "url": "https://github.com/willtoon-app/willtoon",
+    "description": "Edit comics translated in the open-source Willtoon app on the same computer: lines, names, lettering and artwork, with undo. The app must be running.",
+    "category": "filesystems-and-documents",
+    "language": "JavaScript",
+    "provider": "Willtoon",
+    "tags": [
+      "comics",
+      "translation",
+      "lettering",
+      "psd",
+      "local"
+    ],
+    "repository": "https://github.com/willtoon-app/willtoon",
+    "license": "AGPL-3.0",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "willtoon-mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "ReadGZH",
     "url": "https://github.com/sweesama/readgzh",
     "description": "Read public WeChat Official Account articles as Markdown for AI agents over remote MCP and REST.",
