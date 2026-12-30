@@ -29792,7 +29792,7 @@
     ],
     "repository": "https://github.com/eduair94/warframe",
     "license": "ISC",
-    "pricing": "free",
+    "pricing": "freemium",
     "transport": [
       "streamable-http"
     ],

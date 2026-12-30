@@ -19021,7 +19021,7 @@ Warframe trading analytics from a fan-made site: item price trends, Prime set an
 - Category: Data, Analytics, and BI
 - Repository: https://github.com/eduair94/warframe
 - License: ISC
-- Pricing: free
+- Pricing: freemium
 - Transport: streamable-http
 - Auth: none, api-key
 - Streamable HTTP endpoint: https://warframe.digitalshopuy.com/mcp
