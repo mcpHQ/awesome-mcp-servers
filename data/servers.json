@@ -20388,7 +20388,7 @@
     "backing": "vendor"
   },
   {
-    "name": "chat-export-mcp",
+    "name": "Bongoponji MCP",     "url": "https://bongoponji.com/mcp-server/",     "description": "Read-only Bengali panjika MCP server for verified Kolkata tithi, sunrise/sunset, festival dates, upcoming observances, and Bengali date conversion.",     "category": "communication-and-productivity",     "language": "Python",     "provider": "Boosad96",     "tags": [       "calendar",       "bengali",       "panjika",       "festivals",       "sunrise"     ],     "backing": "community",     "repository": "https://github.com/Boosad96/bongoponji-mcp",     "pricing": "freemium",     "transport": [       "streamable-http"     ],     "auth": [       "none"     ],     "endpoints": {       "streamableHttp": "https://bongoponji.com/mcp"     }   },   {     "name": "chat-export-mcp",
     "url": "https://github.com/martincrescenzo-dotcom/chat-export-mcp",
     "description": "Reads local WhatsApp, Telegram, Discord, ChatGPT, Claude, and Claude Code chat exports offline, with search, per-sender stats, and printable HTML transcripts.",
     "category": "communication-and-productivity",
