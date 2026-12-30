@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-447 servers.
+448 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -860,6 +860,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `vat` `vies` `kyb` `sanctions` `e-invoicing`
 - **<a href="https://github.com/warden-protocol/warden-mcp" target="_blank" rel="noopener noreferrer">Warden MCP</a>** `Vendor` `Other` — Remote MCP server for Warden Token Terminal: AI agents find tokens, quote swaps and trade onchain on Base, BNB Chain, Robinhood Chain and Arc within user-set limits.  
   `crypto` `trading` `defi` `onchain` `ai-agents`
+- **<a href="https://warerushai.com/guide/developers-mcp-connector" target="_blank" rel="noopener noreferrer">WareRushAI</a>** `Vendor` `Other` — Official hosted MCP server for European multichannel e-commerce ERP: real-time multi-warehouse stock sync across 30+ webshops, 50+ marketplaces and 165 Mirakl channels, plus 60+ courier fulfillment. (<a href="https://github.com/gastom1987-prog/WareRushAI-Public" target="_blank" rel="noopener noreferrer">source</a>)  
+  `ecommerce` `erp` `inventory` `logistics` `remote`
 - **<a href="https://github.com/BRDEV1990/wattyenergie-mcp" target="_blank" rel="noopener noreferrer">WattyEnergie</a>** `Vendor` `TypeScript` — Compare Dutch household energy contracts, calculate all-in costs, and retrieve published energy data. Includes disclosed supplier referrals; users sign contracts themselves.  
   `energy` `netherlands` `comparison`
 - **<a href="https://wearableevents.com/apps" target="_blank" rel="noopener noreferrer">WearableEvents</a>** `Vendor` `Other` — Remote MCP server that turns a guest count into an order quantity, price per band and total for custom engraved NFC event wristbands, and matches up to three brand colors to the closest bead materials. (<a href="https://github.com/wearableevents/skills" target="_blank" rel="noopener noreferrer">source</a>)  

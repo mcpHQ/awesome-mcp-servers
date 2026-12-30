@@ -36,10 +36,10 @@ Read and write files, convert documents, and connect to knowledge bases.
   `pdf` `html` `markdown`
 - **<a href="https://dock.space/agents" target="_blank" rel="noopener noreferrer">Dock</a>** `Vendor` `Other` — dock.space presentation editor for PowerPoint, Keynote and PDF: agents create decks from Dock templates or uploaded .pptx and .key files, edit with 200+ actions, render slides to check the result, and export PPTX or PDF.  
   `presentations` `powerpoint` `pptx` `slides` `remote`
-- **<a href="https://github.com/Ahmed-Manai/docs-rag-mcp" target="_blank" rel="noopener noreferrer">docs-rag-mcp</a>** `C#` — Local RAG over your own Markdown, text, HTML, Word and PDF files: indexes a folder into one SQLite file with Ollama, OpenAI or Azure OpenAI embeddings and serves hybrid search with file and heading citations.  
-  `rag` `semantic-search` `documents` `ollama` `sqlite`
 - **<a href="https://github.com/docuqueue/docuqueue-mcp" target="_blank" rel="noopener noreferrer">DocuQueue MCP</a>** `Vendor` `TypeScript` — Generate PDFs from templates, fill existing PDF forms, and batch-create invoices, contracts, and certificates through a hosted MCP server with a free tier.  
   `pdf` `document-generation` `form-filling` `invoice`
+- **<a href="https://github.com/Ahmed-Manai/docs-rag-mcp" target="_blank" rel="noopener noreferrer">docs-rag-mcp</a>** `C#` — Local RAG over your own Markdown, text, HTML, Word and PDF files: indexes a folder into one SQLite file with Ollama, OpenAI or Azure OpenAI embeddings and serves hybrid search with file and heading citations.  
+  `rag` `semantic-search` `documents` `ollama` `sqlite`
 - **<a href="https://drop.space/en/agent-file-transfer/#desktop-or-remote-mcp" target="_blank" rel="noopener noreferrer">DROP File Transfer</a>** `Vendor` `TypeScript` — Send selected files, collect client uploads through file requests, and share approved results from an agent with expiring download links.  
   `file-transfer` `file-requests` `client-uploads`
 - **<a href="https://taibaosen.github.io/editorial-doc-mcp/" target="_blank" rel="noopener noreferrer">Editorial Doc MCP</a>** `Python` — Generate 300 DPI CJK/Latin editorial charts, 16:9 PPTX decks, executive DOCX reports, and formula-driven XLSX workbooks via MCP stdio. (<a href="https://github.com/taibaosen/editorial-doc-mcp" target="_blank" rel="noopener noreferrer">source</a>)  

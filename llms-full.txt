@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 2026 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 2027 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -6563,6 +6563,17 @@ dock.space presentation editor for PowerPoint, Keynote and PDF: agents create de
 - Auth: oauth, api-key
 - Streamable HTTP endpoint: https://app.dock.space/v1/mcp
 
+### DocuQueue MCP
+
+Generate PDFs from templates, fill existing PDF forms, and batch-create invoices, contracts, and certificates through a hosted MCP server with a free tier.
+
+- URL: https://github.com/docuqueue/docuqueue-mcp
+- Language: TypeScript
+- Provider: DocuQueue
+- Backing: vendor
+- Tags: pdf, document-generation, form-filling, invoice
+- Category: Filesystems and Documents
+
 ### docs-rag-mcp
 
 Local RAG over your own Markdown, text, HTML, Word and PDF files: indexes a folder into one SQLite file with Ollama, OpenAI or Azure OpenAI embeddings and serves hybrid search with file and heading citations.
@@ -6577,17 +6588,6 @@ Local RAG over your own Markdown, text, HTML, Word and PDF files: indexes a fold
 - Pricing: free
 - Transport: stdio
 - Auth: none
-
-### DocuQueue MCP
-
-Generate PDFs from templates, fill existing PDF forms, and batch-create invoices, contracts, and certificates through a hosted MCP server with a free tier.
-
-- URL: https://github.com/docuqueue/docuqueue-mcp
-- Language: TypeScript
-- Provider: DocuQueue
-- Backing: vendor
-- Tags: pdf, document-generation, form-filling, invoice
-- Category: Filesystems and Documents
 
 ### DROP File Transfer
 
@@ -27747,6 +27747,22 @@ Remote MCP server for Warden Token Terminal: AI agents find tokens, quote swaps 
 - Category: Finance, Commerce, and Business Apps
 - Transport: streamable-http
 - Streamable HTTP endpoint: https://tokens.wardenprotocol.org/mcp
+
+### WareRushAI
+
+Official hosted MCP server for European multichannel e-commerce ERP: real-time multi-warehouse stock sync across 30+ webshops, 50+ marketplaces and 165 Mirakl channels, plus 60+ courier fulfillment.
+
+- URL: https://warerushai.com/guide/developers-mcp-connector
+- Language: Other
+- Provider: WareRushAI
+- Backing: vendor
+- Tags: ecommerce, erp, inventory, logistics, remote
+- Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/gastom1987-prog/WareRushAI-Public
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://app.warerushai.com/mcp
 
 ### WattyEnergie
 
