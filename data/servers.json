@@ -28353,6 +28353,32 @@
     ],
     "backing": "vendor"
   },
+    {
+    "name": "DryProbe",
+    "url": "https://dryprobe.com/docs",
+    "description": "Verifies email addresses over SMTP without sending mail and detects disposable, role-based and catch-all addresses.",
+    "category": "communication-and-productivity",
+    "language": "Go",
+    "provider": "DryProbe",
+    "tags": [
+      "email",
+      "email-verification",
+      "smtp",
+      "remote"
+    ],
+    "backing": "vendor",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.dryprobe.com/mcp"
+    },
+    "auth": [
+      "api-key",
+      "oauth"
+    ]
+  },
   {
     "name": "Symlink Data",
     "url": "https://github.com/kimoribot/symlink-mcp",

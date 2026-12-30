@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 2026 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 2027 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -8820,6 +8820,21 @@ Hosted AI-writing checker that marks the sentences and phrases in a text that re
 - Transport: streamable-http, stdio
 - Auth: none, api-key
 - Streamable HTTP endpoint: https://dropslop.ai/mcp
+
+### DryProbe
+
+Verifies email addresses over SMTP without sending mail and detects disposable, role-based and catch-all addresses.
+
+- URL: https://dryprobe.com/docs
+- Language: Go
+- Provider: DryProbe
+- Backing: vendor
+- Tags: email, email-verification, smtp, remote
+- Category: Communication and Productivity
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: api-key, oauth
+- Streamable HTTP endpoint: https://mcp.dryprobe.com/mcp
 
 ### EasyMail Pro
 
