@@ -24028,6 +24028,34 @@
     ]
   },
   {
+    "name": "emet-browser",
+    "url": "https://github.com/kobima6813/emet-browser",
+    "description": "Local browser that lets AI agents browse and interact with websites while verifying each action and saved changes.",
+    "category": "browsers-search-and-web-automation",
+    "language": "JavaScript",
+    "provider": "K2N Labs",
+    "tags": [
+      "browser",
+      "browser-automation",
+      "agents",
+      "web-automation",
+      "local"
+    ],
+    "backing": "community",
+    "repository": "https://github.com/kobima6813/emet-browser",
+    "license": "Apache-2.0",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "emet-browser"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Pasal.id",
     "url": "https://pasal.id/en/hubungkan",
     "description": "Hosted MCP server for 200,000+ Indonesian national and regional regulations (4.2M+ articles) and Constitutional Court decisions with force status and official source links.",

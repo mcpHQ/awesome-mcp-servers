@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 2026 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 2027 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -4287,6 +4287,21 @@ Read-only MCP server for the EffectHub catalog of 3,393 AI tools: search by name
 - Transport: streamable-http
 - Auth: none
 - Streamable HTTP endpoint: https://effecthub.net/api/mcp
+
+### emet-browser
+
+Local browser that lets AI agents browse and interact with websites while verifying each action and saved changes.
+
+- URL: https://github.com/kobima6813/emet-browser
+- Language: JavaScript
+- Provider: K2N Labs
+- Backing: community
+- Tags: browser, browser-automation, agents, web-automation, local
+- Category: Browsers, Search, and Web Automation
+- License: Apache-2.0
+- Transport: stdio
+- Auth: none
+- Install: npx emet-browser
 
 ### Exa MCP Server
 
