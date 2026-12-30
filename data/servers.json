@@ -26590,6 +26590,34 @@
     "backing": "vendor"
   },
   {
+    "name": "ChatAPI WeChat",
+    "url": "https://chatapi.site",
+    "description": "Cloud-hosted personal WeChat MCP server for reading and sending text, HD images, and files, managing contacts, group @mentions, and webhooks via OAuth 2.1 or API key.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "ChatAPI",
+    "tags": [
+      "wechat",
+      "messaging",
+      "remote",
+      "oauth"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/chatapi-site/wechat-mcp",
+    "license": "MIT",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://chatapi.site/mcp"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "Automata",
     "url": "https://github.com/ju-li/automata-mcp",
     "description": "Scoped, revocable access to WhatsApp, Telegram, PostgreSQL and email (IMAP) for AI clients, limited per chat, table, folder and tool. Hosted or self-hosted.",
