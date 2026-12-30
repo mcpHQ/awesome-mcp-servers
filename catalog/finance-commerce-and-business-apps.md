@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-447 servers.
+448 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -264,6 +264,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `government-data` `sec-edgar` `procurement` `remote` `oauth`
 - **<a href="https://docs.edrone.me/guides/mcp/" target="_blank" rel="noopener noreferrer">edrone</a>** `Vendor` `Other` — Official edrone MCP server for ecommerce marketing: store revenue, campaigns, customers, products and orders. (<a href="https://github.com/edrone/edrone-cursor-plugin" target="_blank" rel="noopener noreferrer">source</a>)  
   `ecommerce` `marketing` `crm` `analytics`
+- **<a href="https://www.edvido.com/mcp" target="_blank" rel="noopener noreferrer">Edvido MCP</a>** `Vendor` `Other` — Search Edvido's directory for digital agencies by service, city and budget, compare agencies side by side, and create and send a project request to agencies. (<a href="https://github.com/Edvido/edvido-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `marketing` `agencies` `digital-marketing` `search`
 - **<a href="https://el7.ai/en/mcp" target="_blank" rel="noopener noreferrer">EL7.AI</a>** `Vendor` `TypeScript` — Financial market intelligence for your AI: markets news, economic calendar, 8 central banks, COT positioning, stocks, earnings, gold and oil, with sources and dates; 85 read-only tools, English first with full Arabic support. (<a href="https://github.com/walidelhelw/el7-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `finance` `markets` `central-banks` `economic-calendar` `remote`
 - **<a href="https://github.com/elori-debug/elori-mcp" target="_blank" rel="noopener noreferrer">Elori</a>** `Vendor` `TypeScript` — Hosted sales pipeline, contacts and meeting workflows via approved Elori actions; OAuth and a verified Director or Autopilot account required.  
