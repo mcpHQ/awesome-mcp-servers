@@ -173,6 +173,10 @@
         "backing": "vendor"
       },
       {
+        "name": "ReSeorch.AI",
+        "backing": "vendor"
+      },
+      {
         "name": "ReviewCensus",
         "backing": "vendor"
       },
