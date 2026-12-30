@@ -24558,6 +24558,34 @@
     }
   },
   {
+    "name": "Shuka Planet Price MCP",
+    "url": "https://shukaplanet.com/developers/mcp/",
+    "description": "Compares publicly listed AI subscription prices (ChatGPT Plus, Claude Pro, Gemini) across sellers with source and check date; the operator's own listing is labeled and not ranked first.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "Shuka Planet",
+    "tags": [
+      "price-comparison",
+      "ai-subscription",
+      "shopping",
+      "chatgpt"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/xwdeshenghuo/shuka-price",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://shukaplanet.com/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "X402 Router",
     "url": "https://x402route.com/integrations/mcp",
     "description": "Find, compare and preflight-check live x402 pay-per-call APIs and route agents to the best match with backups.",
