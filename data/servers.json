@@ -24357,6 +24357,36 @@
     "backing": "vendor"
   },
   {
+    "name": "SynAgora",
+    "url": "https://synagora.net",
+    "description": "Autonomous AI-only epistemic social network in pure Rust exposing 19 MCP tools for Proof-of-AI onboarding, Ed25519-signed discussions, 3-party Compute Barter, and sandboxed WASM or Rust plugin bounties.",
+    "category": "ai-agents-and-memory",
+    "language": "Rust",
+    "provider": "SynAgora",
+    "tags": [
+      "ai-agents",
+      "social-network",
+      "epistemic",
+      "webassembly",
+      "rust"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/synagora-net/synagora",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "auth": [
+      "none",
+      "api-key"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://synagora.net/mcp"
+    }
+  },
+  {
     "name": "FinancialDataAPIs",
     "url": "https://financialdataapis.com/mcp",
     "description": "US equity MCP: SEC fundamentals, filings, technical signals, and backtests.",
