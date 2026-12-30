@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-447 servers.
+451 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -16,8 +16,16 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `accounting` `vat` `bookkeeping` `invoices`
 - **<a href="https://ofertasachadinhos.com.br/" target="_blank" rel="noopener noreferrer">Achadinho</a>** `Vendor` `Other` — Search and compare real products for sale in Brazil with checked, dated prices, store and official-store purchase link. Read-only, 11 tools. (<a href="https://github.com/alexgurrao/achadinho-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `shopping` `price-comparison` `brazil` `ecommerce` `search`
+- **<a href="https://tax-au.acquill.com/docs" target="_blank" rel="noopener noreferrer">Acquill Australian Tax</a>** `Vendor` `JavaScript` — Australian tax research: searches fifteen federal tax Acts and regulations by section, ATO public rulings and ATO guidance, and gives dated tax rates and thresholds with sources.  
+  `tax` `australia` `accounting` `legal-research` `remote`
 - **<a href="https://github.com/Etchedy/acquill-canadian-tax" target="_blank" rel="noopener noreferrer">Acquill Canadian Tax</a>** `Vendor` `JavaScript` — Canadian tax research: searches CRA guidance, reads Income Tax Act, Excise Tax Act and Regulations sections, finds court decisions, gives dated tax rates and runs 12 tax calculators.  
   `tax` `canada` `accounting` `legal-research` `remote`
+- **<a href="https://tax-nz.acquill.com/docs" target="_blank" rel="noopener noreferrer">Acquill New Zealand Tax</a>** `Vendor` `JavaScript` — New Zealand tax research: searches Inland Revenue rulings, interpretation statements, decision summaries and guidance, and gives dated tax rates and thresholds with sources.  
+  `tax` `new-zealand` `accounting` `legal-research` `remote`
+- **<a href="https://tax-uk.acquill.com/docs" target="_blank" rel="noopener noreferrer">Acquill UK Tax</a>** `Vendor` `JavaScript` — UK tax research: searches the main tax Acts and regulations by section, HMRC manuals and GOV.UK guidance, gives dated tax rates with sources and runs 13 tax calculators.  
+  `tax` `united-kingdom` `accounting` `legal-research` `remote`
+- **<a href="https://tax-us.acquill.com/docs" target="_blank" rel="noopener noreferrer">Acquill US Tax</a>** `Vendor` `JavaScript` — US federal tax research: searches the Internal Revenue Code and Treasury regulations by section and IRS guidance, gives dated tax figures with sources and runs 14 tax calculators.  
+  `tax` `united-states` `accounting` `legal-research` `remote`
 - **<a href="https://adcreator-ai.com/" target="_blank" rel="noopener noreferrer">AdCreator AI</a>** `Vendor` `JavaScript` — Makes a finished 1080x1080 product ad image from a public product photo, or up to 10 ad headlines labelled by persuasion technique, for Shopify and online store owners.  
   `advertising` `shopify` `ecommerce` `ad-creative`
 - **<a href="https://github.com/crm-inputs/mcp" target="_blank" rel="noopener noreferrer">Add to CRM</a>** `Vendor` `Other` — Find work contact details and add people and companies to your own CRM from Claude, ChatGPT and other assistants. Checks for duplicates first and uses your field mapping and tags. Works with 29+ CRMs.  
