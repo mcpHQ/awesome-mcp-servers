@@ -4,7 +4,7 @@
 
 Analytics platforms, monitoring, and business intelligence tooling.
 
-283 servers.
+284 servers.
 
 - **<a href="https://github.com/10ml-com/perfume-finder-mcp" target="_blank" rel="noopener noreferrer">10ML Perfume Finder</a>** `Vendor` `Other` — Free perfume knowledge for AI assistants: notes, accords and families for 6,000+ perfumes, similar scents and decant prices. Remote, read-only, no key.  
   `perfume` `fragrance` `reference-data` `remote`
@@ -48,6 +48,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `app-store` `google-play` `app-analytics` `aso` `remote`
 - **<a href="https://little7-qaq.github.io/app-store-reviews-pain-analyzer/" target="_blank" rel="noopener noreferrer">Apple App Store Reviews Pain-Point Analyzer</a>** `JavaScript` — Scrape iOS App Store reviews across 150+ storefronts with deterministic 7-bucket pain-point tagging and per-version regression detection via Apify MCP. (<a href="https://github.com/little7-qaq/app-store-reviews-pain-analyzer" target="_blank" rel="noopener noreferrer">source</a>)  
   `app-store` `ios` `reviews` `product-analytics`
+- **<a href="https://www.argenfields.com/en/desarrolladores" target="_blank" rel="noopener noreferrer">ArgenFields</a>** `Vendor` `TypeScript` — Hosted MCP server for farmland data: soil, land value and crop history for a field in Argentina, Brazil, Uruguay and the contiguous United States. Available data varies by location.  
+  `farmland` `agriculture` `soil` `land-value` `remote`
 - **<a href="https://github.com/benkrasin/ats-jobs-mcp" target="_blank" rel="noopener noreferrer">ats-jobs-mcp</a>** `JavaScript` — Zero-dependency stdio server and CLI that lists and filters a company's open jobs from its public Greenhouse, Lever or Ashby job board in one normalized shape, with no API keys.  
   `jobs` `recruiting` `greenhouse` `lever` `ashby`
 - **<a href="https://github.com/KamyarTaher/attrikit-mcp" target="_blank" rel="noopener noreferrer">AttriKit</a>** `Vendor` `TypeScript` — Web-to-app attribution for iOS and Android apps that buy ads: create campaign links, import ad spend, read each campaign's scale, cut or hold call, manage Meta, TikTok and RevenueCat connections, and export installs and events.  
