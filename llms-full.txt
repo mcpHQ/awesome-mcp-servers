@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 2026 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 2027 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -23231,6 +23231,22 @@ Official edrone MCP server for ecommerce marketing: store revenue, campaigns, cu
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://mcp.edrone.me/mcp
+
+### Edvido MCP
+
+Search Edvido's directory for digital agencies by service, city and budget, compare agencies side by side, and create and send a project request to agencies.
+
+- URL: https://www.edvido.com/mcp
+- Language: Other
+- Provider: Edvido
+- Backing: vendor
+- Tags: marketing, agencies, digital-marketing, search
+- Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/Edvido/edvido-mcp
+- Pricing: free
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://mcp.edvido.com/mcp
 
 ### EL7.AI
 
