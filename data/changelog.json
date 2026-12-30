@@ -81,6 +81,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Crossly",
+        "backing": "vendor"
+      },
+      {
         "name": "Datapipe",
         "backing": "vendor"
       },
