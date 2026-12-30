@@ -4,7 +4,7 @@
 
 Secrets, vulnerability scanning, authentication, and security operations.
 
-88 servers.
+89 servers.
 
 - **<a href="https://www.1password.dev/environments/mcp-server" target="_blank" rel="noopener noreferrer">1Password MCP Server</a>** `Vendor` `Other` — Official 1Password server for Developer Environments, secret names, and local .env mounts.  
   `secrets` `passwords` `vault`
@@ -102,6 +102,8 @@ Secrets, vulnerability scanning, authentication, and security operations.
   `mexico` `kyc` `sat` `curp` `remote`
 - **<a href="https://netapi.com/help/mcp/" target="_blank" rel="noopener noreferrer">NetAPI</a>** `Vendor` `TypeScript` — Hosted domain and IP intelligence: checks against a compromised list, keyword search over domains registered in the last 7 days, Top 1M ranks, TLD and registrar figures, and registrar, dates and reverse IP with an account. (<a href="https://github.com/coderockers/netapi-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `domains` `threat-intelligence` `osint` `dns` `reverse-ip`
+- **<a href="https://verify.neuramance.com/" target="_blank" rel="noopener noreferrer">Neuramance Verify</a>** `Vendor` `Python` — Remote MCP server for deterministic US federal compliance checks across OFAC/BIS sanctions, HHS OIG LEIE/NPI, SEC XBRL facts, FDA NDC/510(k)/recalls, and Federal Register CFR citations with SHA-256 receipts. (<a href="https://github.com/NeuramanceHQ/neuramance-verify-cli" target="_blank" rel="noopener noreferrer">source</a>)  
+  `compliance` `sanctions` `sec-edgar` `healthcare` `remote`
 - **<a href="https://nophi.sh/en/ai-agents" target="_blank" rel="noopener noreferrer">nophi.sh</a>** `Vendor` `Python` — Hosted MCP server for nophi.sh: run phishing simulations and security awareness training for SMBs, read results and security scores, assign courses, and check email domains and headers. (<a href="https://github.com/nophi-sh/nophish-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `phishing` `security-awareness` `email-security` `oauth` `remote`
 - **<a href="https://npmscan.com/docs/mcp" target="_blank" rel="noopener noreferrer">NPMScan</a>** `Vendor` `TypeScript` — Checks npm packages for malware, known vulnerabilities, typosquats, maintainer takeovers and risky install scripts, and audits lockfiles and SBOMs.  

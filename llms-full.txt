@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 2026 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 2027 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -20643,6 +20643,23 @@ Hosted domain and IP intelligence: checks against a compromised list, keyword se
 - Transport: streamable-http
 - Auth: none, oauth, api-key
 - Streamable HTTP endpoint: https://mcp.netapi.com/mcp/public
+
+### Neuramance Verify
+
+Remote MCP server for deterministic US federal compliance checks across OFAC/BIS sanctions, HHS OIG LEIE/NPI, SEC XBRL facts, FDA NDC/510(k)/recalls, and Federal Register CFR citations with SHA-256 receipts.
+
+- URL: https://verify.neuramance.com/
+- Language: Python
+- Provider: Neuramance
+- Backing: vendor
+- Tags: compliance, sanctions, sec-edgar, healthcare, remote
+- Category: Security and Identity
+- Repository: https://github.com/NeuramanceHQ/neuramance-verify-cli
+- License: MIT
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: none, api-key
+- Streamable HTTP endpoint: https://verify.neuramance.com/mcp
 
 ### nophi.sh
 
