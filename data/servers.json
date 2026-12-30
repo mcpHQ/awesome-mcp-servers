@@ -50918,5 +50918,32 @@
       "none"
     ],
     "backing": "vendor"
+  },
+  {
+    "name": "Neuramance Verify",
+    "url": "https://verify.neuramance.com/",
+    "description": "Remote MCP server for deterministic US federal compliance checks across OFAC/BIS sanctions, HHS OIG LEIE/NPI, SEC XBRL facts, FDA NDC/510(k)/recalls, and Federal Register CFR citations with SHA-256 receipts.",
+    "category": "security-and-identity",
+    "language": "Python",
+    "provider": "Neuramance",
+    "tags": [
+      "compliance",
+      "sanctions",
+      "sec-edgar",
+      "healthcare",
+      "remote"
+    ],
+    "backing": "vendor",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://verify.neuramance.com/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ]
   }
 ]
