@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 2026 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 2027 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -198,6 +198,22 @@ Shared database for teams and AI agents: store, query, and update structured rec
 - Category: Databases and Storage
 - Transport: streamable-http
 - Streamable HTTP endpoint: https://app.hutchdb.com/api/mcp
+
+### Kaizen MCP Server
+
+Tenant-isolated PostgreSQL and MySQL reporting with short-lived tenant-only tokens and VPC SQL-only mode.
+
+- URL: https://github.com/kaizen-ai-systems/mcp-server
+- Language: Go
+- Provider: Kaizen AI Systems
+- Backing: vendor
+- Tags: postgresql, mysql, multi-tenant, sql, vpc
+- Category: Databases and Storage
+- License: MIT
+- Pricing: freemium
+- Transport: stdio
+- Auth: api-key
+- Install: docker ghcr.io/kaizen-ai-systems/mcp-server:0.27.2
 
 ### MongoDB MCP Server
 

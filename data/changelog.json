@@ -105,6 +105,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Kaizen MCP Server",
+        "backing": "vendor"
+      },
+      {
         "name": "Levea AI Video Editor",
         "backing": "vendor"
       },
