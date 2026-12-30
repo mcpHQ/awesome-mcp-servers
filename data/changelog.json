@@ -85,6 +85,10 @@
         "backing": "vendor"
       },
       {
+        "name": "esports-odds",
+        "backing": "vendor"
+      },
+      {
         "name": "Firecrawl",
         "backing": "vendor"
       },
