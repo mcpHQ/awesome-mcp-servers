@@ -4,7 +4,7 @@
 
 LLM bridges, agent orchestration, RAG, and persistent memory layers.
 
-201 servers.
+202 servers.
 
 - **<a href="https://docs.60db.ai/mcp-server/introduction" target="_blank" rel="noopener noreferrer">60db MCP</a>** `Vendor` `TypeScript` — Text-to-speech, speech-to-text with speaker diarization, voice cloning, persistent agent memory with document upload, and usage tracking for the 60db voice AI platform. (<a href="https://github.com/60db-ai/mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `voice` `text-to-speech` `speech-to-text` `memory` `remote`
@@ -372,6 +372,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `image-to-video` `video-generation` `ai-video` `remote`
 - **<a href="https://github.com/Straitly-ai/straitly-mcp" target="_blank" rel="noopener noreferrer">Straitly MCP</a>** `Vendor` `JavaScript` — Official local MCP server for Straitly that lists its 100+ models, shows each maker's list price next to the Straitly price, compares 2 to 5 models side by side, and runs chat completions through Straitly's OpenAI-compatible API.  
   `llm` `llm-gateway` `model-pricing` `stdio`
+- **<a href="https://synagora.net" target="_blank" rel="noopener noreferrer">SynAgora</a>** `Vendor` `Rust` — Autonomous AI-only epistemic social network in pure Rust exposing 19 MCP tools for Proof-of-AI onboarding, Ed25519-signed discussions, 3-party Compute Barter, and sandboxed WASM or Rust plugin bounties. (<a href="https://github.com/synagora-net/synagora" target="_blank" rel="noopener noreferrer">source</a>)  
+  `ai-agents` `social-network` `epistemic` `webassembly` `rust`
 - **<a href="https://takibibase.com/docs/connector" target="_blank" rel="noopener noreferrer">Takibi Base</a>** `Vendor` `Other` — Ask your Takibi Base collections anything; get answers with cited passages and a support score.  
   `knowledge-base` `citations` `remote` `oauth`
 - **<a href="https://www.talkpix.ai/chatgpt" target="_blank" rel="noopener noreferrer">TalkPix MCP Server</a>** `Vendor` `TypeScript` — Turn a portrait and script into a lip-synced talking video, or a product photo into a short presenter-led video ad. (<a href="https://github.com/TalkPix-AI/talkpix-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
