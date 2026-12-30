@@ -4,7 +4,7 @@
 
 Secrets, vulnerability scanning, authentication, and security operations.
 
-88 servers.
+89 servers.
 
 - **<a href="https://www.1password.dev/environments/mcp-server" target="_blank" rel="noopener noreferrer">1Password MCP Server</a>** `Vendor` `Other` — Official 1Password server for Developer Environments, secret names, and local .env mounts.  
   `secrets` `passwords` `vault`
@@ -14,6 +14,8 @@ Secrets, vulnerability scanning, authentication, and security operations.
   `receipts` `ed25519` `attestations` `agents` `audit`
 - **<a href="https://agency-check.app" target="_blank" rel="noopener noreferrer">Agency Check</a>** `Vendor` `TypeScript` — Hosted remote MCP that checks what an AI agent is about to buy, send, sign up for, or connect before it acts, and returns proceed, pause, or ask with the reason. (<a href="https://github.com/CyberStrategy1/agency-check" target="_blank" rel="noopener noreferrer">source</a>)  
   `agent-safety` `guardrails` `approvals` `oauth` `remote`
+- **<a href="https://www.allowonly.com" target="_blank" rel="noopener noreferrer">AllowOnly</a>** `Vendor` `Other` — Hosted MCP privacy gateway connecting everyday apps through a single OAuth-backed Streamable HTTP endpoint with scoped read actions, field limits, and outbound privacy filtering. (<a href="https://github.com/subhahu2/allowonly-plugin" target="_blank" rel="noopener noreferrer">source</a>)  
+  `privacy` `gateway` `oauth` `access-control`
 - **<a href="https://github.com/danielneuron/auditdeck" target="_blank" rel="noopener noreferrer">AuditDeck</a>** `Vendor` `TypeScript` — Local-first 5-pillar Git repository auditor and Client Handover PDF report generator scanning masked secrets, lockfiles, CI/tests, and Git bus-factor.  
   `codebase-audit` `secret-scanning` `security` `local-first` `pdf`
 - **<a href="https://github.com/auth0/auth0-mcp-server" target="_blank" rel="noopener noreferrer">Auth0 MCP Server</a>** `Vendor` `TypeScript` — Manage Auth0 tenants, applications, and user identity settings.  
