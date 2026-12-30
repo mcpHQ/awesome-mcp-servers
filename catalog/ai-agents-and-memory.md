@@ -4,7 +4,7 @@
 
 LLM bridges, agent orchestration, RAG, and persistent memory layers.
 
-201 servers.
+202 servers.
 
 - **<a href="https://docs.60db.ai/mcp-server/introduction" target="_blank" rel="noopener noreferrer">60db MCP</a>** `Vendor` `TypeScript` — Text-to-speech, speech-to-text with speaker diarization, voice cloning, persistent agent memory with document upload, and usage tracking for the 60db voice AI platform. (<a href="https://github.com/60db-ai/mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `voice` `text-to-speech` `speech-to-text` `memory` `remote`
@@ -142,6 +142,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `ai-video` `film` `music-video` `storyboard` `remote`
 - **<a href="https://github.com/GhostPawJS/codex" target="_blank" rel="noopener noreferrer">GhostPaw Codex</a>** `Vendor` `TypeScript` — Local SQLite memory for AI agents that retains sources, certainty and revision history. Run `npx -y @ghostpaw/codex mcp` over stdio with Node.js 24+.  
   `memory` `sqlite` `agent-memory`
+- **<a href="https://gikyapi.com/docs/mcp/" target="_blank" rel="noopener noreferrer">Giky API MCP Server</a>** `Vendor` `JavaScript` — Official Giky API MCP server for 55+ AI image, video, music, and 3D models (Seedance 2.5, Kling 4.0, Veo 3.1, Sora 2, Nano Banana 3, Suno) via hosted Streamable HTTP or local stdio.  
+  `image-generation` `ai-video` `music-generation` `remote`
 - **<a href="https://docs.gradium.ai/integrations/mcp" target="_blank" rel="noopener noreferrer">Gradium</a>** `Vendor` `Python` — Gradium text-to-speech: browse voices, generate speech as WAV audio, and check your organization's credit balance.  
   `text-to-speech` `voice` `audio` `remote`
 - **<a href="https://github.com/getzep/graphiti" target="_blank" rel="noopener noreferrer">Graphiti MCP Server</a>** `Vendor` `Python` — Temporal knowledge graphs for agent memory and context building.  
