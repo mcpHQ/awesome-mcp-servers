@@ -28864,6 +28864,32 @@
     "backing": "vendor"
   },
   {
+    "name": "Security ID Systems Access Card Tools",
+    "url": "https://securityidsystems.com/apps/",
+    "description": "Decode Wiegand access card values into format, facility code and card number, check card-number ranges, and identify proximity and smart cards by part number.",
+    "category": "security-and-identity",
+    "language": "JavaScript",
+    "provider": "Security ID Systems",
+    "tags": [
+      "access-control",
+      "wiegand",
+      "rfid",
+      "access-cards",
+      "remote"
+    ],
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://securityidsystems.com/api/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Scalekit MCP Server",
     "url": "https://github.com/scalekit-inc/scalekit-mcp-server",
     "description": "Manage Scalekit organizations, users, SSO connections, and MCP OAuth from an official hosted server.",
