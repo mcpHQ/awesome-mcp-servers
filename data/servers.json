@@ -32331,6 +32331,33 @@
     "backing": "vendor"
   },
   {
+    "name": "Vloodx",
+    "url": "https://github.com/EnzoVezzaro/vloodx",
+    "description": "Pre-alpha physical voxel world engine written in Blood, with local MCP tools for creating, inspecting and stepping simulations.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Other",
+    "provider": "Community",
+    "tags": [
+      "voxel",
+      "simulation",
+      "physics",
+      "blood"
+    ],
+    "backing": "community",
+    "repository": "https://github.com/EnzoVezzaro/vloodx",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "vloodx-mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "SearchApi",
     "url": "https://www.searchapi.io/integrations/mcp",
     "description": "Official hosted MCP server with 300+ tools for real-time search results from Google (web, Maps, Shopping, Flights, Hotels, News, Scholar, Jobs, Trends), Bing, YouTube, Amazon and other sites.",
