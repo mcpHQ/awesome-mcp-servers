@@ -27259,6 +27259,31 @@
     "backing": "vendor"
   },
   {
+    "name": "TickerStat",
+    "url": "https://tickerstat.com/developers/docs",
+    "description": "Financial statements for 30,000+ listed companies, shareholders, insider trades, news and a stock screener.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "TickerStat",
+    "tags": [
+      "finance",
+      "stocks",
+      "fundamentals",
+      "remote"
+    ],
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://tickerstat.com/api/mcp"
+    },
+    "auth": [
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Typeza",
     "url": "https://typeza.ai/ai-assistants",
     "description": "Runs the Typeza socionics personality test in chat and explains how two personality types get along.",
