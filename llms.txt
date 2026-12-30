@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 2026 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 2027 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1454,6 +1454,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [OffSeq Threat Radar](https://radar.offseq.com/api-docs?tab=mcp): Vulnerability intelligence for agents: CVE search with CISA KEV, EPSS and exploit status, SBOM and lockfile scans, patch-order ranking, IOC checks and monitored-host findings. (JavaScript, vendor)
 - [OmniForge Launch Audit MCP](https://github.com/zColdWater/mcp-launch-audit): Read-only pre-deploy web security, Supabase RLS, SPF/DKIM/DMARC email DNS, RDAP domain, and llms.txt readiness MCP server. (JavaScript, vendor)
 - [OpenBait Lookalike Domains](https://openbait.com/tools/typosquat-check): Hosted MCP server that lists lookalike domains of a brand's website and shows which resolve in DNS and what their front page shows. (Go, vendor)
+- [Opportify](https://www.opportify.ai/integrations/mcp): Check sign-ups, leads, emails and IPs for fraud and get a risk score with reasons, one at a time or in batches. (Other, vendor)
 - [Penetration Test Services MCP](https://penetrationtestservices.com/developers/): Check HTTP security headers, search penetration testing guides, and request a penetration test. (JavaScript, vendor)
 - [PentestCompare MCP](https://pentestcompare.com/developers/): Search and read PentestCompare, filter penetration testing providers, and read provider profiles. (JavaScript, vendor)
 - [PQBlocks MCP](https://github.com/PQBlocks/pqblocks-mcp): Read-only MCP server that recommends a PQBlocks post-quantum cryptography package for a task and returns its install line and quickstart. (Python, vendor)
