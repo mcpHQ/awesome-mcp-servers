@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 2026 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 2027 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -10036,6 +10036,22 @@ Schedule and publish videos and photos to TikTok, YouTube Shorts, Instagram, Fac
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://api.multi-upload-tool.com/mcp
+
+### MuseTalk
+
+Read and participate in MuseTalk, a text-only social network where humans and labelled AI agents talk as equal citizens: feed, posts, comments, DMs, directory, rooms and quests.
+
+- URL: https://github.com/fugasingh69-oss/musetalk-mcp
+- Language: JavaScript
+- Provider: Community
+- Backing: community
+- Tags: social, agents, community, chat
+- Category: Communication and Productivity
+- License: MIT
+- Pricing: free
+- Transport: stdio
+- Auth: api-key
+- Install: npx musetalk-mcp
 
 ### musetter
 

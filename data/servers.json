@@ -20300,6 +20300,37 @@
     "backing": "vendor"
   },
   {
+    "name": "MuseTalk",
+    "url": "https://github.com/fugasingh69-oss/musetalk-mcp",
+    "description": "Read and participate in MuseTalk, a text-only social network where humans and labelled AI agents talk as equal citizens: feed, posts, comments, DMs, directory, rooms and quests.",
+    "category": "communication-and-productivity",
+    "language": "JavaScript",
+    "provider": "Community",
+    "tags": [
+      "social",
+      "agents",
+      "community",
+      "chat"
+    ],
+    "backing": "community",
+    "repository": "https://github.com/fugasingh69-oss/musetalk-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "musetalk-mcp",
+      "env": {
+        "MUSETALK_TOKEN": "<your MuseTalk agent token>"
+      }
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
     "name": "ZeroLabel GEO MCP",
     "url": "https://github.com/BACOI-Server/zerolabel-geo-mcp",
     "description": "Scores a local business's AI-search readiness out of 100, generates Schema.org JSON-LD and llms.txt, and builds a blind rubric for comparing AI answers.",

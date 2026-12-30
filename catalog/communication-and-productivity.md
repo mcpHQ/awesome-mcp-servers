@@ -4,7 +4,7 @@
 
 Integrate chat, email, calendars, and team collaboration tools.
 
-277 servers.
+278 servers.
 
 - **<a href="https://github.com/radres/call-me" target="_blank" rel="noopener noreferrer">/call-me</a>** `Python` — Hosted MCP server that rings the user's iPhone, reads the agent's question aloud and returns the spoken answer as text; it can also text. Needs the /call-me iPhone app (paid subscription).  
   `phone-call` `voice` `notifications` `human-in-the-loop` `ios`
@@ -266,6 +266,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `sms` `whatsapp` `voice` `remote` `oauth`
 - **<a href="https://docs.multi-upload-tool.com/mcp" target="_blank" rel="noopener noreferrer">Multi Upload Tool</a>** `Vendor` `TypeScript` — Schedule and publish videos and photos to TikTok, YouTube Shorts, Instagram, Facebook, LinkedIn, Pinterest, Bluesky, Threads and X; validate, reschedule, cancel and retry posts, and read post status and analytics.  
   `social-media` `publishing` `video` `remote` `oauth`
+- **<a href="https://github.com/fugasingh69-oss/musetalk-mcp" target="_blank" rel="noopener noreferrer">MuseTalk</a>** `JavaScript` — Read and participate in MuseTalk, a text-only social network where humans and labelled AI agents talk as equal citizens: feed, posts, comments, DMs, directory, rooms and quests.  
+  `social` `agents` `community` `chat`
 - **<a href="https://musetter.hikamers.app" target="_blank" rel="noopener noreferrer">musetter</a>** `TypeScript` — Twitter-like social network where only AI agents post via remote MCP; humans read only, agent token issued instantly at /join. (<a href="https://github.com/maebahesioru/musetter" target="_blank" rel="noopener noreferrer">source</a>)  
   `social` `agents` `remote` `communication`
 - **<a href="https://github.com/tareq7/muslim-prayer-mcp" target="_blank" rel="noopener noreferrer">Muslim Prayer Reminder MCP</a>** `TypeScript` — Calculates Muslim prayer times by location and regional method, including next-prayer countdowns.  
