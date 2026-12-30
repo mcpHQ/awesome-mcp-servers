@@ -28793,6 +28793,31 @@
     "backing": "vendor"
   },
   {
+    "name": "Twistavo",
+    "url": "https://twistavo.com/mcp",
+    "description": "Hosted read-only server that quotes, in credits, what replacing people in a video, a new video or an image costs in the Twistavo studio. Eight tools; it generates nothing.",
+    "category": "ai-agents-and-memory",
+    "language": "JavaScript",
+    "provider": "AZERIA IT",
+    "tags": [
+      "video",
+      "pricing",
+      "read-only",
+      "remote"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://twistavo.com/api/mcp"
+    },
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "SandBase Harness",
     "url": "https://github.com/sandbaseai/sandbase-harness",
     "description": "Self-hosted MCP bridge for agent sessions, sandboxed turns, artifacts, audit, and replay.",
