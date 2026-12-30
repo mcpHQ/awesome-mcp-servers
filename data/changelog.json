@@ -5,6 +5,18 @@
     "end": "2027-01-03",
     "added": [
       {
+        "name": "Alertadata",
+        "backing": "vendor"
+      },
+      {
+        "name": "Allgas",
+        "backing": "vendor"
+      },
+      {
+        "name": "Amply",
+        "backing": "vendor"
+      },
+      {
         "name": "Ascendant Chart",
         "backing": "vendor"
       },
@@ -17,7 +29,23 @@
         "backing": "vendor"
       },
       {
+        "name": "B2B Influencers",
+        "backing": "vendor"
+      },
+      {
+        "name": "Backify",
+        "backing": "vendor"
+      },
+      {
         "name": "BaZi Brief MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "BIMproxy",
+        "backing": "vendor"
+      },
+      {
+        "name": "Bitpont",
         "backing": "vendor"
       },
       {
@@ -25,7 +53,31 @@
         "backing": "vendor"
       },
       {
+        "name": "BrowserGPT Agent by Nova (CIVAI)",
+        "backing": "vendor"
+      },
+      {
+        "name": "Cape",
+        "backing": "vendor"
+      },
+      {
         "name": "CheckDomainRating.com",
+        "backing": "vendor"
+      },
+      {
+        "name": "CipherHouse x402 Payer Classifier",
+        "backing": "vendor"
+      },
+      {
+        "name": "Code Interpreter Agent by Nova (CIVAI)",
+        "backing": "vendor"
+      },
+      {
+        "name": "Comando1 ERP",
+        "backing": "vendor"
+      },
+      {
+        "name": "CPA Brain",
         "backing": "vendor"
       },
       {
@@ -45,11 +97,23 @@
         "backing": "vendor"
       },
       {
+        "name": "Hitet",
+        "backing": "vendor"
+      },
+      {
         "name": "JevModel MCP",
         "backing": "vendor"
       },
       {
         "name": "Levea AI Video Editor",
+        "backing": "vendor"
+      },
+      {
+        "name": "Lobu",
+        "backing": "vendor"
+      },
+      {
+        "name": "Maestro B2B Ad Library",
         "backing": "vendor"
       },
       {
@@ -65,7 +129,19 @@
         "backing": "vendor"
       },
       {
+        "name": "MyHandReading Palmistry",
+        "backing": "vendor"
+      },
+      {
+        "name": "Nano Banana MCP by Ace Data Cloud",
+        "backing": "vendor"
+      },
+      {
         "name": "NeoMundi Measurement MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Offhand MCP",
         "backing": "vendor"
       },
       {
@@ -73,11 +149,47 @@
         "backing": "vendor"
       },
       {
+        "name": "Owbase",
+        "backing": "vendor"
+      },
+      {
+        "name": "Panawe",
+        "backing": "vendor"
+      },
+      {
+        "name": "Pileby",
+        "backing": "vendor"
+      },
+      {
         "name": "QuickAds",
         "backing": "vendor"
       },
       {
+        "name": "RefinKit",
+        "backing": "vendor"
+      },
+      {
+        "name": "ReplyNodes",
+        "backing": "vendor"
+      },
+      {
         "name": "ReviewCensus",
+        "backing": "vendor"
+      },
+      {
+        "name": "Riffkit",
+        "backing": "vendor"
+      },
+      {
+        "name": "SafeSlice",
+        "backing": "vendor"
+      },
+      {
+        "name": "Shopbo",
+        "backing": "vendor"
+      },
+      {
+        "name": "Skinify",
         "backing": "vendor"
       },
       {
@@ -93,7 +205,15 @@
         "backing": "vendor"
       },
       {
+        "name": "SupaSEO MCP",
+        "backing": "vendor"
+      },
+      {
         "name": "Switchboard Chat",
+        "backing": "vendor"
+      },
+      {
+        "name": "Taijora BaZi",
         "backing": "vendor"
       },
       {
@@ -105,7 +225,19 @@
         "backing": "vendor"
       },
       {
+        "name": "TournamentStudio",
+        "backing": "vendor"
+      },
+      {
         "name": "TraceKeel",
+        "backing": "vendor"
+      },
+      {
+        "name": "TranscriptFetch",
+        "backing": "vendor"
+      },
+      {
+        "name": "UpWill",
         "backing": "vendor"
       },
       {
@@ -127,163 +259,6 @@
       {
         "name": "WhatsApp Data API",
         "backing": "vendor"
-      }
-    ],
-    "removed": [
-      {
-        "name": "Firecrawl MCP Server",
-        "backing": "vendor"
-      }
-    ]
-  },
-  {
-    "week": "2026-W52",
-    "start": "2026-12-21",
-    "end": "2026-12-27",
-    "added": [
-      {
-        "name": "Crossly",
-        "backing": "vendor"
-      }
-    ],
-    "removed": []
-  },
-  {
-    "week": "2026-W53",
-    "start": "2026-12-28",
-    "end": "2027-01-03",
-    "added": [
-      {
-        "name": "Alertadata",
-        "backing": "vendor"
-      },
-      {
-        "name": "Allgas",
-        "backing": "vendor"
-      },
-      {
-        "name": "Amply",
-        "backing": "vendor"
-      },
-      {
-        "name": "B2B Influencers",
-        "backing": "vendor"
-      },
-      {
-        "name": "Backify",
-        "backing": "vendor"
-      },
-      {
-        "name": "BIMproxy",
-        "backing": "vendor"
-      },
-      {
-        "name": "Bitpont",
-        "backing": "vendor"
-      },
-      {
-        "name": "BrowserGPT Agent by Nova (CIVAI)",
-        "backing": "vendor"
-      },
-      {
-        "name": "Cape",
-        "backing": "vendor"
-      },
-      {
-        "name": "CipherHouse x402 Payer Classifier",
-        "backing": "vendor"
-      },
-      {
-        "name": "Code Interpreter Agent by Nova (CIVAI)",
-        "backing": "vendor"
-      },
-      {
-        "name": "Comando1 ERP",
-        "backing": "vendor"
-      },
-      {
-        "name": "CPA Brain",
-        "backing": "vendor"
-      },
-      {
-        "name": "Hitet",
-        "backing": "vendor"
-      },
-      {
-        "name": "Lobu",
-        "backing": "vendor"
-      },
-      {
-        "name": "Maestro B2B Ad Library",
-        "backing": "vendor"
-      },
-      {
-        "name": "MyHandReading Palmistry",
-        "backing": "vendor"
-      },
-      {
-        "name": "Nano Banana MCP by Ace Data Cloud",
-        "backing": "vendor"
-      },
-      {
-        "name": "Offhand MCP",
-        "backing": "vendor"
-      },
-      {
-        "name": "Owbase",
-        "backing": "vendor"
-      },
-      {
-        "name": "Panawe",
-        "backing": "vendor"
-      },
-      {
-        "name": "Pileby",
-        "backing": "vendor"
-      },
-      {
-        "name": "RefinKit",
-        "backing": "vendor"
-      },
-      {
-        "name": "ReplyNodes",
-        "backing": "vendor"
-      },
-      {
-        "name": "Riffkit",
-        "backing": "vendor"
-      },
-      {
-        "name": "SafeSlice",
-        "backing": "vendor"
-      },
-      {
-        "name": "Shopbo",
-        "backing": "vendor"
-      },
-      {
-        "name": "Skinify",
-        "backing": "vendor"
-      },
-      {
-        "name": "SupaSEO MCP",
-        "backing": "vendor"
-      },
-      {
-        "name": "Taijora BaZi",
-        "backing": "vendor"
-      },
-      {
-        "name": "TournamentStudio",
-        "backing": "vendor"
-      },
-      {
-        "name": "TranscriptFetch",
-        "backing": "vendor"
-      },
-      {
-        "name": "UpWill",
-        "backing": "vendor"
       },
       {
         "name": "WorldMoney Board",
@@ -294,7 +269,12 @@
         "backing": "vendor"
       }
     ],
-    "removed": []
+    "removed": [
+      {
+        "name": "Firecrawl MCP Server",
+        "backing": "vendor"
+      }
+    ]
   },
   {
     "week": "2026-W51",

@@ -24590,42 +24590,6 @@
     "backing": "community"
   },
   {
-    "name": "Crossly",
-    "url": "https://crossly.net/docs/mcp-agent",
-    "description": "Crosslisting and inventory for resellers: list once to eBay, Poshmark, Mercari, Depop, Grailed, Etsy and more, and manage inventory, orders, shipping, offers and sales from an agent.",
-    "category": "finance-commerce-and-business-apps",
-    "language": "TypeScript",
-    "provider": "Crossly",
-    "tags": [
-      "ecommerce",
-      "reselling",
-      "crosslisting",
-      "inventory",
-      "remote"
-    ],
-    "repository": "https://github.com/crossly-dev/crossly-mcp",
-    "license": "MIT",
-    "transport": [
-      "streamable-http",
-      "stdio"
-    ],
-    "endpoints": {
-      "streamableHttp": "https://crossly.net/mcp"
-    },
-    "install": {
-      "command": "npx",
-      "package": "@crossly/mcp",
-      "env": {
-        "CROSSLY_PAT": "crossly_pat_live_..."
-      }
-    },
-    "auth": [
-      "oauth",
-      "api-key"
-    ],
-    "backing": "vendor"
-  },
-  {
     "name": "County X-Dates",
     "url": "https://countyxdates.com",
     "description": "Finds businesses whose insurance policy ends soon, with the current insurer and a call plan on every row, for commercial insurance agents.",
