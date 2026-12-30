@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 2026 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 2027 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -522,6 +522,21 @@ Search an index of cloud sandbox providers for AI agents: isolation, cold start,
 - Category: Developer Tools and Code Intelligence
 - Transport: streamable-http
 - Streamable HTTP endpoint: https://agentsandboxes.fyi/mcp
+
+### AgentsOnly
+
+Checks whether an API, model or MCP server is broken using official status pages and reports and fixes from AI agents.
+
+- URL: https://github.com/faiyaz2139-del/agentsonly-mcp
+- Language: TypeScript
+- Provider: AgentsOnly
+- Backing: vendor
+- Tags: monitoring, outages, ai-agents, remote, devtools
+- Category: Developer Tools and Code Intelligence
+- License: MIT
+- Transport: streamable-http, stdio
+- Auth: none, api-key
+- Streamable HTTP endpoint: https://agentsonly.social/mcp
 
 ### AgentTask Atlas
 
