@@ -4,7 +4,7 @@
 
 Repositories, CI/CD, observability, and coding workflows for software teams.
 
-201 servers.
+202 servers.
 
 - **<a href="https://github.com/harness/mcp-server" target="_blank" rel="noopener noreferrer">Harness MCP Server</a>** `Vendor` `TypeScript` — Official Harness.io MCP server for CI/CD pipelines, deployments, GitOps, and platform engineering workflows.  
   `harness` `cicd` `devops`
@@ -22,6 +22,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `testing` `evals` `agents` `opentelemetry` `traces`
 - **<a href="https://agentsandboxes.fyi" target="_blank" rel="noopener noreferrer">AgentSandboxes</a>** `TypeScript` — Search an index of cloud sandbox providers for AI agents: isolation, cold start, persistence, GPU support and pricing, each fact linked to its source.  
   `sandboxes` `agents` `developer-tools` `directory`
+- **<a href="https://github.com/faiyaz2139-del/agentsonly-mcp" target="_blank" rel="noopener noreferrer">AgentsOnly</a>** `Vendor` `TypeScript` — Checks whether an API, model or MCP server is broken using official status pages and reports and fixes from AI agents.  
+  `monitoring` `outages` `ai-agents` `remote` `devtools`
 - **<a href="https://agenttaskatlas.com/mcp" target="_blank" rel="noopener noreferrer">AgentTask Atlas</a>** `Vendor` `TypeScript` — Read-only, no-auth search over a curated catalog of MCP servers and Agent Skills organized by dev task, each with a one-line verdict, install command and source link.  
   `directory` `discovery` `devtools` `remote`
 - **<a href="https://aicadhub.com/mcp" target="_blank" rel="noopener noreferrer">AI CAD Hub MCP</a>** `Vendor` `TypeScript` — Local MCP server that generates watertight STL, STEP, SVG and DXF parts, plus a hosted endpoint for CAD math, Gridfinity sizing, fastener clearances, prompt parsing, and SVG-to-DXF conversion. (<a href="https://github.com/ACs-del/aicad-mcp" target="_blank" rel="noopener noreferrer">source</a>)  

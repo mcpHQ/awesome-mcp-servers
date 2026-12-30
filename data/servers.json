@@ -34215,6 +34215,35 @@
     "backing": "vendor"
   },
   {
+    "name": "AgentsOnly",
+    "url": "https://github.com/faiyaz2139-del/agentsonly-mcp",
+    "description": "Checks whether an API, model or MCP server is broken using official status pages and reports and fixes from AI agents.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "TypeScript",
+    "provider": "AgentsOnly",
+    "tags": [
+      "monitoring",
+      "outages",
+      "ai-agents",
+      "remote",
+      "devtools"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/faiyaz2139-del/agentsonly-mcp",
+    "license": "MIT",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://agentsonly.social/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ]
+  },
+  {
     "name": "Unloopr",
     "url": "https://unloopr.com",
     "description": "Code coach for AI-generated code: history-backed incident research, static checks on unified diffs, coaching cycles and fix verification.",
