@@ -4,7 +4,7 @@
 
 Repositories, CI/CD, observability, and coding workflows for software teams.
 
-201 servers.
+202 servers.
 
 - **<a href="https://github.com/harness/mcp-server" target="_blank" rel="noopener noreferrer">Harness MCP Server</a>** `Vendor` `TypeScript` — Official Harness.io MCP server for CI/CD pipelines, deployments, GitOps, and platform engineering workflows.  
   `harness` `cicd` `devops`
@@ -114,6 +114,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `docs` `libraries` `coding`
 - **<a href="https://github.com/nushey/ContextManager" target="_blank" rel="noopener noreferrer">ContextManager</a>** `C#` — Extracts structural C# context with Roslyn and builds an incremental knowledge graph of .NET solutions for AI coding agents.  
   `csharp` `dotnet` `roslyn` `code-analysis`
+- **<a href="https://github.com/chronostrophe/ctxbuf" target="_blank" rel="noopener noreferrer">ctxbuf</a>** `Rust` — Local indexed context buffer in Rust with SQLite FTS5/zstd storage, secret/SSRF/IPI guards, diagnostic diffs, and bounded <= 8.8 KB MCP output.  
+  `context` `sqlite` `fts5` `diagnostics` `cli`
 - **<a href="https://diffci.com/mcp-server" target="_blank" rel="noopener noreferrer">DiffCI</a>** `Vendor` `TypeScript` — Verification for AI coding agents: works out which tests and checks a change affects, runs them before push, and falls back to the full suite when the evidence is incomplete. (<a href="https://github.com/DiffCI/core" target="_blank" rel="noopener noreferrer">source</a>)  
   `testing` `ci` `test-selection` `coding-agents` `remote`
 - **<a href="https://github.com/smresponsibilities/diypets" target="_blank" rel="noopener noreferrer">DIYPets</a>** `Rust` — Desktop mascot engine in Rust with a built-in stdio MCP server for agent-driven pet reactions, speech bubbles, toys, SVG mascot creation, and herds of up to eight pets.  

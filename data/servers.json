@@ -25014,6 +25014,35 @@
     "backing": "vendor"
   },
   {
+    "name": "ctxbuf",
+    "url": "https://github.com/chronostrophe/ctxbuf",
+    "description": "Local indexed context buffer in Rust with SQLite FTS5/zstd storage, secret/SSRF/IPI guards, diagnostic diffs, and bounded <= 8.8 KB MCP output.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Rust",
+    "provider": "Community",
+    "tags": [
+      "context",
+      "sqlite",
+      "fts5",
+      "diagnostics",
+      "cli"
+    ],
+    "backing": "community",
+    "repository": "https://github.com/chronostrophe/ctxbuf",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "cargo",
+      "package": "ctxbuf"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Gradually AI Benchmarks",
     "url": "https://www.gradually.ai/",
     "description": "Look up the Gradually Meta-Score for language models and GraduallyBench results for image generation, decisions, speech to text and text to speech.",
