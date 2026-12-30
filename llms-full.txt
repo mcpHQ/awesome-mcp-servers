@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 2026 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 2027 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -13378,6 +13378,24 @@ Generate images and videos with 12 image models and 16 video models through 13 t
 - Auth: oauth, api-key
 - Install: npx @i2v-ai/cli
 - Streamable HTTP endpoint: https://i2v.ai/api/mcp
+
+### Idea Grasp
+
+Hosted MCP creative studio with 83 tools for AI video (Seedance 2.6, Kling 4.5, Veo 3.1), 2K-8K images, voiceovers, music, and 3D PBR GLB assets; upfront credit estimates on $0/mo pay-as-you-go credits.
+
+- URL: https://ideagrasp.io
+- Language: JavaScript
+- Provider: Idea Grasp
+- Backing: vendor
+- Tags: ai-video, image-generation, voiceover, remote, oauth
+- Category: AI, Agents, and Memory
+- Repository: https://github.com/ideagrasp/ideagrasp-mcp
+- License: MIT
+- Pricing: freemium
+- Transport: streamable-http, stdio
+- Auth: oauth, api-key
+- Install: npx ideagrasp-mcp
+- Streamable HTTP endpoint: https://app.ideagrasp.io/mcp
 
 ### imageat
 

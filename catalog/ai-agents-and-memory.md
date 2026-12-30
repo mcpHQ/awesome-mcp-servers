@@ -4,7 +4,7 @@
 
 LLM bridges, agent orchestration, RAG, and persistent memory layers.
 
-201 servers.
+202 servers.
 
 - **<a href="https://docs.60db.ai/mcp-server/introduction" target="_blank" rel="noopener noreferrer">60db MCP</a>** `Vendor` `TypeScript` — Text-to-speech, speech-to-text with speaker diarization, voice cloning, persistent agent memory with document upload, and usage tracking for the 60db voice AI platform. (<a href="https://github.com/60db-ai/mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `voice` `text-to-speech` `speech-to-text` `memory` `remote`
@@ -164,6 +164,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `ai-video` `video-generation` `html-to-video` `remote`
 - **<a href="https://i2v.ai/docs/mcp" target="_blank" rel="noopener noreferrer">I2v.ai MCP Server</a>** `Vendor` `TypeScript` — Generate images and videos with 12 image models and 16 video models through 13 tools covering cost estimates, capped job submission, polling, and usage. (<a href="https://github.com/i2v-ai/i2v-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `image-generation` `video-generation` `media` `remote`
+- **<a href="https://ideagrasp.io" target="_blank" rel="noopener noreferrer">Idea Grasp</a>** `Vendor` `JavaScript` — Hosted MCP creative studio with 83 tools for AI video (Seedance 2.6, Kling 4.5, Veo 3.1), 2K-8K images, voiceovers, music, and 3D PBR GLB assets; upfront credit estimates on $0/mo pay-as-you-go credits. (<a href="https://github.com/ideagrasp/ideagrasp-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `ai-video` `image-generation` `voiceover` `remote` `oauth`
 - **<a href="https://github.com/incendies/imageat-mcp" target="_blank" rel="noopener noreferrer">imageat</a>** `Vendor` `Other` — AI image generation and editing, video, and 20+ image-edit tools. Run `npx @imageat/mcp` with an API key, or use the hosted Streamable HTTP server with OAuth. Credits per generation.  
   `image-generation` `video-generation` `image-editing` `remote` `oauth`
 - **<a href="https://imagera.ai/mcp" target="_blank" rel="noopener noreferrer">Imagera</a>** `Vendor` `TypeScript` — Hosted MCP server that generates and edits images, video clips, voiceovers and music on the user's Imagera account, with cost estimates before each run.  

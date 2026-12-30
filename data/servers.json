@@ -16264,6 +16264,40 @@
     }
   },
   {
+    "name": "Idea Grasp",
+    "url": "https://ideagrasp.io",
+    "description": "Hosted MCP creative studio with 83 tools for AI video (Seedance 2.6, Kling 4.5, Veo 3.1), 2K-8K images, voiceovers, music, and 3D PBR GLB assets; upfront credit estimates on $0/mo pay-as-you-go credits.",
+    "category": "ai-agents-and-memory",
+    "language": "JavaScript",
+    "provider": "Idea Grasp",
+    "tags": [
+      "ai-video",
+      "image-generation",
+      "voiceover",
+      "remote",
+      "oauth"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/ideagrasp/ideagrasp-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "ideagrasp-mcp"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://app.ideagrasp.io/mcp"
+    }
+  },
+  {
     "name": "Kleo",
     "url": "https://kleooai.com/video-generation-mcp/",
     "description": "Hosted MCP server for making videos (Seedance 2.5, Kling 4.0, Wan 3.0), pictures (Nano Banana Pro, GPT Image 2.5, FLUX 3), voiceovers, music and narrated films; each generation first returns its credit price.",
