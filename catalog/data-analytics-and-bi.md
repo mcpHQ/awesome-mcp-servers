@@ -4,7 +4,7 @@
 
 Analytics platforms, monitoring, and business intelligence tooling.
 
-283 servers.
+284 servers.
 
 - **<a href="https://github.com/10ml-com/perfume-finder-mcp" target="_blank" rel="noopener noreferrer">10ML Perfume Finder</a>** `Vendor` `Other` — Free perfume knowledge for AI assistants: notes, accords and families for 6,000+ perfumes, similar scents and decant prices. Remote, read-only, no key.  
   `perfume` `fragrance` `reference-data` `remote`
@@ -298,6 +298,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `local` `rank` `map` `apify` `mamba-labs`
 - **<a href="https://localseodata.com/docs/mcp-server" target="_blank" rel="noopener noreferrer">Local SEO Data</a>** `Vendor` `TypeScript` — Local SEO data for agents: local pack and Maps rankings, Business Profile and reviews, citation audits, geogrid scans and AI visibility. (<a href="https://github.com/localseodata/mcp-server" target="_blank" rel="noopener noreferrer">source</a>)  
   `local-seo` `seo` `google-maps` `reviews` `geogrid`
+- **<a href="https://github.com/lodge-data/lodge" target="_blank" rel="noopener noreferrer">Lodge</a>** `Vendor` `Python` — Self-hosted platform whose MCP server lets agents query and change a company's data as typed business objects, with inherited permissions, branches, and approval queues.  
+  `ontology` `data-platform` `governance` `self-hosted`
 - **<a href="https://github.com/lognorm/lognorm-mcp" target="_blank" rel="noopener noreferrer">LogNorm</a>** `Vendor` `Other` — Hosted MCP server that hands a site's SEO/GEO growth backlog (audits, fixes, content, AI-visibility tracking) to Claude Code, Codex and Cursor via OAuth.  
   `seo` `geo` `marketing` `remote` `oauth`
 - **<a href="https://lomenanalytics.com/docs" target="_blank" rel="noopener noreferrer">Lomen Analytics</a>** `Vendor` `TypeScript` — Read-only remote MCP server for Lomen, a cookie-free website analytics service in public beta: list your sites, read 30-day traffic, top pages and sources, and ask why one day differed from usual. OAuth sign-in.  
