@@ -4,7 +4,7 @@
 
 Repositories, CI/CD, observability, and coding workflows for software teams.
 
-201 servers.
+202 servers.
 
 - **<a href="https://github.com/harness/mcp-server" target="_blank" rel="noopener noreferrer">Harness MCP Server</a>** `Vendor` `TypeScript` — Official Harness.io MCP server for CI/CD pipelines, deployments, GitOps, and platform engineering workflows.  
   `harness` `cicd` `devops`
@@ -80,6 +80,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `sandbox` `pipelines` `deployments` `git` `remote`
 - **<a href="https://bugsly.dev" target="_blank" rel="noopener noreferrer">Bugsly</a>** `Vendor` `Other` — List, read and resolve Bugsly error-tracking issues and check monitors.  
   `error-tracking` `monitoring` `debugging` `remote` `oauth`
+- **<a href="https://github.com/NGrey9/burnclamp" target="_blank" rel="noopener noreferrer">BurnClamp</a>** `Vendor` `TypeScript` — Local-first, zero-dependency Node.js 24 stdio MCP server and CLI for AI agent FinOps spend caps (BigInt micro-USD), MCP context-bloat X-Ray, DLP redaction, and SHA-256 SQLite WAL audit ledgers.  
+  `finops` `cost-tracking` `observability` `dlp` `local-first`
 - **<a href="https://github.com/flatlogic/cadground" target="_blank" rel="noopener noreferrer">CADground</a>** `Vendor` `TypeScript` — Give agents a virtual drone and MCP tools to inspect real-world scans, take measurements, and reconstruct editable CAD geometry.  
   `cad` `3d` `measurement` `stdio`
 - **<a href="https://cape.so/docs/remote-mcp" target="_blank" rel="noopener noreferrer">Cape</a>** `Vendor` `Other` — Read and edit HTML and CSS design frames remotely while Cape is open on an awake Mac signed in to the same account.  

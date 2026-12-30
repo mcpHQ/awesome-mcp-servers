@@ -57,6 +57,10 @@
         "backing": "vendor"
       },
       {
+        "name": "BurnClamp",
+        "backing": "vendor"
+      },
+      {
         "name": "Cape",
         "backing": "vendor"
       },
