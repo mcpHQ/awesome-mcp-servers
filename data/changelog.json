@@ -85,6 +85,10 @@
         "backing": "vendor"
       },
       {
+        "name": "FeedMCP",
+        "backing": "vendor"
+      },
+      {
         "name": "Firecrawl",
         "backing": "vendor"
       },

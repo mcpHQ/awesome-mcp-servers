@@ -50918,5 +50918,42 @@
       "none"
     ],
     "backing": "vendor"
+  },
+  {
+    "name": "FeedMCP",
+    "url": "https://feedmcp.com/docs/mcp/",
+    "description": "Remote MCP server that searches public social posts and reads comments, creator profiles and trending lists on Xiaohongshu, Douyin, WeChat, Weibo, Bilibili, TikTok, YouTube and other platforms.",
+    "category": "browsers-search-and-web-automation",
+    "language": "TypeScript",
+    "provider": "FeedMCP",
+    "tags": [
+      "social-media",
+      "xiaohongshu",
+      "douyin",
+      "tiktok",
+      "remote"
+    ],
+    "repository": "https://github.com/FeedMCP/feedmcp",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.feedmcp.com/mcp"
+    },
+    "install": {
+      "command": "npx",
+      "package": "@feedmcp/mcp",
+      "env": {
+        "FEEDMCP_API_KEY": "your-api-key"
+      }
+    },
+    "auth": [
+      "api-key",
+      "oauth"
+    ],
+    "backing": "vendor"
   }
 ]
