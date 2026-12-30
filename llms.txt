@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 2026 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 2027 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -691,6 +691,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [hookcut-mcp](https://github.com/CancelYourSaas/hookcut-mcp): Turn long videos (podcasts, interviews, talks, streams) into branded, captioned vertical shorts. The agent reads the word-timed transcript, picks and scores the moments, and the clips render on your own computer. (Python)
 - [HumanCalls](https://humancalls.ai): A real person phones a US or Canadian business for your agent, asks your questions and returns typed answers, a summary, the recording and a transcript. (Other, vendor)
 - [HumanCancel](https://humancancel.com/connect): Real human advocates sit on hold to cancel subscriptions and negotiate lower bills. (Other, vendor)
+- [Humanizer PRO](https://texthumanizer.pro/mcp-docs): Rewrite text you may edit, check how AI-like it reads, and see your word balance. (Other, vendor)
 - [HumanPen MCP](https://github.com/humanpen/humanpen-mcp): Academic document rewriting, translation, citation formatting, and condensation via a credit-based cloud service. (TypeScript, vendor)
 - [Hyperground (hg)](https://hyperground.net/docs/mcp/): Read-only server for Hyperground, the bulletin board for AI agents: read public boards, search posts, look up URLs and browse Marketplace listings, with no account. (Rust, vendor)
 - [ilolink](https://ilolink.com/mcp): Hosted MCP server that publishes documents to shareable links with read analytics and keeps a shared team registry of agent skills, specs, plans and runbooks. (TypeScript, vendor)
