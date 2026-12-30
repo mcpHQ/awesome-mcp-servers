@@ -27820,6 +27820,31 @@
     "backing": "vendor"
   },
   {
+    "name": "OpenApps",
+    "url": "https://theopenapps.com/docs/mcp",
+    "description": "Rankings, launches and featuring across six AI app stores, including ChatGPT and Claude.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "The Open Apps, Inc.",
+    "tags": [
+      "app-stores",
+      "rankings",
+      "remote"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/theopenapps/openapps-mcp",
+    "license": "MIT",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://theopenapps.com/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Webin Studio x402 Intelligence Gateway",
     "url": "https://webinstudio-plugins.github.io/webin-studio-products/",
     "description": "Streamable HTTP and stdio MCP gateway with free previews and Base USDC x402 tools for prompt-injection checks, SSRF/DNS/OSV audits, token screening, and market intelligence.",
