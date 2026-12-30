@@ -24357,6 +24357,32 @@
     "backing": "vendor"
   },
   {
+    "name": "Edvido MCP",
+    "url": "https://www.edvido.com/mcp",
+    "description": "Search Edvido's directory for digital agencies by service, city and budget, compare agencies side by side, and create and send a project request to agencies.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "Edvido",
+    "tags": [
+      "marketing",
+      "agencies",
+      "digital-marketing",
+      "search"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/Edvido/edvido-mcp",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.edvido.com/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "FinancialDataAPIs",
     "url": "https://financialdataapis.com/mcp",
     "description": "US equity MCP: SEC fundamentals, filings, technical signals, and backtests.",
