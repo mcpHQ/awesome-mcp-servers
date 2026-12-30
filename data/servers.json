@@ -16640,6 +16640,32 @@
     "backing": "community"
   },
   {
+    "name": "FriendPerks",
+    "url": "https://friendperks.com/ai",
+    "description": "Hosted, read-only lookup of new-customer referral offers (Rakuten, Eight Sleep, Lovesac and more), with the conditions and what the referrer earns.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "FriendPerks",
+    "tags": [
+      "referrals",
+      "shopping",
+      "rewards",
+      "remote"
+    ],
+    "license": "proprietary",
+    "pricing": "free",
+    "endpoints": {
+      "streamableHttp": "https://friendperks.com/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Shopify App-Gap & Revenue-Leak Lead Qualifier",
     "url": "https://apify.com/pumpkin_energy_1hf/shopify-app-gap-lead-qualifier",
     "description": "Pure-HTTP Shopify Online Store 2.0 app-stack auditor and revenue-leak qualifier exposing compact agent-ready JSON over Streamable HTTP MCP.",
