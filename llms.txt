@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 2026 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 2027 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -318,6 +318,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp): Control and inspect Chrome through DevTools protocol for debugging and automation. (TypeScript, vendor)
 - [Chrome MCP Bridge](https://github.com/xiaokillua/chrome-mcp-bridge/blob/main/docs/INSTALL.md): Use MCP to read, scroll, fill forms and inspect diagnostics in assigned tabs in an existing Chrome profile. (TypeScript)
 - [CitedBy MCP](https://citedby.eu/mcp-server): Check whether a website can be found and cited by AI assistants, including page checks, crawler access, llms.txt, and backlinks. (TypeScript)
+- [Clearcote MCP](https://github.com/clearcotelabs/clearcote-browser/tree/main/mcp): Drives the open-source Clearcote Chromium, a build with fingerprint patches in the engine, with 20 tools to navigate, read, click, fill and screenshot pages, plus a CDP endpoint for other clients. (Python, vendor)
 - [ClearFetch MCP](https://clearfetch.dev): Unblocked web scraping and token-optimized Markdown reader with residential anti-bot challenge bypass. (TypeScript, vendor)
 - [ClipLink MCP](https://apps.xfeixie.com/cliplink/): Turn authorized Douyin and WeChat Channels share links into downloadable MP4 files and return a direct media URL. (TypeScript)
 - [CloakBrowser MCP](https://github.com/swimmwatch/cloakbrowser-mcp): Runs upstream Playwright MCP with CloakBrowser Chromium, preserving its browser tools and adding bridge diagnostics. (TypeScript)

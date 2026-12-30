@@ -29113,6 +29113,34 @@
     "backing": "vendor"
   },
   {
+    "name": "Clearcote MCP",
+    "url": "https://github.com/clearcotelabs/clearcote-browser/tree/main/mcp",
+    "description": "Drives the open-source Clearcote Chromium, a build with fingerprint patches in the engine, with 20 tools to navigate, read, click, fill and screenshot pages, plus a CDP endpoint for other clients.",
+    "category": "browsers-search-and-web-automation",
+    "language": "Python",
+    "provider": "Clearcote Labs",
+    "tags": [
+      "browser-automation",
+      "chromium",
+      "fingerprinting",
+      "cdp"
+    ],
+    "repository": "https://github.com/clearcotelabs/clearcote-browser",
+    "license": "BSD-3-Clause",
+    "pricing": "freemium",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "clearcote-mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Selvedge",
     "url": "https://github.com/masondelan/selvedge",
     "description": "Local SQLite decision memory for coding agents to save and retrieve rationale, rejected approaches, and entity history.",
