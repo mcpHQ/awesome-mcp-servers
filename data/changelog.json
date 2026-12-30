@@ -161,6 +161,10 @@
         "backing": "vendor"
       },
       {
+        "name": "PinFence",
+        "backing": "vendor"
+      },
+      {
         "name": "QuickAds",
         "backing": "vendor"
       },

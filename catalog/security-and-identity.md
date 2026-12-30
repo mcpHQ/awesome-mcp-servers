@@ -4,7 +4,7 @@
 
 Secrets, vulnerability scanning, authentication, and security operations.
 
-88 servers.
+89 servers.
 
 - **<a href="https://www.1password.dev/environments/mcp-server" target="_blank" rel="noopener noreferrer">1Password MCP Server</a>** `Vendor` `Other` — Official 1Password server for Developer Environments, secret names, and local .env mounts.  
   `secrets` `passwords` `vault`
@@ -118,6 +118,8 @@ Secrets, vulnerability scanning, authentication, and security operations.
   `penetration-testing` `security-headers` `security-audit` `remote`
 - **<a href="https://pentestcompare.com/developers/" target="_blank" rel="noopener noreferrer">PentestCompare MCP</a>** `Vendor` `JavaScript` — Search and read PentestCompare, filter penetration testing providers, and read provider profiles. (<a href="https://github.com/Excession-Labs/mcp-servers" target="_blank" rel="noopener noreferrer">source</a>)  
   `penetration-testing` `security-providers` `directory` `remote`
+- **<a href="https://github.com/NGrey9/pinfence" target="_blank" rel="noopener noreferrer">PinFence</a>** `Vendor` `TypeScript` — Local-first, zero-dependency Node.js 24 stdio MCP server and CLI for MCP tool-poisoning scanning, hidden Unicode Tag-Block and BiDi decoding, SARIF 2.1.0 audit exports, and cryptographic SHA-256 mcp.lock.json rug-pull verification.  
+  `security` `tool-poisoning` `rug-pull` `sarif` `local-first`
 - **<a href="https://github.com/PQBlocks/pqblocks-mcp" target="_blank" rel="noopener noreferrer">PQBlocks MCP</a>** `Vendor` `Python` — Read-only MCP server that recommends a PQBlocks post-quantum cryptography package for a task and returns its install line and quickstart.  
   `post-quantum` `cryptography` `pqc`
 - **<a href="https://github.com/KhomDev/priorart" target="_blank" rel="noopener noreferrer">priorart</a>** `Rust` — Local stdio MCP and CLI that searches audit reports and public write-ups for prior art and duplicate findings. Search and the MCP server read saved files only; priorart fetch is the one command that uses the network.  

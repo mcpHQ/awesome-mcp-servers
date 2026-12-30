@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 2026 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 2027 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1456,6 +1456,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [OpenBait Lookalike Domains](https://openbait.com/tools/typosquat-check): Hosted MCP server that lists lookalike domains of a brand's website and shows which resolve in DNS and what their front page shows. (Go, vendor)
 - [Penetration Test Services MCP](https://penetrationtestservices.com/developers/): Check HTTP security headers, search penetration testing guides, and request a penetration test. (JavaScript, vendor)
 - [PentestCompare MCP](https://pentestcompare.com/developers/): Search and read PentestCompare, filter penetration testing providers, and read provider profiles. (JavaScript, vendor)
+- [PinFence](https://github.com/NGrey9/pinfence): Local-first, zero-dependency Node.js 24 stdio MCP server and CLI for MCP tool-poisoning scanning, hidden Unicode Tag-Block and BiDi decoding, SARIF 2.1.0 audit exports, and cryptographic SHA-256 mcp.lock.json rug-pull verification. (TypeScript, vendor)
 - [PQBlocks MCP](https://github.com/PQBlocks/pqblocks-mcp): Read-only MCP server that recommends a PQBlocks post-quantum cryptography package for a task and returns its install line and quickstart. (Python, vendor)
 - [priorart](https://github.com/KhomDev/priorart): Local stdio MCP and CLI that searches audit reports and public write-ups for prior art and duplicate findings. Search and the MCP server read saved files only; priorart fetch is the one command that uses the network. (Rust)
 - [QuorumProof](https://quorumproof.com/docs/): Read-only Streamable HTTP MCP server for live DNS, DMARC, SPF, CAA, and DNSSEC audits, C# versus SQL Server rounding checks, and AWS RDS Extended Support calculators. (Other, vendor)
