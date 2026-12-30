@@ -21940,6 +21940,30 @@
     "backing": "vendor"
   },
   {
+    "name": "LaunchQA MCP",
+    "url": "https://launchqa.io/docs/mcp?utm_source=mcp-directory&utm_medium=referral&utm_campaign=mcp-listings",
+    "description": "Hosted MCP server that lets AI coding tools read website QA findings from LaunchQA, pick up approved fixes and record what changed.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Other",
+    "provider": "LaunchQA",
+    "tags": [
+      "testing",
+      "qa",
+      "web-development",
+      "remote"
+    ],
+    "backing": "vendor",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "api-key"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://launchqa.io/api/v1/mcp"
+    }
+  },
+  {
     "name": "TouchDrop Postcards",
     "url": "https://touchdrop.co/",
     "description": "Remote MCP server for Shopify direct-mail postcard previews, win-back ROI estimates, and Klaviyo campaign briefs in the US, UK, Australia, and the Netherlands.",
