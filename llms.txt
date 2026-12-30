@@ -536,7 +536,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 
 ## Cloud and Infrastructure
 
-- [12happy](https://www.12hpy.com/mcp?utm_source=mcphq&utm_medium=list&utm_campaign=listings-2026-11): Manage 12happy uptime monitoring from an AI assistant: create monitors, read incidents, uptime and response times, and open maintenance windows. (TypeScript, vendor)
+- [12happy](https://www.12hpy.com/mcp?utm_source=mcphq&utm_medium=list&utm_campaign=listings-2026-11): Manage 12happy uptime monitoring from an AI assistant: create monitors, read incidents, uptime and response times, and open maintenance windows; a separate hosted server checks any website with no account or key. (TypeScript, vendor)
 - [402cron](https://402cron.com): Remote MCP server (streamable HTTP) for a paid cron service for agents: pricing and docs need no key, and thirteen more tools manage scheduled webhook tasks with the API token bought over x402. (TypeScript, vendor)
 - [agvps](https://agvps.shveik.dev): Servers for agents, rented by the month: a Linux server with root access and a public IPv4, paid per call with x402 stablecoins, renewed by paying again; no API key. (Go, vendor)
 - [API Status Check MCP](https://apistatuscheck.com/mcp): Query current and historical uptime for 285 third-party developer APIs (OpenAI, Stripe, GitHub, AWS and more) to tell an upstream outage from a local bug. (TypeScript, vendor)

@@ -39023,7 +39023,7 @@
   {
     "name": "12happy",
     "url": "https://www.12hpy.com/mcp?utm_source=mcphq&utm_medium=list&utm_campaign=listings-2026-11",
-    "description": "Manage 12happy uptime monitoring from an AI assistant: create monitors, read incidents, uptime and response times, and open maintenance windows.",
+    "description": "Manage 12happy uptime monitoring from an AI assistant: create monitors, read incidents, uptime and response times, and open maintenance windows; a separate hosted server checks any website with no account or key.",
     "category": "cloud-and-infrastructure",
     "language": "TypeScript",
     "provider": "12happy",
@@ -39037,14 +39037,19 @@
     "license": "MIT",
     "pricing": "freemium",
     "transport": [
-      "stdio"
+      "stdio",
+      "streamable-http"
     ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.12hpy.com/v1"
+    },
     "install": {
       "command": "npx",
       "package": "12happy-mcp"
     },
     "auth": [
-      "api-key"
+      "api-key",
+      "none"
     ],
     "backing": "vendor"
   },

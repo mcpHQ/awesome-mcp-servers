@@ -7204,7 +7204,7 @@ Manage cloud resources, deploy services, and operate infrastructure.
 
 ### 12happy
 
-Manage 12happy uptime monitoring from an AI assistant: create monitors, read incidents, uptime and response times, and open maintenance windows.
+Manage 12happy uptime monitoring from an AI assistant: create monitors, read incidents, uptime and response times, and open maintenance windows; a separate hosted server checks any website with no account or key.
 
 - URL: https://www.12hpy.com/mcp?utm_source=mcphq&utm_medium=list&utm_campaign=listings-2026-11
 - Language: TypeScript
@@ -7215,9 +7215,10 @@ Manage 12happy uptime monitoring from an AI assistant: create monitors, read inc
 - Repository: https://github.com/12happyhq/12happy-mcp
 - License: MIT
 - Pricing: freemium
-- Transport: stdio
-- Auth: api-key
+- Transport: stdio, streamable-http
+- Auth: api-key, none
 - Install: npx 12happy-mcp
+- Streamable HTTP endpoint: https://mcp.12hpy.com/v1
 
 ### 402cron
 
