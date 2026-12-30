@@ -9807,6 +9807,34 @@
     "backing": "vendor"
   },
   {
+    "name": "VidTidy",
+    "url": "https://vidtidy.cn/tools/subtitle-remover",
+    "description": "Clean up your own/authorized videos with AI subtitle and watermark removal, HD restoration, and AI-generated media detection traces; API at api.vidtidy.cn, pricing at vidtidy.cn/pricing.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "VidTidy",
+    "tags": [
+      "video",
+      "subtitles",
+      "watermark-removal",
+      "media",
+      "remote"
+    ],
+    "repository": "https://github.com/langgoo5249-a11y/vidtidy-mcp",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "auth": [
+      "api-key"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.vidtidy.cn/mcp"
+    },
+    "backing": "vendor"
+  },
+  {
     "name": "WA MCP",
     "url": "https://github.com/tsahospital-beep/wa-mcp",
     "description": "Search messages and voice transcripts from a linked WhatsApp account through a local bridge, with sending off by default.",
