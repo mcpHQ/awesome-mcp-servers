@@ -4,7 +4,7 @@
 
 Helpful utilities, templates, and starter servers for learning MCP.
 
-135 servers.
+136 servers.
 
 - **<a href="https://www.npmjs.com/package/@500toolbox/mcp" target="_blank" rel="noopener noreferrer">500Toolbox</a>** `Vendor` `JavaScript` — Hosted MCP server exposing 30 tools for PDF and image processing, file and data conversion, web and SEO checks, text and developer utilities, and calculators.  
   `pdf` `image-processing` `file-conversion` `seo` `calculators`
@@ -130,6 +130,8 @@ Helpful utilities, templates, and starter servers for learning MCP.
   `health` `labs` `biomarkers` `remote`
 - **<a href="https://lfgatlas.pages.dev/developers/" target="_blank" rel="noopener noreferrer">LFG Atlas</a>** `Vendor` `Other` — Find LFG groups for 110 games, official game news, live player counts and what's hot.  
   `gaming` `lfg` `news` `remote`
+- **<a href="https://libokang.com/mcp/" target="_blank" rel="noopener noreferrer">Libo MCP</a>** `Vendor` `TypeScript` — Calculate BaZi, Zi Wei Dou Shu, Qi Men Dun Jia and Liu Yao charts, convert local time to solar time, and retrieve saved readings. (<a href="https://github.com/AskKumptenchen/libo-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `chinese-astrology` `bazi` `solar-time` `remote`
 - **<a href="https://github.com/ltvspot/library-of-alexandria-mcp" target="_blank" rel="noopener noreferrer">Library of Alexandria</a>** `Vendor` `Other` — Search 200,000+ classic books in 25 languages to read and listen to, with a free preview of every book and a free trial; no key needed.  
   `books` `literature` `audiobooks` `remote`
 - **<a href="https://github.com/lissin-audio-mcp/lissin-mcp" target="_blank" rel="noopener noreferrer">Lissin</a>** `Vendor` `Other` — Hosted MCP server that creates podcasts and spoken audio shows from any topic, question or source: it researches, writes and voices the episode.  

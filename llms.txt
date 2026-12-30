@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 2026 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 2027 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -2003,6 +2003,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Korean Romanize](https://korean-romanize.pages.dev/mcp): Remote MCP server with one romanize tool that converts Korean Hangul addresses, place names and personal names to the official Revised Romanization of Korean; free and needs no account. (Other)
 - [LabSlope](https://labslope.com/docs/mcp): Track longitudinal blood-test drift, normalize units, and run clinical biomarker calculators. (TypeScript, vendor)
 - [LFG Atlas](https://lfgatlas.pages.dev/developers/): Find LFG groups for 110 games, official game news, live player counts and what's hot. (Other, vendor)
+- [Libo MCP](https://libokang.com/mcp/): Calculate BaZi, Zi Wei Dou Shu, Qi Men Dun Jia and Liu Yao charts, convert local time to solar time, and retrieve saved readings. (TypeScript, vendor)
 - [Library of Alexandria](https://github.com/ltvspot/library-of-alexandria-mcp): Search 200,000+ classic books in 25 languages to read and listen to, with a free preview of every book and a free trial; no key needed. (Other, vendor)
 - [Lissin](https://github.com/lissin-audio-mcp/lissin-mcp): Hosted MCP server that creates podcasts and spoken audio shows from any topic, question or source: it researches, writes and voices the episode. (Other, vendor)
 - [LogoAPI.sh](https://logoapi.sh/docs/mcp): Company logos for agents: get a logo by domain, search brands by name, or fetch a favicon, as SVG or PNG URLs. Free, no API key. (JavaScript, vendor)
