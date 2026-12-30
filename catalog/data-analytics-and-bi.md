@@ -4,7 +4,7 @@
 
 Analytics platforms, monitoring, and business intelligence tooling.
 
-283 servers.
+284 servers.
 
 - **<a href="https://github.com/10ml-com/perfume-finder-mcp" target="_blank" rel="noopener noreferrer">10ML Perfume Finder</a>** `Vendor` `Other` — Free perfume knowledge for AI assistants: notes, accords and families for 6,000+ perfumes, similar scents and decant prices. Remote, read-only, no key.  
   `perfume` `fragrance` `reference-data` `remote`
@@ -146,6 +146,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `job-search` `compensation` `remote`
 - **<a href="https://endzoneapi.com" target="_blank" rel="noopener noreferrer">EndzoneAPI</a>** `Vendor` `JavaScript` — NFL and college football since 1999: play-by-play with EPA, stats, injuries, depth charts, snap counts and sportsbook odds history. (<a href="https://github.com/noahowsh/endzoneapi-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `nfl` `football` `sports` `epa` `remote`
+- **<a href="https://esports-odds.com/guides/esports-odds-mcp" target="_blank" rel="noopener noreferrer">esports-odds</a>** `Vendor` `Python` — Read-only esports betting odds for CS2, League of Legends, Dota 2, Valorant and more: matches, odds per source, price history and live odds. Without a key, a delayed demo covers upcoming matches only. (<a href="https://github.com/esports-odds/esports-odds-api" target="_blank" rel="noopener noreferrer">source</a>)  
+  `esports` `odds` `betting` `sports` `remote`
 - **<a href="https://github.com/Linker-Technology-GmbH/eu-bess-grid-mcp" target="_blank" rel="noopener noreferrer">EU C&amp;I BESS Grid MCP</a>** `Vendor` `JavaScript` — Read-only MCP server for European C&I battery storage (30 kW-5 MWh) grid compliance (VDE-AR-N 4105/4110, DE/AT/CH/DK), EU CN 2026/ADR codes, and inverter-battery compatibility.  
   `energy-storage` `grid-compliance` `europe` `read-only` `remote`
 - **<a href="https://github.com/mambalabsdev/mcp-event-presence-index" target="_blank" rel="noopener noreferrer">Event Presence Index MCP</a>** `Vendor` `TypeScript` — Company domain in, the third party conferences and trade shows that company publicly says it attends out, with a year for each.  

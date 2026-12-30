@@ -29113,6 +29113,40 @@
     "backing": "vendor"
   },
   {
+    "name": "esports-odds",
+    "url": "https://esports-odds.com/guides/esports-odds-mcp",
+    "description": "Read-only esports betting odds for CS2, League of Legends, Dota 2, Valorant and more: matches, odds per source, price history and live odds. Without a key, a delayed demo covers upcoming matches only.",
+    "category": "data-analytics-and-bi",
+    "language": "Python",
+    "provider": "esports-odds",
+    "tags": [
+      "esports",
+      "odds",
+      "betting",
+      "sports",
+      "remote"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/esports-odds/esports-odds-api",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.esports-odds.com/mcp"
+    },
+    "install": {
+      "command": "uvx",
+      "package": "esports-odds-mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ]
+  },
+  {
     "name": "Selvedge",
     "url": "https://github.com/masondelan/selvedge",
     "description": "Local SQLite decision memory for coding agents to save and retrieve rationale, rejected approaches, and entity history.",
