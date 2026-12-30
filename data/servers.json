@@ -24028,6 +24028,30 @@
     ]
   },
   {
+    "name": "RA Legal: Turkish Citizenship by Investment",
+    "url": "https://ralegal.com.tr/tools/ai-assistant",
+    "description": "Turkish citizenship by investment: cost calculator, route comparison, document checklist and timeline check.",
+    "category": "legal-and-court-data",
+    "language": "Other",
+    "provider": "Ra Legal",
+    "tags": [
+      "citizenship",
+      "turkey",
+      "remote"
+    ],
+    "backing": "vendor",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.ralegal.com.tr/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Pasal.id",
     "url": "https://pasal.id/en/hubungkan",
     "description": "Hosted MCP server for 200,000+ Indonesian national and regional regulations (4.2M+ articles) and Constitutional Court decisions with force status and official source links.",
