@@ -22955,6 +22955,30 @@
     "license": "MIT"
   },
   {
+    "name": "FreshRemoteRoles",
+    "url": "https://freshremoteroles.com/developers/mcp",
+    "description": "Jobs checked for fully remote work, directly from company career pages",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "FreshRemoteRoles",
+    "tags": [
+      "jobs",
+      "remote-work",
+      "job-search"
+    ],
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://freshremoteroles.com/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "EORMath MCP",
     "url": "https://eormath.com/",
     "description": "Zero-dependency local MCP server and CLI for 42-country statutory employer tax math, 13th-month bonuses, and 8-provider EOR vs. local entity break-even modeling.",
