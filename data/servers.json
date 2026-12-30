@@ -24558,6 +24558,33 @@
     }
   },
   {
+    "name": "URL to Agent Markdown MCP",
+    "url": "https://www.npmjs.com/package/url-to-agent-markdown-mcp",
+    "description": "Fetches 1\u201310 public HTTP(S) pages through an Apify Actor and returns their Markdown to stdio-compatible MCP clients.",
+    "category": "browsers-search-and-web-automation",
+    "language": "JavaScript",
+    "provider": "Community",
+    "tags": [
+      "markdown",
+      "web-scraping",
+      "apify"
+    ],
+    "backing": "community",
+    "repository": "https://github.com/Lav10/url-to-agent-markdown-mcp",
+    "license": "source-available",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "url-to-agent-markdown-mcp"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
     "name": "X402 Router",
     "url": "https://x402route.com/integrations/mcp",
     "description": "Find, compare and preflight-check live x402 pay-per-call APIs and route agents to the best match with backups.",
