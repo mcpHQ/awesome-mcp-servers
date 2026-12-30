@@ -209,6 +209,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Suzhe AI Pricing MCP",
+        "backing": "vendor"
+      },
+      {
         "name": "Switchboard Chat",
         "backing": "vendor"
       },
