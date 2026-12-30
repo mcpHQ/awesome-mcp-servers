@@ -5,6 +5,155 @@
     "end": "2027-01-03",
     "added": [
       {
+        "name": "Ascendant Chart",
+        "backing": "vendor"
+      },
+      {
+        "name": "Attify",
+        "backing": "vendor"
+      },
+      {
+        "name": "AuthFix",
+        "backing": "vendor"
+      },
+      {
+        "name": "BaZi Brief MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Browser.lol",
+        "backing": "vendor"
+      },
+      {
+        "name": "CheckDomainRating.com",
+        "backing": "vendor"
+      },
+      {
+        "name": "Datapipe",
+        "backing": "vendor"
+      },
+      {
+        "name": "Firecrawl",
+        "backing": "vendor"
+      },
+      {
+        "name": "Firmowid",
+        "backing": "vendor"
+      },
+      {
+        "name": "HARD",
+        "backing": "vendor"
+      },
+      {
+        "name": "JevModel MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Levea AI Video Editor",
+        "backing": "vendor"
+      },
+      {
+        "name": "Mario Radar",
+        "backing": "vendor"
+      },
+      {
+        "name": "Marly Studio",
+        "backing": "vendor"
+      },
+      {
+        "name": "Mirabase",
+        "backing": "vendor"
+      },
+      {
+        "name": "NeoMundi Measurement MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Open Medical Reasoning MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "QuickAds",
+        "backing": "vendor"
+      },
+      {
+        "name": "ReviewCensus",
+        "backing": "vendor"
+      },
+      {
+        "name": "SkipCalls",
+        "backing": "vendor"
+      },
+      {
+        "name": "Spotify Data",
+        "backing": "vendor"
+      },
+      {
+        "name": "SpriteAI MCP Server",
+        "backing": "vendor"
+      },
+      {
+        "name": "Switchboard Chat",
+        "backing": "vendor"
+      },
+      {
+        "name": "Tapetide Backtesting",
+        "backing": "vendor"
+      },
+      {
+        "name": "Tickwire for MetaTrader",
+        "backing": "vendor"
+      },
+      {
+        "name": "TraceKeel",
+        "backing": "vendor"
+      },
+      {
+        "name": "Vehicle Imagery",
+        "backing": "vendor"
+      },
+      {
+        "name": "Velio Labs FIX Validator",
+        "backing": "vendor"
+      },
+      {
+        "name": "Veselo AI",
+        "backing": "vendor"
+      },
+      {
+        "name": "VisualMade",
+        "backing": "vendor"
+      },
+      {
+        "name": "WhatsApp Data API",
+        "backing": "vendor"
+      }
+    ],
+    "removed": [
+      {
+        "name": "Firecrawl MCP Server",
+        "backing": "vendor"
+      }
+    ]
+  },
+  {
+    "week": "2026-W52",
+    "start": "2026-12-21",
+    "end": "2026-12-27",
+    "added": [
+      {
+        "name": "Crossly",
+        "backing": "vendor"
+      }
+    ],
+    "removed": []
+  },
+  {
+    "week": "2026-W53",
+    "start": "2026-12-28",
+    "end": "2027-01-03",
+    "added": [
+      {
         "name": "Alertadata",
         "backing": "vendor"
       },
@@ -54,10 +203,6 @@
       },
       {
         "name": "CPA Brain",
-        "backing": "vendor"
-      },
-      {
-        "name": "Crossly",
         "backing": "vendor"
       },
       {

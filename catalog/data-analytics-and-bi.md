@@ -4,7 +4,7 @@
 
 Analytics platforms, monitoring, and business intelligence tooling.
 
-278 servers.
+283 servers.
 
 - **<a href="https://github.com/10ml-com/perfume-finder-mcp" target="_blank" rel="noopener noreferrer">10ML Perfume Finder</a>** `Vendor` `Other` — Free perfume knowledge for AI assistants: notes, accords and families for 6,000+ perfumes, similar scents and decant prices. Remote, read-only, no key.  
   `perfume` `fragrance` `reference-data` `remote`
@@ -84,6 +84,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `spain` `real-estate` `geospatial` `open-data` `remote`
 - **<a href="https://checkengineseo.com/ai-assistants/?ref=mcphq" target="_blank" rel="noopener noreferrer">Check Engine SEO</a>** `Vendor` `Other` — Whole-site SEO audits from the Check Engine desktop app for Mac and Windows, 99 checks ranked into one fix plan, plus a hosted server with five read-only one-page checks. (<a href="https://github.com/mattkerr09/docket-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `seo` `site-audit` `ai-crawlers` `desktop`
+- **<a href="https://checkdomainrating.com/en/domain-rating-mcp-server" target="_blank" rel="noopener noreferrer">CheckDomainRating.com</a>** `Vendor` `Other` — Hosted MCP server that returns the 0 to 100 rating of up to 100 domains in one call, with OAuth sign-in and a free account for 25 calls a day. (<a href="https://github.com/Check-Domain-Rating/mcp-server" target="_blank" rel="noopener noreferrer">source</a>)  
+  `domain-rating` `seo` `analytics` `remote` `oauth`
 - **<a href="https://china-snapshot.com/docs/mcp/overview" target="_blank" rel="noopener noreferrer">China Snapshot</a>** `Vendor` `Other` — Hosted read-only MCP server for China government publications, official indicator prints and platform attention, bilingual, each record with a first-party source URL. (<a href="https://github.com/tristan-mcinnis/china-snapshot-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `china` `government` `policy` `indicators` `bilingual`
 - **<a href="https://x402.ratingplay.cc/lookup/?src=mcphq&amp;utm_source=mcphq&amp;utm_medium=directory&amp;utm_campaign=x402-classifier" target="_blank" rel="noopener noreferrer">CipherHouse x402 Payer Classifier</a>** `Vendor` `Python` — Read-only Base x402 seller lookup that estimates human, agent, script, and operator-test payer shares from public onchain USDC transfers. (<a href="https://github.com/cipherhouse-hq/x402-traffic-classifier" target="_blank" rel="noopener noreferrer">source</a>)  
@@ -120,6 +122,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `seo` `aeo` `llms-txt` `audit` `remote`
 - **<a href="https://github.com/datadog-labs/mcp-server" target="_blank" rel="noopener noreferrer">Datadog MCP Server</a>** `Vendor` `Python` — Query metrics, logs, and monitors from Datadog via the official Datadog Labs MCP server.  
   `datadog` `metrics` `logs`
+- **<a href="https://trydatapipe.com/docs?guide=ai-and-mcp" target="_blank" rel="noopener noreferrer">Datapipe</a>** `Vendor` `Other` — Official hosted MCP server for querying and updating the data sources in Datapipe projects, such as Google Analytics, Search Console, ad accounts, CRMs and stores, with cross-source SQL and reports.  
+  `marketing-analytics` `reporting` `google-analytics` `search-console` `remote`
 - **<a href="https://github.com/dbt-labs/dbt-mcp" target="_blank" rel="noopener noreferrer">dbt MCP Server</a>** `Vendor` `Python` — Run dbt models, tests, and documentation workflows via MCP.  
   `dbt` `analytics` `transform`
 - **<a href="https://gitlab.com/azmartone671/dchub-mcp-server" target="_blank" rel="noopener noreferrer">DC Hub</a>** `Vendor` `JavaScript` — DC Hub is the orchestration layer for data center and energy intelligence: start with execute_plan for electricity prices and power grid questions. Publishes the Data Center Power Index (DCPI) for 300+ markets. DCHUB_API_KEY is optional.  
@@ -274,7 +278,7 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `reddit` `audience-research` `subreddits` `analytics` `remote`
 - **<a href="https://www.land-axis.com/conector-ia" target="_blank" rel="noopener noreferrer">LandAxis</a>** `Vendor` `TypeScript` — Hosted MCP server with zoning and lot data for Curitiba, Brazil: look up a lot by address or tax ID, its zoning parameters, outorga onerosa simulation, neighboring lots and average price per m².  
   `real-estate` `zoning` `urban-planning` `brazil` `remote`
-- **<a href="https://lansary.com/agents/" target="_blank" rel="noopener noreferrer">Lansary Company Intelligence</a>** `Vendor` `Other` — Hosted company intelligence on 328,886 companies across 29 sectors: dossiers, events, contracts, grants and subsidies, patents and IP, officers, filings and screening.  
+- **<a href="https://lansary.com/agents/" target="_blank" rel="noopener noreferrer">Lansary Company Intelligence</a>** `Vendor` `Other` — Hosted company intelligence on 328,886 companies across 29 sectors: dossiers, contracts, buyers and their suppliers, rivals, identifiers, grants, patents, officers, filings and screening; 66 tools; PDF reports $0.50-$9.99 by card.  
   `company-intelligence` `company-data` `due-diligence` `patents` `remote`
 - **<a href="https://github.com/mambalabsdev/mcp-launch-directory-list-builder" target="_blank" rel="noopener noreferrer">Launch Directory List Builder MCP</a>** `Vendor` `TypeScript` — Ranked, live checked list of startup directories, launch sites, newsletters, and communities to submit a product to.  
   `launch` `directory` `list` `apify` `mamba-labs`
@@ -402,6 +406,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `building-automation` `facilities-management` `energy` `remote`
 - **<a href="https://www.questionpunk.com/features/mcp-server" target="_blank" rel="noopener noreferrer">QuestionPunk</a>** `Vendor` `TypeScript` — Create, edit and publish surveys and AI-moderated interviews, then read responses and reports through a hosted MCP server.  
   `surveys` `research` `interviews` `remote`
+- **<a href="https://www.quickads.ai/mcp" target="_blank" rel="noopener noreferrer">QuickAds</a>** `Vendor` `Other` — Official hosted MCP server for ad research and ad creation: search ads that ran on Meta, TikTok, YouTube, Google and LinkedIn, see a brand's ad snapshot and competitors, get ad transcripts, and make image and video ads. (<a href="https://github.com/quickads-ai/quickads-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `advertising` `ad-library` `competitor-analysis` `youtube-ads` `remote`
 - **<a href="https://github.com/rxlee123/rag-eval-mcp-server" target="_blank" rel="noopener noreferrer">RAG Eval MCP Server</a>** `Python` — Offline MCP tools for evaluating RAG retrieval metrics, chunk quality, groundedness, and run-to-run changes.  
   `rag` `evaluation` `retrieval` `offline`
 - **<a href="https://access.rankbrain.app/mcphq" target="_blank" rel="noopener noreferrer">RankBrain AI</a>** `Vendor` `TypeScript` — Hosted SEO MCP server for Cursor, Claude Code, Codex and others that reads your site and applies fixes to titles, meta descriptions, schema markup and link text after you approve each change.  
@@ -418,6 +424,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `research` `topic` `institutions` `apify` `mamba-labs`
 - **<a href="https://github.com/mambalabsdev/mcp-review-platform-reputation-enricher" target="_blank" rel="noopener noreferrer">Review Platform Reputation Enricher MCP</a>** `Vendor` `TypeScript` — Resolve a company domain to its Trustpilot rating, review count and claimed status.  
   `review` `platform` `reputation` `apify` `mamba-labs`
+- **<a href="https://reviewcensus.com/trustpilot-mcp-server" target="_blank" rel="noopener noreferrer">ReviewCensus</a>** `Vendor` `TypeScript` — Reads public Trustpilot data: a company's score, star split and recent reviews, filtered review search, company search and category listings by country. Unofficial.  
+  `trustpilot` `reviews` `reputation` `market-research`
 - **<a href="https://riemann.wiki/about" target="_blank" rel="noopener noreferrer">Riemann Wiki</a>** `Vendor` `TypeScript` — Track claimed Riemann Hypothesis proof status, independent verifications, mathematician reactions, and daily updates. (<a href="https://github.com/RiemannWiki/riemannwiki-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `mathematics` `research` `tracker` `remote`
 - **<a href="https://rivalead.com/integrations/mcp-server" target="_blank" rel="noopener noreferrer">Rivalead</a>** `Vendor` `Python` — Track competitor pricing and product changes, compare positioning, and prepare sales battlecards with a Rivalead workspace token. (<a href="https://github.com/imiraoui/rivalead-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
@@ -476,6 +484,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `startup-credits` `company-data` `agent-readiness` `evidence`
 - **<a href="https://apify.com/publicrecords/sports-odds-api" target="_blank" rel="noopener noreferrer">Sports Odds API (BetRivers, Unibet &amp; 22 more books)</a>** `JavaScript` — Live odds from 24 Kambi-powered sportsbooks in one call, including BetRivers (12 US states + Ontario), Unibet, Paf, Svenska Spel and ATG, with every book's price and the best price per outcome; pay per call.  
   `sports` `betting` `odds` `remote`
+- **<a href="https://spotify.checkleaked.cc/spotify-mcp-server" target="_blank" rel="noopener noreferrer">Spotify Data</a>** `Vendor` `Python` — Reads public Spotify data: track play counts, artist monthly listeners, albums, playlists, charts by country, daily play-count history and ISRC lookup. Unofficial. (<a href="https://github.com/eduair94/spotify-data-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `spotify` `music` `charts` `play-counts`
 - **<a href="https://statorigin.org/docs/mcp" target="_blank" rel="noopener noreferrer">StatOrigin</a>** `Vendor` `Other` — Read-only remote server for searching sourced industry statistics, each with its publisher, source document and source sentence.  
   `statistics` `open-data` `citations` `remote`
 - **<a href="https://strikerapi.com" target="_blank" rel="noopener noreferrer">StrikerAPI</a>** `Vendor` `JavaScript` — Soccer across 17 leagues: fixtures, lineups, match events with shot locations and xG, standings, Elo ratings and sportsbook odds history. (<a href="https://github.com/noahowsh/strikerapi-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
