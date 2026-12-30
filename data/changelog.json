@@ -197,6 +197,10 @@
         "backing": "vendor"
       },
       {
+        "name": "SocialScrape",
+        "backing": "vendor"
+      },
+      {
         "name": "Spotify Data",
         "backing": "vendor"
       },

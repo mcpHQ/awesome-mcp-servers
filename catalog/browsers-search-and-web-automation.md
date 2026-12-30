@@ -4,7 +4,7 @@
 
 Browse the web, scrape content, search, and automate browser interactions.
 
-199 servers.
+200 servers.
 
 - **<a href="https://github.com/2captcha/2captcha-mcp" target="_blank" rel="noopener noreferrer">2Captcha MCP</a>** `Vendor` `JavaScript` — Scrape pages past anti-bot protection, parse marketplaces into JSON, automate a browser, and solve CAPTCHAs.  
   `scraping` `web` `browser-automation` `captcha`
@@ -320,6 +320,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `social-media` `tiktok` `instagram` `search` `remote`
 - **<a href="https://socialmediascraper.org/docs/" target="_blank" rel="noopener noreferrer">SocialMediaScraper MCP</a>** `Vendor` `Python` — Offline public social-data operation discovery, schema inspection and request previews, with optional prepaid retrieval disabled by default.  
   `social-data` `request-planning` `python` `stdio`
+- **<a href="https://socialscrape.dev/docs/mcp" target="_blank" rel="noopener noreferrer">SocialScrape</a>** `Vendor` `Python` — Profiles, posts, comments, search results, ad libraries and transcripts from 29 social platforms in one JSON format, through a hosted MCP server. (<a href="https://github.com/SocialScraper/socialscrape-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `social-media` `tiktok` `instagram` `youtube` `remote`
 - **<a href="https://socialtap.dev/docs/mcp/?ref=oss-mcphq" target="_blank" rel="noopener noreferrer">SocialTap</a>** `Vendor` `TypeScript` — Hosted MCP server for public social media data: profiles, posts, comments, video transcripts, search and ad libraries from TikTok, Instagram, YouTube, X, LinkedIn, Reddit and more. (<a href="https://github.com/SocialTapDev/socialtap-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `social-media` `transcripts` `ad-library` `search` `remote`
 - **<a href="https://sololemonx.com/en/mcp-guide" target="_blank" rel="noopener noreferrer">Solo Lemon MCP for Ukrainian Founder News</a>** `Vendor` `TypeScript` — Searches Ukrainian solo-founder news, guides, and archived Telegram posts and returns published Markdown with source links.  
