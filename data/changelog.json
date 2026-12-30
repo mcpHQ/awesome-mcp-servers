@@ -85,6 +85,10 @@
         "backing": "vendor"
       },
       {
+        "name": "DeedArc MCP Server",
+        "backing": "vendor"
+      },
+      {
         "name": "Firecrawl",
         "backing": "vendor"
       },

@@ -24357,6 +24357,31 @@
     "backing": "vendor"
   },
   {
+    "name": "DeedArc MCP Server",
+    "url": "https://deedarc.com/mcp/",
+    "description": "Remote MCP for UK bridging finance. Guests can request indicative quotes and repayment scenarios; authenticated borrower and lender accounts can access case evidence, updates, support and proposal comparisons.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "DeedArc",
+    "tags": [
+      "bridging-finance",
+      "property-finance",
+      "remote",
+      "oauth"
+    ],
+    "backing": "vendor",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.deedarc.com/mcp"
+    },
+    "auth": [
+      "none",
+      "oauth"
+    ]
+  },
+  {
     "name": "FinancialDataAPIs",
     "url": "https://financialdataapis.com/mcp",
     "description": "US equity MCP: SEC fundamentals, filings, technical signals, and backtests.",
