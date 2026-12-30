@@ -4,7 +4,7 @@
 
 Repositories, CI/CD, observability, and coding workflows for software teams.
 
-201 servers.
+202 servers.
 
 - **<a href="https://github.com/harness/mcp-server" target="_blank" rel="noopener noreferrer">Harness MCP Server</a>** `Vendor` `TypeScript` — Official Harness.io MCP server for CI/CD pipelines, deployments, GitOps, and platform engineering workflows.  
   `harness` `cicd` `devops`
@@ -296,6 +296,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `qa` `testing` `bug-reports` `remote`
 - **<a href="https://github.com/8itlab/reflex-computer-use" target="_blank" rel="noopener noreferrer">Reflex Computer Use</a>** `Python` — Control macOS and Windows desktops, including remote Windows over SSH, using accessibility trees and Jev for element selection and action verification.  
   `computer-use` `desktop-automation` `jev` `macos` `windows`
+- **<a href="https://reify-engine.dev/docs/" target="_blank" rel="noopener noreferrer">Reify Engine MCP</a>** `Vendor` `Python` — 29-tool stdio MCP server for Reify v0.3.0, a deterministic C++23 3D game engine with causal pixel inspection, replay diffing, and verification gates. (<a href="https://github.com/reify-engine/reify" target="_blank" rel="noopener noreferrer">source</a>)  
+  `gamedev` `cpp` `determinism` `simulation` `3d`
 - **<a href="https://github.com/getremcp/remcp" target="_blank" rel="noopener noreferrer">ReMCP</a>** `Vendor` `TypeScript` — Securely access computers explicitly paired to your account through a hosted OAuth MCP connection, including state-changing file, terminal, browser, and desktop tools.  
   `computer-use` `desktop-automation` `terminal` `browser` `oauth`
 - **<a href="https://repoforai.com/developers" target="_blank" rel="noopener noreferrer">RepoForAI</a>** `Vendor` `TypeScript` — Zero-API-key read-only remote MCP server for 6-hour open-source AI GitHub star velocity, deterministic 0-100 Engineering Health Scores, SPDX commercial license verdicts, head-to-head repo comparisons, and .md architecture briefings. (<a href="https://github.com/repoforai/repoforai-mcp" target="_blank" rel="noopener noreferrer">source</a>)  

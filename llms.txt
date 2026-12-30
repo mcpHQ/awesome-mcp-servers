@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 2026 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 2027 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -213,6 +213,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [REA](https://github.com/morluto/rea): Local CLI and MCP server for agent-assisted reverse engineering of native binaries, JavaScript/Electron apps, and .NET assemblies. (TypeScript)
 - [RealUserQA](https://realuserqa.com/connect): Real human QA testers test your URL, signup, or checkout flow and return a 3-minute bug video. (Other, vendor)
 - [Reflex Computer Use](https://github.com/8itlab/reflex-computer-use): Control macOS and Windows desktops, including remote Windows over SSH, using accessibility trees and Jev for element selection and action verification. (Python)
+- [Reify Engine MCP](https://reify-engine.dev/docs/): 29-tool stdio MCP server for Reify v0.3.0, a deterministic C++23 3D game engine with causal pixel inspection, replay diffing, and verification gates. (Python, vendor)
 - [ReMCP](https://github.com/getremcp/remcp): Securely access computers explicitly paired to your account through a hosted OAuth MCP connection, including state-changing file, terminal, browser, and desktop tools. (TypeScript, vendor)
 - [RepoForAI](https://repoforai.com/developers): Zero-API-key read-only remote MCP server for 6-hour open-source AI GitHub star velocity, deterministic 0-100 Engineering Health Scores, SPDX commercial license verdicts, head-to-head repo comparisons, and .md architecture briefings. (TypeScript, vendor)
 - [Revyl](https://docs.revyl.com/agents/mcp): Hosted server that gives coding agents cloud iOS simulators, Android emulators, web browsers and macOS computers: start a device session, carry out and check plain-language steps with screenshots, and run or create end-to-end tests. (Go, vendor)
