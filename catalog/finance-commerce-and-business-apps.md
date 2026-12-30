@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-447 servers.
+448 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -234,6 +234,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `remote` `no-auth` `read-only` `sales` `pricing`
 - **<a href="https://github.com/datawebot/datawebot-mcp" target="_blank" rel="noopener noreferrer">datawebot</a>** `Vendor` `Other` — Hosted product search and seller prices across online shops worldwide, plus extraction jobs for Amazon and Shopify pages, over remote Streamable HTTP with OAuth or an API key.  
   `ecommerce` `product-search` `prices` `remote` `oauth`
+- **<a href="https://deedarc.com/mcp/" target="_blank" rel="noopener noreferrer">DeedArc MCP Server</a>** `Vendor` `Other` — Remote MCP for UK bridging finance. Guests can request indicative quotes and repayment scenarios; authenticated borrower and lender accounts can access case evidence, updates, support and proposal comparisons.  
+  `bridging-finance` `property-finance` `remote` `oauth`
 - **<a href="https://deepbluealpha.io/mcp" target="_blank" rel="noopener noreferrer">Deep Blue Alpha</a>** `Vendor` `Python` — Read-only Ethereum whale-flow data from 20,000+ tracked whale wallets: per-token flows, recent large moves and a daily sentiment index, each move labelled as an exchange deposit, exchange withdrawal or DEX swap.  
   `ethereum` `on-chain` `whale-tracking` `crypto` `remote`
 - **<a href="https://github.com/coinpaprika/dexpaprika-mcp" target="_blank" rel="noopener noreferrer">DexPaprika</a>** `Vendor` `JavaScript` — On-chain DEX data across 30+ chains: networks, DEXes, pool and token search, token prices, pool OHLCV and swaps.  
