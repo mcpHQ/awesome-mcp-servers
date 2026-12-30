@@ -4,7 +4,7 @@
 
 Secrets, vulnerability scanning, authentication, and security operations.
 
-88 servers.
+89 servers.
 
 - **<a href="https://www.1password.dev/environments/mcp-server" target="_blank" rel="noopener noreferrer">1Password MCP Server</a>** `Vendor` `Other` — Official 1Password server for Developer Environments, secret names, and local .env mounts.  
   `secrets` `passwords` `vault`
@@ -158,6 +158,8 @@ Secrets, vulnerability scanning, authentication, and security operations.
   `dlp` `security` `monitoring` `employee-monitoring`
 - **<a href="https://github.com/sunglasses-dev/sunglasses" target="_blank" rel="noopener noreferrer">Sunglasses</a>** `Python` — Scans text and files locally for prompt injection, credential leaks and data exfiltration; runs as a CLI, a Python API or an MCP server (python -m sunglasses.mcp).  
   `security` `prompt-injection` `scanner` `python`
+- **<a href="https://github.com/KhomDev/suspect" target="_blank" rel="noopener noreferrer">suspect</a>** `Rust` — Lists what checks every account or state item at each entry point of a smart contract, and names entry points that disagree about a check. Reads Solana, Solidity, Vyper, Move and CosmWasm source offline.  
+  `security` `static-analysis` `smart-contracts` `access-control` `solana`
 - **<a href="https://thenetworktools.com/docs/mcp" target="_blank" rel="noopener noreferrer">The Network Tools</a>** `Vendor` `TypeScript` — Hosted read-only MCP server for DNS records, MX routing, SPF/DMARC email security, HTTP security headers, and ICANN RDAP lookups.  
   `dns` `ssl` `dmarc` `security` `remote`
 - **<a href="https://txguard.aiutino-sfida.workers.dev" target="_blank" rel="noopener noreferrer">TxGuard</a>** `Vendor` `JavaScript` — Pre-sign transaction, EIP-712 signature, address/contract, and token security firewall for AI agents across 6 EVM chains + Solana with EIP-191 signed verdicts. (<a href="https://github.com/idioma/txguard" target="_blank" rel="noopener noreferrer">source</a>)  
