@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 2026 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 2027 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -28703,6 +28703,21 @@ Deterministic 2021 IRC and AWC DCA-6 carpentry and deck framing calculators with
 - Transport: streamable-http
 - Auth: none
 - Streamable HTTP endpoint: https://framingblueprint.com/api/mcp
+
+### FreeBoxTemplate
+
+Find FEFCO and ECMA box templates, check size limits, and get flat sheet sizes with a link to the dieline editor.
+
+- URL: https://freeboxtemplate.com/tools/mcp
+- Language: Other
+- Provider: Moncius LLC
+- Backing: vendor
+- Tags: packaging, box-templates, dieline, fefco, remote
+- Category: Utilities and Examples
+- Repository: https://github.com/Freud-Lab/freeboxtemplate-plugin
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://freeboxtemplate.com/mcp
 
 ### Gaja Map
 

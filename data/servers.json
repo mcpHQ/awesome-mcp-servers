@@ -20221,6 +20221,32 @@
     ]
   },
   {
+    "name": "FreeBoxTemplate",
+    "url": "https://freeboxtemplate.com/tools/mcp",
+    "description": "Find FEFCO and ECMA box templates, check size limits, and get flat sheet sizes with a link to the dieline editor.",
+    "category": "utilities-and-examples",
+    "language": "Other",
+    "provider": "Moncius LLC",
+    "tags": [
+      "packaging",
+      "box-templates",
+      "dieline",
+      "fefco",
+      "remote"
+    ],
+    "repository": "https://github.com/Freud-Lab/freeboxtemplate-plugin",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://freeboxtemplate.com/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "IQFluence MCP",
     "url": "https://iqfluence.io/docs/mcp",
     "description": "Hosted MCP server for influencer analytics: search 455M+ Instagram, TikTok and YouTube creators, open audience reports with fake-follower checks, check audience overlap and build media plans.",
