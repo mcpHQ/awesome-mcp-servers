@@ -93,6 +93,10 @@
         "backing": "vendor"
       },
       {
+        "name": "FreeBoxTemplate",
+        "backing": "vendor"
+      },
+      {
         "name": "HARD",
         "backing": "vendor"
       },
