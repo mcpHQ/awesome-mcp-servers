@@ -161,6 +161,10 @@
         "backing": "vendor"
       },
       {
+        "name": "PlatformDTC",
+        "backing": "vendor"
+      },
+      {
         "name": "QuickAds",
         "backing": "vendor"
       },

@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-447 servers.
+448 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -608,6 +608,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `pix` `brazil` `qrcode` `payments` `brcode`
 - **<a href="https://plaid.com/docs/resources/mcp/" target="_blank" rel="noopener noreferrer">Plaid MCP Server</a>** `Vendor` `TypeScript` — Connect bank accounts and retrieve financial transaction data.  
   `banking` `finance` `open-banking`
+- **<a href="https://platformdtc.com/agents/connect-your-own-agent" target="_blank" rel="noopener noreferrer">PlatformDTC</a>** `Vendor` `Other` — Run a direct-to-consumer store from an AI assistant: products, orders, discounts, subscriptions, payments, shipping, support and analytics over a hosted MCP server.  
+  `ecommerce` `dtc` `checkout` `orders` `remote`
 - **<a href="https://github.com/quickman924/plushsource-mcp" target="_blank" rel="noopener noreferrer">PlushSource MCP</a>** `TypeScript` — Search, filter and compare custom plush toy manufacturers listed in the PlushSource directory; facts are recorded as stated by the manufacturers, and a listing is not an endorsement.  
   `plush` `manufacturing` `sourcing` `directory`
 - **<a href="https://pnl.social/agents" target="_blank" rel="noopener noreferrer">PNL</a>** `Vendor` `Other` — Remote MCP server for crypto trader data: Hyperliquid perps and Solana memecoin traders with PnL and positions, trending memecoins, and Hyperliquid market stats. (<a href="https://github.com/0motionguy/pnl-trader-kit" target="_blank" rel="noopener noreferrer">source</a>)  
