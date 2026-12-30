@@ -19917,6 +19917,34 @@
     "backing": "vendor"
   },
   {
+    "name": "Gituas",
+    "url": "https://gituas.com/en/mcp",
+    "description": "Hosted social media MCP server: read and reply to comments and messages, and publish posts on Facebook, Instagram, TikTok, YouTube, WhatsApp and Telegram.",
+    "category": "communication-and-productivity",
+    "language": "Other",
+    "provider": "Gituas",
+    "tags": [
+      "social-media",
+      "facebook",
+      "instagram",
+      "tiktok",
+      "telegram"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/zorino96/gituas-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://gituas.com/mcp"
+    }
+  },
+  {
     "name": "Pallyy",
     "url": "https://pallyy.com/docs/api/mcp",
     "description": "Schedules social media posts from an AI agent: lists social sets, creates and updates draft or scheduled posts, imports media and pins calendar notes across ten networks.",
