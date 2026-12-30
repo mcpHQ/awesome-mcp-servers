@@ -17,6 +17,10 @@
         "backing": "vendor"
       },
       {
+        "name": "ArgenFields",
+        "backing": "vendor"
+      },
+      {
         "name": "Ascendant Chart",
         "backing": "vendor"
       },
