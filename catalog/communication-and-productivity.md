@@ -4,7 +4,7 @@
 
 Integrate chat, email, calendars, and team collaboration tools.
 
-277 servers.
+278 servers.
 
 - **<a href="https://github.com/radres/call-me" target="_blank" rel="noopener noreferrer">/call-me</a>** `Python` — Hosted MCP server that rings the user's iPhone, reads the agent's question aloud and returns the spoken answer as text; it can also text. Needs the /call-me iPhone app (paid subscription).  
   `phone-call` `voice` `notifications` `human-in-the-loop` `ios`
@@ -106,6 +106,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `discord` `chat` `community`
 - **<a href="https://github.com/DropSlop/dropslop-mcp" target="_blank" rel="noopener noreferrer">DropSlop</a>** `Vendor` `Python` — Hosted AI-writing checker that marks the sentences and phrases in a text that read as AI-written, so a person can fix them; the repo adds a stdio bridge that forwards to the hosted server; no key needed for a few calls a day.  
   `writing` `ai-detection` `editing` `content` `remote`
+- **<a href="https://dryprobe.com/docs" target="_blank" rel="noopener noreferrer">DryProbe</a>** `Vendor` `Go` — Verifies email addresses over SMTP without sending mail and detects disposable, role-based and catch-all addresses.  
+  `email` `email-verification` `smtp` `remote`
 - **<a href="https://easymailpro.tech/mcp" target="_blank" rel="noopener noreferrer">EasyMail Pro</a>** `Vendor` `JavaScript` — Local-first MCP server for EasyMail Pro that lets AI assistants search, read, extract attachments, draft, snooze, organize, and send email across Gmail, Outlook, and IMAP. (<a href="https://github.com/mdsolutionsdk/easymailpro-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `email` `gmail` `outlook` `imap` `local-first`
 - **<a href="https://eazyreader.ai/agents/setup/" target="_blank" rel="noopener noreferrer">EazyReader</a>** `Vendor` `Other` — Hosted MCP server that lets an agent show long Markdown in a reading view, make an Open in EazyReader link, or publish an unlisted link that expires. Streamable HTTP, no sign-in. (<a href="https://github.com/Chiadok/eazyreader" target="_blank" rel="noopener noreferrer">source</a>)  
