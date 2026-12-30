@@ -20300,6 +20300,33 @@
     "backing": "vendor"
   },
   {
+    "name": "Meetzy",
+    "url": "https://www.meetzy.ai/ai",
+    "description": "Hosted MCP server of the Meetzy sales CRM: read and update contacts, companies, deals, tasks and quotes, and draft follow-up emails. Needs a Meetzy account.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "Meetzy",
+    "tags": [
+      "crm",
+      "sales",
+      "email",
+      "quotes",
+      "remote"
+    ],
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://app.meetzy.ai/api/mcp/crm"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "ZeroLabel GEO MCP",
     "url": "https://github.com/BACOI-Server/zerolabel-geo-mcp",
     "description": "Scores a local business's AI-search readiness out of 100, generates Schema.org JSON-LD and llms.txt, and builds a blind rubric for comparing AI answers.",
