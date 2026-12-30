@@ -7459,6 +7459,22 @@
     "backing": "vendor"
   },
   {
+    "name": "Fluum",
+    "url": "https://github.com/fluum-ai/fluum-mcp",
+    "description": "Remote MCP server for Fluum sales intelligence: custom B2B buying signals that show which enterprise accounts are about to buy, why now, and who is on the buying committee.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "Fluum",
+    "tags": ["sales-intelligence", "buying-signals", "buyer-intent", "remote"],
+    "backing": "vendor",
+    "repository": "https://github.com/fluum-ai/fluum-mcp",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": ["streamable-http"],
+    "endpoints": { "streamableHttp": "https://api.fluum.ai/v1/mcp" },
+    "auth": ["oauth"]
+  },  
+  {
     "name": "AllSwap MCP Server",
     "url": "https://allswap.io/docs/mcp",
     "description": "Read-only stdio server with three tools: filter AllSwap's public asset catalog, list AllSwap's official channels and company details, and build block-explorer links for transaction hashes.",

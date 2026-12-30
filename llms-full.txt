@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 2026 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 2027 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -23818,6 +23818,22 @@ Unofficial hosted Flutterwave MCP server with 22 curated, safety-annotated tools
 - Auth: none, api-key
 - Install: uvx git+https://github.com/shipofficial/flutterwave-mcp
 - Streamable HTTP endpoint: https://mcp.shipofficial.dev/flutterwave/mcp
+
+### Fluum
+
+Remote MCP server for Fluum sales intelligence: custom B2B buying signals that show which enterprise accounts are about to buy, why now, and who is on the buying committee.
+
+- URL: https://github.com/fluum-ai/fluum-mcp
+- Language: Other
+- Provider: Fluum
+- Backing: vendor
+- Tags: sales-intelligence, buying-signals, buyer-intent, remote
+- Category: Finance, Commerce, and Business Apps
+- License: MIT
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://api.fluum.ai/v1/mcp
 
 ### Flypify
 
