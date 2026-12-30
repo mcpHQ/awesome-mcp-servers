@@ -50918,5 +50918,32 @@
       "none"
     ],
     "backing": "vendor"
+  },
+  {
+    "name": "BotSpot",
+    "url": "https://botspot.trade/agents",
+    "description": "Official remote MCP server connecting AI agents to 12+ stock, options, crypto, and futures brokers (Charles Schwab, Alpaca, IBKR, Tradier, Webull, TopstepX, Coinbase, Kalshi) with cloud backtesting, 21 institutional datasets, and 24/7 bots.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "Lumiwealth",
+    "tags": [
+      "finance",
+      "trading",
+      "stocks",
+      "options",
+      "backtesting"
+    ],
+    "repository": "https://github.com/Lumiwealth/botspot-mcp",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.botspot.trade/mcp"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "backing": "vendor"
   }
 ]
