@@ -224,7 +224,7 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `image-generation` `video-generation` `remote` `oauth`
 - **<a href="https://marly.studio/help/agent.json" target="_blank" rel="noopener noreferrer">Marly Studio</a>** `Vendor` `TypeScript` — Import or upload recorded video, check jobs and retrieve captioned vertical clips through an authenticated HTTP endpoint.  
   `video-editing` `captions` `remote`
-- **<a href="https://martllm.com/docs/mcp" target="_blank" rel="noopener noreferrer">MartLLM</a>** `Vendor` `Go` — Make and edit pictures, and make videos, music and speech from any agent with one prepaid MartLLM account: sign in or use an API key, list models with today's price, quote a request first, then start and follow jobs. (<a href="https://github.com/PSA-Team-source/uberllm" target="_blank" rel="noopener noreferrer">source</a>)  
+- **<a href="https://martllm.com/docs/mcp" target="_blank" rel="noopener noreferrer">MartLLM</a>** `Vendor` `Go` — Make and edit pictures, and make videos, music and speech from any agent with one prepaid MartLLM account: sign in or use an API key, list models with today's price, quote a request first, then start and follow jobs. (<a href="https://github.com/AL-Global-Org/martllm" target="_blank" rel="noopener noreferrer">source</a>)  
   `image-generation` `video-generation` `llm` `remote`
 - **<a href="https://github.com/XAGI-Lab/melra" target="_blank" rel="noopener noreferrer">MELRA</a>** `Vendor` `TypeScript` — Local MCP runtime for agent tool calls that rechecks policy and scoped approvals, verifies declared outcomes, records redacted receipts, and parks interrupted writes for reconciliation.  
   `agents` `mcp` `policy` `approvals` `recovery`

@@ -24558,6 +24558,33 @@
     }
   },
   {
+    "name": "PlatformDTC",
+    "url": "https://platformdtc.com/agents/connect-your-own-agent",
+    "description": "Run a direct-to-consumer store from an AI assistant: products, orders, discounts, subscriptions, payments, shipping, support and analytics over a hosted MCP server.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "PlatformDTC",
+    "tags": [
+      "ecommerce",
+      "dtc",
+      "checkout",
+      "orders",
+      "remote"
+    ],
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.platformdtc.com/mcp"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "X402 Router",
     "url": "https://x402route.com/integrations/mcp",
     "description": "Find, compare and preflight-check live x402 pay-per-call APIs and route agents to the best match with backups.",
@@ -34869,7 +34896,7 @@
       "llm",
       "remote"
     ],
-    "repository": "https://github.com/PSA-Team-source/uberllm",
+    "repository": "https://github.com/AL-Global-Org/martllm",
     "license": "proprietary",
     "pricing": "paid",
     "endpoints": {

@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 2026 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 2027 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -13838,7 +13838,7 @@ Make and edit pictures, and make videos, music and speech from any agent with on
 - Backing: vendor
 - Tags: image-generation, video-generation, llm, remote
 - Category: AI, Agents, and Memory
-- Repository: https://github.com/PSA-Team-source/uberllm
+- Repository: https://github.com/AL-Global-Org/martllm
 - License: proprietary
 - Pricing: paid
 - Transport: streamable-http
@@ -25839,6 +25839,22 @@ Connect bank accounts and retrieve financial transaction data.
 - Backing: vendor
 - Tags: banking, finance, open-banking
 - Category: Finance, Commerce, and Business Apps
+
+### PlatformDTC
+
+Run a direct-to-consumer store from an AI assistant: products, orders, discounts, subscriptions, payments, shipping, support and analytics over a hosted MCP server.
+
+- URL: https://platformdtc.com/agents/connect-your-own-agent
+- Language: Other
+- Provider: PlatformDTC
+- Backing: vendor
+- Tags: ecommerce, dtc, checkout, orders, remote
+- Category: Finance, Commerce, and Business Apps
+- License: proprietary
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://api.platformdtc.com/mcp
 
 ### PlushSource MCP
 
