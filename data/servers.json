@@ -25507,6 +25507,28 @@
     "backing": "vendor"
   },
   {
+    "name": "Kaizen MCP Server",
+    "url": "https://github.com/kaizen-ai-systems/mcp-server",
+    "description": "Tenant-isolated PostgreSQL and MySQL reporting with short-lived tenant-only tokens and VPC SQL-only mode.",
+    "category": "databases-and-storage",
+    "language": "Go",
+    "provider": "Kaizen AI Systems",
+    "tags": ["postgresql", "mysql", "multi-tenant", "sql", "vpc"],
+    "backing": "vendor",
+    "repository": "https://github.com/kaizen-ai-systems/mcp-server",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": ["stdio"],
+    "install": {
+      "command": "docker",
+      "package": "ghcr.io/kaizen-ai-systems/mcp-server:0.27.2",
+      "env": {
+        "KAIZEN_API_KEY": "your-kaizen-api-key"
+      }
+    },
+    "auth": ["api-key"]
+  },
+  {
     "name": "Spacesheep",
     "url": "https://spacesheep.dev/setup",
     "description": "Publish pages your agent writes to a private, shareable URL, then read, comment on and update them.",

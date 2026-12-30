@@ -4,7 +4,7 @@
 
 Query, manage, and explore databases, vector stores, and data warehouses.
 
-22 servers.
+23 servers.
 
 - **<a href="https://github.com/chroma-core/chroma-mcp" target="_blank" rel="noopener noreferrer">Chroma MCP Server</a>** `Vendor` `Python` — Vector search and embedding storage with Chroma collections.  
   `vector` `embeddings` `rag`
@@ -16,6 +16,8 @@ Query, manage, and explore databases, vector stores, and data warehouses.
   `search` `analytics` `elastic`
 - **<a href="https://github.com/ExpeditedProjects/hutchdb" target="_blank" rel="noopener noreferrer">HutchDB MCP Server</a>** `Vendor` `TypeScript` — Shared database for teams and AI agents: store, query, and update structured records over MCP.  
   `database` `postgres` `structured-data` `collaboration`
+- **<a href="https://github.com/kaizen-ai-systems/mcp-server" target="_blank" rel="noopener noreferrer">Kaizen MCP Server</a>** `Vendor` `Go` — Tenant-isolated PostgreSQL and MySQL reporting with short-lived tenant-only tokens and VPC SQL-only mode.  
+  `postgresql` `mysql` `multi-tenant` `sql` `vpc`
 - **<a href="https://github.com/mongodb-js/mongodb-mcp-server" target="_blank" rel="noopener noreferrer">MongoDB MCP Server</a>** `Vendor` `TypeScript` — Query and manage MongoDB databases and collections from AI clients.  
   `mongodb` `nosql` `documents`
 - **<a href="https://github.com/motherduckdb/mcp-server-motherduck" target="_blank" rel="noopener noreferrer">MotherDuck MCP Server</a>** `Vendor` `Python` — Run analytical SQL queries against local DuckDB files and MotherDuck cloud databases.  
