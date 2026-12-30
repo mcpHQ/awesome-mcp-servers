@@ -126,6 +126,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `api-docs` `documentation` `remote` `oauth`
 - **<a href="https://github.com/getremcp/docsy-plugin" target="_blank" rel="noopener noreferrer">Docsy</a>** `Vendor` `TypeScript` — Retrieve version-specific developer documentation and original source links through five read-only remote MCP tools.  
   `documentation` `developer-tools` `versions` `oauth` `remote`
+- **<a href="https://github.com/hidsp/dot-agents-mcp" target="_blank" rel="noopener noreferrer">dot-agents-mcp</a>** `Protocol` `TypeScript` — Inspect, lint, preview, and sync AI coding agent rules and MCP configuration. Install: npx -y dot-agents-mcp.  
+  `ai-agents` `configuration` `developer-tools` `mcp`
 - **<a href="https://dotslug.com/mcp-server" target="_blank" rel="noopener noreferrer">Dotslug</a>** `Vendor` `TypeScript` — Hosted MCP server for domain availability across 30+ TLDs, 30 developer and social handles with 3-state verdicts, and neutral 7-registrar renewal and 3-year pricing (zero affiliates).  
   `domains` `usernames` `rdap` `remote` `api-key`
 - **<a href="https://github.com/SuresoftTechnologies/dvera-plugin" target="_blank" rel="noopener noreferrer">DVERA</a>** `Vendor` `Python` — Local MCP server and agent skills that drive Suresoft CT to set up, generate and run C/C++ unit and integration tests; requires a licensed CT installation.  

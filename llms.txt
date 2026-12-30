@@ -128,6 +128,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Docker MCP Server](https://github.com/docker/mcp-gateway): Manage containers, images, and Docker environments through MCP. (Go, vendor)
 - [DocStar](https://docstar.io): Turns your product's API into published docs that your users' AI assistants can read and call. (TypeScript, vendor)
 - [Docsy](https://github.com/getremcp/docsy-plugin): Retrieve version-specific developer documentation and original source links through five read-only remote MCP tools. (TypeScript, vendor)
+- [dot-agents-mcp](https://github.com/hidsp/dot-agents-mcp): Inspect, lint, preview, and sync AI coding agent rules and MCP configuration. Install: npx -y dot-agents-mcp. (TypeScript, protocol)
 - [Dotslug](https://dotslug.com/mcp-server): Hosted MCP server for domain availability across 30+ TLDs, 30 developer and social handles with 3-state verdicts, and neutral 7-registrar renewal and 3-year pricing (zero affiliates). (TypeScript, vendor)
 - [DVERA](https://github.com/SuresoftTechnologies/dvera-plugin): Local MCP server and agent skills that drive Suresoft CT to set up, generate and run C/C++ unit and integration tests; requires a licensed CT installation. (Python, vendor)
 - [E2B MCP Server](https://docs.e2b.dev/mcp): Secure cloud sandboxes with a built-in MCP gateway for running code and MCP tools in agent workflows. (Other, vendor)

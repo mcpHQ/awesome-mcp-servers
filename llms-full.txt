@@ -1284,6 +1284,21 @@ Retrieve version-specific developer documentation and original source links thro
 - Auth: oauth
 - Streamable HTTP endpoint: https://docsy.remcp.site/mcp/registry
 
+### dot-agents-mcp
+
+Inspect, lint, preview, and sync AI coding agent rules and MCP configuration. Install: npx -y dot-agents-mcp.
+
+- URL: https://github.com/hidsp/dot-agents-mcp
+- Language: TypeScript
+- Provider: Community
+- Backing: protocol
+- Tags: ai-agents, configuration, developer-tools, mcp
+- Category: Developer Tools and Code Intelligence
+- License: MIT
+- Pricing: free
+- Transport: stdio
+- Auth: none
+
 ### Dotslug
 
 Hosted MCP server for domain availability across 30+ TLDs, 30 developer and social handles with 3-state verdicts, and neutral 7-registrar renewal and 3-year pricing (zero affiliates).
