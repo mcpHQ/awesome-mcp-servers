@@ -25209,6 +25209,35 @@
     "pricing": "free"
   },
   {
+    "name": "BurnClamp",
+    "url": "https://github.com/NGrey9/burnclamp",
+    "description": "Local-first, zero-dependency Node.js 24 stdio MCP server and CLI for AI agent FinOps spend caps (BigInt micro-USD), MCP context-bloat X-Ray, DLP redaction, and SHA-256 SQLite WAL audit ledgers.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "TypeScript",
+    "provider": "VeriStack Studio",
+    "tags": [
+      "finops",
+      "cost-tracking",
+      "observability",
+      "dlp",
+      "local-first"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/NGrey9/burnclamp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "node",
+      "package": "src/mcp-server.ts"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "TxGuard",
     "url": "https://txguard.aiutino-sfida.workers.dev",
     "description": "Pre-sign transaction, EIP-712 signature, address/contract, and token security firewall for AI agents across 6 EVM chains + Solana with EIP-191 signed verdicts.",
