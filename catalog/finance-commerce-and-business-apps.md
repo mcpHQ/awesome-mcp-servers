@@ -888,7 +888,7 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `e-invoicing` `xrechnung` `zugferd` `germany` `remote`
 - **<a href="https://www.yena.ai/products/mcp-server" target="_blank" rel="noopener noreferrer">Yena</a>** `Vendor` `Other` — Lets recruiters search candidate records, review hiring pipelines, and look up work emails and direct dials in a Yena workspace.  
   `recruiting` `ats` `candidates` `crm`
-- **<a href="https://zaptoll.com" target="_blank" rel="noopener noreferrer">ZapToll</a>** `Vendor` `JavaScript` — Pay-per-call MCP server for web pages, market prices, SEC filings, economic data, and property risk, with prepaid credits. (<a href="https://github.com/agrandrey-sys/zaptoll" target="_blank" rel="noopener noreferrer">source</a>)  
+- **<a href="https://zaptoll.com" target="_blank" rel="noopener noreferrer">ZapToll</a>** `Vendor` `JavaScript` — Pay-per-call MCP server for web pages, market prices, SEC filings, economic data, and property risk, with prepaid credits.  
   `sec-filings` `market-data` `web-reading` `pay-per-call` `remote`
 - **<a href="https://zecblock.com/docs/mcp" target="_blank" rel="noopener noreferrer">ZecBlock</a>** `Vendor` `JavaScript` — Read-only Zcash mainnet data: blocks, transactions, transparent addresses, mempool, shielded pools, network stats and cross-chain swaps. No API key. (<a href="https://github.com/Kenbak/zecblock" target="_blank" rel="noopener noreferrer">source</a>)  
   `zcash` `blockchain` `explorer`
