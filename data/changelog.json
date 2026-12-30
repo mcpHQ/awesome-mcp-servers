@@ -17,6 +17,10 @@
         "backing": "vendor"
       },
       {
+        "name": "APIMaster MCP",
+        "backing": "vendor"
+      },
+      {
         "name": "Ascendant Chart",
         "backing": "vendor"
       },
