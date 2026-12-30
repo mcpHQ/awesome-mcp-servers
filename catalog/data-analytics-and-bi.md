@@ -4,7 +4,7 @@
 
 Analytics platforms, monitoring, and business intelligence tooling.
 
-283 servers.
+284 servers.
 
 - **<a href="https://github.com/10ml-com/perfume-finder-mcp" target="_blank" rel="noopener noreferrer">10ML Perfume Finder</a>** `Vendor` `Other` — Free perfume knowledge for AI assistants: notes, accords and families for 6,000+ perfumes, similar scents and decant prices. Remote, read-only, no key.  
   `perfume` `fragrance` `reference-data` `remote`
@@ -318,6 +318,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `marketing` `seo` `aeo` `social-media` `remote`
 - **<a href="https://github.com/mambalabsdev/mcp-manufacturer-supplier-finder" target="_blank" rel="noopener noreferrer">Manufacturer Supplier Finder MCP</a>** `Vendor` `TypeScript` — Find manufacturers, wholesalers, and distributors for any product in 20 countries, each checked on its own website, with quoted evidence, domain, and a confidence score.  
   `manufacturer` `supplier` `finder` `apify` `mamba-labs`
+- **<a href="https://mapaudit.io/docs" target="_blank" rel="noopener noreferrer">MapAudit</a>** `Vendor` `Other` — Remote MCP connector for local business profile audits, competitor comparisons, review analysis and local rank heatmaps, usable from Grok, ChatGPT, Claude and any MCP agent.  
+  `local-seo` `google-business-profile` `competitor-analysis` `reviews` `remote`
 - **<a href="https://marchesdumaroc.com/mcp" target="_blank" rel="noopener noreferrer">Marchés du Maroc</a>** `Other` — Hosted read-only MCP server for Moroccan public procurement: tenders, purchase orders, buyers, winning companies and price benchmarks. (<a href="https://github.com/walidboulanouar/marches-du-maroc-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `morocco` `public-procurement` `tenders` `public-data` `remote`
 - **<a href="https://maviapi.com/docs#mcp" target="_blank" rel="noopener noreferrer">maviapi</a>** `Vendor` `TypeScript` — The unofficial API for any website, as MCP tools: search ready site APIs, read their endpoints, call them for live structured JSON, or have a new one built. Data only; it never acts on the target sites. (<a href="https://github.com/kuzenlabs/maviapi-mcp" target="_blank" rel="noopener noreferrer">source</a>)  

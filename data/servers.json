@@ -24558,6 +24558,33 @@
     }
   },
   {
+    "name": "MapAudit",
+    "url": "https://mapaudit.io/docs",
+    "description": "Remote MCP connector for local business profile audits, competitor comparisons, review analysis and local rank heatmaps, usable from Grok, ChatGPT, Claude and any MCP agent.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "Ragnarok Ventures LLC",
+    "tags": [
+      "local-seo",
+      "google-business-profile",
+      "competitor-analysis",
+      "reviews",
+      "remote"
+    ],
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mapaudit.io/mcp"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "X402 Router",
     "url": "https://x402route.com/integrations/mcp",
     "description": "Find, compare and preflight-check live x402 pay-per-call APIs and route agents to the best match with backups.",
