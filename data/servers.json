@@ -24477,6 +24477,33 @@
     "pricing": "free"
   },
   {
+    "name": "magpie",
+    "url": "https://github.com/motherlodelab/magpie",
+    "description": "Local-first Go web scraper MCP server: fetch any page, clean boilerplate and extract structured JSON.",
+    "category": "browsers-search-and-web-automation",
+    "language": "Go",
+    "provider": "motherlodelab",
+    "tags": [
+      "scraping",
+      "crawler",
+      "markdown",
+      "extraction"
+    ],
+    "repository": "https://github.com/motherlodelab/magpie",
+    "license": "AGPL-3.0",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "magpie"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "x402 Conformance",
     "url": "https://atsp-protocol.github.io/x402-conformance/",
     "description": "x402 payment safety checks for facilitators and paid APIs: validate a 402 answer before paying, and prove a resource server never serves content before settlement.",
