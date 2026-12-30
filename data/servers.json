@@ -24357,6 +24357,23 @@
     "backing": "vendor"
   },
   {
+    "name": "Kylrix",
+    "url": "https://kylrix.tech",
+    "description": "Local-first workspace with an encrypted vault and persistent memory for AI agents over MCP.",
+    "category": "ai-agents-and-memory",
+    "language": "TypeScript",
+    "provider": "Kylrix",
+    "tags": ["mcp", "agent-memory", "secrets", "vault"],
+    "backing": "vendor",
+    "repository": "https://github.com/Kylrix/kylrix",
+    "license": "AGPL-3.0",
+    "pricing": "freemium",
+    "transport": ["stdio", "streamable-http"],
+    "install": { "command": "npx", "package": "@kylrix/cli" },
+    "auth": ["api-key", "oauth"],
+    "endpoints": { "streamableHttp": "https://kylrix.tech/mcp" }
+  },
+  {
     "name": "FinancialDataAPIs",
     "url": "https://financialdataapis.com/mcp",
     "description": "US equity MCP: SEC fundamentals, filings, technical signals, and backtests.",

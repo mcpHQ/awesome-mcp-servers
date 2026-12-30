@@ -4,7 +4,7 @@
 
 LLM bridges, agent orchestration, RAG, and persistent memory layers.
 
-201 servers.
+202 servers.
 
 - **<a href="https://docs.60db.ai/mcp-server/introduction" target="_blank" rel="noopener noreferrer">60db MCP</a>** `Vendor` `TypeScript` — Text-to-speech, speech-to-text with speaker diarization, voice cloning, persistent agent memory with document upload, and usage tracking for the 60db voice AI platform. (<a href="https://github.com/60db-ai/mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `voice` `text-to-speech` `speech-to-text` `memory` `remote`
@@ -194,6 +194,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `llm` `media` `usage`
 - **<a href="https://kybmemory.com/" target="_blank" rel="noopener noreferrer">KYB</a>** `Rust` — Search project decisions and record incident resolutions in a Git-backed knowledge base shared by coding agents. (<a href="https://github.com/alex09x/kyb" target="_blank" rel="noopener noreferrer">source</a>)  
   `agent-memory` `knowledge-base` `git`
+- **<a href="https://kylrix.tech" target="_blank" rel="noopener noreferrer">Kylrix</a>** `Vendor` `TypeScript` — Local-first workspace with an encrypted vault and persistent memory for AI agents over MCP. (<a href="https://github.com/Kylrix/kylrix" target="_blank" rel="noopener noreferrer">source</a>)  
+  `mcp` `agent-memory` `secrets` `vault`
 - **<a href="https://docs.langchain.com/langsmith/server-mcp" target="_blank" rel="noopener noreferrer">LangGraph MCP Server</a>** `Vendor` `Other` — Expose deployed LangGraph agents as MCP tools through the Agent Server MCP endpoint.  
   `agents` `orchestration` `langgraph`
 - **<a href="https://launchry.dev/install/agent.md" target="_blank" rel="noopener noreferrer">Launchry MCP</a>** `Vendor` `TypeScript` — Official local MCP server for connecting Launchry accounts and browsing, checking access to, and installing versioned video production Skills. (<a href="https://github.com/SnapSnap-LLC/launchry-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
