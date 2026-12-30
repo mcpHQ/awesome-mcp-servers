@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-447 servers.
+448 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -340,6 +340,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `flowers` `delivery` `commerce` `remote`
 - **<a href="https://github.com/shipofficial/flutterwave-mcp" target="_blank" rel="noopener noreferrer">Flutterwave MCP (ShipOfficial)</a>** `Python` — Unofficial hosted Flutterwave MCP server with 22 curated, safety-annotated tools for payments, refunds, settlements, payouts and wallet balances.  
   `flutterwave` `payments` `refunds` `remote`
+- **<a href="https://github.com/fluum-ai/fluum-mcp" target="_blank" rel="noopener noreferrer">Fluum</a>** `Vendor` `Other` — Remote MCP server for Fluum sales intelligence: custom B2B buying signals that show which enterprise accounts are about to buy, why now, and who is on the buying committee.  
+  `sales-intelligence` `buying-signals` `buyer-intent` `remote`
 - **<a href="https://flypify.com/docs" target="_blank" rel="noopener noreferrer">Flypify</a>** `Vendor` `Python` — Hosted MCP server for e-commerce: find TikTok Shop products that are already selling and their ads, match suppliers, build stores, run split tests and set up Meta ad campaigns. Paid plan required.  
   `ecommerce` `dropshipping` `shopify` `product-research` `remote`
 - **<a href="https://github.com/foreclosuredatahub/foreclosuredatahub-mcp" target="_blank" rel="noopener noreferrer">Foreclosure Data Hub MCP</a>** `Vendor` `JavaScript` — Search and count U.S. foreclosure filings, trustee and sheriff auctions, tax sales, and tax delinquency records.  

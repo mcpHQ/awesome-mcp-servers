@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 2026 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 2027 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1658,6 +1658,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Flight Seatmap](https://flightseatmap.com/mcp): Seat maps, seat ratings, traveller reviews and seat alerts for 100+ airlines, as a hosted remote MCP server. (Other, vendor)
 - [FloristDrop](https://floristdrop.com/connect): Same-day local flower delivery arranged directly with top-rated neighborhood florists. (Other, vendor)
 - [Flutterwave MCP (ShipOfficial)](https://github.com/shipofficial/flutterwave-mcp): Unofficial hosted Flutterwave MCP server with 22 curated, safety-annotated tools for payments, refunds, settlements, payouts and wallet balances. (Python)
+- [Fluum](https://github.com/fluum-ai/fluum-mcp): Remote MCP server for Fluum sales intelligence: custom B2B buying signals that show which enterprise accounts are about to buy, why now, and who is on the buying committee. (Other, vendor)
 - [Flypify](https://flypify.com/docs): Hosted MCP server for e-commerce: find TikTok Shop products that are already selling and their ads, match suppliers, build stores, run split tests and set up Meta ad campaigns. Paid plan required. (Python, vendor)
 - [Foreclosure Data Hub MCP](https://github.com/foreclosuredatahub/foreclosuredatahub-mcp): Search and count U.S. foreclosure filings, trustee and sheriff auctions, tax sales, and tax delinquency records. (JavaScript, vendor)
 - [Formquote MCP](https://github.com/Keith-CY/formquote-mcp): Remote, read-only MCP server that compares published prices and licence fit for email-verification credits, sound-effect packs and font licences, citing the source and check date for each answer. (JavaScript)

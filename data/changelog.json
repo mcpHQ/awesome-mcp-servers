@@ -93,6 +93,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Fluum",
+        "backing": "vendor"
+      },
+      {
         "name": "HARD",
         "backing": "vendor"
       },
