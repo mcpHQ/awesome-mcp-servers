@@ -50918,5 +50918,61 @@
       "none"
     ],
     "backing": "vendor"
+  },
+  {
+    "name": "A1 Lane",
+    "url": "https://docs.a1lane.ai/mcp/overview",
+    "description": "Schedule, publish, and verify social posts and video across 12 platforms, plus 6 community connectors, with post-publish delivery receipts and workspace approval controls.",
+    "category": "communication-and-productivity",
+    "language": "Other",
+    "provider": "A1 Lane",
+    "tags": [
+      "social-media",
+      "scheduling",
+      "publishing",
+      "remote",
+      "oauth"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/a1lane/a1lane-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://a1lane.ai/mcp/v1"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
+    "name": "ChargebackDesk",
+    "url": "https://thechargebackdesk.com/assistants/mcp",
+    "description": "Respond to Stripe chargebacks and disputes before the deadline: see each dispute, gather evidence from your own records, and review the response. Responses are sent only from the ChargebackDesk website, by your tap or Autopilot.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "ChargebackDesk",
+    "tags": [
+      "stripe",
+      "chargebacks",
+      "disputes",
+      "payments",
+      "remote"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/dheerajitbhu/chargebackdesk-plugin",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://app.thechargebackdesk.com/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
   }
 ]
