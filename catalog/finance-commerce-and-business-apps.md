@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-447 servers.
+448 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -144,6 +144,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `defi` `dex` `evm` `calldata` `remote`
 - **<a href="https://docs.blockvectra.com/en/guides/mcp-server/" target="_blank" rel="noopener noreferrer">BlockVectra</a>** `Vendor` `Other` — Remote MCP provides RPC and indexed Data API tools through /mcp with per-tool authentication, plus account- and key-free documentation search and reading through /mcp/docs. (<a href="https://github.com/blockvectra/mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `blockchain` `json-rpc` `evm` `data-api`
+- **<a href="https://botspot.trade/agents" target="_blank" rel="noopener noreferrer">BotSpot</a>** `Vendor` `Other` — Official remote MCP server connecting AI agents to 12+ stock, options, crypto, and futures brokers (Charles Schwab, Alpaca, IBKR, Tradier, Webull, TopstepX, Coinbase, Kalshi) with cloud backtesting, 21 institutional datasets, and 24/7 bots. (<a href="https://github.com/Lumiwealth/botspot-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `finance` `trading` `stocks` `options` `backtesting`
 - **<a href="https://bridetobefinds.com/mcp" target="_blank" rel="noopener noreferrer">Bride To Be Finds</a>** `Vendor` `Other` — Remote read-only server for finding bachelorette, hen party, bridal shower and wedding products on AliExpress in any language, with prices for the delivery country and honest labels, plus the site's wedding planning guides. (<a href="https://github.com/skazi1976/bridetobefinds" target="_blank" rel="noopener noreferrer">source</a>)  
   `wedding` `bachelorette` `shopping` `aliexpress` `remote`
 - **<a href="https://github.com/budna-marketplace/mcp" target="_blank" rel="noopener noreferrer">Budna MCP</a>** `Vendor` `Rust` — Read-only search and inspection of public listings, sellers, bids and ratings on Budna, a Swedish marketplace for new and pre-owned items; no account or API key.  
