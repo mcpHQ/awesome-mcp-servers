@@ -25480,6 +25480,35 @@
     "backing": "vendor"
   },
   {
+    "name": "geo-seo-audit",
+    "url": "https://github.com/tlonaiagent-maker/geo-seo-audit",
+    "description": "Plain-HTTP AI Search (GEO) and technical SEO auditor: checks 6 AI crawlers, llms.txt, JSON-LD and XML sitemaps. Free CLI and MCP server, also on the Official MCP Registry.",
+    "category": "browsers-search-and-web-automation",
+    "language": "JavaScript",
+    "provider": "Aitlon Studio",
+    "tags": [
+      "seo",
+      "geo",
+      "llms-txt",
+      "audit",
+      "json-ld"
+    ],
+    "repository": "https://github.com/tlonaiagent-maker/geo-seo-audit",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "github:tlonaiagent-maker/geo-seo-audit"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "community"
+  },
+  {
     "name": "PrintDropHQ",
     "url": "https://printdrophq.com/connect",
     "description": "Preflight, print, and ship menus, flyers, posters, stickers, business cards, and booklets.",
