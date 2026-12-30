@@ -24531,6 +24531,34 @@
     "repository": "https://github.com/kaicex/wordstat-bridge"
   },
   {
+    "name": "compkeeper",
+    "url": "https://github.com/James-Liebel/compkeeper",
+    "description": "Lets an AI agent run a Kaggle competition without burning daily submissions, with guarded submits, leaderboard history and monitoring.",
+    "category": "data-analytics-and-bi",
+    "language": "Python",
+    "provider": "Community",
+    "tags": [
+      "kaggle",
+      "machine-learning",
+      "competitions",
+      "cli"
+    ],
+    "repository": "https://github.com/James-Liebel/compkeeper",
+    "license": "Apache-2.0",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "uvx",
+      "package": "compkeeper"
+    },
+    "auth": [
+      "api-key"
+    ],
+    "backing": "community"
+  },
+  {
     "name": "AskingFate",
     "url": "https://askingfate.com/mcp-integration",
     "description": "Deterministic Western, Vedic (Lahiri), Chinese BaZi (true solar time), and Thai Suriyayat astrology charts on a NASA JPL DE440s ephemeris plus 78-card Rider-Waite tarot, synastry, and auspicious calendars.",
