@@ -4,7 +4,7 @@
 
 LLM bridges, agent orchestration, RAG, and persistent memory layers.
 
-201 servers.
+202 servers.
 
 - **<a href="https://docs.60db.ai/mcp-server/introduction" target="_blank" rel="noopener noreferrer">60db MCP</a>** `Vendor` `TypeScript` — Text-to-speech, speech-to-text with speaker diarization, voice cloning, persistent agent memory with document upload, and usage tracking for the 60db voice AI platform. (<a href="https://github.com/60db-ai/mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `voice` `text-to-speech` `speech-to-text` `memory` `remote`
@@ -382,6 +382,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `together-ai` `fine-tuning` `batch-jobs` `remote`
 - **<a href="https://tunesizzle.com/connect" target="_blank" rel="noopener noreferrer">TuneSizzle</a>** `Vendor` `Other` — Official remote MCP server for TuneSizzle: generate AI songs and music videos, search the public catalog, read lyrics and style tags, and manage your library; 100 free credits on signup, plans from $10/mo.  
   `music-generation` `audio` `music-video` `remote` `oauth`
+- **<a href="https://twistavo.com/mcp" target="_blank" rel="noopener noreferrer">Twistavo</a>** `Vendor` `JavaScript` — Hosted read-only server that quotes, in credits, what replacing people in a video, a new video or an image costs in the Twistavo studio. Eight tools; it generates nothing.  
+  `video` `pricing` `read-only` `remote`
 - **<a href="https://github.com/ValorBrain/valorbrain-cli" target="_blank" rel="noopener noreferrer">ValorBrain</a>** `JavaScript` — Shared memory for AI agent teams over MCP: dated facts, handoffs and reusable context across agents.  
   `memory` `agent-memory` `team-memory` `handoff` `npx`
 - **<a href="https://varosity.ai/connect" target="_blank" rel="noopener noreferrer">Varosity</a>** `Vendor` `JavaScript` — Video, images, voice and music for AI agents from one account: 78 models at the provider's list price with zero markup, a daily spend cap, and no charge for failed renders. (<a href="https://github.com/varosity-ai/mcp-server" target="_blank" rel="noopener noreferrer">source</a>)  
