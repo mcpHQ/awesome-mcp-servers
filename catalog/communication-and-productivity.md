@@ -4,7 +4,7 @@
 
 Integrate chat, email, calendars, and team collaboration tools.
 
-277 servers.
+278 servers.
 
 - **<a href="https://github.com/radres/call-me" target="_blank" rel="noopener noreferrer">/call-me</a>** `Python` — Hosted MCP server that rings the user's iPhone, reads the agent's question aloud and returns the spoken answer as text; it can also text. Needs the /call-me iPhone app (paid subscription).  
   `phone-call` `voice` `notifications` `human-in-the-loop` `ios`
@@ -162,6 +162,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `macos` `apple-notes` `reminders` `calendar` `local`
 - **<a href="https://getrealquotes.com/connect" target="_blank" rel="noopener noreferrer">GetRealQuotes</a>** `Vendor` `Other` — Real human operators call local vendors and return 3 itemized quotes. (<a href="https://github.com/IRL-MCPs/get-real-quotes-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `quotes` `vendors` `procurement` `remote`
+- **<a href="https://gituas.com/en/mcp" target="_blank" rel="noopener noreferrer">Gituas</a>** `Vendor` `Other` — Hosted social media MCP server: read and reply to comments and messages, and publish posts on Facebook, Instagram, TikTok, YouTube, WhatsApp and Telegram. (<a href="https://github.com/zorino96/gituas-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `social-media` `facebook` `instagram` `tiktok` `telegram`
 - **<a href="https://github.com/GongRzhe/Gmail-MCP-Server" target="_blank" rel="noopener noreferrer">Gmail MCP Server</a>** `TypeScript` — Search, read, and compose Gmail messages from MCP clients.  
   `gmail` `email` `google`
 - **<a href="https://neutral-Stage.github.io/gmail-mcp-server/" target="_blank" rel="noopener noreferrer">Gmail MCP Server (neutral-Stage)</a>** `TypeScript` — 100% local Gmail MCP server with 22 tools across search, threads, attachments, drafts, dry-run bulk filtering, 1,000-message batch modifications, contact extraction, and nested labels using gmail.modify scope only. (<a href="https://github.com/neutral-Stage/gmail-mcp-server" target="_blank" rel="noopener noreferrer">source</a>)  
