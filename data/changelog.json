@@ -257,6 +257,10 @@
         "backing": "vendor"
       },
       {
+        "name": "WaiverKit",
+        "backing": "vendor"
+      },
+      {
         "name": "WhatsApp Data API",
         "backing": "vendor"
       },
