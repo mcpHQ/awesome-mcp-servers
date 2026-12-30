@@ -25290,6 +25290,110 @@
     "backing": "vendor"
   },
   {
+    "name": "Acquill Australian Tax",
+    "url": "https://tax-au.acquill.com/docs",
+    "description": "Australian tax research: searches fifteen federal tax Acts and regulations by section, ATO public rulings and ATO guidance, and gives dated tax rates and thresholds with sources.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "Acquill",
+    "tags": [
+      "tax",
+      "australia",
+      "accounting",
+      "legal-research",
+      "remote"
+    ],
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://tax-au.acquill.com/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
+    "name": "Acquill New Zealand Tax",
+    "url": "https://tax-nz.acquill.com/docs",
+    "description": "New Zealand tax research: searches Inland Revenue rulings, interpretation statements, decision summaries and guidance, and gives dated tax rates and thresholds with sources.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "Acquill",
+    "tags": [
+      "tax",
+      "new-zealand",
+      "accounting",
+      "legal-research",
+      "remote"
+    ],
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://tax-nz.acquill.com/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
+    "name": "Acquill UK Tax",
+    "url": "https://tax-uk.acquill.com/docs",
+    "description": "UK tax research: searches the main tax Acts and regulations by section, HMRC manuals and GOV.UK guidance, gives dated tax rates with sources and runs 13 tax calculators.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "Acquill",
+    "tags": [
+      "tax",
+      "united-kingdom",
+      "accounting",
+      "legal-research",
+      "remote"
+    ],
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://tax-uk.acquill.com/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
+    "name": "Acquill US Tax",
+    "url": "https://tax-us.acquill.com/docs",
+    "description": "US federal tax research: searches the Internal Revenue Code and Treasury regulations by section and IRS guidance, gives dated tax figures with sources and runs 14 tax calculators.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "Acquill",
+    "tags": [
+      "tax",
+      "united-states",
+      "accounting",
+      "legal-research",
+      "remote"
+    ],
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://tax-us.acquill.com/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Acquill Canadian Tax",
     "url": "https://github.com/Etchedy/acquill-canadian-tax",
     "description": "Canadian tax research: searches CRA guidance, reads Income Tax Act, Excise Tax Act and Regulations sections, finds court decisions, gives dated tax rates and runs 12 tax calculators.",

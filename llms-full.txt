@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 2026 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 2030 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -21330,6 +21330,21 @@ Search and compare real products for sale in Brazil with checked, dated prices, 
 - Auth: none
 - Streamable HTTP endpoint: https://ofertasachadinhos.com.br/mcp
 
+### Acquill Australian Tax
+
+Australian tax research: searches fifteen federal tax Acts and regulations by section, ATO public rulings and ATO guidance, and gives dated tax rates and thresholds with sources.
+
+- URL: https://tax-au.acquill.com/docs
+- Language: JavaScript
+- Provider: Acquill
+- Backing: vendor
+- Tags: tax, australia, accounting, legal-research, remote
+- Category: Finance, Commerce, and Business Apps
+- Pricing: free
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://tax-au.acquill.com/mcp
+
 ### Acquill Canadian Tax
 
 Canadian tax research: searches CRA guidance, reads Income Tax Act, Excise Tax Act and Regulations sections, finds court decisions, gives dated tax rates and runs 12 tax calculators.
@@ -21345,6 +21360,51 @@ Canadian tax research: searches CRA guidance, reads Income Tax Act, Excise Tax A
 - Transport: streamable-http
 - Auth: none
 - Streamable HTTP endpoint: https://tax.acquill.com/mcp
+
+### Acquill New Zealand Tax
+
+New Zealand tax research: searches Inland Revenue rulings, interpretation statements, decision summaries and guidance, and gives dated tax rates and thresholds with sources.
+
+- URL: https://tax-nz.acquill.com/docs
+- Language: JavaScript
+- Provider: Acquill
+- Backing: vendor
+- Tags: tax, new-zealand, accounting, legal-research, remote
+- Category: Finance, Commerce, and Business Apps
+- Pricing: free
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://tax-nz.acquill.com/mcp
+
+### Acquill UK Tax
+
+UK tax research: searches the main tax Acts and regulations by section, HMRC manuals and GOV.UK guidance, gives dated tax rates with sources and runs 13 tax calculators.
+
+- URL: https://tax-uk.acquill.com/docs
+- Language: JavaScript
+- Provider: Acquill
+- Backing: vendor
+- Tags: tax, united-kingdom, accounting, legal-research, remote
+- Category: Finance, Commerce, and Business Apps
+- Pricing: free
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://tax-uk.acquill.com/mcp
+
+### Acquill US Tax
+
+US federal tax research: searches the Internal Revenue Code and Treasury regulations by section and IRS guidance, gives dated tax figures with sources and runs 14 tax calculators.
+
+- URL: https://tax-us.acquill.com/docs
+- Language: JavaScript
+- Provider: Acquill
+- Backing: vendor
+- Tags: tax, united-states, accounting, legal-research, remote
+- Category: Finance, Commerce, and Business Apps
+- Pricing: free
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://tax-us.acquill.com/mcp
 
 ### AdCreator AI
 
