@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 2026 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 2027 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -11978,6 +11978,22 @@ Search workspace recordings, read timestamped transcripts, and upload videos for
 - Transport: streamable-http
 - Auth: oauth, api-key
 - Streamable HTTP endpoint: https://vertov.app/mcp
+
+### VidTidy
+
+Clean up your own/authorized videos with AI subtitle and watermark removal, HD restoration, and AI-generated media detection traces; API at api.vidtidy.cn, pricing at vidtidy.cn/pricing.
+
+- URL: https://vidtidy.cn/tools/subtitle-remover
+- Language: TypeScript
+- Provider: VidTidy
+- Backing: vendor
+- Tags: video, subtitles, watermark-removal, media, remote
+- Category: Communication and Productivity
+- Repository: https://github.com/langgoo5249-a11y/vidtidy-mcp
+- Pricing: freemium
+- Transport: streamable-http, stdio
+- Auth: api-key
+- Streamable HTTP endpoint: https://mcp.vidtidy.cn/mcp
 
 ### WA MCP
 
