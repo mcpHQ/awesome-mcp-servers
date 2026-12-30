@@ -4,7 +4,7 @@
 
 Integrate chat, email, calendars, and team collaboration tools.
 
-277 servers.
+278 servers.
 
 - **<a href="https://github.com/radres/call-me" target="_blank" rel="noopener noreferrer">/call-me</a>** `Python` — Hosted MCP server that rings the user's iPhone, reads the agent's question aloud and returns the spoken answer as text; it can also text. Needs the /call-me iPhone app (paid subscription).  
   `phone-call` `voice` `notifications` `human-in-the-loop` `ios`
@@ -72,6 +72,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `career` `job-search` `resume` `productivity` `oauth`
 - **<a href="https://github.com/martincrescenzo-dotcom/chat-export-mcp" target="_blank" rel="noopener noreferrer">chat-export-mcp</a>** `Python` — Reads local WhatsApp, Telegram, Discord, ChatGPT, Claude, and Claude Code chat exports offline, with search, per-sender stats, and printable HTML transcripts.  
   `whatsapp` `telegram` `discord` `chat-export`
+- **<a href="https://chatapi.site" target="_blank" rel="noopener noreferrer">ChatAPI WeChat</a>** `Vendor` `TypeScript` — Cloud-hosted personal WeChat MCP server for reading and sending text, HD images, and files, managing contacts, group @mentions, and webhooks via OAuth 2.1 or API key. (<a href="https://github.com/chatapi-site/wechat-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `wechat` `messaging` `remote` `oauth`
 - **<a href="https://schedule.getchime.co/?utm_source=github_mcpHQ&amp;utm_medium=directory&amp;utm_campaign=scheduler_listings" target="_blank" rel="noopener noreferrer">Chime Scheduler</a>** `Vendor` `Other` — Hosted MCP server that schedules and publishes social posts to 15 networks, including LinkedIn, X, YouTube, Pinterest and Bluesky. Free with no channel limit, except X at 5 cents a post (75 cents with a link).  
   `social-media` `scheduling` `linkedin` `remote` `oauth`
 - **<a href="https://citewing.com/docs" target="_blank" rel="noopener noreferrer">CiteWing</a>** `Vendor` `TypeScript` — Find AI-cited publisher prospects, review outreach and publisher replies, and draft emails requesting brand mentions.  

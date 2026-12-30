@@ -61,6 +61,10 @@
         "backing": "vendor"
       },
       {
+        "name": "ChatAPI WeChat",
+        "backing": "vendor"
+      },
+      {
         "name": "CheckDomainRating.com",
         "backing": "vendor"
       },
