@@ -29777,6 +29777,35 @@
     "backing": "vendor"
   },
   {
+    "name": "Tenno Ledger",
+    "url": "https://tennoledger.com/developers",
+    "description": "Warframe trading analytics from a fan-made site: item price trends, Prime set and relic values, ducats, riven asking-price statistics, drop locations and guides.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "Tenno Ledger",
+    "tags": [
+      "warframe",
+      "gaming",
+      "price-history",
+      "market-data",
+      "remote"
+    ],
+    "repository": "https://github.com/eduair94/warframe",
+    "license": "ISC",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://warframe.digitalshopuy.com/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "SkillDB",
     "url": "https://github.com/devchad-cmd/skilldb-sdk",
     "description": "Search reusable AI agent skills through an installable TypeScript MCP server; full skill content requires a Pro or Studio account.",

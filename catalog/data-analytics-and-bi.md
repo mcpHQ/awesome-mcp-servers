@@ -4,7 +4,7 @@
 
 Analytics platforms, monitoring, and business intelligence tooling.
 
-283 servers.
+284 servers.
 
 - **<a href="https://github.com/10ml-com/perfume-finder-mcp" target="_blank" rel="noopener noreferrer">10ML Perfume Finder</a>** `Vendor` `Other` — Free perfume knowledge for AI assistants: notes, accords and families for 6,000+ perfumes, similar scents and decant prices. Remote, read-only, no key.  
   `perfume` `fragrance` `reference-data` `remote`
@@ -504,6 +504,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `job-listings` `change-detection` `remote`
 - **<a href="https://github.com/mambalabsdev/mcp-tennis-match-data" target="_blank" rel="noopener noreferrer">Tennis Match Data MCP</a>** `Vendor` `TypeScript` — ATP and WTA results, schedules, and rankings by date as flat rows.  
   `tennis` `match` `data` `apify` `mamba-labs`
+- **<a href="https://tennoledger.com/developers" target="_blank" rel="noopener noreferrer">Tenno Ledger</a>** `Vendor` `TypeScript` — Warframe trading analytics from a fan-made site: item price trends, Prime set and relic values, ducats, riven asking-price statistics, drop locations and guides. (<a href="https://github.com/eduair94/warframe" target="_blank" rel="noopener noreferrer">source</a>)  
+  `warframe` `gaming` `price-history` `market-data` `remote`
 - **<a href="https://apify.com/apifmcpfactory/tiktok-comment-question-review" target="_blank" rel="noopener noreferrer">TikTok Comment Question Review</a>** `Other` — Rank questions found in permitted saved TikTok comments for content planning.  
   `tiktok` `content-planning` `remote`
 - **<a href="https://apify.com/apifmcpfactory/tiktok-discovery-review" target="_blank" rel="noopener noreferrer">TikTok Discovery Change Review</a>** `Other` — Compare two dated TikTok samples, with engagement changes and original source links.  
