@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-447 servers.
+448 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -518,6 +518,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `yandex` `yandex-metrica` `remote`
 - **<a href="https://medbillanalyzer.com" target="_blank" rel="noopener noreferrer">MedBillAnalyzer</a>** `Vendor` `TypeScript` — Checks a medical bill against the insurer's Explanation of Benefits and reports where they disagree; free summary, optional $10-per-bill unlock for full detail and a dispute letter.  
   `health` `medical-bills` `billing` `insurance` `remote`
+- **<a href="https://www.meetzy.ai/ai" target="_blank" rel="noopener noreferrer">Meetzy</a>** `Vendor` `JavaScript` — Hosted MCP server of the Meetzy sales CRM: read and update contacts, companies, deals, tasks and quotes, and draft follow-up emails. Needs a Meetzy account.  
+  `crm` `sales` `email` `quotes` `remote`
 - **<a href="https://docs.melso.ai/mcp/overview" target="_blank" rel="noopener noreferrer">Melso</a>** `Vendor` `Other` — OAuth-protected remote MCP for Spanish fiscal records, invoices, expenses and tax calendars in Melso.  
   `finance` `accounting` `oauth` `remote`
 - **<a href="https://www.metaintro.com/developers/mcp" target="_blank" rel="noopener noreferrer">Metaintro Job Search</a>** `Vendor` `TypeScript` — Search live jobs pulled straight from employer career sites, read postings, and see how employers hire and pay; free, no sign-in.  
