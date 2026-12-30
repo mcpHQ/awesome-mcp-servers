@@ -16124,6 +16124,33 @@
     "backing": "vendor"
   },
   {
+    "name": "Tickwire MetaTrader MCP",
+    "url": "https://github.com/Desmath3/metatrader-mcp",
+    "description": "Hosted MCP server connecting AI agents to MetaTrader 4 and 5 terminals, with scoped account reads and audited order placement over MCP, REST and WebSocket.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "Tickwire Labs",
+    "tags": [
+      "trading",
+      "forex",
+      "metatrader",
+      "remote"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.tickwire.io/mcp"
+    },
+    "repository": "https://github.com/Desmath3/metatrader-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "House AI",
     "url": "https://www.houseaiapp.com/connector",
     "description": "AI interior and exterior design: redesign a room, house exterior or yard from a photo in 100+ styles, preview wall paint and flooring, and find real furniture and decor to match. OAuth sign-in with a House AI account.",
