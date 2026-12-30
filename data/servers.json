@@ -17134,6 +17134,35 @@
     ]
   },
   {
+    "name": "Cross-Border Rulebook Free Check",
+    "url": "https://github.com/Airea2026/cross-border-rulebook-free",
+    "description": "Offline check-digit validation for LEI, USCC, EORI, IBAN, BIC, EIN, ABN, GSTIN and CNPJ over MCP stdio.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "JavaScript",
+    "provider": "Airea2026",
+    "tags": [
+      "validation",
+      "check-digit",
+      "cross-border",
+      "tax-id",
+      "offline"
+    ],
+    "backing": "community",
+    "repository": "https://github.com/Airea2026/cross-border-rulebook-free",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@aires2026/cross-border-rulebook-free"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "MimikFlow",
     "url": "https://mimikflow.com/features/mcp",
     "repository": "https://github.com/mohamedalani/mimikflow-mcp",

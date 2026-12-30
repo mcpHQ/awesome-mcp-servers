@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 2026 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 2027 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -122,6 +122,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [ContactLint](https://contactlint.com): Validate email syntax, DNS/MX over DoH, disposable domains, role addresses and typos, plus E.164 phone numbers via HTTP API and remote MCP, with no SMTP probing. (TypeScript, vendor)
 - [Context7 MCP](https://github.com/upstash/context7): Up-to-date library and framework documentation injected into prompts. (TypeScript, vendor)
 - [ContextManager](https://github.com/nushey/ContextManager): Extracts structural C# context with Roslyn and builds an incremental knowledge graph of .NET solutions for AI coding agents. (C#)
+- [Cross-Border Rulebook Free Check](https://github.com/Airea2026/cross-border-rulebook-free): Offline check-digit validation for LEI, USCC, EORI, IBAN, BIC, EIN, ABN, GSTIN and CNPJ over MCP stdio. (JavaScript)
 - [DiffCI](https://diffci.com/mcp-server): Verification for AI coding agents: works out which tests and checks a change affects, runs them before push, and falls back to the full suite when the evidence is incomplete. (TypeScript, vendor)
 - [DIYPets](https://github.com/smresponsibilities/diypets): Desktop mascot engine in Rust with a built-in stdio MCP server for agent-driven pet reactions, speech bubbles, toys, SVG mascot creation, and herds of up to eight pets. (Rust)
 - [DNS Lookup MCP](https://apify.com/publicrecords/dns-lookup): Bulk DNS lookup for a list of domains: A, MX, NS, TXT, SPF, DMARC and email provider, one row per domain. (JavaScript)
@@ -285,10 +286,10 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [AgentWeb](https://agentweb.us): Hosted remote MCP server that lets any agent act on real signed-in sites through typed, verified actions. (Other, vendor)
 - [agproxy](https://agproxy.shveik.dev): Pay-per-call residential proxy traffic and raw fetch for agents, with country targeting and sticky sessions; paid with x402 stablecoins, no API key. (Go, vendor)
 - [AI Resources](https://github.com/Drix10/ai-resources/tree/main/mcp): Search and read dated AI news briefings on model releases, dev tools, funding rounds and research, each linking to the original post; no API key. (JavaScript, vendor)
+- [AI观潮 News MCP](https://aiguanchao.com/en/agent): Curated AI news, daily briefs, trending stories and an LLM leaderboard; summaries in Chinese with source links. Needs a personal token (free daily quota). (Go, vendor)
 - [AIDriveLab AI News](https://github.com/aidrivelab/ai-news-mcp): Searches AI industry news and retrieves daily, weekly, and monthly briefings with trending topics. (TypeScript)
 - [AIHOT](https://aihot.news/agent?tab=mcp): Searches Chinese-language AI industry news and retrieves daily, weekly, and monthly briefings. (TypeScript, vendor)
 - [AIPayGen](https://aipaygen.com/start): Pay-per-call tools for agents: web and company intel, crypto, media. Free API key with no card, or pay per call in USDC with x402. (TypeScript, vendor)
-- [AI观潮 News MCP](https://aiguanchao.com/en/agent): Curated AI news, daily briefs, trending stories and an LLM leaderboard; summaries in Chinese with source links. Needs a personal token (free daily quota). (Go, vendor)
 - [Allscreenshots](https://github.com/allscreenshots/allscreenshots-plugin): Captures website screenshots, runs bulk captures, and manages screenshot schedules and history via the Allscreenshots API; available as a local Python server or a remote endpoint. (Python, vendor)
 - [Apex Flow Web Scraper](https://webscraper.apexflowlabs.com): Scrape, crawl, map, and search public web pages, PDFs, and DOCX files as Markdown or JSON, with change tracking. (Python, vendor)
 - [Apify MCP Server](https://github.com/apify/apify-mcp-server): Run Apify Actors and extract web datasets at scale. (TypeScript, vendor)

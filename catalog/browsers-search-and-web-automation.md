@@ -32,14 +32,14 @@ Browse the web, scrape content, search, and automate browser interactions.
   `proxy` `residential-proxy` `x402` `remote`
 - **<a href="https://github.com/Drix10/ai-resources/tree/main/mcp" target="_blank" rel="noopener noreferrer">AI Resources</a>** `Vendor` `JavaScript` — Search and read dated AI news briefings on model releases, dev tools, funding rounds and research, each linking to the original post; no API key. (<a href="https://github.com/Drix10/ai-resources" target="_blank" rel="noopener noreferrer">source</a>)  
   `ai-news` `search` `research` `citations`
+- **<a href="https://aiguanchao.com/en/agent" target="_blank" rel="noopener noreferrer">AI观潮 News MCP</a>** `Vendor` `Go` — Curated AI news, daily briefs, trending stories and an LLM leaderboard; summaries in Chinese with source links. Needs a personal token (free daily quota).  
+  `news` `ai-news` `chinese` `remote`
 - **<a href="https://github.com/aidrivelab/ai-news-mcp" target="_blank" rel="noopener noreferrer">AIDriveLab AI News</a>** `TypeScript` — Searches AI industry news and retrieves daily, weekly, and monthly briefings with trending topics.  
   `news` `search` `chinese` `remote`
 - **<a href="https://aihot.news/agent?tab=mcp" target="_blank" rel="noopener noreferrer">AIHOT</a>** `Vendor` `TypeScript` — Searches Chinese-language AI industry news and retrieves daily, weekly, and monthly briefings. (<a href="https://github.com/KKKKhazix/AIHOT" target="_blank" rel="noopener noreferrer">source</a>)  
   `news` `search` `chinese` `remote`
 - **<a href="https://aipaygen.com/start" target="_blank" rel="noopener noreferrer">AIPayGen</a>** `Vendor` `TypeScript` — Pay-per-call tools for agents: web and company intel, crypto, media. Free API key with no card, or pay per call in USDC with x402. (<a href="https://github.com/Damien829/aipaygen" target="_blank" rel="noopener noreferrer">source</a>)  
   `web-search` `company-intel` `x402` `remote`
-- **<a href="https://aiguanchao.com/en/agent" target="_blank" rel="noopener noreferrer">AI观潮 News MCP</a>** `Vendor` `Go` — Curated AI news, daily briefs, trending stories and an LLM leaderboard; summaries in Chinese with source links. Needs a personal token (free daily quota).  
-  `news` `ai-news` `chinese` `remote`
 - **<a href="https://github.com/allscreenshots/allscreenshots-plugin" target="_blank" rel="noopener noreferrer">Allscreenshots</a>** `Vendor` `Python` — Captures website screenshots, runs bulk captures, and manages screenshot schedules and history via the Allscreenshots API; available as a local Python server or a remote endpoint.  
   `screenshot` `web-capture` `remote`
 - **<a href="https://webscraper.apexflowlabs.com" target="_blank" rel="noopener noreferrer">Apex Flow Web Scraper</a>** `Vendor` `Python` — Scrape, crawl, map, and search public web pages, PDFs, and DOCX files as Markdown or JSON, with change tracking. (<a href="https://github.com/Apexflowlabsllc/apex-flow-web-scraper" target="_blank" rel="noopener noreferrer">source</a>)  
