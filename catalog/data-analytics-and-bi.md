@@ -4,7 +4,7 @@
 
 Analytics platforms, monitoring, and business intelligence tooling.
 
-283 servers.
+284 servers.
 
 - **<a href="https://github.com/10ml-com/perfume-finder-mcp" target="_blank" rel="noopener noreferrer">10ML Perfume Finder</a>** `Vendor` `Other` — Free perfume knowledge for AI assistants: notes, accords and families for 6,000+ perfumes, similar scents and decant prices. Remote, read-only, no key.  
   `perfume` `fragrance` `reference-data` `remote`
@@ -412,6 +412,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `rag` `evaluation` `retrieval` `offline`
 - **<a href="https://access.rankbrain.app/mcphq" target="_blank" rel="noopener noreferrer">RankBrain AI</a>** `Vendor` `TypeScript` — Hosted SEO MCP server for Cursor, Claude Code, Codex and others that reads your site and applies fixes to titles, meta descriptions, schema markup and link text after you approve each change.  
   `seo` `schema` `marketing` `remote`
+- **<a href="https://realdatahq.com/docs/tech-stack-api" target="_blank" rel="noopener noreferrer">Real Data Tech Stack</a>** `Vendor` `JavaScript` — Official hosted server that returns the technologies a website runs, its email provider, SPF and DMARC, and lists of sites that use a given tool. (<a href="https://github.com/realdatahq/realdata-techstack" target="_blank" rel="noopener noreferrer">source</a>)  
+  `tech-stack` `technographics` `lead-generation` `remote`
 - **<a href="https://github.com/Recall-Kitchen/rk-mcp" target="_blank" rel="noopener noreferrer">Recall Kitchen</a>** `Vendor` `Go` — Hosted MCP server that searches government product recall notices from CPSC, FDA, USDA, NHTSA and Health Canada by keyword, UPC, product name or vehicle, and fetches a full notice; free API key or anonymous x402 pay-per-call.  
   `recalls` `product-safety` `government-data` `remote`
 - **<a href="https://github.com/mambalabsdev/mcp-recent-funding-rounds-feed" target="_blank" rel="noopener noreferrer">Recent Funding Rounds Feed MCP</a>** `Vendor` `TypeScript` — Find US companies that just raised private funding, from SEC Form D filings: company, domain, amount raised and offered, securities, investors count, executives and directors, address, and phone, filtered by date.  
