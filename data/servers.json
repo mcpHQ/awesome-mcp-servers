@@ -28300,6 +28300,34 @@
     "backing": "vendor"
   },
   {
+    "name": "Simple Agent Store",
+    "url": "https://github.com/darkrishabh/simple-agent-store",
+    "description": "Store and retrieve notes, tasks, and JSON objects across MCP clients using local SQLite or an optional hosted endpoint.",
+    "category": "databases-and-storage",
+    "language": "TypeScript",
+    "provider": "Community",
+    "tags": [
+      "sqlite",
+      "notes",
+      "local-first"
+    ],
+    "backing": "community",
+    "repository": "https://github.com/darkrishabh/simple-agent-store",
+    "license": "Apache-2.0",
+    "pricing": "freemium",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://www.simpleagentstore.com/api/mcp"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "Nuzzle Baby Tracker",
     "url": "https://nuzzle.mom/en/mcp",
     "description": "Official remote MCP server for Nuzzle Baby Tracker to read and log feeds, sleep, diapers, growth, and milestones over OAuth 2.1, plus a local CSV/ZIP export inspector.",

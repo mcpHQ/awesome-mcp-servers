@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 2026 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 2027 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -60,6 +60,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Qdrant MCP Server](https://github.com/qdrant/mcp-server-qdrant): Store and retrieve vectors in Qdrant for RAG workflows. (Python, vendor)
 - [Redis MCP Server](https://github.com/redis/mcp-redis): Read and write Redis keys, lists, and data structures through MCP. (Python, vendor)
 - [RowSafe](https://github.com/rowsafe/rowsafe): Database health, backups, recovery and provisioning via local stdio or remote Streamable HTTP; requires a RowSafe account for the separate hosted service, with an Apache-2.0 agent, CLI and MCP server. (Go, vendor)
+- [Simple Agent Store](https://github.com/darkrishabh/simple-agent-store): Store and retrieve notes, tasks, and JSON objects across MCP clients using local SQLite or an optional hosted endpoint. (TypeScript)
 - [Snowflake MCP Server](https://github.com/Snowflake-Labs/mcp): Query Snowflake warehouses and manage data platform resources. (Python, vendor)
 - [socrata-mcp](https://github.com/Kopachelli/socrata-mcp): Query 88 Socrata government open-data portals through one server: discover datasets, inspect schemas, and run SoQL queries. Free upstream APIs, no keys or accounts. (TypeScript)
 - [SQLite MCP Server](https://github.com/ktanaka101/mcp-server-duckdb): Lightweight SQLite database access for local development workflows. (Python)

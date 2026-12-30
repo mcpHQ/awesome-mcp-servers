@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 2026 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 2027 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -342,6 +342,22 @@ Database health, backups, recovery and provisioning via local stdio or remote St
 - License: Apache-2.0
 - Transport: stdio, streamable-http
 - Streamable HTTP endpoint: https://api.rowsafe.sh/mcp
+
+### Simple Agent Store
+
+Store and retrieve notes, tasks, and JSON objects across MCP clients using local SQLite or an optional hosted endpoint.
+
+- URL: https://github.com/darkrishabh/simple-agent-store
+- Language: TypeScript
+- Provider: Community
+- Backing: community
+- Tags: sqlite, notes, local-first
+- Category: Databases and Storage
+- License: Apache-2.0
+- Pricing: freemium
+- Transport: stdio, streamable-http
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://www.simpleagentstore.com/api/mcp
 
 ### Snowflake MCP Server
 
