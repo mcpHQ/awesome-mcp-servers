@@ -93,6 +93,10 @@
         "backing": "vendor"
       },
       {
+        "name": "FlashAlpha",
+        "backing": "vendor"
+      },
+      {
         "name": "HARD",
         "backing": "vendor"
       },

@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 2026 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 2027 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1655,6 +1655,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Firmowid](https://firmowid.pl/pomoc/narzedzia-mcp): Polish KSeF e-invoicing, bank transfer matching, time tracking and leave management for small companies in Poland. (Elixir, vendor)
 - [FirstSales MCP](https://developer.firstsales.io/agents/mcp-server): Read-only access to CRM contacts, deals, lists and workflows via hosted OAuth MCP (writes go through the FirstSales CLI and API); requires an eligible paid FirstSales plan. (TypeScript, vendor)
 - [FiveSocket MT5](https://fivesocket.com/mcp): Hosted MetaTrader 5 MCP server and REST API: read balances, positions, history and candles on any MT5 broker, place orders (opt-in), no Windows needed. Read-only endpoint available. (TypeScript, vendor)
+- [FlashAlpha](https://flashalpha.com/docs/mcp): Options analytics over MCP: gamma, delta, vanna and charm exposure, key levels, max pain, volatility surfaces, Greeks, options flow and historical replay for US equities and ETFs, plus CME futures. (Other, vendor)
 - [Flight Seatmap](https://flightseatmap.com/mcp): Seat maps, seat ratings, traveller reviews and seat alerts for 100+ airlines, as a hosted remote MCP server. (Other, vendor)
 - [FloristDrop](https://floristdrop.com/connect): Same-day local flower delivery arranged directly with top-rated neighborhood florists. (Other, vendor)
 - [Flutterwave MCP (ShipOfficial)](https://github.com/shipofficial/flutterwave-mcp): Unofficial hosted Flutterwave MCP server with 22 curated, safety-annotated tools for payments, refunds, settlements, payouts and wallet balances. (Python)
