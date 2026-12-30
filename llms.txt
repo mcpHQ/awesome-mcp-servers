@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 2026 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 2027 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1289,6 +1289,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [QuickAds](https://www.quickads.ai/mcp): Official hosted MCP server for ad research and ad creation: search ads that ran on Meta, TikTok, YouTube, Google and LinkedIn, see a brand's ad snapshot and competitors, get ad transcripts, and make image and video ads. (Other, vendor)
 - [RAG Eval MCP Server](https://github.com/rxlee123/rag-eval-mcp-server): Offline MCP tools for evaluating RAG retrieval metrics, chunk quality, groundedness, and run-to-run changes. (Python)
 - [RankBrain AI](https://access.rankbrain.app/mcphq): Hosted SEO MCP server for Cursor, Claude Code, Codex and others that reads your site and applies fixes to titles, meta descriptions, schema markup and link text after you approve each change. (TypeScript, vendor)
+- [Real Data Tech Stack](https://realdatahq.com/docs/tech-stack-api): Official hosted server that returns the technologies a website runs, its email provider, SPF and DMARC, and lists of sites that use a given tool. (JavaScript, vendor)
 - [Recall Kitchen](https://github.com/Recall-Kitchen/rk-mcp): Hosted MCP server that searches government product recall notices from CPSC, FDA, USDA, NHTSA and Health Canada by keyword, UPC, product name or vehicle, and fetches a full notice; free API key or anonymous x402 pay-per-call. (Go, vendor)
 - [Recent Funding Rounds Feed MCP](https://github.com/mambalabsdev/mcp-recent-funding-rounds-feed): Find US companies that just raised private funding, from SEC Form D filings: company, domain, amount raised and offered, securities, investors count, executives and directors, address, and phone, filtered by date. (TypeScript, vendor)
 - [Reddit Brand Presence Mapper MCP](https://github.com/mambalabsdev/mcp-reddit-brand-presence-mapper): Resolve a company domain to its subreddit and sample public mentions of the brand. (TypeScript, vendor)

@@ -29129,6 +29129,33 @@
     "backing": "community"
   },
   {
+    "name": "Real Data Tech Stack",
+    "url": "https://realdatahq.com/docs/tech-stack-api",
+    "description": "Official hosted server that returns the technologies a website runs, its email provider, SPF and DMARC, and lists of sites that use a given tool.",
+    "category": "data-analytics-and-bi",
+    "language": "JavaScript",
+    "provider": "Real Data",
+    "tags": [
+      "tech-stack",
+      "technographics",
+      "lead-generation",
+      "remote"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/realdatahq/realdata-techstack",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://realdatahq.com/mcp"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
     "name": "Ascendant Chart",
     "url": "https://ascendantchart.com/connect?utm_source=mcphq&utm_medium=directory",
     "description": "Astrology calculators: birth chart, transits, synastry, Vedic, returns and astrocartography.",
