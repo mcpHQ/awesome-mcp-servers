@@ -4,7 +4,7 @@
 
 Browse the web, scrape content, search, and automate browser interactions.
 
-199 servers.
+200 servers.
 
 - **<a href="https://github.com/2captcha/2captcha-mcp" target="_blank" rel="noopener noreferrer">2Captcha MCP</a>** `Vendor` `JavaScript` — Scrape pages past anti-bot protection, parse marketplaces into JSON, automate a browser, and solve CAPTCHAs.  
   `scraping` `web` `browser-automation` `captcha`
@@ -98,6 +98,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `chrome` `browser-automation` `chrome-extension` `developer-tools`
 - **<a href="https://citedby.eu/mcp-server" target="_blank" rel="noopener noreferrer">CitedBy MCP</a>** `TypeScript` — Check whether a website can be found and cited by AI assistants, including page checks, crawler access, llms.txt, and backlinks. (<a href="https://github.com/citedby-eu/citedby-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `seo` `citations` `llms-txt` `remote`
+- **<a href="https://github.com/clearcotelabs/clearcote-browser/tree/main/mcp" target="_blank" rel="noopener noreferrer">Clearcote MCP</a>** `Vendor` `Python` — Drives the open-source Clearcote Chromium, a build with fingerprint patches in the engine, with 20 tools to navigate, read, click, fill and screenshot pages, plus a CDP endpoint for other clients. (<a href="https://github.com/clearcotelabs/clearcote-browser" target="_blank" rel="noopener noreferrer">source</a>)  
+  `browser-automation` `chromium` `fingerprinting` `cdp`
 - **<a href="https://clearfetch.dev" target="_blank" rel="noopener noreferrer">ClearFetch MCP</a>** `Vendor` `TypeScript` — Unblocked web scraping and token-optimized Markdown reader with residential anti-bot challenge bypass. (<a href="https://github.com/zenkdom/clearfetch" target="_blank" rel="noopener noreferrer">source</a>)  
   `scraping` `web` `markdown` `anti-bot`
 - **<a href="https://apps.xfeixie.com/cliplink/" target="_blank" rel="noopener noreferrer">ClipLink MCP</a>** `TypeScript` — Turn authorized Douyin and WeChat Channels share links into downloadable MP4 files and return a direct media URL.  
