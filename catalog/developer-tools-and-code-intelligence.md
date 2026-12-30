@@ -4,7 +4,7 @@
 
 Repositories, CI/CD, observability, and coding workflows for software teams.
 
-201 servers.
+202 servers.
 
 - **<a href="https://github.com/harness/mcp-server" target="_blank" rel="noopener noreferrer">Harness MCP Server</a>** `Vendor` `TypeScript` — Official Harness.io MCP server for CI/CD pipelines, deployments, GitOps, and platform engineering workflows.  
   `harness` `cicd` `devops`
@@ -254,6 +254,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `diagnostics` `api` `auth` `webhooks` `remote`
 - **<a href="https://github.com/neomundi-io/neomundi-measurement-mcp" target="_blank" rel="noopener noreferrer">NeoMundi Measurement MCP</a>** `Vendor` `JavaScript` — MCP server for measuring AI application responses and returning structured observations through the hosted NeoMundi measurement API.  
   `observability` `evaluation` `measurement`
+- **<a href="https://global-utils.com/en/mcp-inspector" target="_blank" rel="noopener noreferrer">NerdKit MCP</a>** `Vendor` `JavaScript` — Local stdio MCP server and browser inspector for scrubbing HAR 1.2 secrets, analyzing PostgreSQL EXPLAIN JSON hotspots, sizing local LLM GPU VRAM, and linting mcp.json configurations. (<a href="https://github.com/JangYS0/nerdkit-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `har` `postgresql` `llm-vram` `mcp-inspector`
 - **<a href="https://github.com/Ibunao/codex-reset-data" target="_blank" rel="noopener noreferrer">NextReset MCP</a>** `Python` — Read-only local stdio MCP server for Codex reset status, event history and source evidence, using the public NextReset API with no key.  
   `codex` `reset-status` `read-only` `local`
 - **<a href="https://github.com/nicelydoneapp/mcp" target="_blank" rel="noopener noreferrer">Nicelydone</a>** `Vendor` `Other` — Search web app screens, UI elements, and user flows for design research. Requires Nicelydone Premium.  
