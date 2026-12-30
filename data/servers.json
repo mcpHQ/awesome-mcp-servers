@@ -21058,6 +21058,32 @@
     "backing": "vendor"
   },
   {
+    "name": "Altworthy",
+    "url": "https://altworthy.com/agents",
+    "description": "Find alternatives to Big Tech apps and compare software ownership, licensing and pricing with dated sources.",
+    "category": "browsers-search-and-web-automation",
+    "language": "Rust",
+    "provider": "Altworthy",
+    "tags": [
+      "software",
+      "search",
+      "ownership",
+      "alternatives"
+    ],
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://altworthy.com/mcp"
+    },
+    "auth": [
+      "none",
+      "oauth"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Patzer",
     "url": "https://github.com/SikamikanikoBG/patzer",
     "description": "Read-only local MCP server for a self-hosted Patzer instance: list your saved chess games, read game details with the bundled Stockfish analysis, and fetch an existing review.",

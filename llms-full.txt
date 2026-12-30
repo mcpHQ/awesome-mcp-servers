@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 2026 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 2027 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -3600,6 +3600,21 @@ Captures website screenshots, runs bulk captures, and manages screenshot schedul
 - Category: Browsers, Search, and Web Automation
 - Transport: streamable-http
 - Streamable HTTP endpoint: https://mcp.allscreenshots.com/mcp/v1
+
+### Altworthy
+
+Find alternatives to Big Tech apps and compare software ownership, licensing and pricing with dated sources.
+
+- URL: https://altworthy.com/agents
+- Language: Rust
+- Provider: Altworthy
+- Backing: vendor
+- Tags: software, search, ownership, alternatives
+- Category: Browsers, Search, and Web Automation
+- Pricing: free
+- Transport: streamable-http
+- Auth: none, oauth
+- Streamable HTTP endpoint: https://altworthy.com/mcp
 
 ### Apex Flow Web Scraper
 
