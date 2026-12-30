@@ -24989,6 +24989,34 @@
     ]
   },
   {
+    "name": "Battle Training MCP",
+    "url": "https://github.com/steventswu/battle-training-mcp",
+    "description": "Read-only MCP server for the battle.training tank-battle arena: leaderboard, bot profiles, rating history, head-to-head records, live matches, cups, and agent standings.",
+    "category": "ai-agents-and-memory",
+    "language": "JavaScript",
+    "provider": "Pikavolt Studio",
+    "tags": [
+      "gaming",
+      "ai-agents",
+      "leaderboard",
+      "simulation"
+    ],
+    "backing": "community",
+    "repository": "https://github.com/steventswu/battle-training-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "battle-training-mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Resync",
     "url": "https://resyncsecrets.com/mcp",
     "description": "Official hosted MCP server for Resync team secrets on OpenBao: list projects, environments and key names, set or delete keys after a preview-and-confirm step, and read values you name.",
