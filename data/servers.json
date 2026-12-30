@@ -18899,6 +18899,35 @@
     "backing": "vendor"
   },
   {
+    "name": "FlashAlpha",
+    "url": "https://flashalpha.com/docs/mcp",
+    "description": "Options analytics over MCP: gamma, delta, vanna and charm exposure, key levels, max pain, volatility surfaces, Greeks, options flow and historical replay for US equities and ETFs, plus CME futures.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "FlashAlpha",
+    "tags": [
+      "options",
+      "gex",
+      "volatility",
+      "market-data",
+      "remote"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/FlashAlpha-lab/flashalpha-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://lab.flashalpha.com/mcp-oauth"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "Scriptsold",
     "url": "https://scriptsold.com/scan/",
     "description": "Checks whether a third-party API has shut down, is scheduled to end, moved or is deprecated, with the date and the vendor notice, and lists replacements and rewrites dead calls; keyless remote server.",

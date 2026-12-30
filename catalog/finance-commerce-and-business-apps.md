@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-447 servers.
+448 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -334,6 +334,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `crm` `contacts` `sales` `oauth` `remote`
 - **<a href="https://fivesocket.com/mcp" target="_blank" rel="noopener noreferrer">FiveSocket MT5</a>** `Vendor` `TypeScript` — Hosted MetaTrader 5 MCP server and REST API: read balances, positions, history and candles on any MT5 broker, place orders (opt-in), no Windows needed. Read-only endpoint available. (<a href="https://github.com/fivesocket/mt5-mcp-server" target="_blank" rel="noopener noreferrer">source</a>)  
   `trading` `forex` `metatrader` `remote`
+- **<a href="https://flashalpha.com/docs/mcp" target="_blank" rel="noopener noreferrer">FlashAlpha</a>** `Vendor` `Other` — Options analytics over MCP: gamma, delta, vanna and charm exposure, key levels, max pain, volatility surfaces, Greeks, options flow and historical replay for US equities and ETFs, plus CME futures. (<a href="https://github.com/FlashAlpha-lab/flashalpha-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `options` `gex` `volatility` `market-data` `remote`
 - **<a href="https://flightseatmap.com/mcp" target="_blank" rel="noopener noreferrer">Flight Seatmap</a>** `Vendor` `Other` — Seat maps, seat ratings, traveller reviews and seat alerts for 100+ airlines, as a hosted remote MCP server.  
   `travel` `flights` `seat-map` `aviation`
 - **<a href="https://floristdrop.com/connect" target="_blank" rel="noopener noreferrer">FloristDrop</a>** `Vendor` `Other` — Same-day local flower delivery arranged directly with top-rated neighborhood florists. (<a href="https://github.com/IRL-MCPs/florist-drop-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
