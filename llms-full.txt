@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 2026 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 2027 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -2510,6 +2510,23 @@ Control macOS and Windows desktops, including remote Windows over SSH, using acc
 - Backing: community
 - Tags: computer-use, desktop-automation, jev, macos, windows
 - Category: Developer Tools and Code Intelligence
+
+### Reify Engine MCP
+
+29-tool stdio MCP server for Reify v0.3.0, a deterministic C++23 3D game engine with causal pixel inspection, replay diffing, and verification gates.
+
+- URL: https://reify-engine.dev/docs/
+- Language: Python
+- Provider: Reify Engine
+- Backing: vendor
+- Tags: gamedev, cpp, determinism, simulation, 3d
+- Category: Developer Tools and Code Intelligence
+- Repository: https://github.com/reify-engine/reify
+- License: Apache-2.0
+- Pricing: free
+- Transport: stdio
+- Auth: none
+- Install: python3 adapters/mcp/reify_mcp_server.py
 
 ### ReMCP
 
