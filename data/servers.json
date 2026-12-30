@@ -22758,6 +22758,30 @@
     "backing": "vendor"
   },
   {
+    "name": "Agent Parts",
+    "url": "https://agentparts.dev/data/mcp/",
+    "description": "Find AI development tools by interface and check which MCP clients support Streamable HTTP and OAuth using dated links to publisher documentation.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "JavaScript",
+    "provider": "Agent Parts",
+    "tags": [
+      "directory",
+      "discovery",
+      "devtools",
+      "remote"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://agentparts.dev/api/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "AI K-Stock Data (aikstockdata)",
     "url": "https://aikstockdata.com/en/mcp",
     "description": "Free hosted MCP server for Korean listed companies on KOSPI, KOSDAQ and KONEX: settled closing prices, DART filings with receipt timestamps, periodic earnings, and daily price history. No sign-up or API key.",
