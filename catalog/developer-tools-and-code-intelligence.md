@@ -4,7 +4,7 @@
 
 Repositories, CI/CD, observability, and coding workflows for software teams.
 
-201 servers.
+202 servers.
 
 - **<a href="https://github.com/harness/mcp-server" target="_blank" rel="noopener noreferrer">Harness MCP Server</a>** `Vendor` `TypeScript` — Official Harness.io MCP server for CI/CD pipelines, deployments, GitOps, and platform engineering workflows.  
   `harness` `cicd` `devops`
@@ -36,6 +36,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `pricing` `llm` `cost` `litellm`
 - **<a href="https://aiscentmcp.com" target="_blank" rel="noopener noreferrer">AiSCent</a>** `Vendor` `TypeScript` — App Store release assistant for AI clients: App Store Connect metadata, localization, screenshots, StoreKit and readiness checks.  
   `app-store` `ios` `localization` `screenshots`
+- **<a href="https://aivoicedb.com/mcp" target="_blank" rel="noopener noreferrer">AIVoiceDB</a>** `Vendor` `TypeScript` — Looks up ElevenLabs voice IDs, finds replacements for Default voices expiring December 31, 2026, and compares 16 Voice Library voices by measured speaking rate, with no key and no speech generation.  
+  `elevenlabs` `voice` `text-to-speech` `migration` `remote`
 - **<a href="https://animate4me.com/api.html#mcp" target="_blank" rel="noopener noreferrer">Animate4Me</a>** `Vendor` `Python` — Official hosted MCP server for Animate4Me: turn your picture into a ready Spine 2D animation, edit it in plain words, split a one-piece picture into moving parts, and save the Spine files into your project.  
   `spine` `animation` `2d` `game-dev` `remote`
 - **<a href="https://github.com/Lyl101010/antigravity-codex-monitor" target="_blank" rel="noopener noreferrer">Antigravity Codex Monitor</a>** `Python` — Dispatch and steer local Codex CLI and DeepSeek Harness tasks from the Antigravity side panel, with live progress.  

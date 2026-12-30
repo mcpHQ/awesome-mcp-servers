@@ -50918,5 +50918,31 @@
       "none"
     ],
     "backing": "vendor"
+  },
+  {
+    "name": "AIVoiceDB",
+    "url": "https://aivoicedb.com/mcp",
+    "description": "Looks up ElevenLabs voice IDs, finds replacements for Default voices expiring December 31, 2026, and compares 16 Voice Library voices by measured speaking rate, with no key and no speech generation.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "TypeScript",
+    "provider": "AIVoiceDB",
+    "tags": [
+      "elevenlabs",
+      "voice",
+      "text-to-speech",
+      "migration",
+      "remote"
+    ],
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://aivoicedb.com/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
   }
 ]
