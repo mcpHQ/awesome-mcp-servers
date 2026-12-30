@@ -24383,6 +24383,30 @@
     ]
   },
   {
+    "name": "Manina MCP",
+    "url": "https://github.com/Manina-AI/manina",
+    "description": "MCP server that lets an AI agent operate a real iPhone or Android phone.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "TypeScript",
+    "provider": "Manina AI",
+    "tags": [
+      "iphone",
+      "android",
+      "mobile",
+      "phone-automation"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/Manina-AI/manina",
+    "license": "source-available",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "manina",
+      "package": "mcp"
+    }
+  },
+  {
     "name": "Van Born Labs",
     "url": "https://vanbornlabs.com/products/mcp/",
     "description": "Pay-per-call data and safety APIs for AI agents: web and SEO audits, domain and email checks, sanctions and company screening, document OCR, prompt screening and on-chain safety, paid in x402 USDC or prepaid credits.",

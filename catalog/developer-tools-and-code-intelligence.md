@@ -4,7 +4,7 @@
 
 Repositories, CI/CD, observability, and coding workflows for software teams.
 
-201 servers.
+202 servers.
 
 - **<a href="https://github.com/harness/mcp-server" target="_blank" rel="noopener noreferrer">Harness MCP Server</a>** `Vendor` `TypeScript` — Official Harness.io MCP server for CI/CD pipelines, deployments, GitOps, and platform engineering workflows.  
   `harness` `cicd` `devops`
@@ -222,6 +222,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `agents-md` `prompts` `ai-rules`
 - **<a href="https://github.com/bulutarkan/mac-mcp" target="_blank" rel="noopener noreferrer">Mac MCP</a>** `Python` — Local-first macOS MCP server for controlling browser tabs, Mac apps, files and terminal.  
   `macos` `browser-automation` `desktop-automation` `agents` `local`
+- **<a href="https://github.com/Manina-AI/manina" target="_blank" rel="noopener noreferrer">Manina MCP</a>** `Vendor` `TypeScript` — MCP server that lets an AI agent operate a real iPhone or Android phone.  
+  `iphone` `android` `mobile` `phone-automation`
 - **<a href="https://github.com/luminous8/maxibestof-mcp" target="_blank" rel="noopener noreferrer">MaxiBestOf</a>** `Vendor` `Other` — Search website designs, UI sections, fonts, palettes, and design profiles. Requires MaxiBestOf Pro.  
   `design` `websites` `fonts` `remote` `oauth`
 - **<a href="https://github.com/A7mdMe/mcp-production-kit" target="_blank" rel="noopener noreferrer">MCP Production Kit</a>** `TypeScript` — Enterprise TypeScript starter kit for building production MCP servers with dual stdio/SSE transports, SSRF defense, memory store, and Docker support.  

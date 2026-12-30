@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 2026 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 2027 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -1969,6 +1969,20 @@ Local-first macOS MCP server for controlling browser tabs, Mac apps, files and t
 - Backing: community
 - Tags: macos, browser-automation, desktop-automation, agents, local
 - Category: Developer Tools and Code Intelligence
+
+### Manina MCP
+
+MCP server that lets an AI agent operate a real iPhone or Android phone.
+
+- URL: https://github.com/Manina-AI/manina
+- Language: TypeScript
+- Provider: Manina AI
+- Backing: vendor
+- Tags: iphone, android, mobile, phone-automation
+- Category: Developer Tools and Code Intelligence
+- License: source-available
+- Transport: stdio
+- Install: manina mcp
 
 ### MaxiBestOf
 
