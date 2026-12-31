@@ -113,6 +113,20 @@
           "enum": ["stdio", "streamable-http", "sse"]
         }
       },
+      "npxSetup": {
+        "description": "One-time npx installer that writes a client's configuration. Only for local listings without a static launch command.",
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["client", "tarball", "instructions"],
+        "properties": {
+          "client": { "type": "string", "minLength": 1, "maxLength": 40 },
+          "tarball": {
+            "type": "string",
+            "pattern": "^https:\/\/github\\.com/[A-Za-z0-9-]+/[A-Za-z0-9._-]+/releases/download/v?[0-9]+\\.[0-9]+\\.[0-9]+/[A-Za-z0-9._-]+\\.tgz$"
+          },
+          "instructions": { "type": "string", "minLength": 1, "maxLength": 300 }
+        }
+      },
       "install": {
         "description": "Command a local client can run. Omit unless the command is known. Package managers also need a package name.",
         "type": "object",

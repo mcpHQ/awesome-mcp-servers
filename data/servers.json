@@ -9523,6 +9523,11 @@
     "repository": "https://github.com/xiaokillua/chrome-mcp-bridge",
     "license": "MIT",
     "pricing": "free",
+    "npxSetup": {
+      "client": "Codex",
+      "tarball": "https://github.com/xiaokillua/chrome-mcp-bridge/releases/download/v0.2.0/chrome-mcp-bridge-0.2.0.tgz",
+      "instructions": "Requires Node.js 24+, Chrome 125+ and Codex. This installs the helper and updates your Codex configuration. Load and pair the extension in Chrome, keep the pairing string private, then restart Codex."
+    },
     "transport": [
       "stdio",
       "streamable-http"
