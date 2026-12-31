@@ -16423,6 +16423,32 @@
     "backing": "vendor"
   },
   {
+    "name": "WhatsCook",
+    "url": "https://whatscook.app/ai-meal-planner",
+    "description": "Search a household's saved recipes, plan meals for chosen days, save new recipes and manage the shared shopping list; hosted, with OAuth sign-in to a WhatsCook account.",
+    "category": "communication-and-productivity",
+    "language": "JavaScript",
+    "provider": "WhatsCook",
+    "tags": [
+      "recipes",
+      "meal-planning",
+      "shopping-list",
+      "cooking"
+    ],
+    "repository": "https://github.com/malupp-com/whatscook-mcp",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.whatscook.app"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Ollama MCP Bridge",
     "url": "https://github.com/jaspertvdm/mcp-server-ollama-bridge",
     "description": "Run local Llama, Mistral, and Qwen models via Ollama through MCP.",
