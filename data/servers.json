@@ -29113,6 +29113,34 @@
     "backing": "vendor"
   },
   {
+    "name": "NodeHelix",
+    "url": "https://nodehelix.io/lp/mcp-server-setup",
+    "description": "Deploy and manage VPS servers, firewall rules and snapshots, create images and video, and run chat models from one prepaid account. Destructive actions are off until you allow them.",
+    "category": "cloud-and-infrastructure",
+    "language": "Python",
+    "provider": "NodeHelix",
+    "tags": [
+      "cloud",
+      "vps",
+      "ai-models",
+      "remote",
+      "oauth"
+    ],
+    "repository": "https://github.com/MetatechID/nodehelix-mcp",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://nodehelix.io/mcp"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Selvedge",
     "url": "https://github.com/masondelan/selvedge",
     "description": "Local SQLite decision memory for coding agents to save and retrieve rationale, rejected approaches, and entity history.",

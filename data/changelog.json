@@ -141,6 +141,10 @@
         "backing": "vendor"
       },
       {
+        "name": "NodeHelix",
+        "backing": "vendor"
+      },
+      {
         "name": "Offhand MCP",
         "backing": "vendor"
       },

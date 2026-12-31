@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 2026 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 2027 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -574,6 +574,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Network Sketcher](https://github.com/cisco-open/network-sketcher): Local-first MCP server for AI-driven network design, L1/L2/L3 topology diagrams, device tables, and AI Context generation. (Python, vendor)
 - [NKS Zabbix MCP](https://github.com/nks-hub/zabbix-mcp): Query Zabbix host groups, hosts, problems, triggers and metric history, and acknowledge, suppress or close events, authenticating with an API token or a username and password. (TypeScript)
 - [NoctHost MCP server](https://nocthost.com/docs/mcp): Create, list, and destroy hourly-billed cloud servers on Hetzner, Vultr, DigitalOcean, and Linode from one NoctHost account. (TypeScript, vendor)
+- [NodeHelix](https://nodehelix.io/lp/mcp-server-setup): Deploy and manage VPS servers, firewall rules and snapshots, create images and video, and run chat models from one prepaid account. Destructive actions are off until you allow them. (Python, vendor)
 - [NodeRings](https://docs.noderings.com/docs/client-guides/mcp): Discover, deploy and manage compute from independent hosting providers through one API. (TypeScript, vendor)
 - [omnivm](https://github.com/SalyyS1/omnivm): MCP server for provisioning hardware-isolated scale-to-zero Linux microVMs on Cloud Hypervisor and KVM, with single-file JSON configuration, snapshot-based fast boot, cgroup v2 quotas, and ephemeral AI sandbox lifecycle. (Go)
 - [Owbase](https://docs.owbase.dev/get-started/chat-mcp/): Official hosted MCP server for Owbase: operate projects from an AI chat, including database tables and rows, users, storage, functions, sites, custom domains, redirects, protection and professional email. (TypeScript, vendor)
