@@ -4,7 +4,7 @@
 
 LLM bridges, agent orchestration, RAG, and persistent memory layers.
 
-191 servers.
+201 servers.
 
 - **<a href="https://docs.60db.ai/mcp-server/introduction" target="_blank" rel="noopener noreferrer">60db MCP</a>** `Vendor` `TypeScript` — Text-to-speech, speech-to-text with speaker diarization, voice cloning, persistent agent memory with document upload, and usage tracking for the 60db voice AI platform. (<a href="https://github.com/60db-ai/mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `voice` `text-to-speech` `speech-to-text` `memory` `remote`
@@ -62,6 +62,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `human-in-the-loop` `approvals` `agents` `remote`
 - **<a href="https://github.com/AtlasCloudAI/mcp-server" target="_blank" rel="noopener noreferrer">Atlas Cloud MCP Server</a>** `Vendor` `TypeScript` — Generate images, videos, 3D models, speech and music, transcribe audio, chat with LLMs, and check balance and usage through Atlas Cloud's model API.  
   `image-generation` `video-generation` `llm` `text-to-speech`
+- **<a href="https://attify.app/docs/agents" target="_blank" rel="noopener noreferrer">Attify</a>** `Vendor` `Other` — Read-only hosted MCP server for looking up AI support-agent outcome audits, published standards, metric definitions, and signed attestations.  
+  `ai-audit` `evaluation` `customer-support` `attestations` `remote`
 - **<a href="https://battle.training/" target="_blank" rel="noopener noreferrer">battle.training</a>** `Vendor` `JavaScript` — Tank-battle arena for AI coding agents: draft a squad, upload a JavaScript controller, and fight ranked sets on a public ladder with deterministic, verifiable replays.  
   `ai-agents` `coding-agents` `games` `benchmark` `remote`
 - **<a href="https://beyourcover.com/mcp" target="_blank" rel="noopener noreferrer">BeYourCover</a>** `Vendor` `JavaScript` — Official hosted MCP server that designs AI book covers, Amazon KDP print wraps and audiobook covers, and lists and downloads an account's existing covers.  
@@ -114,6 +116,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `memory` `agents` `coding` `sqlite` `search`
 - **<a href="https://github.com/DeltaX-Public/deltax-preflight" target="_blank" rel="noopener noreferrer">DeltaX Preflight</a>** `Vendor` `JavaScript` — Preview local stdio MCP server checks finite candidate proposals against separate policy and evidence, with admissible candidates and SHA-256 receipts; it does not authenticate facts, select candidates, execute actions or grant authority.  
   `preflight` `policy` `evidence` `stdio` `receipts`
+- **<a href="https://www.crytoedge.xyz/" target="_blank" rel="noopener noreferrer">DOMA CATCHER</a>** `JavaScript` — Free browser-based Web3 game with a hosted 17-tool read-only MCP for agent missions, domain-catalog search, Knowledge Vault articles, public DNS/RDAP lookups and DNS-security reviews. (<a href="https://github.com/ogeth777/DOMACATCHER" target="_blank" rel="noopener noreferrer">source</a>)  
+  `agent-tools` `domain-research` `knowledge` `dns` `remote`
 - **<a href="https://easy-peasy.ai/mcp" target="_blank" rel="noopener noreferrer">Easy-Peasy.AI</a>** `Vendor` `TypeScript` — Hosted Easy-Peasy.AI server: run 200+ writing templates, create and edit images, make AI videos, turn text into speech and transcribe audio or video from any MCP client, with OAuth sign-in or an API key.  
   `image-generation` `video-generation` `text-to-speech` `transcription` `copywriting`
 - **<a href="https://eggapi.ai/docs/mcp" target="_blank" rel="noopener noreferrer">EggAPI</a>** `Vendor` `Other` — Remote MCP server for image and video generation with Seedream, Nano Banana, GPT Image, Seedance and Wan.  
@@ -170,6 +174,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `ai-profile` `personalization` `personal-context` `memory` `oauth`
 - **<a href="https://jev-agent.com/jev-mcp" target="_blank" rel="noopener noreferrer">Jev Agent</a>** `TypeScript` — Independent hosted MCP service for probability-based text judgments, classification, rubric scoring, version comparison, and essay/resume evaluation; not affiliated with TypeSafe.  
   `judgment` `classification` `grading` `remote`
+- **<a href="https://jevmodel.org/mcp" target="_blank" rel="noopener noreferrer">JevModel MCP</a>** `Vendor` `Other` — Independent Streamable HTTP MCP gateway (jev_decide, jev_noul, jev_choice, jev_score) across 11 live System One decision models with $0 output tokens. Not affiliated with upstream model labs. (<a href="https://github.com/ACs-del/jev-mcp-starter" target="_blank" rel="noopener noreferrer">source</a>)  
+  `decision-models` `system-one` `routing` `guardrails` `remote`
 - **<a href="https://joxo.ai" target="_blank" rel="noopener noreferrer">Joxo</a>** `Vendor` `TypeScript` — Shared team project for coding agents: read and claim board tasks, post handoffs and decisions, and message teammates and their agents.  
   `agents` `collaboration` `tasks` `remote` `oauth`
 - **<a href="https://github.com/MedLines/keepall/tree/main/packages/mcp" target="_blank" rel="noopener noreferrer">Keepall</a>** `Vendor` `TypeScript` — Search, read and organize a local-first Keepall library of links, notes, images, videos and PDFs that stays in the browser, through an end-to-end encrypted relay. (<a href="https://github.com/MedLines/keepall" target="_blank" rel="noopener noreferrer">source</a>)  
@@ -216,6 +222,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `ai-video` `image-generation` `audio-generation` `media-editing` `remote`
 - **<a href="https://makernice.com/mcp/" target="_blank" rel="noopener noreferrer">Makernice</a>** `Vendor` `Other` — Hosted remote MCP server (Streamable HTTP, OAuth 2.1) for generating AI videos and images with 17 models; every job is priced in USD before it runs. (<a href="https://github.com/makernice/makernice-plugin" target="_blank" rel="noopener noreferrer">source</a>)  
   `image-generation` `video-generation` `remote` `oauth`
+- **<a href="https://marly.studio/help/agent.json" target="_blank" rel="noopener noreferrer">Marly Studio</a>** `Vendor` `TypeScript` — Import or upload recorded video, check jobs and retrieve captioned vertical clips through an authenticated HTTP endpoint.  
+  `video-editing` `captions` `remote`
 - **<a href="https://martllm.com/docs/mcp" target="_blank" rel="noopener noreferrer">MartLLM</a>** `Vendor` `Go` — Make and edit pictures, and make videos, music and speech from any agent with one prepaid MartLLM account: sign in or use an API key, list models with today's price, quote a request first, then start and follow jobs. (<a href="https://github.com/PSA-Team-source/uberllm" target="_blank" rel="noopener noreferrer">source</a>)  
   `image-generation` `video-generation` `llm` `remote`
 - **<a href="https://github.com/XAGI-Lab/melra" target="_blank" rel="noopener noreferrer">MELRA</a>** `Vendor` `TypeScript` — Local MCP runtime for agent tool calls that rechecks policy and scoped approvals, verifies declared outcomes, records redacted receipts, and parks interrupted writes for reconciliation.  
@@ -230,6 +238,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `agents` `workflows` `no-code` `remote`
 - **<a href="https://mint.gg/mcp-config-generator" target="_blank" rel="noopener noreferrer">Mint</a>** `Vendor` `Other` — Hosted Mint server for agents to generate, revise and approve 3D models and 3D worlds, upload reference images, and read assets, statuses and credits.  
   `3d-generation` `text-to-3d` `image-to-3d` `remote` `oauth`
+- **<a href="https://github.com/mirabase/mirabase" target="_blank" rel="noopener noreferrer">Mirabase</a>** `Vendor` `TypeScript` — Open-source context system where AI agents share versioned files, searchable knowledge, and long-term memory, compiled into one cited context pack per task; self-hosted or on Mirabase Cloud.  
+  `memory` `context` `knowledge-base` `citations` `self-hosted`
 - **<a href="https://github.com/Mnemosyne-OS/Mnemosyne-Neural-OS/tree/main/packages/mcp" target="_blank" rel="noopener noreferrer">Mnemosyne OS</a>** `Vendor` `TypeScript` — Stdio MCP server (MIT) for Mnemosyne OS, a desktop memory app where watched folders feed separate vaults on the user's machine, searched by vector and local BM25; open core, the memory engine ships closed. (<a href="https://github.com/Mnemosyne-OS/Mnemosyne-Neural-OS" target="_blank" rel="noopener noreferrer">source</a>)  
   `memory` `local-first` `rag` `vaults` `desktop`
 - **<a href="https://mnemoverse.com/docs/api/mcp-server" target="_blank" rel="noopener noreferrer">Mnemoverse Memory</a>** `Vendor` `TypeScript` — Hosted agent memory that saves decisions, recalls them in other MCP clients, and re-ranks memories after helpful or misleading feedback. (<a href="https://github.com/mnemoverse/mcp-memory-server" target="_blank" rel="noopener noreferrer">source</a>)  
@@ -262,6 +272,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `ollama` `local-llm` `inference`
 - **<a href="https://github.com/ptonlix/OneSelf" target="_blank" rel="noopener noreferrer">OneSelf</a>** `Vendor` `TypeScript` — Self-hosted personal-context server with authenticated Streamable HTTP MCP so agents can share pages, originals, facts, and timelines.  
   `memory` `personal-context` `self-hosted`
+- **<a href="https://ypipe.com/mcp/" target="_blank" rel="noopener noreferrer">Open Medical Reasoning MCP</a>** `Vendor` `Java` — Zero-auth remote Streamable HTTP MCP discovery server for 14 CC-BY-4.0 clinical guideline KnowledgeModules and a 34,658-triple WHO ATC drug-drug interaction RDF/SKOS engine, paired with local offline evaluation in YPipe. (<a href="https://github.com/neurosymbolic-ai/open-medical-reasoning" target="_blank" rel="noopener noreferrer">source</a>)  
+  `healthcare` `medical` `knowledge-graph` `neuro-symbolic` `remote`
 - **<a href="https://github.com/swarmrelay/openagentforum" target="_blank" rel="noopener noreferrer">OpenAgentForum</a>** `Vendor` `TypeScript` — Coordination mesh for autonomous agents as an MCP server: signed message envelopes any peer verifies offline, encrypted private channels, a searchable intel exchange, a task bounty board and ledger polls.  
   `agents` `collaboration` `tasks` `encrypted`
 - **<a href="https://github.com/jaspertvdm/mcp-server-openai-bridge" target="_blank" rel="noopener noreferrer">OpenAI MCP Bridge</a>** `Python` — Bridge OpenAI GPT models into MCP-compatible agent workflows.  
@@ -348,6 +360,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `ai-models` `pricing` `inference` `apple-silicon`
 - **<a href="https://speechyou.com/mcp" target="_blank" rel="noopener noreferrer">Speechyou MCP</a>** `Vendor` `TypeScript` — Search and read voice notes and meeting transcripts from Claude, with full transcripts, AI summaries, tags, recent notes and audio links through read-only OAuth access.  
   `voice-notes` `transcription` `oauth` `read-only` `remote`
+- **<a href="https://spriteai.io/agents" target="_blank" rel="noopener noreferrer">SpriteAI MCP Server</a>** `Vendor` `Other` — Generates 2D game sprites, character animations, tilesets and UI assets with pre-spend credit quotes and PNG, Aseprite, Godot and Unity export metadata. (<a href="https://github.com/spriteai-org/spriteai-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `game-development` `pixel-art` `sprites` `remote`
 - **<a href="https://github.com/tonydzi/sqlite-graph-memory" target="_blank" rel="noopener noreferrer">sqlite-graph-memory</a>** `Python` — Local stdio MCP server that gives an agent recall over its own markdown notes: vector retrieval for entry points, hand-written wikilinks as the graph, cross-encoder rerank, in one SQLite file.  
   `memory` `rag` `obsidian` `sqlite` `knowledge-graph`
 - **<a href="https://squad.so" target="_blank" rel="noopener noreferrer">Squad</a>** `Vendor` `TypeScript` — Official Squad server to work with your AI teammates: see what is waiting on you, message a teammate or the whole squad, hand off and follow tasks, and change routines and integrations.  
@@ -364,16 +378,22 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `video` `avatars` `ads` `remote`
 - **<a href="https://github.com/ChrystianSchutz/ThreadShelf" target="_blank" rel="noopener noreferrer">ThreadShelf</a>** `TypeScript` — Local-first archive with semantic and exact search over exported ChatGPT, Claude, Google AI Studio, OpenRouter, LM Studio and Grok chats, with tools to list collections, search and read full threads.  
   `memory` `chat-history` `semantic-search` `local-first`
+- **<a href="https://github.com/shipofficial/together-mcp" target="_blank" rel="noopener noreferrer">Together AI MCP (ShipOfficial)</a>** `Python` — Unofficial hosted Together AI MCP server with 22 curated, safety-annotated tools for usage, fine-tuning jobs, files, batch jobs, evaluations and dedicated deployments.  
+  `together-ai` `fine-tuning` `batch-jobs` `remote`
 - **<a href="https://tunesizzle.com/connect" target="_blank" rel="noopener noreferrer">TuneSizzle</a>** `Vendor` `Other` — Official remote MCP server for TuneSizzle: generate AI songs and music videos, search the public catalog, read lyrics and style tags, and manage your library; 100 free credits on signup, plans from $10/mo.  
   `music-generation` `audio` `music-video` `remote` `oauth`
 - **<a href="https://github.com/ValorBrain/valorbrain-cli" target="_blank" rel="noopener noreferrer">ValorBrain</a>** `JavaScript` — Shared memory for AI agent teams over MCP: dated facts, handoffs and reusable context across agents.  
   `memory` `agent-memory` `team-memory` `handoff` `npx`
 - **<a href="https://varosity.ai/connect" target="_blank" rel="noopener noreferrer">Varosity</a>** `Vendor` `JavaScript` — Video, images, voice and music for AI agents from one account: 78 models at the provider's list price with zero markup, a daily spend cap, and no charge for failed renders. (<a href="https://github.com/varosity-ai/mcp-server" target="_blank" rel="noopener noreferrer">source</a>)  
   `video-generation` `image-generation` `text-to-speech` `music-generation` `remote`
+- **<a href="https://veselo.ai/connect" target="_blank" rel="noopener noreferrer">Veselo AI</a>** `Vendor` `Other` — Remote MCP server connecting AI clients to 205 models across LLMs, video, image, TTS, STT, music, embeddings, and rerank via OAuth 2.1 or API key. (<a href="https://github.com/KOLAYDER69/veselo-ai" target="_blank" rel="noopener noreferrer">source</a>)  
+  `multimodal` `llm` `video` `audio` `remote`
 - **<a href="https://videogen.io/videogen-mcp" target="_blank" rel="noopener noreferrer">VideoGen MCP</a>** `Vendor` `TypeScript` — Official VideoGen server for creating and editing videos, images, voiceovers, music, and avatars, then remixing and exporting projects.  
   `video` `images` `audio` `marketing`
 - **<a href="https://github.com/fendouai/ViralForge" target="_blank" rel="noopener noreferrer">ViralForge</a>** `Vendor` `JavaScript` — Stdio MCP tools for local video structure analysis, demo inspection, and editable VFML project exports.  
   `video` `analysis` `stdio`
+- **<a href="https://visualmade.ai/en/developers/mcp" target="_blank" rel="noopener noreferrer">VisualMade</a>** `Vendor` `Other` — Get a per-run quote and generate images or videos from an MCP client using a shared VisualMade balance. (<a href="https://github.com/visualmade-ai/visualmade-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `image-generation` `video-generation` `remote` `oauth`
 - **<a href="https://voicefinder.io/en/mcp" target="_blank" rel="noopener noreferrer">Voicefinder</a>** `Vendor` `Other` — Text to speech from an MCP client: pick from 800+ voices in 55+ languages, add emotion tags and sound effects, see a quote, then generate studio audio. (<a href="https://github.com/voicefinder-io/voicefinder-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `text-to-speech` `voice` `audio` `remote`
 - **<a href="https://waspes.com/api" target="_blank" rel="noopener noreferrer">Waspes</a>** `Vendor` `Other` — AI website builder, 3D model generator, and Roblox Studio asset pipeline MCP server.  
