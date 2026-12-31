@@ -229,6 +229,10 @@
         "backing": "vendor"
       },
       {
+        "name": "TowerGuard MCP",
+        "backing": "vendor"
+      },
+      {
         "name": "TraceKeel",
         "backing": "vendor"
       },
