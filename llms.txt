@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 2026 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 2027 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -526,6 +526,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Refto](https://refto.one/app/docs/for-agents): Search a local Mac library of images, PDFs, and saved web pages, inspect references, and organize them when write access is enabled. (Go, vendor)
 - [Relay MCP](https://relay.md/mcp): Read and edit existing Markdown notes in selected Relay Cloud folders connected to Obsidian. (Other, vendor)
 - [SEAL MCP](https://seal.net/docs/mcp): Transfer large files and secrets between people and AI agents through client-side encrypted, expiring handoffs. (TypeScript, vendor)
+- [Sealroom](https://sealroom.com/docs/developer/mcp): Hosted server for sharing confidential documents through protected links, running data rooms, collecting e-signatures and seeing who read which page. (TypeScript, vendor)
 - [ShareMyReport](https://sharemyreport.com/connect): Turn HTML reports, proposals, and styled Markdown documents into live tracked web pages. (Other, vendor)
 - [Signbee MCP Server](https://github.com/signbee/mcp): Send Markdown or PDF documents for two-party electronic signing with SHA-256 cryptographic audit certificates and OTP verification. (TypeScript, vendor)
 - [SmartDrugs](https://smartdrugs.com.br/desenvolvedores/): Independent evidence-based information platform on nootropics in Brazilian Portuguese, with public read-only access and optional community tools after Google sign-in, always with confirmation in the chat. (Other)
