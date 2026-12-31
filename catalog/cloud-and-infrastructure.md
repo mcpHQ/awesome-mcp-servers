@@ -4,7 +4,7 @@
 
 Manage cloud resources, deploy services, and operate infrastructure.
 
-63 servers.
+64 servers.
 
 - **<a href="https://www.12hpy.com/mcp?utm_source=mcphq&amp;utm_medium=list&amp;utm_campaign=listings-2026-11" target="_blank" rel="noopener noreferrer">12happy</a>** `Vendor` `TypeScript` — Manage 12happy uptime monitoring from an AI assistant: create monitors, read incidents, uptime and response times, and open maintenance windows. (<a href="https://github.com/12happyhq/12happy-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `uptime` `monitoring` `status` `incidents`
@@ -26,6 +26,8 @@ Manage cloud resources, deploy services, and operate infrastructure.
   `backup` `restore` `database` `remote`
 - **<a href="https://github.com/bestcloudcomputersbenchmarks/bcc-mcp" target="_blank" rel="noopener noreferrer">Best Cloud Computers</a>** `Vendor` `JavaScript` — Find a cloud server or VPS for an AI agent by CPU, RAM, disk, budget, and region, with sourced prices and test results.  
   `vps` `cloud` `benchmarks` `remote`
+- **<a href="https://chronovm.com/docs/mcp" target="_blank" rel="noopener noreferrer">ChronoVM</a>** `Vendor` `TypeScript` — Bare-metal AMD Zen 5 Linux 6.12 KVM microVM sandbox cloud for parallel AI agent swarms with live RAM+disk Merkle forks, 50 ms 3-way merge, live 32-vCPU scaling, and $0/hr idle freeze. (<a href="https://github.com/apenugon/chronovm" target="_blank" rel="noopener noreferrer">source</a>)  
+  `sandbox` `microvm` `kvm` `agent-swarms` `cloud`
 - **<a href="https://github.com/nops-io/clara-mcp" target="_blank" rel="noopener noreferrer">Clara by nOps</a>** `Vendor` `Other` — Official nOps FinOps assistant: query AWS, GCP and Azure cost and usage, Reserved Instance and Savings Plan performance, budgets, reports and anomalies over OAuth.  
   `finops` `cloud-cost` `aws` `remote`
 - **<a href="https://github.com/towardsthecloud/cloudburn" target="_blank" rel="noopener noreferrer">CloudBurn</a>** `Vendor` `TypeScript` — Read-only AWS cost analysis for Terraform, CloudFormation, and live AWS accounts through a local stdio MCP server.  

@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 2026 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 2027 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -7343,6 +7343,24 @@ Find a cloud server or VPS for an AI agent by CPU, RAM, disk, budget, and region
 - Auth: none
 - Verified: 2026-12-19
 - Streamable HTTP endpoint: https://mcp.bestcloudcomputers.com/mcp
+
+### ChronoVM
+
+Bare-metal AMD Zen 5 Linux 6.12 KVM microVM sandbox cloud for parallel AI agent swarms with live RAM+disk Merkle forks, 50 ms 3-way merge, live 32-vCPU scaling, and $0/hr idle freeze.
+
+- URL: https://chronovm.com/docs/mcp
+- Language: TypeScript
+- Provider: Medex Finance
+- Backing: vendor
+- Tags: sandbox, microvm, kvm, agent-swarms, cloud
+- Category: Cloud and Infrastructure
+- Repository: https://github.com/apenugon/chronovm
+- License: MIT
+- Pricing: freemium
+- Transport: streamable-http, stdio
+- Auth: none, api-key
+- Install: npx chronovm-mcp
+- Streamable HTTP endpoint: https://chronovm.com/mcp
 
 ### Clara by nOps
 
