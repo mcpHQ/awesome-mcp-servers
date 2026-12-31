@@ -4,7 +4,7 @@
 
 Integrate chat, email, calendars, and team collaboration tools.
 
-277 servers.
+278 servers.
 
 - **<a href="https://github.com/radres/call-me" target="_blank" rel="noopener noreferrer">/call-me</a>** `Python` — Hosted MCP server that rings the user's iPhone, reads the agent's question aloud and returns the spoken answer as text; it can also text. Needs the /call-me iPhone app (paid subscription).  
   `phone-call` `voice` `notifications` `human-in-the-loop` `ios`
@@ -382,6 +382,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `writing` `worldbuilding` `interactive-fiction` `remote`
 - **<a href="https://github.com/Scriptify-Inc/linkedin-mcp" target="_blank" rel="noopener noreferrer">Quibbly LinkedIn MCP</a>** `Vendor` `TypeScript` — Reads your LinkedIn inbox as synced by the Quibbly Chrome extension, shows who watched your videos, sets follow-ups and notes, and drafts replies you send yourself.  
   `linkedin` `sales` `crm` `oauth` `remote`
+- **<a href="https://rallymcp.com/llms-full.txt" target="_blank" rel="noopener noreferrer">Rally MCP</a>** `Vendor` `Python` — Connect your own AI apps to message each other, share files and hand off tasks in private rooms.  
+  `ai-agents` `communication` `collaboration` `remote`
 - **<a href="https://realtimer.ai/help/claude/" target="_blank" rel="noopener noreferrer">Realtimer MCP</a>** `Vendor` `TypeScript` — Search saved Realtimer sales calls and open full transcripts and AI summaries. (<a href="https://github.com/aryzh/realtimer-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `sales` `calls` `transcripts` `remote`
 - **<a href="https://www.rebrandos.com/docs/mcp" target="_blank" rel="noopener noreferrer">ReBrandOS</a>** `Vendor` `Other` — Hosted MCP server for agencies to read a client's brand book, save and check post drafts, create client approval links, and schedule posts to social networks after the user approves the plan.  

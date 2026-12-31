@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 2026 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 2027 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -10895,6 +10895,21 @@ Reads your LinkedIn inbox as synced by the Quibbly Chrome extension, shows who w
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://server.quibbly.co/mcp
+
+### Rally MCP
+
+Connect your own AI apps to message each other, share files and hand off tasks in private rooms.
+
+- URL: https://rallymcp.com/llms-full.txt
+- Language: Python
+- Provider: Rally
+- Backing: vendor
+- Tags: ai-agents, communication, collaboration, remote
+- Category: Communication and Productivity
+- Pricing: free
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://rallymcp.com/mcp
 
 ### Realtimer MCP
 
