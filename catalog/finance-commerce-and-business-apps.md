@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-447 servers.
+448 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -540,6 +540,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `crm` `home-services` `scheduling` `remote`
 - **<a href="https://neurohome.us/ai/" target="_blank" rel="noopener noreferrer">Neuro Home</a>** `Vendor` `JavaScript` — Hosted MCP server for booking home repair and handyman visits: describe or photograph the problem, see the matching service, pick an arrival window, then track, move or cancel the visit.  
   `home-services` `booking` `handyman` `remote`
+- **<a href="https://nexez.ai/agents" target="_blank" rel="noopener noreferrer">Nexez</a>** `Vendor` `TypeScript` — Hosted MCP server that lets agents search local business offers, read structured agent.json listings, and dry-run checkout or negotiation before buyer approval.  
+  `commerce` `booking` `checkout` `agentic-commerce`
 - **<a href="https://www.nexscope.ai/mcp-map?co-from=mcphq-awesome-mcp-servers" target="_blank" rel="noopener noreferrer">Nexscope</a>** `Vendor` `TypeScript` — Remote MCP and REST/OpenAPI for ecommerce product research across Amazon and other marketplaces, with self-serve API key trial credits then paid plans. (<a href="https://github.com/nexscope-ai/nexscope-ecommerce-api" target="_blank" rel="noopener noreferrer">source</a>)  
   `ecommerce` `amazon` `product-research` `remote`
 - **<a href="https://github.com/Tap-Giving/tap-giving-mcp" target="_blank" rel="noopener noreferrer">NFC Tap Builder by Tap.Giving</a>** `Vendor` `TypeScript` — A tool first: create print-ready NFC artwork proofs with correct vector art for organizations, free to take to any vendor, with no lock-in. Keyless pricing and quotes; ordering custom discs through Tap.Giving is an optional next step.  
