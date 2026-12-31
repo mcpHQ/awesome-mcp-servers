@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 2026 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 2027 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1129,6 +1129,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [China Snapshot](https://china-snapshot.com/docs/mcp/overview): Hosted read-only MCP server for China government publications, official indicator prints and platform attention, bilingual, each record with a first-party source URL. (Other, vendor)
 - [CipherHouse x402 Payer Classifier](https://x402.ratingplay.cc/lookup/?src=mcphq&utm_source=mcphq&utm_medium=directory&utm_campaign=x402-classifier): Read-only Base x402 seller lookup that estimates human, agent, script, and operator-test payer shares from public onchain USDC transfers. (Python, vendor)
 - [Clay to Instantly Smartlead Push MCP](https://github.com/mambalabsdev/mcp-clay-to-instantly-smartlead-push): Pushes enriched lead rows into an Instantly or Smartlead campaign with ICP score gating, deduplication and a zero-write dry run. (TypeScript, vendor)
+- [ClearCaption Company Jobs](https://github.com/Andrii2203/clearcaption-company-jobs): Searches open jobs on company career sites (Workday, Greenhouse, Lever, Ashby and more) and checks whether job links are still open, served as a remote MCP tool on Apify with your own Apify token. (Python, vendor)
 - [Clema](https://clema.ai/docs/mcp): Hosted MCP server for higher-ed institutional research teams to manage IR data request tickets and run read-only SQL on public IPEDS and College Scorecard data. (Other, vendor)
 - [CollegeSportsAPI](https://collegesportsapi.com): Division I football, men's and women's basketball and baseball: games, play-by-play, ratings and odds history. (Other, vendor)
 - [Company Identity Resolver MCP](https://github.com/mambalabsdev/mcp-company-identity-resolver): Resolve any combination of company name, domain, or LinkedIn URL into one canonical identity tuple with per-field and overall confidence scores, returned as flat Clay-ready JSON. (TypeScript, vendor)

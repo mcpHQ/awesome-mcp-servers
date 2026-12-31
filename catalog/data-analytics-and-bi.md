@@ -4,7 +4,7 @@
 
 Analytics platforms, monitoring, and business intelligence tooling.
 
-283 servers.
+284 servers.
 
 - **<a href="https://github.com/10ml-com/perfume-finder-mcp" target="_blank" rel="noopener noreferrer">10ML Perfume Finder</a>** `Vendor` `Other` — Free perfume knowledge for AI assistants: notes, accords and families for 6,000+ perfumes, similar scents and decant prices. Remote, read-only, no key.  
   `perfume` `fragrance` `reference-data` `remote`
@@ -92,6 +92,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `x402` `base` `usdc` `analytics` `payments`
 - **<a href="https://github.com/mambalabsdev/mcp-clay-to-instantly-smartlead-push" target="_blank" rel="noopener noreferrer">Clay to Instantly Smartlead Push MCP</a>** `Vendor` `TypeScript` — Pushes enriched lead rows into an Instantly or Smartlead campaign with ICP score gating, deduplication and a zero-write dry run.  
   `clay` `instantly` `smartlead` `apify` `mamba-labs`
+- **<a href="https://github.com/Andrii2203/clearcaption-company-jobs" target="_blank" rel="noopener noreferrer">ClearCaption Company Jobs</a>** `Vendor` `Python` — Searches open jobs on company career sites (Workday, Greenhouse, Lever, Ashby and more) and checks whether job links are still open, served as a remote MCP tool on Apify with your own Apify token.  
+  `jobs` `job-search` `recruiting` `apify` `remote`
 - **<a href="https://clema.ai/docs/mcp" target="_blank" rel="noopener noreferrer">Clema</a>** `Vendor` `Other` — Hosted MCP server for higher-ed institutional research teams to manage IR data request tickets and run read-only SQL on public IPEDS and College Scorecard data. (<a href="https://github.com/wilsonbright/clema-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `higher-education` `ipeds` `college-scorecard` `institutional-research` `sql`
 - **<a href="https://collegesportsapi.com" target="_blank" rel="noopener noreferrer">CollegeSportsAPI</a>** `Vendor` `Other` — Division I football, men's and women's basketball and baseball: games, play-by-play, ratings and odds history. (<a href="https://github.com/sports-data-hq/college-sports-mcp" target="_blank" rel="noopener noreferrer">source</a>)  

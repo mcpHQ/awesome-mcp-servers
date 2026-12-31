@@ -4382,6 +4382,33 @@
     "backing": "community"
   },
   {
+    "name": "ClearCaption Company Jobs",
+    "url": "https://github.com/Andrii2203/clearcaption-company-jobs",
+    "description": "Searches open jobs on company career sites (Workday, Greenhouse, Lever, Ashby and more) and checks whether job links are still open, served as a remote MCP tool on Apify with your own Apify token.",
+    "category": "data-analytics-and-bi",
+    "language": "Python",
+    "provider": "ClearCaption",
+    "tags": [
+      "jobs",
+      "job-search",
+      "recruiting",
+      "apify",
+      "remote"
+    ],
+    "repository": "https://github.com/Andrii2203/clearcaption-company-jobs",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com/?tools=clearcaption/company-jobs"
+    },
+    "auth": [
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Grafana MCP Server",
     "url": "https://github.com/grafana/mcp-grafana",
     "description": "Explore Grafana dashboards, alerts, and observability data.",
