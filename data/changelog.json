@@ -141,6 +141,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Nova by CIVAI",
+        "backing": "vendor"
+      },
+      {
         "name": "Offhand MCP",
         "backing": "vendor"
       },
