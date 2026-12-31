@@ -109,6 +109,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Linnex",
+        "backing": "vendor"
+      },
+      {
         "name": "Lobu",
         "backing": "vendor"
       },
