@@ -25480,6 +25480,35 @@
     "backing": "vendor"
   },
   {
+    "name": "Archify MCP",
+    "url": "https://github.com/tt-a1i/archify/blob/main/docs/mcp.md",
+    "description": "Zero-runtime-dependency Node.js local stdio MCP server for validating, rendering, comparing, and exporting interactive architecture diagrams and running local static code analysis across 8 languages.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "JavaScript",
+    "provider": "Community",
+    "tags": [
+      "diagrams",
+      "architecture",
+      "code-analysis",
+      "documentation",
+      "local"
+    ],
+    "backing": "community",
+    "repository": "https://github.com/tt-a1i/archify",
+    "license": "Apache-2.0",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "node",
+      "package": "archify/mcp/server.mjs"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "PrintDropHQ",
     "url": "https://printdrophq.com/connect",
     "description": "Preflight, print, and ship menus, flyers, posters, stickers, business cards, and booklets.",
