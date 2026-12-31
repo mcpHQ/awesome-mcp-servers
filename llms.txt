@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 2026 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 2027 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1281,6 +1281,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Proofsource](https://proofsource.co/docs/chatgpt-and-claude): Hosted AI visibility server: which buyer questions name your brand in ChatGPT, Perplexity, Claude and Google AI Overviews, competitors named instead, cited sources, and fix tracking. OAuth. (Go, vendor)
 - [Property How Much](https://www.propertyhowmuch.sg/mcp): Hosted MCP server with the sale prices of Singapore private condos and executive condos, from URA records: search, get, compare, resale profit and loss, and one unit's sales history. (TypeScript, vendor)
 - [Propheus Digital Atlas](https://propheus.com/digital-atlas/mcp): Real-world US location intelligence for AI agents across 20 tools: demographics, spending, livability, H3 spatial economics, places, drive/walk trade areas, lookalike areas, and site scorecards. (Python, vendor)
+- [Public Data Desk](https://github.com/Git2TheChoppa/public-data-desk-examples/tree/main/public-data-mcp): Local server for free searches of US federal contracts, grants, and healthcare providers, with optional paid public-data extraction through the user's Apify account. (JavaScript, vendor)
 - [Publication Cadence Tracker MCP](https://github.com/mambalabsdev/mcp-publication-cadence-tracker): Give it a company domain and it returns how much long-form work that company publishes per month and whether the rate is rising or falling, as flat Clay-ready JSON. (TypeScript, vendor)
 - [PuckAPI](https://puckapi.com): NHL play-by-play with rink coordinates, xG and goalie stats, plus AHL, PWHL and junior leagues, standings and sportsbook odds history. (JavaScript, vendor)
 - [Pulsix Intelligence](https://pulsixintelligence.ai/docs/mcp): Research US property ownership, sales, permits, assessments and hazard exposure using dated public records. (Python, vendor)
