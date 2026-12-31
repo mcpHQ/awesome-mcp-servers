@@ -1060,7 +1060,7 @@ Statically validates CLI commands before AI agents or CI run them: checks subcom
 - Pricing: free
 - Transport: stdio
 - Auth: none
-- Install: uvx git+https://github.com/MajidAsghariTabrizi/cmdproof
+- Install: uvx git+https://github.com/MajidAsghariTabrizi/cmdproof@81a92ebbca50adb5dab01932e68199a1827d7ac8
 
 ### cocoindex-code
 
