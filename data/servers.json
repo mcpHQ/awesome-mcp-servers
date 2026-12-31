@@ -25209,6 +25209,36 @@
     "pricing": "free"
   },
   {
+    "name": "CSVCloak",
+    "url": "https://github.com/jimmyhype/csvcloak-cli",
+    "description": "Local stdio MCP server and CLI that anonymizes bank CSV, TSV, and OFX/QFX/QBO files before LLM analysis and re-hydrates outputs strictly to disk with zero cloud PII exposure.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "Hype Support",
+    "tags": [
+      "finance",
+      "csv",
+      "privacy",
+      "pii",
+      "accounting"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/jimmyhype/csvcloak-cli",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "csvcloak"
+    },
+    "auth": [
+      "none"
+    ],
+    "verified": "2026-12-30"
+  },
+  {
     "name": "TxGuard",
     "url": "https://txguard.aiutino-sfida.workers.dev",
     "description": "Pre-sign transaction, EIP-712 signature, address/contract, and token security firewall for AI agents across 6 EVM chains + Solana with EIP-191 signed verdicts.",
