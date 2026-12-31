@@ -4,7 +4,7 @@
 
 Secrets, vulnerability scanning, authentication, and security operations.
 
-88 servers.
+89 servers.
 
 - **<a href="https://www.1password.dev/environments/mcp-server" target="_blank" rel="noopener noreferrer">1Password MCP Server</a>** `Vendor` `Other` — Official 1Password server for Developer Environments, secret names, and local .env mounts.  
   `secrets` `passwords` `vault`
@@ -84,6 +84,8 @@ Secrets, vulnerability scanning, authentication, and security operations.
   `compliance` `grc` `iso-27001` `soc-2` `remote`
 - **<a href="https://docs.kosa8.com/guides/cloud-mcp/" target="_blank" rel="noopener noreferrer">kosa8 Cloud MCP</a>** `Vendor` `Other` — Remote MCP server that runs agent code in sealed microVM sandboxes with host-enforced egress rules, secrets the sandbox never holds, snapshots, forks and a hash-chained audit log. (<a href="https://github.com/kosa8ai/kosa8-claude-plugin" target="_blank" rel="noopener noreferrer">source</a>)  
   `sandbox` `microvm` `code-execution` `zero-trust` `agents`
+- **<a href="https://liveapisec.com/docs#mcp" target="_blank" rel="noopener noreferrer">LiveAPISec</a>** `Vendor` `Python` — MCP server for the LiveAPISec Developer API: run and read API security scans, findings, CI verdicts, compliance and certificates. (<a href="https://github.com/LiveApiSec/liveapisec-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `security` `api-security` `scanner` `mcp`
 - **<a href="https://lodestarstamp.com" target="_blank" rel="noopener noreferrer">Lodestar Stamp</a>** `Vendor` `TypeScript` — Agent trust layer: a dated receipt on a named entity. REST lookup plus MCP discovery card. We attest; we do not approve the booking.  
   `trust` `receipts` `agents` `security`
 - **<a href="https://marioradar.com/docs" target="_blank" rel="noopener noreferrer">Mario Radar</a>** `Vendor` `Python` — Checks package versions for known flaws and malicious releases, sorts the updates to take first, and reports recent security alerts for an online service. (<a href="https://github.com/SimplibotAI/mario-plugin" target="_blank" rel="noopener noreferrer">source</a>)  
