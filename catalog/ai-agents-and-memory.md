@@ -4,7 +4,7 @@
 
 LLM bridges, agent orchestration, RAG, and persistent memory layers.
 
-201 servers.
+202 servers.
 
 - **<a href="https://docs.60db.ai/mcp-server/introduction" target="_blank" rel="noopener noreferrer">60db MCP</a>** `Vendor` `TypeScript` — Text-to-speech, speech-to-text with speaker diarization, voice cloning, persistent agent memory with document upload, and usage tracking for the 60db voice AI platform. (<a href="https://github.com/60db-ai/mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `voice` `text-to-speech` `speech-to-text` `memory` `remote`
@@ -202,6 +202,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `agent-governance` `fleet` `observability` `evidence` `audit`
 - **<a href="https://github.com/jaybro2042-alt/liminality-mcp" target="_blank" rel="noopener noreferrer">Liminal</a>** `Vendor` `Python` — Liminal turns objectives into structured work by strategizing through an atomic, deterministic basis: setting guardrails around scope, compiling resources and constraints, uncovering gaps, and organizing research and next steps.  
   `agents` `memory` `remote` `oauth`
+- **<a href="https://linnex.io/documentation/en/mcp/" target="_blank" rel="noopener noreferrer">Linnex</a>** `Vendor` `Python` — Search a company knowledge base, recall project decisions and retrieve wiki pages from an authorized workspace.  
+  `rag` `memory` `wiki` `knowledge-base`
 - **<a href="https://live-face-swap.net/mcp" target="_blank" rel="noopener noreferrer">Live Face Swap</a>** `Vendor` `TypeScript` — Quote the cost of a short face-swap render, start the job after website approval, and return a private result page.  
   `video` `face-swap` `editing` `remote`
 - **<a href="https://developers.llamaindex.ai/for-agents/" target="_blank" rel="noopener noreferrer">LlamaParse MCP Server</a>** `Vendor` `Other` — Hosted MCP server for LlamaParse document parsing and LlamaIndex platform APIs.  

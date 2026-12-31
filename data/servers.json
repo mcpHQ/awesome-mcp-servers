@@ -20836,6 +20836,30 @@
     "backing": "vendor"
   },
   {
+    "name": "Linnex",
+    "url": "https://linnex.io/documentation/en/mcp/",
+    "description": "Search a company knowledge base, recall project decisions and retrieve wiki pages from an authorized workspace.",
+    "category": "ai-agents-and-memory",
+    "language": "Python",
+    "provider": "Linnex",
+    "tags": [
+      "rag",
+      "memory",
+      "wiki",
+      "knowledge-base"
+    ],
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://linnex.io/mcp"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "proxy.monster",
     "url": "https://proxy.monster/mcp",
     "description": "Buy and manage residential, ISP, datacenter and IPv6 proxies with no KYC: check the balance, list products and prices, get quotes, generate proxy lines and connection code, and buy or renew only when the user allows spending.",
