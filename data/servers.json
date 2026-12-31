@@ -19040,6 +19040,33 @@
     "backing": "vendor"
   },
   {
+    "name": "Scale Sensor",
+    "url": "https://scalesensor.com/mcp",
+    "description": "App Store and Google Play analytics for mobile app teams: read-only answers about app reviews, ratings, refunds, revenue, ad spend and ROAS from your Scale Sensor account.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "Scale Sensor",
+    "tags": [
+      "mobile-apps",
+      "app-store",
+      "google-play",
+      "app-analytics",
+      "remote"
+    ],
+    "repository": "https://github.com/ScaleSensor/scalesensor",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://core.scalesensor.com/mcp/read"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Proofsource",
     "url": "https://proofsource.co/docs/chatgpt-and-claude",
     "description": "Hosted AI visibility server: which buyer questions name your brand in ChatGPT, Perplexity, Claude and Google AI Overviews, competitors named instead, cited sources, and fix tracking. OAuth.",

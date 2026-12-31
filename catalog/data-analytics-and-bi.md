@@ -4,7 +4,7 @@
 
 Analytics platforms, monitoring, and business intelligence tooling.
 
-283 servers.
+284 servers.
 
 - **<a href="https://github.com/10ml-com/perfume-finder-mcp" target="_blank" rel="noopener noreferrer">10ML Perfume Finder</a>** `Vendor` `Other` — Free perfume knowledge for AI assistants: notes, accords and families for 6,000+ perfumes, similar scents and decant prices. Remote, read-only, no key.  
   `perfume` `fragrance` `reference-data` `remote`
@@ -434,6 +434,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `seo` `keywords` `backlinks` `rank-tracking` `remote`
 - **<a href="https://github.com/robot-speed/mcp" target="_blank" rel="noopener noreferrer">Robot Speed</a>** `Vendor` `TypeScript` — SEO tools for AI agents: audits, Core Web Vitals, keywords, AI visibility, traffic, backlinks, and CMS publishing.  
   `seo` `analytics` `keywords` `content`
+- **<a href="https://scalesensor.com/mcp" target="_blank" rel="noopener noreferrer">Scale Sensor</a>** `Vendor` `Other` — App Store and Google Play analytics for mobile app teams: read-only answers about app reviews, ratings, refunds, revenue, ad spend and ROAS from your Scale Sensor account. (<a href="https://github.com/ScaleSensor/scalesensor" target="_blank" rel="noopener noreferrer">source</a>)  
+  `mobile-apps` `app-store` `google-play` `app-analytics` `remote`
 - **<a href="https://www.scento.com/developers" target="_blank" rel="noopener noreferrer">Scento Perfume API</a>** `Vendor` `Other` — Perfume knowledge for AI assistants: 1,400+ designer and niche perfumes with notes and families, 400+ raw materials, similar scents. Remote, read-only, no key.  
   `perfume` `fragrance` `reference-data` `remote`
 - **<a href="https://github.com/nateslabach/scoopkit-mcp" target="_blank" rel="noopener noreferrer">Scoopkit</a>** `Vendor` `Python` — Hosted AI-industry news server: returns each story once as a taxonomy-classified event with sources and correction history; no key needed to start, Pro adds semantic search.  
