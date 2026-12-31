@@ -17452,7 +17452,7 @@ Self-hosted platform whose MCP server lets agents query and change a company's d
 - Category: Data, Analytics, and BI
 - Transport: streamable-http
 - Auth: api-key, oauth
-- Streamable HTTP endpoint: https://lodgeplatform.com/api/mcp
+- Streamable HTTP endpoint: https://app.lodgelabs.ai/api/mcp
 
 ### LogNorm
 

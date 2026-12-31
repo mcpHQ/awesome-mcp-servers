@@ -28811,7 +28811,7 @@
       "streamable-http"
     ],
     "endpoints": {
-      "streamableHttp": "https://lodgeplatform.com/api/mcp"
+      "streamableHttp": "https://app.lodgelabs.ai/api/mcp"
     },
     "auth": [
       "api-key",
