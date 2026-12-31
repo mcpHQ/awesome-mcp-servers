@@ -4,7 +4,7 @@
 
 Helpful utilities, templates, and starter servers for learning MCP.
 
-135 servers.
+136 servers.
 
 - **<a href="https://www.npmjs.com/package/@500toolbox/mcp" target="_blank" rel="noopener noreferrer">500Toolbox</a>** `Vendor` `JavaScript` — Hosted MCP server exposing 30 tools for PDF and image processing, file and data conversion, web and SEO checks, text and developer utilities, and calculators.  
   `pdf` `image-processing` `file-conversion` `seo` `calculators`
@@ -110,6 +110,8 @@ Helpful utilities, templates, and starter servers for learning MCP.
   `height` `units` `percentiles` `remote`
 - **<a href="https://www.heyfonts.com/docs/" target="_blank" rel="noopener noreferrer">Hey Fonts</a>** `Vendor` `PHP` — Searches 25,000+ free fonts by style, language and license, and shows whether each can be used in logos, products, ads or client work. (<a href="https://github.com/cristiangguasch/heyfonts-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `fonts` `typography` `font-license` `design`
+- **<a href="https://honestspan.com/mcp" target="_blank" rel="noopener noreferrer">Honestspan Construction Calculators</a>** `Vendor` `PHP` — Calculate order quantities for concrete, gravel, asphalt, roofing and tile, and look up joist and rafter spans matched to IRC 2021.  
+  `construction` `calculator` `contractors` `remote`
 - **<a href="https://github.com/gusgordon/ignav-skill" target="_blank" rel="noopener noreferrer">Ignav Flights</a>** `Vendor` `Python` — Search live flight prices, compare departure dates, resolve airports, and get booking links.  
   `travel` `flights` `booking-links` `remote` `oauth`
 - **<a href="https://www.ilook.fit/ai-agent-face-analysis-api" target="_blank" rel="noopener noreferrer">iLook Face Analysis</a>** `Vendor` `JavaScript` — Analyze a user-provided photo for face shape, symmetry signals, proportion ratios, hairstyle direction, and colour palette. (<a href="https://github.com/harshul1404/ilook-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
