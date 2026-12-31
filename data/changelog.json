@@ -185,6 +185,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Sealroom",
+        "backing": "vendor"
+      },
+      {
         "name": "Shopbo",
         "backing": "vendor"
       },

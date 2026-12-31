@@ -4,7 +4,7 @@
 
 Read and write files, convert documents, and connect to knowledge bases.
 
-59 servers.
+60 servers.
 
 - **<a href="https://getwold.com" target="_blank" rel="noopener noreferrer">3Q Tools</a>** `Vendor` `JavaScript` — Buy-once Windows PDF and Excel tools with no subscription: 36 offline PDF commands and 8 auto-calculating spreadsheet templates, each with a direct checkout link.  
   `pdf` `excel` `documents` `offline` `remote`
@@ -110,6 +110,8 @@ Read and write files, convert documents, and connect to knowledge bases.
   `obsidian` `notes` `markdown` `remote`
 - **<a href="https://seal.net/docs/mcp" target="_blank" rel="noopener noreferrer">SEAL MCP</a>** `Vendor` `TypeScript` — Transfer large files and secrets between people and AI agents through client-side encrypted, expiring handoffs.  
   `file-transfer` `encryption` `agents` `handoff`
+- **<a href="https://sealroom.com/docs/developer/mcp" target="_blank" rel="noopener noreferrer">Sealroom</a>** `Vendor` `TypeScript` — Hosted server for sharing confidential documents through protected links, running data rooms, collecting e-signatures and seeing who read which page. (<a href="https://github.com/sealroom/sealroom-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `document-sharing` `data-room` `e-signature` `analytics` `remote`
 - **<a href="https://sharemyreport.com/connect" target="_blank" rel="noopener noreferrer">ShareMyReport</a>** `Vendor` `Other` — Turn HTML reports, proposals, and styled Markdown documents into live tracked web pages. (<a href="https://github.com/IRL-MCPs/share-my-report-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `reports` `publishing` `markdown` `remote`
 - **<a href="https://github.com/signbee/mcp" target="_blank" rel="noopener noreferrer">Signbee MCP Server</a>** `Vendor` `TypeScript` — Send Markdown or PDF documents for two-party electronic signing with SHA-256 cryptographic audit certificates and OTP verification.  
