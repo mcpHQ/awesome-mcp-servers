@@ -50918,5 +50918,30 @@
       "none"
     ],
     "backing": "vendor"
+  },
+  {
+    "name": "ROAZ",
+    "url": "https://roaz.app/mcp",
+    "description": "Read-only Meta Ads and Google Ads analytics MCP server for talking to campaigns, ads, and keywords in plain English.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "ROAZ",
+    "tags": [
+      "advertising",
+      "meta-ads",
+      "google-ads",
+      "analytics",
+      "remote"
+    ],
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://roaz.app/api/mcp"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "backing": "vendor"
   }
 ]
