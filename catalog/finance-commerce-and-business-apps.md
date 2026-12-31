@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-447 servers.
+448 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -28,6 +28,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `advertising` `google-ads` `meta-ads` `marketing`
 - **<a href="https://github.com/mesmerlord/admakeai-mcp" target="_blank" rel="noopener noreferrer">AdMakeAI</a>** `Vendor` `TypeScript` — Hosted MCP server for AdMakeAI: generate Meta and TikTok ad images and UGC-style video ads, pull competitors' live Meta Ad Library ads, and draft and report on Meta campaigns.  
   `advertising` `ad-creative` `meta-ads` `remote` `oauth`
+- **<a href="https://github.com/mvrksn-cmd/acepilot-mcp" target="_blank" rel="noopener noreferrer">Aero AcePilot</a>** `Vendor` `TypeScript` — Read-only x402 data and analytics for Aero Concentrated LP on Base: range, out-of-range and recenter evidence. data/analytics only; not investment advice; no promised returns; trust the live 402 and catalogue before payment.  
+  `defi` `base` `x402` `analytics` `liquidity`
 - **<a href="https://aethel.pro/mcp" target="_blank" rel="noopener noreferrer">Aethel</a>** `Vendor` `JavaScript` — What 42 companies' own pages say about their AI and video interviews, each fact with its source page and the day it was read. Read-only; no sign-in.  
   `interviews` `jobs` `hiring` `read-only` `remote`
 - **<a href="https://github.com/nuanu-ai/agent-payment-node" target="_blank" rel="noopener noreferrer">Agent Payment Node</a>** `Vendor` `TypeScript` — Local CLI and stdio MCP payment tools for AI agents on macOS Apple Silicon, with foreground human approval for signing.  

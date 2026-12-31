@@ -15109,6 +15109,35 @@
     "backing": "vendor"
   },
   {
+    "name": "Aero AcePilot",
+    "url": "https://github.com/mvrksn-cmd/acepilot-mcp",
+    "description": "Read-only x402 data and analytics for Aero Concentrated LP on Base: range, out-of-range and recenter evidence. data/analytics only; not investment advice; no promised returns; trust the live 402 and catalogue before payment.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "Aero AcePilot",
+    "tags": [
+      "defi",
+      "base",
+      "x402",
+      "analytics",
+      "liquidity"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/mvrksn-cmd/acepilot-mcp",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "acepilot-mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "FineRx",
     "url": "https://www.finerxfinder.com/en/connect",
     "description": "Observed US prescription prices by pharmacy chain with the date seen, the free FineRx discount card and US equivalents of foreign-brand medicines, in 12 languages; an independent comparison service, not insurance or medical advice.",
