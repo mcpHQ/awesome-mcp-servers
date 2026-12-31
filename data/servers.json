@@ -28793,6 +28793,32 @@
     "backing": "vendor"
   },
   {
+    "name": "Lodge",
+    "url": "https://github.com/lodge-data/lodge",
+    "description": "Self-hosted platform whose MCP server lets agents query and change a company's data as typed business objects, with inherited permissions, branches, and approval queues.",
+    "category": "data-analytics-and-bi",
+    "language": "Python",
+    "provider": "Lodge Labs",
+    "tags": [
+      "ontology",
+      "data-platform",
+      "governance",
+      "self-hosted"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/lodge-data/lodge",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://app.lodgelabs.ai/api/mcp"
+    },
+    "auth": [
+      "api-key",
+      "oauth"
+    ]
+  },
+  {
     "name": "SandBase Harness",
     "url": "https://github.com/sandbaseai/sandbase-harness",
     "description": "Self-hosted MCP bridge for agent sessions, sandboxed turns, artifacts, audit, and replay.",
