@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-447 servers.
+448 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -744,6 +744,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `trading-cards` `market-data` `inventory` `ecommerce` `remote`
 - **<a href="https://splitscanner.com/ai-agents" target="_blank" rel="noopener noreferrer">SplitScanner</a>** `Vendor` `TypeScript` — Read-only US reverse stock split research: upcoming calendar with stage, ratio and approval route, ended splits, split history and post-split moves, each row cited to its SEC filing or exchange notice.  
   `finance` `stocks` `sec-filings` `reverse-splits` `remote`
+- **<a href="https://sponsor4me.app/mcp" target="_blank" rel="noopener noreferrer">Sponsor4Me</a>** `Vendor` `TypeScript` — Hosted read-only MCP server offering influencer marketing guides, engagement rate and escrow fee calculators, and brand benchmarks.  
+  `influencer-marketing` `creators` `sponsorships` `engagement-rate` `benchmarks`
 - **<a href="https://github.com/sprites-ai/ads-mcp-servers" target="_blank" rel="noopener noreferrer">Sprites Ads MCP</a>** `Vendor` `JavaScript` — One hosted MCP server for Google, Meta, LinkedIn, TikTok, Reddit, Microsoft and Apple Ads, GA4, Search Console and Shopify. Every change waits for your approval.  
   `ads` `google-ads` `meta-ads` `seo` `remote`
 - **<a href="https://sprout.mindcrafters.group/mcp" target="_blank" rel="noopener noreferrer">Sprout</a>** `Vendor` `TypeScript` — Hosted OAuth MCP server with read-only cash flow, spending, recurring charges and transaction search over your connected US and Canadian bank and card accounts. (<a href="https://github.com/MindCraftersGroup/sprout-claude-plugin" target="_blank" rel="noopener noreferrer">source</a>)  
