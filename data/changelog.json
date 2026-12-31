@@ -221,6 +221,10 @@
         "backing": "vendor"
       },
       {
+        "name": "TickerStat",
+        "backing": "vendor"
+      },
+      {
         "name": "Tickwire for MetaTrader",
         "backing": "vendor"
       },
