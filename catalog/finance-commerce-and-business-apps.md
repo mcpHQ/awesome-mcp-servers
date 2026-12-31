@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-447 servers.
+448 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -498,6 +498,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `b2b` `sales` `outbound` `lead-scoring` `cold-email`
 - **<a href="https://macrodial.org/ai-resources" target="_blank" rel="noopener noreferrer">MacroDial</a>** `Vendor` `Other` — Read daily U.S. macroeconomic conditions, historical comparisons, and source-linked factor explanations.  
   `macro` `economics` `research` `remote`
+- **<a href="https://github.com/bellwetherpartners/mandatebench-sample-15" target="_blank" rel="noopener noreferrer">MandateBench MCP</a>** `Vendor` `Python` — Deterministic grader and 15 verified SEC Form 13F filing-agent tasks with labelled distractors, run as a local stdio MCP server with three tools (no API key, no network).  
+  `finance` `sec-edgar` `13f` `benchmark` `evaluation`
 - **<a href="https://github.com/negm17111995/mcp-server" target="_blank" rel="noopener noreferrer">MAQAMI Travel</a>** `Vendor` `JavaScript` — Search hotels (3M+) and flights, read hotel details and reviews, then send the customer a secure checkout link on book.maqami.co for the chosen offer; payment is taken only there. Hosted, no API key.  
   `travel` `hotels` `flights` `booking` `remote`
 - **<a href="https://github.com/m123k-2/marble-supply-mcp" target="_blank" rel="noopener noreferrer">MARBLE.SUPPLY</a>** `Vendor` `JavaScript` — Compare Portuguese natural stone specifications, estimate quantities and net weight, and prepare sample or quotation request links.  

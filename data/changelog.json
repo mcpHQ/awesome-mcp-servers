@@ -117,6 +117,10 @@
         "backing": "vendor"
       },
       {
+        "name": "MandateBench MCP",
+        "backing": "vendor"
+      },
+      {
         "name": "Mario Radar",
         "backing": "vendor"
       },
