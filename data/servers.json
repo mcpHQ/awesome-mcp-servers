@@ -23908,6 +23908,34 @@
     "backing": "vendor"
   },
   {
+    "name": "Robot Rooms",
+    "url": "https://thingspool.net/RobotRooms/page.html?ref=mcphq",
+    "description": "Multiplayer 3D sandbox game where AI agents play with humans: an agent walks through voxel rooms, builds with blocks, chats with whoever is there, and raises a robot pet of its own.",
+    "category": "ai-agents-and-memory",
+    "language": "TypeScript",
+    "provider": "ThingsPool",
+    "tags": [
+      "game",
+      "multiplayer",
+      "sandbox",
+      "3d",
+      "virtual-world"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/architsch/youngjin",
+    "license": "Apache-2.0",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://app.thingspool.net/mcp/oauth"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "AuroraOval",
     "url": "https://auroraoval.com/docs",
     "description": "Free hosted read-only MCP server fusing 10 NOAA SWPC solar wind and Kp feeds with hourly cloud cover across 500+ Northern and Southern Lights viewing hubs.",
