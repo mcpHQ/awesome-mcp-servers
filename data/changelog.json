@@ -205,6 +205,10 @@
         "backing": "vendor"
       },
       {
+        "name": "StaRK Quant Data MCP",
+        "backing": "vendor"
+      },
+      {
         "name": "SupaSEO MCP",
         "backing": "vendor"
       },
