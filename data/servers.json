@@ -24357,6 +24357,32 @@
     "backing": "vendor"
   },
   {
+    "name": "GuardRails",
+    "url": "https://abscissa.dev/docs/mcp",
+    "description": "Reviews exact VS Code extension releases using package evidence, capability analysis, and version changes.",
+    "category": "security-and-identity",
+    "language": "TypeScript",
+    "provider": "Abscissa",
+    "tags": [
+      "vscode",
+      "extension-security",
+      "supply-chain",
+      "appsec",
+      "security"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/preethamak/IDE_Scanner_web",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://abscissa.dev/api/mcp"
+    }
+  },
+  {
     "name": "FinancialDataAPIs",
     "url": "https://financialdataapis.com/mcp",
     "description": "US equity MCP: SEC fundamentals, filings, technical signals, and backtests.",
