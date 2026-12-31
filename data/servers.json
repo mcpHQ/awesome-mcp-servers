@@ -29129,6 +29129,32 @@
     "backing": "community"
   },
   {
+    "name": "Vyom Vedic Astrology",
+    "url": "https://vyomastro.com/connect/",
+    "description": "Read-only Vedic (sidereal, Lahiri) birth charts, dasha periods, transits, yogas and Panchang from the charts saved in a user's Vyom account.",
+    "category": "utilities-and-examples",
+    "language": "Other",
+    "provider": "Oracular",
+    "tags": [
+      "astrology",
+      "vedic",
+      "panchang",
+      "remote"
+    ],
+    "backing": "vendor",
+    "license": "proprietary",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.myoracular.com/mcp"
+    }
+  },
+  {
     "name": "Ascendant Chart",
     "url": "https://ascendantchart.com/connect?utm_source=mcphq&utm_medium=directory",
     "description": "Astrology calculators: birth chart, transits, synastry, Vedic, returns and astrocartography.",
