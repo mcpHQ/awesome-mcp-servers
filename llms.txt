@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 2026 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 2027 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1737,6 +1737,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Live Tennis API MCP](https://www.npmjs.com/package/livetennisapi-mcp): Real-time tennis match state — score, current server, three-valued break-point flag, and retirement/walkover/completed status — plus players, rankings, Elo, and fixtures across ATP, WTA, Challenger, ITF, and juniors. (TypeScript)
 - [Mach GTM MCP](https://github.com/verma6uc/mach-gtm-mcp): Open-source MCP server for B2B outbound sales: build ICPs, research prospects, score leads (0-100 fit), draft cold email and LinkedIn messages, and build multi-touch sequences. (TypeScript)
 - [MacroDial](https://macrodial.org/ai-resources): Read daily U.S. macroeconomic conditions, historical comparisons, and source-linked factor explanations. (Other, vendor)
+- [MandateBench MCP](https://github.com/bellwetherpartners/mandatebench-sample-15): Deterministic grader and 15 verified SEC Form 13F filing-agent tasks with labelled distractors, run as a local stdio MCP server with three tools (no API key, no network). (Python, vendor)
 - [MAQAMI Travel](https://github.com/negm17111995/mcp-server): Search hotels (3M+) and flights, read hotel details and reviews, then send the customer a secure checkout link on book.maqami.co for the chosen offer; payment is taken only there. Hosted, no API key. (JavaScript, vendor)
 - [MARBLE.SUPPLY](https://github.com/m123k-2/marble-supply-mcp): Compare Portuguese natural stone specifications, estimate quantities and net weight, and prepare sample or quotation request links. (JavaScript, vendor)
 - [Market News API](https://github.com/takashidoyle/crypto-news-x402-examples): Hosted MCP for crypto and market news headlines with AI crypto-impact scores: free discovery tools, and news data paid per call in USDC over x402. (JavaScript, vendor)

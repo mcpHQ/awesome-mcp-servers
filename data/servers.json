@@ -19765,6 +19765,35 @@
     "backing": "community"
   },
   {
+    "name": "MandateBench MCP",
+    "url": "https://github.com/bellwetherpartners/mandatebench-sample-15",
+    "description": "Deterministic grader and 15 verified SEC Form 13F filing-agent tasks with labelled distractors, run as a local stdio MCP server with three tools (no API key, no network).",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Python",
+    "provider": "Bellwether Partners",
+    "tags": [
+      "finance",
+      "sec-edgar",
+      "13f",
+      "benchmark",
+      "evaluation"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/bellwetherpartners/mandatebench-sample-15",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "python3",
+      "package": "mcp_server.py"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Robot Speed",
     "url": "https://github.com/robot-speed/mcp",
     "description": "SEO tools for AI agents: audits, Core Web Vitals, keywords, AI visibility, traffic, backlinks, and CMS publishing.",
