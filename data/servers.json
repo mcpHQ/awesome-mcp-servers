@@ -29113,6 +29113,33 @@
     "backing": "vendor"
   },
   {
+    "name": "Treecreeper",
+    "url": "https://treecreeper.dev/mcp",
+    "description": "Look up when a public agent skill or MCP server was first recorded, how it has changed since, and what changed on a given date.",
+    "category": "security-and-identity",
+    "language": "Python",
+    "provider": "Thunkle",
+    "tags": [
+      "supply-chain",
+      "agent-skills",
+      "change-tracking",
+      "remote"
+    ],
+    "repository": "https://github.com/treecreeper-dev/check",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.treecreeper.dev/mcp"
+    },
+    "backing": "vendor"
+  },
+  {
     "name": "Selvedge",
     "url": "https://github.com/masondelan/selvedge",
     "description": "Local SQLite decision memory for coding agents to save and retrieve rationale, rejected approaches, and entity history.",
