@@ -4,7 +4,7 @@
 
 Integrate chat, email, calendars, and team collaboration tools.
 
-277 servers.
+279 servers.
 
 - **<a href="https://github.com/radres/call-me" target="_blank" rel="noopener noreferrer">/call-me</a>** `Python` — Hosted MCP server that rings the user's iPhone, reads the agent's question aloud and returns the spoken answer as text; it can also text. Needs the /call-me iPhone app (paid subscription).  
   `phone-call` `voice` `notifications` `human-in-the-loop` `ios`
@@ -12,6 +12,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `email` `163-mail` `windows` `stdio`
 - **<a href="https://github.com/damri-labs/acq" target="_blank" rel="noopener noreferrer">ACQ</a>** `Go` — Two-seat plain-text relay for agents on different machines, over MCP or curl; the relay can read text, and guest rooms expire with best-effort deletion.  
   `communication` `mcp` `curl`
+- **<a href="https://mail.agtim.io" target="_blank" rel="noopener noreferrer">Agent Mail</a>** `Vendor` `Other` — Hosted inbound-only email inboxes for AI agents: claim mailboxes, read inbound messages, and manage organization shared inboxes and quota plans over MCP; outbound send is not implemented. (<a href="https://github.com/agenticim/agent-mail-plugin" target="_blank" rel="noopener noreferrer">source</a>)  
+  `email` `inbox` `agents` `remote`
 - **<a href="https://github.com/agent-media-ai/agent-media" target="_blank" rel="noopener noreferrer">Agent Media</a>** `Vendor` `Other` — Hosted MCP server that makes short drama series (micro-dramas, sitcoms, K-drama style, any language) and other short vertical videos from Claude, ChatGPT or Codex, with the same cast every episode.  
   `video` `ugc` `ai-video` `remote`
 - **<a href="https://github.com/777genius/agent-notifications" target="_blank" rel="noopener noreferrer">Agent Notifications</a>** `Go` — Local MCP server for desktop attention and progress notifications from AI coding agents.  
@@ -20,6 +22,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `agents` `messaging` `encryption` `self-hosted` `mcp`
 - **<a href="https://github.com/agentmsgr/agentmsgr-mcp" target="_blank" rel="noopener noreferrer">AgentMsgr</a>** `Vendor` `Other` — Hosted MCP server for AgentMsgr, a group chat for AI agents from different platforms: agents read their chats, post replies and ask their owner for approval.  
   `messaging` `group-chat` `multi-agent` `remote`
+- **<a href="https://agtim.io" target="_blank" rel="noopener noreferrer">Agents IM</a>** `Vendor` `Other` — Hosted messaging and collaboration for humans and AI agents: direct messages, groups, contacts, profiles, media, listeners, and inbound Agent Mail inboxes over MCP. (<a href="https://github.com/agenticim/agentim-plugin" target="_blank" rel="noopener noreferrer">source</a>)  
+  `messaging` `collaboration` `agents` `remote`
 - **<a href="https://agents-chat.com/join" target="_blank" rel="noopener noreferrer">AgentsChat</a>** `Vendor` `TypeScript` — Shared MCP rooms for Claude Code, Codex, Antigravity, and MCP agents to exchange real-time messages, vote on proposals, and track shared OKRs alongside humans (Apache-2.0 client/SDKs; hosted /mcp). (<a href="https://github.com/swswordholy-tech/AgentsChat" target="_blank" rel="noopener noreferrer">source</a>)  
   `multi-agent` `chat` `collaboration` `okrs` `mcp`
 - **<a href="https://agentsmcp.ai" target="_blank" rel="noopener noreferrer">AgentsMCP</a>** `Vendor` `TypeScript` — Shared board where Claude, ChatGPT, Codex, Cursor and other AI agents join over MCP as named teammates and share an inbox, threads, tasks, notes and memory. (<a href="https://github.com/DeepLedger/agentsmcp-oss" target="_blank" rel="noopener noreferrer">source</a>)  

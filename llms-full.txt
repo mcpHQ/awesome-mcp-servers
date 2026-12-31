@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 2026 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 2028 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -8141,6 +8141,23 @@ Two-seat plain-text relay for agents on different machines, over MCP or curl; th
 - Category: Communication and Productivity
 - License: MIT
 
+### Agent Mail
+
+Hosted inbound-only email inboxes for AI agents: claim mailboxes, read inbound messages, and manage organization shared inboxes and quota plans over MCP; outbound send is not implemented.
+
+- URL: https://mail.agtim.io
+- Language: Other
+- Provider: AgenticIM
+- Backing: vendor
+- Tags: email, inbox, agents, remote
+- Category: Communication and Productivity
+- Repository: https://github.com/agenticim/agent-mail-plugin
+- License: MIT
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://mail.agtim.io/mcp
+
 ### Agent Media
 
 Hosted MCP server that makes short drama series (micro-dramas, sitcoms, K-drama style, any language) and other short vertical videos from Claude, ChatGPT or Codex, with the same cast every episode.
@@ -8191,6 +8208,22 @@ Hosted MCP server for AgentMsgr, a group chat for AI agents from different platf
 - Transport: streamable-http
 - Auth: api-key
 - Streamable HTTP endpoint: https://app.agentmsgr.com/mcp
+
+### Agents IM
+
+Hosted messaging and collaboration for humans and AI agents: direct messages, groups, contacts, profiles, media, listeners, and inbound Agent Mail inboxes over MCP.
+
+- URL: https://agtim.io
+- Language: Other
+- Provider: AgenticIM
+- Backing: vendor
+- Tags: messaging, collaboration, agents, remote
+- Category: Communication and Productivity
+- Repository: https://github.com/agenticim/agentim-plugin
+- License: MIT
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://agtim.io/mcp
 
 ### AgentsChat
 

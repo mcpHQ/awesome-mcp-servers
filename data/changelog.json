@@ -5,6 +5,14 @@
     "end": "2027-01-03",
     "added": [
       {
+        "name": "Agent Mail",
+        "backing": "vendor"
+      },
+      {
+        "name": "Agents IM",
+        "backing": "vendor"
+      },
+      {
         "name": "Alertadata",
         "backing": "vendor"
       },
