@@ -25480,6 +25480,32 @@
     "backing": "vendor"
   },
   {
+    "name": "Frui",
+    "url": "https://frui.co/docs",
+    "description": "Create, share, and evolve live interactive web apps from any AI with saved data, role-based views, file uploads, 1-click undo, and ZIP export (0 Frui credits via MCP, plus built-in AI).",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Other",
+    "provider": "Frui",
+    "tags": [
+      "app-builder",
+      "web-apps",
+      "collaboration",
+      "remote"
+    ],
+    "backing": "vendor",
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://frui.co/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "PrintDropHQ",
     "url": "https://printdrophq.com/connect",
     "description": "Preflight, print, and ship menus, flyers, posters, stickers, business cards, and booklets.",
