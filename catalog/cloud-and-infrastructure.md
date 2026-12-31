@@ -4,7 +4,7 @@
 
 Manage cloud resources, deploy services, and operate infrastructure.
 
-63 servers.
+64 servers.
 
 - **<a href="https://www.12hpy.com/mcp?utm_source=mcphq&amp;utm_medium=list&amp;utm_campaign=listings-2026-11" target="_blank" rel="noopener noreferrer">12happy</a>** `Vendor` `TypeScript` — Manage 12happy uptime monitoring from an AI assistant: create monitors, read incidents, uptime and response times, and open maintenance windows. (<a href="https://github.com/12happyhq/12happy-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `uptime` `monitoring` `status` `incidents`
@@ -82,6 +82,8 @@ Manage cloud resources, deploy services, and operate infrastructure.
   `zabbix` `monitoring` `observability`
 - **<a href="https://nocthost.com/docs/mcp" target="_blank" rel="noopener noreferrer">NoctHost MCP server</a>** `Vendor` `TypeScript` — Create, list, and destroy hourly-billed cloud servers on Hetzner, Vultr, DigitalOcean, and Linode from one NoctHost account. (<a href="https://github.com/DanielChernov7/nocthost-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `cloud` `vps` `hosting` `remote`
+- **<a href="https://nodehelix.io/lp/mcp-server-setup" target="_blank" rel="noopener noreferrer">NodeHelix</a>** `Vendor` `Python` — Deploy and manage VPS servers, firewall rules and snapshots, create images and video, and run chat models from one prepaid account. Destructive actions are off until you allow them.  
+  `cloud` `vps` `ai-models` `remote` `oauth`
 - **<a href="https://docs.noderings.com/docs/client-guides/mcp" target="_blank" rel="noopener noreferrer">NodeRings</a>** `Vendor` `TypeScript` — Discover, deploy and manage compute from independent hosting providers through one API.  
   `cloud` `infrastructure` `hosting` `mcp`
 - **<a href="https://github.com/SalyyS1/omnivm" target="_blank" rel="noopener noreferrer">omnivm</a>** `Go` — MCP server for provisioning hardware-isolated scale-to-zero Linux microVMs on Cloud Hypervisor and KVM, with single-file JSON configuration, snapshot-based fast boot, cgroup v2 quotas, and ephemeral AI sandbox lifecycle.  

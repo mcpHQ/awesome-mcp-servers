@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 2026 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 2027 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -7742,6 +7742,22 @@ Create, list, and destroy hourly-billed cloud servers on Hetzner, Vultr, Digital
 - Transport: streamable-http
 - Auth: api-key, oauth
 - Verified: 2026-12-19
+
+### NodeHelix
+
+Deploy and manage VPS servers, firewall rules and snapshots, create images and video, and run chat models from one prepaid account. Destructive actions are off until you allow them.
+
+- URL: https://nodehelix.io/lp/mcp-server-setup
+- Language: Python
+- Provider: NodeHelix
+- Backing: vendor
+- Tags: cloud, vps, ai-models, remote, oauth
+- Category: Cloud and Infrastructure
+- Repository: https://github.com/MetatechID/nodehelix-mcp
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://nodehelix.io/mcp
 
 ### NodeRings
 
