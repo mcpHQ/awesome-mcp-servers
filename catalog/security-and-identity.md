@@ -4,7 +4,7 @@
 
 Secrets, vulnerability scanning, authentication, and security operations.
 
-88 servers.
+89 servers.
 
 - **<a href="https://www.1password.dev/environments/mcp-server" target="_blank" rel="noopener noreferrer">1Password MCP Server</a>** `Vendor` `Other` — Official 1Password server for Developer Environments, secret names, and local .env mounts.  
   `secrets` `passwords` `vault`
@@ -166,6 +166,8 @@ Secrets, vulnerability scanning, authentication, and security operations.
   `secrets` `vault` `security`
 - **<a href="https://velopact.com/code-mode" target="_blank" rel="noopener noreferrer">Velopact MCP</a>** `Vendor` `JavaScript` — Zero-knowledge e-signature MCP server for encrypted PDF signing, seal verification, and document tools, with a local stdio package and remote Code Mode endpoint. (<a href="https://github.com/AliAdil55/velopact-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `e-signature` `security` `compliance` `code-mode` `remote`
+- **<a href="https://vibeapihub.com/agents/" target="_blank" rel="noopener noreferrer">Vibe API Hub by Liquid Lotus Technologies</a>** `Vendor` `Other` — Hosted MCP server for AI teams: list services, read prices and request a quote for the A2A Data Control Perimeter Audit and Deployment; quotes return a checkout link a person confirms.  
+  `security` `ai-agents` `a2a` `audit` `remote`
 - **<a href="https://github.com/avivgerz-hue/vibe-shield" target="_blank" rel="noopener noreferrer">vibe-shield</a>** `TypeScript` — Static security scanner with 92 rules for AI-generated codebases, covering secrets, authentication, injection, Supabase and database misconfiguration, and agent skill or MCP config poisoning, exposed through an MCP subcommand.  
   `security` `static-analysis` `secrets` `supabase` `ai-generated-code`
 - **<a href="https://github.com/MRFrazer25/Vulnerability-Exposure-MCP" target="_blank" rel="noopener noreferrer">Vulnerability Exposure</a>** `Python` — Checks public IPs, domains, CVE IDs and software versions for confirmed vulnerabilities using NVD version ranges, CISA KEV, EPSS, distro backports and Shodan, with all API keys optional.  
