@@ -10998,7 +10998,7 @@
     "backing": "vendor"
   },
   {
-    "name": "Straitly MCP",
+    "name": "ValuEdge",     "url": "https://valuedge.app/connect",     "description": "Investment research MCP server for stock valuation, DCF analysis, screening and portfolio workflows.",     "category": "finance-commerce-and-business-apps",     "language": "Other",     "provider": "ValuEdge",     "tags": ["stocks", "valuation", "dcf", "screening", "portfolio", "remote"],     "repository": "https://github.com/kkfir13/valuedge-mcp",     "license": "Proprietary",     "pricing": "freemium",     "transport": ["streamable-http"],     "endpoints": {"streamableHttp": "https://valuedge.app/mcp"},     "auth": ["oauth"],     "backing": "vendor",     "verifiedAt": "2026-12-31"   },   {     "name": "Straitly MCP",
     "url": "https://github.com/Straitly-ai/straitly-mcp",
     "description": "Official local MCP server for Straitly that lists its 100+ models, shows each maker's list price next to the Straitly price, compares 2 to 5 models side by side, and runs chat completions through Straitly's OpenAI-compatible API.",
     "category": "ai-agents-and-memory",
