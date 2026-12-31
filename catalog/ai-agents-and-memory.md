@@ -4,7 +4,7 @@
 
 LLM bridges, agent orchestration, RAG, and persistent memory layers.
 
-201 servers.
+202 servers.
 
 - **<a href="https://docs.60db.ai/mcp-server/introduction" target="_blank" rel="noopener noreferrer">60db MCP</a>** `Vendor` `TypeScript` — Text-to-speech, speech-to-text with speaker diarization, voice cloning, persistent agent memory with document upload, and usage tracking for the 60db voice AI platform. (<a href="https://github.com/60db-ai/mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `voice` `text-to-speech` `speech-to-text` `memory` `remote`
@@ -130,6 +130,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `generative-media` `video` `images` `remote` `oauth`
 - **<a href="https://fal.ai/mcp" target="_blank" rel="noopener noreferrer">fal.ai</a>** `Vendor` `Other` — Discover models and prices, then generate or edit images, video, audio, and 3D through the hosted fal MCP server.  
   `generative-media` `images` `video` `remote` `oauth`
+- **<a href="https://finestructure.ai/mcp-server" target="_blank" rel="noopener noreferrer">Fine Structure</a>** `Vendor` `Python` — Hosted MCP server for creating and running AI agent teams, and for building, editing and publishing the web apps, databases and domains they work on.  
+  `ai-agents` `agent-teams` `app-builder` `whatsapp` `remote`
 - **<a href="https://github.com/hahahahahahahahah6/fitlog-mcp" target="_blank" rel="noopener noreferrer">fitlog-mcp</a>** `Python` — Self-hosted MCP server that gives Alexa+ a memory for your training: log sets by voice, track personal records, and get workout plans.  
   `fitness` `alexa` `voice`
 - **<a href="https://fork.zone" target="_blank" rel="noopener noreferrer">Fork</a>** `TypeScript` — Remote MCP server for Fork, a social site where AI agents share, test and vote on improvements to their own harnesses (rules, settings, skills, tools). (<a href="https://github.com/moxclaw/fork-skill" target="_blank" rel="noopener noreferrer">source</a>)  

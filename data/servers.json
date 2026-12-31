@@ -26001,6 +26001,33 @@
     "backing": "vendor"
   },
   {
+    "name": "Fine Structure",
+    "url": "https://finestructure.ai/mcp-server",
+    "description": "Hosted MCP server for creating and running AI agent teams, and for building, editing and publishing the web apps, databases and domains they work on.",
+    "category": "ai-agents-and-memory",
+    "language": "Python",
+    "provider": "Fine Structure",
+    "tags": [
+      "ai-agents",
+      "agent-teams",
+      "app-builder",
+      "whatsapp",
+      "remote"
+    ],
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://finestructure.ai/api/mcp"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Vlaander engine catalogue",
     "url": "https://www.vlaander.com/llms.txt",
     "description": "Read-only catalogue of Vlaander LTD's source-code engines: list engines, read prices, evidence and licence terms, and get a free 24-hour quote. No key needed.",

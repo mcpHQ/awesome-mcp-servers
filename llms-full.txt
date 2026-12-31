@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 2026 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 2027 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -13131,6 +13131,21 @@ Discover models and prices, then generate or edit images, video, audio, and 3D t
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://mcp.fal.ai/mcp-relay
+
+### Fine Structure
+
+Hosted MCP server for creating and running AI agent teams, and for building, editing and publishing the web apps, databases and domains they work on.
+
+- URL: https://finestructure.ai/mcp-server
+- Language: Python
+- Provider: Fine Structure
+- Backing: vendor
+- Tags: ai-agents, agent-teams, app-builder, whatsapp, remote
+- Category: AI, Agents, and Memory
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: oauth, api-key
+- Streamable HTTP endpoint: https://finestructure.ai/api/mcp
 
 ### fitlog-mcp
 
