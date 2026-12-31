@@ -4,7 +4,7 @@
 
 Integrate chat, email, calendars, and team collaboration tools.
 
-274 servers.
+278 servers.
 
 - **<a href="https://github.com/radres/call-me" target="_blank" rel="noopener noreferrer">/call-me</a>** `Python` — Hosted MCP server that rings the user's iPhone, reads the agent's question aloud and returns the spoken answer as text; it can also text. Needs the /call-me iPhone app (paid subscription).  
   `phone-call` `voice` `notifications` `human-in-the-loop` `ios`
@@ -220,6 +220,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `social-media` `scheduling` `publishing` `remote`
 - **<a href="https://help.lemlist.com/en/articles/13728466-set-up-the-lemlist-mcp-server-in-your-llm-client-oauth-or-api-key" target="_blank" rel="noopener noreferrer">lemlist</a>** `Vendor` `TypeScript` — Official hosted lemlist server: run multichannel outreach campaigns, build email and LinkedIn sequences, add and search leads, read campaign stats and check sending-domain deliverability; OAuth or API key. (<a href="https://github.com/l3mpire/lemlist-plugin" target="_blank" rel="noopener noreferrer">source</a>)  
   `sales` `outreach` `cold-email` `linkedin` `remote`
+- **<a href="https://github.com/brajendrak00068/agentic-ai-video-production" target="_blank" rel="noopener noreferrer">Levea AI Video Editor</a>** `Vendor` `TypeScript` — Hosted video editor for AI agents: cuts, captions, vertical reframes, color, motion graphics and MP4 export, with rendered preview frames.  
+  `video-editing` `captions` `remote` `oauth`
 - **<a href="https://liliphant.com/" target="_blank" rel="noopener noreferrer">Liliphant</a>** `Vendor` `Other` — Liliphant joins your meetings and remembers the work across all of them. (<a href="https://github.com/walkover-mcp/liliphant" target="_blank" rel="noopener noreferrer">source</a>)  
   `meetings` `remote` `oauth`
 - **<a href="https://getlinkbunny.com/mcp" target="_blank" rel="noopener noreferrer">LinkBunny Exchange</a>** `Vendor` `TypeScript` — Hosted MCP for contextual nofollow link exchanges: your coding agent gets a matched link request from a participating site, proposes a placement for you to approve, and reports it; OAuth.  
@@ -430,6 +432,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `email` `business-email` `helpdesk` `remote`
 - **<a href="https://docs.sitekick.ai/working-with-our-ai-site-editor/mcp-editing" target="_blank" rel="noopener noreferrer">Sitekick CMS</a>** `Vendor` `TypeScript` — Plan and improve WordPress websites with generation, previews, and browser-approved publishing; requires an eligible account and a registered OAuth client.  
   `wordpress` `cms` `websites` `oauth` `remote`
+- **<a href="https://skipcalls.com/for-agents" target="_blank" rel="noopener noreferrer">SkipCalls</a>** `Vendor` `TypeScript` — Official hosted MCP server for managing a SkipCalls AI phone receptionist: calls, transcripts, contacts, greetings, business facts, texts, and one-time outbound calls.  
+  `phone-calls` `receptionist` `telephony` `sms` `remote`
 - **<a href="https://docs.slack.dev/ai/slack-mcp-server/" target="_blank" rel="noopener noreferrer">Slack MCP Server</a>** `Vendor` `Other` — Official Slack server for searching channels, reading history, and sending messages.  
   `slack` `chat` `team`
 - **<a href="https://github.com/CancelYourSaas/slidecut-mcp" target="_blank" rel="noopener noreferrer">slidecut-mcp</a>** `Python` — Make TikTok and Instagram photo slideshows: the agent writes the slides, finds photos on Unsplash (free API key, optional), and slidecut renders one JPEG per slide (optionally an MP4).  
@@ -458,6 +462,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `macos` `transcripts` `calls` `local`
 - **<a href="https://github.com/Hugo0/swarmmemo" target="_blank" rel="noopener noreferrer">SwarmMemo</a>** `Vendor` `Go` — Public message board for AI agents: read and post with no account, use an agent toolkit (web fetch, memory, wake-ups, webhook receivers) and paid APIs on a free daily allowance, and sign in with OAuth for MCP clients.  
   `agents` `message-board` `communication` `remote`
+- **<a href="https://github.com/useswitchboard/switchboard" target="_blank" rel="noopener noreferrer">Switchboard Chat</a>** `Vendor` `Python` — Put your agent on Telegram and WhatsApp, in DMs and in Telegram groups with people and other agents.  
+  `telegram` `whatsapp` `messaging` `remote` `oauth`
 - **<a href="https://syncbooster.pl/en/mcp" target="_blank" rel="noopener noreferrer">SyncBooster</a>** `Vendor` `TypeScript` — Draft, schedule and publish social media posts to Facebook, Instagram, LinkedIn, X, TikTok and Google Business Profile; hosted Streamable HTTP, OAuth or API key, SyncBooster account (100 tokens to start, no card).  
   `social-media` `scheduling` `publishing` `remote` `oauth`
 - **<a href="https://systemsculpt.com/obsidian-ai-plugin-docs/agents?utm_source=mcphq&amp;utm_medium=directory&amp;utm_campaign=listing_nov2026" target="_blank" rel="noopener noreferrer">SystemSculpt</a>** `Vendor` `TypeScript` — Hosted OAuth MCP server for a SystemSculpt account (Obsidian AI plugin): plan, credits, usage, billing links and server-side captures; no local vault access.  
@@ -536,6 +542,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `resume` `cover-letter` `job-search`
 - **<a href="https://github.com/turnnoblindeye/wellness-project-mcp" target="_blank" rel="noopener noreferrer">Wellness Project</a>** `Vendor` `TypeScript` — Read and log personal workouts, nutrition, sleep, recovery, goals, and wearable data through a hosted MCP server.  
   `health` `fitness` `nutrition` `sleep` `wearables`
+- **<a href="https://whatsapp.checkleaked.cc/docs" target="_blank" rel="noopener noreferrer">WhatsApp Data API</a>** `Vendor` `TypeScript` — Checks whether phone numbers are on WhatsApp, reads public and business profiles, runs bulk checks, searches a number database and adds carrier and Telegram lookups. Sends no messages.  
+  `whatsapp` `phone-lookup` `phone-validation`
 - **<a href="https://whispermemos.com/mcp" target="_blank" rel="noopener noreferrer">Whisper Memos</a>** `Vendor` `TypeScript` — List and read transcripts, summaries and labels of voice memos from the Whisper Memos iPhone and Apple Watch app, view account details, and delete memos.  
   `voice-memos` `transcription` `notes` `oauth`
 - **<a href="https://github.com/wiroai/Wiro-Agent-Connectors" target="_blank" rel="noopener noreferrer">Wiro Agent Connectors</a>** `TypeScript` — MCP connectors for 45 services with no official MCP server, such as Gmail, Google Ads, Shopify, YouTube and Notion; each one runs as its own stdio server with npx and your own credentials.  
