@@ -4,7 +4,7 @@
 
 Repositories, CI/CD, observability, and coding workflows for software teams.
 
-201 servers.
+202 servers.
 
 - **<a href="https://github.com/harness/mcp-server" target="_blank" rel="noopener noreferrer">Harness MCP Server</a>** `Vendor` `TypeScript` — Official Harness.io MCP server for CI/CD pipelines, deployments, GitOps, and platform engineering workflows.  
   `harness` `cicd` `devops`
@@ -92,6 +92,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `app-builder` `web-apps` `deploy` `hosting`
 - **<a href="https://circuitrecall.com/connect/" target="_blank" rel="noopener noreferrer">CircuitRecall</a>** `Vendor` `TypeScript` — Describe a circuit to your AI, then review, simulate and export KiCad and fab files. You remain responsible. (<a href="https://github.com/circuitrecall/circuitrecall-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `pcb` `kicad` `electronics` `simulation` `remote`
+- **<a href="https://github.com/MajidAsghariTabrizi/cmdproof" target="_blank" rel="noopener noreferrer">CmdProof</a>** `Python` — Statically validates CLI commands before AI agents or CI run them: checks subcommands, flags and versions for git, docker, kubectl, gh, npm, pnpm, pytest, uv and python without executing anything.  
+  `cli` `command-validation` `developer-tools` `mcp` `static-analysis`
 - **<a href="https://github.com/cocoindex-io/cocoindex-code" target="_blank" rel="noopener noreferrer">cocoindex-code</a>** `Vendor` `Python` — AST-based semantic code search for coding agents: tree-sitter chunks, embeddings in sqlite-vec from a local model or a cloud provider, incremental re-indexing; ccc CLI, agent skill and stdio MCP server.  
   `code-search` `semantic-search` `tree-sitter` `embeddings` `coding-agents`
 - **<a href="https://nova.civai.co/agent/code-interpreter-agent" target="_blank" rel="noopener noreferrer">Code Interpreter Agent by Nova (CIVAI)</a>** `Vendor` `Other` — Hosted MCP server that generates, runs and debugs code, and runs bash, sh or zsh commands in a private cloud sandbox. (<a href="https://github.com/civai-technologies/code-interpreter-agent-mcp-by-nova-civai" target="_blank" rel="noopener noreferrer">source</a>)  
