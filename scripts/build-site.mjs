@@ -745,6 +745,16 @@ function clientTabs(prefix) {
 }
 
 function localPanel(item, key, alongsideRemote) {
+  if (item.npxSetup) {
+    const { client, tarball, instructions } = item.npxSetup;
+    return `<section class="panel">
+      <div class="panel-head"><h2>Set up ${esc(client)}</h2><span class="badge">${icon("terminal")}One-time setup</span></div>
+      <p class="muted">${esc(instructions)}</p>
+      <p class="muted">Review the <a href="${esc(item.url)}" rel="noopener">setup guide</a> first. Run one command in your terminal. Keep it out of your MCP server configuration.</p>
+      ${codeBlock(`npx --yes ${tarball} install`, "macOS or Linux", "setup-posix")}
+      ${codeBlock(`npx.cmd --yes ${tarball} install`, "Windows PowerShell", "setup-windows")}
+    </section>`;
+  }
   const docsLabel = hostOf(item.url) === "github.com" ? "Open README" : "Open setup docs";
   if (!item.install) {
     const knownLocal = item.transport?.includes("stdio");
@@ -791,6 +801,7 @@ function serverPage(item) {
     .slice(0, 6);
   const key = serverKey(item.slug);
   const isGitHub = hostOf(item.url) === "github.com";
+  const clientNames = item.npxSetup?.client ?? "Cursor, Claude, and VS Code";
 
   let connect;
   if (item.remote) {
@@ -855,7 +866,7 @@ function serverPage(item) {
     ${logo(item, "lg")}
     <div class="detail-title">
       <h1>${esc(item.name)}</h1>
-      <p class="detail-sub">Install for Cursor, Claude, and VS Code · by ${esc(item.provider)} · ${langPill(item.language)}</p>
+      <p class="detail-sub">Install for ${esc(clientNames)} · by ${esc(item.provider)} · ${langPill(item.language)}</p>
       <div class="detail-badges">${badges(item)}</div>
     </div>
     <div class="detail-actions">
@@ -897,8 +908,8 @@ function serverPage(item) {
 </div>`;
 
   return layout({
-    title: `${/\bMCP\b/i.test(item.name) ? item.name : `${item.name} MCP`} install for Cursor, Claude, and VS Code`,
-    description: `${/\bMCP\b/i.test(item.name) ? item.name : `${item.name} MCP`} install for Cursor, Claude, and VS Code. ${item.description} ${backingLabel(item.backing)} ${item.language} server by ${item.provider}${item.remote ? ", available as a hosted endpoint" : ""}. ${item.verified ? `Last checked ${item.verified}.` : ""}`.trim(),
+    title: `${/\bMCP\b/i.test(item.name) ? item.name : `${item.name} MCP`} install for ${clientNames}`,
+    description: `${/\bMCP\b/i.test(item.name) ? item.name : `${item.name} MCP`} install for ${clientNames}. ${item.description} ${backingLabel(item.backing)} ${item.language} server by ${item.provider}${item.remote ? ", available as a hosted endpoint" : ""}. ${item.verified ? `Last checked ${item.verified}.` : ""}`.trim(),
     path: serverPath(item),
     active: "explore",
     body,

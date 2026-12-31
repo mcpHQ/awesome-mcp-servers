@@ -70,6 +70,7 @@ Omit any optional field you cannot verify. Do not guess a license, a price, an i
 | `pricing` | No | `free`, `freemium`, or `paid`. How much it costs to use, not the repo license |
 | `transport` | No | One or more of `stdio`, `streamable-http`, `sse`. If you set `endpoints`, include the matching transport |
 | `install` | New listings | `{ "command": "npx", "package": "@example/mcp-server" }`. Package managers need a package. A standalone binary can omit `package`. Optional `env` records required variables with placeholder values. New listings need `install` or a remote endpoint. |
+| `npxSetup` | No | For existing stdio entries without `install` or endpoints, use `client`, `tarball` and `instructions` when running `npx --yes <tarball> install` once writes the client's configuration. Use a versioned GitHub release from the listed repository. State prerequisites, configuration changes and any manual steps. |
 | `auth` | No | One or more of `none`, `api-key`, `oauth`. `none` means a client can connect with no credential |
 | `verified` | No | `YYYY-MM-DD` UTC date a reviewer last confirmed the server is still maintained |
 

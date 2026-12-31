@@ -127,6 +127,7 @@ if (!Array.isArray(servers)) {
     validateEnum(server.license, "license", label);
     validateEnum(server.pricing, "pricing", label);
     validateStringArray(server.transport, "transport", label);
+    if (server.npxSetup !== undefined) validateNpxSetup(server, label);
     validateInstall(server.install, label);
     validateStringArray(server.auth, "auth", label);
     validateVerified(server.verified, label);
@@ -305,6 +306,30 @@ function validateRepository(value, label) {
         `${label}: GitHub repository must be https://github.com/owner/name`
       );
     }
+  }
+}
+
+function validateNpxSetup({ npxSetup, repository, install, endpoints, transport }, label) {
+  if (!npxSetup || typeof npxSetup !== "object" || Array.isArray(npxSetup)) {
+    errors.push(`${label}: npxSetup must be an object`);
+    return;
+  }
+  if (install || endpoints || !Array.isArray(transport) || !transport.includes("stdio")) {
+    errors.push(`${label}: npxSetup requires stdio without install or endpoints`);
+  }
+  const { properties } = serverSchema.items.properties.npxSetup;
+  for (const field of Object.keys(npxSetup)) {
+    if (!Object.hasOwn(properties, field)) errors.push(`${label}: unknown npxSetup field "${field}"`);
+  }
+  for (const field of ["client", "instructions"]) {
+    if (!isNonEmptyString(npxSetup[field]) || npxSetup[field].length > properties[field].maxLength) {
+      errors.push(`${label}: invalid npxSetup.${field}`);
+    }
+  }
+  if (typeof npxSetup.tarball !== "string" ||
+      !new RegExp(properties.tarball.pattern).test(npxSetup.tarball) ||
+      !npxSetup.tarball.startsWith(`${repository}/releases/download/`)) {
+    errors.push(`${label}: npxSetup.tarball must be a versioned .tgz release from the listed repository`);
   }
 }
 
