@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 2026 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 2027 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -26922,6 +26922,22 @@ Research on-chain traders, wallet activity, token safety, and Hyperliquid positi
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://data.stalkchain.com/mcp
+
+### StaRK Quant Data MCP
+
+Live Hyperliquid whale positions, perp funding spreads across six venues and Polymarket markets for AI agents, over Streamable HTTP or a stdio bridge.
+
+- URL: https://github.com/StaRKCrypto/stark-quant-mcp
+- Language: JavaScript
+- Provider: StaRK Systems
+- Backing: vendor
+- Tags: crypto, hyperliquid, polymarket, funding-rates, trading
+- Category: Finance, Commerce, and Business Apps
+- License: MIT
+- Pricing: freemium
+- Transport: streamable-http, stdio
+- Auth: none, api-key
+- Streamable HTTP endpoint: https://stark-quant-api.pages.dev/mcp
 
 ### Statsnet
 

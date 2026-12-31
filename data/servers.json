@@ -26787,6 +26787,36 @@
     "backing": "vendor"
   },
   {
+    "name": "StaRK Quant Data MCP",
+    "url": "https://github.com/StaRKCrypto/stark-quant-mcp",
+    "description": "Live Hyperliquid whale positions, perp funding spreads across six venues and Polymarket markets for AI agents, over Streamable HTTP or a stdio bridge.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "StaRK Systems",
+    "tags": [
+      "crypto",
+      "hyperliquid",
+      "polymarket",
+      "funding-rates",
+      "trading"
+    ],
+    "repository": "https://github.com/StaRKCrypto/stark-quant-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://stark-quant-api.pages.dev/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Event Presence Index MCP",
     "url": "https://github.com/mambalabsdev/mcp-event-presence-index",
     "description": "Company domain in, the third party conferences and trade shows that company publicly says it attends out, with a year for each.",
