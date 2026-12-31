@@ -185,6 +185,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Scale Sensor",
+        "backing": "vendor"
+      },
+      {
         "name": "Shopbo",
         "backing": "vendor"
       },
