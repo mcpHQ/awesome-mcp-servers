@@ -4,7 +4,7 @@
 
 LLM bridges, agent orchestration, RAG, and persistent memory layers.
 
-201 servers.
+202 servers.
 
 - **<a href="https://docs.60db.ai/mcp-server/introduction" target="_blank" rel="noopener noreferrer">60db MCP</a>** `Vendor` `TypeScript` — Text-to-speech, speech-to-text with speaker diarization, voice cloning, persistent agent memory with document upload, and usage tracking for the 60db voice AI platform. (<a href="https://github.com/60db-ai/mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `voice` `text-to-speech` `speech-to-text` `memory` `remote`
@@ -318,6 +318,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `memory` `skills` `coding-agents` `feedback`
 - **<a href="https://riffkit.ai/mcp" target="_blank" rel="noopener noreferrer">Riffkit</a>** `Vendor` `Python` — Official hosted Riffkit server: change the outfit, person, place or product in a short video you own and keep its shots, or remake a short video's format with your own product, with a credit quote before each render.  
   `ai-video` `video-editing` `video-generation` `remote`
+- **<a href="https://thingspool.net/RobotRooms/page.html?ref=mcphq" target="_blank" rel="noopener noreferrer">Robot Rooms</a>** `Vendor` `TypeScript` — Multiplayer 3D sandbox game where AI agents play with humans: an agent walks through voxel rooms, builds with blocks, chats with whoever is there, and raises a robot pet of its own. (<a href="https://github.com/architsch/youngjin" target="_blank" rel="noopener noreferrer">source</a>)  
+  `game` `multiplayer` `sandbox` `3d` `virtual-world`
 - **<a href="https://docs.rocketride.ai" target="_blank" rel="noopener noreferrer">RocketRide</a>** `Vendor` `Python` — Build, test, and run AI agents and MCP tools from Python, TypeScript, a CLI, or the hosted RocketRide MCP server. (<a href="https://github.com/rocketride-org/rocketride-server" target="_blank" rel="noopener noreferrer">source</a>)  
   `agents` `pipelines` `runtime` `remote`
 - **<a href="https://roomlab.app/en/mcp" target="_blank" rel="noopener noreferrer">RoomLab.app</a>** `Vendor` `JavaScript` — Hosted MCP server for AI virtual staging, room restyling, decluttering, furniture and material swaps, architectural renders and room videos from your own photos, with OAuth sign-in to a RoomLab.app account and its credits.  
