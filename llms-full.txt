@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 2026 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 2031 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -3361,6 +3361,22 @@ Remote MCP server (streamable HTTP, no key) to look up whether AI crawlers can s
 - Transport: streamable-http
 - Streamable HTTP endpoint: https://402registry.com/mcp
 
+### Academic & Biomedical Research MCP Server
+
+Search papers and clinical trials, explore citation graphs and check batches of references.
+
+- URL: https://apify.com/logunderscoren/academic-biomed-mcp
+- Language: Python
+- Provider: logunderscoren
+- Backing: vendor
+- Tags: research, pubmed, citations
+- Category: Browsers, Search, and Web Automation
+- Repository: https://github.com/logunderscoren/apify-mcp-servers
+- Pricing: paid
+- Transport: streamable-http
+- Auth: api-key
+- Streamable HTTP endpoint: https://logunderscoren--academic-biomed-mcp.apify.actor/mcp
+
 ### AdsCrawl
 
 Hosted MCP server for web scraping, screenshots, and cloud browser management through Streamable HTTP.
@@ -5367,6 +5383,22 @@ Find Reddit threads cited by Wikipedia or compare metrics in authorised dated da
 - Auth: oauth, api-key
 - Streamable HTTP endpoint: https://mcp.apify.com?tools=apifmcpfactory/reddit-thread-evidence-review
 
+### Remote & Direct ATS Jobs MCP Server
+
+Search remote job feeds and company hiring boards, deduplicate listings and rank matches by skill.
+
+- URL: https://apify.com/logunderscoren/remote-ats-jobs-mcp
+- Language: Python
+- Provider: logunderscoren
+- Backing: vendor
+- Tags: jobs, recruiting, ats
+- Category: Browsers, Search, and Web Automation
+- Repository: https://github.com/logunderscoren/apify-mcp-servers
+- Pricing: paid
+- Transport: streamable-http
+- Auth: api-key
+- Streamable HTTP endpoint: https://logunderscoren--remote-ats-jobs-mcp.apify.actor/mcp
+
 ### ReplyNodes
 
 Remote MCP server for web data: URL to Markdown, web search, company and competitor research, plus logo and brand extraction.
@@ -5887,6 +5919,22 @@ AI-native search and content extraction for research agents.
 - Backing: vendor
 - Tags: search, research, agents
 - Category: Browsers, Search, and Web Automation
+
+### Tech News, HN, GitHub & Launches MCP Server
+
+Combine developer news, trending GitHub repositories and product launches into a ranked feed.
+
+- URL: https://apify.com/logunderscoren/tech-news-launches-mcp
+- Language: Python
+- Provider: logunderscoren
+- Backing: vendor
+- Tags: tech-news, hacker-news, github
+- Category: Browsers, Search, and Web Automation
+- Repository: https://github.com/logunderscoren/apify-mcp-servers
+- Pricing: paid
+- Transport: streamable-http
+- Auth: api-key
+- Streamable HTTP endpoint: https://logunderscoren--tech-news-launches-mcp.apify.actor/mcp
 
 ### The SEO Agent MCP
 
@@ -15416,6 +15464,22 @@ Remote MCP server for structured public data across 27 countries: employer job p
 - Transport: streamable-http
 - Auth: none, api-key
 - Streamable HTTP endpoint: https://alertadata.com/mcp
+
+### All-Sports Live Data & Fantasy MCP Server
+
+Retrieve live scores, standings, injury reports, Formula 1 session data and fantasy sports trends.
+
+- URL: https://apify.com/logunderscoren/all-sports-live-mcp
+- Language: Python
+- Provider: logunderscoren
+- Backing: vendor
+- Tags: sports, fantasy, formula-1
+- Category: Data, Analytics, and BI
+- Repository: https://github.com/logunderscoren/apify-mcp-servers
+- Pricing: paid
+- Transport: streamable-http
+- Auth: api-key
+- Streamable HTTP endpoint: https://logunderscoren--all-sports-live-mcp.apify.actor/mcp
 
 ### AltoRank
 
@@ -25933,6 +25997,22 @@ Direct-publisher guest posts backed by 12-month live escrow.
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://postescrow.com/mcp
+
+### Prediction Markets & Arbitrage MCP Server
+
+Compare event odds across four prediction platforms and estimate spreads after fees on matched markets.
+
+- URL: https://apify.com/logunderscoren/prediction-markets-arb-mcp
+- Language: Python
+- Provider: logunderscoren
+- Backing: vendor
+- Tags: prediction-markets, kalshi, polymarket
+- Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/logunderscoren/apify-mcp-servers
+- Pricing: paid
+- Transport: streamable-http
+- Auth: api-key
+- Streamable HTTP endpoint: https://logunderscoren--prediction-markets-arb-mcp.apify.actor/mcp
 
 ### Printful MCP (ShipOfficial)
 

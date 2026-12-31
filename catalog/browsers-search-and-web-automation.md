@@ -4,12 +4,14 @@
 
 Browse the web, scrape content, search, and automate browser interactions.
 
-199 servers.
+202 servers.
 
 - **<a href="https://github.com/2captcha/2captcha-mcp" target="_blank" rel="noopener noreferrer">2Captcha MCP</a>** `Vendor` `JavaScript` — Scrape pages past anti-bot protection, parse marketplaces into JSON, automate a browser, and solve CAPTCHAs.  
   `scraping` `web` `browser-automation` `captcha`
 - **<a href="https://402registry.com" target="_blank" rel="noopener noreferrer">402registry</a>** `Vendor` `TypeScript` — Remote MCP server (streamable HTTP, no key) to look up whether AI crawlers can see a website, with prices, docs and service status; the paid check ($0.01 over x402) stays plain HTTP.  
   `ai-crawlers` `robots` `seo` `remote`
+- **<a href="https://apify.com/logunderscoren/academic-biomed-mcp" target="_blank" rel="noopener noreferrer">Academic &amp; Biomedical Research MCP Server</a>** `Vendor` `Python` — Search papers and clinical trials, explore citation graphs and check batches of references. (<a href="https://github.com/logunderscoren/apify-mcp-servers" target="_blank" rel="noopener noreferrer">source</a>)  
+  `research` `pubmed` `citations`
 - **<a href="https://app.adscrawl.net/install/mcp.md" target="_blank" rel="noopener noreferrer">AdsCrawl</a>** `Vendor` `Other` — Hosted MCP server for web scraping, screenshots, and cloud browser management through Streamable HTTP.  
   `browser` `web-scraping` `extraction` `remote`
 - **<a href="https://agbrowser.shveik.dev" target="_blank" rel="noopener noreferrer">agbrowser</a>** `Vendor` `Go` — Hosted browser sessions for agents: navigate, interact, read pages and take screenshots. Session purchases and extensions use stablecoins over x402 or MPP on Base; browser operations use session credentials.  
@@ -280,6 +282,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `video` `screen-recording` `html5-ads` `remote` `oauth`
 - **<a href="https://apify.com/apifmcpfactory/reddit-thread-evidence-review" target="_blank" rel="noopener noreferrer">Reddit Thread Evidence Review</a>** `Other` — Find Reddit threads cited by Wikipedia or compare metrics in authorised dated datasets.  
   `reddit` `source-evidence` `remote`
+- **<a href="https://apify.com/logunderscoren/remote-ats-jobs-mcp" target="_blank" rel="noopener noreferrer">Remote &amp; Direct ATS Jobs MCP Server</a>** `Vendor` `Python` — Search remote job feeds and company hiring boards, deduplicate listings and rank matches by skill. (<a href="https://github.com/logunderscoren/apify-mcp-servers" target="_blank" rel="noopener noreferrer">source</a>)  
+  `jobs` `recruiting` `ats`
 - **<a href="https://replynodes.com/mcp" target="_blank" rel="noopener noreferrer">ReplyNodes</a>** `Vendor` `JavaScript` — Remote MCP server for web data: URL to Markdown, web search, company and competitor research, plus logo and brand extraction. (<a href="https://github.com/replynodes/replynodes-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `markdown` `web-search` `company-research` `brand` `remote`
 - **<a href="https://www.requestproduct.com/agents" target="_blank" rel="noopener noreferrer">RequestProduct</a>** `Vendor` `Other` — Find software that fits a need from a community directory of product requests, ranked by how many real requests each product solved, and browse what people are asking for. (<a href="https://github.com/williamhsu/requestproduct-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
@@ -346,6 +350,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `web-scraping` `data-extraction` `hosted` `oauth`
 - **<a href="https://github.com/tavily-ai/tavily-mcp" target="_blank" rel="noopener noreferrer">Tavily MCP Server</a>** `Vendor` `Python` — AI-native search and content extraction for research agents.  
   `search` `research` `agents`
+- **<a href="https://apify.com/logunderscoren/tech-news-launches-mcp" target="_blank" rel="noopener noreferrer">Tech News, HN, GitHub &amp; Launches MCP Server</a>** `Vendor` `Python` — Combine developer news, trending GitHub repositories and product launches into a ranked feed. (<a href="https://github.com/logunderscoren/apify-mcp-servers" target="_blank" rel="noopener noreferrer">source</a>)  
+  `tech-news` `hacker-news` `github`
 - **<a href="https://www.theseoagent.ai/connect/mcp" target="_blank" rel="noopener noreferrer">The SEO Agent MCP</a>** `Vendor` `TypeScript` — Technical SEO audits, keyword research, Search Console data, and CMS publishing for AI assistants, with free local audit tools and a hosted workspace. (<a href="https://github.com/jeremy665/theseoagent-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `seo` `search` `audit` `content`
 - **<a href="https://docs.tinyfish.ai/mcp-integration" target="_blank" rel="noopener noreferrer">TinyFish</a>** `Vendor` `TypeScript` — Hosted MCP server for live web search, reading pages as Markdown, and a web agent that runs multi-step tasks in a real browser. (<a href="https://github.com/tinyfish-io/tinyfish-mcp-server" target="_blank" rel="noopener noreferrer">source</a>)  

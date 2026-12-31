@@ -5,7 +5,15 @@
     "end": "2027-01-03",
     "added": [
       {
+        "name": "Academic & Biomedical Research MCP Server",
+        "backing": "vendor"
+      },
+      {
         "name": "Alertadata",
+        "backing": "vendor"
+      },
+      {
+        "name": "All-Sports Live Data & Fantasy MCP Server",
         "backing": "vendor"
       },
       {
@@ -161,11 +169,19 @@
         "backing": "vendor"
       },
       {
+        "name": "Prediction Markets & Arbitrage MCP Server",
+        "backing": "vendor"
+      },
+      {
         "name": "QuickAds",
         "backing": "vendor"
       },
       {
         "name": "RefinKit",
+        "backing": "vendor"
+      },
+      {
+        "name": "Remote & Direct ATS Jobs MCP Server",
         "backing": "vendor"
       },
       {
@@ -218,6 +234,10 @@
       },
       {
         "name": "Tapetide Backtesting",
+        "backing": "vendor"
+      },
+      {
+        "name": "Tech News, HN, GitHub & Launches MCP Server",
         "backing": "vendor"
       },
       {

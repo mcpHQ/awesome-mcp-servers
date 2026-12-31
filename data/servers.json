@@ -25775,6 +25775,131 @@
     "backing": "vendor"
   },
   {
+    "name": "Prediction Markets & Arbitrage MCP Server",
+    "url": "https://apify.com/logunderscoren/prediction-markets-arb-mcp",
+    "description": "Compare event odds across four prediction platforms and estimate spreads after fees on matched markets.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Python",
+    "provider": "logunderscoren",
+    "tags": [
+      "prediction-markets",
+      "kalshi",
+      "polymarket"
+    ],
+    "repository": "https://github.com/logunderscoren/apify-mcp-servers",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://logunderscoren--prediction-markets-arb-mcp.apify.actor/mcp"
+    },
+    "auth": [
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
+    "name": "Remote & Direct ATS Jobs MCP Server",
+    "url": "https://apify.com/logunderscoren/remote-ats-jobs-mcp",
+    "description": "Search remote job feeds and company hiring boards, deduplicate listings and rank matches by skill.",
+    "category": "browsers-search-and-web-automation",
+    "language": "Python",
+    "provider": "logunderscoren",
+    "tags": [
+      "jobs",
+      "recruiting",
+      "ats"
+    ],
+    "repository": "https://github.com/logunderscoren/apify-mcp-servers",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://logunderscoren--remote-ats-jobs-mcp.apify.actor/mcp"
+    },
+    "auth": [
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
+    "name": "All-Sports Live Data & Fantasy MCP Server",
+    "url": "https://apify.com/logunderscoren/all-sports-live-mcp",
+    "description": "Retrieve live scores, standings, injury reports, Formula 1 session data and fantasy sports trends.",
+    "category": "data-analytics-and-bi",
+    "language": "Python",
+    "provider": "logunderscoren",
+    "tags": [
+      "sports",
+      "fantasy",
+      "formula-1"
+    ],
+    "repository": "https://github.com/logunderscoren/apify-mcp-servers",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://logunderscoren--all-sports-live-mcp.apify.actor/mcp"
+    },
+    "auth": [
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
+    "name": "Academic & Biomedical Research MCP Server",
+    "url": "https://apify.com/logunderscoren/academic-biomed-mcp",
+    "description": "Search papers and clinical trials, explore citation graphs and check batches of references.",
+    "category": "browsers-search-and-web-automation",
+    "language": "Python",
+    "provider": "logunderscoren",
+    "tags": [
+      "research",
+      "pubmed",
+      "citations"
+    ],
+    "repository": "https://github.com/logunderscoren/apify-mcp-servers",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://logunderscoren--academic-biomed-mcp.apify.actor/mcp"
+    },
+    "auth": [
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
+    "name": "Tech News, HN, GitHub & Launches MCP Server",
+    "url": "https://apify.com/logunderscoren/tech-news-launches-mcp",
+    "description": "Combine developer news, trending GitHub repositories and product launches into a ranked feed.",
+    "category": "browsers-search-and-web-automation",
+    "language": "Python",
+    "provider": "logunderscoren",
+    "tags": [
+      "tech-news",
+      "hacker-news",
+      "github"
+    ],
+    "repository": "https://github.com/logunderscoren/apify-mcp-servers",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://logunderscoren--tech-news-launches-mcp.apify.actor/mcp"
+    },
+    "auth": [
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Chroma Audio",
     "url": "https://github.com/haidood/chroma-audio-mcp",
     "description": "Search 24 native Windows VST3/VST2 audio plugins (2 free forever), build DAW signal chains, calculate bundle quotes, and verify SHA-256 checksums across 6 read-only tools.",

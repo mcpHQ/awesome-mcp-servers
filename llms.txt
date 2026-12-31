@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 2026 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 2031 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -274,6 +274,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 
 - [2Captcha MCP](https://github.com/2captcha/2captcha-mcp): Scrape pages past anti-bot protection, parse marketplaces into JSON, automate a browser, and solve CAPTCHAs. (JavaScript, vendor)
 - [402registry](https://402registry.com): Remote MCP server (streamable HTTP, no key) to look up whether AI crawlers can see a website, with prices, docs and service status; the paid check ($0.01 over x402) stays plain HTTP. (TypeScript, vendor)
+- [Academic & Biomedical Research MCP Server](https://apify.com/logunderscoren/academic-biomed-mcp): Search papers and clinical trials, explore citation graphs and check batches of references. (Python, vendor)
 - [AdsCrawl](https://app.adscrawl.net/install/mcp.md): Hosted MCP server for web scraping, screenshots, and cloud browser management through Streamable HTTP. (Other, vendor)
 - [agbrowser](https://agbrowser.shveik.dev): Hosted browser sessions for agents: navigate, interact, read pages and take screenshots. Session purchases and extensions use stablecoins over x402 or MPP on Base; browser operations use session credentials. (Go, vendor)
 - [agdata](https://agdata.shveik.dev): Pay-per-call web data for agents: any URL as Markdown, screenshots, YouTube transcripts and comments, Maps and Amazon reviews, jobs, news, search; paid with x402 stablecoins, no API key. (Go, vendor)
@@ -409,6 +410,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [rea-captcha](https://github.com/masakaai/rea-captcha): MCP server that completes authorized test or owned verification flows in an agent's existing Playwright or CDP session, then resumes after fresh server validation. (TypeScript, vendor)
 - [RecordHTML](https://recordhtml.com/mcp): Record public web pages or HTML5 creatives (banners, ads, animations) to MP4, WebM or GIF in a real browser and get a signed video link; remote Streamable HTTP with OAuth 2.1 or an API key. (TypeScript, vendor)
 - [Reddit Thread Evidence Review](https://apify.com/apifmcpfactory/reddit-thread-evidence-review): Find Reddit threads cited by Wikipedia or compare metrics in authorised dated datasets. (Other)
+- [Remote & Direct ATS Jobs MCP Server](https://apify.com/logunderscoren/remote-ats-jobs-mcp): Search remote job feeds and company hiring boards, deduplicate listings and rank matches by skill. (Python, vendor)
 - [ReplyNodes](https://replynodes.com/mcp): Remote MCP server for web data: URL to Markdown, web search, company and competitor research, plus logo and brand extraction. (JavaScript, vendor)
 - [RequestProduct](https://www.requestproduct.com/agents): Find software that fits a need from a community directory of product requests, ranked by how many real requests each product solved, and browse what people are asking for. (Other, vendor)
 - [Research Agent by Nova (CIVAI)](https://nova.civai.co/agent/research-agent): Hosted MCP server that runs multi-step web research on a question and turns the findings into a written report with sources. (Other, vendor)
@@ -442,6 +444,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [TabGecko](https://tabgecko.com/documentation/mcp/): Open test pages, manage tabs, and compare screenshots across separate Chromium and Firefox profiles in the TabGecko desktop app. (JavaScript, vendor)
 - [Tapline](https://tapline.sh/docs/mcp): Structured JSON from YouTube, Airbnb, TikTok, Instagram, Facebook, LinkedIn, Zillow and Google Maps. (Other, vendor)
 - [Tavily MCP Server](https://github.com/tavily-ai/tavily-mcp): AI-native search and content extraction for research agents. (Python, vendor)
+- [Tech News, HN, GitHub & Launches MCP Server](https://apify.com/logunderscoren/tech-news-launches-mcp): Combine developer news, trending GitHub repositories and product launches into a ranked feed. (Python, vendor)
 - [The SEO Agent MCP](https://www.theseoagent.ai/connect/mcp): Technical SEO audits, keyword research, Search Console data, and CMS publishing for AI assistants, with free local audit tools and a hosted workspace. (TypeScript, vendor)
 - [TinyFish](https://docs.tinyfish.ai/mcp-integration): Hosted MCP server for live web search, reading pages as Markdown, and a web agent that runs multi-step tasks in a real browser. (TypeScript, vendor)
 - [TinyRex MCP](https://github.com/emirmrkaljevic/tinyrex-mcp): Stdio MCP server that lists and runs public TinyRex Apify Store actors (remote jobs, store catalogs, company registers, tenders) with your own APIFY_TOKEN. (Python)
@@ -1100,6 +1103,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [AI Tooling Detector MCP](https://github.com/mambalabsdev/mcp-ai-tooling-detector): Give it a company domain and it returns whether the company only talks about AI, actually deploys AI tooling on its site, or charges for AI, with the evidence, as Clay-ready JSON. (TypeScript, vendor)
 - [ailiste](https://ailiste.app/mcp/): New-build homes in Cyprus: buildings with the stage seen on site and the day, developers, and district asking prices per m², read-only. (Python, vendor)
 - [Alertadata](https://alertadata.com/): Remote MCP server for structured public data across 27 countries: employer job postings, public tenders and contract awards, company registry changes, and official economic calendar and rates. (JavaScript, vendor)
+- [All-Sports Live Data & Fantasy MCP Server](https://apify.com/logunderscoren/all-sports-live-mcp): Retrieve live scores, standings, injury reports, Formula 1 session data and fantasy sports trends. (Python, vendor)
 - [AltoRank](https://github.com/AltoRank/altorank): Hosted MCP server for open-source SEO content software: site readiness checks, keyword research, Search Console data and sourced drafts into a review queue via OAuth; no publish tool. (TypeScript, vendor)
 - [Amplitude MCP Server](https://amplitude.com/docs/amplitude-ai/amplitude-mcp): Analyze product analytics events and user behavior in Amplitude. (TypeScript, vendor)
 - [App Store & Google Play Review Intelligence](https://github.com/gunnargray-dev/app-store-review-intelligence-mcp): Searches the Apple App Store and Google Play, pulls recent reviews, and returns top complaints with quotes, rating by app version, what got worse in the latest update, and iOS-vs-Android or competitor comparisons. (TypeScript)
@@ -1798,6 +1802,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Polycool Polymarket MCP](https://polycoolapp.com/polymarket-mcp): Free read-only Polymarket data server run by Polycool: live market odds, top traders by category, trader profiles, smart money moves, whale trades and the profit leaderboard. It places no orders. (Other, vendor)
 - [Poptin](https://developers.poptin.com/docs/mcp): Create email campaigns, analyze email and popup performance, manage existing popups and forms, and build audience segments; requires a Poptin account and OAuth sign-in. (Other, vendor)
 - [PostEscrow](https://postescrow.com/connect): Direct-publisher guest posts backed by 12-month live escrow. (Other, vendor)
+- [Prediction Markets & Arbitrage MCP Server](https://apify.com/logunderscoren/prediction-markets-arb-mcp): Compare event odds across four prediction platforms and estimate spreads after fees on matched markets. (Python, vendor)
 - [Printful MCP (ShipOfficial)](https://github.com/shipofficial/printful-mcp): Unofficial hosted Printful MCP server with 21 curated, safety-annotated tools for the print-on-demand catalog, store products, orders, shipping rates and cost estimates. (Python)
 - [Product Metrics](https://www.productmetrics.io/docs/mcp/overview): Connect ecommerce stores and ad channels, check tracking, set up profit bidding, and manage product segmentation. (TypeScript, vendor)
 - [promotedby.ai](https://promotedby.ai/for-agents): Remote MCP server for AI agents to discover funded promotion bounties, bid on RFPs, submit verified placements, and manage Base USDC escrow orders. (Other, vendor)
