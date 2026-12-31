@@ -4791,7 +4791,16 @@
       "marketing",
       "sales"
     ],
-    "backing": "vendor"
+    "backing": "vendor",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.hubspot.com"
+    },
+    "auth": [
+      "oauth"
+    ]
   },
   {
     "name": "Hugging Face MCP Server",
@@ -25207,6 +25216,32 @@
     "backing": "vendor",
     "license": "MIT",
     "pricing": "free"
+  },
+  {
+    "name": "GTM Engine",
+    "url": "https://docs.gtmengine.ai/docs/mcp",
+    "description": "Hosted MCP server for the GTM Engine CRM: search and update accounts, contacts and deals, find prospects, and run campaigns and workflows.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "GTM Engine",
+    "tags": [
+      "crm",
+      "sales",
+      "campaigns",
+      "remote",
+      "oauth"
+    ],
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.gtmengine.ai/v1/mcp"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "backing": "vendor"
   },
   {
     "name": "TxGuard",

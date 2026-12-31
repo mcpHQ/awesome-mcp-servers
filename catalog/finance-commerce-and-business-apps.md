@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-447 servers.
+448 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -390,6 +390,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `x402` `base` `defi` `crypto` `remote`
 - **<a href="https://growfast.sh" target="_blank" rel="noopener noreferrer">GrowFast</a>** `Vendor` `Other` — Find B2B customers for a product: score matching companies, draft emails, listen on Reddit.  
   `sales` `leads` `outreach` `remote` `oauth`
+- **<a href="https://docs.gtmengine.ai/docs/mcp" target="_blank" rel="noopener noreferrer">GTM Engine</a>** `Vendor` `Other` — Hosted MCP server for the GTM Engine CRM: search and update accounts, contacts and deals, find prospects, and run campaigns and workflows.  
+  `crm` `sales` `campaigns` `remote` `oauth`
 - **<a href="https://hailtrades.com/for-agents" target="_blank" rel="noopener noreferrer">Hailtrades</a>** `TypeScript` — Hosted remote MCP server for finding emergency residential plumbers and electricians in Toronto and the GTA: hours, call-out fees, licences and contacts; read-only search with no API key. (<a href="https://github.com/Hailtrades/hailtrades-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `local-services` `plumbers` `electricians` `toronto`
 - **<a href="https://github.com/edouard-claude/helloasso-mcp" target="_blank" rel="noopener noreferrer">helloasso-mcp</a>** `Rust` — HelloAsso for French associations: members, event tickets, donations, payments, refunds and checkout links, covering all 36 routes of the v5 API.  
