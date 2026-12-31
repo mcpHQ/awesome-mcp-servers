@@ -19501,6 +19501,31 @@
     "backing": "vendor"
   },
   {
+    "name": "Vibe API Hub by Liquid Lotus Technologies",
+    "url": "https://vibeapihub.com/agents/",
+    "description": "Hosted MCP server for AI teams: list services, read prices and request a quote for the A2A Data Control Perimeter Audit and Deployment; quotes return a checkout link a person confirms.",
+    "category": "security-and-identity",
+    "language": "Other",
+    "provider": "Liquid Lotus Technologies",
+    "tags": [
+      "security",
+      "ai-agents",
+      "a2a",
+      "audit",
+      "remote"
+    ],
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://vibeapihub.com/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "REA",
     "url": "https://github.com/morluto/rea",
     "description": "Local CLI and MCP server for agent-assisted reverse engineering of native binaries, JavaScript/Electron apps, and .NET assemblies.",
