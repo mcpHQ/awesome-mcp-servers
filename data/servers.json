@@ -1,5 +1,33 @@
 [
   {
+    "name": "j8c2026/ai-free-tier-dataset-mcp",
+    "url": "https://blog.8ooc.cn/posts/agent-access/",
+    "description": "Verified free tiers for AI APIs: 123 entries with official source and last-checked date; search quotas, get entries, list expiring offers. Zero-dependency Python, data CC BY 4.0.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Python",
+    "provider": "j8c2026",
+    "tags": [
+      "ai",
+      "free-tier",
+      "quotas",
+      "pricing",
+      "dataset"
+    ],
+    "repository": "https://github.com/j8c2026/ai-free-tier-dataset-mcp",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "uvx",
+      "package": "ai-free-tier-dataset-mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "community"
+  },
+  {
     "name": "Yirla",
     "url": "https://github.com/sschnaars/yirla-mcp",
     "description": "AI paid media analyst: competitor ad intelligence across over 20 million advertisers plus read-only analysis of your LinkedIn, Google, Meta, Reddit, TikTok, and OpenAI ad accounts.",
