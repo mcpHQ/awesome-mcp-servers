@@ -161,6 +161,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Purili Search",
+        "backing": "vendor"
+      },
+      {
         "name": "QuickAds",
         "backing": "vendor"
       },
