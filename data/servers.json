@@ -25290,6 +25290,34 @@
     "backing": "vendor"
   },
   {
+    "name": "Wig Price Finder",
+    "url": "https://wigpricefinder.com/mcp",
+    "description": "Remote read-only server for finding human hair wigs, toppers and men's hair systems on AliExpress with prices for the delivery country, plus search and full text of plain wig and hair loss guides.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "Wig Price Finder",
+    "tags": [
+      "wigs",
+      "hair-loss",
+      "shopping",
+      "aliexpress",
+      "remote"
+    ],
+    "repository": "https://github.com/skazi1976/wigpricefinder",
+    "license": "MIT",
+    "pricing": "free",
+    "endpoints": {
+      "streamableHttp": "https://wigpricefinder.com/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Acquill Canadian Tax",
     "url": "https://github.com/Etchedy/acquill-canadian-tax",
     "description": "Canadian tax research: searches CRA guidance, reads Income Tax Act, Excise Tax Act and Regulations sections, finds court decisions, gives dated tax rates and runs 12 tax calculators.",
