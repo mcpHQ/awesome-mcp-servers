@@ -85,6 +85,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Fine Structure",
+        "backing": "vendor"
+      },
+      {
         "name": "Firecrawl",
         "backing": "vendor"
       },
