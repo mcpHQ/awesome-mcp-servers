@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 2026 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 2027 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -30281,6 +30281,23 @@ Mothership LTL, FTL & Local Freight: get quotes and track shipments.
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://mcp.mothership.com
+
+### NSNBridge
+
+Cross-references 103k commercial OEM and MIL-SPEC part numbers to DoD/NATO NSNs, CAGE dossiers, BOM risk benchmarks, open DLA DIBBS & SAM.gov solicitations, and USDOT carriers.
+
+- URL: https://nsnbridge.com/developers
+- Language: Python
+- Provider: NSNBridge
+- Backing: vendor
+- Tags: supply-chain, procurement, nsn, bom, logistics
+- Category: Logistics and Shipping
+- Repository: https://github.com/nsnbridge/nsnbridge-mcp
+- License: MIT
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: none, api-key
+- Streamable HTTP endpoint: https://nsnbridge.com/mcp
 
 ### PackOpt
 

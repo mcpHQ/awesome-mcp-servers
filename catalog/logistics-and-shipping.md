@@ -4,7 +4,7 @@
 
 Freight and parcel shipping, carrier rates, shipment tracking, and supply chain operations.
 
-15 servers.
+16 servers.
 
 - **<a href="https://atlasverified.ai" target="_blank" rel="noopener noreferrer">Atlas Verified</a>** `Vendor` `TypeScript` — Verify suppliers and certifications, review trade documents, and track shipments across global trade and logistics through Atlas Verified’s hosted MCP endpoint.  
   `trade` `logistics` `suppliers` `certifications` `shipments`
@@ -24,6 +24,8 @@ Freight and parcel shipping, carrier rates, shipment tracking, and supply chain 
   `usps` `certified-mail` `physical-mail` `remote`
 - **<a href="https://github.com/mothership/agent-plugins" target="_blank" rel="noopener noreferrer">Mothership</a>** `Vendor` `TypeScript` — Mothership LTL, FTL & Local Freight: get quotes and track shipments.  
   `freight` `logistics` `shipping` `oauth` `remote`
+- **<a href="https://nsnbridge.com/developers" target="_blank" rel="noopener noreferrer">NSNBridge</a>** `Vendor` `Python` — Cross-references 103k commercial OEM and MIL-SPEC part numbers to DoD/NATO NSNs, CAGE dossiers, BOM risk benchmarks, open DLA DIBBS & SAM.gov solicitations, and USDOT carriers. (<a href="https://github.com/nsnbridge/nsnbridge-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `supply-chain` `procurement` `nsn` `bom` `logistics`
 - **<a href="https://packopt.xyz/mcp" target="_blank" rel="noopener noreferrer">PackOpt</a>** `Vendor` `Rust` — Pure-Rust 3D cartonization, 2027 UPS/FedEx 50-lb DIM-weight rating, EU PPWR Art. 24 empty-space compliance, mixed-SKU pallet Ti-Hi, and Zebra ZPL pack-slip MCP server (8 tools). (<a href="https://github.com/bittee/packopt-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `logistics` `shipping` `3d-bin-packing` `ecommerce` `eu-ppwr`
 - **<a href="https://printdrophq.com/connect" target="_blank" rel="noopener noreferrer">PrintDropHQ</a>** `Vendor` `Other` — Preflight, print, and ship menus, flyers, posters, stickers, business cards, and booklets. (<a href="https://github.com/IRL-MCPs/print-drop-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
