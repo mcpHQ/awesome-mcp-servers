@@ -4,7 +4,7 @@
 
 Repositories, CI/CD, observability, and coding workflows for software teams.
 
-201 servers.
+202 servers.
 
 - **<a href="https://github.com/harness/mcp-server" target="_blank" rel="noopener noreferrer">Harness MCP Server</a>** `Vendor` `TypeScript` — Official Harness.io MCP server for CI/CD pipelines, deployments, GitOps, and platform engineering workflows.  
   `harness` `cicd` `devops`
@@ -58,6 +58,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `app-store` `google-play` `screenshots`
 - **<a href="https://github.com/archcore-ai/archcore" target="_blank" rel="noopener noreferrer">Archcore</a>** `Vendor` `Go` — Git-native context engineering CLI and MCP server for AI coding agents. Keep specs, ADRs, rules, plans, and project knowledge in Git.  
   `context-engineering` `spec-driven-development` `adr` `coding-agents` `git`
+- **<a href="https://github.com/tt-a1i/archify/blob/main/docs/mcp.md" target="_blank" rel="noopener noreferrer">Archify MCP</a>** `JavaScript` — Zero-runtime-dependency Node.js local stdio MCP server for validating, rendering, comparing, and exporting interactive architecture diagrams and running local static code analysis across 8 languages. (<a href="https://github.com/tt-a1i/archify" target="_blank" rel="noopener noreferrer">source</a>)  
+  `diagrams` `architecture` `code-analysis` `documentation` `local`
 - **<a href="https://github.com/Katta041/asitis-agent-tools" target="_blank" rel="noopener noreferrer">AsItIs</a>** `Vendor` `TypeScript` — Read-only server that lints CLAUDE.md, AGENTS.md and SKILL.md against vendor rules, estimates the tokens they load per session, and flags hidden instructions such as comments addressed to the AI and invisible Unicode.  
   `claude-md` `agents-md` `linting` `prompt-injection` `markdown`
 - **<a href="https://github.com/diego-alexsander/auttickn-skill" target="_blank" rel="noopener noreferrer">auttickn</a>** `Vendor` `TypeScript` — Hosted MCP server that records a narrated tutorial video and a help article with one screenshot per step of a feature, on your published app, from steps your coding agent declares.  
