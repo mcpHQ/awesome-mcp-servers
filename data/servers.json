@@ -1,4 +1,5 @@
 [
+  {"name": "CoinRebate", "url": "https://www.coinrebate.vip/en/developers", "description": "CoinRebate compares trading fees, referral rebates and country availability across major crypto exchanges, with read-only MCP/API tools for AI agents.", "category": "finance-commerce-and-business-apps", "language": "TypeScript", "provider": "CoinRebate", "tags": ["crypto", "trading-fees", "referral-rebates", "exchange-comparison", "remote"], "repository": "https://github.com/skheman2026-sketch/coinrebate-mcp-server", "transport": ["streamable-http"], "endpoints": {"streamableHttp": "https://www.coinrebate.vip/mcp"}, "auth": ["none"], "backing": "vendor"},
   {
     "name": "Yirla",
     "url": "https://github.com/sschnaars/yirla-mcp",
