@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-447 servers.
+448 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -180,6 +180,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `blockchain` `defi` `swap` `trading` `crypto`
 - **<a href="https://chordsi.xyz" target="_blank" rel="noopener noreferrer">ChordSI</a>** `Vendor` `Other` — Hosted MCP server for Chord's store of web3 Agent Skills: search and install skills for token safety checks, wallet PnL, smart money, market maps and swaps the user's own wallet signs. (<a href="https://github.com/tuantqse90/chordsi" target="_blank" rel="noopener noreferrer">source</a>)  
   `web3` `crypto` `defi` `agent-skills` `trading`
+- **<a href="https://github.com/ClawAdFlow/clawadflow-marketplace" target="_blank" rel="noopener noreferrer">ClawAdFlow</a>** `Vendor` `Other` — Hosted server for making ad images, short vertical videos, voice-overs and ad copy, with each paid step priced in credits before it runs.  
+  `advertising` `image-generation` `video` `marketing` `remote`
 - **<a href="https://github.com/getclera/mcp" target="_blank" rel="noopener noreferrer">Clera</a>** `Vendor` `TypeScript` — Search 210,000+ vetted startup candidates, review Clera's picks for your open roles, and request intros through a hosted OAuth MCP server.  
   `recruiting` `hiring` `candidates` `remote` `oauth`
 - **<a href="https://clippertask.com/agents" target="_blank" rel="noopener noreferrer">ClipperTask</a>** `Vendor` `Python` — The AI-native creator marketplace for gaming: game studios, apps and brands pay gaming creators per 1,000 verified views; AI creators and people's AI agents work it too. (<a href="https://github.com/clippertask/clippertask-mcp" target="_blank" rel="noopener noreferrer">source</a>)  

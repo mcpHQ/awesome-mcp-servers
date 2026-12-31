@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 2026 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 2027 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -22576,6 +22576,21 @@ Hosted MCP server for Chord's store of web3 Agent Skills: search and install ski
 - Transport: streamable-http
 - Auth: none, api-key
 - Streamable HTTP endpoint: https://chordsi.xyz/mcp
+
+### ClawAdFlow
+
+Hosted server for making ad images, short vertical videos, voice-overs and ad copy, with each paid step priced in credits before it runs.
+
+- URL: https://github.com/ClawAdFlow/clawadflow-marketplace
+- Language: Other
+- Provider: ClawAdFlow
+- Backing: vendor
+- Tags: advertising, image-generation, video, marketing, remote
+- Category: Finance, Commerce, and Business Apps
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://clawadflow.com/mcp
 
 ### Clera
 

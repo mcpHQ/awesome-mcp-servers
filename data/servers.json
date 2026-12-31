@@ -29113,6 +29113,33 @@
     "backing": "vendor"
   },
   {
+    "name": "ClawAdFlow",
+    "url": "https://github.com/ClawAdFlow/clawadflow-marketplace",
+    "description": "Hosted server for making ad images, short vertical videos, voice-overs and ad copy, with each paid step priced in credits before it runs.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "ClawAdFlow",
+    "tags": [
+      "advertising",
+      "image-generation",
+      "video",
+      "marketing",
+      "remote"
+    ],
+    "repository": "https://github.com/ClawAdFlow/clawadflow-marketplace",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://clawadflow.com/mcp"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Selvedge",
     "url": "https://github.com/masondelan/selvedge",
     "description": "Local SQLite decision memory for coding agents to save and retrieve rationale, rejected approaches, and entity history.",
