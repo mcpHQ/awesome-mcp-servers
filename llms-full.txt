@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 2026 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 2027 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -12082,6 +12082,22 @@ Checks whether phone numbers are on WhatsApp, reads public and business profiles
 - Transport: streamable-http
 - Auth: api-key
 - Streamable HTTP endpoint: https://whatsapp-mcp.checkleaked.com/mcp
+
+### WhatsCook
+
+Search a household's saved recipes, plan meals for chosen days, save new recipes and manage the shared shopping list; hosted, with OAuth sign-in to a WhatsCook account.
+
+- URL: https://whatscook.app/ai-meal-planner
+- Language: JavaScript
+- Provider: WhatsCook
+- Backing: vendor
+- Tags: recipes, meal-planning, shopping-list, cooking
+- Category: Communication and Productivity
+- Repository: https://github.com/malupp-com/whatscook-mcp
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://mcp.whatscook.app
 
 ### Whisper Memos
 

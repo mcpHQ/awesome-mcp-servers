@@ -4,7 +4,7 @@
 
 Integrate chat, email, calendars, and team collaboration tools.
 
-277 servers.
+278 servers.
 
 - **<a href="https://github.com/radres/call-me" target="_blank" rel="noopener noreferrer">/call-me</a>** `Python` — Hosted MCP server that rings the user's iPhone, reads the agent's question aloud and returns the spoken answer as text; it can also text. Needs the /call-me iPhone app (paid subscription).  
   `phone-call` `voice` `notifications` `human-in-the-loop` `ios`
@@ -542,6 +542,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `health` `fitness` `nutrition` `sleep` `wearables`
 - **<a href="https://whatsapp.checkleaked.cc/docs" target="_blank" rel="noopener noreferrer">WhatsApp Data API</a>** `Vendor` `TypeScript` — Checks whether phone numbers are on WhatsApp, reads public and business profiles, runs bulk checks, searches a number database and adds carrier and Telegram lookups. Sends no messages.  
   `whatsapp` `phone-lookup` `phone-validation`
+- **<a href="https://whatscook.app/ai-meal-planner" target="_blank" rel="noopener noreferrer">WhatsCook</a>** `Vendor` `JavaScript` — Search a household's saved recipes, plan meals for chosen days, save new recipes and manage the shared shopping list; hosted, with OAuth sign-in to a WhatsCook account. (<a href="https://github.com/malupp-com/whatscook-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `recipes` `meal-planning` `shopping-list` `cooking`
 - **<a href="https://whispermemos.com/mcp" target="_blank" rel="noopener noreferrer">Whisper Memos</a>** `Vendor` `TypeScript` — List and read transcripts, summaries and labels of voice memos from the Whisper Memos iPhone and Apple Watch app, view account details, and delete memos.  
   `voice-memos` `transcription` `notes` `oauth`
 - **<a href="https://github.com/wiroai/Wiro-Agent-Connectors" target="_blank" rel="noopener noreferrer">Wiro Agent Connectors</a>** `TypeScript` — MCP connectors for 45 services with no official MCP server, such as Gmail, Google Ads, Shopify, YouTube and Notion; each one runs as its own stdio server with npx and your own credentials.  
