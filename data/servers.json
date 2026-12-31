@@ -24357,6 +24357,28 @@
     "backing": "vendor"
   },
   {
+    "name": "Postbing",
+    "url": "https://www.postbing.com/docs/cli",
+    "description": "Remote MCP server for done-for-you auto-blogging and programmatic SEO, publishing articles to WordPress, Shopify, Webflow, and Git-based sites.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "Postbing",
+    "tags": [
+      "seo",
+      "content",
+      "blogging",
+      "marketing"
+    ],
+    "backing": "vendor",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://www.postbing.com/mcp"
+    }
+  },
+  {
     "name": "FinancialDataAPIs",
     "url": "https://financialdataapis.com/mcp",
     "description": "US equity MCP: SEC fundamentals, filings, technical signals, and backtests.",
