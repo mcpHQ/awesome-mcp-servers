@@ -237,6 +237,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Treecreeper",
+        "backing": "vendor"
+      },
+      {
         "name": "UpWill",
         "backing": "vendor"
       },
