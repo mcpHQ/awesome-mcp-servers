@@ -36376,6 +36376,31 @@
     "backing": "vendor"
   },
   {
+    "name": "Sponsor4Me",
+    "url": "https://sponsor4me.app/mcp",
+    "description": "Hosted read-only MCP server offering influencer marketing guides, engagement rate and escrow fee calculators, and brand benchmarks.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "Sponsor4Me",
+    "tags": [
+      "influencer-marketing",
+      "creators",
+      "sponsorships",
+      "engagement-rate",
+      "benchmarks"
+    ],
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://sponsor4me.app/api/mcp"
+    },
+    "backing": "vendor"
+  },
+  {
     "name": "ClipUGC",
     "url": "https://github.com/clipugc/ClipUGC-CLI",
     "description": "Makes vertical UGC videos for mobile apps with an AI influencer who keeps the same face, then merges the app screen recording and a hook into the video.",
