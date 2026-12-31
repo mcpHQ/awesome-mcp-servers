@@ -24357,6 +24357,30 @@
     "backing": "vendor"
   },
   {
+    "name": "Nexez",
+    "url": "https://nexez.ai/agents",
+    "description": "Hosted MCP server that lets agents search local business offers, read structured agent.json listings, and dry-run checkout or negotiation before buyer approval.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "Nexez",
+    "tags": [
+      "commerce",
+      "booking",
+      "checkout",
+      "agentic-commerce"
+    ],
+    "backing": "vendor",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://nexez.app/mcp"
+    }
+  },
+  {
     "name": "FinancialDataAPIs",
     "url": "https://financialdataapis.com/mcp",
     "description": "US equity MCP: SEC fundamentals, filings, technical signals, and backtests.",
