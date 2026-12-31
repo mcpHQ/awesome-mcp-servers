@@ -6745,6 +6745,36 @@
     "backing": "vendor"
   },
   {
+    "name": "OfficeAPI",
+    "url": "https://github.com/officesdk/OfficeAPI",
+    "description": "Local MCP server and CLI that edits existing PowerPoint, Word and Excel files with Office.js, renders pages to PNG or PDF, and reports layout problems such as text overflow in slides and Word documents.",
+    "category": "filesystems-and-documents",
+    "language": "Other",
+    "provider": "OfficeAPI",
+    "tags": [
+      "powerpoint",
+      "word",
+      "excel",
+      "office-js",
+      "pdf"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/officesdk/OfficeAPI",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "officeapi",
+      "package": "mcp",
+      "env": {
+        "OFFICEAPI_API_KEY": "YOUR_API_KEY"
+      }
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
     "name": "SaaSCity",
     "url": "https://github.com/nyyhao/saascity-mcp",
     "description": "Audit a homepage before launch, pick launch directories from 1,600+ by DR, link type and price, and list the product on SaaSCity.",

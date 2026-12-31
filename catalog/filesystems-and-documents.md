@@ -4,7 +4,7 @@
 
 Read and write files, convert documents, and connect to knowledge bases.
 
-59 servers.
+60 servers.
 
 - **<a href="https://getwold.com" target="_blank" rel="noopener noreferrer">3Q Tools</a>** `Vendor` `JavaScript` — Buy-once Windows PDF and Excel tools with no subscription: 36 offline PDF commands and 8 auto-calculating spreadsheet templates, each with a direct checkout link.  
   `pdf` `excel` `documents` `offline` `remote`
@@ -78,6 +78,8 @@ Read and write files, convert documents, and connect to knowledge bases.
   `notion` `knowledge-base` `docs`
 - **<a href="https://github.com/MarkusPfundstein/mcp-obsidian" target="_blank" rel="noopener noreferrer">Obsidian MCP Server</a>** `TypeScript` — Search and read notes from local Obsidian vaults.  
   `obsidian` `notes` `local`
+- **<a href="https://github.com/officesdk/OfficeAPI" target="_blank" rel="noopener noreferrer">OfficeAPI</a>** `Vendor` `Other` — Local MCP server and CLI that edits existing PowerPoint, Word and Excel files with Office.js, renders pages to PNG or PDF, and reports layout problems such as text overflow in slides and Word documents.  
+  `powerpoint` `word` `excel` `office-js` `pdf`
 - **<a href="https://github.com/Asgoresmilelong/officegrep" target="_blank" rel="noopener noreferrer">officegrep</a>** `Python` — Full-text search inside Word, PowerPoint, Excel and PDF files, with paragraph, slide, cell and page locators, backed by a local SQLite FTS5 index.  
   `documents` `search` `docx` `pdf` `sqlite`
 - **<a href="https://pagelive.io/mcp" target="_blank" rel="noopener noreferrer">Pagelive MCP Server</a>** `Vendor` `TypeScript` — Publish HTML that Claude builds as a private, view-tracked link, then update it, read views and answer comments.  

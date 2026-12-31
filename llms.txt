@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 2026 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 2027 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -510,6 +510,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Mesken Fatura MCP](https://github.com/Umutoku/mesken-fatura-mcp): Compare Turkish residential electricity bills on Windows and cite original pages and OCR regions. (Python)
 - [Notion MCP Server](https://developers.notion.com/guides/mcp/get-started-with-mcp): Official Notion server for reading and writing pages, databases, and workspace content. (TypeScript, vendor)
 - [Obsidian MCP Server](https://github.com/MarkusPfundstein/mcp-obsidian): Search and read notes from local Obsidian vaults. (TypeScript)
+- [OfficeAPI](https://github.com/officesdk/OfficeAPI): Local MCP server and CLI that edits existing PowerPoint, Word and Excel files with Office.js, renders pages to PNG or PDF, and reports layout problems such as text overflow in slides and Word documents. (Other, vendor)
 - [officegrep](https://github.com/Asgoresmilelong/officegrep): Full-text search inside Word, PowerPoint, Excel and PDF files, with paragraph, slide, cell and page locators, backed by a local SQLite FTS5 index. (Python)
 - [Pagelive MCP Server](https://pagelive.io/mcp): Publish HTML that Claude builds as a private, view-tracked link, then update it, read views and answer comments. (TypeScript, vendor)
 - [PANO Design Inspiration MCP](https://pano.vasa.works/mcp): Search tagged design references from the PANO library and save them to moodboards from an AI assistant. (Python, vendor)

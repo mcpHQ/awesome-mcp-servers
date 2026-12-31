@@ -145,6 +145,10 @@
         "backing": "vendor"
       },
       {
+        "name": "OfficeAPI",
+        "backing": "vendor"
+      },
+      {
         "name": "Open Medical Reasoning MCP",
         "backing": "vendor"
       },
