@@ -23214,6 +23214,35 @@
     "backing": "vendor"
   },
   {
+    "name": "Public Data Desk",
+    "url": "https://github.com/Git2TheChoppa/public-data-desk-examples/tree/main/public-data-mcp",
+    "description": "Local server for free searches of US federal contracts, grants, and healthcare providers, with optional paid public-data extraction through the user's Apify account.",
+    "category": "data-analytics-and-bi",
+    "language": "JavaScript",
+    "provider": "Public Data Desk",
+    "tags": [
+      "government-data",
+      "healthcare",
+      "grants",
+      "public-data"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/Git2TheChoppa/public-data-desk-examples",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "node",
+      "package": "/absolute/path/to/public-data-desk-examples/public-data-mcp/server/index.mjs"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ]
+  },
+  {
     "name": "Review Platform Reputation Enricher MCP",
     "url": "https://github.com/mambalabsdev/mcp-review-platform-reputation-enricher",
     "description": "Resolve a company domain to its Trustpilot rating, review count and claimed status.",

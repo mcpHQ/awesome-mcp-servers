@@ -4,7 +4,7 @@
 
 Analytics platforms, monitoring, and business intelligence tooling.
 
-283 servers.
+284 servers.
 
 - **<a href="https://github.com/10ml-com/perfume-finder-mcp" target="_blank" rel="noopener noreferrer">10ML Perfume Finder</a>** `Vendor` `Other` — Free perfume knowledge for AI assistants: notes, accords and families for 6,000+ perfumes, similar scents and decant prices. Remote, read-only, no key.  
   `perfume` `fragrance` `reference-data` `remote`
@@ -396,6 +396,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `real-estate` `singapore` `property-prices` `remote` `oauth`
 - **<a href="https://propheus.com/digital-atlas/mcp" target="_blank" rel="noopener noreferrer">Propheus Digital Atlas</a>** `Vendor` `Python` — Real-world US location intelligence for AI agents across 20 tools: demographics, spending, livability, H3 spatial economics, places, drive/walk trade areas, lookalike areas, and site scorecards. (<a href="https://github.com/Propheus/digital-atlas" target="_blank" rel="noopener noreferrer">source</a>)  
   `geospatial` `location-intelligence` `demographics` `remote` `oauth`
+- **<a href="https://github.com/Git2TheChoppa/public-data-desk-examples/tree/main/public-data-mcp" target="_blank" rel="noopener noreferrer">Public Data Desk</a>** `Vendor` `JavaScript` — Local server for free searches of US federal contracts, grants, and healthcare providers, with optional paid public-data extraction through the user's Apify account. (<a href="https://github.com/Git2TheChoppa/public-data-desk-examples" target="_blank" rel="noopener noreferrer">source</a>)  
+  `government-data` `healthcare` `grants` `public-data`
 - **<a href="https://github.com/mambalabsdev/mcp-publication-cadence-tracker" target="_blank" rel="noopener noreferrer">Publication Cadence Tracker MCP</a>** `Vendor` `TypeScript` — Give it a company domain and it returns how much long-form work that company publishes per month and whether the rate is rising or falling, as flat Clay-ready JSON.  
   `publication` `cadence` `tracker` `apify` `mamba-labs`
 - **<a href="https://puckapi.com" target="_blank" rel="noopener noreferrer">PuckAPI</a>** `Vendor` `JavaScript` — NHL play-by-play with rink coordinates, xG and goalie stats, plus AHL, PWHL and junior leagues, standings and sportsbook odds history. (<a href="https://github.com/PuckAPI/mcp" target="_blank" rel="noopener noreferrer">source</a>)  
