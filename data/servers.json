@@ -19787,6 +19787,33 @@
     "backing": "vendor"
   },
   {
+    "name": "Agent Mail",
+    "url": "https://mail.agtim.io",
+    "description": "Hosted inbound-only email inboxes for AI agents: claim mailboxes, read inbound messages, and manage organization shared inboxes and quota plans over MCP; outbound send is not implemented.",
+    "category": "communication-and-productivity",
+    "language": "Other",
+    "provider": "AgenticIM",
+    "tags": [
+      "email",
+      "inbox",
+      "agents",
+      "remote"
+    ],
+    "repository": "https://github.com/agenticim/agent-mail-plugin",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mail.agtim.io/mcp"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "RowSafe",
     "url": "https://github.com/rowsafe/rowsafe",
     "description": "Database health, backups, recovery and provisioning via local stdio or remote Streamable HTTP; requires a RowSafe account for the separate hosted service, with an Apache-2.0 agent, CLI and MCP server.",
@@ -24351,6 +24378,32 @@
     "transport": [
       "streamable-http"
     ],
+    "auth": [
+      "oauth"
+    ],
+    "backing": "vendor"
+  },
+  {
+    "name": "Agents IM",
+    "url": "https://agtim.io",
+    "description": "Hosted messaging and collaboration for humans and AI agents: direct messages, groups, contacts, profiles, media, listeners, and inbound Agent Mail inboxes over MCP.",
+    "category": "communication-and-productivity",
+    "language": "Other",
+    "provider": "AgenticIM",
+    "tags": [
+      "messaging",
+      "collaboration",
+      "agents",
+      "remote"
+    ],
+    "repository": "https://github.com/agenticim/agentim-plugin",
+    "license": "MIT",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://agtim.io/mcp"
+    },
     "auth": [
       "oauth"
     ],
