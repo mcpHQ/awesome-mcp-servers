@@ -24383,6 +24383,33 @@
     ]
   },
   {
+    "name": "RemMap",
+    "url": "https://github.com/remmapai/remmap",
+    "description": "Local MCP server and CLI that finds AI agent, MCP and skill configs and audits them offline, along with CI workflows and infrastructure files.",
+    "category": "security-and-identity",
+    "language": "Python",
+    "provider": "RemMap",
+    "tags": [
+      "mcp-security",
+      "agent-security",
+      "skills",
+      "static-analysis"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/remmapai/remmap",
+    "license": "MIT",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "uvx",
+      "package": "remmap"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Van Born Labs",
     "url": "https://vanbornlabs.com/products/mcp/",
     "description": "Pay-per-call data and safety APIs for AI agents: web and SEO audits, domain and email checks, sanctions and company screening, document OCR, prompt screening and on-chain safety, paid in x402 USDC or prepaid credits.",
