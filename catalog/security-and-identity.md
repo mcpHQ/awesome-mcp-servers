@@ -4,7 +4,7 @@
 
 Secrets, vulnerability scanning, authentication, and security operations.
 
-88 servers.
+89 servers.
 
 - **<a href="https://www.1password.dev/environments/mcp-server" target="_blank" rel="noopener noreferrer">1Password MCP Server</a>** `Vendor` `Other` — Official 1Password server for Developer Environments, secret names, and local .env mounts.  
   `secrets` `passwords` `vault`
@@ -160,6 +160,8 @@ Secrets, vulnerability scanning, authentication, and security operations.
   `security` `prompt-injection` `scanner` `python`
 - **<a href="https://thenetworktools.com/docs/mcp" target="_blank" rel="noopener noreferrer">The Network Tools</a>** `Vendor` `TypeScript` — Hosted read-only MCP server for DNS records, MX routing, SPF/DMARC email security, HTTP security headers, and ICANN RDAP lookups.  
   `dns` `ssl` `dmarc` `security` `remote`
+- **<a href="https://github.com/carthagesys/towerguard-mcp" target="_blank" rel="noopener noreferrer">TowerGuard MCP</a>** `Vendor` `JavaScript` — Read-only domain launch security and email deliverability auditor checking HTTPS, TLS, HSTS, CSP, cookies, security.txt, SPF, DMARC, and CAA with deterministic 0-100 scoring.  
+  `security` `dmarc` `spf` `tls` `dns`
 - **<a href="https://txguard.aiutino-sfida.workers.dev" target="_blank" rel="noopener noreferrer">TxGuard</a>** `Vendor` `JavaScript` — Pre-sign transaction, EIP-712 signature, address/contract, and token security firewall for AI agents across 6 EVM chains + Solana with EIP-191 signed verdicts. (<a href="https://github.com/idioma/txguard" target="_blank" rel="noopener noreferrer">source</a>)  
   `security` `web3` `evm` `solana` `x402`
 - **<a href="https://github.com/hashicorp/vault-mcp-server" target="_blank" rel="noopener noreferrer">Vault MCP Server</a>** `Vendor` `Go` — Read secrets and manage HashiCorp Vault policies via MCP.  
