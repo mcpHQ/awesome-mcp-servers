@@ -20221,6 +20221,33 @@
     ]
   },
   {
+    "name": "VergabeMeister",
+    "url": "https://vergabemeister.de",
+    "description": "Finds German and EU public tenders, checks whether one fits your company, records requirements and deadlines with quotes, prepares forms and the ESPD, and checks what is missing before submission.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "KI Katapult",
+    "tags": [
+      "public-procurement",
+      "tenders",
+      "germany",
+      "eu",
+      "remote"
+    ],
+    "repository": "https://github.com/krautdawg/vergabemeister-plugin",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.vergabemeister.de/mcp"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "IQFluence MCP",
     "url": "https://iqfluence.io/docs/mcp",
     "description": "Hosted MCP server for influencer analytics: search 455M+ Instagram, TikTok and YouTube creators, open audience reports with fake-follower checks, check audience overlap and build media plans.",

@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 2026 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 2027 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -27657,6 +27657,22 @@ Validate Financial Information eXchange (FIX) 4.2, 4.4, 5.0 SP2, and FIX Latest 
 - Transport: streamable-http
 - Auth: none
 - Streamable HTTP endpoint: https://veliolabs.com/mcp/fix-validator
+
+### VergabeMeister
+
+Finds German and EU public tenders, checks whether one fits your company, records requirements and deadlines with quotes, prepares forms and the ESPD, and checks what is missing before submission.
+
+- URL: https://vergabemeister.de
+- Language: Other
+- Provider: KI Katapult
+- Backing: vendor
+- Tags: public-procurement, tenders, germany, eu, remote
+- Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/krautdawg/vergabemeister-plugin
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://mcp.vergabemeister.de/mcp
 
 ### Versabot
 
