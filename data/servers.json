@@ -24268,6 +24268,34 @@
     "pricing": "free"
   },
   {
+    "name": "HeapFile",
+    "url": "https://heapfile.com/docs.html",
+    "description": "Keeps project context, decisions and handoffs across AI sessions, with a free local server and a paid hosted endpoint.",
+    "category": "ai-agents-and-memory",
+    "language": "JavaScript",
+    "provider": "HeapFile",
+    "tags": [
+      "memory",
+      "context",
+      "handoff"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/HeapFile-AI/heapfile-ai-integrations",
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": {
+      "command": "https://heapfile.com/download.html"
+    },
+    "auth": [
+      "none",
+      "oauth"
+    ]
+  },
+  {
     "name": "Public Data Tools & Market Intel MCP",
     "url": "https://github.com/hibrahimates/x402-trading-intel-mcp",
     "description": "Hosted remote MCP server with 16 read-only tools for crypto market intel, weather, air quality, news, and public data such as Steam, Hacker News, job boards, Substack, app reviews, and public Telegram channels.",
