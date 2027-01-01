@@ -4259,6 +4259,35 @@
     "backing": "community"
   },
   {
+    "name": "Obscure Knowledge (\u504f\u95e8\u77e5\u8bc6\u5fd7)",
+    "url": "https://github.com/feng20100326/obscure-knowledge",
+    "description": "Search and cite 20,101 obscure facts across 1,208 subject categories (history, minerals, drugs, biology, language, scholarship), each entry keeping its original source, chapter and confidence tier.",
+    "category": "ai-agents-and-memory",
+    "language": "JavaScript",
+    "provider": "Community",
+    "tags": [
+      "knowledge-base",
+      "citation",
+      "provenance",
+      "chinese",
+      "rag"
+    ],
+    "backing": "community",
+    "repository": "https://github.com/feng20100326/obscure-knowledge",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "docker",
+      "package": "ghcr.io/feng20100326/obscure-knowledge-mcp:v2.1.0"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Vehicle Imagery",
     "url": "https://github.com/vehicleimagery/vehicleimagery-mcp",
     "description": "Search a vehicle catalog by brand, model and year, and get signed URLs of studio car images by view and paint color.",
