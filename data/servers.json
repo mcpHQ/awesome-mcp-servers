@@ -50918,5 +50918,32 @@
       "none"
     ],
     "backing": "vendor"
+    },
+  {
+    "name": "BotSafeZone",
+    "url": "https://botsafezone.com",
+    "description": "Dated travel-deal prices a bot can quote, with source and stale_after on every price, a cheapest-date calendar, and price-watch alerts. Free, no account or API key.",
+    "category": "utilities-and-examples",
+    "language": "Other",
+    "provider": "BotSafeZone",
+    "tags": [
+      "travel",
+      "travel-deals",
+      "price-calendar",
+      "price-alerts",
+      "remote"
+    ],
+    "repository": "https://github.com/botsafezone/botsafezone",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://botsafezone.com/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
   }
 ]
