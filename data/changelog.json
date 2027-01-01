@@ -93,6 +93,10 @@
         "backing": "vendor"
       },
       {
+        "name": "GameMCP (gamemcp.dev)",
+        "backing": "vendor"
+      },
+      {
         "name": "HARD",
         "backing": "vendor"
       },
