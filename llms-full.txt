@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 2026 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 2027 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -13190,6 +13190,21 @@ Generate game covers, sampled music, sound effects, and looping backgrounds, and
 - Auth: none, api-key
 - Verified: 2026-12-19
 - Streamable HTTP endpoint: https://apps.xfeixie.com/gamekit/mcp
+
+### GameMCP (gamemcp.dev)
+
+Hosted game-asset server that generates 2D sprites, 3D models, motion, audio and video, with separate endpoints for engineering blueprints and browser QA, and for playable web build hosting.
+
+- URL: https://gamemcp.dev/mcp-hub
+- Language: Other
+- Provider: GameMCP
+- Backing: vendor
+- Tags: game-development, sprites, 3d-models, game-assets, remote
+- Category: AI, Agents, and Memory
+- Pricing: paid
+- Transport: streamable-http
+- Auth: api-key
+- Streamable HTTP endpoint: https://gamemcp.dev/mcp
 
 ### GenFlick
 

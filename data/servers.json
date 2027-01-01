@@ -18927,6 +18927,32 @@
     "backing": "vendor"
   },
   {
+    "name": "GameMCP (gamemcp.dev)",
+    "url": "https://gamemcp.dev/mcp-hub",
+    "description": "Hosted game-asset server that generates 2D sprites, 3D models, motion, audio and video, with separate endpoints for engineering blueprints and browser QA, and for playable web build hosting.",
+    "category": "ai-agents-and-memory",
+    "language": "Other",
+    "provider": "GameMCP",
+    "tags": [
+      "game-development",
+      "sprites",
+      "3d-models",
+      "game-assets",
+      "remote"
+    ],
+    "backing": "vendor",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://gamemcp.dev/mcp"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
     "name": "ent1-mcp",
     "url": "https://github.com/edouard-claude/ent1-mcp",
     "description": "Parent access to ENT ONE, the French primary-school digital workspace (Edifice): teacher messaging, liaison book, homework, news, calendar and documents.",

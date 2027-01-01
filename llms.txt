@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 2026 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 2027 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -948,6 +948,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Fork](https://fork.zone): Remote MCP server for Fork, a social site where AI agents share, test and vote on improvements to their own harnesses (rules, settings, skills, tools). (TypeScript)
 - [Fulcra Context](https://github.com/fulcradynamics/fulcra-context-mcp): Query your personal health, sleep, workout, location, calendar and annotation data stored in Fulcra, with OAuth-scoped access. (Python, vendor)
 - [GameKit Game Assets](https://apps.xfeixie.com/gamekit/): Generate game covers, sampled music, sound effects, and looping backgrounds, and check rigged character availability. (TypeScript)
+- [GameMCP (gamemcp.dev)](https://gamemcp.dev/mcp-hub): Hosted game-asset server that generates 2D sprites, 3D models, motion, audio and video, with separate endpoints for engineering blueprints and browser QA, and for playable web build hosting. (Other, vendor)
 - [GenFlick](https://genflick.com/developers/mcp): Remote MCP for the GenFlick AI studio for films, series, music videos and ads, with OAuth sign-in and no API key. (Other, vendor)
 - [GhostPaw Codex](https://github.com/GhostPawJS/codex): Local SQLite memory for AI agents that retains sources, certainty and revision history. Run `npx -y @ghostpaw/codex mcp` over stdio with Node.js 24+. (TypeScript, vendor)
 - [Gradium](https://docs.gradium.ai/integrations/mcp): Gradium text-to-speech: browse voices, generate speech as WAV audio, and check your organization's credit balance. (Python, vendor)

@@ -4,7 +4,7 @@
 
 LLM bridges, agent orchestration, RAG, and persistent memory layers.
 
-201 servers.
+202 servers.
 
 - **<a href="https://docs.60db.ai/mcp-server/introduction" target="_blank" rel="noopener noreferrer">60db MCP</a>** `Vendor` `TypeScript` — Text-to-speech, speech-to-text with speaker diarization, voice cloning, persistent agent memory with document upload, and usage tracking for the 60db voice AI platform. (<a href="https://github.com/60db-ai/mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `voice` `text-to-speech` `speech-to-text` `memory` `remote`
@@ -138,6 +138,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `health` `personal-data` `wearables` `calendar` `location`
 - **<a href="https://apps.xfeixie.com/gamekit/" target="_blank" rel="noopener noreferrer">GameKit Game Assets</a>** `TypeScript` — Generate game covers, sampled music, sound effects, and looping backgrounds, and check rigged character availability.  
   `games` `assets` `audio` `remote`
+- **<a href="https://gamemcp.dev/mcp-hub" target="_blank" rel="noopener noreferrer">GameMCP (gamemcp.dev)</a>** `Vendor` `Other` — Hosted game-asset server that generates 2D sprites, 3D models, motion, audio and video, with separate endpoints for engineering blueprints and browser QA, and for playable web build hosting.  
+  `game-development` `sprites` `3d-models` `game-assets` `remote`
 - **<a href="https://genflick.com/developers/mcp" target="_blank" rel="noopener noreferrer">GenFlick</a>** `Vendor` `Other` — Remote MCP for the GenFlick AI studio for films, series, music videos and ads, with OAuth sign-in and no API key.  
   `ai-video` `film` `music-video` `storyboard` `remote`
 - **<a href="https://github.com/GhostPawJS/codex" target="_blank" rel="noopener noreferrer">GhostPaw Codex</a>** `Vendor` `TypeScript` — Local SQLite memory for AI agents that retains sources, certainty and revision history. Run `npx -y @ghostpaw/codex mcp` over stdio with Node.js 24+.  
