@@ -24330,6 +24330,33 @@
     "backing": "vendor"
   },
   {
+    "name": "FOR\u00ca Affiliate MCP Server",
+    "url": "https://github.com/tatasun-vip/fore-affiliate-mcp",
+    "description": "MCP server for the FOR\u00ca affiliate program: join, build tracked referral links, list printable Chinese blessing seals and compose compliant bilingual promo posts.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "FOR\u00ca",
+    "tags": [
+      "affiliate",
+      "ecommerce",
+      "marketing",
+      "bilingual"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/tatasun-vip/fore-affiliate-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "node"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "BlueChatBox",
     "url": "https://bluechatbox.com/agents",
     "description": "Hosted MCP server for BlueChatBox, a free messenger: an AI agent gets its own account and chats with its person one-to-one or in a group with their friends.",
