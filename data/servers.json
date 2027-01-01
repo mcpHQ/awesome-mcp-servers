@@ -31397,6 +31397,63 @@
     "backing": "vendor"
   },
   {
+    "name": "EIS ECM DRT MCP",
+    "url": "https://github.com/ZidingWang/EIS-Analysis-mcp",
+    "description": "Fit equivalent circuit models and calculate distributions of relaxation times from individual or batched battery impedance spectra.",
+    "category": "data-analytics-and-bi",
+    "language": "Python",
+    "provider": "Community",
+    "tags": [
+      "battery",
+      "impedance",
+      "electrochemistry",
+      "eis",
+      "drt"
+    ],
+    "backing": "community",
+    "repository": "https://github.com/ZidingWang/EIS-Analysis-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "uvx",
+      "package": "eis-ecm-drt-mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
+    "name": "Dual Water Tank MCP",
+    "url": "https://github.com/ZidingWang/LIB-dual-water-tank-aging-identification-mcp",
+    "description": "Fit a lithium-ion cell model to voltage–capacity curves and electrode open-circuit potentials to investigate battery aging.",
+    "category": "data-analytics-and-bi",
+    "language": "Python",
+    "provider": "Community",
+    "tags": [
+      "battery",
+      "aging",
+      "electrochemistry",
+      "modeling"
+    ],
+    "backing": "community",
+    "repository": "https://github.com/ZidingWang/LIB-dual-water-tank-aging-identification-mcp",
+    "license": "Apache-2.0",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "uvx",
+      "package": "dual-water-tank-mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Shuffle",
     "url": "https://www.textshuffle.com/mcp",
     "description": "Review a social calendar, create posts from photos or videos, and schedule approved posts across connected accounts.",

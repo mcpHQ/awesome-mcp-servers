@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 2026 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 2028 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -16176,6 +16176,22 @@ Hosted MCP server and JSON API for US drug and biologic patent and exclusivity e
 - Verified: 2026-12-19
 - Streamable HTTP endpoint: https://cliffs.ghostreports.com/mcp
 
+### Dual Water Tank MCP
+
+Fit a lithium-ion cell model to voltage–capacity curves and electrode open-circuit potentials to investigate battery aging.
+
+- URL: https://github.com/ZidingWang/LIB-dual-water-tank-aging-identification-mcp
+- Language: Python
+- Provider: Community
+- Backing: community
+- Tags: battery, aging, electrochemistry, modeling
+- Category: Data, Analytics, and BI
+- License: Apache-2.0
+- Pricing: free
+- Transport: stdio
+- Auth: none
+- Install: uvx dual-water-tank-mcp
+
 ### DunkAPI
 
 NBA, WNBA and college basketball: play-by-play with shot locations, box scores, ratings and sportsbook odds and player prop history.
@@ -16219,6 +16235,22 @@ Hosted, no-key, read-only MCP for Berlin real estate data: prices per m², renta
 - Backing: vendor
 - Tags: real-estate, berlin, market-data, remote
 - Category: Data, Analytics, and BI
+
+### EIS ECM DRT MCP
+
+Fit equivalent circuit models and calculate distributions of relaxation times from individual or batched battery impedance spectra.
+
+- URL: https://github.com/ZidingWang/EIS-Analysis-mcp
+- Language: Python
+- Provider: Community
+- Backing: community
+- Tags: battery, impedance, electrochemistry, eis, drt
+- Category: Data, Analytics, and BI
+- License: MIT
+- Pricing: free
+- Transport: stdio
+- Auth: none
+- Install: uvx eis-ecm-drt-mcp
 
 ### Employer Job Change Monitor
 

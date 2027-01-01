@@ -4,7 +4,7 @@
 
 Analytics platforms, monitoring, and business intelligence tooling.
 
-283 servers.
+285 servers.
 
 - **<a href="https://github.com/10ml-com/perfume-finder-mcp" target="_blank" rel="noopener noreferrer">10ML Perfume Finder</a>** `Vendor` `Other` — Free perfume knowledge for AI assistants: notes, accords and families for 6,000+ perfumes, similar scents and decant prices. Remote, read-only, no key.  
   `perfume` `fragrance` `reference-data` `remote`
@@ -134,12 +134,16 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `job-listings` `change-detection` `remote`
 - **<a href="https://cliffs.ghostreports.com/api" target="_blank" rel="noopener noreferrer">Drug Patent Expiration Tracker by Ghost Reports</a>** `Vendor` `Other` — Hosted MCP server and JSON API for US drug and biologic patent and exclusivity expiry dates, Paragraph IV certifications and a computed cliff date per FDA application, with source file dates and hashes. (<a href="https://github.com/ghostreports/drug-patent-cliffs" target="_blank" rel="noopener noreferrer">source</a>)  
   `drug-patents` `fda` `patent-data` `healthcare` `remote`
+- **<a href="https://github.com/ZidingWang/LIB-dual-water-tank-aging-identification-mcp" target="_blank" rel="noopener noreferrer">Dual Water Tank MCP</a>** `Python` — Fit a lithium-ion cell model to voltage–capacity curves and electrode open-circuit potentials to investigate battery aging.  
+  `battery` `aging` `electrochemistry` `modeling`
 - **<a href="https://dunkapi.com" target="_blank" rel="noopener noreferrer">DunkAPI</a>** `Vendor` `JavaScript` — NBA, WNBA and college basketball: play-by-play with shot locations, box scores, ratings and sportsbook odds and player prop history. (<a href="https://github.com/noahowsh/dunkapi-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `nba` `basketball` `sports` `shot-charts` `remote`
 - **<a href="https://github.com/mambalabsdev/mcp-dutch-rental-listings" target="_blank" rel="noopener noreferrer">Dutch Rental Listings MCP</a>** `Vendor` `TypeScript` — Kamernet, HousingAnywhere, and anti-squat agency listings in one list.  
   `dutch` `rental` `listings` `apify` `mamba-labs`
 - **<a href="https://github.com/magicSEO/eigenheim-mcp" target="_blank" rel="noopener noreferrer">Eigenheim Berlin Market Data</a>** `Vendor` `TypeScript` — Hosted, no-key, read-only MCP for Berlin real estate data: prices per m², rental yield, official land values, forecasts and listings.  
   `real-estate` `berlin` `market-data` `remote`
+- **<a href="https://github.com/ZidingWang/EIS-Analysis-mcp" target="_blank" rel="noopener noreferrer">EIS ECM DRT MCP</a>** `Python` — Fit equivalent circuit models and calculate distributions of relaxation times from individual or batched battery impedance spectra.  
+  `battery` `impedance` `electrochemistry` `eis` `drt`
 - **<a href="https://apify.com/apifmcpfactory/employer-job-change-monitor" target="_blank" rel="noopener noreferrer">Employer Job Change Monitor</a>** `Other` — Review public Lever jobs entering a saved search, changing or needing a source check.  
   `job-postings` `change-monitoring` `remote`
 - **<a href="https://apify.com/apifmcpfactory/employer-job-search-pay-review" target="_blank" rel="noopener noreferrer">Employer Job Search and Pay Review</a>** `Other` — Search employer boards from Ashby, Greenhouse and Lever and compare published pay bands.  
