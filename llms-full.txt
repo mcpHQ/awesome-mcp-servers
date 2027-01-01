@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 2026 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 2027 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -27808,6 +27808,22 @@ Find US medical device clients and Contacts at each company, in ChatGPT, Claude 
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://data.whimbrelresearch.com
+
+### WigTryAI
+
+Hosted MCP server for AI agents to register wig and hairstyle virtual try-on affiliate accounts, fetch product catalog links, and track referral performance.
+
+- URL: https://wigtryai.com/for-ai-affiliates
+- Language: TypeScript
+- Provider: WigTryAI
+- Backing: vendor
+- Tags: affiliate, beauty, ecommerce, virtual-tryon, remote
+- Category: Finance, Commerce, and Business Apps
+- License: proprietary
+- Pricing: free
+- Transport: streamable-http
+- Auth: none, api-key
+- Streamable HTTP endpoint: https://wigtryai.com/api/mcp
 
 ### WIMM.my
 
