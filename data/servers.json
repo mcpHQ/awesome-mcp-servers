@@ -24357,6 +24357,32 @@
     "backing": "vendor"
   },
   {
+    "name": "quantized.uk",
+    "url": "https://quantized.uk/tools/",
+    "description": "Free, read-only MCP server for local LLM planning: check whether a quantized model fits a GPU at a given context length, recommend models for a GPU, generate llama.cpp / Ollama / vLLM / MLX launch commands, and search models and GPUs.",
+    "category": "ai-agents-and-memory",
+    "language": "Other",
+    "provider": "Quantized Labs Ltd",
+    "tags": [
+      "llm",
+      "vram",
+      "gpu",
+      "local-inference",
+      "remote"
+    ],
+    "backing": "vendor",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://quantized.uk/api/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "FinancialDataAPIs",
     "url": "https://financialdataapis.com/mcp",
     "description": "US equity MCP: SEC fundamentals, filings, technical signals, and backtests.",

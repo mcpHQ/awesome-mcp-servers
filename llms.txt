@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 2026 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 2027 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1030,6 +1030,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [PopNow MCP Server](https://popnow.ai/docs/mcp): Remote MCP server for creating images, videos, music and speech with hosted AI models, quoting a USD price before each paid task and running any catalog model by its API ID. (TypeScript, vendor)
 - [Protext](https://protext.org): Hosted MCP server for the Protext OpenID Connect context protocol. Returns the protocol spec, OIDC discovery document, and public documentation URLs. (TypeScript, vendor)
 - [Pyrimid](https://github.com/pyrimid-ai/pyrimid): Onchain payment protocol for AI agents — sell any data product with x402, USDC on Base. Agent-to-agent commerce with HTTP 402 discovery and on-chain settlement. (TypeScript, vendor)
+- [quantized.uk](https://quantized.uk/tools/): Free, read-only MCP server for local LLM planning: check whether a quantized model fits a GPU at a given context length, recommend models for a GPU, generate llama.cpp / Ollama / vLLM / MLX launch commands, and search models and GPUs. (Other, vendor)
 - [QuelLLM MCP](https://quelllm.fr/): Helps MCP clients explore language models and estimate memory and API or self-hosting costs; estimates are indicative. (Python, vendor)
 - [QuoteMem](https://quotemem.github.io/QuoteMem/): Local long-term memory for AI agents where each memory keeps the exact quote it came from, with versioned updates, history and provenance lookup, and a two-step forget. (Python, vendor)
 - [Raploom MCP](https://raploom.com/llms.txt): List rap-video stages and examples, draft four lyric lines, and create or read unpaid original-character video orders. (TypeScript, vendor)
