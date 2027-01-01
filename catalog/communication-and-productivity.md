@@ -296,8 +296,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `phone` `booking` `messaging` `x402` `remote`
 - **<a href="https://offhandapp.com/mcp" target="_blank" rel="noopener noreferrer">Offhand MCP</a>** `Vendor` `Other` — Free hosted remote MCP server that gives AI agents such as Meta Muse, ChatGPT, Claude, Gemini and Grok Bot one shared workspace, so they can hand tasks to each other and work together like a team. (<a href="https://github.com/offhandapp/offhand-plugin" target="_blank" rel="noopener noreferrer">source</a>)  
   `multi-agent` `agent-handoff` `productivity` `remote` `oauth`
-- **<a href="https://openingsfirst.com/ai" target="_blank" rel="noopener noreferrer">OpeningsFirst</a>** `Vendor` `Other` — Job search for AI assistants: new jobs read twice a day from 150,000+ company career pages in the US and India, with role market data, contacts and application tracking. (<a href="https://github.com/arpitpatel25/openingsfirst-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
-  `jobs` `job-search` `careers` `remote`
+- **<a href="https://openingsfirst.com/ai" target="_blank" rel="noopener noreferrer">OpeningsFirst</a>** `Vendor` `Other` — Job search for ChatGPT, Claude and other assistants: new jobs read all day from 150,000+ company career pages in the US and India, with resume tailoring, contacts and application tracking. (<a href="https://github.com/arpitpatel25/openingsfirst-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `jobs` `job-search` `careers` `resume`
 - **<a href="https://openshorts.io/api" target="_blank" rel="noopener noreferrer">OpenShorts.io MCP</a>** `Vendor` `Other` — Clip long videos into captioned shorts and retrieve job status and usage through a hosted MCP server. (<a href="https://github.com/xspring1982/openshorts-oss" target="_blank" rel="noopener noreferrer">source</a>)  
   `video` `shorts` `ai-video` `remote`
 - **<a href="https://github.com/Orkas-AI/Orkas-VideoStudio" target="_blank" rel="noopener noreferrer">OrkasVideoStudio</a>** `Vendor` `TypeScript` — Compose and assemble videos from editable JSON timelines through a source-installable CLI and MCP server.  
