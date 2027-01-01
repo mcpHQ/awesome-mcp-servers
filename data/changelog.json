@@ -221,6 +221,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Tenderline.uk",
+        "backing": "vendor"
+      },
+      {
         "name": "Tickwire for MetaTrader",
         "backing": "vendor"
       },
