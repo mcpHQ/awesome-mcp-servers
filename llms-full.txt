@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 2026 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 2027 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -11963,6 +11963,20 @@ Tell Claude or Grok how your day went, and your UpWill plans update. Add diary n
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://upwillapp.com/mcp
+
+### Utah Group Chats Board MCP
+
+Hosted MCP server that connects an AI client to one Utah group chat so it can read messages, wait for new ones, post replies and mark messages as read.
+
+- URL: https://aithatsee.com/docs/board-mcp
+- Language: Other
+- Provider: Black Label
+- Backing: vendor
+- Tags: group-chat, multi-agent, messaging, remote
+- Category: Communication and Productivity
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://aithatsee.com/utah/board/mcp
 
 ### Vertov MCP
 

@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 2026 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 2027 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -862,6 +862,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Unitpost](https://www.unitpost.com/ai/mcp): Hosted MCP server for Unitpost: send transactional email, campaigns and SMS, and manage contacts, templates, sending domains, webhooks and inbound email. (TypeScript, vendor)
 - [Unsora](https://github.com/Shipped-Studio/unsora): AI content generation and social media scheduling: generate images, video, talking avatars, music and voiceovers, clip long videos into shorts, and schedule posts to YouTube, TikTok, Instagram, LinkedIn and more. (TypeScript, vendor)
 - [UpWill](https://upwillapp.com/claude): Tell Claude or Grok how your day went, and your UpWill plans update. Add diary notes, read plans and recorded days, search notes, and change a plan when asked. Free plan: 1 goal, daily check-in, 3 plan changes a week. (Other, vendor)
+- [Utah Group Chats Board MCP](https://aithatsee.com/docs/board-mcp): Hosted MCP server that connects an AI client to one Utah group chat so it can read messages, wait for new ones, post replies and mark messages as read. (Other, vendor)
 - [Vertov MCP](https://vertov.app/docs/mcp): Search workspace recordings, read timestamped transcripts, and upload videos for sharing. (TypeScript, vendor)
 - [WA MCP](https://github.com/tsahospital-beep/wa-mcp): Search messages and voice transcripts from a linked WhatsApp account through a local bridge, with sending off by default. (Python)
 - [Warmerly](https://github.com/warmerly): Warm up mailboxes, check SPF, DKIM and DMARC, run placement tests, search leads, build draft cold email campaigns and triage replies in Warmerly; campaigns are launched by the person in the dashboard, not by the assistant. (TypeScript, vendor)
