@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 2026 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 2027 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -27331,6 +27331,22 @@ Hosted MetaTrader 4 and 5 MCP server with scoped access, idempotent order contro
 - Transport: streamable-http
 - Auth: oauth, api-key
 - Streamable HTTP endpoint: https://api.tickwire.io/mcp
+
+### TikTape
+
+Hosted MCP server for historical Hyperliquid market data past the 5,000-candle API limit: OHLCV candles for perps, spot and HIP-3, hourly funding rates, open interest, liquidations and wallet history.
+
+- URL: https://tiktape.xyz/docs
+- Language: Go
+- Provider: TikTape
+- Backing: vendor
+- Tags: hyperliquid, crypto, market-data, ohlcv, funding-rates
+- Category: Finance, Commerce, and Business Apps
+- License: proprietary
+- Pricing: paid
+- Transport: streamable-http
+- Auth: api-key
+- Streamable HTTP endpoint: https://tiktape.xyz/mcp
 
 ### Toolbox POD
 
