@@ -1,5 +1,21 @@
 [
   {
+    "name": "ChronosMind",
+    "url": "https://chronosmind-production.up.railway.app",
+    "description": "Local dual-timeline memory for AI agents, exposed as a native MCP server — recall what happened and time-travel to what was known then, without uploading your memory to the cloud.",
+    "category": "ai-agents-and-memory",
+    "language": "Python",
+    "provider": "oriesmith152-ops",
+    "tags": ["memory", "knowledge-memory", "local-first", "sqlite", "agent-memory", "time-travel"],
+    "repository": "https://github.com/oriesmith152-ops/chronosmind",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": ["stdio"],
+    "install": {"command": "npx", "package": "github:oriesmith152-ops/chronosmind"},
+    "auth": ["none"],
+    "backing": "community"
+  },
+  {
     "name": "Yirla",
     "url": "https://github.com/sschnaars/yirla-mcp",
     "description": "AI paid media analyst: competitor ad intelligence across over 20 million advertisers plus read-only analysis of your LinkedIn, Google, Meta, Reddit, TikTok, and OpenAI ad accounts.",
