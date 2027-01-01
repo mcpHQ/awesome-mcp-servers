@@ -141,6 +141,10 @@
         "backing": "vendor"
       },
       {
+        "name": "NSNBridge",
+        "backing": "vendor"
+      },
+      {
         "name": "Offhand MCP",
         "backing": "vendor"
       },

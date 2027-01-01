@@ -25480,6 +25480,35 @@
     "backing": "vendor"
   },
   {
+    "name": "NSNBridge",
+    "url": "https://nsnbridge.com/developers",
+    "description": "Cross-references 103k commercial OEM and MIL-SPEC part numbers to DoD/NATO NSNs, CAGE dossiers, BOM risk benchmarks, open DLA DIBBS & SAM.gov solicitations, and USDOT carriers.",
+    "category": "logistics-and-shipping",
+    "language": "Python",
+    "provider": "NSNBridge",
+    "tags": [
+      "supply-chain",
+      "procurement",
+      "nsn",
+      "bom",
+      "logistics"
+    ],
+    "repository": "https://github.com/nsnbridge/nsnbridge-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://nsnbridge.com/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "PrintDropHQ",
     "url": "https://printdrophq.com/connect",
     "description": "Preflight, print, and ship menus, flyers, posters, stickers, business cards, and booklets.",
