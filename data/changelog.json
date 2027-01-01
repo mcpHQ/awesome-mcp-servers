@@ -41,6 +41,10 @@
         "backing": "vendor"
       },
       {
+        "name": "BellAveGo",
+        "backing": "vendor"
+      },
+      {
         "name": "BIMproxy",
         "backing": "vendor"
       },
