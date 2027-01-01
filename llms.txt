@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 2026 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 2027 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -834,6 +834,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [SyncBooster](https://syncbooster.pl/en/mcp): Draft, schedule and publish social media posts to Facebook, Instagram, LinkedIn, X, TikTok and Google Business Profile; hosted Streamable HTTP, OAuth or API key, SyncBooster account (100 tokens to start, no card). (TypeScript, vendor)
 - [SystemSculpt](https://systemsculpt.com/obsidian-ai-plugin-docs/agents?utm_source=mcphq&utm_medium=directory&utm_campaign=listing_nov2026): Hosted OAuth MCP server for a SystemSculpt account (Obsidian AI plugin): plan, credits, usage, billing links and server-side captures; no local vault access. (TypeScript, vendor)
 - [Tale](https://docs.tale.dev/develop/mcp-endpoint): Retrieve organization knowledge and author, validate, deploy, and run automations through the authenticated MCP server built into Tale. (TypeScript, vendor)
+- [Talk To Gina](https://talktogina.ai/connect/): One AI assistant for your whole company, for proposals, client questions, invoices and your website, set up with you by real people. (Other, vendor)
 - [Taplio for LinkedIn](https://github.com/TaplioOfficial/taplio-linkedin-mcp): Official hosted Taplio server for LinkedIn: search Taplio's lead database, draft, schedule, publish and analyze posts, find posts and comments to engage with, draft replies, like posts and send connection requests. OAuth. (Other, vendor)
 - [Taskade MCP Server](https://github.com/taskade/mcp): Official Taskade MCP server for projects, tasks, AI agents, automations and Taskade Genesis apps. Hosted server with OAuth sign-in, or a local stdio package. Works on every Taskade plan, Free included. (TypeScript, vendor)
 - [Taskfolk](https://github.com/taskfolk/mcp): Project management for teams and their AI agents. Agents join as named members. (Other, vendor)

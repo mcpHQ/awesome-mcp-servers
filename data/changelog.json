@@ -217,6 +217,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Talk To Gina",
+        "backing": "vendor"
+      },
+      {
         "name": "Tapetide Backtesting",
         "backing": "vendor"
       },
