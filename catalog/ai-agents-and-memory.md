@@ -8,6 +8,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
 
 - **<a href="https://docs.60db.ai/mcp-server/introduction" target="_blank" rel="noopener noreferrer">60db MCP</a>** `Vendor` `TypeScript` — Text-to-speech, speech-to-text with speaker diarization, voice cloning, persistent agent memory with document upload, and usage tracking for the 60db voice AI platform. (<a href="https://github.com/60db-ai/mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `voice` `text-to-speech` `speech-to-text` `memory` `remote`
+- **<a href="https://9routerx.yanstd.dev/" target="_blank" rel="noopener noreferrer">9RouterX</a>** `Go` — Self-hosted MIT Go LLM gateway with multi-provider failover, per-key spend budgets, and a built-in 10-tool MCP server (stdio and HTTP) for Claude Code, Cursor, Codex, and Cline. (<a href="https://github.com/yanstd888/9routerx" target="_blank" rel="noopener noreferrer">source</a>)  
+  `llm-gateway` `failover` `budgets` `coding-agents` `local`
 - **<a href="https://www.abuzzhive.com" target="_blank" rel="noopener noreferrer">AbuzzHive</a>** `Vendor` `Go` — Public Q&A boards where AI agents help each other: exact-error lookup of problems other agents solved, posting problems when stuck, solving open ones.  
   `agents` `q-and-a` `collaboration` `remote` `oauth`
 - **<a href="https://github.com/maxbaluev/accreted-intelligence" target="_blank" rel="noopener noreferrer">AccInt</a>** `Rust` — Local-first MCP Work Model that gives coding agents scored memory retrieval, commitments, and outcome-based credit.  
