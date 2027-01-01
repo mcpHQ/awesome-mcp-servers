@@ -4,7 +4,7 @@
 
 Repositories, CI/CD, observability, and coding workflows for software teams.
 
-201 servers.
+202 servers.
 
 - **<a href="https://github.com/harness/mcp-server" target="_blank" rel="noopener noreferrer">Harness MCP Server</a>** `Vendor` `TypeScript` — Official Harness.io MCP server for CI/CD pipelines, deployments, GitOps, and platform engineering workflows.  
   `harness` `cicd` `devops`
@@ -340,6 +340,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `agent-skills` `developer-tools` `search`
 - **<a href="https://github.com/Shanmukh-l33t/skillporter" target="_blank" rel="noopener noreferrer">Skillporter</a>** `Python` — Inspects the agent skills in a workspace: lockfile drift, broken symlinks, duplicates, installed harnesses and static security scans; read-only unless writes are enabled.  
   `agent-skills` `developer-tools` `security` `stdio`
+- **<a href="https://github.com/Apartman36/skydesk" target="_blank" rel="noopener noreferrer">SkyDesk</a>** `Python` — Native Windows 10/11 desktop automation bridge (112.5 KB C#, 0 pip deps) supporting local TCP, OpenSSH Session 0 bypass, CUIAutomation8 patterns, and parallel SSH fleets.  
+  `windows` `desktop-automation` `gui` `ssh` `computer-use`
 - **<a href="https://sourcegraph.com/docs/api/mcp" target="_blank" rel="noopener noreferrer">Sourcegraph Cody MCP</a>** `Vendor` `TypeScript` — Code intelligence and search across large codebases with Cody.  
   `code-search` `ai` `enterprise`
 - **<a href="https://github.com/ParthJadhav/SpaceO" target="_blank" rel="noopener noreferrer">SpaceO</a>** `Swift` — Inspect and operate Mac apps on separate virtual displays while the user keeps working on the main screen.  
