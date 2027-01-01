@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 2026 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 2027 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -6602,6 +6602,22 @@ Send selected files, collect client uploads through file requests, and share app
 - Transport: streamable-http
 - Auth: api-key
 - Streamable HTTP endpoint: https://drop.space/mcp
+
+### Easy Seal
+
+Generate electronic seals and stamps in SVG, PNG, or 1:1 mm AutoCAD R12 DXF and stamp local PDFs offline via hosted Streamable HTTP or local stdio.
+
+- URL: https://github.com/youyinian288/easy-seal-opensource
+- Language: TypeScript
+- Provider: Easy Seal
+- Backing: vendor
+- Tags: pdf, documents, stamps, svg, remote
+- Category: Filesystems and Documents
+- License: MIT
+- Pricing: freemium
+- Transport: streamable-http, stdio
+- Auth: none
+- Streamable HTTP endpoint: https://seal.oncebench.com/mcp
 
 ### Editorial Doc MCP
 
