@@ -1,5 +1,282 @@
 [
   {
+    "week": "2026-W53",
+    "start": "2026-12-28",
+    "end": "2027-01-03",
+    "added": [
+      {
+        "name": "Alertadata",
+        "backing": "vendor"
+      },
+      {
+        "name": "Allgas",
+        "backing": "vendor"
+      },
+      {
+        "name": "Amply",
+        "backing": "vendor"
+      },
+      {
+        "name": "Ascendant Chart",
+        "backing": "vendor"
+      },
+      {
+        "name": "Attify",
+        "backing": "vendor"
+      },
+      {
+        "name": "AuthFix",
+        "backing": "vendor"
+      },
+      {
+        "name": "B2B Influencers",
+        "backing": "vendor"
+      },
+      {
+        "name": "Backify",
+        "backing": "vendor"
+      },
+      {
+        "name": "BaZi Brief MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "BIMproxy",
+        "backing": "vendor"
+      },
+      {
+        "name": "Bitpont",
+        "backing": "vendor"
+      },
+      {
+        "name": "Browser.lol",
+        "backing": "vendor"
+      },
+      {
+        "name": "BrowserGPT Agent by Nova (CIVAI)",
+        "backing": "vendor"
+      },
+      {
+        "name": "Cape",
+        "backing": "vendor"
+      },
+      {
+        "name": "CheckDomainRating.com",
+        "backing": "vendor"
+      },
+      {
+        "name": "CipherHouse x402 Payer Classifier",
+        "backing": "vendor"
+      },
+      {
+        "name": "Code Interpreter Agent by Nova (CIVAI)",
+        "backing": "vendor"
+      },
+      {
+        "name": "Comando1 ERP",
+        "backing": "vendor"
+      },
+      {
+        "name": "CPA Brain",
+        "backing": "vendor"
+      },
+      {
+        "name": "Datapipe",
+        "backing": "vendor"
+      },
+      {
+        "name": "Firecrawl",
+        "backing": "vendor"
+      },
+      {
+        "name": "Firmowid",
+        "backing": "vendor"
+      },
+      {
+        "name": "HARD",
+        "backing": "vendor"
+      },
+      {
+        "name": "Hitet",
+        "backing": "vendor"
+      },
+      {
+        "name": "JevModel MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Levea AI Video Editor",
+        "backing": "vendor"
+      },
+      {
+        "name": "Lobu",
+        "backing": "vendor"
+      },
+      {
+        "name": "Maestro B2B Ad Library",
+        "backing": "vendor"
+      },
+      {
+        "name": "Mario Radar",
+        "backing": "vendor"
+      },
+      {
+        "name": "Marly Studio",
+        "backing": "vendor"
+      },
+      {
+        "name": "Mirabase",
+        "backing": "vendor"
+      },
+      {
+        "name": "MyHandReading Palmistry",
+        "backing": "vendor"
+      },
+      {
+        "name": "Nano Banana MCP by Ace Data Cloud",
+        "backing": "vendor"
+      },
+      {
+        "name": "NeoMundi Measurement MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Offhand MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Open Medical Reasoning MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Owbase",
+        "backing": "vendor"
+      },
+      {
+        "name": "Panawe",
+        "backing": "vendor"
+      },
+      {
+        "name": "Pileby",
+        "backing": "vendor"
+      },
+      {
+        "name": "QuickAds",
+        "backing": "vendor"
+      },
+      {
+        "name": "RefinKit",
+        "backing": "vendor"
+      },
+      {
+        "name": "ReplyNodes",
+        "backing": "vendor"
+      },
+      {
+        "name": "ReviewCensus",
+        "backing": "vendor"
+      },
+      {
+        "name": "Riffkit",
+        "backing": "vendor"
+      },
+      {
+        "name": "SafeSlice",
+        "backing": "vendor"
+      },
+      {
+        "name": "Shopbo",
+        "backing": "vendor"
+      },
+      {
+        "name": "Skinify",
+        "backing": "vendor"
+      },
+      {
+        "name": "SkipCalls",
+        "backing": "vendor"
+      },
+      {
+        "name": "Spotify Data",
+        "backing": "vendor"
+      },
+      {
+        "name": "SpriteAI MCP Server",
+        "backing": "vendor"
+      },
+      {
+        "name": "SupaSEO MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "Switchboard Chat",
+        "backing": "vendor"
+      },
+      {
+        "name": "Taijora BaZi",
+        "backing": "vendor"
+      },
+      {
+        "name": "Tapetide Backtesting",
+        "backing": "vendor"
+      },
+      {
+        "name": "Tickwire for MetaTrader",
+        "backing": "vendor"
+      },
+      {
+        "name": "TournamentStudio",
+        "backing": "vendor"
+      },
+      {
+        "name": "TraceKeel",
+        "backing": "vendor"
+      },
+      {
+        "name": "TranscriptFetch",
+        "backing": "vendor"
+      },
+      {
+        "name": "UpWill",
+        "backing": "vendor"
+      },
+      {
+        "name": "Vehicle Imagery",
+        "backing": "vendor"
+      },
+      {
+        "name": "Velio Labs FIX Validator",
+        "backing": "vendor"
+      },
+      {
+        "name": "Veselo AI",
+        "backing": "vendor"
+      },
+      {
+        "name": "VisualMade",
+        "backing": "vendor"
+      },
+      {
+        "name": "WhatsApp Data API",
+        "backing": "vendor"
+      },
+      {
+        "name": "WorldMoney Board",
+        "backing": "vendor"
+      },
+      {
+        "name": "ZecBlock",
+        "backing": "vendor"
+      }
+    ],
+    "removed": [
+      {
+        "name": "Firecrawl MCP Server",
+        "backing": "vendor"
+      }
+    ]
+  },
+  {
     "week": "2026-W51",
     "start": "2026-12-14",
     "end": "2026-12-20",

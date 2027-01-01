@@ -4,7 +4,7 @@
 
 Secrets, vulnerability scanning, authentication, and security operations.
 
-84 servers.
+88 servers.
 
 - **<a href="https://www.1password.dev/environments/mcp-server" target="_blank" rel="noopener noreferrer">1Password MCP Server</a>** `Vendor` `Other` — Official 1Password server for Developer Environments, secret names, and local .env mounts.  
   `secrets` `passwords` `vault`
@@ -18,6 +18,8 @@ Secrets, vulnerability scanning, authentication, and security operations.
   `codebase-audit` `secret-scanning` `security` `local-first` `pdf`
 - **<a href="https://github.com/auth0/auth0-mcp-server" target="_blank" rel="noopener noreferrer">Auth0 MCP Server</a>** `Vendor` `TypeScript` — Manage Auth0 tenants, applications, and user identity settings.  
   `auth` `identity` `oauth`
+- **<a href="https://authfix.app" target="_blank" rel="noopener noreferrer">AuthFix</a>** `Vendor` `Other` — Read-only hosted MCP server that checks a domain's published SPF, DKIM, DMARC and MX records and returns a 0-100 score, a grade and plain-English findings, and explains one record from its text; no API key.  
+  `email` `dns` `dmarc` `read-only` `remote`
 - **<a href="https://autocatsol.com/mcp" target="_blank" rel="noopener noreferrer">AutoCat Scan</a>** `JavaScript` — Read-only Solana token risk checks over stdio: mint and freeze authority, holder concentration, liquidity and the RugCheck score, with no API key or wallet connection.  
   `solana` `security` `token-risk` `read-only`
 - **<a href="https://github.com/povrouyre-wq/automaton-onchain-tools" target="_blank" rel="noopener noreferrer">Automaton Onchain Tools</a>** `JavaScript` — Read-only crypto safety checks for Base, Ethereum and BNB Chain (tx explainer, approvals, contract risk, URL phishing, token deep scan with honeypot simulation), pay-per-call via x402 USDC; remote, no key.  
@@ -50,6 +52,8 @@ Secrets, vulnerability scanning, authentication, and security operations.
   `email` `dns` `dmarc` `deliverability`
 - **<a href="https://excessionlabs.ai/cve-intelligence/" target="_blank" rel="noopener noreferrer">Excession Labs CVE Intelligence</a>** `Vendor` `TypeScript` — Read-only CVE intelligence tools with CISA KEV and FIRST EPSS data and source version evidence; a keyless CVE-only endpoint is available and a separate action needs an agent key.  
   `cve` `vulnerabilities` `threat-intelligence` `security-research` `remote`
+- **<a href="https://databrokers.dev/" target="_blank" rel="noopener noreferrer">f*ck_data_brokers</a>** `Python` — Local Python stdio MCP server that generates and tracks jurisdiction-specific data-broker deletion and opt-out requests while keeping user state local. (<a href="https://github.com/gary23w/f-ck_data_brokers" target="_blank" rel="noopener noreferrer">source</a>)  
+  `privacy` `data-brokers` `opt-out` `deletion`
 - **<a href="https://www.npmjs.com/package/@fractalai/agent-passport-mcp" target="_blank" rel="noopener noreferrer">FractalAI Agent Passport</a>** `Vendor` `TypeScript` — Verifies ML-DSA-65 (FIPS 204) signed agent receipts offline and exposes pay-per-call x402 tools (USDC on Base) that return post-quantum signed receipts.  
   `post-quantum` `ml-dsa` `x402` `identity` `receipts`
 - **<a href="https://github.com/nickgeorgeseo/gatehouse-issuer" target="_blank" rel="noopener noreferrer">gatehouse-issuer</a>** `Python` — Self-hosted OAuth token issuer for MCP servers and AI agents: agents trade the user's token (RFC 8693) for a 5-minute ES256 token bound to one MCP server, which the server checks offline against the issuer's JWKS.  
@@ -62,6 +66,8 @@ Secrets, vulnerability scanning, authentication, and security operations.
   `security` `vulnerability-management` `sbom` `email-security` `remote`
 - **<a href="https://hanria.ai" target="_blank" rel="noopener noreferrer">HANRIA Mandate Check</a>** `Vendor` `JavaScript` — Free, advisory pre-action check: check_action returns permit, deny or escalate for a proposed agent action against a mandate, with the governing clause and an Ed25519-signed receipt, and validate_mandate checks a mandate for errors.  
   `mandates` `authorization` `agent-safety` `receipts` `remote`
+- **<a href="https://hard.fyi/agents/" target="_blank" rel="noopener noreferrer">HARD</a>** `Vendor` `TypeScript` — Check a message, email, link or phone number for a scam, and check a company before an AI agent signs in. (<a href="https://github.com/flindev/hard-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `security` `scam` `phishing`
 - **<a href="https://github.com/inamprotocol/inam-protocol/tree/main/mcp" target="_blank" rel="noopener noreferrer">INAM Protocol</a>** `Vendor` `TypeScript` — Look up an AI agent's reputation built only from work both parties signed, and check its x402 payTo wallet before paying it; draft and countersign Execution Receipts. (<a href="https://github.com/inamprotocol/inam-protocol" target="_blank" rel="noopener noreferrer">source</a>)  
   `reputation` `x402` `receipts` `identity` `remote`
 - **<a href="https://github.com/emirmrkaljevic/iotaudit" target="_blank" rel="noopener noreferrer">iotaudit</a>** `Python` — Local CLI and MCP server that audits IoT and smart-home devices on your own LAN: destinations, encryption, public DNS, DNS-over-TLS and DNS-over-HTTPS.  
@@ -80,6 +86,8 @@ Secrets, vulnerability scanning, authentication, and security operations.
   `sandbox` `microvm` `code-execution` `zero-trust` `agents`
 - **<a href="https://lodestarstamp.com" target="_blank" rel="noopener noreferrer">Lodestar Stamp</a>** `Vendor` `TypeScript` — Agent trust layer: a dated receipt on a named entity. REST lookup plus MCP discovery card. We attest; we do not approve the booking.  
   `trust` `receipts` `agents` `security`
+- **<a href="https://marioradar.com/docs" target="_blank" rel="noopener noreferrer">Mario Radar</a>** `Vendor` `Python` — Checks package versions for known flaws and malicious releases, sorts the updates to take first, and reports recent security alerts for an online service. (<a href="https://github.com/SimplibotAI/mario-plugin" target="_blank" rel="noopener noreferrer">source</a>)  
+  `security` `vulnerabilities` `supply-chain` `dependencies` `remote`
 - **<a href="https://github.com/xiaomo945/mcp-security-token-auditor" target="_blank" rel="noopener noreferrer">MCP Security Token Auditor</a>** `JavaScript` — Zero-trust MIT Node.js stdio and Apify remote MCP server auditing mcp.json least-privilege scopes, leaked API tokens (masked SHA-256 digests), ANSI/base64 tool-poisoning signals, and prompt-cache waste.  
   `mcp-security` `secret-scanning` `least-privilege` `prompt-cache` `stdio`
 - **<a href="https://mcp-shield.psyverse.fun" target="_blank" rel="noopener noreferrer">MCP Shield x402</a>** `JavaScript` — Security scanner for Streamable HTTP MCP servers and tool manifests detecting prompt-injection, hidden Unicode, SSRF risks, and missing annotations. (<a href="https://github.com/gewenbo01-debug/mcp-shield-x402" target="_blank" rel="noopener noreferrer">source</a>)  
