@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 2026 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 2029 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -711,6 +711,22 @@ Java Spring Boot bridge for approved OpenAPI-to-MCP operations, with a synthetic
 - Transport: streamable-http
 - Auth: api-key
 - Install: mvn spring-boot:run
+
+### ApollinaireASCII
+
+Pure Rust CLI and stdio MCP server generating deterministic ASCII art, lettering, speech bubbles, tables, trees and 34 Mermaid diagram families as plain text.
+
+- URL: https://github.com/yungSNAT/ApollinaireASCII
+- Language: Rust
+- Provider: yungSNAT
+- Backing: community
+- Tags: ascii, mermaid, diagrams, rust, stdio
+- Category: Developer Tools and Code Intelligence
+- License: MIT
+- Pricing: free
+- Transport: stdio
+- Auth: none
+- Install: cargo apollinaire-ascii
 
 ### app-console-mcp
 
@@ -1786,6 +1802,22 @@ Generate coordinated 1320x2868 iPhone App Store screenshots from an App Store UR
 - Install: npx @kuguai/cli
 - Verified: 2026-12-19
 - Streamable HTTP endpoint: https://kugu.ai/mcp
+
+### Laconic
+
+Zero-dependency Rust CLI and stdio MCP server (laconic-check mcp) exposing lint and preserve tools for Australian English prose checking and verifying that edits keep numbers, code, URLs and negations intact.
+
+- URL: https://github.com/yungSNAT/Laconic
+- Language: Rust
+- Provider: yungSNAT
+- Backing: community
+- Tags: linter, prose, markdown, rust, stdio
+- Category: Developer Tools and Code Intelligence
+- License: Apache-2.0
+- Pricing: free
+- Transport: stdio
+- Auth: none
+- Install: laconic-check undefined
 
 ### Laravel Logs MCP
 
@@ -7010,6 +7042,21 @@ Convert PDFs and images to Markdown or text, estimate document-processing costs,
 - Transport: streamable-http
 - Auth: api-key
 - Streamable HTTP endpoint: https://mcp.pennyocr.com
+
+### PlutarchPages
+
+Offline Rust PDF engine with an opt-in local stdio MCP server (pdfcraft-cli mcp --root) for reading, searching, inspecting, editing, redacting and OCRing PDFs confined to one folder.
+
+- URL: https://github.com/yungSNAT/PlutarchPages
+- Language: Rust
+- Provider: yungSNAT
+- Backing: community
+- Tags: pdf, ocr, redaction, rust, stdio
+- Category: Filesystems and Documents
+- Pricing: free
+- Transport: stdio
+- Auth: none
+- Install: pdfcraft-cli undefined
 
 ### ReadAnyDoc
 

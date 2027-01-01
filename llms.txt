@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 2026 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 2029 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -88,6 +88,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [anylocale](https://anylocale.com/mcp): Hosted OAuth MCP server for iOS and Android app localization: per-locale coverage, missing strings, glossary-aware AI drafts, placeholder and length checks, and .xcstrings, .strings and strings.xml push and pull. (TypeScript, vendor)
 - [API.market MCP Gateway](https://api.market/mcp): Proprietary hosted OAuth gateway with five tools for API discovery, schemas, execution, usage and subscriptions; free tiers and paid plans vary by API. (TypeScript, vendor)
 - [APIBridge](https://github.com/Avi1405/apibridge): Java Spring Boot bridge for approved OpenAPI-to-MCP operations, with a synthetic Orders demo, bounded execution, per-client quotas, and audit. Clone the repository and generate separate tokens to run locally. (Java)
+- [ApollinaireASCII](https://github.com/yungSNAT/ApollinaireASCII): Pure Rust CLI and stdio MCP server generating deterministic ASCII art, lettering, speech bubbles, tables, trees and 34 Mermaid diagram families as plain text. (Rust)
 - [app-console-mcp](https://github.com/Alekla0126/app-console-mcp): Manage Google Play Console, App Store Connect and AdMob through their official APIs: listings, reviews, releases, rollouts, vitals and ad reports, with every change a dry run by default. (Python)
 - [AppDev Atlas](https://wwdcmcp.smatdesigns.com): Apple developer intelligence for coding agents: WWDC sessions, Swift and SwiftUI, HIG and App Review guidance across 45 read-only tools. (TypeScript, vendor)
 - [Apple Docs 2.0 MCP](https://github.com/mishafyi/Apple-Docs-2.0-MCP): Searches and reads Apple's developer documentation, Human Interface Guidelines and 1,700 WWDC sessions with code, with an offline index of 336,629 pages. (TypeScript)
@@ -163,6 +164,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Kleap](https://github.com/kleaphq/cli): Create, edit, and publish websites from AI clients through a hosted MCP server. (JavaScript, vendor)
 - [Kubernetes MCP Server](https://github.com/Flux159/mcp-server-kubernetes): Operate Kubernetes clusters with kubectl-style MCP tools. (TypeScript)
 - [Kugu](https://kugu.ai/developers/mcp/): Generate coordinated 1320x2868 iPhone App Store screenshots from an App Store URL or three captures. (JavaScript, vendor)
+- [Laconic](https://github.com/yungSNAT/Laconic): Zero-dependency Rust CLI and stdio MCP server (laconic-check mcp) exposing lint and preserve tools for Australian English prose checking and verifying that edits keep numbers, code, URLs and negations intact. (Rust)
 - [Laravel Logs MCP](https://github.com/prajwal89/laravel-logs-mcp): Read-only MCP server for Laravel log files with paginated, level-filtered reads and secret redaction over stdio or authenticated HTTP. (PHP)
 - [Latchkey](https://latchkey.dev/documentation/connect-your-ai-agent): Official hosted MCP server for Latchkey's self-healing GitHub Actions runners: failure bundles with root cause and logs, run status, workflow dispatch, and one-off commands on fresh ephemeral runners. (Other, vendor)
 - [Layer Guard](https://github.com/ztxtech/layer-guard): Checks a new file's path against project category rules before writing, suggests an allowed folder, and issues ten-minute receipts; enforcement requires a host that runs the pre-write hook. (Python, vendor)
@@ -520,6 +522,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [pdf-table-pull-lite](https://github.com/tidybytetools/pdf-table-pull-lite): Pulls tables out of local text PDFs as CSV text or CSV files, with no OCR and no API key. (Python)
 - [PDFtoMarkdown.ai](https://github.com/happywpco/pdftomarkdown-mcp): Convert local PDF, DOCX, PPTX, XLSX, image, HTML and EPUB files into structured Markdown with headings, tables and optional OCR via the PDFtoMarkdown.ai API; free pages, then pay-per-page credits. (JavaScript, vendor)
 - [PennyOCR](https://github.com/imiraoui/pennyocr-mcp): Convert PDFs and images to Markdown or text, estimate document-processing costs, and check credit balances with an API key and hard spend caps. (TypeScript, vendor)
+- [PlutarchPages](https://github.com/yungSNAT/PlutarchPages): Offline Rust PDF engine with an opt-in local stdio MCP server (pdfcraft-cli mcp --root) for reading, searching, inspecting, editing, redacting and OCRing PDFs confined to one folder. (Rust)
 - [ReadAnyDoc](https://github.com/arpitpatel25/ReadAnyDoc): Parse local PDFs, scans, photos and Office files to Markdown, or extract fields as JSON with the page and position for most values, using your own model API key. (Python)
 - [ReadGZH](https://github.com/sweesama/readgzh): Read public WeChat Official Account articles as Markdown for AI agents over remote MCP and REST. (TypeScript)
 - [Readwise MCP Server](https://github.com/readwiseio/readwise-mcp): Search highlights and reading notes from Readwise. (TypeScript, vendor)
