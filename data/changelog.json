@@ -69,6 +69,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Cobrain",
+        "backing": "vendor"
+      },
+      {
         "name": "Code Interpreter Agent by Nova (CIVAI)",
         "backing": "vendor"
       },

@@ -27820,6 +27820,32 @@
     "backing": "vendor"
   },
   {
+    "name": "Cobrain",
+    "url": "https://cobrain.space/guides",
+    "description": "Hosted Markdown memory that Claude, ChatGPT, Gemini, Grok and other MCP clients read and write; folders can be shared with other people, read-only or read-write, with version history.",
+    "category": "ai-agents-and-memory",
+    "language": "TypeScript",
+    "provider": "OverPress Media",
+    "tags": [
+      "memory",
+      "markdown",
+      "knowledge-base",
+      "remote"
+    ],
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://cobrain.space/mcp"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Webin Studio x402 Intelligence Gateway",
     "url": "https://webinstudio-plugins.github.io/webin-studio-products/",
     "description": "Streamable HTTP and stdio MCP gateway with free previews and Base USDC x402 tools for prompt-injection checks, SSRF/DNS/OSV audits, token screening, and market intelligence.",
