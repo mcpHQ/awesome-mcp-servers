@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 2026 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 2027 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -29226,6 +29226,22 @@ Free zero-auth MCP server for CDC breast milk storage windows, AAP baby feeding 
 - Auth: none
 - Verified: 2026-12-19
 - Streamable HTTP endpoint: https://milkandminutes.com/api/mcp
+
+### Model MCP
+
+Read, check and edit live Autodesk Revit 2022 to 2027 models through a local server and a Windows add-in, with one Undo entry per transactional edit and a workstation read-only lock.
+
+- URL: https://github.com/sharafutdinovdi/revit-model-mcp
+- Language: Python
+- Provider: sharafutdinovdi
+- Backing: community
+- Tags: revit, bim, cad, windows, stdio
+- Category: Utilities and Examples
+- License: MIT
+- Pricing: free
+- Transport: stdio
+- Auth: none
+- Install: uvx revit-model-mcp
 
 ### Model Salt
 
