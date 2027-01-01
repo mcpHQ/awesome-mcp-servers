@@ -18884,6 +18884,34 @@
     "backing": "vendor"
   },
   {
+    "name": "BellAveGo",
+    "url": "https://github.com/bellavego/finance-law-jobs-mcp",
+    "description": "Hosted read-only MCP server to search open US finance, law and real estate jobs and internships by class year, city or employer.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "BellAveGo",
+    "tags": [
+      "jobs",
+      "internships",
+      "finance",
+      "legal",
+      "remote"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://www.bellavego.com/mcp"
+    },
+    "repository": "https://github.com/bellavego/finance-law-jobs-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Postman MCP Server",
     "url": "https://github.com/postmanlabs/postman-mcp-server",
     "description": "Explore and run Postman collections and API workflows from AI clients.",

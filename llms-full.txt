@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 2026 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 2027 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -22076,6 +22076,22 @@ Hosted MCP server for dated, source-linked investor theses, catalysts, risks and
 - Pricing: freemium
 - Transport: streamable-http
 - Streamable HTTP endpoint: https://beliefstate.ai/v1/research/mcp
+
+### BellAveGo
+
+Hosted read-only MCP server to search open US finance, law and real estate jobs and internships by class year, city or employer.
+
+- URL: https://github.com/bellavego/finance-law-jobs-mcp
+- Language: Other
+- Provider: BellAveGo
+- Backing: vendor
+- Tags: jobs, internships, finance, legal, remote
+- Category: Finance, Commerce, and Business Apps
+- License: MIT
+- Pricing: free
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://www.bellavego.com/mcp
 
 ### BeReach
 

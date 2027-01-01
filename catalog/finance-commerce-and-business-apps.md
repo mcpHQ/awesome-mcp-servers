@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-447 servers.
+448 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -114,6 +114,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `barcodes` `price-history` `remote`
 - **<a href="https://beliefstate.ai/agent-quickstart.md" target="_blank" rel="noopener noreferrer">BeliefState</a>** `Vendor` `TypeScript` — Hosted MCP server for dated, source-linked investor theses, catalysts, risks and revisions, with free company coverage and paid research calls through x402. (<a href="https://github.com/Antcolombo/beliefstate-agent-integrations" target="_blank" rel="noopener noreferrer">source</a>)  
   `finance` `research` `stocks` `x402`
+- **<a href="https://github.com/bellavego/finance-law-jobs-mcp" target="_blank" rel="noopener noreferrer">BellAveGo</a>** `Vendor` `Other` — Hosted read-only MCP server to search open US finance, law and real estate jobs and internships by class year, city or employer.  
+  `jobs` `internships` `finance` `legal` `remote`
 - **<a href="https://bereach.ai/linkedin-claude" target="_blank" rel="noopener noreferrer">BeReach</a>** `Vendor` `TypeScript` — Find people and companies that match an ideal customer description, read profiles and post engagers, spot buying signals, find work emails and draft first messages. (<a href="https://github.com/bereach-ai/bereach-claude-plugin" target="_blank" rel="noopener noreferrer">source</a>)  
   `sales` `lead-generation` `outreach` `linkedin` `remote`
 - **<a href="https://github.com/854Labs/best-electrician-jobs" target="_blank" rel="noopener noreferrer">Best Electrician Jobs</a>** `Vendor` `Other` — Hosted OAuth MCP server for employers to manage electrician job posts and applicants on BestElectricianJobs.com: draft and publish jobs, read résumés and move candidates through hiring.  
