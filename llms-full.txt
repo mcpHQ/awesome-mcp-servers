@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 2026 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 2027 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -24552,6 +24552,23 @@ Search live availability and prices of independent hotels, apartments and villas
 - Transport: streamable-http
 - Auth: none
 - Streamable HTTP endpoint: https://iquota.io/mcp
+
+### iShine B2B Catalog MCP
+
+Official MCP server for iShine, an OEM/ODM maker of home-use IPL hair-removal and LED light-therapy devices, exposing product specs, MOQ, policies and certification scope to B2B buyers.
+
+- URL: https://github.com/WHONOTDESIGNIT/ishine-b2b-mcp
+- Language: TypeScript
+- Provider: Shenzhen iShine Technology Co., Ltd.
+- Backing: vendor
+- Tags: b2b, manufacturing, commerce, sourcing
+- Category: Finance, Commerce, and Business Apps
+- License: MIT
+- Pricing: free
+- Transport: streamable-http
+- Auth: none
+- Verified: 2027-01-01
+- Streamable HTTP endpoint: https://mcp.iplmanufacturer.com/mcp
 
 ### Japan Ground Network
 

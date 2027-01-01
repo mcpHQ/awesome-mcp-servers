@@ -24357,6 +24357,34 @@
     "backing": "vendor"
   },
   {
+    "name": "iShine B2B Catalog MCP",
+    "url": "https://github.com/WHONOTDESIGNIT/ishine-b2b-mcp",
+    "description": "Official MCP server for iShine, an OEM/ODM maker of home-use IPL hair-removal and LED light-therapy devices, exposing product specs, MOQ, policies and certification scope to B2B buyers.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "Shenzhen iShine Technology Co., Ltd.",
+    "tags": [
+      "b2b",
+      "manufacturing",
+      "commerce",
+      "sourcing"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/WHONOTDESIGNIT/ishine-b2b-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.iplmanufacturer.com/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "verified": "2027-01-01"
+  },
+  {
     "name": "FinancialDataAPIs",
     "url": "https://financialdataapis.com/mcp",
     "description": "US equity MCP: SEC fundamentals, filings, technical signals, and backtests.",
