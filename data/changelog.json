@@ -161,6 +161,10 @@
         "backing": "vendor"
       },
       {
+        "name": "quantized.uk",
+        "backing": "vendor"
+      },
+      {
         "name": "QuickAds",
         "backing": "vendor"
       },

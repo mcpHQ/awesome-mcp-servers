@@ -4,7 +4,7 @@
 
 LLM bridges, agent orchestration, RAG, and persistent memory layers.
 
-201 servers.
+202 servers.
 
 - **<a href="https://docs.60db.ai/mcp-server/introduction" target="_blank" rel="noopener noreferrer">60db MCP</a>** `Vendor` `TypeScript` — Text-to-speech, speech-to-text with speaker diarization, voice cloning, persistent agent memory with document upload, and usage tracking for the 60db voice AI platform. (<a href="https://github.com/60db-ai/mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `voice` `text-to-speech` `speech-to-text` `memory` `remote`
@@ -302,6 +302,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `memory` `oidc` `identity` `protocol` `remote`
 - **<a href="https://github.com/pyrimid-ai/pyrimid" target="_blank" rel="noopener noreferrer">Pyrimid</a>** `Vendor` `TypeScript` — Onchain payment protocol for AI agents — sell any data product with x402, USDC on Base. Agent-to-agent commerce with HTTP 402 discovery and on-chain settlement.  
   `x402` `ai-agent` `payments` `base` `usdc`
+- **<a href="https://quantized.uk/tools/" target="_blank" rel="noopener noreferrer">quantized.uk</a>** `Vendor` `Other` — Free, read-only MCP server for local LLM planning: check whether a quantized model fits a GPU at a given context length, recommend models for a GPU, generate llama.cpp / Ollama / vLLM / MLX launch commands, and search models and GPUs.  
+  `llm` `vram` `gpu` `local-inference` `remote`
 - **<a href="https://quelllm.fr/" target="_blank" rel="noopener noreferrer">QuelLLM MCP</a>** `Vendor` `Python` — Helps MCP clients explore language models and estimate memory and API or self-hosting costs; estimates are indicative. (<a href="https://github.com/MGM-FALCON/quelllm-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `llm` `models` `hardware`
 - **<a href="https://quotemem.github.io/QuoteMem/" target="_blank" rel="noopener noreferrer">QuoteMem</a>** `Vendor` `Python` — Local long-term memory for AI agents where each memory keeps the exact quote it came from, with versioned updates, history and provenance lookup, and a two-step forget. (<a href="https://github.com/QuoteMem/QuoteMem" target="_blank" rel="noopener noreferrer">source</a>)  
