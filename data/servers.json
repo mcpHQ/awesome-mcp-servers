@@ -5429,6 +5429,33 @@
     "backing": "vendor"
   },
   {
+    "name": "TikTape",
+    "url": "https://tiktape.xyz/docs",
+    "description": "Hosted MCP server for historical Hyperliquid market data past the 5,000-candle API limit: OHLCV candles for perps, spot and HIP-3, hourly funding rates and open interest.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Go",
+    "provider": "TikTape",
+    "tags": [
+      "hyperliquid",
+      "crypto",
+      "market-data",
+      "ohlcv",
+      "funding-rates"
+    ],
+    "license": "proprietary",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://tiktape.xyz/mcp"
+    },
+    "auth": [
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Live Tennis API MCP",
     "url": "https://www.npmjs.com/package/livetennisapi-mcp",
     "description": "Real-time tennis match state \u2014 score, current server, three-valued break-point flag, and retirement/walkover/completed status \u2014 plus players, rankings, Elo, and fixtures across ATP, WTA, Challenger, ITF, and juniors.",

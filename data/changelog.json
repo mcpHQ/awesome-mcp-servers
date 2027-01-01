@@ -225,6 +225,10 @@
         "backing": "vendor"
       },
       {
+        "name": "TikTape",
+        "backing": "vendor"
+      },
+      {
         "name": "TournamentStudio",
         "backing": "vendor"
       },
