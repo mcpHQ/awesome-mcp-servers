@@ -24357,6 +24357,33 @@
     "backing": "vendor"
   },
   {
+    "name": "Reformed Agent",
+    "url": "https://github.com/yungSNAT/reformed-agent",
+    "description": "Rust autonomous AI agent runtime that serves its tool registry, sessions and approval workflows over local stdio MCP (`reformed mcp serve`).",
+    "category": "ai-agents-and-memory",
+    "language": "Rust",
+    "provider": "yungSNAT",
+    "tags": [
+      "agents",
+      "rust",
+      "mcp",
+      "stdio"
+    ],
+    "repository": "https://github.com/yungSNAT/reformed-agent",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "reformed"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "FinancialDataAPIs",
     "url": "https://financialdataapis.com/mcp",
     "description": "US equity MCP: SEC fundamentals, filings, technical signals, and backtests.",

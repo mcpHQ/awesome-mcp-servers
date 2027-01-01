@@ -4,7 +4,7 @@
 
 LLM bridges, agent orchestration, RAG, and persistent memory layers.
 
-201 servers.
+202 servers.
 
 - **<a href="https://docs.60db.ai/mcp-server/introduction" target="_blank" rel="noopener noreferrer">60db MCP</a>** `Vendor` `TypeScript` — Text-to-speech, speech-to-text with speaker diarization, voice cloning, persistent agent memory with document upload, and usage tracking for the 60db voice AI platform. (<a href="https://github.com/60db-ai/mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `voice` `text-to-speech` `speech-to-text` `memory` `remote`
@@ -312,6 +312,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `read-later` `knowledge` `reading` `remote`
 - **<a href="https://github.com/fainir/recall" target="_blank" rel="noopener noreferrer">recall (fainir)</a>** `JavaScript` — Reads and writes Claude Code's auto memory, Markdown files with wiki-links, so Codex, Cursor and other agents share the same memories over MCP or from code.  
   `memory` `claude-code` `codex` `markdown` `local`
+- **<a href="https://github.com/yungSNAT/reformed-agent" target="_blank" rel="noopener noreferrer">Reformed Agent</a>** `Vendor` `Rust` — Rust autonomous AI agent runtime that serves its tool registry, sessions and approval workflows over local stdio MCP (`reformed mcp serve`).  
+  `agents` `rust` `mcp` `stdio`
 - **<a href="https://github.com/antofallea/relational-identity-structure" target="_blank" rel="noopener noreferrer">Relational Identity Structure (RIS)</a>** `Python` — Local Python entity-resolution graph engine and stdio MCP server representing entity identity via deterministic weighted relational hash signatures for similarity search, comparison, and merging.  
   `entity-resolution` `knowledge-graph` `deduplication` `memory` `stdio`
 - **<a href="https://remembrance.dev/docs/remembrancer" target="_blank" rel="noopener noreferrer">Remembrance</a>** `Vendor` `TypeScript` — Lets coding agents search shared reviewed skills, reuse them on later tasks, and submit feedback over MCP. (<a href="https://github.com/DreamArkInc/remembrance-skills" target="_blank" rel="noopener noreferrer">source</a>)  
