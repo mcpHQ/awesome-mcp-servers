@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 2026 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 2027 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -4287,6 +4287,23 @@ Read-only MCP server for the EffectHub catalog of 3,393 AI tools: search by name
 - Transport: streamable-http
 - Auth: none
 - Streamable HTTP endpoint: https://effecthub.net/api/mcp
+
+### Everlasting Data Labs Web Intelligence MCP
+
+Remote Streamable HTTP MCP suite on Apify Standby for website contact and JSON-LD extraction, domain tech-stack and RDAP/DNS audits, PDF-to-Markdown RAG chunking, ATS hiring signals, and App Store/Google Play reviews.
+
+- URL: https://everlasting-data-labs.github.io/apify-mcp-servers/
+- Language: TypeScript
+- Provider: Everlasting Data Labs
+- Backing: vendor
+- Tags: web-scraping, data-extraction, rdap, pdf, remote
+- Category: Browsers, Search, and Web Automation
+- Repository: https://github.com/everlasting-data-labs/apify-mcp-servers
+- License: MIT
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: api-key, oauth
+- Streamable HTTP endpoint: https://everlasting-card--domain-techstack-rdap-mcp.apify.actor/mcp
 
 ### Exa MCP Server
 

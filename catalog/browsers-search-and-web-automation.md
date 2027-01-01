@@ -4,7 +4,7 @@
 
 Browse the web, scrape content, search, and automate browser interactions.
 
-199 servers.
+200 servers.
 
 - **<a href="https://github.com/2captcha/2captcha-mcp" target="_blank" rel="noopener noreferrer">2Captcha MCP</a>** `Vendor` `JavaScript` — Scrape pages past anti-bot protection, parse marketplaces into JSON, automate a browser, and solve CAPTCHAs.  
   `scraping` `web` `browser-automation` `captcha`
@@ -138,6 +138,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `screen-recording` `video` `playwright` `local`
 - **<a href="https://effecthub.net/mcp" target="_blank" rel="noopener noreferrer">EffectHub</a>** `Vendor` `TypeScript` — Read-only MCP server for the EffectHub catalog of 3,393 AI tools: search by name, job or category, read a tool card with pricing, Effect and Trust scores and last liveness check, list alternatives and compare tools; no API key, no account.  
   `search` `directory` `ai-tools` `remote`
+- **<a href="https://everlasting-data-labs.github.io/apify-mcp-servers/" target="_blank" rel="noopener noreferrer">Everlasting Data Labs Web Intelligence MCP</a>** `Vendor` `TypeScript` — Remote Streamable HTTP MCP suite on Apify Standby for website contact and JSON-LD extraction, domain tech-stack and RDAP/DNS audits, PDF-to-Markdown RAG chunking, ATS hiring signals, and App Store/Google Play reviews. (<a href="https://github.com/everlasting-data-labs/apify-mcp-servers" target="_blank" rel="noopener noreferrer">source</a>)  
+  `web-scraping` `data-extraction` `rdap` `pdf` `remote`
 - **<a href="https://github.com/exa-labs/exa-mcp-server" target="_blank" rel="noopener noreferrer">Exa MCP Server</a>** `Vendor` `TypeScript` — Neural and keyword web search optimized for AI research workflows.  
   `search` `research` `web`
 - **<a href="https://apify.com/apifmcpfactory/facebook-page-identity-review" target="_blank" rel="noopener noreferrer">Facebook Page Identity Review</a>** `Other` — Find source-backed Facebook Page links and compare dated Page records for identity changes.  

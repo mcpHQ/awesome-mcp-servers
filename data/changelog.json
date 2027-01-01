@@ -85,6 +85,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Everlasting Data Labs Web Intelligence MCP",
+        "backing": "vendor"
+      },
+      {
         "name": "Firecrawl",
         "backing": "vendor"
       },
