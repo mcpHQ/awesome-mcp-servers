@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 2026 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 2027 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -9246,6 +9246,22 @@ Real human operators call local vendors and return 3 itemized quotes.
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://getrealquotes.com/mcp
+
+### GhostViral
+
+Hosted MCP server that makes faceless videos on the user's GhostViral account: script, licensed stock search, voiceover, word-synced captions and an MP4 render, plus photo slideshows and scheduled posts.
+
+- URL: https://ghostviralai.com/docs/mcp
+- Language: JavaScript
+- Provider: GhostViral AI
+- Backing: vendor
+- Tags: faceless-video, video-generation, captions, text-to-speech, remote
+- Category: Communication and Productivity
+- Repository: https://github.com/00UtKu00/ghostviral-mcp
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://ghostviralai.com/mcp
 
 ### Gmail MCP Server
 
