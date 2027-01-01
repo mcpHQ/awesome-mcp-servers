@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-447 servers.
+448 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -436,6 +436,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `ipo` `gmp` `india` `finance` `remote`
 - **<a href="https://github.com/iquota/iquota-mcp" target="_blank" rel="noopener noreferrer">iQuota Hotels</a>** `Vendor` `Python` — Search live availability and prices of independent hotels, apartments and villas, check a rate and book it directly, with payment at the property.  
   `travel` `hotels` `booking` `vacation-rentals` `remote`
+- **<a href="https://github.com/WHONOTDESIGNIT/ishine-b2b-mcp" target="_blank" rel="noopener noreferrer">iShine B2B Catalog MCP</a>** `Vendor` `TypeScript` — Official MCP server for iShine, an OEM/ODM maker of home-use IPL hair-removal and LED light-therapy devices, exposing product specs, MOQ, policies and certification scope to B2B buyers.  
+  `b2b` `manufacturing` `commerce` `sourcing`
 - **<a href="https://japanground.com/agents/" target="_blank" rel="noopener noreferrer">Japan Ground Network</a>** `Vendor` `TypeScript` — Lists fixed USD prices for on-site work by a local person in Osaka, Japan, including archive research, pedestrian counts, store checks and trade show visits, with an email address for quote requests and a free synthetic demo.  
   `japan` `osaka` `fieldwork` `footfall-counts` `archive-research`
 - **<a href="https://www.jetcabams.nl/llms.txt" target="_blank" rel="noopener noreferrer">Jet Cab AMS</a>** `Vendor` `JavaScript` — Remote server for an Amsterdam chauffeur service: list Schiphol transfer routes, tours and cars, get an exact price quote and send a booking request.  
