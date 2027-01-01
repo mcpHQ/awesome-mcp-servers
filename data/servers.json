@@ -27027,6 +27027,34 @@
     "backing": "vendor"
   },
   {
+    "name": "AgentMeter",
+    "url": "https://github.com/Kit3713/AgentMeter",
+    "description": "Check AI plan limits and forecasts, inspect CPU, memory and disk activity, and set local watchdog alerts over stdio.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Swift",
+    "provider": "AgentMeter",
+    "tags": [
+      "claude-code",
+      "codex",
+      "quotas",
+      "monitoring"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/Kit3713/AgentMeter",
+    "license": "MIT",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "agentmeter",
+      "package": "mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "pricing": "free"
+  },
+  {
     "name": "Reporting Window Finder MCP",
     "url": "https://github.com/mambalabsdev/mcp-public-company-reporting-window-finder",
     "description": "A domain, ticker, ISIN, LEI or CIK in, and out comes fiscal year end, reporting cadence, the next reporting date, days to event and the open and close of an outreach window.",

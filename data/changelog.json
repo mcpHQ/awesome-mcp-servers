@@ -5,6 +5,10 @@
     "end": "2027-01-03",
     "added": [
       {
+        "name": "AgentMeter",
+        "backing": "vendor"
+      },
+      {
         "name": "Alertadata",
         "backing": "vendor"
       },
