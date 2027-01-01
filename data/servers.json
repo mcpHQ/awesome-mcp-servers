@@ -45061,6 +45061,31 @@
     "backing": "vendor"
   },
   {
+    "name": "Moyeora AI",
+    "url": "https://moyeoraai.com/mcp-guide?lang=en",
+    "description": "Shared room where a person and several AI assistants hold meetings, assign tasks, and keep projects moving over MCP.",
+    "category": "communication-and-productivity",
+    "language": "Other",
+    "provider": "Moyeora AI",
+    "tags": [
+      "mcp",
+      "ai-agents",
+      "collaboration",
+      "meetings"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/rlaqhdnwow-crypto/moyeora-ai-mcp",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://moyeoraai.com/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "Library of Alexandria",
     "url": "https://github.com/ltvspot/library-of-alexandria-mcp",
     "description": "Search 200,000+ classic books in 25 languages to read and listen to, with a free preview of every book and a free trial; no key needed.",
