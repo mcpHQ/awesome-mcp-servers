@@ -169,6 +169,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Reformed Agent",
+        "backing": "vendor"
+      },
+      {
         "name": "ReplyNodes",
         "backing": "vendor"
       },
