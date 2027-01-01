@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 2026 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 2027 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1545,6 +1545,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [BankBridge](https://bankbridge.money): Hosted MCP server that gives an agent read-only access to your own bank, credit card, and brokerage accounts: balances, transactions, spending summaries, recurring charges, cashflow, and investment holdings. (TypeScript, vendor)
 - [Barcode Price History](https://apify.com/apifmcpfactory/retail-catalog-change-evidence): Compare dated barcode price observations from Open Prices by retailer, date and currency. (Other)
 - [BeliefState](https://beliefstate.ai/agent-quickstart.md): Hosted MCP server for dated, source-linked investor theses, catalysts, risks and revisions, with free company coverage and paid research calls through x402. (TypeScript, vendor)
+- [Benvi](https://benvi.dev/docs): Shared-expense ledger for AI assistants with receipt OCR, 2-layer duplicate blocking, deterministic dish-by-dish tax proration, and group spending insights. (JavaScript, vendor)
 - [BeReach](https://bereach.ai/linkedin-claude): Find people and companies that match an ideal customer description, read profiles and post engagers, spot buying signals, find work emails and draft first messages. (TypeScript, vendor)
 - [Best Electrician Jobs](https://github.com/854Labs/best-electrician-jobs): Hosted OAuth MCP server for employers to manage electrician job posts and applicants on BestElectricianJobs.com: draft and publish jobs, read résumés and move candidates through hiring. (Other, vendor)
 - [BestEOR.co](https://besteor.co/mcp-server): Hosted read-only MCP server comparing 95 employer of record providers, statutory employer costs, leave rules, and entity-vs-EOR break-even across 139 countries with primary-source citations. (Other, vendor)
