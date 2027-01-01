@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-447 servers.
+451 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -92,6 +92,10 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `atto` `wallet` `payments` `stdio`
 - **<a href="https://theaiconsultancy.com.au/mcp-server/" target="_blank" rel="noopener noreferrer">AU Compliance MCP</a>** `Vendor` `JavaScript` — Deterministic read-only MCP server for Australian ATO Mod-89 ABN and GST checks, Privacy Act APP 1.7-1.9 ADM scope, 8-state call-recording consent laws, and 14 Australian AI studies. (<a href="https://github.com/jeremy665/au-compliance-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `australia` `compliance` `abn` `gst` `privacy-act`
+- **<a href="https://github.com/ryanduguid/australian-accounting" target="_blank" rel="noopener noreferrer">Australian Accounting</a>** `Rust` — Local stdio MCP server with 33 read-only calculation tools for Australian tax, ATO small business benchmarks, BAS, GST, PAYG withholding, Payday Super and Division 7A loan reviews.  
+  `accounting` `australia` `tax` `gst` `stdio`
+- **<a href="https://github.com/ryanduguid/australian-accounting-skills" target="_blank" rel="noopener noreferrer">Australian Accounting Skills</a>** `Rust` — Read-only stdio MCP server (accounting-skills serve-mcp) serving 130 Australian accounting, BAS, month-end close, payroll and tax workflow skills plus their cited primary sources from a local checkout.  
+  `accounting` `australia` `skills` `tax` `stdio`
 - **<a href="https://www.autotouch.ai/docs/api/connect-chatgpt-claude" target="_blank" rel="noopener noreferrer">Autotouch AI</a>** `Vendor` `Python` — Outbound harness for sales teams: find your best accounts and prospects showing intent, research and enrich them, and run sequences and tasks from any MCP client.  
   `sales` `outbound` `prospecting` `crm` `remote`
 - **<a href="https://github.com/AwardTravelFinder/mcp" target="_blank" rel="noopener noreferrer">Award Travel Finder</a>** `Vendor` `Other` — Search award flight availability and points pricing across 27 airlines and 23 loyalty programs from any MCP client.  
@@ -532,6 +536,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `personal-finance` `budgeting` `brazil` `remote` `diagnosis`
 - **<a href="https://github.com/tuantqse90/moltnode-mcp" target="_blank" rel="noopener noreferrer">MoltNode by Chord</a>** `Vendor` `Other` — Hosted MCP server with no API key: read 31 blockchains over JSON-RPC (Ethereum, Base, Arbitrum, Solana, Monad, Sui and more) and get DEX swap quotes with unsigned transactions via Chord. Non-custodial: the agent signs with its own key.  
   `blockchain` `json-rpc` `defi` `swap` `crypto`
+- **<a href="https://github.com/ryanduguid/MonthEndgame" target="_blank" rel="noopener noreferrer">MonthEndgame</a>** `Rust` — Local read-only stdio MCP server (close-control mcp DIRECTORY) with 24 Australian monthly close tools covering trial balance comparison, journal entry tests, BAS, payroll, tie-outs and masked ABA checks.  
+  `accounting` `australia` `month-end` `audit` `stdio`
 - **<a href="https://naildupe.com/mcp" target="_blank" rel="noopener noreferrer">NailDupe</a>** `JavaScript` — Remote read-only server for finding nail products on AliExpress by colour, finish or look, with prices for the delivery country and labels for what a listing needs or cannot prove, plus search and full text of the site's nail guides. (<a href="https://github.com/skazi1976/naildupe" target="_blank" rel="noopener noreferrer">source</a>)  
   `nails` `beauty` `shopping` `aliexpress` `remote`
 - **<a href="https://www.neblex.com/integration-fabric/docs/guide/mcp" target="_blank" rel="noopener noreferrer">Neblex Integration Fabric</a>** `Vendor` `Other` — Official MCP server for the Neblex integration platform: build, test and run integration flows, read run history and fix failed runs across 300+ connectors. (<a href="https://github.com/neblexhq/neblex-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
@@ -582,6 +588,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `lead-generation` `sales` `marketing` `x` `remote`
 - **<a href="https://overseassalary.com/connect" target="_blank" rel="noopener noreferrer">OverseasSalary</a>** `Vendor` `Other` — Global 2026 offshore salary benchmark estimates and hiring plans. (<a href="https://github.com/IRL-MCPs/overseas-salary-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `salaries` `compensation` `benchmarks` `remote`
+- **<a href="https://github.com/ryanduguid/OzFPA" target="_blank" rel="noopener noreferrer">OzFPA</a>** `Python` — Local Australian FP&A MCP server and CLI supporting 30 June financial years, Xero AU exports, GST/BAS mapping and 13-week cash flow forecasting.  
+  `finance` `australia` `fpa` `xero` `stdio`
 - **<a href="https://www.pandagreetings.com/ai-assistants" target="_blank" rel="noopener noreferrer">Panda Greetings</a>** `Vendor` `JavaScript` — Finds ready-made greeting card designs for an occasion with your message placed inside, each linking to its page to order it printed and mailed in the US; free hosted server, no sign-in.  
   `greeting-cards` `shopping` `printing` `read-only` `remote`
 - **<a href="https://github.com/D-Asce/pandastocksdk" target="_blank" rel="noopener noreferrer">PandaStock</a>** `Python` — A-share real-time market data MCP server with NATS-pushed quotes, Level2, DDX big orders, money flow and AI stock screening; 176 server-side endpoints, 22 open endpoints, free public test account.  
