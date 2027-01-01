@@ -29113,6 +29113,35 @@
     "backing": "vendor"
   },
   {
+    "name": "Model MCP",
+    "url": "https://github.com/sharafutdinovdi/revit-model-mcp",
+    "description": "Read, check and edit live Autodesk Revit 2022 to 2027 models through a local server and a Windows add-in, with one Undo entry per transactional edit and a workstation read-only lock.",
+    "category": "utilities-and-examples",
+    "language": "Python",
+    "provider": "sharafutdinovdi",
+    "tags": [
+      "revit",
+      "bim",
+      "cad",
+      "windows",
+      "stdio"
+    ],
+    "repository": "https://github.com/sharafutdinovdi/revit-model-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "uvx",
+      "package": "revit-model-mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "community"
+  },
+  {
     "name": "Selvedge",
     "url": "https://github.com/masondelan/selvedge",
     "description": "Local SQLite decision memory for coding agents to save and retrieve rationale, rejected approaches, and entity history.",
