@@ -24357,6 +24357,29 @@
     "backing": "vendor"
   },
   {
+    "name": "Talk To Gina",
+    "url": "https://talktogina.ai/connect/",
+    "description": "One AI assistant for your whole company, for proposals, client questions, invoices and your website, set up with you by real people.",
+    "category": "communication-and-productivity",
+    "language": "Other",
+    "provider": "Talk To Gina",
+    "tags": [
+      "ai-assistant",
+      "productivity",
+      "remote"
+    ],
+    "backing": "vendor",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://app.talktogina.ai/api/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "FinancialDataAPIs",
     "url": "https://financialdataapis.com/mcp",
     "description": "US equity MCP: SEC fundamentals, filings, technical signals, and backtests.",

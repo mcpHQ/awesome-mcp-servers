@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 2026 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 2027 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -11559,6 +11559,20 @@ Retrieve organization knowledge and author, validate, deploy, and run automation
 - Backing: vendor
 - Tags: knowledge, automations, productivity
 - Category: Communication and Productivity
+
+### Talk To Gina
+
+One AI assistant for your whole company, for proposals, client questions, invoices and your website, set up with you by real people.
+
+- URL: https://talktogina.ai/connect/
+- Language: Other
+- Provider: Talk To Gina
+- Backing: vendor
+- Tags: ai-assistant, productivity, remote
+- Category: Communication and Productivity
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://app.talktogina.ai/api/mcp
 
 ### Taplio for LinkedIn
 

@@ -4,7 +4,7 @@
 
 Integrate chat, email, calendars, and team collaboration tools.
 
-277 servers.
+278 servers.
 
 - **<a href="https://github.com/radres/call-me" target="_blank" rel="noopener noreferrer">/call-me</a>** `Python` — Hosted MCP server that rings the user's iPhone, reads the agent's question aloud and returns the spoken answer as text; it can also text. Needs the /call-me iPhone app (paid subscription).  
   `phone-call` `voice` `notifications` `human-in-the-loop` `ios`
@@ -470,6 +470,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `obsidian` `account` `credits` `remote` `oauth`
 - **<a href="https://docs.tale.dev/develop/mcp-endpoint" target="_blank" rel="noopener noreferrer">Tale</a>** `Vendor` `TypeScript` — Retrieve organization knowledge and author, validate, deploy, and run automations through the authenticated MCP server built into Tale.  
   `knowledge` `automations` `productivity`
+- **<a href="https://talktogina.ai/connect/" target="_blank" rel="noopener noreferrer">Talk To Gina</a>** `Vendor` `Other` — One AI assistant for your whole company, for proposals, client questions, invoices and your website, set up with you by real people.  
+  `ai-assistant` `productivity` `remote`
 - **<a href="https://github.com/TaplioOfficial/taplio-linkedin-mcp" target="_blank" rel="noopener noreferrer">Taplio for LinkedIn</a>** `Vendor` `Other` — Official hosted Taplio server for LinkedIn: search Taplio's lead database, draft, schedule, publish and analyze posts, find posts and comments to engage with, draft replies, like posts and send connection requests. OAuth.  
   `linkedin` `social-media` `content` `remote` `oauth`
 - **<a href="https://github.com/taskade/mcp" target="_blank" rel="noopener noreferrer">Taskade MCP Server</a>** `Vendor` `TypeScript` — Official Taskade MCP server for projects, tasks, AI agents, automations and Taskade Genesis apps. Hosted server with OAuth sign-in, or a local stdio package. Works on every Taskade plan, Free included.  
