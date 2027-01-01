@@ -30192,6 +30192,33 @@
     "backing": "vendor"
   },
   {
+    "name": "GhostViral",
+    "url": "https://ghostviralai.com/docs/mcp",
+    "description": "Hosted MCP server that makes faceless videos on the user's GhostViral account: script, licensed stock search, voiceover, word-synced captions and an MP4 render, plus photo slideshows and scheduled posts.",
+    "category": "communication-and-productivity",
+    "language": "JavaScript",
+    "provider": "GhostViral AI",
+    "tags": [
+      "faceless-video",
+      "video-generation",
+      "captions",
+      "text-to-speech",
+      "remote"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/00UtKu00/ghostviral-mcp",
+    "pricing": "freemium",
+    "endpoints": {
+      "streamableHttp": "https://ghostviralai.com/mcp"
+    },
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "FeraTerra Arena Exchange MCP",
     "url": "https://feraterra.app",
     "description": "Headless 24-tool MCP server for Arena Exchange (feraterra.app) with non-custodial spot and perpetual futures trading, stateless order margin previews, flash arbitrage, and L2 custody verification.",

@@ -4,7 +4,7 @@
 
 Integrate chat, email, calendars, and team collaboration tools.
 
-277 servers.
+278 servers.
 
 - **<a href="https://github.com/radres/call-me" target="_blank" rel="noopener noreferrer">/call-me</a>** `Python` — Hosted MCP server that rings the user's iPhone, reads the agent's question aloud and returns the spoken answer as text; it can also text. Needs the /call-me iPhone app (paid subscription).  
   `phone-call` `voice` `notifications` `human-in-the-loop` `ios`
@@ -162,6 +162,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `macos` `apple-notes` `reminders` `calendar` `local`
 - **<a href="https://getrealquotes.com/connect" target="_blank" rel="noopener noreferrer">GetRealQuotes</a>** `Vendor` `Other` — Real human operators call local vendors and return 3 itemized quotes. (<a href="https://github.com/IRL-MCPs/get-real-quotes-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `quotes` `vendors` `procurement` `remote`
+- **<a href="https://ghostviralai.com/docs/mcp" target="_blank" rel="noopener noreferrer">GhostViral</a>** `Vendor` `JavaScript` — Hosted MCP server that makes faceless videos on the user's GhostViral account: script, licensed stock search, voiceover, word-synced captions and an MP4 render, plus photo slideshows and scheduled posts. (<a href="https://github.com/00UtKu00/ghostviral-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `faceless-video` `video-generation` `captions` `text-to-speech` `remote`
 - **<a href="https://github.com/GongRzhe/Gmail-MCP-Server" target="_blank" rel="noopener noreferrer">Gmail MCP Server</a>** `TypeScript` — Search, read, and compose Gmail messages from MCP clients.  
   `gmail` `email` `google`
 - **<a href="https://neutral-Stage.github.io/gmail-mcp-server/" target="_blank" rel="noopener noreferrer">Gmail MCP Server (neutral-Stage)</a>** `TypeScript` — 100% local Gmail MCP server with 22 tools across search, threads, attachments, drafts, dry-run bulk filtering, 1,000-message batch modifications, contact extraction, and nested labels using gmail.modify scope only. (<a href="https://github.com/neutral-Stage/gmail-mcp-server" target="_blank" rel="noopener noreferrer">source</a>)  
