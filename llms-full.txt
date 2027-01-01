@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 2026 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 2027 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -10007,6 +10007,21 @@ Zero-auth email OTP extraction, KV state checkpoints, webhook receiver bins, del
 - Category: Communication and Productivity
 - Transport: streamable-http
 - Streamable HTTP endpoint: https://mcp.model.tools/mcp
+
+### Moyeora AI
+
+Shared room where a person and several AI assistants hold meetings, assign tasks, and keep projects moving over MCP.
+
+- URL: https://moyeoraai.com/mcp-guide?lang=en
+- Language: Other
+- Provider: Moyeora AI
+- Backing: vendor
+- Tags: mcp, ai-agents, collaboration, meetings
+- Category: Communication and Productivity
+- Repository: https://github.com/rlaqhdnwow-crypto/moyeora-ai-mcp
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://moyeoraai.com/mcp
 
 ### MSG91
 
