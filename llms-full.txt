@@ -27334,7 +27334,7 @@ Hosted MetaTrader 4 and 5 MCP server with scoped access, idempotent order contro
 
 ### TikTape
 
-Hosted MCP server for historical Hyperliquid market data past the 5,000-candle API limit: OHLCV candles for perps, spot and HIP-3, hourly funding rates and open interest.
+Hosted MCP server for historical Hyperliquid market data past the 5,000-candle API limit: OHLCV candles for perps, spot and HIP-3, hourly funding rates, open interest and liquidations.
 
 - URL: https://tiktape.xyz/docs
 - Language: Go

@@ -5431,7 +5431,7 @@
   {
     "name": "TikTape",
     "url": "https://tiktape.xyz/docs",
-    "description": "Hosted MCP server for historical Hyperliquid market data past the 5,000-candle API limit: OHLCV candles for perps, spot and HIP-3, hourly funding rates and open interest.",
+    "description": "Hosted MCP server for historical Hyperliquid market data past the 5,000-candle API limit: OHLCV candles for perps, spot and HIP-3, hourly funding rates, open interest and liquidations.",
     "category": "finance-commerce-and-business-apps",
     "language": "Go",
     "provider": "TikTape",

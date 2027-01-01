@@ -806,7 +806,7 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `accounting` `bookkeeping` `invoices` `finance`
 - **<a href="https://tickwire.io/metatrader-mcp-server/" target="_blank" rel="noopener noreferrer">Tickwire for MetaTrader</a>** `Vendor` `Python` — Hosted MetaTrader 4 and 5 MCP server with scoped access, idempotent order controls, audit logs and a free sandbox. (<a href="https://github.com/Desmath3/metatrader-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `metatrader` `trading` `mt4` `mt5` `remote`
-- **<a href="https://tiktape.xyz/docs" target="_blank" rel="noopener noreferrer">TikTape</a>** `Vendor` `Go` — Hosted MCP server for historical Hyperliquid market data past the 5,000-candle API limit: OHLCV candles for perps, spot and HIP-3, hourly funding rates and open interest.  
+- **<a href="https://tiktape.xyz/docs" target="_blank" rel="noopener noreferrer">TikTape</a>** `Vendor` `Go` — Hosted MCP server for historical Hyperliquid market data past the 5,000-candle API limit: OHLCV candles for perps, spot and HIP-3, hourly funding rates, open interest and liquidations.  
   `hyperliquid` `crypto` `market-data` `ohlcv` `funding-rates`
 - **<a href="https://toolboxpod.com/docs/mcp" target="_blank" rel="noopener noreferrer">Toolbox POD</a>** `Vendor` `TypeScript` — Design custom tees and hoodies, see mockups, and order prints made and shipped from Utah: price an order and get a checkout link to pay on toolboxpod.com. (<a href="https://github.com/Toolbox-POD/toolbox-pod-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `print-on-demand` `apparel` `mockups` `ecommerce` `oauth`
