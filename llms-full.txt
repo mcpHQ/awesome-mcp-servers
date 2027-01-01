@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 2026 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 2027 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -25933,6 +25933,23 @@ Direct-publisher guest posts backed by 12-month live escrow.
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://postescrow.com/mcp
+
+### PriceHub Israel
+
+Compare live Israeli electronics prices across 17 categories and 110+ stores, including verified Eilat 0% VAT branch prices, warranty filtering, and daily price drops.
+
+- URL: https://pricehub.co.il
+- Language: TypeScript
+- Provider: PriceHub Israel
+- Backing: vendor
+- Tags: ecommerce, price-comparison, israel, shopping, remote
+- Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/alexmakarovmail/pricehub-mcp
+- License: MIT
+- Pricing: free
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://pricehub.co.il/mcp
 
 ### Printful MCP (ShipOfficial)
 
