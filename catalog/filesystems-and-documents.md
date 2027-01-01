@@ -4,10 +4,12 @@
 
 Read and write files, convert documents, and connect to knowledge bases.
 
-59 servers.
+60 servers.
 
 - **<a href="https://getwold.com" target="_blank" rel="noopener noreferrer">3Q Tools</a>** `Vendor` `JavaScript` — Buy-once Windows PDF and Excel tools with no subscription: 36 offline PDF commands and 8 auto-calculating spreadsheet templates, each with a direct checkout link.  
   `pdf` `excel` `documents` `offline` `remote`
+- **<a href="https://github.com/ryanduguid/aasb-corpus" target="_blank" rel="noopener noreferrer">AASB Corpus</a>** `Rust` — Offline Rust CLI and SQLite FTS5 index serving 9 read-only MCP tools over stdio for searching local Australian Accounting Standards (AASB) PDFs with SHA-256 source hashes and exact paragraph citations.  
+  `accounting` `australia` `aasb` `search` `stdio`
 - **<a href="https://github.com/velaagentworks-bot/agent-readiness/tree/main/mcp-template" target="_blank" rel="noopener noreferrer">Agent Readiness Docs MCP</a>** `Python` — Stdio MCP server exposing one site's saved public docs and FAQ through search_docs, get_page and list_pages, with source URLs and no API key. (<a href="https://github.com/velaagentworks-bot/agent-readiness" target="_blank" rel="noopener noreferrer">source</a>)  
   `docs` `search` `stdio` `offline` `source-cited`
 - **<a href="https://useagentdrive.com" target="_blank" rel="noopener noreferrer">agentdrive</a>** `Vendor` `TypeScript` — Hosted persistent file storage for AI agents: save, list, read and delete files, each with a browser link a person can open. (<a href="https://github.com/plsoulie/agentdrive" target="_blank" rel="noopener noreferrer">source</a>)  

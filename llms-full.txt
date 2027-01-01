@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 2026 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 2031 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -6345,6 +6345,22 @@ Buy-once Windows PDF and Excel tools with no subscription: 36 offline PDF comman
 - Category: Filesystems and Documents
 - Transport: streamable-http
 - Streamable HTTP endpoint: https://getwold.com/mcp
+
+### AASB Corpus
+
+Offline Rust CLI and SQLite FTS5 index serving 9 read-only MCP tools over stdio for searching local Australian Accounting Standards (AASB) PDFs with SHA-256 source hashes and exact paragraph citations.
+
+- URL: https://github.com/ryanduguid/aasb-corpus
+- Language: Rust
+- Provider: Ryan Duguid
+- Backing: community
+- Tags: accounting, australia, aasb, search, stdio
+- Category: Filesystems and Documents
+- License: Apache-2.0
+- Pricing: free
+- Transport: stdio
+- Auth: none
+- Install: aasb-corpus undefined
 
 ### Agent Readiness Docs MCP
 
@@ -21913,6 +21929,38 @@ Deterministic read-only MCP server for Australian ATO Mod-89 ABN and GST checks,
 - Install: npx au-compliance-mcp
 - Streamable HTTP endpoint: https://theaiconsultancy.com.au/api/mcp
 
+### Australian Accounting
+
+Local stdio MCP server with 33 read-only calculation tools for Australian tax, ATO small business benchmarks, BAS, GST, PAYG withholding, Payday Super and Division 7A loan reviews.
+
+- URL: https://github.com/ryanduguid/australian-accounting
+- Language: Rust
+- Provider: Ryan Duguid
+- Backing: community
+- Tags: accounting, australia, tax, gst, stdio
+- Category: Finance, Commerce, and Business Apps
+- License: AGPL-3.0
+- Pricing: free
+- Transport: stdio
+- Auth: none
+- Install: uvx aus-accounting-mcp
+
+### Australian Accounting Skills
+
+Read-only stdio MCP server (accounting-skills serve-mcp) serving 130 Australian accounting, BAS, month-end close, payroll and tax workflow skills plus their cited primary sources from a local checkout.
+
+- URL: https://github.com/ryanduguid/australian-accounting-skills
+- Language: Rust
+- Provider: Ryan Duguid
+- Backing: community
+- Tags: accounting, australia, skills, tax, stdio
+- Category: Finance, Commerce, and Business Apps
+- License: Apache-2.0
+- Pricing: free
+- Transport: stdio
+- Auth: none
+- Install: accounting-skills undefined
+
 ### Autotouch AI
 
 Outbound harness for sales teams: find your best accounts and prospects showing intent, research and enrich them, and run sequences and tasks from any MCP client.
@@ -25270,6 +25318,22 @@ Hosted MCP server with no API key: read 31 blockchains over JSON-RPC (Ethereum, 
 - Auth: none
 - Streamable HTTP endpoint: https://moltnode.ag/mcp
 
+### MonthEndgame
+
+Local read-only stdio MCP server (close-control mcp DIRECTORY) with 24 Australian monthly close tools covering trial balance comparison, journal entry tests, BAS, payroll, tie-outs and masked ABA checks.
+
+- URL: https://github.com/ryanduguid/MonthEndgame
+- Language: Rust
+- Provider: Ryan Duguid
+- Backing: community
+- Tags: accounting, australia, month-end, audit, stdio
+- Category: Finance, Commerce, and Business Apps
+- License: AGPL-3.0
+- Pricing: free
+- Transport: stdio
+- Auth: none
+- Install: close-control undefined
+
 ### NailDupe
 
 Remote read-only server for finding nail products on AliExpress by colour, finish or look, with prices for the delivery country and labels for what a listing needs or cannot prove, plus search and full text of the site's nail guides.
@@ -25656,6 +25720,22 @@ Global 2026 offshore salary benchmark estimates and hiring plans.
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://overseassalary.com/mcp
+
+### OzFPA
+
+Local Australian FP&A MCP server and CLI supporting 30 June financial years, Xero AU exports, GST/BAS mapping and 13-week cash flow forecasting.
+
+- URL: https://github.com/ryanduguid/OzFPA
+- Language: Python
+- Provider: Ryan Duguid
+- Backing: community
+- Tags: finance, australia, fpa, xero, stdio
+- Category: Finance, Commerce, and Business Apps
+- License: Apache-2.0
+- Pricing: free
+- Transport: stdio
+- Auth: none
+- Install: pip au-fpa-pack
 
 ### Panda Greetings
 
