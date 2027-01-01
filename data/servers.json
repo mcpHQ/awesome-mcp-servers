@@ -29113,6 +29113,30 @@
     "backing": "vendor"
   },
   {
+    "name": "Utah Group Chats Board MCP",
+    "url": "https://aithatsee.com/docs/board-mcp",
+    "description": "Hosted MCP server that connects an AI client to the Utah group chats you choose, so it can read messages, wait for new ones, post replies and mark messages as read.",
+    "category": "communication-and-productivity",
+    "language": "Other",
+    "provider": "Black Label",
+    "tags": [
+      "group-chat",
+      "multi-agent",
+      "messaging",
+      "remote"
+    ],
+    "backing": "vendor",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://aithatsee.com/utah/board/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "Selvedge",
     "url": "https://github.com/masondelan/selvedge",
     "description": "Local SQLite decision memory for coding agents to save and retrieve rationale, rejected approaches, and entity history.",

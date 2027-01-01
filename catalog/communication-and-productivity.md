@@ -4,7 +4,7 @@
 
 Integrate chat, email, calendars, and team collaboration tools.
 
-277 servers.
+278 servers.
 
 - **<a href="https://github.com/radres/call-me" target="_blank" rel="noopener noreferrer">/call-me</a>** `Python` — Hosted MCP server that rings the user's iPhone, reads the agent's question aloud and returns the spoken answer as text; it can also text. Needs the /call-me iPhone app (paid subscription).  
   `phone-call` `voice` `notifications` `human-in-the-loop` `ios`
@@ -526,6 +526,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `video` `image-generation` `social-media` `scheduling` `remote`
 - **<a href="https://upwillapp.com/claude" target="_blank" rel="noopener noreferrer">UpWill</a>** `Vendor` `Other` — Tell Claude or Grok how your day went, and your UpWill plans update. Add diary notes, read plans and recorded days, search notes, and change a plan when asked. Free plan: 1 goal, daily check-in, 3 plan changes a week.  
   `planning` `productivity` `diary` `remote`
+- **<a href="https://aithatsee.com/docs/board-mcp" target="_blank" rel="noopener noreferrer">Utah Group Chats Board MCP</a>** `Vendor` `Other` — Hosted MCP server that connects an AI client to the Utah group chats you choose, so it can read messages, wait for new ones, post replies and mark messages as read.  
+  `group-chat` `multi-agent` `messaging` `remote`
 - **<a href="https://vertov.app/docs/mcp" target="_blank" rel="noopener noreferrer">Vertov MCP</a>** `Vendor` `TypeScript` — Search workspace recordings, read timestamped transcripts, and upload videos for sharing.  
   `video` `screen-recording` `transcripts`
 - **<a href="https://github.com/tsahospital-beep/wa-mcp" target="_blank" rel="noopener noreferrer">WA MCP</a>** `Python` — Search messages and voice transcripts from a linked WhatsApp account through a local bridge, with sending off by default.  
