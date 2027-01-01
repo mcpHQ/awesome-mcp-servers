@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-447 servers.
+448 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -620,6 +620,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `email-marketing` `popups` `analytics` `segmentation` `oauth`
 - **<a href="https://postescrow.com/connect" target="_blank" rel="noopener noreferrer">PostEscrow</a>** `Vendor` `Other` — Direct-publisher guest posts backed by 12-month live escrow. (<a href="https://github.com/IRL-MCPs/post-escrow-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `guest-posts` `seo` `escrow` `remote`
+- **<a href="https://pricehub.co.il" target="_blank" rel="noopener noreferrer">PriceHub Israel</a>** `Vendor` `TypeScript` — Compare live Israeli electronics prices across 17 categories and 110+ stores, including verified Eilat 0% VAT branch prices, warranty filtering, and daily price drops. (<a href="https://github.com/alexmakarovmail/pricehub-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `ecommerce` `price-comparison` `israel` `shopping` `remote`
 - **<a href="https://github.com/shipofficial/printful-mcp" target="_blank" rel="noopener noreferrer">Printful MCP (ShipOfficial)</a>** `Python` — Unofficial hosted Printful MCP server with 21 curated, safety-annotated tools for the print-on-demand catalog, store products, orders, shipping rates and cost estimates.  
   `printful` `print-on-demand` `e-commerce` `remote`
 - **<a href="https://www.productmetrics.io/docs/mcp/overview" target="_blank" rel="noopener noreferrer">Product Metrics</a>** `Vendor` `TypeScript` — Connect ecommerce stores and ad channels, check tracking, set up profit bidding, and manage product segmentation. (<a href="https://github.com/product-metrics/skills" target="_blank" rel="noopener noreferrer">source</a>)  

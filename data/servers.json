@@ -9180,6 +9180,34 @@
     "backing": "vendor"
   },
   {
+    "name": "PriceHub Israel",
+    "url": "https://pricehub.co.il",
+    "description": "Compare live Israeli electronics prices across 17 categories and 110+ stores, including verified Eilat 0% VAT branch prices, warranty filtering, and daily price drops.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "PriceHub Israel",
+    "tags": [
+      "ecommerce",
+      "price-comparison",
+      "israel",
+      "shopping",
+      "remote"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/alexmakarovmail/pricehub-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://pricehub.co.il/mcp"
+    }
+  },
+  {
     "name": "API-Supp WhatsApp MCP",
     "url": "https://api-supp.com",
     "description": "Connect a WhatsApp number to Claude or ChatGPT by pasting one MCP link and scanning a QR code.",
