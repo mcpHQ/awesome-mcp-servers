@@ -19501,6 +19501,90 @@
     "backing": "vendor"
   },
   {
+    "name": "ApollinaireASCII",
+    "url": "https://github.com/yungSNAT/ApollinaireASCII",
+    "description": "Pure Rust CLI and stdio MCP server generating deterministic ASCII art, lettering, speech bubbles, tables, trees and 34 Mermaid diagram families as plain text.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Rust",
+    "provider": "yungSNAT",
+    "tags": [
+      "ascii",
+      "mermaid",
+      "diagrams",
+      "rust",
+      "stdio"
+    ],
+    "backing": "community",
+    "repository": "https://github.com/yungSNAT/ApollinaireASCII",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "cargo",
+      "package": "apollinaire-ascii"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
+    "name": "Laconic",
+    "url": "https://github.com/yungSNAT/Laconic",
+    "description": "Zero-dependency Rust CLI and stdio MCP server (laconic-check mcp) exposing lint and preserve tools for Australian English prose checking and verifying that edits keep numbers, code, URLs and negations intact.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Rust",
+    "provider": "yungSNAT",
+    "tags": [
+      "linter",
+      "prose",
+      "markdown",
+      "rust",
+      "stdio"
+    ],
+    "backing": "community",
+    "repository": "https://github.com/yungSNAT/Laconic",
+    "license": "Apache-2.0",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "laconic-check"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
+    "name": "PlutarchPages",
+    "url": "https://github.com/yungSNAT/PlutarchPages",
+    "description": "Offline Rust PDF engine with an opt-in local stdio MCP server (pdfcraft-cli mcp --root) for reading, searching, inspecting, editing, redacting and OCRing PDFs confined to one folder.",
+    "category": "filesystems-and-documents",
+    "language": "Rust",
+    "provider": "yungSNAT",
+    "tags": [
+      "pdf",
+      "ocr",
+      "redaction",
+      "rust",
+      "stdio"
+    ],
+    "backing": "community",
+    "repository": "https://github.com/yungSNAT/PlutarchPages",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "pdfcraft-cli"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "REA",
     "url": "https://github.com/morluto/rea",
     "description": "Local CLI and MCP server for agent-assisted reverse engineering of native binaries, JavaScript/Electron apps, and .NET assemblies.",

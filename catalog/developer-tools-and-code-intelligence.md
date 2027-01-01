@@ -4,7 +4,7 @@
 
 Repositories, CI/CD, observability, and coding workflows for software teams.
 
-201 servers.
+203 servers.
 
 - **<a href="https://github.com/harness/mcp-server" target="_blank" rel="noopener noreferrer">Harness MCP Server</a>** `Vendor` `TypeScript` — Official Harness.io MCP server for CI/CD pipelines, deployments, GitOps, and platform engineering workflows.  
   `harness` `cicd` `devops`
@@ -46,6 +46,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `api` `gateway` `oauth` `hosted`
 - **<a href="https://github.com/Avi1405/apibridge" target="_blank" rel="noopener noreferrer">APIBridge</a>** `Java` — Java Spring Boot bridge for approved OpenAPI-to-MCP operations, with a synthetic Orders demo, bounded execution, per-client quotas, and audit. Clone the repository and generate separate tokens to run locally.  
   `openapi` `rest-api` `java` `approval` `security`
+- **<a href="https://github.com/yungSNAT/ApollinaireASCII" target="_blank" rel="noopener noreferrer">ApollinaireASCII</a>** `Rust` — Pure Rust CLI and stdio MCP server generating deterministic ASCII art, lettering, speech bubbles, tables, trees and 34 Mermaid diagram families as plain text.  
+  `ascii` `mermaid` `diagrams` `rust` `stdio`
 - **<a href="https://github.com/Alekla0126/app-console-mcp" target="_blank" rel="noopener noreferrer">app-console-mcp</a>** `Python` — Manage Google Play Console, App Store Connect and AdMob through their official APIs: listings, reviews, releases, rollouts, vitals and ad reports, with every change a dry run by default.  
   `google-play` `app-store-connect` `admob` `mobile` `local-stdio`
 - **<a href="https://wwdcmcp.smatdesigns.com" target="_blank" rel="noopener noreferrer">AppDev Atlas</a>** `Vendor` `TypeScript` — Apple developer intelligence for coding agents: WWDC sessions, Swift and SwiftUI, HIG and App Review guidance across 45 read-only tools. (<a href="https://github.com/jabbertones-cloud/wwdc-mcp-server" target="_blank" rel="noopener noreferrer">source</a>)  
@@ -196,6 +198,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `kubernetes` `devops` `cloud`
 - **<a href="https://kugu.ai/developers/mcp/" target="_blank" rel="noopener noreferrer">Kugu</a>** `Vendor` `JavaScript` — Generate coordinated 1320x2868 iPhone App Store screenshots from an App Store URL or three captures. (<a href="https://github.com/kugu-ai/kugu-cli" target="_blank" rel="noopener noreferrer">source</a>)  
   `app-store` `screenshots` `ios` `design` `images`
+- **<a href="https://github.com/yungSNAT/Laconic" target="_blank" rel="noopener noreferrer">Laconic</a>** `Rust` — Zero-dependency Rust CLI and stdio MCP server (laconic-check mcp) exposing lint and preserve tools for Australian English prose checking and verifying that edits keep numbers, code, URLs and negations intact.  
+  `linter` `prose` `markdown` `rust` `stdio`
 - **<a href="https://github.com/prajwal89/laravel-logs-mcp" target="_blank" rel="noopener noreferrer">Laravel Logs MCP</a>** `PHP` — Read-only MCP server for Laravel log files with paginated, level-filtered reads and secret redaction over stdio or authenticated HTTP.  
   `laravel` `logs` `observability` `read-only`
 - **<a href="https://latchkey.dev/documentation/connect-your-ai-agent" target="_blank" rel="noopener noreferrer">Latchkey</a>** `Vendor` `Other` — Official hosted MCP server for Latchkey's self-healing GitHub Actions runners: failure bundles with root cause and logs, run status, workflow dispatch, and one-off commands on fresh ephemeral runners.  
