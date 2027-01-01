@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 2026 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 2027 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -20166,6 +20166,22 @@ Searches breach data by email, username, phone, domain or hash, checks password 
 - Transport: streamable-http
 - Auth: api-key, oauth
 - Streamable HTTP endpoint: https://mcp.checkleaked.cc/mcp
+
+### CiteTrust MCP
+
+Answers security questions with cited quotes from local policy files and checks SOC 2 and India DPDP readiness.
+
+- URL: https://github.com/KUSHALPURIRI7/citetrust-mcp
+- Language: TypeScript
+- Provider: CiteTrust
+- Backing: vendor
+- Tags: compliance, soc2, dpdp, security-questionnaire
+- Category: Security and Identity
+- License: MIT
+- Pricing: free
+- Transport: stdio
+- Auth: none
+- Install: npx github:KUSHALPURIRI7/citetrust-mcp
 
 ### Council of AI GSPC
 

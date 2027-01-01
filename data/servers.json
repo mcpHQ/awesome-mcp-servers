@@ -24356,6 +24356,7 @@
     ],
     "backing": "vendor"
   },
+  {"name": "CiteTrust MCP", "url": "https://github.com/KUSHALPURIRI7/citetrust-mcp", "description": "Answers security questions with cited quotes from local policy files and checks SOC 2 and India DPDP readiness.", "category": "security-and-identity", "language": "TypeScript", "provider": "CiteTrust", "tags": ["compliance", "soc2", "dpdp", "security-questionnaire"], "backing": "vendor", "repository": "https://github.com/KUSHALPURIRI7/citetrust-mcp", "license": "MIT", "pricing": "free", "transport": ["stdio"], "install": {"command": "npx", "package": "github:KUSHALPURIRI7/citetrust-mcp"}, "auth": ["none"]},
   {
     "name": "FinancialDataAPIs",
     "url": "https://financialdataapis.com/mcp",

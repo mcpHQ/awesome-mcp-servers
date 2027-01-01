@@ -4,7 +4,7 @@
 
 Secrets, vulnerability scanning, authentication, and security operations.
 
-88 servers.
+89 servers.
 
 - **<a href="https://www.1password.dev/environments/mcp-server" target="_blank" rel="noopener noreferrer">1Password MCP Server</a>** `Vendor` `Other` — Official 1Password server for Developer Environments, secret names, and local .env mounts.  
   `secrets` `passwords` `vault`
@@ -38,6 +38,8 @@ Secrets, vulnerability scanning, authentication, and security operations.
   `security` `secret-scanning` `static-analysis` `local`
 - **<a href="https://checkleaked.cc/developers" target="_blank" rel="noopener noreferrer">CheckLeaked MCP</a>** `Vendor` `TypeScript` — Searches breach data by email, username, phone, domain or hash, checks password exposure with k-anonymity, cracks hashes, runs IP and WHOIS lookups and manages breach monitoring.  
   `breach-data` `osint` `security` `password`
+- **<a href="https://github.com/KUSHALPURIRI7/citetrust-mcp" target="_blank" rel="noopener noreferrer">CiteTrust MCP</a>** `Vendor` `TypeScript` — Answers security questions with cited quotes from local policy files and checks SOC 2 and India DPDP readiness.  
+  `compliance` `soc2` `dpdp` `security-questionnaire`
 - **<a href="https://github.com/CSOAI-ORG/councilof-ai" target="_blank" rel="noopener noreferrer">Council of AI GSPC</a>** `Vendor` `TypeScript` — AI-governance measurement MCP server with free verification readers and x402-metered signed-evidence doors; remote endpoint at https://councilof.ai/mcp/.  
   `governance` `compliance` `evidence` `x402`
 - **<a href="https://cravigil.zybric.com" target="_blank" rel="noopener noreferrer">CRAVigil</a>** `Vendor` `TypeScript` — EU Cyber Resilience Act (Article 14) remote MCP server for BSI TR-03183-2 CycloneDX/SPDX SBOM checks and CISA KEV, ENISA EUVD, and OSV vulnerability triage.  
