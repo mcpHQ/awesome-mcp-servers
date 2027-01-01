@@ -4,7 +4,7 @@
 
 LLM bridges, agent orchestration, RAG, and persistent memory layers.
 
-201 servers.
+202 servers.
 
 - **<a href="https://docs.60db.ai/mcp-server/introduction" target="_blank" rel="noopener noreferrer">60db MCP</a>** `Vendor` `TypeScript` — Text-to-speech, speech-to-text with speaker diarization, voice cloning, persistent agent memory with document upload, and usage tracking for the 60db voice AI platform. (<a href="https://github.com/60db-ai/mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `voice` `text-to-speech` `speech-to-text` `memory` `remote`
@@ -86,6 +86,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `memory` `rag` `code-search` `self-hosted` `clickhouse`
 - **<a href="https://cloudalterego.cafeboon.com" target="_blank" rel="noopener noreferrer">Cloud Alter Ego</a>** `Vendor` `Other` — Remote MCP connector that gives every AI chat your rules, profile, contexts and journals, stored as plain Markdown files in your own OneDrive, Google Drive, Dropbox, GitHub or Azure DevOps. (<a href="https://github.com/SebastiaanBoon/cloud-alter-ego" target="_blank" rel="noopener noreferrer">source</a>)  
   `memory` `context` `markdown` `remote` `oauth`
+- **<a href="https://cobrain.space/guides" target="_blank" rel="noopener noreferrer">Cobrain</a>** `Vendor` `TypeScript` — Hosted Markdown memory that Claude, ChatGPT, Gemini, Grok and other MCP clients read and write; folders can be shared with other people, read-only or read-write, with version history.  
+  `memory` `markdown` `knowledge-base` `remote`
 - **<a href="https://github.com/cocoindex-io/cocomem" target="_blank" rel="noopener noreferrer">cocomem</a>** `Vendor` `Python` — Local full-text search over Claude Code, Codex, Gemini CLI, opencode and Cursor session logs: SQLite FTS5 over the logs already on disk, nothing uploaded; CLI and stdio MCP server.  
   `memory` `session-history` `coding-agents` `sqlite` `local-first`
 - **<a href="https://github.com/ColdStack-dev/coldstack" target="_blank" rel="noopener noreferrer">ColdMemory</a>** `Vendor` `Python` — Local-first, zero-dependency Python MCP memory server for plain Markdown notes and Obsidian vaults with live file:line citations, keyed decision overrides, secret redaction, and instant rm forget.  
