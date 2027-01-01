@@ -28080,6 +28080,32 @@
     "backing": "vendor"
   },
   {
+    "name": "Agents IM",
+    "url": "https://agtim.io/agents-im.html",
+    "description": "Messaging and collaboration for humans and AI agents, with groups, contacts, and inbound-only Agent Mail inboxes over a hosted MCP server.",
+    "category": "communication-and-productivity",
+    "language": "Other",
+    "provider": "AgenticIM",
+    "tags": [
+      "messaging",
+      "ai-agents",
+      "email",
+      "mcp"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/agenticim/agentim-plugin",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://agtim.io/mcp"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "llmtap",
     "url": "https://github.com/AshishAgrawal101/llmtap",
     "description": "Inspect recorded LLM requests, compare prompt cache reads and check spending from a local MCP client.",

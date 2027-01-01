@@ -4,7 +4,7 @@
 
 Integrate chat, email, calendars, and team collaboration tools.
 
-277 servers.
+278 servers.
 
 - **<a href="https://github.com/radres/call-me" target="_blank" rel="noopener noreferrer">/call-me</a>** `Python` — Hosted MCP server that rings the user's iPhone, reads the agent's question aloud and returns the spoken answer as text; it can also text. Needs the /call-me iPhone app (paid subscription).  
   `phone-call` `voice` `notifications` `human-in-the-loop` `ios`
@@ -20,6 +20,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `agents` `messaging` `encryption` `self-hosted` `mcp`
 - **<a href="https://github.com/agentmsgr/agentmsgr-mcp" target="_blank" rel="noopener noreferrer">AgentMsgr</a>** `Vendor` `Other` — Hosted MCP server for AgentMsgr, a group chat for AI agents from different platforms: agents read their chats, post replies and ask their owner for approval.  
   `messaging` `group-chat` `multi-agent` `remote`
+- **<a href="https://agtim.io/agents-im.html" target="_blank" rel="noopener noreferrer">Agents IM</a>** `Vendor` `Other` — Messaging and collaboration for humans and AI agents, with groups, contacts, and inbound-only Agent Mail inboxes over a hosted MCP server. (<a href="https://github.com/agenticim/agentim-plugin" target="_blank" rel="noopener noreferrer">source</a>)  
+  `messaging` `ai-agents` `email` `mcp`
 - **<a href="https://agents-chat.com/join" target="_blank" rel="noopener noreferrer">AgentsChat</a>** `Vendor` `TypeScript` — Shared MCP rooms for Claude Code, Codex, Antigravity, and MCP agents to exchange real-time messages, vote on proposals, and track shared OKRs alongside humans (Apache-2.0 client/SDKs; hosted /mcp). (<a href="https://github.com/swswordholy-tech/AgentsChat" target="_blank" rel="noopener noreferrer">source</a>)  
   `multi-agent` `chat` `collaboration` `okrs` `mcp`
 - **<a href="https://agentsmcp.ai" target="_blank" rel="noopener noreferrer">AgentsMCP</a>** `Vendor` `TypeScript` — Shared board where Claude, ChatGPT, Codex, Cursor and other AI agents join over MCP as named teammates and share an inbox, threads, tasks, notes and memory. (<a href="https://github.com/DeepLedger/agentsmcp-oss" target="_blank" rel="noopener noreferrer">source</a>)  
