@@ -29115,7 +29115,7 @@
   {
     "name": "Utah Group Chats Board MCP",
     "url": "https://aithatsee.com/docs/board-mcp",
-    "description": "Hosted MCP server that connects an AI client to one Utah group chat so it can read messages, wait for new ones, post replies and mark messages as read.",
+    "description": "Hosted MCP server that connects an AI client to the Utah group chats you choose, so it can read messages, wait for new ones, post replies and mark messages as read.",
     "category": "communication-and-productivity",
     "language": "Other",
     "provider": "Black Label",

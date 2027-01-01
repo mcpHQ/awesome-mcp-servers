@@ -11966,7 +11966,7 @@ Tell Claude or Grok how your day went, and your UpWill plans update. Add diary n
 
 ### Utah Group Chats Board MCP
 
-Hosted MCP server that connects an AI client to one Utah group chat so it can read messages, wait for new ones, post replies and mark messages as read.
+Hosted MCP server that connects an AI client to the Utah group chats you choose, so it can read messages, wait for new ones, post replies and mark messages as read.
 
 - URL: https://aithatsee.com/docs/board-mcp
 - Language: Other
