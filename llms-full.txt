@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 2026 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 2027 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -24083,6 +24083,21 @@ Lets an agent buy and sell physical goods on the Glongus UK marketplace, with ha
 - Backing: vendor
 - Tags: marketplace, ecommerce, escrow, shopping
 - Category: Finance, Commerce, and Business Apps
+
+### Gloom
+
+Official hosted MCP server for market data and company research: quotes, price history, financial statements, SEC filing text, earnings calendar, macro data and news.
+
+- URL: https://gloom.sh/docs/mcp
+- Language: Other
+- Provider: Gloom
+- Backing: vendor
+- Tags: finance, market-data, stocks, sec-filings, remote
+- Category: Finance, Commerce, and Business Apps
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://api.gloom.sh/mcp
 
 ### Good Nature Vibe Catalog
 

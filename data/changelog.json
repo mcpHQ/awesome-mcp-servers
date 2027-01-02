@@ -93,6 +93,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Gloom",
+        "backing": "vendor"
+      },
+      {
         "name": "HARD",
         "backing": "vendor"
       },
