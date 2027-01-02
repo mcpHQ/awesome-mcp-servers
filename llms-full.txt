@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 2026 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 2027 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -28517,6 +28517,21 @@ Hosted catalog of versioned, deterministic tools for exact math, CSV and JSON tr
 - Category: Utilities and Examples
 - Transport: streamable-http
 - Streamable HTTP endpoint: https://computefirst.net/mcp
+
+### Cosindra Free Library
+
+Read-only search of ready-made character animations, 3D objects and example game worlds for Unreal, Unity, Godot and Blender. No sign-in to search; downloads on the site need a free account.
+
+- URL: https://cosindra.ai/docs/connector#free-library
+- Language: Go
+- Provider: Cosindra
+- Backing: vendor
+- Tags: game-assets, game-dev, animation, 3d-models, remote
+- Category: Utilities and Examples
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://cosindra.ai/mcp/library
 
 ### cv.cm
 
