@@ -14302,6 +14302,34 @@
     "backing": "vendor"
   },
   {
+    "name": "AI2ROOT MCP",
+    "url": "https://github.com/AI2ROOT/ai2root-mcp",
+    "description": "Read-only CVE, CISA KEV, EPSS and patch-state lookup for AI/ML infrastructure, MCP tooling and host-compromise CVEs.",
+    "category": "security-and-identity",
+    "language": "JavaScript",
+    "provider": "AI2ROOT",
+    "tags": [
+      "cve",
+      "security",
+      "vulnerability",
+      "mcp"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/AI2ROOT/ai2root-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "github:AI2ROOT/ai2root-mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "CodeDesign",
     "url": "https://github.com/codedesignapp/mcp",
     "description": "AI website builder: design a site from a short description, edit pages and text, check SEO issues, read form leads and analytics, and publish to your own domain.",
