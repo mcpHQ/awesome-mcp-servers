@@ -125,6 +125,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Meetful",
+        "backing": "vendor"
+      },
+      {
         "name": "Mirabase",
         "backing": "vendor"
       },

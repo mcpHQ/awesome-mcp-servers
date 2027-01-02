@@ -4,7 +4,7 @@
 
 Integrate chat, email, calendars, and team collaboration tools.
 
-277 servers.
+278 servers.
 
 - **<a href="https://github.com/radres/call-me" target="_blank" rel="noopener noreferrer">/call-me</a>** `Python` — Hosted MCP server that rings the user's iPhone, reads the agent's question aloud and returns the spoken answer as text; it can also text. Needs the /call-me iPhone app (paid subscription).  
   `phone-call` `voice` `notifications` `human-in-the-loop` `ios`
@@ -254,6 +254,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `email` `imap` `outlook` `gmail` `remote`
 - **<a href="https://mcpmails.com/docs" target="_blank" rel="noopener noreferrer">MCPMails</a>** `Vendor` `Other` — Hosted MCP for USPS physical mail and agent email: quotes, postcards, letters, Certified Mail, EDDM, and custom-domain inboxes. Quotes need no key; sending uses an API key or x402. (<a href="https://github.com/FlicLabs/mcpmails-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `usps` `physical-mail` `email` `x402` `remote`
+- **<a href="https://meetful.com/agents" target="_blank" rel="noopener noreferrer">Meetful</a>** `Vendor` `Other` — Hosted MCP server for browser video meetings, per-microphone speaker-attributed transcripts, verbatim quote-backed recaps, and scheduling. (<a href="https://github.com/FlicLabs/meetful-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `meetings` `video` `transcripts` `scheduling` `remote`
 - **<a href="https://memos.day/docs/integrations/mcp/" target="_blank" rel="noopener noreferrer">Memos</a>** `Vendor` `TypeScript` — Personal notebook for quick thoughts, photos, and voice notes with an official MCP server for searching, reading, and saving memos from AI assistants.  
   `notes` `pkm` `voice-notes` `knowledge-base` `stdio`
 - **<a href="https://github.com/InditexTech/mcp-teams-server" target="_blank" rel="noopener noreferrer">Microsoft Teams MCP Server</a>** `TypeScript` — Interact with Microsoft Teams channels, messages, and meetings.  
