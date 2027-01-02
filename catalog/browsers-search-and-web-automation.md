@@ -4,7 +4,7 @@
 
 Browse the web, scrape content, search, and automate browser interactions.
 
-199 servers.
+200 servers.
 
 - **<a href="https://github.com/2captcha/2captcha-mcp" target="_blank" rel="noopener noreferrer">2Captcha MCP</a>** `Vendor` `JavaScript` — Scrape pages past anti-bot protection, parse marketplaces into JSON, automate a browser, and solve CAPTCHAs.  
   `scraping` `web` `browser-automation` `captcha`
@@ -60,6 +60,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `browser` `remote` `session-management`
 - **<a href="https://bgpt.pro/mcp/" target="_blank" rel="noopener noreferrer">BGPT MCP</a>** `Python` — Search full-text scientific papers and return structured evidence for research agents.  
   `search` `research` `science` `literature`
+- **<a href="https://github.com/biome-venture/apify-b2b-workflows" target="_blank" rel="noopener noreferrer">Biomee B2B Data MCP</a>** `Vendor` `JavaScript` — Enrich company domains with verified emails, live DNS MX/SPF/DMARC checks, tech stack signals, and ATS job postings via pure HTTP.  
+  `b2b` `lead-enrichment` `email-finder` `dns` `apify`
 - **<a href="https://github.com/bowmark-ai/mcp" target="_blank" rel="noopener noreferrer">Bowmark</a>** `Vendor` `Python` — Remote MCP server that gives agents typed, tested functions for live websites such as LinkedIn, YouTube, Amazon and flight search.  
   `web-data` `websites` `remote` `agents`
 - **<a href="https://github.com/mambalabsdev/mcp-brand-sponsor-finder" target="_blank" rel="noopener noreferrer">Brand Sponsor Finder MCP</a>** `Vendor` `TypeScript` — Find brands that pay creators in a niche, from YouTube descriptions, podcast show notes, newsletters, event sponsor pages, partnership jobs, and creator programs, with evidence links.  
