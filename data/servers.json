@@ -25453,6 +25453,34 @@
     "backing": "vendor"
   },
   {
+    "name": "Trustline",
+    "url": "https://trustline.app/docs/agents",
+    "description": "E-signature API and MCP server for AI agents. Create documents from scratch or use existing PDFs, send them for e-signature, and track them until signed.",
+    "category": "filesystems-and-documents",
+    "language": "Other",
+    "provider": "Versatly",
+    "tags": [
+      "e-signature",
+      "documents",
+      "pdf",
+      "remote"
+    ],
+    "repository": "https://github.com/Versatly/trustline-mcp",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://trustline.app/api/mcp"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "PostEscrow",
     "url": "https://postescrow.com/connect",
     "description": "Direct-publisher guest posts backed by 12-month live escrow.",
