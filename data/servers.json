@@ -10575,6 +10575,37 @@
     "backing": "community"
   },
   {
+    "name": "VeriPwn",
+    "url": "https://github.com/veripwn/veripwn-mcp",
+    "description": "MCP server and CLI for submitting authorized vulnerability proofs for isolated sandbox or client-side zkTLS verification.",
+    "category": "security-and-identity",
+    "language": "TypeScript",
+    "provider": "VeriPwn",
+    "tags": [
+      "security",
+      "verification",
+      "vulnerability",
+      "sandbox"
+    ],
+    "repository": "https://github.com/veripwn/veripwn-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "veripwn-mcp",
+      "env": {
+        "VERIPWN_API_KEY": "your-api-key"
+      }
+    },
+    "auth": [
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "SEOclar",
     "url": "https://seoclar.com/mcp-tools",
     "description": "Provides keyword research, live SERPs, backlink analysis, site audits, and AI visibility data through a remote MCP server.",
