@@ -26337,7 +26337,7 @@ Research on-chain traders, wallet activity, token safety, and Hyperliquid positi
 
 ### StatedPrice
 
-Compare phone-verified upfront prices for local services in Chicago and Dallas-Fort Worth (pest control, house cleaning, HVAC, dog grooming) and get a Stripe checkout link.
+Book local home services at stated prices; agents can quote and book with a card hold. StatedPrice covers house cleaning, pest control, HVAC tune-ups, and dog grooming in DFW and Chicago.
 
 - URL: https://statedprice.com/for-agents
 - Language: Other

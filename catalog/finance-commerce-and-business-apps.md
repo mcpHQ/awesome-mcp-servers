@@ -736,7 +736,7 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `payments` `pos` `commerce`
 - **<a href="https://data.stalkchain.com/docs/guides/getting-started" target="_blank" rel="noopener noreferrer">StalkChain Data</a>** `Vendor` `TypeScript` — Research on-chain traders, wallet activity, token safety, and Hyperliquid positions from a hosted MCP server.  
   `crypto` `on-chain` `wallets` `market-data` `hyperliquid`
-- **<a href="https://statedprice.com/for-agents" target="_blank" rel="noopener noreferrer">StatedPrice</a>** `Vendor` `Other` — Compare phone-verified upfront prices for local services in Chicago and Dallas-Fort Worth (pest control, house cleaning, HVAC, dog grooming) and get a Stripe checkout link.  
+- **<a href="https://statedprice.com/for-agents" target="_blank" rel="noopener noreferrer">StatedPrice</a>** `Vendor` `Other` — Book local home services at stated prices; agents can quote and book with a card hold. StatedPrice covers house cleaning, pest control, HVAC tune-ups, and dog grooming in DFW and Chicago.  
   `local-services` `pricing` `marketplace` `checkout` `remote`
 - **<a href="https://github.com/usenetstate/statsnet-mcp" target="_blank" rel="noopener noreferrer">Statsnet</a>** `Vendor` `TypeScript` — Company data for Kazakhstan, Uzbekistan and Kyrgyzstan: registration, executives and finances.  
   `company-data` `business` `finance` `remote`
