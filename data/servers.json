@@ -14932,6 +14932,22 @@
     "verified": "2026-12-20"
   },
   {
+    "name": "Cosindra Free Library",
+    "url": "https://cosindra.ai/docs/connector#free-library",
+    "description": "Read-only search of ready-made character animations, 3D objects and example game worlds for Unreal, Unity, Godot and Blender. No sign-in to search; downloads on the site need a free account.",
+    "category": "utilities-and-examples",
+    "language": "Go",
+    "provider": "Cosindra",
+    "tags": ["game-assets", "game-dev", "animation", "3d-models", "remote"],
+    "pricing": "freemium",
+    "transport": ["streamable-http"],
+    "endpoints": {
+      "streamableHttp": "https://cosindra.ai/mcp/library"
+    },
+    "auth": ["none"],
+    "backing": "vendor"
+  },
+  {
     "name": "The Network Tools",
     "url": "https://thenetworktools.com/docs/mcp",
     "description": "Hosted read-only MCP server for DNS records, MX routing, SPF/DMARC email security, HTTP security headers, and ICANN RDAP lookups.",
