@@ -24357,6 +24357,34 @@
     "backing": "vendor"
   },
   {
+    "name": "OpenGEO Page Check",
+    "url": "https://getopengeo.com/mcp",
+    "description": "Free ($0, no login or API key) remote MCP server running 14 read-only, zero-HTML-echo ChatGPT Search and Google AI crawlability, rendering, and competitor diff checks (check_ai_search, compare_ai_search), backed by an MIT agent skill.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "OpenGEO",
+    "tags": [
+      "geo",
+      "seo",
+      "ai-search",
+      "website-audit",
+      "remote"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/cooleryu/opengeo",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.getopengeo.com/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "FinancialDataAPIs",
     "url": "https://financialdataapis.com/mcp",
     "description": "US equity MCP: SEC fundamentals, filings, technical signals, and backtests.",

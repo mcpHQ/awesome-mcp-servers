@@ -149,6 +149,10 @@
         "backing": "vendor"
       },
       {
+        "name": "OpenGEO Page Check",
+        "backing": "vendor"
+      },
+      {
         "name": "Owbase",
         "backing": "vendor"
       },

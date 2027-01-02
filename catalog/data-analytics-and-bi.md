@@ -4,7 +4,7 @@
 
 Analytics platforms, monitoring, and business intelligence tooling.
 
-283 servers.
+284 servers.
 
 - **<a href="https://github.com/10ml-com/perfume-finder-mcp" target="_blank" rel="noopener noreferrer">10ML Perfume Finder</a>** `Vendor` `Other` — Free perfume knowledge for AI assistants: notes, accords and families for 6,000+ perfumes, similar scents and decant prices. Remote, read-only, no key.  
   `perfume` `fragrance` `reference-data` `remote`
@@ -372,6 +372,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `health` `wearables` `fitness` `fhir` `self-hosted`
 - **<a href="https://github.com/markatdataandbeyond/open-data-mcp" target="_blank" rel="noopener noreferrer">open-data-mcp</a>** `JavaScript` — Free local stdio MCP with ten tools on official open data: EU VAT/LEI, TED tenders, PubMed, ClinicalTrials.gov, company registries, VIN recalls and weather.  
   `open-data` `vies` `pubmed` `company-registry` `stdio`
+- **<a href="https://getopengeo.com/mcp" target="_blank" rel="noopener noreferrer">OpenGEO Page Check</a>** `Vendor` `TypeScript` — Free ($0, no login or API key) remote MCP server running 14 read-only, zero-HTML-echo ChatGPT Search and Google AI crawlability, rendering, and competitor diff checks (check_ai_search, compare_ai_search), backed by an MIT agent skill. (<a href="https://github.com/cooleryu/opengeo" target="_blank" rel="noopener noreferrer">source</a>)  
+  `geo` `seo` `ai-search` `website-audit` `remote`
 - **<a href="https://www.openmapp.com" target="_blank" rel="noopener noreferrer">OpenMapp</a>** `Vendor` `Other` — Free remote MCP for a US Brazilian Jiu-Jitsu gym map: search 1,368 gyms across 664 cities for open mats, drop-in classes, weekly schedules, and visitor drop-in prices. (<a href="https://github.com/burmanharry/openmapp" target="_blank" rel="noopener noreferrer">source</a>)  
   `bjj` `gyms` `maps` `travel` `remote`
 - **<a href="https://www.outrank.so/docs/mcp" target="_blank" rel="noopener noreferrer">Outrank</a>** `Vendor` `TypeScript` — Official Outrank server to plan SEO keywords, write and publish articles to WordPress, Webflow, Shopify and more, refresh declining pages, and read Search Console, backlink and internal-linking data.  
