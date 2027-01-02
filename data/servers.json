@@ -19810,6 +19810,34 @@
     "backing": "vendor"
   },
   {
+    "name": "DriveStock",
+    "url": "https://drivestock.eu/en/mcp/",
+    "description": "Official DriveStock MCP server to look up industrial drive and automation parts by part number, compare net prices by condition and request a quote.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "DriveStock",
+    "tags": [
+      "industrial-automation",
+      "spare-parts",
+      "plc",
+      "b2b",
+      "remote"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/clemensschmid1/drivestock-mcp",
+    "license": "proprietary",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://drivestock.eu/api/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Skald",
     "url": "https://github.com/spcaeo/skald",
     "description": "Self-hosted web analytics from your server access log, with a mostly read-only MCP server so an agent can ask which pages AI assistants fetched, how periods compare, and which days were withheld.",

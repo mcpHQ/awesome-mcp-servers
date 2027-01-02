@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-447 servers.
+448 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -248,6 +248,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `enrichment` `dns` `lead-generation` `remote` `oauth`
 - **<a href="https://dorafolio.zybric.com" target="_blank" rel="noopener noreferrer">DoraFolio</a>** `Vendor` `TypeScript` — EU DORA Register of Information (ITS 2024/2956) remote MCP server for deterministic EBA DPM 4.0 xBRL-CSV error diagnostics and live GLEIF LEI reconciliation.  
   `eu-dora` `xbrl-csv` `gleif-lei` `compliance` `fintech`
+- **<a href="https://drivestock.eu/en/mcp/" target="_blank" rel="noopener noreferrer">DriveStock</a>** `Vendor` `Other` — Official DriveStock MCP server to look up industrial drive and automation parts by part number, compare net prices by condition and request a quote. (<a href="https://github.com/clemensschmid1/drivestock-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `industrial-automation` `spare-parts` `plc` `b2b` `remote`
 - **<a href="https://github.com/xozxro/dropify-mcp" target="_blank" rel="noopener noreferrer">Dropify</a>** `Vendor` `TypeScript` — Looks up the official merch stores Dropify tracks for an artist or brand and returns the page where restock and drop alerts are set.  
   `merch` `restock-alerts` `shopping` `music`
 - **<a href="https://github.com/brentmelsom1005-max/dryvn-pro-mcp" target="_blank" rel="noopener noreferrer">Dryvn Pro</a>** `Vendor` `Other` — Check jobs, estimates, tasks and invoices for trades contractors and prepare quotes and follow-ups in Dryvn Pro.  
