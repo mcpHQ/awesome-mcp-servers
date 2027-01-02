@@ -1,3 +1,4 @@
+
 [
   {
     "name": "Yirla",
@@ -50918,5 +50919,7 @@
       "none"
     ],
     "backing": "vendor"
-  }
+  },
+
+{"name":"IconKing","url":"https://www.iconking.net/mcp","description":"Generate editable Lottie and animated SVG animations from a text prompt, with named layers and keyframes to tweak in the built-in editor.","category":"utilities-and-examples","language":"Other","provider":"IconKing","tags":["lottie","animated-svg","animation","icons","design","remote"],"transport":["streamable-http"],"endpoints":{"streamableHttp":"https://www.iconking.net/mcp"},"auth":["oauth"],"backing":"vendor"}
 ]
