@@ -24357,6 +24357,42 @@
     "backing": "vendor"
   },
   {
+    "name": "Biomee B2B Data MCP",
+    "url": "https://github.com/biome-venture/apify-b2b-workflows",
+    "description": "Enrich company domains with verified emails, live DNS MX/SPF/DMARC checks, tech stack signals, and ATS job postings via pure HTTP.",
+    "category": "browsers-search-and-web-automation",
+    "language": "JavaScript",
+    "provider": "Biome Venture",
+    "tags": [
+      "b2b",
+      "lead-enrichment",
+      "email-finder",
+      "dns",
+      "apify"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/biome-venture/apify-b2b-workflows",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "github:biome-venture/apify-b2b-workflows",
+      "env": {
+        "APIFY_TOKEN": "YOUR_APIFY_TOKEN"
+      }
+    },
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com/?actors=biomee/b2b-domain-lead-enricher,biomee/ats-expansion-jobs-api"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
     "name": "FinancialDataAPIs",
     "url": "https://financialdataapis.com/mcp",
     "description": "US equity MCP: SEC fundamentals, filings, technical signals, and backtests.",
