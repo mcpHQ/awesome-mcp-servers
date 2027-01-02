@@ -4,7 +4,7 @@
 
 LLM bridges, agent orchestration, RAG, and persistent memory layers.
 
-201 servers.
+202 servers.
 
 - **<a href="https://docs.60db.ai/mcp-server/introduction" target="_blank" rel="noopener noreferrer">60db MCP</a>** `Vendor` `TypeScript` — Text-to-speech, speech-to-text with speaker diarization, voice cloning, persistent agent memory with document upload, and usage tracking for the 60db voice AI platform. (<a href="https://github.com/60db-ai/mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `voice` `text-to-speech` `speech-to-text` `memory` `remote`
@@ -140,6 +140,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `games` `assets` `audio` `remote`
 - **<a href="https://genflick.com/developers/mcp" target="_blank" rel="noopener noreferrer">GenFlick</a>** `Vendor` `Other` — Remote MCP for the GenFlick AI studio for films, series, music videos and ads, with OAuth sign-in and no API key.  
   `ai-video` `film` `music-video` `storyboard` `remote`
+- **<a href="https://github.com/CreativeValue/genplenty-mcp" target="_blank" rel="noopener noreferrer">GenPlenty</a>** `Vendor` `Other` — Estimate credit costs, generate images and short videos, and retrieve the resulting files from a coding agent.  
+  `image-generation` `video-generation` `remote` `oauth`
 - **<a href="https://github.com/GhostPawJS/codex" target="_blank" rel="noopener noreferrer">GhostPaw Codex</a>** `Vendor` `TypeScript` — Local SQLite memory for AI agents that retains sources, certainty and revision history. Run `npx -y @ghostpaw/codex mcp` over stdio with Node.js 24+.  
   `memory` `sqlite` `agent-memory`
 - **<a href="https://docs.gradium.ai/integrations/mcp" target="_blank" rel="noopener noreferrer">Gradium</a>** `Vendor` `Python` — Gradium text-to-speech: browse voices, generate speech as WAV audio, and check your organization's credit balance.  
