@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 2026 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 2027 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -4155,6 +4155,23 @@ Official MCP server for Coronium dedicated 4G/5G mobile proxy lines: list proxie
 - Auth: api-key, oauth
 - Install: npx coronium-proxy-mcp
 - Streamable HTTP endpoint: https://api.coronium.io/mcp
+
+### crawlapi
+
+Web scraping API, Rust CLI & OAuth MCP server that turns public web pages, JS sites, PDFs, Office docs, feeds, YouTube transcripts, and public X posts into clean markdown, structured JSON, or custom JSON Schema.
+
+- URL: https://github.com/crawlapi-dev/crawl
+- Language: Rust
+- Provider: crawlapi
+- Backing: vendor
+- Tags: scraping, crawl, web-data, markdown, remote
+- Category: Browsers, Search, and Web Automation
+- License: MIT
+- Pricing: paid
+- Transport: stdio, streamable-http
+- Auth: oauth, api-key
+- Install: npx crawlapi
+- Streamable HTTP endpoint: https://mcp.crawlapi.dev/mcp
 
 ### crawlbrulee mcp server
 

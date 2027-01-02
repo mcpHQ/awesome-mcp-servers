@@ -50918,5 +50918,39 @@
       "none"
     ],
     "backing": "vendor"
+  },
+  {
+    "name": "crawlapi",
+    "url": "https://github.com/crawlapi-dev/crawl",
+    "description": "Web scraping API, Rust CLI & OAuth MCP server that turns public web pages, JS sites, PDFs, Office docs, feeds, YouTube transcripts, and public X posts into clean markdown, structured JSON, or custom JSON Schema.",
+    "category": "browsers-search-and-web-automation",
+    "language": "Rust",
+    "provider": "crawlapi",
+    "tags": [
+      "scraping",
+      "crawl",
+      "web-data",
+      "markdown",
+      "remote"
+    ],
+    "repository": "https://github.com/crawlapi-dev/crawl",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "crawlapi"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.crawlapi.dev/mcp"
+    },
+    "backing": "vendor"
   }
 ]

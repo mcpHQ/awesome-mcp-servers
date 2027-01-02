@@ -4,7 +4,7 @@
 
 Browse the web, scrape content, search, and automate browser interactions.
 
-199 servers.
+200 servers.
 
 - **<a href="https://github.com/2captcha/2captcha-mcp" target="_blank" rel="noopener noreferrer">2Captcha MCP</a>** `Vendor` `JavaScript` — Scrape pages past anti-bot protection, parse marketplaces into JSON, automate a browser, and solve CAPTCHAs.  
   `scraping` `web` `browser-automation` `captcha`
@@ -120,6 +120,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `social` `content` `research` `tiktok`
 - **<a href="https://www.coronium.io/for-ai-agents" target="_blank" rel="noopener noreferrer">Coronium Mobile Proxies</a>** `Vendor` `TypeScript` — Official MCP server for Coronium dedicated 4G/5G mobile proxy lines: list proxies with HTTP and SOCKS5 settings, test, rotate and replace a line, compare live plans and stock, quote renewals and open support tickets. (<a href="https://github.com/coroniumio/coronium-proxy-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `proxy` `mobile-proxy` `networking` `remote`
+- **<a href="https://github.com/crawlapi-dev/crawl" target="_blank" rel="noopener noreferrer">crawlapi</a>** `Vendor` `Rust` — Web scraping API, Rust CLI & OAuth MCP server that turns public web pages, JS sites, PDFs, Office docs, feeds, YouTube transcripts, and public X posts into clean markdown, structured JSON, or custom JSON Schema.  
+  `scraping` `crawl` `web-data` `markdown` `remote`
 - **<a href="https://github.com/crawlbrulee/crawlbrulee-mcp" target="_blank" rel="noopener noreferrer">crawlbrulee mcp server</a>** `Vendor` `TypeScript` — Scrape any page into clean markdown, screenshots, metadata and links, or map a site's urls, with an EU-hosted web scraping api.  
   `scraping` `markdown` `screenshots` `eu`
 - **<a href="https://github.com/crawlerpeek/crawlerpeek" target="_blank" rel="noopener noreferrer">crawlerpeek</a>** `TypeScript` — Check whether AI crawlers such as GPTBot, ClaudeBot and PerplexityBot can access a URL: robots.txt rules per bot (RFC 9309) plus the live HTTP status fetched with each bot's user agent.  
