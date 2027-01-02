@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 2026 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 2027 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -23107,6 +23107,23 @@ EU DORA Register of Information (ITS 2024/2956) remote MCP server for determinis
 - Auth: none, oauth
 - Verified: 2026-12-17
 - Streamable HTTP endpoint: https://dorafolio.zybric.com/mcp
+
+### DriveStock
+
+Official DriveStock MCP server to look up industrial drive and automation parts by part number, compare net prices by condition and request a quote.
+
+- URL: https://drivestock.eu/en/mcp/
+- Language: Other
+- Provider: DriveStock
+- Backing: vendor
+- Tags: industrial-automation, spare-parts, plc, b2b, remote
+- Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/clemensschmid1/drivestock-mcp
+- License: proprietary
+- Pricing: free
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://drivestock.eu/api/mcp
 
 ### Dropify
 
