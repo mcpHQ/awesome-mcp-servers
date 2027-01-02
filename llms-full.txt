@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 2026 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 2027 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -3524,6 +3524,19 @@ Search and read dated AI news briefings on model releases, dev tools, funding ro
 - Repository: https://github.com/Drix10/ai-resources
 - Auth: none
 
+### AI观潮 News MCP
+
+Curated AI news, daily briefs, trending stories and an LLM leaderboard; summaries in Chinese with source links. Needs a personal token (free daily quota).
+
+- URL: https://aiguanchao.com/en/agent
+- Language: Go
+- Provider: AI观潮
+- Backing: vendor
+- Tags: news, ai-news, chinese, remote
+- Category: Browsers, Search, and Web Automation
+- Transport: streamable-http
+- Streamable HTTP endpoint: https://aiguanchao.com/mcp
+
 ### AIDriveLab AI News
 
 Searches AI industry news and retrieves daily, weekly, and monthly briefings with trending topics.
@@ -3575,19 +3588,6 @@ Pay-per-call tools for agents: web and company intel, crypto, media. Free API ke
 - Install: npx aipaygen-mcp
 - Streamable HTTP endpoint: https://mcp.aipaygen.com/mcp
 
-### AI观潮 News MCP
-
-Curated AI news, daily briefs, trending stories and an LLM leaderboard; summaries in Chinese with source links. Needs a personal token (free daily quota).
-
-- URL: https://aiguanchao.com/en/agent
-- Language: Go
-- Provider: AI观潮
-- Backing: vendor
-- Tags: news, ai-news, chinese, remote
-- Category: Browsers, Search, and Web Automation
-- Transport: streamable-http
-- Streamable HTTP endpoint: https://aiguanchao.com/mcp
-
 ### Allscreenshots
 
 Captures website screenshots, runs bulk captures, and manages screenshot schedules and history via the Allscreenshots API; available as a local Python server or a remote endpoint.
@@ -3618,6 +3618,22 @@ Scrape, crawl, map, and search public web pages, PDFs, and DOCX files as Markdow
 - Auth: api-key
 - Verified: 2026-12-19
 - Streamable HTTP endpoint: https://webscraper.apexflowlabs.com/v1/mcp
+
+### Apify MCP Actors
+
+Dual-mode Python stdio MCP servers and Apify Actors for AI web readiness audits (A2A, MCP, llms.txt), ClinicalTrials.gov + openFDA biopharma dossiers, and B2B website contact and lead audits.
+
+- URL: https://github.com/CcFuture-lhy/apify-mcp-actors
+- Language: Python
+- Provider: CC Future Studio
+- Backing: vendor
+- Tags: apify, web-scraping, llms-txt, biopharma, lead-enrichment
+- Category: Browsers, Search, and Web Automation
+- License: MIT
+- Pricing: freemium
+- Transport: stdio, streamable-http
+- Auth: none, oauth
+- Streamable HTTP endpoint: https://mcp.apify.com/?tools=ccfuture-studio/agent-web-readiness-auditor,ccfuture-studio/biopharma-regulatory-intel,ccfuture-studio/b2b-website-lead-audit-scraper
 
 ### Apify MCP Server
 
