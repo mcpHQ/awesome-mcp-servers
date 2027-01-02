@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 2026 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 2027 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -329,6 +329,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [computer-use-mini](https://joenayer.github.io/computer-use-mini/): Open-source Rust MCP server and Chrome extension for background control of a signed-in Chrome browser, desktop apps, terminal PTYs, and the filesystem. (Rust)
 - [ContHunt](https://github.com/Synthenova/conthunt-mcp): Discover and research viral social content on TikTok, Instagram Reels, and YouTube Shorts. (Other, vendor)
 - [Coronium Mobile Proxies](https://www.coronium.io/for-ai-agents): Official MCP server for Coronium dedicated 4G/5G mobile proxy lines: list proxies with HTTP and SOCKS5 settings, test, rotate and replace a line, compare live plans and stock, quote renewals and open support tickets. (TypeScript, vendor)
+- [crawlapi](https://github.com/crawlapi-dev/crawl): Web scraping API, Rust CLI & OAuth MCP server that turns public web pages, JS sites, PDFs, Office docs, feeds, YouTube transcripts, and public X posts into clean markdown, structured JSON, or custom JSON Schema. (Rust, vendor)
 - [crawlbrulee mcp server](https://github.com/crawlbrulee/crawlbrulee-mcp): Scrape any page into clean markdown, screenshots, metadata and links, or map a site's urls, with an EU-hosted web scraping api. (TypeScript, vendor)
 - [crawlerpeek](https://github.com/crawlerpeek/crawlerpeek): Check whether AI crawlers such as GPTBot, ClaudeBot and PerplexityBot can access a URL: robots.txt rules per bot (RFC 9309) plus the live HTTP status fetched with each bot's user agent. (TypeScript)
 - [CurlShot](https://curlshot.com/docs): Hosted screenshot API over remote MCP: renders any public URL as PNG, JPEG, WebP, PDF or a scrolling video, full page or at a device preset. API key as Bearer token; free plan 100 screenshots/month, no card. (TypeScript, vendor)
