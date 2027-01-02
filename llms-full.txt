@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 2026 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 2027 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -25436,6 +25436,21 @@ Hosted server that sends trade alerts from an MCP client to Nyria Paper or a con
 - Category: Finance, Commerce, and Business Apps
 - Transport: streamable-http
 - Streamable HTTP endpoint: https://api.nyria.io/mcp
+
+### obop
+
+Search CRM leads and review draft invoices on a self-hosted obop instance, with human approval required to post invoices.
+
+- URL: https://github.com/SpaceCorps/obop
+- Language: Rust
+- Provider: SpaceCorps
+- Backing: vendor
+- Tags: crm, invoicing, sales, self-hosted
+- Category: Finance, Commerce, and Business Apps
+- License: AGPL-3.0
+- Pricing: free
+- Transport: stdio, streamable-http
+- Install: obop mcp
 
 ### OddsPulse x402
 

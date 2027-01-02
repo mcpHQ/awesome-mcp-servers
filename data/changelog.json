@@ -141,6 +141,10 @@
         "backing": "vendor"
       },
       {
+        "name": "obop",
+        "backing": "vendor"
+      },
+      {
         "name": "Offhand MCP",
         "backing": "vendor"
       },
