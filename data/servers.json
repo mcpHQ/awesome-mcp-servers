@@ -32215,6 +32215,31 @@
     "backing": "vendor"
   },
   {
+    "name": "GenPlenty",
+    "url": "https://github.com/CreativeValue/genplenty-mcp",
+    "description": "Estimate credit costs, generate images and short videos, and retrieve the resulting files from a coding agent.",
+    "category": "ai-agents-and-memory",
+    "language": "Other",
+    "provider": "Creative Value Technology Limited",
+    "tags": [
+      "image-generation",
+      "video-generation",
+      "remote",
+      "oauth"
+    ],
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://genplenty.com/api/mcp"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Unsora",
     "url": "https://github.com/Shipped-Studio/unsora",
     "description": "AI content generation and social media scheduling: generate images, video, talking avatars, music and voiceovers, clip long videos into shorts, and schedule posts to YouTube, TikTok, Instagram, LinkedIn and more.",

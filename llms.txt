@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 2026 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 2027 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -949,6 +949,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Fulcra Context](https://github.com/fulcradynamics/fulcra-context-mcp): Query your personal health, sleep, workout, location, calendar and annotation data stored in Fulcra, with OAuth-scoped access. (Python, vendor)
 - [GameKit Game Assets](https://apps.xfeixie.com/gamekit/): Generate game covers, sampled music, sound effects, and looping backgrounds, and check rigged character availability. (TypeScript)
 - [GenFlick](https://genflick.com/developers/mcp): Remote MCP for the GenFlick AI studio for films, series, music videos and ads, with OAuth sign-in and no API key. (Other, vendor)
+- [GenPlenty](https://github.com/CreativeValue/genplenty-mcp): Estimate credit costs, generate images and short videos, and retrieve the resulting files from a coding agent. (Other, vendor)
 - [GhostPaw Codex](https://github.com/GhostPawJS/codex): Local SQLite memory for AI agents that retains sources, certainty and revision history. Run `npx -y @ghostpaw/codex mcp` over stdio with Node.js 24+. (TypeScript, vendor)
 - [Gradium](https://docs.gradium.ai/integrations/mcp): Gradium text-to-speech: browse voices, generate speech as WAV audio, and check your organization's credit balance. (Python, vendor)
 - [Graphiti MCP Server](https://github.com/getzep/graphiti): Temporal knowledge graphs for agent memory and context building. (Python, vendor)
