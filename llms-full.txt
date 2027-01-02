@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 2026 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 2027 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -17604,6 +17604,23 @@ Hosted read-only MCP server for Moroccan public procurement: tenders, purchase o
 - Transport: streamable-http
 - Auth: none
 - Streamable HTTP endpoint: https://marchesdumaroc.com/mcp
+
+### MarketScope MCP
+
+Remote Streamable HTTP MCP server for querying 475k+ digital products across 52 stores, 31.6k SaaS pricing pages, 5.3M iOS apps, 2.57M Android apps, and 310k Chrome extensions (2 free calls/day with no key).
+
+- URL: https://marketscope.windseed.app
+- Language: TypeScript
+- Provider: WindSeed
+- Backing: vendor
+- Tags: market-research, saas-pricing, app-store, remote
+- Category: Data, Analytics, and BI
+- Repository: https://github.com/WooodHead/marketscope-mcp
+- License: MIT
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: none, api-key
+- Streamable HTTP endpoint: https://marketscope.windseed.app/mcp
 
 ### maviapi
 
