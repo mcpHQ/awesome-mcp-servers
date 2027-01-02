@@ -17564,6 +17564,36 @@
     "backing": "vendor"
   },
   {
+    "name": "obop",
+    "url": "https://github.com/SpaceCorps/obop",
+    "description": "Search CRM leads and review draft invoices on a self-hosted obop instance, with human approval required to post invoices.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Rust",
+    "provider": "SpaceCorps",
+    "tags": [
+      "crm",
+      "invoicing",
+      "sales",
+      "self-hosted"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/SpaceCorps/obop",
+    "license": "AGPL-3.0",
+    "pricing": "free",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": {
+      "command": "obop",
+      "package": "mcp",
+      "env": {
+        "OBOP_TOKEN": "obop_your_agent_token",
+        "OBOP_DATABASE_URL": "sqlite:///home/me/obop.db"
+      }
+    }
+  },
+  {
     "name": "Pink Agentic AI Payments",
     "url": "https://pinkwallet.com/agentic/developers/",
     "description": "Approval layer for AI agent payments: per-agent budgets and rules return allow (single-use credential), ask a human, or block before money moves, over remote Streamable HTTP with OAuth 2.1; public sandbox with test money only.",
