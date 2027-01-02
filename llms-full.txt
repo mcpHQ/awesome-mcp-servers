@@ -6211,7 +6211,7 @@ Find cited links to X posts and check whether selected posts are available as em
 
 ### X402 Router
 
-Find, compare and preflight-check live x402 pay-per-call APIs and route agents to the best match with backups.
+Search 100,000+ live-verified x402 API endpoints across 7,000+ hosts with free top-3 routing.
 
 - URL: https://x402route.com/integrations/mcp
 - Language: Python
