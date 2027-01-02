@@ -34,7 +34,6 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `real-estate` `cyprus` `property-prices` `new-builds` `remote`
 - **<a href="https://alertadata.com/" target="_blank" rel="noopener noreferrer">Alertadata</a>** `Vendor` `JavaScript` — Remote MCP server for structured public data across 27 countries: employer job postings, public tenders and contract awards, company registry changes, and official economic calendar and rates. (<a href="https://github.com/alertadata/alertadata-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `open-data` `tenders` `jobs` `remote`
-- **<a href="https://apify.com/logunderscoren/all-sports-live-mcp" target="_blank" rel="noopener noreferrer">All-Sports Live Data &amp; Fantasy MCP Server</a>** `Vendor` `Python` — Retrieve live scores, standings, injury reports, Formula 1 session data and fantasy sports trends. (<a href="https://github.com/logunderscoren/apify-mcp-servers" target="_blank" rel="noopener noreferrer">source</a>)  
   `sports` `fantasy` `formula-1`
 - **<a href="https://github.com/AltoRank/altorank" target="_blank" rel="noopener noreferrer">AltoRank</a>** `Vendor` `TypeScript` — Hosted MCP server for open-source SEO content software: site readiness checks, keyword research, Search Console data and sourced drafts into a review queue via OAuth; no publish tool.  
   `seo` `content` `marketing` `remote` `oauth`

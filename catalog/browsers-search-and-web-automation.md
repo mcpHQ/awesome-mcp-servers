@@ -350,7 +350,6 @@ Browse the web, scrape content, search, and automate browser interactions.
   `web-scraping` `data-extraction` `hosted` `oauth`
 - **<a href="https://github.com/tavily-ai/tavily-mcp" target="_blank" rel="noopener noreferrer">Tavily MCP Server</a>** `Vendor` `Python` — AI-native search and content extraction for research agents.  
   `search` `research` `agents`
-- **<a href="https://apify.com/logunderscoren/tech-news-launches-mcp" target="_blank" rel="noopener noreferrer">Tech News, HN, GitHub &amp; Launches MCP Server</a>** `Vendor` `Python` — Combine developer news, trending GitHub repositories and product launches into a ranked feed. (<a href="https://github.com/logunderscoren/apify-mcp-servers" target="_blank" rel="noopener noreferrer">source</a>)  
   `tech-news` `hacker-news` `github`
 - **<a href="https://www.theseoagent.ai/connect/mcp" target="_blank" rel="noopener noreferrer">The SEO Agent MCP</a>** `Vendor` `TypeScript` — Technical SEO audits, keyword research, Search Console data, and CMS publishing for AI assistants, with free local audit tools and a hosted workspace. (<a href="https://github.com/jeremy665/theseoagent-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `seo` `search` `audit` `content`
