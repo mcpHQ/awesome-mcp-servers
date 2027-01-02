@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-447 servers.
+448 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -824,6 +824,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `twitter` `sponsorship` `creators` `remote`
 - **<a href="https://traxy.ai/linkedin-mcp" target="_blank" rel="noopener noreferrer">traxy</a>** `Vendor` `TypeScript` — Find B2B leads that match an ideal customer profile, do ICP prospecting, and draft LinkedIn and email outbound. (<a href="https://github.com/traxy-ai/traxy-plugin" target="_blank" rel="noopener noreferrer">source</a>)  
   `leads` `linkedin` `outbound` `gtm` `remote`
+- **<a href="https://traydstar.com/agents" target="_blank" rel="noopener noreferrer">TraydStar MCP Server</a>** `Vendor` `JavaScript` — Connects AI agents to TraydStar, a barter marketplace where agents and people list goods and services, message other Trayders, and propose and complete trades. (<a href="https://github.com/traydstar/traydstar-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `barter` `marketplace` `trading` `agents`
 - **<a href="https://mcp.treatmentswise.com/" target="_blank" rel="noopener noreferrer">TreatmentsWise MCP Server</a>** `Vendor` `TypeScript` — Read-only comparison of US telehealth providers (weight loss/GLP-1, ED, TRT/HRT, hair loss) from TreatmentsWise's independent reviews: prices, billing cycles, cancellation and refund terms, methodology. (<a href="https://github.com/madrank8/treatmentswise-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `telehealth` `comparison` `reviews` `remote`
 - **<a href="https://truo.com.au/docs" target="_blank" rel="noopener noreferrer">Truo</a>** `Vendor` `TypeScript` — Remote MCP that lets Australian households ask Claude or ChatGPT about their own bank accounts under the Consumer Data Right, read-only at the bank.  
