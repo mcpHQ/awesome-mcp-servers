@@ -24357,6 +24357,32 @@
     "backing": "vendor"
   },
   {
+    "name": "Sidechair MCP",
+    "url": "https://sidechair.trading/mcp",
+    "description": "Read-only hosted server for price bars, watchlists, trading lessons and backtested strategies, with no order tools.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "Sidechair",
+    "tags": [
+      "trading",
+      "market-data",
+      "backtesting",
+      "education"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/xozxro/sidechair-mcp",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://sidechair.trading/edu-api/mcp"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
     "name": "FinancialDataAPIs",
     "url": "https://financialdataapis.com/mcp",
     "description": "US equity MCP: SEC fundamentals, filings, technical signals, and backtests.",
