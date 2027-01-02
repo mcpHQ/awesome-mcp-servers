@@ -15492,6 +15492,36 @@
     "backing": "vendor"
   },
   {
+    "name": "Tangle Sandbox MCP Server",
+    "url": "https://docs.tangle.tools/sandbox/agents-mcp",
+    "description": "Local stdio MCP server, started with tangle mcp serve from the Tangle Sandbox CLI, that lets an MCP client run code and commands and read, write, list and search files in a Tangle sandbox.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "TypeScript",
+    "provider": "Tangle Network",
+    "tags": [
+      "sandbox",
+      "code-execution",
+      "shell",
+      "files"
+    ],
+    "backing": "vendor",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npm",
+      "package": "@tangle-network/sandbox-cli",
+      "env": {
+        "TANGLE_API_KEY": "<your Tangle API key>"
+      }
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
     "name": "Vertov MCP",
     "url": "https://vertov.app/docs/mcp",
     "description": "Search workspace recordings, read timestamped transcripts, and upload videos for sharing.",
@@ -32933,6 +32963,33 @@
     },
     "verified": "2026-12-19",
     "backing": "vendor"
+  },
+  {
+    "name": "Disco public research",
+    "url": "https://github.com/tangle-network/disco-skills",
+    "description": "Remote MCP server that searches and reads published Disco research posts, with bylines and sources, without sign-in.",
+    "category": "browsers-search-and-web-automation",
+    "language": "Other",
+    "provider": "Tangle Network",
+    "tags": [
+      "research",
+      "search",
+      "disco",
+      "remote"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/tangle-network/disco-skills",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://disco.tangle.tools/api/research/mcp"
+    },
+    "auth": [
+      "none"
+    ]
   },
   {
     "name": "Zoom MCP Server",

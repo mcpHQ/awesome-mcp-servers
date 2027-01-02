@@ -4,7 +4,7 @@
 
 Browse the web, scrape content, search, and automate browser interactions.
 
-199 servers.
+200 servers.
 
 - **<a href="https://github.com/2captcha/2captcha-mcp" target="_blank" rel="noopener noreferrer">2Captcha MCP</a>** `Vendor` `JavaScript` — Scrape pages past anti-bot protection, parse marketplaces into JSON, automate a browser, and solve CAPTCHAs.  
   `scraping` `web` `browser-automation` `captcha`
@@ -130,6 +130,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `social-media` `china` `douyin` `xiaohongshu` `remote`
 - **<a href="https://github.com/Desearch-ai/mcp-desearch" target="_blank" rel="noopener noreferrer">Desearch</a>** `Vendor` `JavaScript` — AI search across the web, X (Twitter), Reddit, Hacker News, arXiv and Wikipedia, plus web search, page extraction and X data tools for agents.  
   `search` `web-search` `x` `remote`
+- **<a href="https://github.com/tangle-network/disco-skills" target="_blank" rel="noopener noreferrer">Disco public research</a>** `Vendor` `Other` — Remote MCP server that searches and reads published Disco research posts, with bylines and sources, without sign-in.  
+  `research` `search` `disco` `remote`
 - **<a href="https://github.com/mambalabsdev/mcp-domain-to-linkedin-url-resolver" target="_blank" rel="noopener noreferrer">Domain to LinkedIn URL Resolver MCP</a>** `Vendor` `TypeScript` — Resolves a company domain or name to its LinkedIn company URL from public search results, with confidence scoring and optional firmographics from search snippets.  
   `domain` `linkedin` `url` `apify` `mamba-labs`
 - **<a href="https://docs.easi.run" target="_blank" rel="noopener noreferrer">easi.run</a>** `Rust` — Self-hosted Chrome sessions for AI agents via MCP or REST, with live viewing and human takeover for sign-in, 2FA and approvals. (<a href="https://github.com/julianosig/easi.run" target="_blank" rel="noopener noreferrer">source</a>)  

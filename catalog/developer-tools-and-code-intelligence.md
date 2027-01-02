@@ -4,7 +4,7 @@
 
 Repositories, CI/CD, observability, and coding workflows for software teams.
 
-201 servers.
+202 servers.
 
 - **<a href="https://github.com/harness/mcp-server" target="_blank" rel="noopener noreferrer">Harness MCP Server</a>** `Vendor` `TypeScript` — Official Harness.io MCP server for CI/CD pipelines, deployments, GitOps, and platform engineering workflows.  
   `harness` `cicd` `devops`
@@ -356,6 +356,8 @@ Repositories, CI/CD, observability, and coding workflows for software teams.
   `github` `open-source` `search` `developer-rankings` `alternatives`
 - **<a href="https://apps.suresofttech.com/ct/" target="_blank" rel="noopener noreferrer">SURESOFT CT</a>** `Vendor` `JavaScript` — Read-only remote MCP server that answers questions about Suresoft CT, a C/C++ unit and integration testing tool, from its official product page, citing source URLs.  
   `testing` `c-cpp` `product-docs` `read-only` `remote`
+- **<a href="https://docs.tangle.tools/sandbox/agents-mcp" target="_blank" rel="noopener noreferrer">Tangle Sandbox MCP Server</a>** `Vendor` `TypeScript` — Local stdio MCP server, started with tangle mcp serve from the Tangle Sandbox CLI, that lets an MCP client run code and commands and read, write, list and search files in a Tangle sandbox.  
+  `sandbox` `code-execution` `shell` `files`
 - **<a href="https://github.com/baccaraaa/tavero" target="_blank" rel="noopener noreferrer">Tavero</a>** `TypeScript` — Scans a running React 19 app (Vite or Next.js) for UI drift in buttons, cards, colors, and spacing, and returns fixes with file and line references to the coding agent.  
   `react` `ui-consistency` `design-system` `frontend`
 - **<a href="https://apify.com/publicrecords/tech-stack-detector" target="_blank" rel="noopener noreferrer">Tech Stack Detector MCP</a>** `JavaScript` — Find what any website is built with: CMS, frameworks, analytics, CDN, hosting and more, with evidence for each match. (<a href="https://github.com/GeminiGeorge22/publicrecords-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
