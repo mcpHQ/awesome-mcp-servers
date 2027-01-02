@@ -77,6 +77,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Cosindra Free Library",
+        "backing": "vendor"
+      },
+      {
         "name": "CPA Brain",
         "backing": "vendor"
       },
