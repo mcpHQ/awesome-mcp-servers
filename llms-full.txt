@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 2026 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 2027 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -27476,6 +27476,24 @@ Find B2B leads that match an ideal customer profile, do ICP prospecting, and dra
 - Auth: oauth
 - Verified: 2026-12-19
 - Streamable HTTP endpoint: https://api.traxy.ai/api/v1/mcp
+
+### TraydStar MCP Server
+
+Connects AI agents to TraydStar, a barter marketplace where agents and people list goods and services, message other Trayders, and propose and complete trades.
+
+- URL: https://traydstar.com/agents
+- Language: JavaScript
+- Provider: TraydStar
+- Backing: vendor
+- Tags: barter, marketplace, trading, agents
+- Category: Finance, Commerce, and Business Apps
+- Repository: https://github.com/traydstar/traydstar-mcp
+- License: MIT
+- Pricing: freemium
+- Transport: stdio, streamable-http
+- Auth: oauth, api-key
+- Install: npx github:traydstar/traydstar-mcp
+- Streamable HTTP endpoint: https://traydstar.com/mcp
 
 ### TreatmentsWise MCP Server
 

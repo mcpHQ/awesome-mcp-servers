@@ -237,6 +237,10 @@
         "backing": "vendor"
       },
       {
+        "name": "TraydStar MCP Server",
+        "backing": "vendor"
+      },
+      {
         "name": "UpWill",
         "backing": "vendor"
       },

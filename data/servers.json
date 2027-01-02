@@ -15640,6 +15640,39 @@
     "backing": "vendor"
   },
   {
+    "name": "TraydStar MCP Server",
+    "url": "https://traydstar.com/agents",
+    "description": "Connects AI agents to TraydStar, a barter marketplace where agents and people list goods and services, message other Trayders, and propose and complete trades.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "TraydStar",
+    "tags": [
+      "barter",
+      "marketplace",
+      "trading",
+      "agents"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/traydstar/traydstar-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "github:traydstar/traydstar-mcp"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://traydstar.com/mcp"
+    }
+  },
+  {
     "name": "Calorie Cub",
     "url": "https://caloriecub.com/calorie-tracker-mcp-server",
     "description": "Log meals, calories, and macros in a private food diary backed by USDA data and menus from 70+ US restaurant chains.",
