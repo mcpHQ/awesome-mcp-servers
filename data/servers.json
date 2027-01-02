@@ -25480,6 +25480,36 @@
     "backing": "vendor"
   },
   {
+    "name": "Apify MCP Actors",
+    "url": "https://github.com/CcFuture-lhy/apify-mcp-actors",
+    "description": "Dual-mode Python stdio MCP servers and Apify Actors for AI web readiness audits (A2A, MCP, llms.txt), ClinicalTrials.gov + openFDA biopharma dossiers, and B2B website contact and lead audits.",
+    "category": "browsers-search-and-web-automation",
+    "language": "Python",
+    "provider": "CC Future Studio",
+    "tags": [
+      "apify",
+      "web-scraping",
+      "llms-txt",
+      "biopharma",
+      "lead-enrichment"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/CcFuture-lhy/apify-mcp-actors",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com/?tools=ccfuture-studio/agent-web-readiness-auditor,ccfuture-studio/biopharma-regulatory-intel,ccfuture-studio/b2b-website-lead-audit-scraper"
+    },
+    "auth": [
+      "none",
+      "oauth"
+    ]
+  },
+  {
     "name": "PrintDropHQ",
     "url": "https://printdrophq.com/connect",
     "description": "Preflight, print, and ship menus, flyers, posters, stickers, business cards, and booklets.",
